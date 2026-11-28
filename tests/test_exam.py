@@ -13,12 +13,16 @@ from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
 import app.exam.tables  # noqa: F401
 import app.progress.models  # noqa: F401
 from app.api.auth import get_current_user
+from app.assessment.loader import load_tasks
+from app.comprehension.loader import load_sets
 from app.db.session import get_session
 from app.exam.api import EXAM_XP
-from app.exam.clb import aggregate_report, clb_from_fraction, delf_points, delf_report
+from app.exam.clb import aggregate_report, clb_from_fraction, diploma_points, diploma_report
 from app.exam.loader import ExamError, _check_references, load_blueprints
 from app.exam.models import ExamBlueprint, ExamSection
 from app.exam.sync import sync_blueprints
+from app.lang import get_pack
+from app.loaders import load_keyed_yaml
 from app.main import create_app
 from app.users.models import Base
 
@@ -77,19 +81,46 @@ def test_aggregate_overall_is_floor_across_skills():
 
 
 def test_delf_points_round_to_half_points():
-    assert delf_points(1.0) == 25 and delf_points(0.0) == 0
-    assert delf_points(0.7) == 17.5
-    assert delf_points(0.63) == 16.0  # 15.75 -> nearest half point
-    assert delf_points(2.0) == 25  # clamped
+    assert diploma_points(1.0) == 25 and diploma_points(0.0) == 0
+    assert diploma_points(0.7) == 17.5
+    assert diploma_points(0.63) == 16.0  # 15.75 -> nearest half point
+    assert diploma_points(2.0) == 25  # clamped
 
 
 def test_delf_report_needs_50_and_5_per_section():
-    ok = delf_report({"listening": 12, "reading": 13, "writing": 12.5, "speaking": 12.5})
+    ok = diploma_report("delf", {"listening": 12, "reading": 13, "writing": 12.5, "speaking": 12.5})
     assert ok["total"] == 50 and ok["max"] == 100 and ok["passed"] is True
     # 60/100 overall, but one épreuve under the 5/25 floor fails the diploma
-    floor = delf_report({"listening": 20, "reading": 20, "writing": 16, "speaking": 4})
+    floor = diploma_report("delf", {"listening": 20, "reading": 20, "writing": 16, "speaking": 4})
     assert floor["total"] == 60 and floor["passed"] is False
-    assert "estimate" in delf_report({"reading": 1})["note"].lower()
+    assert "estimate" in diploma_report("delf", {"reading": 1})["note"].lower()
+
+
+def _dele(reading, writing, listening, speaking) -> dict:
+    per_skill = {"reading": reading, "listening": listening, "writing": writing}
+    return diploma_report("dele", {**per_skill, "speaking": speaking})
+
+
+def test_dele_report_passes_at_60_with_30_in_each_group():
+    ok = _dele(reading=18, writing=12, listening=15, speaking=15)  # 30 + 30 = exactly 60
+    assert ok["format"] == "dele" and ok["total"] == 60 and ok["max"] == 100
+    assert ok["passed"] is True
+    assert ok["note"] == "Estimate only — not an official DELE result."
+    # no per-section floor: a weak test is carried by its group partner
+    assert _dele(reading=25, writing=5, listening=15, speaking=15)["passed"] is True
+
+
+def test_dele_report_fails_under_60():
+    low = _dele(reading=15, writing=14.5, listening=15, speaking=15)
+    assert low["total"] == 59.5 and low["passed"] is False
+
+
+def test_dele_report_fails_on_the_group_rule_even_above_60():
+    # 70/100 overall, but reading + writing is 29.5/50: one weak group fails the diploma
+    weak_group = _dele(reading=17, writing=12.5, listening=20, speaking=20.5)
+    assert weak_group["total"] == 70 and weak_group["passed"] is False
+    # the same points pass DELF (50/100 and every section >= 5)
+    assert diploma_report("delf", weak_group["per_skill"])["passed"] is True
 
 
 # --- blueprint schema / loader ------------------------------------------------
@@ -133,6 +164,34 @@ def test_delf_a1_mocks_follow_the_delf_structure():
     # no document is reused across the three épreuves
     ids = [i for bp in delf for s in bp.sections for i in s.comprehension_set_ids]
     assert len(ids) == len(set(ids))
+
+
+def test_spanish_a1_mocks_are_dele_twins_of_the_french_mocks():
+    """The Spanish A1 tree ships DELE mocks (+ level practice) in the same numbers as
+    the French ones, and each Spanish comprehension set is a French set's twin:
+    `es-` + its id, same skill. Parsed without the reference check, which the content
+    gates (check_parity, check_content) run against the Spanish sets themselves."""
+    es = get_pack("es")
+    bps = load_keyed_yaml(es.content_root / "a1" / "exam", ExamBlueprint, duplicate_error=ExamError)
+    french = load_blueprints(CONTENT_ROOT, "a1")
+    fr_sets = load_sets(CONTENT_ROOT, "a1")
+    assert len(bps) == len(french) and all(es.owns_id(i) for i in bps)
+    dele = [b for b in bps.values() if b.format == "dele"]
+    assert len(dele) == 3
+    for bp in dele:
+        # DELE A1 order: lectura, auditiva, escritas, orales; 4 tareas per comprehension
+        # test and 4 speaking tareas (presentación, tema, conversación, láminas)
+        assert [s.skill for s in bp.sections] == ["reading", "listening", "writing", "speaking"]
+        assert all(len(s.comprehension_set_ids) == 4 for s in bp.sections[:2])
+        assert len(bp.sections[3].speaking_prompts) == 4
+    ids = [i for bp in dele for s in bp.sections for i in s.comprehension_set_ids]
+    assert len(ids) == len(set(ids))
+    tasks = load_tasks(es.content_root, "a1")
+    for bp in bps.values():
+        for sec in bp.sections:
+            for sid in sec.comprehension_set_ids:
+                assert fr_sets[sid.removeprefix("es-")].skill == sec.skill, sid
+            assert all(t in tasks for t in sec.writing_task_ids), bp.id
 
 
 def test_tef_mock_spans_levels():
@@ -483,4 +542,40 @@ def test_delf_mock_scores_out_of_25_and_stays_out_of_readiness():
         assert rep["format"] == "delf" and rep["per_skill"]["writing"] == 15.5
         assert rep["total"] == 47 and rep["passed"] is False
         # DELF points aren't CLB bands, so the TEF readiness card ignores the attempt
+        assert client.get("/exam/readiness").json()["attempts"] == 0
+
+
+async def _add_dele_blueprint() -> None:
+    """A DELE mock as the Spanish tree syncs it (a DB row; this suite's content is French)."""
+    from app.exam.tables import ExamBlueprintRow
+
+    secs = [{"skill": s, "time_limit_seconds": 60} for s in ("reading", "listening")]
+    secs += [{"skill": "writing", "time_limit_seconds": 60, "writing_task_ids": ["w"]}]
+    secs += [{"skill": "speaking", "time_limit_seconds": 60, "speaking_prompts": ["p"]}]
+    data = {"id": "es-dele-test", "level": "dele-test", "title": "t", "format": "dele"}
+    async with _Session() as s:
+        s.add(ExamBlueprintRow(id=data["id"], level=data["level"], data={**data, "sections": secs}))
+        await s.commit()
+
+
+def test_dele_mock_scores_in_two_groups_and_stays_out_of_readiness():
+    _run(_add_dele_blueprint())
+    with _acting_as(9004):
+        bps = client.get("/exam/blueprints", params={"level": "dele-test"}).json()["blueprints"]
+        assert bps[0]["format"] == "dele"
+        aid = client.post("/exam/start", json={"blueprint_id": "es-dele-test"}).json()["attempt_id"]
+        r = client.post(
+            f"/exam/{aid}/section", json={"skill": "reading", "correct": 9, "total": 10}
+        )
+        assert r.json()["score"] == 22.5 and r.json()["clb"] is None
+        client.post(f"/exam/{aid}/section", json={"skill": "listening", "correct": 9, "total": 10})
+        # writing/speaking take /25 points on the DELE grid, not a CLB band
+        bad = client.post(f"/exam/{aid}/section", json={"skill": "speaking", "clb_estimate": 7})
+        assert bad.status_code == 422
+        client.post(f"/exam/{aid}/section", json={"skill": "writing", "score": 7})
+        client.post(f"/exam/{aid}/section", json={"skill": "speaking", "score": 20})
+        rep = client.post(f"/exam/{aid}/finish").json()["report"]
+        # 72/100, but reading + writing is 29.5/50 — the group rule fails it
+        assert rep["format"] == "dele" and rep["total"] == 72 and rep["passed"] is False
+        assert "DELE" in rep["note"]
         assert client.get("/exam/readiness").json()["attempts"] == 0

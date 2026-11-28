@@ -4,10 +4,14 @@ The mock references content that other modules own (comprehension sets, writing
 tasks, speaking prompts); the exam module orchestrates timing and aggregates the
 report. It does not re-implement grading.
 
-Two formats, scored differently (see `app.exam.clb`):
+Formats, scored differently (see `app.exam.clb`):
   tef  — TEF Canada: one exam across all levels, reported as a per-skill CLB profile.
-  delf — DELF: a separate exam per CEFR level, each section /25, pass = 50/100 with
-         at least 5/25 in every section.
+  The diplomas — a separate exam per CEFR level, four sections each marked /25 (/100):
+  delf — DELF (French): pass = 50/100 with at least 5/25 in every section.
+  dele — DELE (Spanish, Instituto Cervantes): pass = 60/100, assessed in two groups
+         that must each reach 30/50 — reading + writing (comprensión de lectura +
+         expresión e interacción escritas) and listening + speaking (comprensión
+         auditiva + expresión e interacción orales). No per-section floor.
 """
 
 from typing import Literal
@@ -17,7 +21,7 @@ from pydantic import BaseModel, ConfigDict, model_validator
 _Strict = ConfigDict(extra="forbid")
 
 Skill = Literal["reading", "listening", "writing", "speaking"]
-ExamFormat = Literal["tef", "delf"]
+ExamFormat = Literal["tef", "delf", "dele"]
 
 
 class ExamSection(BaseModel):

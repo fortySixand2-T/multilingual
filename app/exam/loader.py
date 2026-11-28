@@ -1,7 +1,7 @@
 """Load + validate exam blueprints.
 
-Per-level mocks live in content/<level>/exam/*.yaml: DELF mocks (`format: delf`) and
-the older TEF-style level practice mocks (default format).
+Per-level mocks live in content/<level>/exam/*.yaml: diploma mocks (`format: delf`,
+`format: dele`) and the older TEF-style level practice mocks (default format).
 The TEF Canada exam is not per level — it spans A1→B2 difficulty in one sitting — so
 its mocks live in content/tef/exam/ and may reference content from every level.
 """
@@ -35,7 +35,9 @@ def load_blueprints(content_root: str | Path, level: str) -> dict[str, ExamBluep
     )
     for bp in bps.values():
         if level == TEF_LEVEL and bp.format != "tef":
-            raise ExamError(f"{bp.id}: DELF mocks are per level — move it to <level>/exam")
+            raise ExamError(
+                f"{bp.id}: {bp.format.upper()} mocks are per level — move it to <level>/exam"
+            )
     _check_references(bps, content_root, level)
     return bps
 

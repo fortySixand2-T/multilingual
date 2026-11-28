@@ -340,9 +340,10 @@ export type ExamSection = {
   writing_task_ids?: string[];
   speaking_prompts?: string[];
 };
-// "tef": one cross-level TEF Canada exam scored in CLB bands; "delf": a per-level
-// DELF diploma mock scored /25 per section.
-export type ExamFormat = "tef" | "delf";
+// "tef": one cross-level TEF Canada exam scored in CLB bands; a diploma ("delf",
+// "dele"): a per-level mock scored /25 per section, pass/fail by the diploma's rule.
+export type DiplomaFormat = "delf" | "dele";
+export type ExamFormat = "tef" | DiplomaFormat; // diploma copy: ./diplomas.ts
 export type ExamBlueprint = {
   id: string;
   level: string;
@@ -358,21 +359,21 @@ export type ClbReport = {
   target_met: boolean;
   note: string;
 };
-export type DelfReport = {
-  format: "delf";
+export type DiplomaReport = {
+  format: DiplomaFormat;
   per_skill: Record<string, number>;
   total: number;
   max: number;
   passed: boolean;
   note: string;
 };
-export type ExamReport = ClbReport | DelfReport;
+export type ExamReport = ClbReport | DiplomaReport;
 export type ExamSectionResult = {
   skill: ExamSection["skill"];
   correct?: number;
   total?: number;
   clb_estimate?: number;
-  score?: number; // DELF writing/speaking, points /25
+  score?: number; // diploma writing/speaking, points /25
 };
 export type ExamAttemptSummary = {
   attempt_id: number;
