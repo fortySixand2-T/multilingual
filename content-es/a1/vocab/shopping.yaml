@@ -1,0 +1,142 @@
+- id: es_tienda
+  es: la tienda
+  ipa: la ˈtjenda
+  en: shop
+  gender: f
+  pos: noun
+  tags: [shopping]
+
+- id: es_precio
+  es: el precio
+  ipa: el ˈpɾeθjo
+  en: price
+  gender: m
+  pos: noun
+  tags: [shopping]
+
+- id: es_dinero
+  es: el dinero
+  ipa: el diˈneɾo
+  en: money
+  gender: m
+  pos: noun
+  tags: [shopping]
+
+- id: es_tarjeta
+  es: la tarjeta
+  ipa: la taɾˈxeta
+  en: card (payment)
+  gender: f
+  pos: noun
+  tags: [shopping]
+
+- id: es_comprar
+  es: comprar
+  ipa: komˈpɾaɾ
+  en: to buy
+  pos: verb
+  tags: [shopping]
+
+- id: es_caro
+  es: caro
+  ipa: ˈkaɾo
+  en: expensive
+  pos: adjective
+  tags: [shopping]
+
+- id: es_rebajas
+  es: las rebajas
+  ipa: las reˈbaxas
+  en: sales
+  gender: f
+  pos: noun
+  tags: [shopping]
+
+- id: es_talla
+  es: la talla
+  ipa: la ˈtaʝa
+  en: size (clothes)
+  gender: f
+  pos: noun
+  tags: [shopping]
+
+- id: es_caja
+  es: la caja
+  ipa: la ˈkaxa
+  en: checkout / till; box
+  gender: f
+  pos: noun
+  tags: [shopping]
+
+- id: es_euro
+  es: el euro
+  ipa: el ˈewɾo
+  en: euro
+  gender: m
+  pos: noun
+  tags: [shopping]
+
+- id: es_dependiente
+  es: el dependiente
+  ipa: el depenˈdjente
+  en: shop assistant
+  gender: mf
+  fem: la dependienta
+  fem_ipa: la depenˈdjenta
+  pos: noun
+  tags: [shopping]
+
+- id: es_cliente
+  es: el cliente
+  ipa: el ˈkljente
+  en: customer
+  gender: mf
+  fem: la clienta
+  fem_ipa: la ˈkljenta
+  pos: noun
+  tags: [shopping]
+
+- id: es_pagar
+  es: pagar
+  ipa: paˈgaɾ
+  en: to pay
+  pos: verb
+  tags: [shopping]
+
+- id: es_gratis
+  es: gratis
+  ipa: ˈgɾatis
+  en: free (of charge)
+  pos: adjective
+  tags: [shopping]
+
+- id: es_cambio
+  es: el cambio
+  ipa: el ˈkambjo
+  en: change (coins)
+  gender: m
+  pos: noun
+  tags: [shopping]
+
+- id: es_recibo
+  es: el recibo
+  ipa: el reˈθibo
+  en: receipt
+  gender: m
+  pos: noun
+  tags: [shopping]
+
+- id: es_cesta
+  es: la cesta
+  ipa: la ˈθesta
+  en: basket
+  gender: f
+  pos: noun
+  tags: [shopping]
+
+- id: es_probarse
+  es: probarse
+  ipa: pɾoˈbaɾse
+  en: to try on
+  pos: verb
+  tags: [shopping]

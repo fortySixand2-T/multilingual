@@ -1,0 +1,39 @@
+id: es-directions-01
+title: "Asking for directions"
+grammar_point: "imperative « gire / siga »"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [es_izquierda, es_derecha, es_todo_recto, es_calle, es_estacion_de_tren]
+pass_threshold: 8.0
+exercises:
+  - id: es-directions-01.e1
+    type: mcq
+    prompt: "“Gire a la izquierda.” = ?"
+    options: ["Turn left.", "Turn right.", "Go straight on."]
+    answer: "Turn left."
+    explain: "gire = turn (usted); a la izquierda = to the left."
+
+  - id: es-directions-01.e2
+    type: listen_type
+    audio_ref: a1/audio/derecha-es.mp3
+    answer: derecha
+    prompt: "Type the word you hear."
+
+  - id: es-directions-01.e3
+    type: word_bank
+    prompt: "Build: “Go straight on along this street.”"
+    tokens: [Siga, todo, recto, por, esta, calle, gire]
+    answer: [Siga, todo, recto, por, esta, calle]
+
+  - id: es-directions-01.e4
+    type: translate
+    prompt: "Translate: “the train station”"
+    answer: "la estación de tren"
+    accept: ["estación de tren", "la estacion de tren"]
+
+  - id: es-directions-01.e5
+    type: mcq
+    prompt: "To tell a stranger “turn right” politely, you say…"
+    options: ["Gire a la derecha.", "Giras a la derecha.", "Girar derecha."]
+    answer: "Gire a la derecha."
+    explain: "With usted, -ar verbs end in -e in the imperative: gire, tome. Seguir gives siga."

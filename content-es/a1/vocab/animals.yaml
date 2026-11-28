@@ -1,0 +1,163 @@
+- id: es_perro
+  es: el perro
+  ipa: el ˈpero
+  en: dog
+  gender: mf
+  fem: la perra
+  fem_ipa: la ˈpera
+  pos: noun
+  tags: [animals]
+
+- id: es_gato
+  es: el gato
+  ipa: el ˈgato
+  en: cat
+  gender: mf
+  fem: la gata
+  fem_ipa: la ˈgata
+  pos: noun
+  tags: [animals]
+
+- id: es_pajaro
+  es: el pájaro
+  ipa: el ˈpaxaɾo
+  en: bird
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_caballo
+  es: el caballo
+  ipa: el kaˈbaʝo
+  en: horse
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_vaca
+  es: la vaca
+  ipa: la ˈbaka
+  en: cow
+  gender: f
+  pos: noun
+  tags: [animals]
+
+- id: es_cerdo
+  es: el cerdo
+  ipa: el ˈθeɾdo
+  en: pig
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_oveja
+  es: la oveja
+  ipa: la oˈbexa
+  en: sheep
+  gender: f
+  pos: noun
+  tags: [animals]
+
+- id: es_gallina
+  es: la gallina
+  ipa: la gaˈʝina
+  en: hen
+  gender: f
+  pos: noun
+  tags: [animals]
+
+- id: es_pato
+  es: el pato
+  ipa: el ˈpato
+  en: duck
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_conejo
+  es: el conejo
+  ipa: el koˈnexo
+  en: rabbit
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_oso
+  es: el oso
+  ipa: el ˈoso
+  en: bear
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_lobo
+  es: el lobo
+  ipa: el ˈlobo
+  en: wolf
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_zorro
+  es: el zorro
+  ipa: el ˈθoro
+  en: fox
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_ardilla
+  es: la ardilla
+  ipa: la aɾˈdiʝa
+  en: squirrel
+  gender: f
+  pos: noun
+  tags: [animals]
+
+- id: es_abeja
+  es: la abeja
+  ipa: la aˈbexa
+  en: bee
+  gender: f
+  pos: noun
+  tags: [animals]
+
+- id: es_mariposa
+  es: la mariposa
+  ipa: la maɾiˈposa
+  en: butterfly
+  gender: f
+  pos: noun
+  tags: [animals]
+
+- id: es_animal
+  es: el animal
+  ipa: el aniˈmal
+  en: animal
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_granja
+  es: la granja
+  ipa: la ˈgɾanxa
+  en: farm
+  gender: f
+  pos: noun
+  tags: [animals]
+
+- id: es_gatito
+  es: el gatito
+  ipa: el gaˈtito
+  en: kitten
+  gender: m
+  pos: noun
+  tags: [animals]
+
+- id: es_cachorro
+  es: el cachorro
+  ipa: el kaˈtʃoro
+  en: puppy
+  gender: m
+  pos: noun
+  tags: [animals]

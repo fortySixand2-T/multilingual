@@ -1,0 +1,89 @@
+- id: es_hombre
+  es: el hombre
+  ipa: el ˈombɾe
+  en: man
+  gender: m
+  pos: noun
+  tags: [people]
+
+- id: es_mujer
+  es: la mujer
+  ipa: la muˈxeɾ
+  en: woman; wife
+  gender: f
+  pos: noun
+  tags: [people]
+
+- id: es_chico
+  es: el chico
+  ipa: el ˈtʃiko
+  en: boy
+  gender: m
+  pos: noun
+  tags: [people]
+
+- id: es_gente
+  es: la gente
+  ipa: la ˈxente
+  en: "people (singular in Spanish: la gente es…)"
+  gender: f
+  pos: noun
+  tags: [people]
+
+- id: es_persona
+  es: la persona
+  ipa: la peɾˈsona
+  en: person
+  gender: f
+  pos: noun
+  tags: [people]
+
+- id: es_mama
+  es: la mamá
+  ipa: la maˈma
+  en: mum
+  gender: f
+  pos: noun
+  tags: [people]
+
+- id: es_papa
+  es: el papá
+  ipa: el paˈpa
+  en: dad
+  gender: m
+  pos: noun
+  tags: [people]
+
+- id: es_medico
+  es: el médico
+  ipa: el ˈmediko
+  en: doctor
+  gender: mf
+  fem: la médica
+  fem_ipa: la ˈmedika
+  pos: noun
+  tags: [people]
+
+- id: es_chica
+  es: la chica
+  ipa: la ˈtʃika
+  en: girl
+  gender: f
+  pos: noun
+  tags: [people]
+
+- id: es_nombre
+  es: el nombre
+  ipa: el ˈnombɾe
+  en: name
+  gender: m
+  pos: noun
+  tags: [people]
+
+- id: es_edad
+  es: la edad
+  ipa: la eˈdad
+  en: age
+  gender: f
+  pos: noun
+  tags: [people]

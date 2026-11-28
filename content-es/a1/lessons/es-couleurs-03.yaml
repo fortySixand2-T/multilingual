@@ -1,0 +1,37 @@
+id: es-couleurs-03
+title: "Shades & review"
+grammar_point: "light / dark shades"
+grammar_category: "Adjectives & comparison"
+est_minutes: 5
+new_vocab: [es_morado, es_claro, es_oscuro]
+pass_threshold: 8.0
+exercises:
+  - id: es-couleurs-03.e1
+    type: mcq
+    prompt: "“azul oscuro” = ?"
+    options: ["dark blue", "light blue", "bright blue"]
+    answer: "dark blue"
+    explain: "oscuro = dark; claro = light: azul claro."
+
+  - id: es-couleurs-03.e2
+    type: translate
+    prompt: "Translate: “light green”"
+    answer: "verde claro"
+
+  - id: es-couleurs-03.e3
+    type: translate
+    prompt: "Translate: “purple”"
+    answer: morado
+
+  - id: es-couleurs-03.e4
+    type: word_bank
+    prompt: "Build: “a dark purple car”"
+    tokens: [un, coche, morado, oscuro, claro]
+    answer: [un, coche, morado, oscuro]
+
+  - id: es-couleurs-03.e5
+    type: match_pairs
+    pairs:
+      - [morado, purple]
+      - [claro, light]
+      - [oscuro, dark]

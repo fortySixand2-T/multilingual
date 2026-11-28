@@ -1,0 +1,39 @@
+id: es-time-02
+title: "The rest of the week"
+grammar_point: "days of the week"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_miercoles, es_jueves, es_viernes, es_sabado, es_domingo]
+pass_threshold: 8.0
+exercises:
+  - id: es-time-02.e1
+    type: mcq
+    prompt: "“el sábado” = ?"
+    options: [Saturday, Sunday, Friday]
+    answer: Saturday
+    explain: "el sábado = Saturday; el domingo = Sunday."
+
+  - id: es-time-02.e2
+    type: translate
+    prompt: "Translate: “on Friday” (Spanish uses el, with no preposition)"
+    answer: "el viernes"
+    accept: [viernes]
+
+  - id: es-time-02.e3
+    type: listen_type
+    audio_ref: a1/audio/domingo-es.mp3
+    answer: domingo
+    prompt: "Type the day you hear."
+
+  - id: es-time-02.e4
+    type: word_bank
+    prompt: "Order: Wednesday, Thursday, Friday."
+    tokens: ["miércoles", jueves, viernes, "sábado"]
+    answer: ["miércoles", jueves, viernes]
+
+  - id: es-time-02.e5
+    type: match_pairs
+    pairs:
+      - ["miércoles", Wednesday]
+      - [jueves, Thursday]
+      - [domingo, Sunday]

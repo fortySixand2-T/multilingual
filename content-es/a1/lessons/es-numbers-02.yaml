@@ -1,0 +1,38 @@
+id: es-numbers-02
+title: "Numbers 6–10"
+grammar_point: "cardinal numbers"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_seis, es_siete, es_ocho, es_nueve, es_diez]
+pass_threshold: 8.0
+exercises:
+  - id: es-numbers-02.e1
+    type: mcq
+    prompt: "“siete” = ?"
+    options: [six, seven, eight]
+    answer: seven
+    explain: "siete = seven."
+
+  - id: es-numbers-02.e2
+    type: translate
+    prompt: "Translate: “ten”"
+    answer: diez
+
+  - id: es-numbers-02.e3
+    type: listen_type
+    audio_ref: a1/audio/ocho-es.mp3
+    answer: ocho
+    prompt: "Type the number you hear."
+
+  - id: es-numbers-02.e4
+    type: word_bank
+    prompt: "Order: six, seven, eight."
+    tokens: [seis, siete, ocho, nueve]
+    answer: [seis, siete, ocho]
+
+  - id: es-numbers-02.e5
+    type: match_pairs
+    pairs:
+      - [seis, "6"]
+      - [nueve, "9"]
+      - [diez, "10"]

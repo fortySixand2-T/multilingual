@@ -1,0 +1,141 @@
+- id: es_restaurante
+  es: el restaurante
+  ipa: el restawˈɾante
+  en: restaurant
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_menu
+  es: el menú
+  ipa: el meˈnu
+  en: menu; set menu (el menú del día)
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_mesa
+  es: la mesa
+  ipa: la ˈmesa
+  en: table
+  gender: f
+  pos: noun
+  tags: [restaurant]
+
+- id: es_camarero
+  es: el camarero
+  ipa: el kamaˈɾeɾo
+  en: "waiter (Latin America: el mesero)"
+  gender: mf
+  fem: la camarera
+  fem_ipa: la kamaˈɾeɾa
+  pos: noun
+  tags: [restaurant]
+
+- id: es_plato
+  es: el plato
+  ipa: el ˈplato
+  en: dish; plate
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_primer_plato
+  es: el primer plato
+  ipa: el pɾiˈmeɾ ˈplato
+  en: "first course, starter"
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_postre
+  es: el postre
+  ipa: el ˈpostɾe
+  en: dessert
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_bebida
+  es: la bebida
+  ipa: la beˈbida
+  en: drink
+  gender: f
+  pos: noun
+  tags: [restaurant]
+
+- id: es_reserva
+  es: la reserva
+  ipa: la reˈseɾba
+  en: "reservation (Latin America: la reservación)"
+  gender: f
+  pos: noun
+  tags: [restaurant]
+
+- id: es_pedir
+  es: pedir
+  ipa: peˈdiɾ
+  en: to order (food); to ask for
+  pos: verb
+  tags: [restaurant]
+
+- id: es_tenedor
+  es: el tenedor
+  ipa: el teneˈdoɾ
+  en: fork
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_servilleta
+  es: la servilleta
+  ipa: la seɾbiˈʝeta
+  en: napkin
+  gender: f
+  pos: noun
+  tags: [restaurant]
+
+- id: es_plato_del_dia
+  es: el plato del día
+  ipa: el ˈplato del ˈdia
+  en: dish of the day
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_mantel
+  es: el mantel
+  ipa: el manˈtel
+  en: tablecloth
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_chef
+  es: el chef
+  ipa: el tʃef
+  en: chef
+  gender: m
+  pos: noun
+  tags: [restaurant]
+
+- id: es_buen_provecho
+  es: buen provecho
+  ipa: bwen pɾoˈbetʃo
+  en: "enjoy your meal (Spain also: que aproveche)"
+  pos: phrase
+  tags: [restaurant]
+
+- id: es_delicioso
+  es: delicioso
+  ipa: deliˈθjoso
+  en: delicious
+  pos: adjective
+  tags: [restaurant]
+
+- id: es_vegetariano
+  es: vegetariano
+  ipa: bexetaˈɾjano
+  en: vegetarian
+  pos: adjective
+  tags: [restaurant]

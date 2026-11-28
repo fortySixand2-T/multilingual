@@ -1,0 +1,143 @@
+- id: es_pan
+  es: el pan
+  ipa: el pan
+  en: bread
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_queso
+  es: el queso
+  ipa: el ˈkeso
+  en: cheese
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_manzana
+  es: la manzana
+  ipa: la manˈθana
+  en: apple
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_pollo
+  es: el pollo
+  ipa: el ˈpoʝo
+  en: chicken
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_pescado
+  es: el pescado
+  ipa: el pesˈkado
+  en: fish (as food; a live fish is el pez)
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_verdura
+  es: la verdura
+  ipa: la beɾˈduɾa
+  en: vegetable(s)
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_carne
+  es: la carne
+  ipa: la ˈkaɾne
+  en: meat
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_huevo
+  es: el huevo
+  ipa: el ˈwebo
+  en: egg
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_arroz
+  es: el arroz
+  ipa: el aˈroθ
+  en: rice
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_sopa
+  es: la sopa
+  ipa: la ˈsopa
+  en: soup
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_mantequilla
+  es: la mantequilla
+  ipa: la manteˈkiʝa
+  en: butter
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_sal
+  es: la sal
+  ipa: la sal
+  en: salt
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_pimienta
+  es: la pimienta
+  ipa: la piˈmjenta
+  en: pepper
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_ensalada
+  es: la ensalada
+  ipa: la ensaˈlada
+  en: salad
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_fruta
+  es: la fruta
+  ipa: la ˈfɾuta
+  en: fruit
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_platano
+  es: el plátano
+  ipa: el ˈplatano
+  en: "banana (Latin America: la banana)"
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_tomate
+  es: el tomate
+  ipa: el toˈmate
+  en: tomato
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_pastel
+  es: el pastel
+  ipa: el pasˈtel
+  en: "cake (Spain also: la tarta)"
+  gender: m
+  pos: noun
+  tags: [food]

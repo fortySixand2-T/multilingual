@@ -1,0 +1,159 @@
+- id: es_canada
+  es: Canadá
+  ipa: kanaˈda
+  en: Canada
+  gender: m
+  pos: noun
+  tags: [countries]
+
+- id: es_argentina
+  es: Argentina
+  ipa: aɾxenˈtina
+  en: Argentina
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_francia
+  es: Francia
+  ipa: ˈfɾanθja
+  en: France
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_belgica
+  es: Bélgica
+  ipa: ˈbelxika
+  en: Belgium
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_suiza
+  es: Suiza
+  ipa: ˈswiθa
+  en: Switzerland
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_marruecos
+  es: Marruecos
+  ipa: maˈrwekos
+  en: Morocco
+  gender: m
+  pos: noun
+  tags: [countries]
+
+- id: es_colombia
+  es: Colombia
+  ipa: koˈlombja
+  en: Colombia
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_peru
+  es: Perú
+  ipa: peˈɾu
+  en: Peru
+  gender: m
+  pos: noun
+  tags: [countries]
+
+- id: es_chile
+  es: Chile
+  ipa: ˈtʃile
+  en: Chile
+  gender: m
+  pos: noun
+  tags: [countries]
+
+- id: es_cuba
+  es: Cuba
+  ipa: ˈkuba
+  en: Cuba
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_estados_unidos
+  es: Estados Unidos
+  ipa: esˈtados uˈnidos
+  en: the United States
+  gender: m
+  pos: noun
+  tags: [countries]
+
+- id: es_mexico
+  es: México
+  ipa: ˈmexiko
+  en: Mexico
+  gender: m
+  pos: noun
+  tags: [countries]
+
+- id: es_brasil
+  es: Brasil
+  ipa: bɾaˈsil
+  en: Brazil
+  gender: m
+  pos: noun
+  tags: [countries]
+
+- id: es_china
+  es: China
+  ipa: ˈtʃina
+  en: China
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_japon
+  es: Japón
+  ipa: xaˈpon
+  en: Japan
+  gender: m
+  pos: noun
+  tags: [countries]
+
+- id: es_india
+  es: la India
+  ipa: la ˈindja
+  en: India
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_alemania
+  es: Alemania
+  ipa: aleˈmanja
+  en: Germany
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_espana
+  es: España
+  ipa: esˈpaɲa
+  en: Spain
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_italia
+  es: Italia
+  ipa: iˈtalja
+  en: Italy
+  gender: f
+  pos: noun
+  tags: [countries]
+
+- id: es_inglaterra
+  es: Inglaterra
+  ipa: inglaˈtera
+  en: England
+  gender: f
+  pos: noun
+  tags: [countries]

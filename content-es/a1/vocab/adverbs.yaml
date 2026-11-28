@@ -1,0 +1,153 @@
+- id: es_muy
+  es: muy
+  ipa: mwi
+  en: very
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_mucho
+  es: mucho
+  ipa: ˈmutʃo
+  en: a lot
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_poco
+  es: poco
+  ipa: ˈpoko
+  en: "not much, a little"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_demasiado
+  es: demasiado
+  ipa: demaˈsjado
+  en: too much
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_bastante
+  es: bastante
+  ipa: basˈtante
+  en: "quite, enough"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_tambien
+  es: también
+  ipa: tamˈbjen
+  en: "also, too"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_bien
+  es: bien
+  ipa: bjen
+  en: well
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_mal
+  es: mal
+  ipa: mal
+  en: badly
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_mejor
+  es: mejor
+  ipa: meˈxoɾ
+  en: better
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_deprisa
+  es: deprisa
+  ipa: deˈpɾisa
+  en: quickly
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_de_verdad
+  es: de verdad
+  ipa: de beɾˈdad
+  en: really
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_quizas
+  es: quizás
+  ipa: kiˈθas
+  en: "maybe, perhaps (also: tal vez)"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_juntos
+  es: juntos
+  ipa: ˈxuntos
+  en: together
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_ahi
+  es: ahí
+  ipa: aˈi
+  en: there (near you)
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_en_todas_partes
+  es: en todas partes
+  ipa: en ˈtodas ˈpaɾtes
+  en: everywhere
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_fuera
+  es: fuera
+  ipa: ˈfweɾa
+  en: "outside (Latin America: afuera)"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_por_que
+  es: por qué
+  ipa: poɾ ke
+  en: why
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_como
+  es: cómo
+  ipa: ˈkomo
+  en: how
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_cuanto
+  es: cuánto
+  ipa: ˈkwanto
+  en: how much (cuántos = how many)
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_sobre_todo
+  es: sobre todo
+  ipa: ˈsobɾe ˈtodo
+  en: "especially, above all"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_solamente
+  es: solamente
+  ipa: solaˈmente
+  en: only
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_casi
+  es: casi
+  ipa: ˈkasi
+  en: almost
+  pos: adverb
+  tags: [adverbs]

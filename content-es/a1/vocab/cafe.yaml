@@ -1,0 +1,135 @@
+- id: es_cafe
+  es: el café
+  ipa: el kaˈfe
+  en: coffee
+  gender: m
+  pos: noun
+  tags: [drink]
+
+- id: es_agua
+  es: el agua
+  ipa: el ˈagwa
+  en: "water (feminine, but el agua)"
+  gender: f
+  pos: noun
+  tags: [drink]
+
+- id: es_te
+  es: el té
+  ipa: el te
+  en: tea
+  gender: m
+  pos: noun
+  tags: [drink]
+
+- id: es_leche
+  es: la leche
+  ipa: la ˈletʃe
+  en: milk
+  gender: f
+  pos: noun
+  tags: [drink]
+
+- id: es_azucar
+  es: el azúcar
+  ipa: el aˈθukaɾ
+  en: sugar
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_zumo
+  es: el zumo
+  ipa: el ˈθumo
+  en: "juice (Latin America: el jugo)"
+  gender: m
+  pos: noun
+  tags: [drink]
+
+- id: es_cerveza
+  es: la cerveza
+  ipa: la θeɾˈbeθa
+  en: beer
+  gender: f
+  pos: noun
+  tags: [drink]
+
+- id: es_vino
+  es: el vino
+  ipa: el ˈbino
+  en: wine
+  gender: m
+  pos: noun
+  tags: [drink]
+
+- id: es_cuenta
+  es: la cuenta
+  ipa: la ˈkwenta
+  en: bill / check
+  gender: f
+  pos: noun
+  tags: [cafe]
+
+- id: es_chocolate_caliente
+  es: el chocolate caliente
+  ipa: el tʃokoˈlate kaˈljente
+  en: hot chocolate
+  gender: m
+  pos: noun
+  tags: [drink]
+
+- id: es_limonada
+  es: la limonada
+  ipa: la limoˈnada
+  en: lemonade
+  gender: f
+  pos: noun
+  tags: [drink]
+
+- id: es_taza
+  es: la taza
+  ipa: la ˈtaθa
+  en: cup
+  gender: f
+  pos: noun
+  tags: [cafe]
+
+- id: es_propina
+  es: la propina
+  ipa: la pɾoˈpina
+  en: tip
+  gender: f
+  pos: noun
+  tags: [cafe]
+
+- id: es_churro
+  es: el churro
+  ipa: el ˈtʃuro
+  en: "churro (fried dough, with chocolate)"
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_terraza
+  es: la terraza
+  ipa: la teˈraθa
+  en: terrace
+  gender: f
+  pos: noun
+  tags: [cafe]
+
+- id: es_hielo
+  es: el hielo
+  ipa: el ˈjelo
+  en: ice / ice cube
+  gender: m
+  pos: noun
+  tags: [drink]
+
+- id: es_limon
+  es: el limón
+  ipa: el liˈmon
+  en: lemon
+  gender: m
+  pos: noun
+  tags: [food]

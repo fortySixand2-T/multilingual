@@ -1,0 +1,73 @@
+id: es-countries-01
+title: "Countries"
+grammar_point: "no article with most countries: vivo en Francia, soy de México"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_canada, es_argentina, es_francia, es_belgica, es_suiza, es_marruecos, es_colombia, es_peru, es_chile, es_cuba, es_estados_unidos, es_mexico, es_brasil, es_china, es_japon, es_india, es_alemania, es_espana, es_italia, es_inglaterra]
+pass_threshold: 8.0
+exercises:
+  - id: es-countries-01.e1
+    type: match_pairs
+    pairs:
+      - ["Canadá", Canada]
+      - [Francia, France]
+      - ["Bélgica", Belgium]
+      - [Suiza, Switzerland]
+      - [Marruecos, Morocco]
+
+  - id: es-countries-01.e2
+    type: match_pairs
+    pairs:
+      - [Colombia, Colombia]
+      - ["Perú", Peru]
+      - [Chile, Chile]
+      - ["México", Mexico]
+      - [Brasil, Brazil]
+
+  - id: es-countries-01.e3
+    type: match_pairs
+    pairs:
+      - [China, China]
+      - ["Japón", Japan]
+      - ["la India", India]
+      - [Alemania, Germany]
+      - ["España", Spain]
+
+  - id: es-countries-01.e4
+    type: mcq
+    prompt: "“Vivo ___ Francia.”"
+    options: [en, a, de]
+    answer: en
+    explain: "vivir en = to live in, with no article: vivo en Francia."
+
+  - id: es-countries-01.e5
+    type: mcq
+    prompt: "“Soy ___ México.” (I'm from Mexico.)"
+    options: [de, en, a]
+    answer: de
+    explain: "ser de = to be from: soy de México."
+
+  - id: es-countries-01.e6
+    type: mcq
+    prompt: "“Voy ___ Argentina.” (I'm going to Argentina.)"
+    options: [a, en, de]
+    answer: a
+    explain: "ir a = to go to: voy a Argentina."
+
+  - id: es-countries-01.e7
+    type: word_bank
+    prompt: "Build: “I live in the United States”"
+    tokens: [Vivo, en, Estados, Unidos, los, a]
+    answer: [Vivo, en, Estados, Unidos]
+
+  - id: es-countries-01.e8
+    type: listen_type
+    audio_ref: a1/audio/inglaterra-es.mp3
+    answer: Inglaterra
+    prompt: "Type the country you hear."
+
+  - id: es-countries-01.e9
+    type: match_pairs
+    pairs:
+      - [Cuba, Cuba]
+      - [Italia, Italy]

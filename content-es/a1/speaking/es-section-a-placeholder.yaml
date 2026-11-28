@@ -1,0 +1,16 @@
+id: es-speak-a1-a-placeholder
+level: a1
+section: A
+title: "Apuntarse a una clase"
+prompt: |
+  Quieres apuntarte a una clase de deporte. Haz preguntas en la secretaría para
+  saber los días, los horarios, el precio y el material necesario.
+prompt_en: "You want to sign up for a sports class. Ask the front desk about the days, times, price and what you need to bring."
+points:
+  - los días y los horarios
+  - el precio de la inscripción
+  - el material necesario
+points_en:
+  - "The days and the times"
+  - "How much it costs to sign up"
+  - "What you need to bring"

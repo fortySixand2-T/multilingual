@@ -1,0 +1,27 @@
+id: es-family-01
+title: "My family"
+grammar_point: "possessive « mi / mis »"
+grammar_category: "Articles & determiners"
+est_minutes: 5
+new_vocab: [es_familia, es_madre, es_padre, es_hermano, es_hermana]
+pass_threshold: 8.0
+exercises:
+  - id: es-family-01.e1
+    type: mcq
+    prompt: "“mi madre” = ?"
+    options: ["my father", "my mother", "my sister"]
+    answer: "my mother"
+    explain: "madre = mother. ‘mi’ is the same for both genders: mi padre, mi madre."
+
+  - id: es-family-01.e2
+    type: match_pairs
+    pairs:
+      - [padre, father]
+      - [hermano, brother]
+      - [hermana, sister]
+
+  - id: es-family-01.e3
+    type: translate
+    prompt: "Translate: “the family”"
+    answer: "la familia"
+    accept: [familia]

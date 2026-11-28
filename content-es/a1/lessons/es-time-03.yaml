@@ -1,0 +1,60 @@
+id: es-time-03
+title: "Days & time — review"
+grammar_point: "telling the day and time"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_ayer, es_semana, es_mes, es_anio, es_dia, es_minuto, es_tarde, es_ahora]
+pass_threshold: 8.0
+exercises:
+  - id: es-time-03.e1
+    type: mcq
+    prompt: "Today is martes. Yesterday (ayer) was…"
+    options: [lunes, "miércoles", domingo]
+    answer: lunes
+    explain: "ayer = yesterday, hoy = today, mañana = tomorrow."
+
+  - id: es-time-03.e2
+    type: translate
+    prompt: "Translate: “now”"
+    answer: ahora
+
+  - id: es-time-03.e3
+    type: word_bank
+    prompt: "Build: “See you this afternoon.”"
+    tokens: [Hasta, esta, tarde, noche]
+    answer: [Hasta, esta, tarde]
+
+  - id: es-time-03.e4
+    type: mcq
+    prompt: "How many days are there in una semana?"
+    options: [siete, cinco, diez]
+    answer: siete
+    explain: "Una semana tiene siete días."
+
+  - id: es-time-03.e5
+    type: match_pairs
+    pairs:
+      - ["el día", day]
+      - ["la semana", week]
+      - ["el mes", month]
+
+  - id: es-time-03.e6
+    type: match_pairs
+    pairs:
+      - ["el año", year]
+      - ["el minuto", minute]
+      - ["la hora", hour]
+
+  - id: es-time-03.e7
+    type: match_pairs
+    pairs:
+      - [ayer, yesterday]
+      - [hoy, today]
+      - [ahora, now]
+
+  - id: es-time-03.e8
+    type: mcq
+    prompt: "“Tengo veinte años.” means…"
+    options: ["I'm twenty years old.", "I have twenty euros.", "It's twenty past."]
+    answer: "I'm twenty years old."
+    explain: "Age uses tener + años: tengo veinte años. Keep the tilde on año!"

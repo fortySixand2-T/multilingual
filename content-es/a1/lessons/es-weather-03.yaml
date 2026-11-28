@@ -1,0 +1,61 @@
+id: es-weather-03
+title: "Weather — review"
+grammar_point: "« hace… » for weather"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_mal_tiempo, es_temperatura, es_grado, es_humedo, es_niebla, es_cielo, es_estacion, es_paraguas]
+pass_threshold: 8.0
+exercises:
+  - id: es-weather-03.e1
+    type: mcq
+    prompt: "“Hace mal tiempo.” = ?"
+    options: ["The weather is bad.", "The weather is nice.", "It's hot."]
+    answer: "The weather is bad."
+    explain: "mal tiempo = bad weather; buen tiempo = nice weather."
+
+  - id: es-weather-03.e2
+    type: translate
+    prompt: "Translate: “the umbrella”"
+    answer: "el paraguas"
+    accept: [paraguas]
+
+  - id: es-weather-03.e3
+    type: word_bank
+    prompt: "Build: “It's twenty degrees.”"
+    tokens: [Hace, veinte, grados, hay]
+    answer: [Hace, veinte, grados]
+
+  - id: es-weather-03.e4
+    type: mcq
+    prompt: "Summer, autumn, winter, spring: these are the…"
+    options: [estaciones, temperaturas, cielos]
+    answer: estaciones
+    explain: "la estación = season (and also station)."
+
+  - id: es-weather-03.e5
+    type: match_pairs
+    pairs:
+      - ["la temperatura", temperature]
+      - ["el grado", degree]
+      - ["húmedo", humid]
+
+  - id: es-weather-03.e6
+    type: match_pairs
+    pairs:
+      - ["la niebla", fog]
+      - ["el cielo", sky]
+      - ["el paraguas", umbrella]
+
+  - id: es-weather-03.e7
+    type: match_pairs
+    pairs:
+      - ["mal tiempo", "bad weather"]
+      - ["buen tiempo", "nice weather"]
+      - ["la estación", season]
+
+  - id: es-weather-03.e8
+    type: mcq
+    prompt: "There is fog: “Hay ___.”"
+    options: [niebla, sol, calor]
+    answer: niebla
+    explain: "hay niebla — but hace sol, hace calor."

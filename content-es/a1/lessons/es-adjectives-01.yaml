@@ -1,0 +1,75 @@
+id: es-adjectives-01
+title: "Describing things"
+grammar_point: "adjective agreement: -o / -a"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [es_grande, es_pequeno, es_nuevo, es_viejo, es_joven, es_guapo, es_bonito, es_bueno, es_malo, es_facil, es_dificil, es_largo, es_corto, es_fuerte, es_debil, es_rapido, es_lento, es_limpio, es_sucio, es_lleno]
+pass_threshold: 8.0
+exercises:
+  - id: es-adjectives-01.e1
+    type: match_pairs
+    pairs:
+      - [grande, big]
+      - ["pequeño", small]
+      - [nuevo, new]
+      - [viejo, old]
+      - [joven, young]
+
+  - id: es-adjectives-01.e2
+    type: match_pairs
+    pairs:
+      - ["fácil", easy]
+      - ["difícil", difficult]
+      - ["rápido", fast]
+      - [lento, slow]
+      - [lleno, full]
+
+  - id: es-adjectives-01.e3
+    type: match_pairs
+    pairs:
+      - [limpio, clean]
+      - [sucio, dirty]
+      - [fuerte, strong]
+      - ["débil", weak]
+      - [bonito, pretty]
+
+  - id: es-adjectives-01.e4
+    type: mcq
+    prompt: "“una casa ___” (a small house)"
+    options: ["pequeña", "pequeño", "pequeños"]
+    answer: "pequeña"
+    explain: "casa is feminine → pequeña. Adjectives in -o change to -a in the feminine."
+
+  - id: es-adjectives-01.e5
+    type: mcq
+    prompt: "“Mi habitación es ___.” (big)"
+    options: [grande, granda, grandes]
+    answer: grande
+    explain: "Adjectives ending in -e don't change for gender: grande, fuerte, joven, fácil."
+
+  - id: es-adjectives-01.e6
+    type: word_bank
+    prompt: "Build: “a small cat”"
+    tokens: [un, gato, "pequeño", "pequeña"]
+    answer: [un, gato, "pequeño"]
+
+  - id: es-adjectives-01.e7
+    type: translate
+    prompt: "Translate: “the old car” (el coche)"
+    answer: "el coche viejo"
+    accept: ["el viejo coche", "el carro viejo", "el auto viejo"]
+
+  - id: es-adjectives-01.e8
+    type: listen_type
+    audio_ref: a1/audio/dificil-es.mp3
+    answer: "difícil"
+    prompt: "Type the adjective you hear."
+
+  - id: es-adjectives-01.e9
+    type: match_pairs
+    pairs:
+      - [guapo, good-looking]
+      - [bueno, good]
+      - [malo, bad]
+      - [largo, long]
+      - [corto, short]

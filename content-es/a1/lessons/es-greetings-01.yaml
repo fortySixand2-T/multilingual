@@ -1,0 +1,33 @@
+id: es-greetings-01
+title: "Saying hello"
+grammar_point: "formal vs informal greeting"
+grammar_category: "Expressions & communication"
+est_minutes: 4
+new_vocab: [es_buenos_dias, es_hola, es_buenas_tardes]
+pass_threshold: 8.0
+exercises:
+  - id: es-greetings-01.e1
+    type: mcq
+    prompt: "Which greeting is the more *formal* one?"
+    options: [hola, "buenos días", buenas]
+    answer: "buenos días"
+    explain: "‘buenos días’ is polite and neutral; ‘hola’ is casual, though Spanish speakers use it with almost everyone."
+
+  - id: es-greetings-01.e2
+    type: word_bank
+    prompt: "Build: “Hello, good afternoon.”"
+    tokens: [Hola, buenas, tardes, días]
+    answer: [Hola, buenas, tardes]
+
+  - id: es-greetings-01.e3
+    type: listen_type
+    audio_ref: a1/audio/hola-es.mp3
+    answer: hola
+    prompt: "Type the word you hear."
+
+  - id: es-greetings-01.e4
+    type: match_pairs
+    pairs:
+      - [hola, hi]
+      - ["buenos días", "good morning"]
+      - ["buenas tardes", "good afternoon"]

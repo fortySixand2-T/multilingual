@@ -1,0 +1,55 @@
+id: es-time-words-01
+title: "How often?"
+grammar_point: "frequency words: siempre, nunca (no … nunca), a menudo"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_tiempo, es_vez, es_fin_de_semana, es_noche, es_la_manana, es_vida, es_momento, es_siempre, es_nunca, es_a_menudo]
+pass_threshold: 8.0
+exercises:
+  - id: es-time-words-01.e1
+    type: match_pairs
+    pairs:
+      - ["el tiempo", "time; weather"]
+      - ["la vez", "time (occasion)"]
+      - ["el fin de semana", weekend]
+      - ["la noche", night]
+
+  - id: es-time-words-01.e2
+    type: match_pairs
+    pairs:
+      - ["la mañana", morning]
+      - ["la vida", life]
+      - ["el momento", moment]
+
+  - id: es-time-words-01.e3
+    type: match_pairs
+    pairs:
+      - [siempre, always]
+      - [nunca, never]
+      - [a menudo, often]
+
+  - id: es-time-words-01.e4
+    type: mcq
+    prompt: "“Yo ___ café.” (I never drink coffee)"
+    options: ["no bebo nunca", "bebo no nunca", "nunca no bebo"]
+    answer: "no bebo nunca"
+    explain: "no … nunca wraps the verb: no bebo nunca. Or put nunca first, without no: nunca bebo café."
+
+  - id: es-time-words-01.e5
+    type: word_bank
+    prompt: "Build: “I work at night”"
+    tokens: [Trabajo, por, la, noche, nunca]
+    answer: [Trabajo, por, la, noche]
+
+  - id: es-time-words-01.e6
+    type: mcq
+    prompt: "“Voy al cine el ___.” (at the weekend)"
+    options: ["fin de semana", vez, momento]
+    answer: "fin de semana"
+    explain: "el fin de semana = the weekend: voy al cine el fin de semana."
+
+  - id: es-time-words-01.e7
+    type: translate
+    prompt: "Translate: “one more time”"
+    answer: "otra vez"
+    accept: ["Otra vez", "una vez más"]

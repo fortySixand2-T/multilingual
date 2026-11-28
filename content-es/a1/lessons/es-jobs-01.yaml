@@ -1,0 +1,73 @@
+id: es-jobs-01
+title: "Jobs"
+grammar_point: "es + profession (no article)"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_enfermero, es_policia, es_bombero, es_panadero, es_cocinero, es_peluquero, es_cartero, es_conductor, es_mecanico, es_electricista, es_fontanero, es_abogado, es_ingeniero, es_cajero, es_jardinero, es_farmaceutico, es_traductor, es_musico, es_actor, es_director]
+pass_threshold: 8.0
+exercises:
+  - id: es-jobs-01.e1
+    type: match_pairs
+    pairs:
+      - [enfermero, nurse]
+      - ["policía", "police officer"]
+      - [bombero, firefighter]
+      - [panadero, baker]
+      - [cocinero, cook]
+
+  - id: es-jobs-01.e2
+    type: match_pairs
+    pairs:
+      - [peluquero, hairdresser]
+      - [cartero, "mail carrier"]
+      - ["mecánico", mechanic]
+      - [fontanero, plumber]
+      - [abogado, lawyer]
+
+  - id: es-jobs-01.e3
+    type: match_pairs
+    pairs:
+      - [ingeniero, engineer]
+      - [cajero, cashier]
+      - [jardinero, gardener]
+      - ["músico", musician]
+      - [actor, actor]
+
+  - id: es-jobs-01.e4
+    type: mcq
+    prompt: "“Ella ___ enfermera.”"
+    options: [es, "es una", "está"]
+    answer: es
+    explain: "A job takes ser with no article: es enfermera, soy profesor."
+
+  - id: es-jobs-01.e5
+    type: mcq
+    prompt: "The feminine of “el actor” is…"
+    options: ["la actriz", "la actora", "la actresa"]
+    answer: "la actriz"
+    explain: "actor → actriz; but conductor → conductora."
+
+  - id: es-jobs-01.e6
+    type: word_bank
+    prompt: "Build: “he is a pharmacist”"
+    tokens: ["Él", es, "farmacéutico", un]
+    answer: ["Él", es, "farmacéutico"]
+
+  - id: es-jobs-01.e7
+    type: listen_type
+    audio_ref: a1/audio/electricista-es.mp3
+    answer: electricista
+    prompt: "Type the job you hear."
+
+  - id: es-jobs-01.e8
+    type: translate
+    prompt: "Translate: “she is a firefighter”"
+    answer: "ella es bombera"
+    accept: ["Ella es bombera", "es bombera"]
+
+  - id: es-jobs-01.e9
+    type: match_pairs
+    pairs:
+      - [conductor, driver]
+      - [traductor, translator]
+      - [director, "director, manager"]

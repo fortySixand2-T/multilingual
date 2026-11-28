@@ -1,0 +1,54 @@
+id: es-numbers-03
+title: "Up to one hundred"
+grammar_point: "bigger numbers"
+grammar_category: "Expressions & communication"
+est_minutes: 7
+new_vocab: [es_once, es_doce, es_veinte, es_trece, es_catorce, es_quince, es_dieciseis, es_treinta, es_cuarenta, es_cincuenta, es_mil]
+pass_threshold: 8.0
+exercises:
+  - id: es-numbers-03.e1
+    type: mcq
+    prompt: "“veinte” = ?"
+    options: ["20", "12", "100"]
+    answer: "20"
+    explain: "veinte = twenty."
+
+  - id: es-numbers-03.e2
+    type: translate
+    prompt: "Translate: “eleven”"
+    answer: once
+
+  - id: es-numbers-03.e3
+    type: mcq
+    prompt: "What comes right after “once”?"
+    options: [doce, diez, veinte]
+    answer: doce
+    explain: "once → doce (11 → 12)."
+
+  - id: es-numbers-03.e4
+    type: word_bank
+    prompt: "Order: ten, eleven, twelve."
+    tokens: [diez, once, doce, veinte]
+    answer: [diez, once, doce]
+
+  - id: es-numbers-03.e5
+    type: match_pairs
+    pairs:
+      - [doce, "12"]
+      - [veinte, "20"]
+      - [cien, "100"]
+
+  - id: es-numbers-03.e6
+    type: match_pairs
+    pairs:
+      - [treinta, thirty]
+      - [cuarenta, forty]
+      - [cincuenta, fifty]
+      - [mil, "a thousand"]
+
+  - id: es-numbers-03.e7
+    type: mcq
+    prompt: "15 = ___"
+    options: [quince, catorce, "dieciséis"]
+    answer: quince
+    explain: "13 trece, 14 catorce, 15 quince, 16 dieciséis."

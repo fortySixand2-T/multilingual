@@ -1,0 +1,39 @@
+id: es-politeness-03
+title: "Politeness — review"
+grammar_point: "polite formulas"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: []
+pass_threshold: 8.0
+exercises:
+  - id: es-politeness-03.e1
+    type: mcq
+    prompt: "To apologize, you say…"
+    options: ["Perdón", Hola, "Sí"]
+    answer: "Perdón"
+    explain: "Perdón = sorry / excuse me."
+
+  - id: es-politeness-03.e2
+    type: translate
+    prompt: "Translate: “thank you”"
+    answer: gracias
+
+  - id: es-politeness-03.e3
+    type: word_bank
+    prompt: "Build: “Excuse me, sir.” (formal)"
+    tokens: [Disculpe, señor, Hola, señora]
+    answer: [Disculpe, señor]
+
+  - id: es-politeness-03.e4
+    type: mcq
+    prompt: "How do you say goodbye?"
+    options: ["Adiós", Hola, Gracias]
+    answer: "Adiós"
+    explain: "Adiós = goodbye; ‘hasta luego’ = see you later."
+
+  - id: es-politeness-03.e5
+    type: match_pairs
+    pairs:
+      - [gracias, "thank you"]
+      - ["perdón", sorry]
+      - ["de nada", "you're welcome"]

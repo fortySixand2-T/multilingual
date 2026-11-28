@@ -1,0 +1,90 @@
+- id: es_rojo
+  es: rojo
+  ipa: ˈroxo
+  en: red
+  pos: adjective
+  tags: [colours]
+
+- id: es_azul
+  es: azul
+  ipa: aˈθul
+  en: blue
+  pos: adjective
+  tags: [colours]
+
+- id: es_verde
+  es: verde
+  ipa: ˈbeɾde
+  en: green
+  pos: adjective
+  tags: [colours]
+
+- id: es_amarillo
+  es: amarillo
+  ipa: amaˈɾiʝo
+  en: yellow
+  pos: adjective
+  tags: [colours]
+
+- id: es_negro
+  es: negro
+  ipa: ˈnegɾo
+  en: black
+  pos: adjective
+  tags: [colours]
+
+- id: es_blanco
+  es: blanco
+  ipa: ˈblanko
+  en: white
+  pos: adjective
+  tags: [colours]
+
+- id: es_gris
+  es: gris
+  ipa: gɾis
+  en: grey
+  pos: adjective
+  tags: [colours]
+
+- id: es_rosa
+  es: rosa
+  ipa: ˈrosa
+  en: "pink (does not change: la camisa rosa, los coches rosa)"
+  pos: adjective
+  tags: [colours]
+
+- id: es_naranja
+  es: naranja
+  ipa: naˈɾanxa
+  en: "orange (does not change: los coches naranja)"
+  pos: adjective
+  tags: [colours]
+
+- id: es_marron
+  es: marrón
+  ipa: maˈron
+  en: brown
+  pos: adjective
+  tags: [colours]
+
+- id: es_morado
+  es: morado
+  ipa: moˈɾado
+  en: purple
+  pos: adjective
+  tags: [colours]
+
+- id: es_claro
+  es: claro
+  ipa: ˈklaɾo
+  en: light (azul claro)
+  pos: adjective
+  tags: [colours]
+
+- id: es_oscuro
+  es: oscuro
+  ipa: osˈkuɾo
+  en: dark (azul oscuro)
+  pos: adjective
+  tags: [colours]

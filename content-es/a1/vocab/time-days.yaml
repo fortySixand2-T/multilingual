@@ -1,0 +1,139 @@
+- id: es_lunes
+  es: el lunes
+  ipa: el ˈlunes
+  en: Monday
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_martes
+  es: el martes
+  ipa: el ˈmaɾtes
+  en: Tuesday
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_miercoles
+  es: el miércoles
+  ipa: el ˈmjeɾkoles
+  en: Wednesday
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_jueves
+  es: el jueves
+  ipa: el ˈxwebes
+  en: Thursday
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_viernes
+  es: el viernes
+  ipa: el ˈbjeɾnes
+  en: Friday
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_sabado
+  es: el sábado
+  ipa: el ˈsabado
+  en: Saturday
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_domingo
+  es: el domingo
+  ipa: el doˈmingo
+  en: Sunday
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_hoy
+  es: hoy
+  ipa: oj
+  en: today
+  pos: adverb
+  tags: [time]
+
+- id: es_manana
+  es: mañana
+  ipa: maˈɲana
+  en: tomorrow
+  pos: adverb
+  tags: [time]
+
+- id: es_hora
+  es: la hora
+  ipa: la ˈoɾa
+  en: hour / time (¿qué hora es?)
+  gender: f
+  pos: noun
+  tags: [time]
+
+- id: es_ayer
+  es: ayer
+  ipa: aˈʝeɾ
+  en: yesterday
+  pos: adverb
+  tags: [time]
+
+- id: es_semana
+  es: la semana
+  ipa: la seˈmana
+  en: week
+  gender: f
+  pos: noun
+  tags: [time]
+
+- id: es_mes
+  es: el mes
+  ipa: el mes
+  en: month
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_anio
+  es: el año
+  ipa: el ˈaɲo
+  en: year
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_dia
+  es: el día
+  ipa: el ˈdia
+  en: day
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_minuto
+  es: el minuto
+  ipa: el miˈnuto
+  en: minute
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_tarde
+  es: la tarde
+  ipa: la ˈtaɾde
+  en: "afternoon, evening"
+  gender: f
+  pos: noun
+  tags: [time]
+
+- id: es_ahora
+  es: ahora
+  ipa: aˈoɾa
+  en: now
+  pos: adverb
+  tags: [time]

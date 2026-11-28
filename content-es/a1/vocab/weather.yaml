@@ -1,0 +1,140 @@
+- id: es_sol
+  es: el sol
+  ipa: el sol
+  en: sun
+  gender: m
+  pos: noun
+  tags: [weather]
+
+- id: es_lluvia
+  es: la lluvia
+  ipa: la ˈʝubja
+  en: rain
+  gender: f
+  pos: noun
+  tags: [weather]
+
+- id: es_nieve
+  es: la nieve
+  ipa: la ˈnjebe
+  en: snow
+  gender: f
+  pos: noun
+  tags: [weather]
+
+- id: es_viento
+  es: el viento
+  ipa: el ˈbjento
+  en: wind
+  gender: m
+  pos: noun
+  tags: [weather]
+
+- id: es_calor
+  es: el calor
+  ipa: el kaˈloɾ
+  en: "heat (hace calor = it's hot)"
+  gender: m
+  pos: noun
+  tags: [weather]
+
+- id: es_frio
+  es: el frío
+  ipa: el ˈfɾio
+  en: "cold (hace frío = it's cold)"
+  gender: m
+  pos: noun
+  tags: [weather]
+
+- id: es_nube
+  es: la nube
+  ipa: la ˈnube
+  en: cloud
+  gender: f
+  pos: noun
+  tags: [weather]
+
+- id: es_buen_tiempo
+  es: buen tiempo
+  ipa: bwen ˈtjempo
+  en: nice weather (hace buen tiempo)
+  pos: phrase
+  tags: [weather]
+
+- id: es_tormenta
+  es: la tormenta
+  ipa: la toɾˈmenta
+  en: storm
+  gender: f
+  pos: noun
+  tags: [weather]
+
+- id: es_pronostico
+  es: el pronóstico
+  ipa: el pɾoˈnostiko
+  en: weather forecast
+  gender: m
+  pos: noun
+  tags: [weather]
+
+- id: es_mal_tiempo
+  es: mal tiempo
+  ipa: mal ˈtjempo
+  en: bad weather (hace mal tiempo)
+  pos: phrase
+  tags: [weather]
+
+- id: es_temperatura
+  es: la temperatura
+  ipa: la tempeɾaˈtuɾa
+  en: temperature
+  gender: f
+  pos: noun
+  tags: [weather]
+
+- id: es_grado
+  es: el grado
+  ipa: el ˈgɾado
+  en: degree
+  gender: m
+  pos: noun
+  tags: [weather]
+
+- id: es_humedo
+  es: húmedo
+  ipa: ˈumedo
+  en: humid
+  pos: adjective
+  tags: [weather]
+
+- id: es_niebla
+  es: la niebla
+  ipa: la ˈnjebla
+  en: fog
+  gender: f
+  pos: noun
+  tags: [weather]
+
+- id: es_cielo
+  es: el cielo
+  ipa: el ˈθjelo
+  en: sky
+  gender: m
+  pos: noun
+  tags: [weather]
+
+- id: es_estacion
+  es: la estación
+  ipa: la estaˈθjon
+  en: "season (also: station)"
+  gender: f
+  pos: noun
+  tags: [weather]
+
+- id: es_paraguas
+  es: el paraguas
+  ipa: el paˈɾagwas
+  en: umbrella
+  gender: m
+  pos: noun
+  tags: [weather]

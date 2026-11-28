@@ -1,0 +1,73 @@
+id: es-house-01
+title: "Around the house"
+grammar_point: "place: en / encima de / debajo de"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_silla, es_armario, es_cajon, es_estanteria, es_alfombra, es_cortina, es_almohada, es_manta, es_sabana, es_espejo, es_lampara, es_ducha, es_banera, es_fregadero, es_nevera, es_alacena, es_balcon, es_garaje, es_sotano, es_bano]
+pass_threshold: 8.0
+exercises:
+  - id: es-house-01.e1
+    type: match_pairs
+    pairs:
+      - [silla, chair]
+      - [armario, wardrobe]
+      - ["cajón", drawer]
+      - ["estantería", shelf]
+      - [alfombra, rug]
+
+  - id: es-house-01.e2
+    type: match_pairs
+    pairs:
+      - [cortina, curtain]
+      - [almohada, pillow]
+      - [manta, blanket]
+      - [espejo, mirror]
+      - ["lámpara", lamp]
+
+  - id: es-house-01.e3
+    type: match_pairs
+    pairs:
+      - [ducha, shower]
+      - [nevera, fridge]
+      - [alacena, "kitchen cupboard"]
+      - ["balcón", balcony]
+      - ["sótano", basement]
+
+  - id: es-house-01.e4
+    type: mcq
+    prompt: "“La leche está ___ la nevera.” (in the fridge)"
+    options: [en, "encima de", "debajo de"]
+    answer: en
+    explain: "en = in, on; encima de = on top of; debajo de = under. Location uses estar."
+
+  - id: es-house-01.e5
+    type: translate
+    prompt: "Translate: “the mirror”"
+    answer: "el espejo"
+    accept: [espejo]
+
+  - id: es-house-01.e6
+    type: word_bank
+    prompt: "Build: “the rug is under the chair”"
+    tokens: [la, alfombra, "está", debajo, de, la, silla, encima]
+    answer: [la, alfombra, "está", debajo, de, la, silla]
+
+  - id: es-house-01.e7
+    type: listen_type
+    audio_ref: a1/audio/banera-es.mp3
+    answer: "bañera"
+    prompt: "Type the word you hear."
+
+  - id: es-house-01.e8
+    type: mcq
+    prompt: "Where do you wash the dishes?"
+    options: ["en el fregadero", "en la sábana", "en el garaje"]
+    answer: "en el fregadero"
+    explain: "el fregadero = the kitchen sink."
+
+  - id: es-house-01.e9
+    type: match_pairs
+    pairs:
+      - ["el baño", "bathroom, toilet"]
+      - ["la sábana", "bed sheet"]
+      - ["el garaje", garage]

@@ -1,0 +1,80 @@
+id: es-verbs-01
+title: "Everyday verbs"
+grammar_point: "present tense: ser, tener, ir, hacer"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_ser, es_tener, es_ir, es_hacer, es_hablar, es_comer, es_beber, es_venir, es_tomar, es_ver, es_decir, es_querer, es_deber, es_poner, es_abrir, es_cerrar, es_escuchar, es_mirar, es_leer, es_escribir]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbs-01.e1
+    type: match_pairs
+    pairs:
+      - [ser, to be]
+      - [tener, to have]
+      - [ir, to go]
+      - [hacer, to do]
+      - [hablar, to speak]
+
+  - id: es-verbs-01.e2
+    type: match_pairs
+    pairs:
+      - [comer, to eat]
+      - [beber, to drink]
+      - [venir, to come]
+      - [tomar, to take]
+      - [ver, to see]
+
+  - id: es-verbs-01.e3
+    type: match_pairs
+    pairs:
+      - [abrir, to open]
+      - [cerrar, to close]
+      - [escuchar, to listen]
+      - [leer, to read]
+      - [escribir, to write]
+
+  - id: es-verbs-01.e4
+    type: mcq
+    prompt: "“Yo ___ estudiante.”"
+    options: [soy, tengo, voy]
+    answer: soy
+    explain: "ser → yo soy. (tener → tengo; ir → voy.)"
+
+  - id: es-verbs-01.e5
+    type: mcq
+    prompt: "“Nosotros ___ café.” (we drink)"
+    options: [bebemos, bebimos, beben]
+    answer: bebemos
+    explain: "beber → nosotros bebemos: -er verbs take -emos."
+
+  - id: es-verbs-01.e6
+    type: word_bank
+    prompt: "Build: “I want to read”"
+    tokens: [Quiero, leer, leo]
+    answer: [Quiero, leer]
+
+  - id: es-verbs-01.e7
+    type: translate
+    prompt: "Translate: “she is watching” (mirar)"
+    answer: "ella mira"
+    accept: ["Ella mira", mira, "ella está mirando"]
+
+  - id: es-verbs-01.e8
+    type: listen_type
+    audio_ref: a1/audio/escribir-es.mp3
+    answer: escribir
+    prompt: "Type the verb you hear."
+
+  - id: es-verbs-01.e9
+    type: match_pairs
+    pairs:
+      - [decir, to say]
+      - [deber, to have to]
+      - [poner, to put]
+
+  - id: es-verbs-01.e10
+    type: match_pairs
+    pairs:
+      - [querer, to want]
+      - [mirar, to look at]
+      - [hacer, to make]

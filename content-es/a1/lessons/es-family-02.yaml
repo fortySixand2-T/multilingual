@@ -1,0 +1,47 @@
+id: es-family-02
+title: "More family members"
+grammar_point: "possessives « mi / mis »"
+grammar_category: "Articles & determiners"
+est_minutes: 6
+new_vocab: [es_hijo, es_hija, es_nino, es_marido, es_esposa]
+pass_threshold: 8.0
+exercises:
+  - id: es-family-02.e1
+    type: mcq
+    prompt: "“mi hija” = ?"
+    options: ["my son", "my daughter", "my sister"]
+    answer: "my daughter"
+    explain: "la hija = daughter; el hijo = son."
+
+  - id: es-family-02.e2
+    type: translate
+    prompt: "Translate: “the child” (a boy)"
+    answer: "el niño"
+    accept: ["niño", "el nino"]
+
+  - id: es-family-02.e3
+    type: listen_type
+    audio_ref: a1/audio/hijo-es.mp3
+    answer: hijo
+    prompt: "Type the word you hear."
+
+  - id: es-family-02.e4
+    type: word_bank
+    prompt: "Build: “My husband and my daughter.”"
+    tokens: [Mi, marido, y, mi, hija, mis]
+    answer: [Mi, marido, y, mi, hija]
+
+  - id: es-family-02.e5
+    type: match_pairs
+    pairs:
+      - [hijo, son]
+      - [hija, daughter]
+      - [marido, husband]
+      - [esposa, wife]
+
+  - id: es-family-02.e6
+    type: mcq
+    prompt: "“Estos son ___ hijos.” (These are my children.)"
+    options: [mi, mis, "mío"]
+    answer: mis
+    explain: "Before a plural noun, mi becomes mis: mis hijos, mis padres."

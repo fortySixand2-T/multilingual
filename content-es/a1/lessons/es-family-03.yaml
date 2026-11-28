@@ -1,0 +1,61 @@
+id: es-family-03
+title: "Family — review"
+grammar_point: "talking about your family"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_abuela, es_abuelo, es_tio, es_tia, es_primo, es_prima, es_bebe, es_padres]
+pass_threshold: 8.0
+exercises:
+  - id: es-family-03.e1
+    type: mcq
+    prompt: "“mi madre” = ?"
+    options: ["my mother", "my father", "my wife"]
+    answer: "my mother"
+    explain: "la madre = mother."
+
+  - id: es-family-03.e2
+    type: translate
+    prompt: "Translate: “my family”"
+    answer: "mi familia"
+    accept: [familia]
+
+  - id: es-family-03.e3
+    type: word_bank
+    prompt: "Build: “I have a brother.”"
+    tokens: [Tengo, un, hermano, hermana]
+    answer: [Tengo, un, hermano]
+
+  - id: es-family-03.e4
+    type: match_pairs
+    pairs:
+      - [padre, father]
+      - [hermana, sister]
+      - ["niño", child]
+
+  - id: es-family-03.e5
+    type: mcq
+    prompt: "“esposa” means…"
+    options: [wife, daughter, mother]
+    answer: wife
+    explain: "la esposa = wife; el marido or el esposo = husband."
+
+  - id: es-family-03.e6
+    type: match_pairs
+    pairs:
+      - [abuelo, grandfather]
+      - ["tío", uncle]
+      - ["tía", aunt]
+      - [primo, "cousin (m)"]
+
+  - id: es-family-03.e7
+    type: match_pairs
+    pairs:
+      - [prima, "cousin (f)"]
+      - ["bebé", baby]
+      - [padres, parents]
+
+  - id: es-family-03.e8
+    type: word_bank
+    prompt: "Build: “My grandmother lives in Madrid.”"
+    tokens: [Mi, abuela, vive, en, Madrid, mis]
+    answer: [Mi, abuela, vive, en, Madrid]

@@ -1,0 +1,74 @@
+id: es-verbs-02
+title: "More everyday verbs"
+grammar_point: "present tense: regular -ar, -er, -ir and ser vs estar"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_dar, es_encontrar, es_buscar, es_quedarse, es_pasar, es_llegar, es_entrar, es_salir, es_caminar, es_correr, es_aprender, es_entender, es_conocer, es_creer, es_sentir, es_estar, es_esperar, es_empezar, es_terminar, es_elegir]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbs-02.e1
+    type: match_pairs
+    pairs:
+      - [dar, to give]
+      - [encontrar, to find]
+      - [buscar, to look for]
+      - [quedarse, to stay]
+      - [llegar, to arrive]
+
+  - id: es-verbs-02.e2
+    type: match_pairs
+    pairs:
+      - [entrar, to go in]
+      - [salir, to go out]
+      - [caminar, to walk]
+      - [correr, to run]
+      - [esperar, to wait]
+
+  - id: es-verbs-02.e3
+    type: match_pairs
+    pairs:
+      - [aprender, to learn]
+      - [entender, to understand]
+      - [creer, to believe]
+      - [empezar, to start]
+      - [elegir, to choose]
+
+  - id: es-verbs-02.e4
+    type: mcq
+    prompt: "“___ el autobús.” (I'm waiting for the bus)"
+    options: [Espero, Espera, Esperar]
+    answer: Espero
+    explain: "esperar → yo espero. No preposition: esperar el autobús."
+
+  - id: es-verbs-02.e5
+    type: mcq
+    prompt: "“Madrid ___ en España.”"
+    options: ["está", es, hay]
+    answer: "está"
+    explain: "Where something is takes estar: Madrid está en España. What something is takes ser: es una ciudad."
+
+  - id: es-verbs-02.e6
+    type: word_bank
+    prompt: "Build: “I don't understand”"
+    tokens: ["No", entiendo, entiende]
+    answer: ["No", entiendo]
+
+  - id: es-verbs-02.e7
+    type: translate
+    prompt: "Translate: “to look for”"
+    answer: buscar
+
+  - id: es-verbs-02.e8
+    type: listen_type
+    audio_ref: a1/audio/elegir-es.mp3
+    answer: elegir
+    prompt: "Type the verb you hear."
+
+  - id: es-verbs-02.e9
+    type: match_pairs
+    pairs:
+      - [pasar, to pass]
+      - [conocer, to know (someone)]
+      - [sentir, to feel]
+      - [terminar, to finish]
+      - [estar, to be (place or state)]

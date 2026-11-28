@@ -1,0 +1,66 @@
+id: es-school-01
+title: "At school"
+grammar_point: "possessives mi / tu with school things"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_cuaderno, es_boligrafo, es_lapiz, es_goma, es_regla, es_estuche, es_mochila, es_hoja, es_papel, es_pizarra, es_clase, es_profesor, es_alumno, es_deberes, es_leccion, es_palabra, es_diccionario, es_tijeras, es_pegamento, es_recreo]
+pass_threshold: 8.0
+exercises:
+  - id: es-school-01.e1
+    type: match_pairs
+    pairs:
+      - [cuaderno, notebook]
+      - ["bolígrafo", pen]
+      - ["lápiz", pencil]
+      - [regla, ruler]
+      - [estuche, "pencil case"]
+
+  - id: es-school-01.e2
+    type: match_pairs
+    pairs:
+      - [hoja, "sheet of paper"]
+      - [pizarra, board]
+      - [clase, classroom]
+      - [deberes, homework]
+      - ["lección", lesson]
+
+  - id: es-school-01.e3
+    type: match_pairs
+    pairs:
+      - [diccionario, dictionary]
+      - [tijeras, scissors]
+      - [pegamento, glue]
+      - [recreo, recess]
+      - [papel, paper]
+
+  - id: es-school-01.e4
+    type: mcq
+    prompt: "To rub out a pencil mark, you need…"
+    options: ["una goma", "una regla", "un lápiz"]
+    answer: "una goma"
+    explain: "la goma (de borrar) = the eraser."
+
+  - id: es-school-01.e5
+    type: translate
+    prompt: "Translate: “my backpack”"
+    answer: "mi mochila"
+    accept: [mochila]
+
+  - id: es-school-01.e6
+    type: word_bank
+    prompt: "Build: “my teacher” (female)"
+    tokens: [mi, profesora, mis, profesor]
+    answer: [mi, profesora]
+
+  - id: es-school-01.e7
+    type: listen_type
+    audio_ref: a1/audio/alumno-es.mp3
+    answer: alumno
+    prompt: "Type the word you hear."
+
+  - id: es-school-01.e8
+    type: mcq
+    prompt: "“una palabra” means…"
+    options: ["a word", "a note", "a desk"]
+    answer: "a word"
+    explain: "la palabra = word: ¿Qué significa esta palabra?"

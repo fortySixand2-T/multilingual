@@ -1,0 +1,62 @@
+id: es-people-01
+title: "People"
+grammar_point: "un / una with people: un hombre, una mujer"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_hombre, es_mujer, es_chico, es_gente, es_persona, es_mama, es_papa, es_medico, es_chica, es_nombre, es_edad]
+pass_threshold: 8.0
+exercises:
+  - id: es-people-01.e1
+    type: match_pairs
+    pairs:
+      - [hombre, man]
+      - [mujer, "woman; wife"]
+      - [chico, boy]
+      - [gente, people]
+
+  - id: es-people-01.e2
+    type: match_pairs
+    pairs:
+      - [persona, person]
+      - ["mamá", mum]
+      - ["papá", dad]
+      - ["médico", doctor]
+
+  - id: es-people-01.e3
+    type: match_pairs
+    pairs:
+      - [chica, girl]
+      - [nombre, name]
+      - [edad, age]
+
+  - id: es-people-01.e4
+    type: mcq
+    prompt: "“___ mujer”"
+    options: [un, una]
+    answer: una
+    explain: "mujer is feminine: una mujer, la mujer."
+
+  - id: es-people-01.e5
+    type: mcq
+    prompt: "“___ chico”"
+    options: [un, una]
+    answer: un
+    explain: "chico is masculine: un chico; a girl is una chica."
+
+  - id: es-people-01.e6
+    type: word_bank
+    prompt: "Build: “The man is a doctor” (Spanish drops “a” before a job)"
+    tokens: [El, hombre, es, "médico", un]
+    answer: [El, hombre, es, "médico"]
+
+  - id: es-people-01.e7
+    type: translate
+    prompt: "Translate: “What is your name?” (formal). Hint: cómo = how, se llama = is called, usted = you"
+    answer: "¿Cómo se llama usted?"
+    accept: ["cómo se llama usted", "¿Cómo se llama?", "cómo se llama", "¿Cuál es su nombre?", "cuál es su nombre"]
+
+  - id: es-people-01.e8
+    type: listen_type
+    prompt: "Type the word you hear."
+    audio_ref: a1/audio/mujer-es.mp3
+    answer: mujer

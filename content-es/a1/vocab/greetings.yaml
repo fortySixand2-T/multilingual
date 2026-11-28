@@ -1,0 +1,163 @@
+- id: es_buenos_dias
+  es: buenos días
+  ipa: ˈbwenos ˈdias
+  en: good morning / hello (formal)
+  pos: interjection
+  tags: [greeting]
+
+- id: es_hola
+  es: hola
+  ipa: ˈola
+  en: "hi, hello"
+  pos: interjection
+  tags: [greeting]
+
+- id: es_buenas_tardes
+  es: buenas tardes
+  ipa: ˈbwenas ˈtaɾdes
+  en: good afternoon / good evening (until about 8–9 pm)
+  pos: interjection
+  tags: [greeting]
+
+- id: es_adios
+  es: adiós
+  ipa: aˈdjos
+  en: goodbye
+  pos: interjection
+  tags: [greeting]
+
+- id: es_gracias
+  es: gracias
+  ipa: ˈgɾaθjas
+  en: thank you
+  pos: interjection
+  tags: [politeness]
+
+- id: es_por_favor
+  es: por favor
+  ipa: poɾ faˈboɾ
+  en: please
+  pos: phrase
+  tags: [politeness]
+
+- id: es_perdon
+  es: perdón
+  ipa: peɾˈdon
+  en: sorry / excuse me
+  pos: interjection
+  tags: [politeness]
+
+- id: es_si
+  es: sí
+  ipa: si
+  en: "yes"
+  pos: adverb
+  tags: [basics]
+
+- id: es_no
+  es: "no"
+  ipa: "no"
+  en: "no"
+  pos: adverb
+  tags: [basics]
+
+- id: es_buenas
+  es: buenas
+  ipa: ˈbwenas
+  en: "hey (very casual, short for buenos días / buenas tardes)"
+  pos: interjection
+  tags: [greeting]
+
+- id: es_que_tal
+  es: qué tal
+  ipa: ke tal
+  en: "how's it going? / how are you?"
+  pos: phrase
+  tags: [greeting]
+
+- id: es_encantado
+  es: encantado
+  ipa: enkanˈtado
+  en: "pleased to meet you (a woman says: encantada)"
+  pos: interjection
+  tags: [greeting]
+
+- id: es_hasta_pronto
+  es: hasta pronto
+  ipa: ˈasta ˈpɾonto
+  en: see you soon
+  pos: phrase
+  tags: [greeting]
+
+- id: es_de_nada
+  es: de nada
+  ipa: de ˈnada
+  en: "you're welcome"
+  pos: phrase
+  tags: [politeness]
+
+- id: es_disculpe
+  es: disculpe
+  ipa: disˈkulpe
+  en: "excuse me (formal, usted)"
+  pos: phrase
+  tags: [politeness]
+
+- id: es_bienvenido
+  es: bienvenido
+  ipa: bjenbeˈnido
+  en: "welcome (to a woman: bienvenida)"
+  pos: interjection
+  tags: [greeting]
+
+- id: es_buenas_noches
+  es: buenas noches
+  ipa: ˈbwenas ˈnotʃes
+  en: good evening / good night
+  pos: phrase
+  tags: [greeting]
+
+- id: es_hasta_manana
+  es: hasta mañana
+  ipa: ˈasta maˈɲana
+  en: see you tomorrow
+  pos: phrase
+  tags: [greeting]
+
+- id: es_lo_siento
+  es: lo siento
+  ipa: lo ˈsjento
+  en: "I'm sorry"
+  pos: phrase
+  tags: [politeness]
+
+- id: es_disculpa
+  es: disculpa
+  ipa: disˈkulpa
+  en: "excuse me (casual, tú)"
+  pos: phrase
+  tags: [politeness]
+
+- id: es_senor
+  es: el señor
+  ipa: el seˈɲoɾ
+  en: gentleman; sir / Mr
+  gender: m
+  pos: noun
+  tags: [politeness]
+
+- id: es_senora
+  es: la señora
+  ipa: la seˈɲoɾa
+  en: "lady; ma'am / Mrs"
+  gender: f
+  pos: noun
+  tags: [politeness]
+
+- id: es_senorita
+  es: la señorita
+  ipa: la seɲoˈɾita
+  en: young lady; miss
+  gender: f
+  pos: noun
+  tags: [politeness]

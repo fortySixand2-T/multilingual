@@ -1,0 +1,33 @@
+id: es-weather-01
+title: "The weather"
+grammar_point: "« hace… » for weather"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_sol, es_lluvia, es_calor, es_frio, es_pronostico]
+pass_threshold: 8.0
+exercises:
+  - id: es-weather-01.e1
+    type: mcq
+    prompt: "“Hace calor.” = ?"
+    options: ["It's hot.", "It's cold.", "It's sunny."]
+    answer: "It's hot."
+    explain: "Weather uses hacer: hace calor, hace frío, hace sol."
+
+  - id: es-weather-01.e2
+    type: translate
+    prompt: "Translate: “It's cold.”"
+    answer: "Hace frío."
+    accept: ["hace frío", "hace frio"]
+
+  - id: es-weather-01.e3
+    type: word_bank
+    prompt: "Build: “The forecast says rain.”"
+    tokens: [El, "pronóstico", anuncia, lluvia, sol]
+    answer: [El, "pronóstico", anuncia, lluvia]
+
+  - id: es-weather-01.e4
+    type: mcq
+    prompt: "It's sunny: “Hace ___.”"
+    options: [sol, lluvia, "frío"]
+    answer: sol
+    explain: "hace sol = it's sunny; but for rain, use the verb: llueve."

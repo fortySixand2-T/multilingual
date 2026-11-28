@@ -1,0 +1,159 @@
+- id: es_silla
+  es: la silla
+  ipa: la ˈsiʝa
+  en: chair
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_armario
+  es: el armario
+  ipa: el aɾˈmaɾjo
+  en: "wardrobe, closet"
+  gender: m
+  pos: noun
+  tags: [house]
+
+- id: es_cajon
+  es: el cajón
+  ipa: el kaˈxon
+  en: drawer
+  gender: m
+  pos: noun
+  tags: [house]
+
+- id: es_estanteria
+  es: la estantería
+  ipa: la estanteˈɾia
+  en: "shelf, shelves"
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_alfombra
+  es: la alfombra
+  ipa: la alˈfombɾa
+  en: "rug, carpet"
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_cortina
+  es: la cortina
+  ipa: la koɾˈtina
+  en: curtain
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_almohada
+  es: la almohada
+  ipa: la almoˈada
+  en: pillow
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_manta
+  es: la manta
+  ipa: la ˈmanta
+  en: "blanket (Latin America: la cobija)"
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_sabana
+  es: la sábana
+  ipa: la ˈsabana
+  en: bed sheet
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_espejo
+  es: el espejo
+  ipa: el esˈpexo
+  en: mirror
+  gender: m
+  pos: noun
+  tags: [house]
+
+- id: es_lampara
+  es: la lámpara
+  ipa: la ˈlampaɾa
+  en: lamp
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_ducha
+  es: la ducha
+  ipa: la ˈdutʃa
+  en: shower
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_banera
+  es: la bañera
+  ipa: la baˈɲeɾa
+  en: bathtub
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_fregadero
+  es: el fregadero
+  ipa: el fɾegaˈdeɾo
+  en: kitchen sink
+  gender: m
+  pos: noun
+  tags: [house]
+
+- id: es_nevera
+  es: la nevera
+  ipa: la neˈbeɾa
+  en: "fridge (also: el frigorífico)"
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_alacena
+  es: la alacena
+  ipa: la alaˈθena
+  en: kitchen cupboard
+  gender: f
+  pos: noun
+  tags: [house]
+
+- id: es_balcon
+  es: el balcón
+  ipa: el balˈkon
+  en: balcony
+  gender: m
+  pos: noun
+  tags: [house]
+
+- id: es_garaje
+  es: el garaje
+  ipa: el gaˈɾaxe
+  en: garage
+  gender: m
+  pos: noun
+  tags: [house]
+
+- id: es_sotano
+  es: el sótano
+  ipa: el ˈsotano
+  en: "cellar, basement"
+  gender: m
+  pos: noun
+  tags: [house]
+
+- id: es_bano
+  es: el baño
+  ipa: el ˈbaɲo
+  en: "bathroom, toilet"
+  gender: m
+  pos: noun
+  tags: [house]
