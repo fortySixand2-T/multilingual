@@ -1,0 +1,19 @@
+id: es-mock-1
+level: a1
+title: "Práctica de nivel — A1"
+# Timing approximates the real exam structure (scaled for practice).
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-cafe-01]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-greet-01]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-a-invite, es-write-b-opinion]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Preséntese: su nombre, de dónde es y qué le gusta hacer."
+      - "Usted quiere organizar una salida con un amigo. Hágale preguntas."
