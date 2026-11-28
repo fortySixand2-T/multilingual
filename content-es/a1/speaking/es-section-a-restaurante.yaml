@@ -1,0 +1,24 @@
+id: es-speak-a1-a-restaurante
+level: a1
+section: A
+title: "Reservar una mesa"
+prompt: |
+  Quieres reservar una mesa en un restaurante. Haz preguntas al empleado o a la
+  empleada para obtener la información que necesitas (día, hora, número de
+  personas, precio del menú).
+points:
+  - "el día y la hora"
+  - "el número de personas"
+  - "el precio del menú"
+  - "una pregunta sobre los platos"
+openers:
+  - fr: "Restaurante El Jardín, buenas tardes. ¿En qué puedo ayudarle?"
+    en: "El Jardín restaurant, good afternoon. How can I help you?"
+  - fr: "¡Hola, bienvenido al restaurante! ¿Quiere reservar una mesa?"
+    en: "Hello, welcome to the restaurant! Would you like to book a table?"
+  - fr: "¡Buenos días! Aquí el restaurante Casa Pepe. ¿Qué desea?"
+    en: "Good morning! This is Casa Pepe restaurant. What would you like?"
+  - fr: "¿Diga? Restaurante La Buena Mesa. ¡Dígame!"
+    en: "Hello? La Buena Mesa restaurant. Go ahead!"
+  - fr: "¡Buenas noches, y bienvenido! ¿Es para una reserva?"
+    en: "Good evening, and welcome! Is it for a booking?"

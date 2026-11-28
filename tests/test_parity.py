@@ -4,10 +4,11 @@ content invariants, as CI gates."""
 from __future__ import annotations
 
 import os
+import re
 import subprocess
 import sys
 
-from app.lang import PACKS, get_pack
+from app.lang import PACKS, REPO_ROOT, get_pack
 from scripts.check_parity import check_drift, check_layout, counts, levels
 
 
@@ -48,3 +49,24 @@ def test_spanish_vocab_spells_its_word_field_es():
 
     v = Vocab.model_validate({"id": "es_perro", "es": "el perro", "en": "dog"})
     assert v.fr == "el perro" and v.model_dump()["fr"] == "el perro"
+
+
+def test_spanish_prompts_keep_french_placeholders():
+    """Every French LLM prompt has an `es/` sibling that keeps its template
+    placeholders ({level}…), the JSON keys the code parses, and the `keys` it
+    whitelists (the grader's grammar references)."""
+
+    def marks(text: str) -> set[str]:
+        return {
+            *re.findall(r"\{[a-z_]+\}", text),
+            *re.findall(r'"([a-z_]+)":', text),
+            *re.findall(r"`([a-z][a-z_-]*)`", text),
+        }
+
+    french = list((REPO_ROOT / "app").glob("*/prompts/*.md"))
+    assert french
+    for fr in french:
+        es = fr.parent / "es" / fr.name
+        assert es.is_file(), f"{es.relative_to(REPO_ROOT)} is missing"
+        missing = marks(fr.read_text(encoding="utf-8")) - marks(es.read_text(encoding="utf-8"))
+        assert not missing, f"{es.relative_to(REPO_ROOT)} drops {sorted(missing)}"

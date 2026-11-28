@@ -1,0 +1,24 @@
+id: es-speak-a1-a-curso
+level: a1
+section: A
+title: "Inscribirse en un curso"
+prompt: |
+  Quieres inscribirte en un curso de deporte en un polideportivo de Madrid.
+  Haz preguntas en la recepción para saber los días, los horarios, el precio y
+  el material necesario.
+points:
+  - "los días y los horarios"
+  - "el precio de la inscripción"
+  - "el material necesario"
+  - "el nivel necesario"
+openers:
+  - fr: "Hola, buenos días, polideportivo municipal, recepción. ¿En qué puedo ayudarle?"
+    en: "Hello, good morning, municipal sports centre, front desk. How can I help you?"
+  - fr: "¡Hola y bienvenido al centro deportivo! ¿Qué quiere saber?"
+    en: "Hello and welcome to the sports centre! What would you like to know?"
+  - fr: "¡Buenos días! ¿Quiere información sobre nuestros cursos? Dígame."
+    en: "Good morning! Would you like information about our classes? Go ahead."
+  - fr: "¡Buenas tardes, recepción del club! ¿Busca un curso de deporte?"
+    en: "Good afternoon, club reception! Are you looking for a sports class?"
+  - fr: "Sí, ¡hola! Secretaría de los cursos de deporte. Hágame sus preguntas."
+    en: "Yes, hello! Sports classes office. Ask me your questions."

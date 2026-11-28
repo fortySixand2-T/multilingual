@@ -1,0 +1,23 @@
+id: es-speak-a1-b-limpieza
+level: a1
+section: B
+title: "Compartir las tareas de casa"
+prompt: |
+  Tu compañero de piso nunca limpia. Explícale por qué es un problema y propón
+  una solución sencilla.
+points:
+  - "las tareas para compartir"
+  - "un día a la semana"
+  - "lo que tú ya haces"
+  - "una solución aceptable"
+openers:
+  - fr: "¡Hola! ¿Quieres hablar conmigo? ¿Hay algún problema?"
+    en: "Hi! You want to talk to me? Is there a problem?"
+  - fr: "¡Hola! ¿La limpieza? Ay, esta semana no tengo tiempo. ¿Por qué es importante?"
+    en: "Hi! The cleaning? Oh, I don't have time this week. Why is it important?"
+  - fr: "¡Hola! Pareces enfadado. ¿Qué pasa?"
+    en: "Hello! You look annoyed. What's wrong?"
+  - fr: "¡Hola! Estoy un poco ocupado. ¿Es importante?"
+    en: "Hey! I'm a bit busy. Is it important?"
+  - fr: "¡Ah, estás aquí! ¿Quieres hablar de la cocina? Para mí, está limpia."
+    en: "Ah, you're here! You want to talk about the kitchen? I think it's clean."

@@ -1,0 +1,20 @@
+# Human-rated sample answers for grader calibration (R3).
+# The grader's clb_estimate (a 1–12 band, 7 ≈ B2) should land within tolerance of expected_clb.
+- task_id: es-write-a-invite
+  section: A
+  task_prompt: "Responde a una invitación a una fiesta: acepta o rechaza, y haz una pregunta."
+  expected_clb: 4
+  text: |
+    ¡Hola! Gracias por tu invitación. Sí, puedo ir el sábado por la noche. Voy a
+    llevar zumo. ¿A qué hora empieza la fiesta? ¡Hasta el sábado!
+
+- task_id: es-write-a-invite
+  section: A
+  task_prompt: "Responde a una invitación a una fiesta: acepta o rechaza, y haz una pregunta."
+  expected_clb: 7
+  text: |
+    ¡Hola! Muchas gracias por la invitación, de verdad me hace mucha ilusión.
+    Por desgracia, no podré ir el sábado porque esa noche trabajo hasta tarde.
+    ¡Qué pena, me habría encantado estar con vosotros! ¿Tienes pensado organizar
+    algo el fin de semana que viene? Me gustaría mucho compensarlo. Lo siento
+    otra vez, ¡y que lo paséis muy bien!

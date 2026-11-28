@@ -1,0 +1,29 @@
+id: es-speak-a1-c-ami
+level: a1
+section: C
+title: "Encontrar a un amigo"
+prompt: |
+  Te encuentras con un amigo que no ves desde hace mucho tiempo. Salúdalo,
+  pregúntale cómo está y habla un poco de ti.
+prompt_en: "You bump into a friend you haven't seen in a while. Say hello, ask how they are, and talk a little about yourself."
+points:
+  - "saludar y preguntar « ¿qué tal? »"
+  - "decir qué haces ahora"
+  - "hacer una pregunta a tu amigo"
+  - "proponer veros otra vez"
+points_en:
+  - "Say hello and ask how they're doing"
+  - "Say what you're up to these days — work, studies, where you live"
+  - "Ask them a question back — don't only answer"
+  - "Suggest meeting up again, and say when"
+openers:
+  - fr: "¡Hola! ¡Cuánto tiempo! ¿Qué tal estás?"
+    en: "Hi! It's been ages! How are you?"
+  - fr: "¡Hola! ¡Qué sorpresa! ¿Estás bien?"
+    en: "Hello! What a surprise! Are you well?"
+  - fr: "¡Hola, eres tú! Me alegro mucho de verte. ¿Qué hay de nuevo?"
+    en: "Hi, it's you! I'm really happy to see you. What's new?"
+  - fr: "¡Hombre, hola! ¡Qué alegría verte! ¿Todavía vives aquí?"
+    en: "Hey, hi! So good to see you! Do you still live here?"
+  - fr: "¡Hola! ¿Qué tal? ¿Qué haces ahora?"
+    en: "Hi! How's it going? What are you up to these days?"

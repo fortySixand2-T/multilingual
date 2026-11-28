@@ -1,0 +1,23 @@
+id: es-speak-a1-a-medico
+level: a1
+section: A
+title: "Pedir cita con el médico"
+prompt: |
+  Quieres pedir cita con el médico. Llamas por teléfono a la consulta y haces
+  preguntas para saber los horarios, la dirección y los documentos necesarios.
+points:
+  - "los días y las horas posibles"
+  - "la dirección de la consulta"
+  - "los documentos necesarios"
+  - "el precio de la consulta"
+openers:
+  - fr: "¿Diga? Consulta médica, buenos días. Dígame."
+    en: "Hello? Doctor's office, good morning. Go ahead."
+  - fr: "Consulta de la doctora García, buenos días. ¿En qué puedo ayudarle?"
+    en: "Doctor García's office, good morning. How can I help you?"
+  - fr: "¡Hola, buenos días! Aquí la consulta médica. ¿Quiere una cita?"
+    en: "Hello, good morning! This is the doctor's office. Would you like an appointment?"
+  - fr: "¿Bueno? Aquí la recepción de la clínica. ¿Le puedo ayudar?"
+    en: "Hello? This is the clinic's front desk. Can I help you?"
+  - fr: "Consulta médica, dígame. ¿Qué necesita?"
+    en: "Doctor's office, go ahead. What do you need?"

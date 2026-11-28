@@ -1,0 +1,28 @@
+id: es-speak-a1-c-familia
+level: a1
+section: C
+title: "Hablar de tu familia"
+prompt: |
+  Describe a tu familia: ¿quiénes son, dónde viven y cómo son?
+prompt_en: "Describe your family: who they are, where they live, what they're like."
+points:
+  - "cuántos sois en la familia"
+  - "quién vive dónde"
+  - "la edad y el trabajo de cada uno"
+  - "una persona muy cercana a ti"
+points_en:
+  - "Say how many people are in your family"
+  - "Say who lives where — « mi hermana vive en… »"
+  - "Give an age or a job for one or two of them"
+  - "Pick one person you're close to and say why"
+openers:
+  - fr: "¡Hola! Hoy hablamos de tu familia. ¿Tienes hermanos?"
+    en: "Hello! Today we're talking about your family. Do you have any brothers or sisters?"
+  - fr: "¡Hola! Hablemos de tu familia. ¿Con quién vives?"
+    en: "Hello! Let's talk about your family. Who do you live with?"
+  - fr: "¡Hola! Quiero conocer a tu familia. ¿Tu familia es grande o pequeña?"
+    en: "Hello! I'd like to hear about your family. Is your family big or small?"
+  - fr: "¡Encantada! Háblame un poco de tu familia. ¿Tienes hijos?"
+    en: "Nice to meet you! Tell me a little about your family. Do you have children?"
+  - fr: "¡Hola! Hoy el tema es la familia. ¿Dónde viven tus padres?"
+    en: "Hi! Today's topic is family. Where do your parents live?"
