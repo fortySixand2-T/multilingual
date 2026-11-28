@@ -874,3 +874,16 @@
 - [2026-11-28] Created: content-es/a1/audio/*.mp3 — 522 TTS clips (Mónica): vocab plus listen_type clips
 - [2026-11-28] Deleted: content-es/a1/speaking/es-section-{a,b}-placeholder.yaml — Superseded by the real A1 speaking topics
 - [2026-11-28] Modified: content-es/a1/writing/es-section-b-{seasons,city-country}.yaml — target_vocab mirrors French (saison → es_estacion, gare → es_estacion_de_tren)
+- [2026-11-28] Created: content-es/a1/comprehension/*.yaml — 46 Spanish A1 comprehension sets (28 reading, 18 listening) mirroring the French library, ids `es-<french id>`
+- [2026-11-28] Created: content-es/a1/audio/es-listen*.mp3, es-greet-es.mp3 — Mónica TTS audio for the 18 Spanish A1 listening sets
+- [2026-11-28] Modified: scripts/check_content.py — Spanish A1 comprehension coverage floor 100
+- [2026-11-28] Modified: app/exam/clb.py — Diploma pass-rule table (DELF, DELE); diploma_points/diploma_report replace delf_points/delf_report
+- [2026-11-28] Modified: app/exam/models.py — `dele` exam format; DELE A1 pass rule documented
+- [2026-11-28] Modified: app/exam/api.py — DELF special cases generalized to every diploma format (scoring, report, readiness filter)
+- [2026-11-28] Modified: app/exam/loader.py — Per-level diploma error names the format
+- [2026-11-28] Modified: tests/test_exam.py — DELE scoring (pass, boundary 60, group-rule fail), DELE HTTP flow, Spanish mock structure test
+- [2026-11-28] Created: web/src/diplomas.ts, web/src/diplomas.test.ts — Per-diploma UI copy (DELF, DELE) and helpers, with tests
+- [2026-11-28] Modified: web/src/api.ts — DiplomaFormat ("delf" | "dele"), DiplomaReport type
+- [2026-11-28] Modified: web/src/screens/Exam.tsx, Exam.test.tsx — Diploma copy comes from the format; one mock group per diploma; DELE screen test
+- [2026-11-28] Created: content-es/a1/exam/es-dele-{1,2,3}.yaml — DELE A1 mocks (real DELE section order and timings, 4 speaking tareas)
+- [2026-11-28] Created: content-es/a1/exam/es-mock-{1,2,3}.yaml — Spanish A1 level practice mocks
