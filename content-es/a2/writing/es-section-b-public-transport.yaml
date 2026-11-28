@@ -1,0 +1,11 @@
+id: es-write-a2-public-transport
+level: a2
+section: B
+title: "El transporte público"
+min_words: 160
+max_words: 260
+prompt: |
+  En algunas ciudades se anima a la gente a usar el transporte público en vez del
+  coche. ¿Crees que es una buena idea? Da tu opinión y justifícala con ejemplos
+  concretos de tu experiencia o de tu ciudad.
+target_vocab: [es_autobus, es_metro, es_coche, es_tren, es_trafico]

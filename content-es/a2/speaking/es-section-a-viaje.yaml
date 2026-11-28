@@ -1,0 +1,24 @@
+id: es-speak-a2-a-viaje
+level: a2
+section: A
+title: "Preparar un viaje"
+prompt: |
+  Preparas un viaje en tren y vas a la taquilla de la estación. Haces preguntas
+  para saber los horarios, el precio de los billetes, los transbordos y los
+  descuentos posibles.
+points:
+  - los horarios de salida y de llegada
+  - el precio y los descuentos
+  - los transbordos
+  - el equipaje permitido
+openers:
+  - es: "Buenos días, bienvenido a la taquilla. ¿Adónde quiere ir?"
+    en: "Good morning, welcome to the ticket office. Where would you like to go?"
+  - es: "¡Buenos días! ¿Le puedo ayudar con su viaje? Dígame."
+    en: "Good morning! Can I help you with your journey? Go ahead."
+  - es: "Buenos días, taquilla de la estación. ¿Qué puedo hacer por usted hoy?"
+    en: "Good morning, station ticket office. What can I do for you today?"
+  - es: "¡El siguiente, por favor! Buenos días, ¿para qué trayecto es?"
+    en: "Next, please! Good morning, which journey is it for?"
+  - es: "¡Buenas tardes! Billetes de tren, dígame. ¿Cuándo sale?"
+    en: "Good evening! Train tickets, go ahead. When are you leaving?"

@@ -1,0 +1,11 @@
+id: es-write-a2-healthy-eating
+level: a2
+section: B
+title: "Comer bien"
+min_words: 160
+max_words: 260
+prompt: |
+  Algunas personas piensan que es importante cocinar uno mismo en vez de comprar
+  platos preparados. ¿Estás de acuerdo? Da tu opinión y justifícala con ejemplos
+  de tu vida diaria.
+target_vocab: [es_cocinar, es_receta, es_ingrediente, es_probar, es_salud]

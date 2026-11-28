@@ -1,0 +1,24 @@
+id: es-speak-a2-a-biblioteca
+level: a2
+section: A
+title: "Hacerse socio de la biblioteca"
+prompt: |
+  Quieres hacerte socio de la biblioteca municipal. Haces preguntas en el
+  mostrador para saber las condiciones para sacar el carné y cómo funcionan los
+  préstamos.
+points:
+  - "los documentos necesarios"
+  - "el precio del carné"
+  - "el número de libros que se pueden sacar"
+  - "el horario de apertura"
+openers:
+  - es: "¡Buenos días, bienvenido a la biblioteca municipal! ¿Le puedo informar de algo?"
+    en: "Good morning, welcome to the public library! Can I give you any information?"
+  - es: "¡Hola, buenos días! Mostrador de la biblioteca. ¿Qué puedo hacer por usted?"
+    en: "Hello, good morning! Library front desk. What can I do for you?"
+  - es: "¡Buenos días! ¿Quiere hacerse socio o solo quiere información? Dígame."
+    en: "Good morning! Would you like to sign up, or just find out more? Go ahead."
+  - es: "Buenos días, ¿es su primera visita aquí? ¿Qué le gustaría saber?"
+    en: "Good morning, is this your first visit here? What would you like to know?"
+  - es: "¡Buenas tardes! La biblioteca cierra dentro de una hora, pero tengo tiempo para responder a sus preguntas."
+    en: "Good evening! The library closes in an hour, but I have time to answer your questions."

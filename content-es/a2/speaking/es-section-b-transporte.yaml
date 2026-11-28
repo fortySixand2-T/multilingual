@@ -1,0 +1,23 @@
+id: es-speak-a2-b-transporte
+level: a2
+section: B
+title: "¿Tren o coche?"
+prompt: |
+  «Para irse de vacaciones, ¿es mejor coger el tren o el coche?»
+  Da tu opinión y responde a las objeciones.
+points:
+  - "el precio del viaje"
+  - "la duración y el cansancio"
+  - "la libertad una vez allí"
+  - "el medio ambiente"
+openers:
+  - es: "¡Buenos días! Para irse de vacaciones, ¿prefiere el tren o el coche? ¿Por qué?"
+    en: "Good morning! For going on holiday, do you prefer the train or the car? Why?"
+  - es: "¡Buenos días! Yo siempre me voy en coche, se tiene más libertad. ¿Y usted qué opina?"
+    en: "Good morning! I always go by car, you have more freedom. What's your view?"
+  - es: "¡Buenos días! Dicen que el tren es más ecológico, pero es caro. ¿Qué piensa usted?"
+    en: "Good morning! People say the train is greener, but it's expensive. What do you think?"
+  - es: "Este verano me voy a la playa. ¡En coche, claro! ¿No le parece la mejor idea?"
+    en: "This summer I'm going to the beach. By car, of course! Don't you think that's the best idea?"
+  - es: "¡Hola! El tren muchas veces llega tarde y va lleno. ¿Por qué elegirlo?"
+    en: "Hi! Trains are often late and full. Why choose them?"
