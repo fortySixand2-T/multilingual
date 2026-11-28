@@ -2,9 +2,9 @@
 with an aggregate report, and review history.
 
 Composition only — section outcomes (comprehension correct/total, writing/speaking
-CLB or DELF points) are produced by the existing modules and reported here; the exam
+CLB or diploma points) are produced by the existing modules and reported here; the exam
 computes the report: a per-skill CLB profile for TEF mocks, a /100 pass/fail for
-DELF mocks. The report is an estimate, never an official score.
+diploma (DELF, DELE) mocks. The report is an estimate, never an official score.
 """
 
 from __future__ import annotations
@@ -20,11 +20,12 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.api.auth import get_current_user
 from app.db.session import get_session
 from app.exam.clb import (
-    DELF_SECTION_MAX,
+    DIPLOMAS,
+    SECTION_MAX,
     aggregate_report,
     clb_from_fraction,
-    delf_points,
-    delf_report,
+    diploma_points,
+    diploma_report,
     half_point,
 )
 from app.exam.models import Skill
@@ -47,7 +48,7 @@ class SectionResultBody(BaseModel):
     correct: int | None = None  # reading / listening
     total: int | None = None
     clb_estimate: int | None = None  # writing / speaking (TEF)
-    score: float | None = None  # writing / speaking (DELF), points /25
+    score: float | None = None  # writing / speaking (diplomas), points /25
 
 
 async def _owned_attempt(session: AsyncSession, attempt_id: int, user_id: int) -> ExamAttempt:
@@ -164,7 +165,7 @@ async def record_section(
     attempt = await _owned_attempt(session, attempt_id, user.id)
     if attempt.status != "in_progress":
         raise HTTPException(status.HTTP_409_CONFLICT, "attempt already finished")
-    delf = _is_delf(await _blueprint_data(session, attempt.blueprint_id))
+    diploma = _is_diploma(await _blueprint_data(session, attempt.blueprint_id))
 
     if body.skill in ("reading", "listening"):
         if body.correct is None or not body.total:
@@ -175,13 +176,15 @@ async def record_section(
             )
         detail = {"correct": body.correct, "total": body.total}
         fraction = body.correct / body.total
-        result = {"score": delf_points(fraction)} if delf else {"clb": clb_from_fraction(fraction)}
-    elif delf:
+        result = (
+            {"score": diploma_points(fraction)} if diploma else {"clb": clb_from_fraction(fraction)}
+        )
+    elif diploma:
         if body.score is None:
             raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "need score")
-        if not 0 <= body.score <= DELF_SECTION_MAX:
+        if not 0 <= body.score <= SECTION_MAX:
             raise HTTPException(
-                status.HTTP_422_UNPROCESSABLE_ENTITY, f"need 0 <= score <= {DELF_SECTION_MAX}"
+                status.HTTP_422_UNPROCESSABLE_ENTITY, f"need 0 <= score <= {SECTION_MAX}"
             )
         result = {"score": half_point(body.score)}
         detail = {"score": result["score"]}
@@ -220,8 +223,8 @@ async def _blueprint_data(session: AsyncSession, blueprint_id: str) -> dict:
     return bp.data if bp else {"sections": []}
 
 
-def _is_delf(bp_data: dict) -> bool:
-    return bp_data.get("format") == "delf"
+def _is_diploma(bp_data: dict) -> bool:
+    return bp_data.get("format") in DIPLOMAS
 
 
 @router.post("/{attempt_id}/finish")
@@ -250,8 +253,10 @@ async def finish(
             f"finish all sections first — missing: {', '.join(missing)}",
         )
 
-    if _is_delf(bp_data):
-        report = delf_report({skill: d["score"] for skill, d in attempt.sections.items()})
+    if _is_diploma(bp_data):
+        report = diploma_report(
+            bp_data["format"], {skill: d["score"] for skill, d in attempt.sections.items()}
+        )
     else:
         report = aggregate_report({skill: d["clb"] for skill, d in attempt.sections.items()})
     now = datetime.now(UTC).replace(tzinfo=None)
@@ -343,8 +348,8 @@ async def readiness(
     )
 
     series: dict[str, list[int]] = {}
-    # DELF points aren't CLB bands — readiness tracks the TEF/CLB mocks only.
-    rows = [a for a in rows if (a.clb_report or {}).get("format") != "delf"]
+    # Diploma points aren't CLB bands — readiness tracks the TEF/CLB mocks only.
+    rows = [a for a in rows if (a.clb_report or {}).get("format") not in DIPLOMAS]
     for attempt in rows:
         per_skill = (attempt.clb_report or {}).get("per_skill") or {}
         for skill, clb in per_skill.items():
