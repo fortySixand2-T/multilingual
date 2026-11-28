@@ -1,0 +1,23 @@
+id: es-speak-a1-b-deporte
+level: a1
+section: B
+title: "Proponer hacer deporte juntos"
+prompt: |
+  Quieres hacer deporte con un amigo. Él no tiene ganas. Convéncelo de ir
+  contigo.
+points:
+  - "el deporte y el lugar"
+  - "el día y la hora"
+  - "es bueno para la salud"
+  - "es barato"
+openers:
+  - fr: "¿El deporte? No, gracias, no me gusta. ¿Por qué quieres que vaya?"
+    en: "Sport? No thanks, I don't like it. Why do you want me to come?"
+  - fr: "¡Hola! ¿Hacer deporte contigo? Estoy muy cansado. ¿Por qué es una buena idea?"
+    en: "Hi! Do sport with you? I'm too tired. Why is it a good idea?"
+  - fr: "¡Ay, no, el deporte no! Prefiero quedarme en el sofá. ¿Tienes una buena razón?"
+    en: "Oh no, not sport! I'd rather stay on the sofa. Do you have a good reason?"
+  - fr: "¿Correr este fin de semana? Pero llueve, y los sábados me gusta dormir. ¿Por qué ir?"
+    en: "Running this weekend? But it's raining, and I like sleeping in on Saturdays. Why go?"
+  - fr: "¡Hola! El deporte no es para mí. ¿Qué me propones?"
+    en: "Hi! Sport isn't for me. What are you suggesting?"

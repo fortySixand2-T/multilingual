@@ -1,0 +1,28 @@
+id: es-speak-a1-c-cafe
+level: a1
+section: C
+title: "Pedir un café"
+prompt: |
+  Entras en una cafetería. Pide una bebida, pregunta el precio y paga.
+prompt_en: "You walk into a café. Order a drink, ask the price, and pay."
+points:
+  - "saludar al camarero"
+  - "pedir con « quería… » o « me pone… »"
+  - "preguntar el precio"
+  - "dar las gracias y pagar"
+points_en:
+  - "Greet the server first — a quick « hola, buenos días » is normal"
+  - "Order with « quería… » (I'd like…) or « me pone… » (can I have…)"
+  - "Ask how much it costs: « ¿cuánto es? »"
+  - "Say whether you're paying by card or cash"
+openers:
+  - fr: "¡Buenos días, bienvenido a la cafetería! ¿Qué quiere tomar?"
+    en: "Good morning, welcome to the café! What would you like to drink?"
+  - fr: "¡Hola! ¿Qué le pongo?"
+    en: "Hello! What can I get you?"
+  - fr: "¡Buenos días, siéntese! ¿Le traigo algo?"
+    en: "Good morning, take a seat! Can I bring you something?"
+  - fr: "¡Buenas tardes! ¿Una mesa para usted? ¿Qué le traigo?"
+    en: "Good afternoon! A table for you? What can I bring you?"
+  - fr: "¡Hola! ¿Un café, un té, un chocolate caliente? ¿Qué le apetece?"
+    en: "Hi! A coffee, a tea, a hot chocolate? What would you like?"

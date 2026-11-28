@@ -1,0 +1,28 @@
+id: es-speak-a1-c-dia
+level: a1
+section: C
+title: "Tu día"
+prompt: |
+  Cuenta un día normal: la mañana, la tarde y la noche.
+prompt_en: "Talk through an ordinary day: morning, afternoon and evening."
+points:
+  - "a qué hora te levantas"
+  - "qué haces por la mañana"
+  - "tu comida favorita del día"
+  - "qué haces por la noche"
+points_en:
+  - "Say what time you get up — « me levanto a las… »"
+  - "Describe your morning in two or three steps"
+  - "Say which meal you like best and what you eat"
+  - "Say what you do to relax in the evening"
+openers:
+  - fr: "¡Hola! Hablemos de tu día. ¿A qué hora te levantas por la mañana?"
+    en: "Hello! Let's talk about your day. What time do you get up in the morning?"
+  - fr: "¡Hola! Cuéntame un día normal. ¿Qué haces por la mañana?"
+    en: "Hello! Tell me about an ordinary day. What do you do in the morning?"
+  - fr: "¡Hola! Quiero saber cómo es tu día. ¿Trabajas o estudias?"
+    en: "Hello! I'd like to hear about your day. Do you work or study?"
+  - fr: "¡Hola! Una pregunta: ¿qué desayunas por la mañana?"
+    en: "Hi! A little question: what do you have for breakfast?"
+  - fr: "¡Buenas noches! ¿Tu día empieza temprano o tarde?"
+    en: "Good evening! Does your day start early or late?"
