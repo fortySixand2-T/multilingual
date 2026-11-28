@@ -1,0 +1,36 @@
+id: es-read-a1-les-metiers-de-ma-famille
+level: a1
+skill: reading
+title: "Las profesiones de mi familia"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Mi madre es ingeniera. Mi padre es jardinero. Mi hermana trabaja de cajera en el
+  supermercado. Mi primo es abogado. Mi tía es farmacéutica. Mi tío es traductor:
+  habla cuatro idiomas. Mi abuelo era músico. Y mi vecino es actor en el teatro. El
+  director de mi colegio dice que todas las profesiones son importantes.
+questions:
+  - id: es-read-a1-les-metiers-de-ma-famille.q1
+    prompt: "¿Cuál es la profesión del padre?"
+    options:
+      - "Jardinero"
+      - "Ingeniero"
+      - "Abogado"
+    answer: "Jardinero"
+    explain: "« Mi padre es jardinero. »"
+  - id: es-read-a1-les-metiers-de-ma-famille.q2
+    prompt: "¿Por qué el tío es traductor?"
+    options:
+      - "Habla cuatro idiomas"
+      - "Trabaja en el teatro"
+      - "Era músico"
+    answer: "Habla cuatro idiomas"
+    explain: "« Mi tío es traductor: habla cuatro idiomas. »"
+  - id: es-read-a1-les-metiers-de-ma-famille.q3
+    prompt: "¿Qué dice el director del colegio?"
+    options:
+      - "Que todas las profesiones son importantes"
+      - "Que hay que ser ingeniero"
+      - "Que el teatro es difícil"
+    answer: "Que todas las profesiones son importantes"
+    explain: "« El director de mi colegio dice que todas las profesiones son importantes. »"

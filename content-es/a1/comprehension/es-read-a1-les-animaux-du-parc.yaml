@@ -1,0 +1,36 @@
+id: es-read-a1-les-animaux-du-parc
+level: a1
+skill: reading
+title: "Los animales del parque"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  En el parque veo a menudo un perro que corre con su cachorro. Un gato negro duerme debajo del
+  árbol con su gatito. Hay un pájaro en una rama. Un conejo blanco come hierba. Una
+  ardilla sube muy deprisa. En primavera, una abeja visita las flores y una mariposa
+  amarilla pasa cerca de mí.
+questions:
+  - id: es-read-a1-les-animaux-du-parc.q1
+    prompt: "¿Con quién duerme el gato negro?"
+    options:
+      - "Con su gatito"
+      - "Con el cachorro"
+      - "Con el conejo"
+    answer: "Con su gatito"
+    explain: "« Un gato negro duerme debajo del árbol con su gatito. »"
+  - id: es-read-a1-les-animaux-du-parc.q2
+    prompt: "¿De qué color es el conejo?"
+    options:
+      - "Blanco"
+      - "Negro"
+      - "Amarillo"
+    answer: "Blanco"
+    explain: "« Un conejo blanco come hierba. »"
+  - id: es-read-a1-les-animaux-du-parc.q3
+    prompt: "¿Qué hace la abeja en primavera?"
+    options:
+      - "Visita las flores"
+      - "Sube al árbol"
+      - "Come hierba"
+    answer: "Visita las flores"
+    explain: "« una abeja visita las flores »."

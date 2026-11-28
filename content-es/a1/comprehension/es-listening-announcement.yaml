@@ -1,0 +1,29 @@
+id: es-listen-announcement
+level: a1
+skill: listening
+title: "Un aviso en la estación"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-announcement.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Señoras y señores, atención, por favor. El tren con destino a Sevilla sale a las
+  quince horas, vía número tres. El tren tiene diez minutos de retraso. Gracias por
+  su paciencia.
+questions:
+  - id: es-listen-announcement.q1
+    prompt: "¿Para qué ciudad es el tren?"
+    options: [Sevilla, Madrid, Barcelona]
+    answer: Sevilla
+    explain: "« El tren con destino a Sevilla »."
+  - id: es-listen-announcement.q2
+    prompt: "¿De qué vía sale?"
+    options: ["Vía tres", "Vía quince", "Vía diez"]
+    answer: "Vía tres"
+    explain: "« vía número tres »."
+  - id: es-listen-announcement.q3
+    prompt: "¿Cuál es el problema?"
+    options: ["Diez minutos de retraso", "El tren está cancelado", "No hay ningún problema"]
+    answer: "Diez minutos de retraso"
+    explain: "« El tren tiene diez minutos de retraso. »"

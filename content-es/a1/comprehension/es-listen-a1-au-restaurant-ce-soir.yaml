@@ -1,0 +1,39 @@
+id: es-listen-a1-au-restaurant-ce-soir
+level: a1
+skill: listening
+title: "Esta noche en el restaurante"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-a1-au-restaurant-ce-soir.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Buenas noches, tengo una reserva para dos personas. Muy bien. Su mesa está lista. ¿Qué van a pedir?
+  El mantel está limpio y aquí tiene una servilleta. Falta un tenedor, por favor.
+  ¡Perdón! Aquí tiene. El plato del día es un pollo del chef. Soy vegetariano.
+  Entonces le propongo verduras. ¡Buen provecho! Gracias, está delicioso.
+questions:
+  - id: es-listen-a1-au-restaurant-ce-soir.q1
+    prompt: "¿Para cuántas personas es la reserva?"
+    options:
+      - "Dos"
+      - "Tres"
+      - "Una"
+    answer: "Dos"
+    explain: "« tengo una reserva para dos personas »."
+  - id: es-listen-a1-au-restaurant-ce-soir.q2
+    prompt: "¿Qué falta en la mesa?"
+    options:
+      - "Un tenedor"
+      - "Una servilleta"
+      - "Un mantel"
+    answer: "Un tenedor"
+    explain: "« Falta un tenedor, por favor. »"
+  - id: es-listen-a1-au-restaurant-ce-soir.q3
+    prompt: "¿Por qué el cliente no toma el plato del día?"
+    options:
+      - "Es vegetariano"
+      - "No le gusta el chef"
+      - "No tiene hambre"
+    answer: "Es vegetariano"
+    explain: "« Soy vegetariano. »"

@@ -1,0 +1,36 @@
+id: es-read-a1-a-la-ferme
+level: a1
+skill: reading
+title: "En la granja"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Mi tío tiene una granja. Hay un caballo marrón, tres vacas y dos cerdos. Las
+  ovejas están en el campo. Un pato nada en el agua y las gallinas comen cerca de la
+  casa. Mi tío dice que a veces viene un zorro por la noche. En el bosque hay un lobo
+  y también un oso, pero nunca he visto esos animales.
+questions:
+  - id: es-read-a1-a-la-ferme.q1
+    prompt: "¿Cuántos cerdos hay?"
+    options:
+      - "Dos"
+      - "Tres"
+      - "Uno"
+    answer: "Dos"
+    explain: "« tres vacas y dos cerdos »."
+  - id: es-read-a1-a-la-ferme.q2
+    prompt: "¿Dónde están las ovejas?"
+    options:
+      - "En el campo"
+      - "En el bosque"
+      - "En el agua"
+    answer: "En el campo"
+    explain: "« Las ovejas están en el campo. »"
+  - id: es-read-a1-a-la-ferme.q3
+    prompt: "¿Qué animal viene a veces por la noche?"
+    options:
+      - "Un zorro"
+      - "Un lobo"
+      - "Un oso"
+    answer: "Un zorro"
+    explain: "« a veces viene un zorro por la noche »."

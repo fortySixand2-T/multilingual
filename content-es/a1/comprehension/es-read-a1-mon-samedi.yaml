@@ -1,0 +1,46 @@
+id: es-read-a1-mon-samedi
+level: a1
+skill: reading
+title: "Mi sábado"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  El sábado me levanto pronto. Primero, bebo un café. Luego voy al mercado: hay
+  demasiada gente, pero tengo bastante tiempo. A mediodía como con mi madre. Está
+  enferma desde hace mucho tiempo y todavía no sale de casa, ¡pero hoy está mejor! Por la tarde voy a la piscina
+  por primera vez en mi vida. Ya tengo un bañador. Durante un momento tengo miedo… después me
+  gusta. Por la noche estoy cansado. Al final, duermo. ¿El domingo? ¡Otra vez la
+  piscina!
+questions:
+  - id: es-read-a1-mon-samedi.q1
+    prompt: "¿Qué hace la persona primero?"
+    options:
+      - "Bebe un café"
+      - "Va al mercado"
+      - "Va a la piscina"
+    answer: "Bebe un café"
+    explain: "« Primero, bebo un café. »"
+  - id: es-read-a1-mon-samedi.q2
+    prompt: "¿Cómo está la madre hoy?"
+    options:
+      - "Está mejor"
+      - "Está más enferma"
+      - "Está en el mercado"
+    answer: "Está mejor"
+    explain: "« ¡pero hoy está mejor! »"
+  - id: es-read-a1-mon-samedi.q3
+    prompt: "¿Va la persona a menudo a la piscina?"
+    options:
+      - "No, es la primera vez"
+      - "Sí, todos los días"
+      - "No, nunca"
+    answer: "No, es la primera vez"
+    explain: "« voy a la piscina por primera vez »."
+  - id: es-read-a1-mon-samedi.q4
+    prompt: "¿Qué hace la persona el domingo?"
+    options:
+      - "Otra vez la piscina"
+      - "Otra vez el mercado"
+      - "Duerme todo el día"
+    answer: "Otra vez la piscina"
+    explain: "« ¿El domingo? ¡Otra vez la piscina! »"

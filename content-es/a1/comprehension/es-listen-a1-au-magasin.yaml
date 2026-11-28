@@ -1,0 +1,39 @@
+id: es-listen-a1-au-magasin
+level: a1
+skill: listening
+title: "En la tienda"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-a1-au-magasin.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Perdone, ¿dónde está la tienda? Siga hacia el norte y luego, en el cruce, vaya
+  hacia el sur. No está aquí. ¡Gracias! Buenas tardes, ¿puedo probarme este abrigo?
+  Claro. Ponga sus compras en la cesta. Aquí tiene el cambio y su recibo. Ayer
+  también había mucha gente. Sí, todos los años, en diciembre.
+questions:
+  - id: es-listen-a1-au-magasin.q1
+    prompt: "¿Qué camino hay que tomar?"
+    options:
+      - "Hacia el norte y luego hacia el sur en el cruce"
+      - "Siempre hacia el norte"
+      - "Quedarse aquí"
+    answer: "Hacia el norte y luego hacia el sur en el cruce"
+    explain: "« Siga hacia el norte y luego, en el cruce, vaya hacia el sur. »"
+  - id: es-listen-a1-au-magasin.q2
+    prompt: "¿Qué pide el cliente?"
+    options:
+      - "Probarse un abrigo"
+      - "Pagar con el cambio"
+      - "Una cesta"
+    answer: "Probarse un abrigo"
+    explain: "« ¿puedo probarme este abrigo? »"
+  - id: es-listen-a1-au-magasin.q3
+    prompt: "¿Cuándo hay mucha gente?"
+    options:
+      - "Todos los años en diciembre"
+      - "Solamente ayer"
+      - "Por la mañana"
+    answer: "Todos los años en diciembre"
+    explain: "« Sí, todos los años, en diciembre. »"

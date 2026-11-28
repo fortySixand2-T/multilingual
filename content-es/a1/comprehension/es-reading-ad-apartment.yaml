@@ -1,0 +1,27 @@
+id: es-read-ad-apartment
+level: a1
+skill: reading
+title: "Un anuncio: piso en alquiler"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  SE ALQUILA
+  Piso bonito, 2 habitaciones, centro. 45 m². Cocina equipada.
+  Cerca de la estación de tren y de las tiendas. 750 € al mes.
+  Libre a partir del 1 de septiembre. Teléfono: 612 34 56 78.
+questions:
+  - id: es-read-ad-apartment.q1
+    prompt: "¿Cuánto cuesta el piso al mes?"
+    options: ["450 €", "750 €", "1 de septiembre"]
+    answer: "750 €"
+    explain: "« 750 € al mes »."
+  - id: es-read-ad-apartment.q2
+    prompt: "¿Dónde está el piso?"
+    options: ["En el centro", "En el campo", "Cerca del mar"]
+    answer: "En el centro"
+    explain: "« 2 habitaciones, centro »."
+  - id: es-read-ad-apartment.q3
+    prompt: "¿Cuándo está libre?"
+    options: ["El 1 de septiembre", "El 1 de agosto", "Ahora mismo"]
+    answer: "El 1 de septiembre"
+    explain: "« Libre a partir del 1 de septiembre. »"

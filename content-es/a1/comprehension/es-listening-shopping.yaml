@@ -1,0 +1,28 @@
+id: es-listen-shopping
+level: a1
+skill: listening
+title: "En la tienda de ropa"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-shopping.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Buenos días, busco un abrigo azul, talla mediana. Este cuesta cuarenta euros.
+  Hoy está de rebajas. Perfecto, me lo llevo. Puede pagar en la caja, allí.
+questions:
+  - id: es-listen-shopping.q1
+    prompt: "¿Qué prenda busca el cliente?"
+    options: ["Un abrigo azul", "Unos pantalones negros", "Unos zapatos"]
+    answer: "Un abrigo azul"
+    explain: "« busco un abrigo azul »."
+  - id: es-listen-shopping.q2
+    prompt: "¿Cuánto cuesta?"
+    options: ["Cuarenta euros", "Catorce euros", "Cuatro euros"]
+    answer: "Cuarenta euros"
+    explain: "« Este cuesta cuarenta euros. »"
+  - id: es-listen-shopping.q3
+    prompt: "¿Por qué es interesante el precio?"
+    options: ["Está de rebajas", "Es gratis", "Es caro"]
+    answer: "Está de rebajas"
+    explain: "« Hoy está de rebajas. »"

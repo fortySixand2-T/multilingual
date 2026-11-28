@@ -1,0 +1,28 @@
+id: es-read-notice-library
+level: a1
+skill: reading
+title: "Un aviso: la biblioteca"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  BIBLIOTECA MUNICIPAL
+  Horario de apertura:
+  De martes a sábado, de 10 h a 18 h.
+  Cerrada el domingo y el lunes.
+  El préstamo es gratis para los vecinos de la ciudad.
+questions:
+  - id: es-read-notice-library.q1
+    prompt: "¿Qué días está cerrada la biblioteca?"
+    options: ["Domingo y lunes", "Sábado y domingo", "Martes y miércoles"]
+    answer: "Domingo y lunes"
+    explain: "« Cerrada el domingo y el lunes. »"
+  - id: es-read-notice-library.q2
+    prompt: "¿A qué hora cierra?"
+    options: ["18 h", "10 h", "20 h"]
+    answer: "18 h"
+    explain: "« de 10 h a 18 h »."
+  - id: es-read-notice-library.q3
+    prompt: "¿Hay que pagar por el préstamo?"
+    options: ["No, es gratis", "Sí, todos", "Solo los sábados"]
+    answer: "No, es gratis"
+    explain: "« El préstamo es gratis para los vecinos »."

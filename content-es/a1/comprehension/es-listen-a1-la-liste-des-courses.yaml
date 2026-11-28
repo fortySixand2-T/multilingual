@@ -1,0 +1,37 @@
+id: es-listen-a1-la-liste-des-courses
+level: a1
+skill: listening
+title: "La lista de la compra"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-a1-la-liste-des-courses.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  ¿Qué compramos? Pan, mantequilla y seis huevos. ¿Y para la ensalada? Un tomate y
+  un limón. Sal y pimienta también. ¿Compramos fruta? Sí, plátanos para los niños.
+questions:
+  - id: es-listen-a1-la-liste-des-courses.q1
+    prompt: "¿Cuántos huevos compran?"
+    options:
+      - "Seis"
+      - "Dos"
+      - "Doce"
+    answer: "Seis"
+    explain: "« Pan, mantequilla y seis huevos. »"
+  - id: es-listen-a1-la-liste-des-courses.q2
+    prompt: "¿Qué compran para la ensalada?"
+    options:
+      - "Un tomate y un limón"
+      - "Pan y mantequilla"
+      - "Plátanos"
+    answer: "Un tomate y un limón"
+    explain: "« Un tomate y un limón. »"
+  - id: es-listen-a1-la-liste-des-courses.q3
+    prompt: "¿Para quién son los plátanos?"
+    options:
+      - "Para los niños"
+      - "Para la ensalada"
+      - "Para el vecino"
+    answer: "Para los niños"
+    explain: "« plátanos para los niños »."
