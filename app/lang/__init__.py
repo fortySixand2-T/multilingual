@@ -21,6 +21,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 class LanguagePack:
     code: str  # ISO 639-1, also the STT/TTS language and the vocab word field
     name: str  # English name, for UI copy
+    locale: str  # BCP-47 tag for the browser (lang attributes, speech APIs)
     content_dir: str  # content tree, relative to the repo root
     # Leading articles stripped before matching a headword in exercise text.
     articles: tuple[str, ...]
@@ -49,6 +50,7 @@ PACKS: dict[str, LanguagePack] = {
     "fr": LanguagePack(
         code="fr",
         name="French",
+        locale="fr-CA",  # TEF Canada; matches the Québécois default accent
         content_dir="content",
         articles=("le ", "la ", "les ", "l'", "un ", "une ", "des "),
         # Default is Québécois — the platform targets TEF Canada.
@@ -59,6 +61,7 @@ PACKS: dict[str, LanguagePack] = {
     "es": LanguagePack(
         code="es",
         name="Spanish",
+        locale="es-ES",
         content_dir="content-es",
         articles=("el ", "la ", "los ", "las ", "un ", "una ", "unos ", "unas ", "lo "),
         say_voices={"es": "Mónica", "mx": "Paulina"},
