@@ -854,3 +854,15 @@
 - [2026-11-28] Created: content-es/a1/speaking/*.yaml — 11 Spanish A1 speaking topics (5 conversation, 3 A, 3 B)
 - [2026-11-28] Created: content-es/a1/writing/*.yaml, calibration/samples.yaml — 8 Spanish A1 writing tasks + grader calibration samples
 - [2026-11-28] Modified: tests/test_parity.py — Spanish prompts keep the French placeholders, JSON keys and reference keys
+- [2026-11-28] Modified: app/lang/__init__.py — Pack fields for Piper voices, prompt dir, canned openers, speaking sections, lexicon dir; levels/cross_level_exams; prompt_path/read_prompt/lexicon_path helpers
+- [2026-11-28] Created: app/lang/__main__.py — `python -m app.lang levels|exams` for deploy scripts
+- [2026-11-28] Modified: app/config/settings.py, app/speech/factory.py — Piper sentence/word voices default to the pack's
+- [2026-11-28] Modified: app/ai/adapters/faster_whisper_adapter.py — Warm-up decodes in the pack's language
+- [2026-11-28] Modified: app/speech/{examiner,api,topics,vocab_review}.py — Prompts via read_prompt; openers, framing, STT/TTS lang and LLM-facing language name from the pack; TopicOpener accepts `es:`
+- [2026-11-28] Modified: app/tutor/orchestrator.py, app/assessment/grader.py, app/ai/judge.py — Prompts resolved per pack
+- [2026-11-28] Modified: app/content/{lexicon,conjugation,dictionary,enrich,forms,lookup}.py — Lexicon tables from the pack's path (absent for Spanish → features off); TTS lang from the pack
+- [2026-11-28] Modified: app/api/deps.py, app/content/{personal_api,vocab_extra_api}.py — require_lexicon: lexicon routes 404 when the pack has none
+- [2026-11-28] Modified: scripts/check_parity.py, tests/test_parity.py — Gate: every French prompt has an es/ sibling
+- [2026-11-28] Created: tests/test_lang_backend.py — LANGUAGE=es prompts, STT/TTS lang, voices, openers, framing, degraded lexicon
+- [2026-11-28] Modified: scripts/docker-entrypoint.sh, start.sh — Levels and cross-level exams from the pack
+- [2026-11-28] Modified: Dockerfile — Copies content-es/ into the image

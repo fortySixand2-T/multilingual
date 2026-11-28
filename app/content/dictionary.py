@@ -14,27 +14,35 @@ import gzip
 from pathlib import Path
 
 from app.content import lexicon
+from app.lang import current_pack
 
-_PATH = Path(__file__).resolve().parent / "data" / "fr_gloss.tsv.gz"
+
+def _entries() -> dict[str, dict[str, tuple[str, str]]]:
+    """{word: {pos: (gender, gloss)}}, each word's parts of speech in Wiktionary's order;
+    empty for a language pack with no lexicon."""
+    return _load(current_pack().lexicon_path("gloss.tsv.gz"))
 
 
 @functools.cache
-def _entries() -> dict[str, dict[str, tuple[str, str]]]:
-    """{word: {pos: (gender, gloss)}}, each word's parts of speech in Wiktionary's order."""
+def _load(path: Path | None) -> dict[str, dict[str, tuple[str, str]]]:
     entries: dict[str, dict[str, tuple[str, str]]] = {}
-    if _PATH.exists():
-        with gzip.open(_PATH, "rt", encoding="utf-8") as f:
+    if path and path.exists():
+        with gzip.open(path, "rt", encoding="utf-8") as f:
             for line in f:
                 word, pos, gender, gloss = line.rstrip("\n").split("\t")
                 entries.setdefault(word, {})[pos] = (gender, gloss)
     return entries
 
 
-@functools.cache
 def _spellings() -> dict[str, list[str]]:
     """{accent-free key: the dictionary words spelled that way bar accents}."""
+    return _spell(current_pack().lexicon_path("gloss.tsv.gz"))
+
+
+@functools.cache
+def _spell(path: Path | None) -> dict[str, list[str]]:
     spellings: dict[str, list[str]] = {}
-    for word in _entries():
+    for word in _load(path):
         spellings.setdefault(lexicon.fold(word), []).append(word)
     return spellings
 

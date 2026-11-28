@@ -9,11 +9,15 @@ import subprocess
 import sys
 
 from app.lang import PACKS, REPO_ROOT, get_pack
-from scripts.check_parity import check_drift, check_layout, counts, levels
+from scripts.check_parity import check_drift, check_layout, check_prompts, counts, levels
 
 
 def test_spanish_layout_is_the_french_layout():
     assert check_layout() == []
+
+
+def test_every_french_prompt_has_a_spanish_sibling():
+    assert check_prompts() == []
 
 
 def test_no_code_branches_on_a_language_code():

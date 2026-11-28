@@ -25,7 +25,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.router import AIRouter
 from app.api.auth import get_current_user
-from app.api.deps import get_ai_router, get_storage
+from app.api.deps import get_ai_router, get_storage, require_lexicon
 from app.config.settings import Settings, get_settings
 from app.content import dictionary, lexicon
 from app.content.api import card_audio_key
@@ -145,7 +145,7 @@ def _not_found(word: str) -> HTTPException:
     )
 
 
-@router.post("/preview")
+@router.post("/preview", dependencies=[Depends(require_lexicon)])
 async def preview(
     body: PreviewBody,
     request: Request,
@@ -155,7 +155,7 @@ async def preview(
     storage: ObjectStorage = Depends(get_storage),
     settings: Settings = Depends(get_settings),
 ) -> dict:
-    """Look a French word up (meaning, gender, IPA, pronunciation) for the learner to
+    """Look a word up (meaning, gender, IPA, pronunciation) for the learner to
     review before adding. A word already in the course vocab is returned from the content
     bank as `in_course` (no model call, nothing to add — it's in their reviews already)."""
     word = _singular(body.word)
@@ -237,7 +237,7 @@ class FromWordBody(BaseModel):
     source: str = Field(default="speaking", max_length=32)
 
 
-@router.post("/from-word")
+@router.post("/from-word", dependencies=[Depends(require_lexicon)])
 async def add_from_word(
     body: FromWordBody,
     request: Request,

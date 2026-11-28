@@ -20,9 +20,10 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.interfaces import Msg
 from app.assessment.models import WritingFeedback
+from app.lang import read_prompt
 from app.usage.service import add_usage, tokens_used_today
 
-_PROMPT = (Path(__file__).parent / "prompts" / "writing_grader.md").read_text(encoding="utf-8")
+_PROMPT = Path(__file__).parent / "prompts" / "writing_grader.md"
 _PROFILE = "writing_feedback"
 _FEATURE = "writing_feedback"
 
@@ -96,7 +97,7 @@ def parse_feedback(text: str) -> WritingFeedback:
 class WritingGrader:
     def __init__(self, router) -> None:
         self._router = router
-        self._system = _PROMPT
+        self._system = read_prompt(_PROMPT)
 
     def build_messages(
         self,

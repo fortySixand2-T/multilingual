@@ -5,21 +5,25 @@
 set -euo pipefail
 
 VENV=/app/.venv/bin
-LEVELS=(a1 a2 b1 b2)
+# The language pack (LANGUAGE, default fr) says which content tree and levels to sync.
+LEVELS=$("$VENV/python" -m app.lang levels)
+EXAMS=$("$VENV/python" -m app.lang exams)
 
 echo "[entrypoint] applying database migrations ..."
 "$VENV/alembic" upgrade head
 
-echo "[entrypoint] syncing content for: ${LEVELS[*]}"
-for lvl in "${LEVELS[@]}"; do
+echo "[entrypoint] syncing content for: $LEVELS"
+for lvl in $LEVELS; do
   "$VENV/python" -m app.content.sync "$lvl"
   "$VENV/python" -m app.comprehension.sync "$lvl"
   "$VENV/python" -m app.assessment.sync "$lvl"
   "$VENV/python" -m app.speech.topics "$lvl"
   "$VENV/python" -m app.exam.sync "$lvl"
 done
-# The TEF Canada mock spans every level, so it syncs once, after them.
-"$VENV/python" -m app.exam.sync tef
+# Cross-level mocks (the TEF Canada mock in tef/) span every level, so they sync after them.
+for dir in $EXAMS; do
+  "$VENV/python" -m app.exam.sync "$dir"
+done
 
 echo "[entrypoint] starting uvicorn on :9000"
 exec "$VENV/uvicorn" app.main:app --host 0.0.0.0 --port 9000

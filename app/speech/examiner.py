@@ -21,71 +21,52 @@ import anyio
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.interfaces import Msg
+from app.lang import current_pack, read_prompt
 from app.usage.service import add_usage, tokens_used_today
 
 _PROMPT_DIR = Path(__file__).parent / "prompts"
-_PROMPTS = {
-    "examiner": (_PROMPT_DIR / "examiner.md").read_text(encoding="utf-8"),
-    "conversation": (_PROMPT_DIR / "conversation.md").read_text(encoding="utf-8"),
-}
+_MODES = ("examiner", "conversation")
 _PROFILE = "examiner_roleplay"
 _FEATURE = "speaking"
 
 OVER_BUDGET_MESSAGE = "You've reached today's speaking-practice limit. Try again tomorrow."
 
-# Appended to the system prompt to make the examiner open the conversation itself,
-# before the learner has said anything. Paired with a neutral stage-direction cue
-# (the model needs a user turn) so the reply is a spoken French greeting + question.
-_OPENER_DIRECTIVE = (
-    "\n\n## Start the conversation\n"
-    "The learner has just begun this session and hasn't spoken yet. Open the "
-    "conversation yourself: greet them warmly in simple French and ask your first "
-    "question to get them talking. Keep it to one or two short sentences."
-)
+
+def _opener_directive() -> str:
+    """Appended to the system prompt to make the examiner open the conversation itself,
+    before the learner has said anything. Paired with a neutral stage-direction cue
+    (the model needs a user turn) so the reply is a spoken greeting + question."""
+    return (
+        "\n\n## Start the conversation\n"
+        "The learner has just begun this session and hasn't spoken yet. Open the "
+        f"conversation yourself: greet them warmly in simple {current_pack().name} and ask "
+        "your first question to get them talking. Keep it to one or two short sentences."
+    )
+
+
 _OPENER_CUE = "[The learner just opened the session and is ready. Greet them and begin.]"
 
 # Free-conversation openers (no topic picked) are the same every time, so they're
-# canned rather than generated: no LLM call, nothing billed, and the synthesized
-# audio is cached once and shared across sessions. Topic openers are authored per
-# topic (SpeakingTopic.openers); a topic without any falls back to examiner.opener.
-# Plain TTS-safe French prose: one greeting + one question, no markup/emoji.
-_CANNED_OPENERS = {
-    "conversation": (
-        "Bonjour ! Je suis content de discuter avec vous aujourd'hui. "
-        "De quoi avez-vous envie de parler ?"
-    ),
-    "examiner": (
-        "Bonjour ! Nous allons faire un peu de conversation en français. "
-        "Pour commencer, pouvez-vous vous présenter en quelques mots ?"
-    ),
-}
-
-
-# The canned openers are fixed text, so their English is authored rather than
-# translated: the opener's subtitle costs nothing and appears instantly.
-_CANNED_OPENERS_EN = {
-    "conversation": (
-        "Hello! I'm glad to be chatting with you today. What would you like to talk about?"
-    ),
-    "examiner": (
-        "Hello! We're going to do a bit of conversation in French. "
-        "To start, could you introduce yourself in a few words?"
-    ),
-}
+# canned rather than generated (LanguagePack.canned_openers): no LLM call, nothing
+# billed, and the synthesized audio is cached once and shared across sessions. Topic
+# openers are authored per topic (SpeakingTopic.openers); a topic without any falls
+# back to examiner.opener. Their English is authored too, so the subtitle is free.
 
 
 def canned_opener_en(text: str) -> str:
     """The authored English for a canned opener, or "" if `text` isn't one."""
-    for mode, fr in _CANNED_OPENERS.items():
-        if fr == text:
-            return _CANNED_OPENERS_EN[mode]
+    pack = current_pack()
+    for mode, line in pack.canned_openers.items():
+        if line == text:
+            return pack.canned_openers_en[mode]
     return ""
 
 
 def canned_opener(mode: str) -> str:
     """The free-conversation greeting for `mode`; unknown modes fall back to the
     examiner greeting."""
-    return _CANNED_OPENERS.get(mode, _CANNED_OPENERS["examiner"])
+    openers = current_pack().canned_openers
+    return openers.get(mode, openers["examiner"])
 
 
 class SpeechNotConfigured(Exception):
@@ -110,7 +91,7 @@ class SpeakingExaminer:
         self._router = ai_router
 
     def system_prompt(self, mode: str) -> str:
-        return _PROMPTS.get(mode, _PROMPTS["examiner"])
+        return read_prompt(_PROMPT_DIR / f"{mode if mode in _MODES else 'examiner'}.md")
 
     async def turn(
         self,
@@ -135,7 +116,7 @@ class SpeakingExaminer:
             return TurnResult(True, "", OVER_BUDGET_MESSAGE, None, "", "")
 
         transcript = await anyio.to_thread.run_sync(
-            functools.partial(self._stt.transcribe, audio=audio, lang="fr")
+            functools.partial(self._stt.transcribe, audio=audio, lang=current_pack().code)
         )
         # R10: `audio` is used only here; it is never stored.
 
@@ -158,7 +139,9 @@ class SpeakingExaminer:
         reply_audio = None
         if want_audio and self._tts is not None:
             reply_audio = await anyio.to_thread.run_sync(
-                functools.partial(self._tts.synthesize, text=reply.text, voice=voice, lang="fr")
+                functools.partial(
+                    self._tts.synthesize, text=reply.text, voice=voice, lang=current_pack().code
+                )
             )
 
         return TurnResult(
@@ -205,7 +188,7 @@ class SpeakingExaminer:
         if used >= daily_budget:
             return TurnResult(True, "", OVER_BUDGET_MESSAGE, None, "", "")
 
-        system = self.system_prompt(mode) + system_extra + _OPENER_DIRECTIVE
+        system = self.system_prompt(mode) + system_extra + _opener_directive()
         reply = await anyio.to_thread.run_sync(
             functools.partial(
                 self._router.run,
@@ -222,7 +205,9 @@ class SpeakingExaminer:
         reply_audio = None
         if want_audio and self._tts is not None:
             reply_audio = await anyio.to_thread.run_sync(
-                functools.partial(self._tts.synthesize, text=reply.text, voice=voice, lang="fr")
+                functools.partial(
+                    self._tts.synthesize, text=reply.text, voice=voice, lang=current_pack().code
+                )
             )
 
         return TurnResult(False, "", reply.text, reply_audio, reply.provider, reply.model)

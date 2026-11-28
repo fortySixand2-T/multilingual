@@ -4,14 +4,16 @@ cmd="${1:-serve}"
 case "$cmd" in
   serve)       uv run uvicorn app.main:app --host 0.0.0.0 --port 9000 --reload ;;
   serve-prod)  uv run uvicorn app.main:app --host 0.0.0.0 --port 9000 ;;
-  sync-all)    for lvl in a1 a2 b1 b2; do
+  sync-all)    for lvl in $(uv run python -m app.lang levels); do  # the LANGUAGE pack's levels
                  uv run python -m app.content.sync "$lvl"
                  uv run python -m app.comprehension.sync "$lvl"
                  uv run python -m app.assessment.sync "$lvl"
                  uv run python -m app.speech.topics "$lvl"
                  uv run python -m app.exam.sync "$lvl"
                done
-               uv run python -m app.exam.sync tef ;;  # cross-level TEF mock
+               for dir in $(uv run python -m app.lang exams); do  # cross-level mocks (tef)
+                 uv run python -m app.exam.sync "$dir"
+               done ;;
   test)        uv run pytest -q ;;
   lint)        uv run ruff check . ;;
   fmt)         uv run ruff format . ;;

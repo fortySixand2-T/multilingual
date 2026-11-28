@@ -33,10 +33,9 @@ import anyio
 
 from app.ai.interfaces import LLMResult, Msg
 from app.content import dictionary, lexicon
+from app.lang import current_pack
 
 _PROFILE = "vocab_enrich"
-_DATA_DIR = Path(__file__).resolve().parent / "data"
-_DEFAULT_TABLE = _DATA_DIR / "fr_gender.tsv"
 
 # Articles we strip off the front so the table/rules see a bare lemma. Mirrors
 # import_anki.strip_article but returns no gender — gender is resolved separately here.
@@ -112,9 +111,9 @@ class GenderTable:
 
     @classmethod
     def load(cls, path: Path | str | None = None) -> GenderTable:
-        p = Path(path) if path is not None else _DEFAULT_TABLE
+        p = Path(path) if path is not None else current_pack().lexicon_path("gender.tsv")
         by_word: dict[str, str] = {}
-        if p.exists():
+        if p and p.exists():
             for line in p.read_text(encoding="utf-8").splitlines():
                 line = line.strip()
                 if not line or line.startswith("#"):

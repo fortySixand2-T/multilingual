@@ -26,6 +26,7 @@ from app.content.ipa import normalize_ipa
 from app.content.lexicon import respell
 from app.content.personal import clamp_slug, normalize_lemma, slugify
 from app.content.tables import UserVocab, VocabLookup
+from app.lang import current_pack
 from app.storage.interface import ObjectStorage
 
 log = logging.getLogger(__name__)
@@ -177,7 +178,7 @@ def voice_with_ipa(tts, text: str, voice: str) -> tuple[bytes, str]:
     if hasattr(tts, "synthesize_ipa"):
         wav, ipa = tts.synthesize_ipa(text=text, voice=voice)
         return wav, normalize_ipa(ipa, text)
-    return tts.synthesize(text=text, voice=voice, lang="fr"), ""
+    return tts.synthesize(text=text, voice=voice, lang=current_pack().code), ""
 
 
 async def heal_ipa(session: AsyncSession, tts, row: VocabLookup | UserVocab, voice: str) -> None:

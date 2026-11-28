@@ -29,22 +29,25 @@ from app.content import lexicon
 from app.content.enrich import article_gender, strip_leading_article
 from app.content.personal import personal_key
 from app.content.tables import ContentVocab, UserVocab
+from app.lang import current_pack
 from app.speech.tables import SpeechTurn
 from app.srs.models import ReviewCard
 
 _PROFILE = "vocab_extract"
 _MAX_WORDS = 10  # keep the debrief short; a long list is decision fatigue
 
-_EXTRACT_SYSTEM = (
-    "You review a French learner's speaking-practice transcript and select a SHORT "
-    "list of French vocabulary words worth adding to their review deck: words they "
-    "used incorrectly, reached for and got wrong, or that the examiner introduced "
-    "and that are useful everyday vocabulary. Use dictionary form (infinitive verbs, "
-    "singular nouns WITHOUT article). Skip proper nouns, function words (articles, "
-    "pronouns, prepositions), and trivial words a learner already knows. "
-    f'Reply with STRICT JSON only, no prose: {{"words": ["mot", ...]}}, at most '
-    f"{_MAX_WORDS} words."
-)
+
+def _extract_system(language: str) -> str:
+    return (
+        f"You review a {language} learner's speaking-practice transcript and select a SHORT "
+        f"list of {language} vocabulary words worth adding to their review deck: words they "
+        "used incorrectly, reached for and got wrong, or that the examiner introduced "
+        "and that are useful everyday vocabulary. Use dictionary form (infinitive verbs, "
+        "singular nouns WITHOUT article). Skip proper nouns, function words (articles, "
+        "pronouns, prepositions), and trivial words a learner already knows. "
+        f'Reply with STRICT JSON only, no prose: {{"words": ["mot", ...]}}, at most '
+        f"{_MAX_WORDS} words."
+    )
 
 
 def _transcript_blob(turns: list[SpeechTurn]) -> str:
@@ -88,7 +91,11 @@ async def extract_review_words(
     messages = [Msg("user", f"Transcript of the exchange:\n{blob}")]
     result = await anyio.to_thread.run_sync(
         functools.partial(
-            router.run, _PROFILE, system=_EXTRACT_SYSTEM, messages=messages, max_tokens=max_tokens
+            router.run,
+            _PROFILE,
+            system=_extract_system(current_pack().name),
+            messages=messages,
+            max_tokens=max_tokens,
         )
     )
     return _parse_words(result.text), result
@@ -226,8 +233,9 @@ async def resolve_new_words(
     """The "rich tier" (Slice 3c): extracted lemmas that DON'T map to a content card and
     aren't already in the learner's personal deck. These are the words worth enriching
     (Slice D) into a personal card (Slice E) — returned as bare lemmas for the client to
-    add one-click via POST /vocab/personal/from-word. Deduped, capped at `limit`."""
-    if not words:
+    add one-click via POST /vocab/personal/from-word. Deduped, capped at `limit`. Off
+    (empty) for a language pack with no lexicon, where that one-click add is off."""
+    if not words or not current_pack().has_lexicon:
         return []
 
     rows = (await session.execute(select(ContentVocab))).scalars().all()

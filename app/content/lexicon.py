@@ -18,7 +18,8 @@ import re
 import unicodedata
 from pathlib import Path
 
-_PATH = Path(__file__).resolve().parent / "data" / "fr_forms.tsv.gz"
+from app.lang import current_pack
+
 _TOKENS = re.compile(r"([\s'’-]+)")
 _LIGATURES = str.maketrans({"œ": "oe", "æ": "ae"})
 # French writes œ before u and il (bœuf, cœur, vœu, œil); Lexique spells it out.
@@ -44,14 +45,18 @@ def fold(word: str) -> str:
     return "".join(c for c in s if unicodedata.category(c) != "Mn")
 
 
-@functools.cache
 def _forms() -> tuple[dict[str, tuple[str, float, str, str]], dict[str, str]]:
     """({form: (pos, frequency, adjective form note, singular)}, {key: most frequent
-    form with that key})."""
+    form with that key}) — empty for a language pack with no lexicon."""
+    return _load(current_pack().lexicon_path("forms.tsv.gz"))
+
+
+@functools.cache
+def _load(path: Path | None) -> tuple[dict[str, tuple[str, float, str, str]], dict[str, str]]:
     forms: dict[str, tuple[str, float, str, str]] = {}
     best: dict[str, str] = {}
-    if _PATH.exists():
-        with gzip.open(_PATH, "rt", encoding="utf-8") as f:
+    if path and path.exists():
+        with gzip.open(path, "rt", encoding="utf-8") as f:
             for line in f:
                 form, pos, freq, note, singular = line.rstrip("\n").split("\t")
                 forms[form] = (pos, float(freq), note, singular)

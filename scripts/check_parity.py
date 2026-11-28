@@ -5,7 +5,8 @@ The Spanish system is the French skeleton with different data. This checks it
 stays that way, so the two can later merge into one app with a language option:
 
   1. layout    every Spanish level uses only the layout French already has
-               (no Spanish-only directories or file kinds)
+               (no Spanish-only directories or file kinds), and every French
+               prompt file has its Spanish sibling (prompts/es/<same name>)
   2. schema    every Spanish file loads through the same models and loaders
   3. drift     no code outside app/lang/ branches on a language code — the pack's
                fields are the only switch
@@ -75,6 +76,19 @@ def check_layout() -> list[str]:
     return failures
 
 
+def check_prompts() -> list[str]:
+    """Every French LLM prompt (app/**/prompts/*.md) has the Spanish pack's version."""
+    return [
+        f"prompts: {rel(fr)} has no {ES.name} sibling {rel(ES.prompt_path(fr))}"
+        for fr in sorted((REPO_ROOT / "app").glob("**/prompts/*.md"))
+        if not ES.prompt_path(fr).is_file()
+    ]
+
+
+def rel(p: Path) -> str:
+    return p.relative_to(REPO_ROOT).as_posix()
+
+
 def counts(root: Path, lvl: str) -> tuple[dict[str, int], list[str]]:
     out, failures = {}, []
     for name, load in SECTIONS.items():
@@ -106,7 +120,7 @@ def check_drift() -> list[str]:
 
 
 def main(argv: list[str]) -> int:
-    failures = check_layout() + check_drift()
+    failures = check_layout() + check_prompts() + check_drift()
     rows = []
     for lvl in levels(FR.content_root):
         fr, _ = counts(FR.content_root, lvl)

@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import AliasChoices, BaseModel, ConfigDict, Field
 from sqlalchemy import delete
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -33,7 +33,9 @@ class TopicError(Exception):
 
 class TopicOpener(BaseModel):
     model_config = ConfigDict(extra="forbid")
-    fr: str  # plain TTS-safe French: one greeting/role line + one question
+    # Plain TTS-safe target-language line: one greeting/role line + one question.
+    # Spelled `fr:` or `es:` in YAML, like Vocab's word field.
+    fr: str = Field(validation_alias=AliasChoices("fr", "es"))
     en: str  # authored subtitle, so the opener never needs a translation call
 
 
@@ -87,14 +89,14 @@ def framing(topic: SpeakingTopic) -> str:
         )
     if topic.section == "A":
         return (
-            "\n\n## Today's task (TEF Expression Orale — Section A: obtenir des informations)\n"
+            f"\n\n## Today's task ({current_pack().speaking_sections['A']})\n"
             f"The learner is practising this task: «{topic.prompt}». Play the relevant role and "
             "let THEM lead by asking you questions to get the information they need. Answer "
             "naturally, and if they stall, prompt them for the next question they could ask."
             f"{hint}"
         )
     return (
-        "\n\n## Today's task (TEF Expression Orale — Section B: donner son opinion)\n"
+        f"\n\n## Today's task ({current_pack().speaking_sections['B']})\n"
         f"The learner is practising this task: «{topic.prompt}». Keep the conversation on this "
         "topic and help them build and structure an argument: acknowledge their point, then ask "
         "one follow-up that pushes them to develop or justify it further."

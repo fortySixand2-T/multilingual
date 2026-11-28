@@ -23,8 +23,9 @@ from pathlib import Path
 
 from app.ai.evaluation import ModelStats, RankedModel, pairwise_win_rates, rank
 from app.ai.interfaces import LLMResult, Msg
+from app.lang import read_prompt
 
-_PROMPT = (Path(__file__).parent / "prompts" / "pairwise_judge.md").read_text(encoding="utf-8")
+_PROMPT = Path(__file__).parent / "prompts" / "pairwise_judge.md"
 _PROFILE = "pairwise_judge"
 
 
@@ -52,7 +53,9 @@ class PairwiseJudge:
     def _judge_once(self, task: str, first: str, second: str) -> str:
         """Return 'first' | 'second' | 'tie' — which argument the judge preferred."""
         user = f"TASK:\n{task}\n\nOUTPUT A:\n{first}\n\nOUTPUT B:\n{second}"
-        result = self._router.run(self._profile, system=_PROMPT, messages=[Msg("user", user)])
+        result = self._router.run(
+            self._profile, system=read_prompt(_PROMPT), messages=[Msg("user", user)]
+        )
         w = parse_winner(result.text)
         return {"A": "first", "B": "second", "tie": "tie"}[w]
 
