@@ -1,0 +1,159 @@
+- id: es_cosa
+  es: la cosa
+  ipa: la ˈkosa
+  en: thing
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_idea
+  es: la idea
+  ipa: la iˈdea
+  en: idea
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_historia
+  es: la historia
+  ipa: la isˈtoɾja
+  en: story; history
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_ciudad
+  es: la ciudad
+  ipa: la θjuˈdad
+  en: "city, town"
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_foto
+  es: la foto
+  ipa: la ˈfoto
+  en: photo (short for la fotografía)
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_bolso
+  es: el bolso
+  ipa: el ˈbolso
+  en: "bag, handbag (Latin America: la cartera)"
+  gender: m
+  pos: noun
+  tags: [everyday]
+
+- id: es_sala
+  es: la sala
+  ipa: la ˈsala
+  en: "room, hall"
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_habitacion
+  es: la habitación
+  ipa: la abitaˈθjon
+  en: room; bedroom
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_carretera
+  es: la carretera
+  ipa: la kareˈteɾa
+  en: road
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_camino
+  es: el camino
+  ipa: el kaˈmino
+  en: path; way
+  gender: m
+  pos: noun
+  tags: [everyday]
+
+- id: es_lugar
+  es: el lugar
+  ipa: el luˈgaɾ
+  en: "place, spot"
+  gender: m
+  pos: noun
+  tags: [everyday]
+
+- id: es_lado
+  es: el lado
+  ipa: el ˈlado
+  en: side (al lado de = next to)
+  gender: m
+  pos: noun
+  tags: [everyday]
+
+- id: es_fondo
+  es: el fondo
+  ipa: el ˈfondo
+  en: end; bottom (al fondo de = at the end of)
+  gender: m
+  pos: noun
+  tags: [everyday]
+
+- id: es_linea
+  es: la línea
+  ipa: la ˈlinea
+  en: line
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_ruido
+  es: el ruido
+  ipa: el ˈrwido
+  en: noise
+  gender: m
+  pos: noun
+  tags: [everyday]
+
+- id: es_luz
+  es: la luz
+  ipa: la luθ
+  en: light
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_voz
+  es: la voz
+  ipa: la boθ
+  en: voice
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_imagen
+  es: la imagen
+  ipa: la iˈmaxen
+  en: "picture, image"
+  gender: f
+  pos: noun
+  tags: [everyday]
+
+- id: es_silencio
+  es: el silencio
+  ipa: el siˈlenθjo
+  en: silence
+  gender: m
+  pos: noun
+  tags: [everyday]
+
+- id: es_cuerpo
+  es: el cuerpo
+  ipa: el ˈkweɾpo
+  en: body
+  gender: m
+  pos: noun
+  tags: [everyday]

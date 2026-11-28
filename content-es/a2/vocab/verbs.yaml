@@ -1,0 +1,272 @@
+- id: es_volver
+  es: volver
+  ipa: bolˈbeɾ
+  en: "to come back, to return"
+  pos: verb
+  tags: [verbs]
+
+- id: es_regresar
+  es: regresar
+  ipa: regɾeˈsaɾ
+  en: "to go back, to come home"
+  pos: verb
+  tags: [verbs]
+
+- id: es_dar_la_vuelta
+  es: dar la vuelta
+  ipa: daɾ la ˈbwelta
+  en: "to turn around, to turn back"
+  pos: verb
+  tags: [verbs]
+
+- id: es_abandonar
+  es: abandonar
+  ipa: abandoˈnaɾ
+  en: "to leave (a place, a person); to give up"
+  pos: verb
+  tags: [verbs]
+
+- id: es_caerse
+  es: caerse
+  ipa: kaˈeɾse
+  en: to fall (over)
+  pos: verb
+  tags: [verbs]
+
+- id: es_convertirse_en
+  es: convertirse en
+  ipa: konbeɾˈtiɾse en
+  en: "to become, to turn into"
+  pos: verb
+  tags: [verbs]
+
+- id: es_morir
+  es: morir
+  ipa: moˈɾiɾ
+  en: to die
+  pos: verb
+  tags: [verbs]
+
+- id: es_seguir
+  es: seguir
+  ipa: seˈgiɾ
+  en: to follow; to carry on
+  pos: verb
+  tags: [verbs]
+
+- id: es_parar
+  es: parar
+  ipa: paˈɾaɾ
+  en: to stop
+  pos: verb
+  tags: [verbs]
+
+- id: es_devolver
+  es: devolver
+  ipa: debolˈbeɾ
+  en: "to give back, to return"
+  pos: verb
+  tags: [verbs]
+
+- id: es_enviar
+  es: enviar
+  ipa: enˈbjaɾ
+  en: to send
+  pos: verb
+  tags: [verbs]
+
+- id: es_regalar
+  es: regalar
+  ipa: regaˈlaɾ
+  en: to give (as a present)
+  pos: verb
+  tags: [verbs]
+
+- id: es_traer
+  es: traer
+  ipa: tɾaˈeɾ
+  en: to bring
+  pos: verb
+  tags: [verbs]
+
+- id: es_recibir
+  es: recibir
+  ipa: reθiˈbiɾ
+  en: to receive
+  pos: verb
+  tags: [verbs]
+
+- id: es_mostrar
+  es: mostrar
+  ipa: mosˈtɾaɾ
+  en: "to show (also: enseñar)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_colocar
+  es: colocar
+  ipa: koloˈkaɾ
+  en: "to place, to put"
+  pos: verb
+  tags: [verbs]
+
+- id: es_dejar
+  es: dejar
+  ipa: deˈxaɾ
+  en: to leave; to let; to lend
+  pos: verb
+  tags: [verbs]
+
+- id: es_guardar
+  es: guardar
+  ipa: gwaɾˈdaɾ
+  en: to keep; to put away
+  pos: verb
+  tags: [verbs]
+
+- id: es_tirar
+  es: tirar
+  ipa: tiˈɾaɾ
+  en: "to throw (away) (Latin America: botar)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_vender
+  es: vender
+  ipa: benˈdeɾ
+  en: to sell
+  pos: verb
+  tags: [verbs]
+
+- id: es_hay_que
+  es: hay que
+  ipa: aj ke
+  en: "you have to, one must (hay que + infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_parecer
+  es: parecer
+  ipa: paɾeˈθeɾ
+  en: to seem
+  pos: verb
+  tags: [verbs]
+
+- id: es_gustar
+  es: gustar
+  ipa: gusˈtaɾ
+  en: "to like, to please (me gusta = I like it)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_imaginar
+  es: imaginar
+  ipa: imaxiˈnaɾ
+  en: to imagine
+  pos: verb
+  tags: [verbs]
+
+- id: es_contar
+  es: contar
+  ipa: konˈtaɾ
+  en: to count; to tell
+  pos: verb
+  tags: [verbs]
+
+- id: es_oir
+  es: oír
+  ipa: oˈiɾ
+  en: to hear
+  pos: verb
+  tags: [verbs]
+
+- id: es_vivir
+  es: vivir
+  ipa: biˈbiɾ
+  en: to live
+  pos: verb
+  tags: [verbs]
+
+- id: es_cambiar
+  es: cambiar
+  ipa: kamˈbjaɾ
+  en: to change
+  pos: verb
+  tags: [verbs]
+
+- id: es_preparar
+  es: preparar
+  ipa: pɾepaˈɾaɾ
+  en: to prepare
+  pos: verb
+  tags: [verbs]
+
+- id: es_sentarse
+  es: sentarse
+  ipa: senˈtaɾse
+  en: to sit down
+  pos: verb
+  tags: [verbs]
+
+- id: es_moverse
+  es: moverse
+  ipa: moˈbeɾse
+  en: to move
+  pos: verb
+  tags: [verbs]
+
+- id: es_empujar
+  es: empujar
+  ipa: empuˈxaɾ
+  en: to push
+  pos: verb
+  tags: [verbs]
+
+- id: es_tocar
+  es: tocar
+  ipa: toˈkaɾ
+  en: to touch; to play (an instrument)
+  pos: verb
+  tags: [verbs]
+
+- id: es_girar
+  es: girar
+  ipa: xiˈɾaɾ
+  en: to turn
+  pos: verb
+  tags: [verbs]
+
+- id: es_esconder
+  es: esconder
+  ipa: eskonˈdeɾ
+  en: to hide
+  pos: verb
+  tags: [verbs]
+
+- id: es_servir
+  es: servir
+  ipa: seɾˈbiɾ
+  en: to serve
+  pos: verb
+  tags: [verbs]
+
+- id: es_retomar
+  es: retomar
+  ipa: retoˈmaɾ
+  en: "to take up again, to resume"
+  pos: verb
+  tags: [verbs]
+
+- id: es_quedar
+  es: quedar
+  ipa: keˈdaɾ
+  en: "to meet up (quedar con alguien, Spain)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_saludar
+  es: saludar
+  ipa: saluˈdaɾ
+  en: "to greet, to say hello to"
+  pos: verb
+  tags: [verbs]

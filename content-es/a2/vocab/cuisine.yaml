@@ -1,0 +1,134 @@
+- id: es_cocinar
+  es: cocinar
+  ipa: koθiˈnaɾ
+  en: to cook
+  pos: verb
+  tags: [cooking]
+
+- id: es_receta
+  es: la receta
+  ipa: la reˈθeta
+  en: recipe
+  gender: f
+  pos: noun
+  tags: [cooking]
+
+- id: es_olla
+  es: la olla
+  ipa: la ˈoʝa
+  en: "pot, saucepan"
+  gender: f
+  pos: noun
+  tags: [cooking]
+
+- id: es_horno
+  es: el horno
+  ipa: el ˈoɾno
+  en: oven
+  gender: m
+  pos: noun
+  tags: [cooking]
+
+- id: es_cuchillo
+  es: el cuchillo
+  ipa: el kuˈtʃiʝo
+  en: knife
+  gender: m
+  pos: noun
+  tags: [cooking]
+
+- id: es_cuenco
+  es: el cuenco
+  ipa: el ˈkwenko
+  en: "bowl (Latin America: el tazón)"
+  gender: m
+  pos: noun
+  tags: [cooking]
+
+- id: es_vaso
+  es: el vaso
+  ipa: el ˈbaso
+  en: glass (for drinking)
+  gender: m
+  pos: noun
+  tags: [cooking]
+
+- id: es_cuchara
+  es: la cuchara
+  ipa: la kuˈtʃaɾa
+  en: spoon
+  gender: f
+  pos: noun
+  tags: [cooking]
+
+- id: es_anadir
+  es: añadir
+  ipa: aɲaˈdiɾ
+  en: "to add (Latin America: agregar)"
+  pos: verb
+  tags: [cooking]
+
+- id: es_mezclar
+  es: mezclar
+  ipa: meθˈklaɾ
+  en: to mix
+  pos: verb
+  tags: [cooking]
+
+- id: es_cortar
+  es: cortar
+  ipa: koɾˈtaɾ
+  en: to cut
+  pos: verb
+  tags: [cooking]
+
+- id: es_pelar
+  es: pelar
+  ipa: peˈlaɾ
+  en: to peel
+  pos: verb
+  tags: [cooking]
+
+- id: es_hornear
+  es: hornear
+  ipa: oɾneˈaɾ
+  en: to bake
+  pos: verb
+  tags: [cooking]
+
+- id: es_hervir
+  es: hervir
+  ipa: eɾˈbiɾ
+  en: to boil
+  pos: verb
+  tags: [cooking]
+
+- id: es_sarten
+  es: la sartén
+  ipa: la saɾˈten
+  en: frying pan
+  gender: f
+  pos: noun
+  tags: [cooking]
+
+- id: es_ingrediente
+  es: el ingrediente
+  ipa: el ingɾeˈdjente
+  en: ingredient
+  gender: m
+  pos: noun
+  tags: [cooking]
+
+- id: es_salar
+  es: salar
+  ipa: saˈlaɾ
+  en: to add salt
+  pos: verb
+  tags: [cooking]
+
+- id: es_probar
+  es: probar
+  ipa: pɾoˈbaɾ
+  en: "to taste, to try"
+  pos: verb
+  tags: [cooking]

@@ -1,0 +1,126 @@
+- id: es_contento
+  es: contento
+  ipa: konˈtento
+  en: "happy, pleased"
+  pos: adjective
+  tags: [feelings]
+
+- id: es_triste
+  es: triste
+  ipa: ˈtɾiste
+  en: sad
+  pos: adjective
+  tags: [feelings]
+
+- id: es_cansado
+  es: cansado
+  ipa: kanˈsado
+  en: tired
+  pos: adjective
+  tags: [feelings]
+
+- id: es_feliz
+  es: feliz
+  ipa: feˈliθ
+  en: happy
+  pos: adjective
+  tags: [feelings]
+
+- id: es_enfadado
+  es: enfadado
+  ipa: enfaˈdado
+  en: "angry (Latin America: enojado)"
+  pos: adjective
+  tags: [feelings]
+
+- id: es_miedo
+  es: el miedo
+  ipa: el ˈmjedo
+  en: fear (tener miedo = to be afraid)
+  gender: m
+  pos: noun
+  tags: [feelings]
+
+- id: es_encantar
+  es: encantar
+  ipa: enkanˈtaɾ
+  en: to love (me encanta = I love it)
+  pos: verb
+  tags: [feelings]
+
+- id: es_odiar
+  es: odiar
+  ipa: oˈdjaɾ
+  en: to hate
+  pos: verb
+  tags: [feelings]
+
+- id: es_pensar
+  es: pensar
+  ipa: penˈsaɾ
+  en: to think
+  pos: verb
+  tags: [feelings]
+
+- id: es_molestar
+  es: molestar
+  ipa: molesˈtaɾ
+  en: to bother (me molesta = it bothers me)
+  pos: verb
+  tags: [feelings]
+
+- id: es_preocupado
+  es: preocupado
+  ipa: pɾeokuˈpado
+  en: worried
+  pos: adjective
+  tags: [feelings]
+
+- id: es_sorprendido
+  es: sorprendido
+  ipa: soɾpɾenˈdido
+  en: surprised
+  pos: adjective
+  tags: [feelings]
+
+- id: es_aburrido
+  es: aburrido
+  ipa: abuˈrido
+  en: bored (estar aburrido); boring (ser aburrido)
+  pos: adjective
+  tags: [feelings]
+
+- id: es_orgulloso
+  es: orgulloso
+  ipa: oɾguˈʝoso
+  en: proud
+  pos: adjective
+  tags: [feelings]
+
+- id: es_celoso
+  es: celoso
+  ipa: θeˈloso
+  en: jealous
+  pos: adjective
+  tags: [feelings]
+
+- id: es_reir
+  es: reír
+  ipa: reˈiɾ
+  en: to laugh
+  pos: verb
+  tags: [feelings]
+
+- id: es_llorar
+  es: llorar
+  ipa: ʝoˈɾaɾ
+  en: to cry
+  pos: verb
+  tags: [feelings]
+
+- id: es_sonreir
+  es: sonreír
+  ipa: sonreˈiɾ
+  en: to smile
+  pos: verb
+  tags: [feelings]

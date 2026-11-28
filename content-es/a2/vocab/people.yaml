@@ -1,0 +1,147 @@
+- id: es_delgado
+  es: delgado
+  ipa: delˈgado
+  en: "slim, thin"
+  pos: adjective
+  tags: [people]
+
+- id: es_gordo
+  es: gordo
+  ipa: ˈgoɾdo
+  en: fat
+  pos: adjective
+  tags: [people]
+
+- id: es_calvo
+  es: calvo
+  ipa: ˈkalbo
+  en: bald
+  pos: adjective
+  tags: [people]
+
+- id: es_barba
+  es: la barba
+  ipa: la ˈbaɾba
+  en: beard
+  gender: f
+  pos: noun
+  tags: [people]
+
+- id: es_gafas
+  es: las gafas
+  ipa: las ˈgafas
+  en: "glasses (Latin America: los lentes)"
+  gender: f
+  pos: noun
+  tags: [people]
+
+- id: es_amable
+  es: amable
+  ipa: aˈmable
+  en: kind
+  pos: adjective
+  tags: [people]
+
+- id: es_educado
+  es: educado
+  ipa: eduˈkado
+  en: polite (not "educated")
+  pos: adjective
+  tags: [people]
+
+- id: es_timido
+  es: tímido
+  ipa: ˈtimido
+  en: shy
+  pos: adjective
+  tags: [people]
+
+- id: es_hablador
+  es: hablador
+  ipa: ablaˈdoɾ
+  en: talkative
+  pos: adjective
+  tags: [people]
+
+- id: es_gracioso
+  es: gracioso
+  ipa: gɾaˈθjoso
+  en: funny
+  pos: adjective
+  tags: [people]
+
+- id: es_serio
+  es: serio
+  ipa: ˈseɾjo
+  en: serious
+  pos: adjective
+  tags: [people]
+
+- id: es_perezoso
+  es: perezoso
+  ipa: peɾeˈθoso
+  en: "lazy (Spain also: vago)"
+  pos: adjective
+  tags: [people]
+
+- id: es_valiente
+  es: valiente
+  ipa: baˈljente
+  en: brave
+  pos: adjective
+  tags: [people]
+
+- id: es_generoso
+  es: generoso
+  ipa: xeneˈɾoso
+  en: generous
+  pos: adjective
+  tags: [people]
+
+- id: es_honrado
+  es: honrado
+  ipa: onˈrado
+  en: "honest (also: honesto)"
+  pos: adjective
+  tags: [people]
+
+- id: es_paciente
+  es: paciente
+  ipa: paˈθjente
+  en: patient
+  pos: adjective
+  tags: [people]
+
+- id: es_curioso
+  es: curioso
+  ipa: kuˈɾjoso
+  en: curious
+  pos: adjective
+  tags: [people]
+
+- id: es_simpatico
+  es: simpático
+  ipa: simˈpatiko
+  en: "nice, friendly"
+  pos: adjective
+  tags: [people]
+
+- id: es_amigo
+  es: el amigo
+  ipa: el aˈmigo
+  en: friend
+  gender: mf
+  fem: la amiga
+  fem_ipa: la aˈmiga
+  pos: noun
+  tags: [people]
+
+- id: es_novio
+  es: el novio
+  ipa: el ˈnobjo
+  en: boyfriend; groom
+  gender: mf
+  fem: la novia
+  fem_ipa: la ˈnobja
+  pos: noun
+  tags: [people]

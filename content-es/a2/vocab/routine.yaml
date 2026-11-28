@@ -1,0 +1,131 @@
+- id: es_levantarse
+  es: levantarse
+  ipa: lebanˈtaɾse
+  en: to get up
+  pos: verb
+  tags: [routine]
+
+- id: es_lavarse
+  es: lavarse
+  ipa: laˈbaɾse
+  en: to wash (oneself)
+  pos: verb
+  tags: [routine]
+
+- id: es_acostarse
+  es: acostarse
+  ipa: akosˈtaɾse
+  en: to go to bed
+  pos: verb
+  tags: [routine]
+
+- id: es_despertarse
+  es: despertarse
+  ipa: despeɾˈtaɾse
+  en: to wake up
+  pos: verb
+  tags: [routine]
+
+- id: es_vestirse
+  es: vestirse
+  ipa: besˈtiɾse
+  en: to get dressed
+  pos: verb
+  tags: [routine]
+
+- id: es_dormir
+  es: dormir
+  ipa: doɾˈmiɾ
+  en: to sleep
+  pos: verb
+  tags: [routine]
+
+- id: es_despertador
+  es: el despertador
+  ipa: el despeɾtaˈdoɾ
+  en: alarm clock
+  gender: m
+  pos: noun
+  tags: [routine]
+
+- id: es_siesta
+  es: la siesta
+  ipa: la ˈsjesta
+  en: "nap, siesta"
+  gender: f
+  pos: noun
+  tags: [routine]
+
+- id: es_temprano
+  es: temprano
+  ipa: temˈpɾano
+  en: early
+  pos: adverb
+  tags: [routine]
+
+- id: es_a_tiempo
+  es: a tiempo
+  ipa: a ˈtjempo
+  en: on time
+  pos: phrase
+  tags: [routine]
+
+- id: es_cepillarse
+  es: cepillarse
+  ipa: θepiˈʝaɾse
+  en: to brush (cepillarse los dientes)
+  pos: verb
+  tags: [routine]
+
+- id: es_ducharse
+  es: ducharse
+  ipa: duˈtʃaɾse
+  en: to shower
+  pos: verb
+  tags: [routine]
+
+- id: es_desayuno
+  es: el desayuno
+  ipa: el desaˈʝuno
+  en: breakfast
+  gender: m
+  pos: noun
+  tags: [routine]
+
+- id: es_comida
+  es: la comida
+  ipa: la koˈmida
+  en: "lunch (Spain, around 2 pm); food (Latin America: el almuerzo)"
+  gender: f
+  pos: noun
+  tags: [routine]
+
+- id: es_cena
+  es: la cena
+  ipa: la ˈθena
+  en: dinner
+  gender: f
+  pos: noun
+  tags: [routine]
+
+- id: es_descansar
+  es: descansar
+  ipa: deskanˈsaɾ
+  en: to rest
+  pos: verb
+  tags: [routine]
+
+- id: es_darse_prisa
+  es: darse prisa
+  ipa: ˈdaɾse ˈpɾisa
+  en: "to hurry (Latin America: apurarse)"
+  pos: verb
+  tags: [routine]
+
+- id: es_costumbre
+  es: la costumbre
+  ipa: la kosˈtumbɾe
+  en: "habit, custom"
+  gender: f
+  pos: noun
+  tags: [routine]

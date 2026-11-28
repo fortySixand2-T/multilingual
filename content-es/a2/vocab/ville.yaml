@@ -1,0 +1,103 @@
+- id: es_correos
+  es: Correos
+  ipa: koˈreos
+  en: the post office (in Spain)
+  gender: m
+  pos: noun
+  tags: [services]
+
+- id: es_ayuntamiento
+  es: el ayuntamiento
+  ipa: el aʝuntaˈmjento
+  en: "town hall, council"
+  gender: m
+  pos: noun
+  tags: [services]
+
+- id: es_biblioteca
+  es: la biblioteca
+  ipa: la bibljoˈteka
+  en: library
+  gender: f
+  pos: noun
+  tags: [services]
+
+- id: es_comisaria
+  es: la comisaría
+  ipa: la komisaˈɾia
+  en: police station
+  gender: f
+  pos: noun
+  tags: [services]
+
+- id: es_mercado
+  es: el mercado
+  ipa: el meɾˈkado
+  en: market
+  gender: m
+  pos: noun
+  tags: [services]
+
+- id: es_iglesia
+  es: la iglesia
+  ipa: la iˈglesja
+  en: church
+  gender: f
+  pos: noun
+  tags: [services]
+
+- id: es_museo
+  es: el museo
+  ipa: el muˈseo
+  en: museum
+  gender: m
+  pos: noun
+  tags: [services]
+
+- id: es_parque
+  es: el parque
+  ipa: el ˈpaɾke
+  en: park
+  gender: m
+  pos: noun
+  tags: [services]
+
+- id: es_colegio
+  es: el colegio
+  ipa: el koˈlexjo
+  en: school (primary/secondary)
+  gender: m
+  pos: noun
+  tags: [services]
+
+- id: es_centro
+  es: el centro
+  ipa: el ˈθentɾo
+  en: town centre
+  gender: m
+  pos: noun
+  tags: [services]
+
+- id: es_barrio
+  es: el barrio
+  ipa: el ˈbarjo
+  en: "neighbourhood, district"
+  gender: m
+  pos: noun
+  tags: [services]
+
+- id: es_panaderia
+  es: la panadería
+  ipa: la panadeˈɾia
+  en: bakery
+  gender: f
+  pos: noun
+  tags: [services]
+
+- id: es_quiosco
+  es: el quiosco
+  ipa: el ˈkjosko
+  en: "newsstand, kiosk"
+  gender: m
+  pos: noun
+  tags: [services]

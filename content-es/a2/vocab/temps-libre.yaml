@@ -1,0 +1,135 @@
+- id: es_ocio
+  es: el ocio
+  ipa: el ˈoθjo
+  en: "leisure, free time"
+  gender: m
+  pos: noun
+  tags: [hobbies]
+
+- id: es_deporte
+  es: el deporte
+  ipa: el deˈpoɾte
+  en: sport
+  gender: m
+  pos: noun
+  tags: [hobbies]
+
+- id: es_musica
+  es: la música
+  ipa: la ˈmusika
+  en: music
+  gender: f
+  pos: noun
+  tags: [hobbies]
+
+- id: es_pelicula
+  es: la película
+  ipa: la peˈlikula
+  en: "film, movie"
+  gender: f
+  pos: noun
+  tags: [hobbies]
+
+- id: es_libro
+  es: el libro
+  ipa: el ˈlibɾo
+  en: book
+  gender: m
+  pos: noun
+  tags: [hobbies]
+
+- id: es_jugar
+  es: jugar
+  ipa: xuˈgaɾ
+  en: "to play (a game, a sport)"
+  pos: verb
+  tags: [hobbies]
+
+- id: es_nadar
+  es: nadar
+  ipa: naˈdaɾ
+  en: to swim
+  pos: verb
+  tags: [hobbies]
+
+- id: es_bailar
+  es: bailar
+  ipa: bajˈlaɾ
+  en: to dance
+  pos: verb
+  tags: [hobbies]
+
+- id: es_cantar
+  es: cantar
+  ipa: kanˈtaɾ
+  en: to sing
+  pos: verb
+  tags: [hobbies]
+
+- id: es_paseo
+  es: el paseo
+  ipa: el paˈseo
+  en: "walk, stroll (dar un paseo)"
+  gender: m
+  pos: noun
+  tags: [hobbies]
+
+- id: es_pintar
+  es: pintar
+  ipa: pinˈtaɾ
+  en: to paint
+  pos: verb
+  tags: [hobbies]
+
+- id: es_dibujar
+  es: dibujar
+  ipa: dibuˈxaɾ
+  en: to draw
+  pos: verb
+  tags: [hobbies]
+
+- id: es_viajar
+  es: viajar
+  ipa: bjaˈxaɾ
+  en: to travel
+  pos: verb
+  tags: [hobbies]
+
+- id: es_pescar
+  es: pescar
+  ipa: pesˈkaɾ
+  en: to fish
+  pos: verb
+  tags: [hobbies]
+
+- id: es_fotografia
+  es: la fotografía
+  ipa: la fotogɾaˈfia
+  en: photography
+  gender: f
+  pos: noun
+  tags: [hobbies]
+
+- id: es_juego
+  es: el juego
+  ipa: el ˈxwego
+  en: game
+  gender: m
+  pos: noun
+  tags: [hobbies]
+
+- id: es_equipo
+  es: el equipo
+  ipa: el eˈkipo
+  en: team
+  gender: m
+  pos: noun
+  tags: [hobbies]
+
+- id: es_concierto
+  es: el concierto
+  ipa: el konˈθjeɾto
+  en: concert
+  gender: m
+  pos: noun
+  tags: [hobbies]

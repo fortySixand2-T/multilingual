@@ -1,0 +1,143 @@
+- id: es_casa
+  es: la casa
+  ipa: la ˈkasa
+  en: house; home
+  gender: f
+  pos: noun
+  tags: [home]
+
+- id: es_piso
+  es: el piso
+  ipa: el ˈpiso
+  en: "flat, apartment (Latin America: el departamento)"
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_dormitorio
+  es: el dormitorio
+  ipa: el doɾmiˈtoɾjo
+  en: bedroom
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_salon
+  es: el salón
+  ipa: el saˈlon
+  en: living room
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_pasillo
+  es: el pasillo
+  ipa: el paˈsiʝo
+  en: "hallway, corridor"
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_jardin
+  es: el jardín
+  ipa: el xaɾˈdin
+  en: garden
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_puerta
+  es: la puerta
+  ipa: la ˈpweɾta
+  en: door
+  gender: f
+  pos: noun
+  tags: [home]
+
+- id: es_ventana
+  es: la ventana
+  ipa: la benˈtana
+  en: window
+  gender: f
+  pos: noun
+  tags: [home]
+
+- id: es_alquiler
+  es: el alquiler
+  ipa: el alkiˈleɾ
+  en: rent
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_mueble
+  es: el mueble
+  ipa: el ˈmweble
+  en: piece of furniture
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_cocina
+  es: la cocina
+  ipa: la koˈθina
+  en: kitchen
+  gender: f
+  pos: noun
+  tags: [home]
+
+- id: es_escalera
+  es: la escalera
+  ipa: la eskaˈleɾa
+  en: stairs
+  gender: f
+  pos: noun
+  tags: [home]
+
+- id: es_tejado
+  es: el tejado
+  ipa: el teˈxado
+  en: roof
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_pared
+  es: la pared
+  ipa: la paˈɾed
+  en: wall (of a room)
+  gender: f
+  pos: noun
+  tags: [home]
+
+- id: es_llave
+  es: la llave
+  ipa: la ˈʝabe
+  en: key
+  gender: f
+  pos: noun
+  tags: [home]
+
+- id: es_cama
+  es: la cama
+  ipa: la ˈkama
+  en: bed
+  gender: f
+  pos: noun
+  tags: [home]
+
+- id: es_sofa
+  es: el sofá
+  ipa: el soˈfa
+  en: sofa
+  gender: m
+  pos: noun
+  tags: [home]
+
+- id: es_planta
+  es: la planta
+  ipa: la ˈplanta
+  en: "floor, storey"
+  gender: f
+  pos: noun
+  tags: [home]

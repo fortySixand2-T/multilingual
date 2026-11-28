@@ -1,0 +1,62 @@
+- id: es_seguro
+  es: seguro
+  ipa: seˈguɾo
+  en: sure; safe (estar seguro de = to be sure of)
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_justo
+  es: justo
+  ipa: ˈxusto
+  en: fair; just right (justo a tiempo = just in time)
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_loco
+  es: loco
+  ipa: ˈloko
+  en: crazy (estar loco por = to be mad about)
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_duro
+  es: duro
+  ipa: ˈduɾo
+  en: hard (not soft); tough
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_sencillo
+  es: sencillo
+  ipa: senˈθiʝo
+  en: "simple, easy (also: simple)"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_cierto
+  es: cierto
+  ipa: ˈθjeɾto
+  en: "true, certain (es cierto = it's true)"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_igual
+  es: igual
+  ipa: iˈgwal
+  en: "the same, alike (es igual = it doesn't matter)"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_peor
+  es: peor
+  ipa: peˈoɾ
+  en: worse; worst (mejor = better)
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_bajo
+  es: bajo
+  ipa: ˈbaxo
+  en: low; short (person)
+  pos: adjective
+  tags: [adjectives]

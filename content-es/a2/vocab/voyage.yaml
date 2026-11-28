@@ -1,0 +1,142 @@
+- id: es_viaje
+  es: el viaje
+  ipa: el ˈbjaxe
+  en: "trip, journey"
+  gender: m
+  pos: noun
+  tags: [travel]
+
+- id: es_vacaciones
+  es: las vacaciones
+  ipa: las bakaˈθjones
+  en: "holidays, vacation"
+  gender: f
+  pos: noun
+  tags: [travel]
+
+- id: es_maleta
+  es: la maleta
+  ipa: la maˈleta
+  en: "suitcase (Latin America: la valija)"
+  gender: f
+  pos: noun
+  tags: [travel]
+
+- id: es_hotel
+  es: el hotel
+  ipa: el oˈtel
+  en: hotel
+  gender: m
+  pos: noun
+  tags: [travel]
+
+- id: es_aeropuerto
+  es: el aeropuerto
+  ipa: el aeɾoˈpweɾto
+  en: airport
+  gender: m
+  pos: noun
+  tags: [travel]
+
+- id: es_pasaporte
+  es: el pasaporte
+  ipa: el pasaˈpoɾte
+  en: passport
+  gender: m
+  pos: noun
+  tags: [travel]
+
+- id: es_playa
+  es: la playa
+  ipa: la ˈplaʝa
+  en: beach
+  gender: f
+  pos: noun
+  tags: [travel]
+
+- id: es_visitar
+  es: visitar
+  ipa: bisiˈtaɾ
+  en: to visit
+  pos: verb
+  tags: [travel]
+
+- id: es_reservar
+  es: reservar
+  ipa: reseɾˈbaɾ
+  en: to book
+  pos: verb
+  tags: [travel]
+
+- id: es_irse
+  es: irse
+  ipa: ˈiɾse
+  en: "to leave, to go away (me voy = I'm off)"
+  pos: verb
+  tags: [travel]
+
+- id: es_frontera
+  es: la frontera
+  ipa: la fɾonˈteɾa
+  en: border
+  gender: f
+  pos: noun
+  tags: [travel]
+
+- id: es_aduana
+  es: la aduana
+  ipa: la aˈdwana
+  en: customs
+  gender: f
+  pos: noun
+  tags: [travel]
+
+- id: es_recuerdo
+  es: el recuerdo
+  ipa: el reˈkweɾdo
+  en: souvenir; memory
+  gender: m
+  pos: noun
+  tags: [travel]
+
+- id: es_guia
+  es: el guía
+  ipa: el ˈgia
+  en: guide (person; la guía = guidebook)
+  gender: mf
+  fem: la guía
+  fem_ipa: la ˈgia
+  pos: noun
+  tags: [travel]
+
+- id: es_itinerario
+  es: el itinerario
+  ipa: el itineˈɾaɾjo
+  en: "itinerary, route"
+  gender: m
+  pos: noun
+  tags: [travel]
+
+- id: es_estancia
+  es: la estancia
+  ipa: la esˈtanθja
+  en: "stay (Latin America: la estadía)"
+  gender: f
+  pos: noun
+  tags: [travel]
+
+- id: es_salida
+  es: la salida
+  ipa: la saˈlida
+  en: departure; exit
+  gender: f
+  pos: noun
+  tags: [travel]
+
+- id: es_llegada
+  es: la llegada
+  ipa: la ʝeˈgada
+  en: arrival
+  gender: f
+  pos: noun
+  tags: [travel]

@@ -1,0 +1,102 @@
+- id: es_ordenador
+  es: el ordenador
+  ipa: el oɾdenaˈdoɾ
+  en: "computer (Latin America: la computadora)"
+  gender: m
+  pos: noun
+  tags: [tech]
+
+- id: es_movil
+  es: el móvil
+  ipa: el ˈmobil
+  en: "mobile phone (Latin America: el celular)"
+  gender: m
+  pos: noun
+  tags: [tech]
+
+- id: es_internet
+  es: internet
+  ipa: inteɾˈnet
+  en: the internet
+  gender: m
+  pos: noun
+  tags: [tech]
+
+- id: es_correo_electronico
+  es: el correo electrónico
+  ipa: el koˈreo elekˈtɾoniko
+  en: email
+  gender: m
+  pos: noun
+  tags: [tech]
+
+- id: es_pagina_web
+  es: la página web
+  ipa: la ˈpaxina web
+  en: website
+  gender: f
+  pos: noun
+  tags: [tech]
+
+- id: es_contrasena
+  es: la contraseña
+  ipa: la kontɾaˈseɲa
+  en: password
+  gender: f
+  pos: noun
+  tags: [tech]
+
+- id: es_pantalla
+  es: la pantalla
+  ipa: la panˈtaʝa
+  en: screen
+  gender: f
+  pos: noun
+  tags: [tech]
+
+- id: es_teclado
+  es: el teclado
+  ipa: el teˈklado
+  en: keyboard
+  gender: m
+  pos: noun
+  tags: [tech]
+
+- id: es_raton
+  es: el ratón
+  ipa: el raˈton
+  en: mouse
+  gender: m
+  pos: noun
+  tags: [tech]
+
+- id: es_archivo
+  es: el archivo
+  ipa: el aɾˈtʃibo
+  en: file
+  gender: m
+  pos: noun
+  tags: [tech]
+
+- id: es_red
+  es: la red
+  ipa: la red
+  en: network (las redes sociales = social media)
+  gender: f
+  pos: noun
+  tags: [tech]
+
+- id: es_aplicacion
+  es: la aplicación
+  ipa: la aplikaˈθjon
+  en: app
+  gender: f
+  pos: noun
+  tags: [tech]
+
+- id: es_descargar
+  es: descargar
+  ipa: deskaɾˈgaɾ
+  en: to download
+  pos: verb
+  tags: [tech]
