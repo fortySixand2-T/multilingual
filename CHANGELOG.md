@@ -839,3 +839,11 @@
 - [2026-11-28] Modified: scripts/gen_audio.py — Pack-aware tree, word field and macOS voices
 - [2026-11-28] Created: scripts/check_parity.py, tests/test_parity.py — French/Spanish similarity gates (layout, schema, drift) + parity table
 - [2026-11-28] Created: content-es/README.md — Spanish content tree scaffold
+- [2026-11-28] Modified: app/lang/__init__.py — Added `locale` (BCP-47) and `ui` (target-language placeholders) fields to LanguagePack for fr and es
+- [2026-11-28] Modified: app/api/health.py — /health reports the active language pack (code, name, locale, ui)
+- [2026-11-28] Created: tests/test_health.py — /health language payload for the fr and es packs
+- [2026-11-28] Created: web/src/language.tsx — LanguageProvider/useLanguage: language pack from /health, French default
+- [2026-11-28] Created: web/src/language.test.tsx — Spanish payload switches labels/locale; French unchanged
+- [2026-11-28] Modified: web/src/api.ts — Language type and api.health()
+- [2026-11-28] Modified: web/src/main.tsx — Wrapped the app in LanguageProvider
+- [2026-11-28] Modified: web/src/screens/{MyDeck,Speaking,Lesson,WritingTask}.tsx — Language name and target-language placeholders from the pack
