@@ -32,6 +32,8 @@ class LanguagePack:
     # future shared DB keys every content row by id, so packs must never collide.
     # "" = unprefixed (French, which predates packs).
     id_prefix: str
+    # Target-language UI copy the SPA shows (input placeholders), by key.
+    ui: dict[str, str]
 
     @property
     def content_root(self) -> Path:
@@ -57,6 +59,12 @@ PACKS: dict[str, LanguagePack] = {
         say_voices={"qc": "Amélie", "fr": "Jacques"},
         default_accent="qc",
         id_prefix="",
+        ui={
+            "lookup_example": "e.g. épanouissement",
+            "type_here": "écrivez ici…",
+            "translate_here": "traduisez…",
+            "answer_here": "Écrivez votre réponse ici…",
+        },
     ),
     "es": LanguagePack(
         code="es",
@@ -67,6 +75,12 @@ PACKS: dict[str, LanguagePack] = {
         say_voices={"es": "Mónica", "mx": "Paulina"},
         default_accent="es",
         id_prefix="es",
+        ui={
+            "lookup_example": "e.g. madrugada",
+            "type_here": "escribe aquí…",
+            "translate_here": "traduce…",
+            "answer_here": "Escribe tu respuesta aquí…",
+        },
     ),
 }
 

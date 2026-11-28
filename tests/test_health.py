@@ -4,6 +4,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.config.settings import get_settings
+from app.lang import get_pack
 from app.main import create_app
 
 
@@ -22,4 +23,7 @@ def test_health_reports_the_active_language_pack(monkeypatch, code, expected):
     finally:
         get_settings.cache_clear()
     assert res.status_code == 200
-    assert res.json()["language"] == expected
+    lang = res.json()["language"]
+    assert {k: lang[k] for k in expected} == expected
+    # Every pack fills the same UI keys, so the SPA never falls back to French copy.
+    assert set(lang["ui"]) == set(get_pack("fr").ui)

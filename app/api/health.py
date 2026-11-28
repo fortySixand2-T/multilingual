@@ -19,5 +19,10 @@ def health(request: Request) -> dict:
         "profiles": state.ai_router.profiles(),
         "cache": cache.name if cache is not None else None,
         # The SPA reads its language labels from here (web/src/language.tsx).
-        "language": {"code": pack.code, "name": pack.name, "locale": pack.locale},
+        "language": {
+            "code": pack.code,
+            "name": pack.name,
+            "locale": pack.locale,
+            "ui": pack.ui,
+        },
     }
