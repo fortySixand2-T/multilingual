@@ -3,7 +3,7 @@ title: "At work"
 grammar_point: "talking about your job: trabajo en una oficina, trabajo de camarero"
 grammar_category: "Expressions & communication"
 est_minutes: 5
-new_vocab: [es_trabajo, es_oficina, es_companero_de_trabajo, es_reunion, es_empleo]
+new_vocab: [es_trabajo, es_oficina, es_companero, es_reunion, es_empleo]
 pass_threshold: 8.0
 exercises:
   - id: es-travail-a2-01.e1

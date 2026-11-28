@@ -14,13 +14,13 @@
   pos: noun
   tags: [work]
 
-- id: es_companero_de_trabajo
-  es: el compañero de trabajo
-  ipa: el kompaˈɲeɾo de tɾaˈbaxo
-  en: "colleague, co-worker"
+- id: es_companero
+  es: el compañero
+  ipa: el kompaˈɲeɾo
+  en: "colleague, co-worker (in full: compañero de trabajo)"
   gender: mf
-  fem: la compañera de trabajo
-  fem_ipa: la kompaˈɲeɾa de tɾaˈbaxo
+  fem: la compañera
+  fem_ipa: la kompaˈɲeɾa
   pos: noun
   tags: [work]
 
