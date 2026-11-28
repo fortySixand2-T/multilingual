@@ -7,6 +7,8 @@ and TTS_BACKEND=piper. Vendor adapters are imported lazily.
 
 from __future__ import annotations
 
+from app.lang import current_pack
+
 _OFF = {"disabled", "none", ""}
 
 
@@ -32,5 +34,5 @@ def build_tts(settings):
     if backend == "piper":
         from app.ai.adapters.piper_adapter import PiperAdapter
 
-        return PiperAdapter(voice_model=settings.piper_voice)
+        return PiperAdapter(voice_model=settings.piper_voice or current_pack().piper_voice)
     raise ValueError(f"unknown tts backend '{backend}' (have: piper, disabled)")

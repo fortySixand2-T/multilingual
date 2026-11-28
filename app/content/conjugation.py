@@ -13,7 +13,8 @@ import functools
 import gzip
 from pathlib import Path
 
-_PATH = Path(__file__).resolve().parent / "data" / "fr_conj.tsv.gz"
+from app.lang import current_pack
+
 PERSONS = ("je", "tu", "il / elle / on", "nous", "vous", "ils / elles")
 _REFLEXIVE = ("me", "te", "se", "nous", "vous", "se")
 _VOWELS = tuple("aeiouyâàéèêëîïôûùœh")
@@ -21,12 +22,17 @@ IMPERSONAL = {"falloir", "valoir mieux", "pleuvoir", "neiger"}
 _H_ASPIRÉ = {"haïr", "hurler", "heurter", "hausser", "hacher", "harceler", "hâter", "hanter"}
 
 
-@functools.cache
 def _table() -> dict[str, tuple[str, ...]]:
-    """{infinitive: six present forms}, "" for a person the verb has none for."""
-    if not _PATH.exists():
+    """{infinitive: six present forms}, "" for a person the verb has none for; empty
+    for a language pack with no lexicon."""
+    return _load(current_pack().lexicon_path("conj.tsv.gz"))
+
+
+@functools.cache
+def _load(path: Path | None) -> dict[str, tuple[str, ...]]:
+    if not (path and path.exists()):
         return {}
-    with gzip.open(_PATH, "rt", encoding="utf-8") as f:
+    with gzip.open(path, "rt", encoding="utf-8") as f:
         return {w: tuple(rest) for w, *rest in (line.rstrip("\n").split("\t") for line in f)}
 
 

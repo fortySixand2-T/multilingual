@@ -27,6 +27,7 @@ import anyio
 
 from app.ai.interfaces import LLMResult, Msg
 from app.content.enrich import strip_leading_article
+from app.lang import current_pack
 
 _FORMS_PROFILE = "vocab_forms"
 _EXAMPLES_PROFILE = "vocab_examples"
@@ -278,16 +279,18 @@ async def generate_forms(
 
 # --- examples -----------------------------------------------------------------
 
-_EXAMPLES_SYSTEM = (
-    "You are a French tutor writing example sentences for a learner (CEFR A2–B1). "
-    "Given a French word and its English gloss, return short natural example "
-    "sentences that USE the word, as STRICT JSON only, no prose:\n"
-    '{"examples": [{"fr": "...", "en": "..."}]}\n'
-    "Each `fr` is one French sentence (8–14 words, everyday register) that clearly "
-    "uses the given word; each `en` is a faithful English translation. Vary the "
-    "sentences you produce — different subjects, tenses and situations. If the user "
-    "lists sentences to avoid, do NOT repeat or lightly reword them."
-)
+
+def _examples_system(language: str) -> str:
+    return (
+        f"You are a {language} tutor writing example sentences for a learner (CEFR A2–B1). "
+        f"Given a {language} word and its English gloss, return short natural example "
+        "sentences that USE the word, as STRICT JSON only, no prose:\n"
+        '{"examples": [{"fr": "...", "en": "..."}]}\n'
+        f"Each `fr` is one {language} sentence (8–14 words, everyday register) that clearly "
+        "uses the given word; each `en` is a faithful English translation. Vary the "
+        "sentences you produce — different subjects, tenses and situations. If the user "
+        "lists sentences to avoid, do NOT repeat or lightly reword them."
+    )
 
 
 def _parse_examples(text: str) -> list[dict]:
@@ -337,7 +340,7 @@ async def generate_examples(
         functools.partial(
             router.run,
             _EXAMPLES_PROFILE,
-            system=_EXAMPLES_SYSTEM,
+            system=_examples_system(current_pack().name),
             messages=[Msg("user", prompt)],
             temperature=0.9,  # variety over determinism — new sentences each press
             max_tokens=max_tokens,

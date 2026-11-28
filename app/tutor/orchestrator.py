@@ -23,6 +23,7 @@ import anyio
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.interfaces import Msg
+from app.lang import read_prompt
 from app.usage.service import add_usage, tokens_used_today
 
 _PROMPT_DIR = Path(__file__).parent / "prompts"
@@ -30,9 +31,6 @@ _PROMPT_DIR = Path(__file__).parent / "prompts"
 # (every level forbids open conversation / free-form production); the profile lets
 # providers be tuned per level. Levels beyond b2 aren't offered yet.
 _LEVELS = ("a1", "a2", "b1", "b2")
-_PROMPT_BY_LEVEL = {
-    lvl: (_PROMPT_DIR / f"{lvl}_drill.md").read_text(encoding="utf-8") for lvl in _LEVELS
-}
 _PROFILE_BY_LEVEL = {lvl: f"drill_{lvl}" for lvl in _LEVELS}
 _FEATURE = "tutor_drill"
 
@@ -59,7 +57,7 @@ class Tutor:
         self._router = router
         self._level = level
         self._profile = _PROFILE_BY_LEVEL[level]
-        self._system_prompt = _PROMPT_BY_LEVEL[level]
+        self._system_prompt = read_prompt(_PROMPT_DIR / f"{level}_drill.md")
 
     @property
     def system_prompt(self) -> str:

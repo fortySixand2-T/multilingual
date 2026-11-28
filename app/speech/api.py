@@ -35,6 +35,7 @@ from app.api.auth import get_current_user
 from app.api.deps import get_ai_router, get_storage
 from app.config.settings import Settings, get_settings
 from app.db.session import get_session
+from app.lang import current_pack
 from app.speech.examiner import (
     SpeakingExaminer,
     SpeechNotConfigured,
@@ -340,7 +341,7 @@ async def _canned_audio_key(storage: ObjectStorage, tts, text: str, *, voice: st
         try:
             storage.get(key)  # already synthesized for this mode — reuse it
         except Exception:
-            data = tts.synthesize(text=text, voice=voice, lang="fr")
+            data = tts.synthesize(text=text, voice=voice, lang=current_pack().code)
             storage.put(key, data, "audio/wav")
         return key
 
@@ -446,7 +447,9 @@ async def speech_audio(
     if tts is None or not turn.reply_text.strip():
         raise HTTPException(status.HTTP_404_NOT_FOUND, "no audio for this turn")
     data = await anyio.to_thread.run_sync(
-        lambda: tts.synthesize(text=turn.reply_text, voice=settings.piper_voice, lang="fr")
+        lambda: tts.synthesize(
+            text=turn.reply_text, voice=settings.piper_voice, lang=current_pack().code
+        )
     )
     key = f"speech/{turn.id}.wav"
     await anyio.to_thread.run_sync(lambda: storage.put(key, data, "audio/wav"))
@@ -486,12 +489,13 @@ async def speech_history(
     }
 
 
-_TRANSLATE_SYSTEM = (
-    "You translate one line of French into natural English for a language learner.\n"
-    "Rules: output ONLY the English translation — no quotes, no notes, no French, "
-    "no preamble. Keep it one line. Match the register: a friendly spoken line stays "
-    "friendly and spoken, not formal prose."
-)
+def _translate_system(language: str) -> str:
+    return (
+        f"You translate one line of {language} into natural English for a language learner.\n"
+        f"Rules: output ONLY the English translation — no quotes, no notes, no {language}, "
+        "no preamble. Keep it one line. Match the register: a friendly spoken line stays "
+        "friendly and spoken, not formal prose."
+    )
 
 
 @router.post("/turn/{turn_id}/translate")
@@ -536,7 +540,7 @@ async def speech_turn_translate(
         functools.partial(
             ai_router.run,
             "speech_translate",
-            system=_TRANSLATE_SYSTEM,
+            system=_translate_system(current_pack().name),
             messages=[Msg(role="user", content=turn.reply_text)],
             max_tokens=300,
         )
