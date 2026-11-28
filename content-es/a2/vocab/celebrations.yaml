@@ -1,0 +1,156 @@
+- id: es_fiesta
+  es: la fiesta
+  ipa: la ˈfjesta
+  en: party; holiday
+  gender: f
+  pos: noun
+  tags: [celebrations]
+
+- id: es_cumpleanos
+  es: el cumpleaños
+  ipa: el kumpleˈaɲos
+  en: birthday
+  gender: m
+  pos: noun
+  tags: [celebrations]
+
+- id: es_regalo
+  es: el regalo
+  ipa: el reˈgalo
+  en: "gift, present"
+  gender: m
+  pos: noun
+  tags: [celebrations]
+
+- id: es_invitacion
+  es: la invitación
+  ipa: la inbitaˈθjon
+  en: invitation
+  gender: f
+  pos: noun
+  tags: [celebrations]
+
+- id: es_navidad
+  es: la Navidad
+  ipa: la nabiˈdad
+  en: Christmas
+  gender: f
+  pos: noun
+  tags: [celebrations]
+
+- id: es_semana_santa
+  es: la Semana Santa
+  ipa: la seˈmana ˈsanta
+  en: Easter (Holy Week)
+  gender: f
+  pos: noun
+  tags: [celebrations]
+
+- id: es_ano_nuevo
+  es: el Año Nuevo
+  ipa: el ˈaɲo ˈnwebo
+  en: New Year's Day
+  gender: m
+  pos: noun
+  tags: [celebrations]
+
+- id: es_san_valentin
+  es: San Valentín
+  ipa: san balenˈtin
+  en: Valentine's Day (el día de San Valentín)
+  gender: m
+  pos: noun
+  tags: [celebrations]
+
+- id: es_dia_de_reyes
+  es: el Día de Reyes
+  ipa: el ˈdia de ˈreʝes
+  en: "Epiphany, 6 January — when Spanish children get their presents"
+  gender: m
+  pos: noun
+  tags: [celebrations]
+
+- id: es_nochevieja
+  es: la Nochevieja
+  ipa: la notʃeˈbjexa
+  en: New Year's Eve
+  gender: f
+  pos: noun
+  tags: [celebrations]
+
+- id: es_boda
+  es: la boda
+  ipa: la ˈboda
+  en: wedding
+  gender: f
+  pos: noun
+  tags: [celebrations]
+
+- id: es_bautizo
+  es: el bautizo
+  ipa: el bawˈtiθo
+  en: christening
+  gender: m
+  pos: noun
+  tags: [celebrations]
+
+- id: es_fuegos_artificiales
+  es: los fuegos artificiales
+  ipa: los ˈfwegos aɾtifiˈθjales
+  en: fireworks
+  gender: m
+  pos: noun
+  tags: [celebrations]
+
+- id: es_decoracion
+  es: la decoración
+  ipa: la dekoɾaˈθjon
+  en: decoration
+  gender: f
+  pos: noun
+  tags: [celebrations]
+
+- id: es_vela
+  es: la vela
+  ipa: la ˈbela
+  en: candle
+  gender: f
+  pos: noun
+  tags: [celebrations]
+
+- id: es_desear
+  es: desear
+  ipa: deseˈaɾ
+  en: to wish
+  pos: verb
+  tags: [celebrations]
+
+- id: es_celebrar
+  es: celebrar
+  ipa: θeleˈbɾaɾ
+  en: to celebrate
+  pos: verb
+  tags: [celebrations]
+
+- id: es_invitar
+  es: invitar
+  ipa: inbiˈtaɾ
+  en: to invite
+  pos: verb
+  tags: [celebrations]
+
+- id: es_desfile
+  es: el desfile
+  ipa: el desˈfile
+  en: parade
+  gender: m
+  pos: noun
+  tags: [celebrations]
+
+- id: es_disfraz
+  es: el disfraz
+  ipa: el disˈfɾaθ
+  en: "costume, fancy dress"
+  gender: m
+  pos: noun
+  tags: [celebrations]

@@ -1,0 +1,54 @@
+id: es-sante-a2-03
+title: "At the doctor — review"
+grammar_point: "describing symptoms: tengo fiebre, tengo tos, estoy resfriado"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_fiebre, es_resfriado, es_tos, es_farmacia, es_receta_medica, es_espalda, es_brazo, es_pie]
+pass_threshold: 8.0
+exercises:
+  - id: es-sante-a2-03.e1
+    type: mcq
+    prompt: "When you're ill, you go to “el ___ de salud”."
+    options: ["centro", "jefe", "camarero"]
+    answer: "centro"
+    explain: "el centro de salud = the local health centre (GP surgery) in Spain."
+
+  - id: es-sante-a2-03.e2
+    type: translate
+    prompt: "Translate: “ill” (a man)"
+    answer: "enfermo"
+
+  - id: es-sante-a2-03.e3
+    type: word_bank
+    prompt: "Build: “I am ill.”"
+    tokens: ["Estoy", "enfermo", "cansado"]
+    answer: ["Estoy", "enfermo"]
+
+  - id: es-sante-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["el centro de salud", "health centre"]
+      - ["el medicamento", "medicine"]
+      - ["la salud", "health"]
+
+  - id: es-sante-a2-03.e5
+    type: mcq
+    prompt: "“Me duele” means…"
+    options: ["it hurts", "I'm hungry", "I'm late"]
+    answer: "it hurts"
+    explain: "me duele = it hurts (me); me duelen los pies = my feet hurt."
+
+  - id: es-sante-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["el resfriado", "a cold"]
+      - ["la espalda", "back"]
+      - ["el brazo", "arm"]
+      - ["el pie", "foot"]
+
+  - id: es-sante-a2-03.e7
+    type: mcq
+    prompt: "“Tengo ___ y tos desde hace dos días.”"
+    options: ["fiebre", "suerte", "hambre"]
+    answer: "fiebre"
+    explain: "tener fiebre = to have a temperature; la tos = a cough. In la farmacia they read your receta médica (prescription)."

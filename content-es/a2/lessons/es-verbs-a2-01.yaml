@@ -1,0 +1,60 @@
+id: es-verbs-a2-01
+title: "Comings and goings"
+grammar_point: "pretérito indefinido with stem changes and irregulars: volví, me caí, murió, siguió, se convirtió"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_volver, es_regresar, es_dar_la_vuelta, es_abandonar, es_caerse, es_convertirse_en, es_morir, es_seguir, es_parar]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbs-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["volver", "to come back"]
+      - ["regresar", "to go home"]
+      - ["dar la vuelta", "to turn around"]
+
+  - id: es-verbs-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["abandonar", "to leave; to give up"]
+      - ["caerse", "to fall over"]
+      - ["convertirse en", "to become"]
+
+  - id: es-verbs-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["morir", "to die"]
+      - ["seguir", "to follow"]
+      - ["parar", "to stop"]
+
+  - id: es-verbs-a2-01.e4
+    type: mcq
+    prompt: "“Ayer ella ___ tarde a casa.” (came home)"
+    options: ["regresó", "regresé", "regreso"]
+    answer: "regresó"
+    explain: "Indefinido of -ar verbs: regresé (I), regresó (she). Without the accent, regreso means ‘I come back’."
+
+  - id: es-verbs-a2-01.e5
+    type: mcq
+    prompt: "“Su afición se ___ en su trabajo.” (became)"
+    options: ["convirtió", "convertió", "convierte"]
+    answer: "convirtió"
+    explain: "-ir stem-changers switch e→i (and o→u) in the él / ellos forms: se convirtió, siguió, murió."
+
+  - id: es-verbs-a2-01.e6
+    type: word_bank
+    prompt: "Build: “I left the office at six.”"
+    tokens: ["Salí", "de", "la", "oficina", "a", "las", "seis", "salgo"]
+    answer: ["Salí", "de", "la", "oficina", "a", "las", "seis"]
+
+  - id: es-verbs-a2-01.e7
+    type: translate
+    prompt: "Translate: “Stop!” (to a friend)"
+    answer: "¡para!"
+    accept: ["¡Para!", "para", "Para", "para!"]
+
+  - id: es-verbs-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/volver-es.mp3
+    answer: "volver"
+    prompt: "Type the verb you hear."

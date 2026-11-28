@@ -1,0 +1,142 @@
+- id: es_ropa
+  es: la ropa
+  ipa: la ˈropa
+  en: "clothes, clothing"
+  gender: f
+  pos: noun
+  tags: [clothes]
+
+- id: es_abrigo
+  es: el abrigo
+  ipa: el aˈbɾigo
+  en: coat
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_camisa
+  es: la camisa
+  ipa: la kaˈmisa
+  en: shirt
+  gender: f
+  pos: noun
+  tags: [clothes]
+
+- id: es_pantalones
+  es: los pantalones
+  ipa: los pantaˈlones
+  en: "trousers (also: el pantalón)"
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_vestido
+  es: el vestido
+  ipa: el besˈtido
+  en: dress
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_zapatos
+  es: los zapatos
+  ipa: los θaˈpatos
+  en: shoes
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_falda
+  es: la falda
+  ipa: la ˈfalda
+  en: "skirt (Latin America also: la pollera)"
+  gender: f
+  pos: noun
+  tags: [clothes]
+
+- id: es_chaqueta
+  es: la chaqueta
+  ipa: la tʃaˈketa
+  en: "jacket (Mexico: la chamarra)"
+  gender: f
+  pos: noun
+  tags: [clothes]
+
+- id: es_sombrero
+  es: el sombrero
+  ipa: el somˈbɾeɾo
+  en: hat
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_llevar
+  es: llevar
+  ipa: ʝeˈbaɾ
+  en: to wear; to carry; to take
+  pos: verb
+  tags: [clothes]
+
+- id: es_jersey
+  es: el jersey
+  ipa: el xeɾˈsej
+  en: "jumper, sweater (Latin America: el suéter)"
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_pantalones_cortos
+  es: los pantalones cortos
+  ipa: los pantaˈlones ˈkoɾtos
+  en: shorts
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_calcetin
+  es: el calcetín
+  ipa: el kalθeˈtin
+  en: "sock (Latin America: la media)"
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_guante
+  es: el guante
+  ipa: el ˈgwante
+  en: glove
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_bufanda
+  es: la bufanda
+  ipa: la buˈfanda
+  en: scarf
+  gender: f
+  pos: noun
+  tags: [clothes]
+
+- id: es_cinturon
+  es: el cinturón
+  ipa: el θintuˈɾon
+  en: belt
+  gender: m
+  pos: noun
+  tags: [clothes]
+
+- id: es_corbata
+  es: la corbata
+  ipa: la koɾˈbata
+  en: tie
+  gender: f
+  pos: noun
+  tags: [clothes]
+
+- id: es_color
+  es: el color
+  ipa: el koˈloɾ
+  en: colour
+  gender: m
+  pos: noun
+  tags: [clothes]

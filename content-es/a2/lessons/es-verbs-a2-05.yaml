@@ -1,0 +1,60 @@
+id: es-verbs-a2-05
+title: "Things you do"
+grammar_point: "pretérito perfecto: he gritado, hemos cruzado — and the irregular participle roto"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_gritar, es_saltar, es_romper, es_cruzar, es_besar, es_sonar, es_repetir, es_presentar, es_volar]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbs-a2-05.e1
+    type: match_pairs
+    pairs:
+      - ["gritar", "to shout"]
+      - ["saltar", "to jump"]
+      - ["romper", "to break"]
+
+  - id: es-verbs-a2-05.e2
+    type: match_pairs
+    pairs:
+      - ["cruzar", "to cross"]
+      - ["besar", "to kiss"]
+      - ["soñar", "to dream"]
+
+  - id: es-verbs-a2-05.e3
+    type: match_pairs
+    pairs:
+      - ["repetir", "to repeat"]
+      - ["presentar", "to introduce; to present"]
+      - ["volar", "to fly"]
+
+  - id: es-verbs-a2-05.e4
+    type: mcq
+    prompt: "“Hoy ___ un vaso.” (I've broken a glass)"
+    options: ["he roto", "he rompido", "ha roto"]
+    answer: "he roto"
+    explain: "romper has an irregular participle: roto. He roto = I have broken; ha roto = he / she has broken."
+
+  - id: es-verbs-a2-05.e5
+    type: mcq
+    prompt: "“El avión ha ___ toda la noche.” (has flown)"
+    options: ["volado", "volar", "vuela"]
+    answer: "volado"
+    explain: "Regular participles: -ar → -ado (volado, gritado), -er / -ir → -ido (repetido)."
+
+  - id: es-verbs-a2-05.e6
+    type: word_bank
+    prompt: "Build: “We've crossed the street.”"
+    tokens: ["Hemos", "cruzado", "la", "calle", "somos"]
+    answer: ["Hemos", "cruzado", "la", "calle"]
+
+  - id: es-verbs-a2-05.e7
+    type: translate
+    prompt: "Translate: “Can you repeat, please?” (formal)"
+    answer: "¿puede repetir, por favor?"
+    accept: ["¿Puede repetir, por favor?", "puede repetir por favor", "¿Puede repetirlo, por favor?", "¿puede repetir por favor?", "puede repetir, por favor"]
+
+  - id: es-verbs-a2-05.e8
+    type: listen_type
+    audio_ref: a2/audio/sonar-es.mp3
+    answer: "soñar"
+    prompt: "Type the verb you hear."

@@ -1,0 +1,55 @@
+id: es-routine-a2-03
+title: "Daily routine — review"
+grammar_point: "reflexive verbs in context: me ducho, nos acostamos"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_cepillarse, es_ducharse, es_desayuno, es_comida, es_cena, es_descansar, es_darse_prisa, es_costumbre]
+pass_threshold: 8.0
+exercises:
+  - id: es-routine-a2-03.e1
+    type: mcq
+    prompt: "“Yo ___ a las seis.” (get up)"
+    options: ["me levanto", "levanto", "me lavo"]
+    answer: "me levanto"
+    explain: "Reflexive: yo me levanto."
+
+  - id: es-routine-a2-03.e2
+    type: translate
+    prompt: "Translate: “to sleep”"
+    answer: "dormir"
+
+  - id: es-routine-a2-03.e3
+    type: word_bank
+    prompt: "Build: “I shower in the morning.”"
+    tokens: ["Me", "ducho", "por", "la", "mañana"]
+    answer: ["Me", "ducho", "por", "la", "mañana"]
+
+  - id: es-routine-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["levantarse", "to get up"]
+      - ["acostarse", "to go to bed"]
+      - ["ducharse", "to shower"]
+
+  - id: es-routine-a2-03.e5
+    type: mcq
+    prompt: "“Estoy muy cansado: voy a ___ un poco.” (rest)"
+    options: ["descansar", "darme prisa", "despertarme"]
+    answer: "descansar"
+    explain: "descansar = to rest (not reflexive in Spanish); darse prisa = to hurry."
+
+  - id: es-routine-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["el desayuno", "breakfast"]
+      - ["la comida", "lunch (Spain)"]
+      - ["la cena", "dinner"]
+      - ["darse prisa", "to hurry"]
+      - ["la costumbre", "habit"]
+
+  - id: es-routine-a2-03.e7
+    type: mcq
+    prompt: "“Por la mañana me tengo que ___ los dientes antes de salir.”"
+    options: ["cepillar", "duchar", "descansar"]
+    answer: "cepillar"
+    explain: "cepillarse los dientes = to brush your teeth; ducharse = to shower. The pronoun can also go first: me tengo que cepillar."

@@ -1,0 +1,33 @@
+id: es-sante-a2-01
+title: "At the doctor"
+grammar_point: "doler works like gustar: me duele la cabeza, me duelen los pies"
+grammar_category: "Expressions & communication"
+est_minutes: 7
+new_vocab: [es_salud, es_centro_de_salud, es_enfermo, es_medicamento, es_doler]
+pass_threshold: 8.0
+exercises:
+  - id: es-sante-a2-01.e1
+    type: mcq
+    prompt: "“Me duele la ___.” (head)"
+    options: ["cabeza", "mano", "pierna"]
+    answer: "cabeza"
+    explain: "la cabeza = the head. doler (o→ue) works like gustar: the thing that hurts is the subject — me duele la cabeza."
+
+  - id: es-sante-a2-01.e2
+    type: translate
+    prompt: "Translate: “the health centre”"
+    answer: "el centro de salud"
+    accept: ["centro de salud"]
+
+  - id: es-sante-a2-01.e3
+    type: word_bank
+    prompt: "Build: “I am ill today.”"
+    tokens: ["Estoy", "enfermo", "hoy", "contento"]
+    answer: ["Estoy", "enfermo", "hoy"]
+
+  - id: es-sante-a2-01.e4
+    type: mcq
+    prompt: "“Me duele la cabeza: tomo un ___.”"
+    options: ["medicamento", "resfriado", "pasillo"]
+    answer: "medicamento"
+    explain: "un medicamento = a medicine; doler = to hurt; la salud = health."

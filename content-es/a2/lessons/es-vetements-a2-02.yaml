@@ -1,0 +1,39 @@
+id: es-vetements-a2-02
+title: "More clothes"
+grammar_point: "llevar + clothing (to wear); ponerse (to put on)"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_camisa, es_pantalones, es_falda, es_chaqueta, es_sombrero]
+pass_threshold: 8.0
+exercises:
+  - id: es-vetements-a2-02.e1
+    type: mcq
+    prompt: "En la cabeza llevo un ___."
+    options: ["sombrero", "pantalón", "camisa"]
+    answer: "sombrero"
+    explain: "el sombrero = the hat."
+
+  - id: es-vetements-a2-02.e2
+    type: translate
+    prompt: "Translate: “a shirt”"
+    answer: "una camisa"
+    accept: ["camisa"]
+
+  - id: es-vetements-a2-02.e3
+    type: listen_type
+    audio_ref: a2/audio/pantalones-es.mp3
+    answer: "pantalones"
+    prompt: "Type the word you hear."
+
+  - id: es-vetements-a2-02.e4
+    type: word_bank
+    prompt: "Build: “She wears a skirt.”"
+    tokens: ["Ella", "lleva", "una", "falda", "chaqueta"]
+    answer: ["Ella", "lleva", "una", "falda"]
+
+  - id: es-vetements-a2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la camisa", "shirt"]
+      - ["los pantalones", "trousers"]
+      - ["la chaqueta", "jacket"]

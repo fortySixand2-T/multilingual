@@ -1,0 +1,72 @@
+id: es-money-a2-01
+title: "Money & paying"
+grammar_point: "verbs with money: costar (o→ue: cuesta), gastar, ahorrar; pedir prestado vs prestar"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_cartera, es_moneda, es_cuenta_bancaria, es_ventanilla, es_cajero_automatico, es_efectivo, es_cheque, es_costar, es_gastar, es_ahorrar, es_pedir_prestado, es_prestar, es_reembolsar, es_impuesto, es_tarifa, es_descuento, es_factura, es_gastos, es_rico, es_pobre]
+pass_threshold: 8.0
+exercises:
+  - id: es-money-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["la cartera", "wallet"]
+      - ["la moneda", "coin"]
+      - ["la cuenta bancaria", "bank account"]
+      - ["el efectivo", "cash"]
+      - ["el cheque", "cheque"]
+
+  - id: es-money-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["costar", "to cost"]
+      - ["gastar", "to spend"]
+      - ["ahorrar", "to save"]
+      - ["pedir prestado", "to borrow"]
+      - ["prestar", "to lend"]
+
+  - id: es-money-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["el impuesto", "tax"]
+      - ["la tarifa", "rate"]
+      - ["el descuento", "discount"]
+      - ["la factura", "bill"]
+      - ["los gastos", "expenses"]
+
+  - id: es-money-a2-01.e4
+    type: mcq
+    prompt: "“¿Cuánto ___?” (How much does it cost?)"
+    options: ["cuesta", "costa", "gasta"]
+    answer: "cuesta"
+    explain: "costar changes o→ue: ¿Cuánto cuesta? / ¿Cuánto cuestan los zapatos?"
+
+  - id: es-money-a2-01.e5
+    type: mcq
+    prompt: "You get money FROM a friend for a while. You…"
+    options: ["le pides dinero prestado", "le prestas dinero", "le reembolsas"]
+    answer: "le pides dinero prestado"
+    explain: "pedir prestado = to borrow; prestar = to lend. Careful — they're easy to swap."
+
+  - id: es-money-a2-01.e6
+    type: word_bank
+    prompt: "Build: “I want to save money.”"
+    tokens: ["Quiero", "ahorrar", "dinero", "gastar"]
+    answer: ["Quiero", "ahorrar", "dinero"]
+
+  - id: es-money-a2-01.e7
+    type: translate
+    prompt: "Translate: “the cash machine”"
+    answer: "el cajero automático"
+    accept: ["cajero automático", "el cajero", "cajero", "cajero automatico"]
+
+  - id: es-money-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/ventanilla-es.mp3
+    answer: "ventanilla"
+    prompt: "Type the word you hear."
+
+  - id: es-money-a2-01.e9
+    type: match_pairs
+    pairs:
+      - ["rico", "rich"]
+      - ["pobre", "poor"]

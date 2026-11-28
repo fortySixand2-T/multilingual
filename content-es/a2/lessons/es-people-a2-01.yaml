@@ -1,0 +1,73 @@
+id: es-people-a2-01
+title: "Describing people"
+grammar_point: "ser + adjective agreement: -o → -a (generoso / generosa); -e and consonant stay (amable, hablador → habladora)"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [es_delgado, es_gordo, es_calvo, es_barba, es_gafas, es_amable, es_educado, es_timido, es_hablador, es_gracioso, es_serio, es_perezoso, es_valiente, es_generoso, es_honrado, es_paciente, es_curioso, es_simpatico, es_amigo, es_novio]
+pass_threshold: 8.0
+exercises:
+  - id: es-people-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["delgado", "slim"]
+      - ["gordo", "fat"]
+      - ["calvo", "bald"]
+      - ["la barba", "beard"]
+      - ["las gafas", "glasses"]
+
+  - id: es-people-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["amable", "kind"]
+      - ["educado", "polite"]
+      - ["tímido", "shy"]
+      - ["hablador", "talkative"]
+      - ["gracioso", "funny"]
+
+  - id: es-people-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["valiente", "brave"]
+      - ["generoso", "generous"]
+      - ["honrado", "honest"]
+      - ["curioso", "curious"]
+      - ["perezoso", "lazy"]
+
+  - id: es-people-a2-01.e4
+    type: mcq
+    prompt: "“Ella es muy ___.” (generous)"
+    options: ["generosa", "generoso", "generosas"]
+    answer: "generosa"
+    explain: "-o → -a in the feminine: generoso / generosa, curioso / curiosa."
+
+  - id: es-people-a2-01.e5
+    type: mcq
+    prompt: "“Mi amiga es muy ___.” (kind)"
+    options: ["amable", "amabla", "amables"]
+    answer: "amable"
+    explain: "Adjectives ending in -e don't change for gender: un chico amable, una chica amable. Plural: amables."
+
+  - id: es-people-a2-01.e6
+    type: word_bank
+    prompt: "Build: “He wears glasses.”"
+    tokens: ["Lleva", "gafas", "barba", "una"]
+    answer: ["Lleva", "gafas"]
+
+  - id: es-people-a2-01.e7
+    type: translate
+    prompt: "Translate: “a friend” (female)"
+    answer: "una amiga"
+    accept: ["amiga"]
+
+  - id: es-people-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/simpatico-es.mp3
+    answer: "simpático"
+    prompt: "Type the adjective you hear."
+
+  - id: es-people-a2-01.e9
+    type: match_pairs
+    pairs:
+      - ["serio", "serious"]
+      - ["paciente", "patient"]
+      - ["el novio", "boyfriend"]

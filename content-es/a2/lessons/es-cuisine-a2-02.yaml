@@ -1,0 +1,39 @@
+id: es-cuisine-a2-02
+title: "Kitchen tools"
+grammar_point: "kitchen vocabulary; para + infinitive for what a tool is for"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_olla, es_cuchillo, es_cuenco, es_vaso, es_cuchara]
+pass_threshold: 8.0
+exercises:
+  - id: es-cuisine-a2-02.e1
+    type: mcq
+    prompt: "Para cortar, uso un ___."
+    options: ["cuchillo", "vaso", "horno"]
+    answer: "cuchillo"
+    explain: "el cuchillo = the knife."
+
+  - id: es-cuisine-a2-02.e2
+    type: translate
+    prompt: "Translate: “a bowl”"
+    answer: "un cuenco"
+    accept: ["cuenco", "un bol", "bol"]
+
+  - id: es-cuisine-a2-02.e3
+    type: listen_type
+    audio_ref: a2/audio/vaso-es.mp3
+    answer: "vaso"
+    prompt: "Type the word you hear."
+
+  - id: es-cuisine-a2-02.e4
+    type: word_bank
+    prompt: "Build: “a spoon and a knife”"
+    tokens: ["una", "cuchara", "y", "un", "cuchillo", "vaso"]
+    answer: ["una", "cuchara", "y", "un", "cuchillo"]
+
+  - id: es-cuisine-a2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la olla", "saucepan"]
+      - ["el cuenco", "bowl"]
+      - ["el vaso", "glass"]

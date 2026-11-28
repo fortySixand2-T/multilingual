@@ -1,0 +1,32 @@
+id: es-vetements-a2-01
+title: "Clothes"
+grammar_point: "adjective agreement after the noun: un vestido rojo, unos zapatos negros"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [es_ropa, es_abrigo, es_vestido, es_zapatos, es_llevar]
+pass_threshold: 8.0
+exercises:
+  - id: es-vetements-a2-01.e1
+    type: mcq
+    prompt: "Cuando hace frío, llevo un ___."
+    options: ["abrigo", "vestido", "bañador"]
+    answer: "abrigo"
+    explain: "el abrigo = the coat."
+
+  - id: es-vetements-a2-01.e2
+    type: translate
+    prompt: "Translate: “to wear”"
+    answer: "llevar"
+
+  - id: es-vetements-a2-01.e3
+    type: word_bank
+    prompt: "Build: “She wears a red dress.”"
+    tokens: ["Ella", "lleva", "un", "vestido", "rojo", "roja"]
+    answer: ["Ella", "lleva", "un", "vestido", "rojo"]
+
+  - id: es-vetements-a2-01.e4
+    type: mcq
+    prompt: "“Me compro unos ___ negros para el invierno.”"
+    options: ["zapatos", "faldas", "camisas"]
+    answer: "zapatos"
+    explain: "The adjective agrees with the noun: unos zapatos negros, una falda negra. La ropa = clothes (singular in Spanish)."

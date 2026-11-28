@@ -1,0 +1,73 @@
+id: es-studies-a2-01
+title: "Studying"
+grammar_point: "aprobar (o→ue: apruebo) and suspender in the pretérito perfecto: he aprobado, he suspendido"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_curso, es_nota, es_boletin_de_notas, es_semestre, es_vuelta_al_cole, es_comedor, es_uniforme, es_beca, es_memorizar, es_repasar, es_repetir_curso, es_aprobar, es_suspender, es_matricularse, es_presentacion, es_companero_de_clase, es_conferencia, es_laboratorio, es_tutor, es_taquilla]
+pass_threshold: 8.0
+exercises:
+  - id: es-studies-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["el curso", "course; school year"]
+      - ["la nota", "mark, grade"]
+      - ["el boletín de notas", "school report"]
+      - ["el semestre", "semester"]
+      - ["la vuelta al cole", "back to school"]
+
+  - id: es-studies-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["repasar", "to revise"]
+      - ["memorizar", "to memorise"]
+      - ["aprobar", "to pass"]
+      - ["suspender", "to fail"]
+      - ["repetir curso", "to repeat a year"]
+
+  - id: es-studies-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["el comedor", "canteen"]
+      - ["la taquilla", "locker"]
+      - ["el laboratorio", "lab"]
+      - ["la conferencia", "lecture"]
+      - ["el tutor", "tutor"]
+
+  - id: es-studies-a2-01.e4
+    type: mcq
+    prompt: "“¡He ___ el examen!” (I passed)"
+    options: ["aprobado", "suspendido", "repetido"]
+    answer: "aprobado"
+    explain: "aprobar = to pass (o→ue: apruebo); suspender = to fail (Latin America: reprobar). He aprobado = I've passed."
+
+  - id: es-studies-a2-01.e5
+    type: mcq
+    prompt: "“una beca” is…"
+    options: ["a scholarship", "a bookshop", "a locker"]
+    answer: "a scholarship"
+    explain: "una beca = a scholarship or grant."
+
+  - id: es-studies-a2-01.e6
+    type: word_bank
+    prompt: "Build: “I have to revise tonight.”"
+    tokens: ["Tengo", "que", "repasar", "esta", "noche", "aprobar"]
+    answer: ["Tengo", "que", "repasar", "esta", "noche"]
+
+  - id: es-studies-a2-01.e7
+    type: translate
+    prompt: "Translate: “a good mark”"
+    answer: "una buena nota"
+    accept: ["buena nota", "una buena nota."]
+
+  - id: es-studies-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/presentacion-es.mp3
+    answer: "presentación"
+    prompt: "Type the word you hear."
+
+  - id: es-studies-a2-01.e9
+    type: match_pairs
+    pairs:
+      - ["el uniforme", "uniform"]
+      - ["matricularse", "to enrol"]
+      - ["el compañero de clase", "classmate"]

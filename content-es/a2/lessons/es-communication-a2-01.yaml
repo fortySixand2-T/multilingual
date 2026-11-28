@@ -1,0 +1,79 @@
+id: es-communication-a2-01
+title: "Phone & mail"
+grammar_point: "indirect object pronouns le / les: le llamo, les escribo, te devuelvo la llamada"
+grammar_category: "Pronouns"
+est_minutes: 8
+new_vocab: [es_llamada, es_mensaje, es_mensaje_de_texto, es_buzon_de_voz, es_comunicar, es_contestar, es_devolver_la_llamada, es_colgar, es_numero, es_carta, es_sobre, es_sello, es_paquete, es_direccion, es_firma, es_conversacion, es_charlar, es_explicar, es_preguntar, es_agradecer]
+pass_threshold: 8.0
+exercises:
+  - id: es-communication-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["la llamada", "call"]
+      - ["el mensaje de texto", "text message"]
+      - ["el buzón de voz", "voicemail"]
+      - ["el número", "number"]
+      - ["el mensaje", "message"]
+
+  - id: es-communication-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["contestar", "to answer"]
+      - ["devolver la llamada", "to call back"]
+      - ["colgar", "to hang up"]
+      - ["comunicar", "to be engaged (phone)"]
+      - ["agradecer", "to thank"]
+
+  - id: es-communication-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["la carta", "letter"]
+      - ["el sobre", "envelope"]
+      - ["el sello", "stamp"]
+      - ["el paquete", "parcel"]
+      - ["la dirección", "address"]
+
+  - id: es-communication-a2-01.e4
+    type: mcq
+    prompt: "“Esta noche ___ escribo a Pablo.” (I'll write to him)"
+    options: ["le", "lo", "les"]
+    answer: "le"
+    explain: "escribir a alguien → le (one person), les (several): les escribo a mis padres."
+
+  - id: es-communication-a2-01.e5
+    type: mcq
+    prompt: "“colgar” means…"
+    options: ["to hang up", "to ring", "to answer"]
+    answer: "to hang up"
+    explain: "colgar (o→ue: cuelgo) = to hang up the phone. If the line is busy: está comunicando."
+
+  - id: es-communication-a2-01.e6
+    type: word_bank
+    prompt: "Build: “I'll call you back tomorrow.”"
+    tokens: ["Te", "devuelvo", "la", "llamada", "mañana", "contesto"]
+    answer: ["Te", "devuelvo", "la", "llamada", "mañana"]
+
+  - id: es-communication-a2-01.e7
+    type: translate
+    prompt: "Translate: “to explain”"
+    answer: "explicar"
+
+  - id: es-communication-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/sobre-es.mp3
+    answer: "sobre"
+    prompt: "Type the word you hear."
+
+  - id: es-communication-a2-01.e9
+    type: match_pairs
+    pairs:
+      - ["la firma", "signature"]
+      - ["la conversación", "conversation"]
+      - ["charlar", "to chat"]
+
+  - id: es-communication-a2-01.e10
+    type: match_pairs
+    pairs:
+      - ["preguntar", "to ask"]
+      - ["la llamada", "call"]
+      - ["el mensaje", "message"]

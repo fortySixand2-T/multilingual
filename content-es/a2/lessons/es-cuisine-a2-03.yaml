@@ -1,0 +1,54 @@
+id: es-cuisine-a2-03
+title: "Cooking — review"
+grammar_point: "recipe instructions: tú imperative (pela, corta) and impersonal se (se hierve el agua)"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_cortar, es_pelar, es_hornear, es_hervir, es_sarten, es_ingrediente, es_salar, es_probar]
+pass_threshold: 8.0
+exercises:
+  - id: es-cuisine-a2-03.e1
+    type: mcq
+    prompt: "Para hacer una tarta, sigo una ___."
+    options: ["receta", "maleta", "reunión"]
+    answer: "receta"
+    explain: "la receta = the recipe."
+
+  - id: es-cuisine-a2-03.e2
+    type: translate
+    prompt: "Translate: “to cook”"
+    answer: "cocinar"
+
+  - id: es-cuisine-a2-03.e3
+    type: word_bank
+    prompt: "Build: “I mix well.”"
+    tokens: ["Mezclo", "bien", "añado"]
+    answer: ["Mezclo", "bien"]
+
+  - id: es-cuisine-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["el horno", "oven"]
+      - ["añadir", "to add"]
+      - ["mezclar", "to mix"]
+
+  - id: es-cuisine-a2-03.e5
+    type: mcq
+    prompt: "“Primero se ___ el agua.” (First you boil the water — impersonal se)"
+    options: ["hierve", "hervir", "hiervo"]
+    answer: "hierve"
+    explain: "Impersonal se + él form gives a general instruction: se hierve el agua, se corta la cebolla. hervir changes e→ie."
+
+  - id: es-cuisine-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["hornear", "to bake"]
+      - ["hervir", "to boil"]
+      - ["la sartén", "frying pan"]
+      - ["el ingrediente", "ingredient"]
+      - ["probar", "to taste"]
+
+  - id: es-cuisine-a2-03.e7
+    type: word_bank
+    prompt: "Build: “Peel the potatoes and cut the onions.”"
+    tokens: ["Pela", "las", "patatas", "y", "corta", "las", "cebollas", "sala"]
+    answer: ["Pela", "las", "patatas", "y", "corta", "las", "cebollas"]

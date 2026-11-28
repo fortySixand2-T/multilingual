@@ -1,0 +1,284 @@
+- id: es_trabajo
+  es: el trabajo
+  ipa: el tɾaˈbaxo
+  en: work; job
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_oficina
+  es: la oficina
+  ipa: la ofiˈθina
+  en: office
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_companero
+  es: el compañero
+  ipa: el kompaˈɲeɾo
+  en: "colleague, co-worker (in full: compañero de trabajo)"
+  gender: mf
+  fem: la compañera
+  fem_ipa: la kompaˈɲeɾa
+  pos: noun
+  tags: [work]
+
+- id: es_reunion
+  es: la reunión
+  ipa: la rewˈnjon
+  en: meeting
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_jefe
+  es: el jefe
+  ipa: el ˈxefe
+  en: boss
+  gender: mf
+  fem: la jefa
+  fem_ipa: la ˈxefa
+  pos: noun
+  tags: [work]
+
+- id: es_empresa
+  es: la empresa
+  ipa: la emˈpɾesa
+  en: "company, firm"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_sueldo
+  es: el sueldo
+  ipa: el ˈsweldo
+  en: "salary, wages"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_empleo
+  es: el empleo
+  ipa: el emˈpleo
+  en: "job, employment"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_buscar_trabajo
+  es: buscar trabajo
+  ipa: busˈkaɾ tɾaˈbaxo
+  en: to look for a job
+  pos: phrase
+  tags: [work]
+
+- id: es_ganar
+  es: ganar
+  ipa: gaˈnaɾ
+  en: to earn; to win
+  pos: verb
+  tags: [work]
+
+- id: es_entrevista
+  es: la entrevista
+  ipa: la entɾeˈbista
+  en: (job) interview
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_contrato
+  es: el contrato
+  ipa: el konˈtɾato
+  en: contract
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_experiencia
+  es: la experiencia
+  ipa: la ekspeˈɾjenθja
+  en: experience
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_habilidad
+  es: la habilidad
+  ipa: la abiliˈdad
+  en: skill
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_carrera
+  es: la carrera
+  ipa: la kaˈreɾa
+  en: career; university degree; race
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_titulo
+  es: el título
+  ipa: el ˈtitulo
+  en: "qualification, degree"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_practicas
+  es: las prácticas
+  ipa: las ˈpɾaktikas
+  en: "work placement, internship"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_paro
+  es: el paro
+  ipa: el ˈpaɾo
+  en: "unemployment (Latin America: el desempleo)"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_curriculum
+  es: el currículum
+  ipa: el kuˈrikulum
+  en: "CV, résumé"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_empleado
+  es: el empleado
+  ipa: el empleˈado
+  en: employee
+  gender: mf
+  fem: la empleada
+  fem_ipa: la empleˈada
+  pos: noun
+  tags: [work]
+
+- id: es_empresario
+  es: el empresario
+  ipa: el empɾeˈsaɾjo
+  en: "employer, businessman"
+  gender: mf
+  fem: la empresaria
+  fem_ipa: la empɾeˈsaɾja
+  pos: noun
+  tags: [work]
+
+- id: es_tarea
+  es: la tarea
+  ipa: la taˈɾea
+  en: task; homework
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_descanso
+  es: el descanso
+  ipa: el desˈkanso
+  en: break
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_baja_medica
+  es: la baja médica
+  ipa: la ˈbaxa ˈmedika
+  en: sick leave (estar de baja)
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_salario_minimo
+  es: el salario mínimo
+  ipa: el saˈlaɾjo ˈminimo
+  en: minimum wage
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_nomina
+  es: la nómina
+  ipa: la ˈnomina
+  en: "payslip, payroll"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_jornada_completa
+  es: la jornada completa
+  ipa: la xoɾˈnada komˈpleta
+  en: full time
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_media_jornada
+  es: la media jornada
+  ipa: la ˈmedja xoɾˈnada
+  en: part time
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_turno
+  es: el turno
+  ipa: el ˈtuɾno
+  en: (work) shift
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_solicitar
+  es: solicitar
+  ipa: soliθiˈtaɾ
+  en: to apply for
+  pos: verb
+  tags: [work]
+
+- id: es_contratar
+  es: contratar
+  ipa: kontɾaˈtaɾ
+  en: to hire
+  pos: verb
+  tags: [work]
+
+- id: es_trabajar
+  es: trabajar
+  ipa: tɾabaˈxaɾ
+  en: to work
+  pos: verb
+  tags: [work]
+
+- id: es_encargado
+  es: el encargado
+  ipa: el enkaɾˈgado
+  en: "supervisor, person in charge"
+  gender: mf
+  fem: la encargada
+  fem_ipa: la enkaɾˈgada
+  pos: noun
+  tags: [work]
+
+- id: es_seguridad_laboral
+  es: la seguridad laboral
+  ipa: la seguɾiˈdad laboˈɾal
+  en: workplace safety
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_herramienta
+  es: la herramienta
+  ipa: la eraˈmjenta
+  en: tool
+  gender: f
+  pos: noun
+  tags: [work]

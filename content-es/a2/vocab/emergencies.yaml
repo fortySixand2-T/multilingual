@@ -1,0 +1,157 @@
+- id: es_accidente
+  es: el accidente
+  ipa: el akθiˈdente
+  en: accident
+  gender: m
+  pos: noun
+  tags: [emergencies]
+
+- id: es_ambulancia
+  es: la ambulancia
+  ipa: la ambuˈlanθja
+  en: ambulance
+  gender: f
+  pos: noun
+  tags: [emergencies]
+
+- id: es_herida
+  es: la herida
+  ipa: la eˈɾida
+  en: "injury, wound"
+  gender: f
+  pos: noun
+  tags: [emergencies]
+
+- id: es_herido
+  es: herido
+  ipa: eˈɾido
+  en: injured
+  pos: adjective
+  tags: [emergencies]
+
+- id: es_socorro
+  es: el socorro
+  ipa: el soˈkoro
+  en: "help, rescue (¡Socorro! = Help!)"
+  gender: m
+  pos: noun
+  tags: [emergencies]
+
+- id: es_urgencias
+  es: las urgencias
+  ipa: las uɾˈxenθjas
+  en: "A&E, the emergency room"
+  gender: f
+  pos: noun
+  tags: [emergencies]
+
+- id: es_ladron
+  es: el ladrón
+  ipa: el laˈdɾon
+  en: thief
+  gender: mf
+  fem: la ladrona
+  fem_ipa: la laˈdɾona
+  pos: noun
+  tags: [emergencies]
+
+- id: es_robo
+  es: el robo
+  ipa: el ˈrobo
+  en: "theft, robbery"
+  gender: m
+  pos: noun
+  tags: [emergencies]
+
+- id: es_incendio
+  es: el incendio
+  ipa: el inˈθendjo
+  en: fire (a blaze)
+  gender: m
+  pos: noun
+  tags: [emergencies]
+
+- id: es_alarma
+  es: la alarma
+  ipa: la aˈlaɾma
+  en: alarm
+  gender: f
+  pos: noun
+  tags: [emergencies]
+
+- id: es_peligro
+  es: el peligro
+  ipa: el peˈligɾo
+  en: danger
+  gender: m
+  pos: noun
+  tags: [emergencies]
+
+- id: es_ayudar
+  es: ayudar
+  ipa: aʝuˈdaɾ
+  en: to help
+  pos: verb
+  tags: [emergencies]
+
+- id: es_llamar
+  es: llamar
+  ipa: ʝaˈmaɾ
+  en: to call
+  pos: verb
+  tags: [emergencies]
+
+- id: es_avisar
+  es: avisar
+  ipa: abiˈsaɾ
+  en: "to warn, to let know"
+  pos: verb
+  tags: [emergencies]
+
+- id: es_testigo
+  es: el testigo
+  ipa: el tesˈtigo
+  en: witness (la testigo for a woman)
+  gender: m
+  pos: noun
+  tags: [emergencies]
+
+- id: es_denuncia
+  es: la denuncia
+  ipa: la deˈnunθja
+  en: "police report, complaint"
+  gender: f
+  pos: noun
+  tags: [emergencies]
+
+- id: es_averia
+  es: la avería
+  ipa: la abeˈɾia
+  en: breakdown
+  gender: f
+  pos: noun
+  tags: [emergencies]
+
+- id: es_grua
+  es: la grúa
+  ipa: la ˈgɾua
+  en: tow truck
+  gender: f
+  pos: noun
+  tags: [emergencies]
+
+- id: es_primeros_auxilios
+  es: los primeros auxilios
+  ipa: los pɾiˈmeɾos awkˈsiljos
+  en: first aid
+  gender: m
+  pos: noun
+  tags: [emergencies]
+
+- id: es_extintor
+  es: el extintor
+  ipa: el ekstinˈtoɾ
+  en: fire extinguisher
+  gender: m
+  pos: noun
+  tags: [emergencies]

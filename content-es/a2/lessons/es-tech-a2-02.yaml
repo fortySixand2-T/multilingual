@@ -1,0 +1,39 @@
+id: es-tech-a2-02
+title: "Using a computer"
+grammar_point: "direct object pronouns lo / la: el archivo → lo abro; la aplicación → la descargo"
+grammar_category: "Pronouns"
+est_minutes: 5
+new_vocab: [es_teclado, es_raton, es_archivo, es_pagina_web, es_aplicacion]
+pass_threshold: 8.0
+exercises:
+  - id: es-tech-a2-02.e1
+    type: mcq
+    prompt: "“Escribo con el ___.” (I type on the keyboard)"
+    options: ["teclado", "ratón", "archivo"]
+    answer: "teclado"
+    explain: "el teclado = the keyboard. A masculine object becomes lo: el teclado → lo uso."
+
+  - id: es-tech-a2-02.e2
+    type: translate
+    prompt: "Translate: “the mouse”"
+    answer: "el ratón"
+    accept: ["ratón", "raton"]
+
+  - id: es-tech-a2-02.e3
+    type: listen_type
+    audio_ref: a2/audio/archivo-es.mp3
+    answer: "archivo"
+    prompt: "Type the word you hear."
+
+  - id: es-tech-a2-02.e4
+    type: word_bank
+    prompt: "Build: “a website”"
+    tokens: ["una", "página", "web", "archivo"]
+    answer: ["una", "página", "web"]
+
+  - id: es-tech-a2-02.e5
+    type: match_pairs
+    pairs:
+      - ["el ratón", "mouse"]
+      - ["el archivo", "file"]
+      - ["la aplicación", "app"]

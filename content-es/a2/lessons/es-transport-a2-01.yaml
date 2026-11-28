@@ -1,0 +1,40 @@
+id: es-transport-a2-01
+title: "Getting around"
+grammar_point: "ir en + transport and coger (Spain) / tomar (Latin America): voy en metro, cojo el autobús"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_autobus, es_metro, es_coche, es_billete, es_conducir]
+pass_threshold: 8.0
+exercises:
+  - id: es-transport-a2-01.e1
+    type: mcq
+    prompt: "“Cojo el ___ para ir al trabajo.”"
+    options: ["metro", "horno", "billete"]
+    answer: "metro"
+    explain: "el metro = the underground. Spain says coger el metro; Latin America says tomar el metro. Ir en + transport: voy en metro."
+
+  - id: es-transport-a2-01.e2
+    type: listen_type
+    audio_ref: a2/audio/coche-es.mp3
+    answer: "coche"
+    prompt: "Type the word you hear."
+
+  - id: es-transport-a2-01.e3
+    type: translate
+    prompt: "Translate: “a ticket”"
+    answer: "un billete"
+    accept: ["billete", "un boleto", "boleto"]
+
+  - id: es-transport-a2-01.e4
+    type: match_pairs
+    pairs:
+      - ["el autobús", "bus"]
+      - ["la bicicleta", "bike"]
+      - ["el avión", "plane"]
+
+  - id: es-transport-a2-01.e5
+    type: mcq
+    prompt: "“Hace falta el carné para ___ un coche.”"
+    options: ["conducir", "coger", "andar"]
+    answer: "conducir"
+    explain: "conducir = to drive (Latin America: manejar). Yo conduzco — the yo form is irregular."

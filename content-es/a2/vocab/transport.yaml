@@ -1,0 +1,272 @@
+- id: es_autobus
+  es: el autobús
+  ipa: el awtoˈbus
+  en: bus
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_metro
+  es: el metro
+  ipa: el ˈmetɾo
+  en: "underground, subway"
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_coche
+  es: el coche
+  ipa: el ˈkotʃe
+  en: "car (Latin America: el carro, el auto)"
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_bicicleta
+  es: la bicicleta
+  ipa: la biθiˈkleta
+  en: bicycle (la bici)
+  gender: f
+  pos: noun
+  tags: [transport]
+
+- id: es_avion
+  es: el avión
+  ipa: el aˈbjon
+  en: plane
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_billete
+  es: el billete
+  ipa: el biˈʝete
+  en: "ticket; banknote (Latin America: el boleto)"
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_aparcamiento
+  es: el aparcamiento
+  ipa: el apaɾkaˈmjento
+  en: "car park (Latin America: el estacionamiento)"
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_parada
+  es: la parada
+  ipa: la paˈɾada
+  en: (bus) stop
+  gender: f
+  pos: noun
+  tags: [transport]
+
+- id: es_conducir
+  es: conducir
+  ipa: konduˈθiɾ
+  en: "to drive (Latin America: manejar)"
+  pos: verb
+  tags: [transport]
+
+- id: es_trafico
+  es: el tráfico
+  ipa: el ˈtɾafiko
+  en: traffic
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_tren
+  es: el tren
+  ipa: el tɾen
+  en: train
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_taxi
+  es: el taxi
+  ipa: el ˈtaksi
+  en: taxi
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_barco
+  es: el barco
+  ipa: el ˈbaɾko
+  en: "boat, ship"
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_anden
+  es: el andén
+  ipa: el anˈden
+  en: platform
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_horario
+  es: el horario
+  ipa: el oˈɾaɾjo
+  en: timetable
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_retraso
+  es: el retraso
+  ipa: el reˈtɾaso
+  en: delay
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_gasolina
+  es: la gasolina
+  ipa: la gasoˈlina
+  en: "petrol, fuel"
+  gender: f
+  pos: noun
+  tags: [transport]
+
+- id: es_carne_de_conducir
+  es: el carné de conducir
+  ipa: el kaɾˈne de konduˈθiɾ
+  en: "driving licence (Latin America: la licencia)"
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_guagua
+  es: la guagua
+  ipa: la ˈgwagwa
+  en: "bus (Canary Islands, Cuba, Puerto Rico)"
+  gender: f
+  pos: noun
+  tags: [transport]
+
+- id: es_camion
+  es: el camión
+  ipa: el kaˈmjon
+  en: "lorry, truck"
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_moto
+  es: la moto
+  ipa: la ˈmoto
+  en: motorbike
+  gender: f
+  pos: noun
+  tags: [transport]
+
+- id: es_asiento
+  es: el asiento
+  ipa: el aˈsjento
+  en: seat
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_maletero
+  es: el maletero
+  ipa: el maleˈteɾo
+  en: "boot, trunk (Mexico: la cajuela)"
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_motor
+  es: el motor
+  ipa: el moˈtoɾ
+  en: engine
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_freno
+  es: el freno
+  ipa: el ˈfɾeno
+  en: brake
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_volante
+  es: el volante
+  ipa: el boˈlante
+  en: steering wheel
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_faro
+  es: el faro
+  ipa: el ˈfaɾo
+  en: headlight; lighthouse
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_rueda
+  es: la rueda
+  ipa: la ˈrweda
+  en: wheel
+  gender: f
+  pos: noun
+  tags: [transport]
+
+- id: es_deposito
+  es: el depósito
+  ipa: el deˈposito
+  en: (fuel) tank
+  gender: m
+  pos: noun
+  tags: [transport]
+
+- id: es_de_ida_y_vuelta
+  es: de ida y vuelta
+  ipa: de ˈida i ˈbwelta
+  en: return (ticket) — un billete de ida y vuelta
+  pos: phrase
+  tags: [transport]
+
+- id: es_de_ida
+  es: de ida
+  ipa: de ˈida
+  en: one-way (ticket) — un billete de ida
+  pos: phrase
+  tags: [transport]
+
+- id: es_validar
+  es: validar
+  ipa: baliˈdaɾ
+  en: to validate (a ticket)
+  pos: verb
+  tags: [transport]
+
+- id: es_subir
+  es: subir
+  ipa: suˈbiɾ
+  en: to get on; to go up
+  pos: verb
+  tags: [transport]
+
+- id: es_bajar
+  es: bajar
+  ipa: baˈxaɾ
+  en: to get off; to go down
+  pos: verb
+  tags: [transport]
+
+- id: es_perder
+  es: perder
+  ipa: peɾˈdeɾ
+  en: to miss (a bus); to lose
+  pos: verb
+  tags: [transport]

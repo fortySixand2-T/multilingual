@@ -1,0 +1,71 @@
+id: es-nature-a2-01
+title: "Nature & the outdoors"
+grammar_point: "a la / al and en la / en el + place in nature: vamos a la montaña, al campo"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_montana, es_rio, es_lago, es_mar, es_bosque, es_arbol, es_flor, es_hierba, es_rama, es_isla, es_colina, es_prado, es_arena, es_piedra, es_estrella, es_luna, es_sendero, es_excursion, es_campo, es_valle]
+pass_threshold: 8.0
+exercises:
+  - id: es-nature-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["la montaña", "mountain"]
+      - ["el río", "river"]
+      - ["el lago", "lake"]
+      - ["el mar", "sea"]
+      - ["el bosque", "forest"]
+
+  - id: es-nature-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["el árbol", "tree"]
+      - ["la flor", "flower"]
+      - ["la hierba", "grass"]
+      - ["la rama", "branch"]
+      - ["la isla", "island"]
+
+  - id: es-nature-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["la arena", "sand"]
+      - ["la piedra", "stone"]
+      - ["la estrella", "star"]
+      - ["la luna", "moon"]
+      - ["el valle", "valley"]
+
+  - id: es-nature-a2-01.e4
+    type: mcq
+    prompt: "“Este verano vamos ___ montaña.”"
+    options: ["a la", "al", "en el"]
+    answer: "a la"
+    explain: "montaña is feminine → a la montaña. Masculine nouns contract: al campo, al río (a + el = al)."
+
+  - id: es-nature-a2-01.e5
+    type: mcq
+    prompt: "“una excursión” is…"
+    options: ["a hike, a trip", "a river", "a meadow"]
+    answer: "a hike, a trip"
+    explain: "una excursión = a hike or outing; el sendero = the trail you walk on; el prado = a meadow."
+
+  - id: es-nature-a2-01.e6
+    type: word_bank
+    prompt: "Build: “We walk in the forest.”"
+    tokens: ["Caminamos", "por", "el", "bosque", "mar"]
+    answer: ["Caminamos", "por", "el", "bosque"]
+
+  - id: es-nature-a2-01.e7
+    type: translate
+    prompt: "Translate: “the countryside”"
+    answer: "el campo"
+    accept: ["campo"]
+
+  - id: es-nature-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/colina-es.mp3
+    answer: "colina"
+    prompt: "Type the word you hear."
+
+  - id: es-nature-a2-01.e9
+    type: match_pairs
+    pairs:
+      - ["el prado", "meadow"]

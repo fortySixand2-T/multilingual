@@ -1,0 +1,55 @@
+id: es-maison-a2-03
+title: "The home — review"
+grammar_point: "describing where you live: mi piso está en la tercera planta; ordinals before planta"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_cocina, es_escalera, es_tejado, es_pared, es_llave, es_cama, es_sofa, es_planta]
+pass_threshold: 8.0
+exercises:
+  - id: es-maison-a2-03.e1
+    type: mcq
+    prompt: "Cocinamos en la ___."
+    options: ["cocina", "escalera", "cama"]
+    answer: "cocina"
+    explain: "la cocina = the kitchen (and also cooking: la cocina española)."
+
+  - id: es-maison-a2-03.e2
+    type: translate
+    prompt: "Translate: “the house”"
+    answer: "la casa"
+    accept: ["casa"]
+
+  - id: es-maison-a2-03.e3
+    type: word_bank
+    prompt: "Build: “I have a big living room.”"
+    tokens: ["Tengo", "un", "salón", "grande", "jardín"]
+    answer: ["Tengo", "un", "salón", "grande"]
+
+  - id: es-maison-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["el salón", "living room"]
+      - ["el alquiler", "rent"]
+      - ["el piso", "flat"]
+
+  - id: es-maison-a2-03.e5
+    type: mcq
+    prompt: "“el alquiler” is the…"
+    options: ["rent", "garden", "door"]
+    answer: "rent"
+    explain: "el alquiler = the rent; alquilar = to rent. If there is no lift, take la escalera (the stairs)."
+
+  - id: es-maison-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["el tejado", "roof"]
+      - ["la pared", "wall"]
+      - ["la llave", "key"]
+      - ["la cama", "bed"]
+      - ["el sofá", "sofa"]
+
+  - id: es-maison-a2-03.e7
+    type: word_bank
+    prompt: "Build: “My flat is on the third floor.”"
+    tokens: ["Mi", "piso", "está", "en", "la", "tercera", "planta", "escalera"]
+    answer: ["Mi", "piso", "está", "en", "la", "tercera", "planta"]

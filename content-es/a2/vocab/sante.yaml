@@ -1,0 +1,273 @@
+- id: es_salud
+  es: la salud
+  ipa: la saˈlud
+  en: health
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_centro_de_salud
+  es: el centro de salud
+  ipa: el ˈθentɾo de saˈlud
+  en: "health centre, GP surgery"
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_enfermo
+  es: enfermo
+  ipa: enˈfeɾmo
+  en: "sick, ill"
+  pos: adjective
+  tags: [health]
+
+- id: es_cabeza
+  es: la cabeza
+  ipa: la kaˈbeθa
+  en: head
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_barriga
+  es: la barriga
+  ipa: la baˈriga
+  en: "belly, tummy"
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_mano
+  es: la mano
+  ipa: la ˈmano
+  en: hand (feminine despite the -o)
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_pierna
+  es: la pierna
+  ipa: la ˈpjeɾna
+  en: leg
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_medicamento
+  es: el medicamento
+  ipa: el medikaˈmento
+  en: medicine
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_cita
+  es: la cita
+  ipa: la ˈθita
+  en: appointment
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_doler
+  es: doler
+  ipa: doˈleɾ
+  en: to hurt (me duele la cabeza)
+  pos: verb
+  tags: [health]
+
+- id: es_fiebre
+  es: la fiebre
+  ipa: la ˈfjebɾe
+  en: fever
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_resfriado
+  es: el resfriado
+  ipa: el resˈfɾjado
+  en: "a cold (Latin America: el resfrío)"
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_tos
+  es: la tos
+  ipa: la tos
+  en: cough
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_farmacia
+  es: la farmacia
+  ipa: la faɾˈmaθja
+  en: pharmacy
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_receta_medica
+  es: la receta médica
+  ipa: la reˈθeta ˈmedika
+  en: prescription
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_espalda
+  es: la espalda
+  ipa: la esˈpalda
+  en: back
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_brazo
+  es: el brazo
+  ipa: el ˈbɾaθo
+  en: arm
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_pie
+  es: el pie
+  ipa: el pje
+  en: foot
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_garganta
+  es: la garganta
+  ipa: la gaɾˈganta
+  en: throat
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_estomago
+  es: el estómago
+  ipa: el esˈtomago
+  en: stomach
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_pulmon
+  es: el pulmón
+  ipa: el pulˈmon
+  en: lung
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_tobillo
+  es: el tobillo
+  ipa: el toˈbiʝo
+  en: ankle
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_muneca
+  es: la muñeca
+  ipa: la muˈɲeka
+  en: wrist; doll
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_dedo_del_pie
+  es: el dedo del pie
+  ipa: el ˈdedo del pje
+  en: toe
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_gripe
+  es: la gripe
+  ipa: la ˈgɾipe
+  en: flu
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_migrana
+  es: la migraña
+  ipa: la miˈgɾaɲa
+  en: migraine
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_vomitar
+  es: vomitar
+  ipa: bomiˈtaɾ
+  en: "to vomit, to be sick"
+  pos: verb
+  tags: [health]
+
+- id: es_toser
+  es: toser
+  ipa: toˈseɾ
+  en: to cough
+  pos: verb
+  tags: [health]
+
+- id: es_estornudar
+  es: estornudar
+  ipa: estoɾnuˈdaɾ
+  en: to sneeze
+  pos: verb
+  tags: [health]
+
+- id: es_sangrar
+  es: sangrar
+  ipa: sanˈgɾaɾ
+  en: to bleed
+  pos: verb
+  tags: [health]
+
+- id: es_tirita
+  es: la tirita
+  ipa: la tiˈɾita
+  en: "plaster, Band-Aid (Latin America: la curita)"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_jarabe
+  es: el jarabe
+  ipa: el xaˈɾabe
+  en: (cough) syrup
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_pastilla
+  es: la pastilla
+  ipa: la pasˈtiʝa
+  en: "pill, tablet"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_inyeccion
+  es: la inyección
+  ipa: la inʝekˈθjon
+  en: "injection, shot"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_termometro
+  es: el termómetro
+  ipa: el teɾˈmometɾo
+  en: thermometer
+  gender: m
+  pos: noun
+  tags: [health]

@@ -1,0 +1,53 @@
+id: es-voyage-a2-03
+title: "Talking about a trip — review"
+grammar_point: "pretérito indefinido: regular visité, irregular fui, estuve, pasamos"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 9
+new_vocab: [es_frontera, es_aduana, es_recuerdo, es_guia, es_itinerario, es_estancia, es_salida, es_llegada]
+pass_threshold: 8.0
+exercises:
+  - id: es-voyage-a2-03.e1
+    type: mcq
+    prompt: "“En agosto ___ a Galicia.” (I went — ir)"
+    options: ["fui", "iba", "voy"]
+    answer: "fui"
+    explain: "ir is irregular in the indefinido: fui, fuiste, fue, fuimos, fuisteis, fueron (the same forms as ser)."
+
+  - id: es-voyage-a2-03.e2
+    type: translate
+    prompt: "Translate: “to book”"
+    answer: "reservar"
+
+  - id: es-voyage-a2-03.e3
+    type: word_bank
+    prompt: "Build: “We booked a hotel.”"
+    tokens: ["Reservamos", "un", "hotel"]
+    answer: ["Reservamos", "un", "hotel"]
+
+  - id: es-voyage-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["el viaje", "trip"]
+      - ["las vacaciones", "holidays"]
+      - ["el hotel", "hotel"]
+
+  - id: es-voyage-a2-03.e5
+    type: mcq
+    prompt: "“irse” means…"
+    options: ["to leave", "to arrive", "to visit"]
+    answer: "to leave"
+    explain: "irse = to leave, to go away: me voy mañana. The llegada (arrival) is the opposite of the salida (departure)."
+
+  - id: es-voyage-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["el guía", "guide"]
+      - ["el itinerario", "itinerary"]
+      - ["la estancia", "stay"]
+      - ["la salida", "departure"]
+
+  - id: es-voyage-a2-03.e7
+    type: word_bank
+    prompt: "Build: “We went through customs at the border.”"
+    tokens: ["Pasamos", "la", "aduana", "en", "la", "frontera", "recuerdo"]
+    answer: ["Pasamos", "la", "aduana", "en", "la", "frontera"]
