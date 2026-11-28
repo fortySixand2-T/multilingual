@@ -891,3 +891,10 @@
 - [2026-11-28] Modified: Dockerfile — Fetches the Spanish Piper voice (es_ES-davefx-medium)
 - [2026-11-28] Modified: .github/workflows/ci.yml — clean-deploy boots the image as French and Spanish and smoke-tests both
 - [2026-11-28] Modified: docs/hosting.md — Spanish instance section
+- [2026-11-28] Created: content-es/a2/vocab/*.yaml — Spanish A2 vocab, 518 cards in 25 files mirroring French A2, with IPA
+- [2026-11-28] Created: content-es/a2/lessons/*.yaml — 59 Spanish A2 lessons mirroring French exercise sequences, Spanish-specific grammar
+- [2026-11-28] Created: content-es/a2/path.yaml — Spanish A2 path, 35 units es-a2.u1..u35 with the French unlock chain
+- [2026-11-28] Created: content-es/a2/audio/*.mp3 — 566 TTS clips (Mónica) for A2 vocab and listen_type exercises
+- [2026-11-28] Created: content-es/a2/speaking/*.yaml — 6 Spanish A2 speaking topics (3 section A, 3 section B)
+- [2026-11-28] Created: content-es/a2/writing/*.yaml — 8 Spanish A2 writing tasks (4 section A, 4 section B)
+- [2026-11-28] Modified: content-es/a2/writing/es-section-a-doctor.yaml — target_vocab uses A2 cards (es_centro_de_salud, es_receta_medica) instead of A1 es_medico / cooking es_receta
