@@ -67,9 +67,10 @@ ENV LD_LIBRARY_PATH=/app/.venv/lib/python3.12/site-packages/nvidia/cublas/lib:/a
 # (no runtime download). Doubles as a build-time smoke test of the CPU int8 stack.
 RUN /app/.venv/bin/python -c "from faster_whisper import WhisperModel; WhisperModel('small', device='cpu', compute_type='int8')"
 
-# App source + authored content + migrations, then the built SPA.
+# App source + authored content (every language pack's tree) + migrations, then the built SPA.
 COPY app ./app
 COPY content ./content
+COPY content-es ./content-es
 COPY migrations ./migrations
 COPY alembic.ini start.sh ./
 COPY scripts ./scripts

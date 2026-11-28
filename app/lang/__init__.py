@@ -49,6 +49,20 @@ class LanguagePack:
     def content_root(self) -> Path:
         return REPO_ROOT / self.content_dir
 
+    @property
+    def levels(self) -> list[str]:
+        """The levels authored so far: content dirs with a path.yaml."""
+        return sorted(p.parent.name for p in self.content_root.glob("*/path.yaml"))
+
+    @property
+    def cross_level_exams(self) -> list[str]:
+        """Exam-only content dirs (no path.yaml), e.g. the TEF Canada mock in `tef/`."""
+        return sorted(
+            p.parent.name
+            for p in self.content_root.glob("*/exam")
+            if not (p.parent / "path.yaml").exists()
+        )
+
     def owns_id(self, content_id: str) -> bool:
         p = self.id_prefix
         return not p or content_id.startswith((f"{p}_", f"{p}-"))
