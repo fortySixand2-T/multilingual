@@ -10,6 +10,7 @@ import {
 } from "../api";
 import { useSlowRate } from "../speed";
 import { useLevel } from "../level";
+import { useLanguage } from "../language";
 
 type Turn = {
   transcript: string;
@@ -21,6 +22,7 @@ type Turn = {
 
 export default function Speaking() {
   const { level } = useLevel();
+  const { name } = useLanguage();
   const [turns, setTurns] = useState<Turn[]>([]);
   const [mode, setMode] = useState<"examiner" | "conversation">("examiner");
   const [topics, setTopics] = useState<SpeakingTopic[]>([]);
@@ -227,7 +229,7 @@ export default function Speaking() {
         </select>
       </div>
       <p className="muted" style={{ marginTop: 6 }}>
-        Speak in French; you'll get a transcript and a spoken reply. Feedback is on
+        Speak in {name}; you'll get a transcript and a spoken reply. Feedback is on
         content and fluency — not pronunciation.
       </p>
 
@@ -286,7 +288,7 @@ export default function Speaking() {
           <div className="card center muted">
             {topic
               ? `Tap record and start responding to "${topic.title}" above.`
-              : "Tap record and say hello in French to get started."}
+              : `Tap record and say hello in ${name} to get started.`}
           </div>
         )}
       </div>

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api, WritingFeedback, WritingGrade, WritingTaskSummary } from "../api";
+import { useLanguage } from "../language";
 
 function clbColor(clb: number): string {
   if (clb >= 7) return "var(--green)";
@@ -15,6 +16,7 @@ export default function WritingTask() {
   const [grade, setGrade] = useState<WritingGrade | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const { ui } = useLanguage();
 
   useEffect(() => {
     api.writingTask(id).then(setTask).catch((e) => setError(e.message));
@@ -70,7 +72,7 @@ export default function WritingTask() {
         style={{ marginTop: 14, minHeight: 200, resize: "vertical", fontFamily: "inherit" }}
         value={text}
         onChange={(e) => setText(e.target.value)}
-        placeholder="Écrivez votre réponse ici…"
+        placeholder={ui.answer_here}
       />
 
       <div className="btn-row" style={{ justifyContent: "space-between", marginTop: 8 }}>
