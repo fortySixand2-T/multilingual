@@ -830,3 +830,12 @@
 - [2026-11-20] Modified: web/src/screens/Decks.tsx — theme deck tiles no longer count verbs (they have their own Verbs decks); the old per-level "verbs" tiles disappear
 - [2026-11-20] Modified: web/src/screens/Deck.tsx — a theme deck leaves out verbs; "All words" keeps every word
 - [2026-11-20] Modified: web/src/screens/Deck.test.tsx — theme deck without verbs; All words with them
+- [2026-11-28] Created: docs/spanish-parallel-plan.md — Plan for a Spanish twin of the French app on the same skeleton
+- [2026-11-28] Created: app/lang/__init__.py — Language packs (fr default, es); `LANGUAGE` setting picks one
+- [2026-11-28] Modified: app/config/settings.py — Added `language` setting (default fr)
+- [2026-11-28] Modified: app/content/models.py — Vocab word field accepts `es:` as well as `fr:`
+- [2026-11-28] Modified: app/{content,comprehension,assessment,exam}/sync.py, app/speech/topics.py — Default content root comes from the language pack
+- [2026-11-28] Modified: scripts/check_content.py — Pack-aware (tree, articles, floors); enforces Spanish id prefixes
+- [2026-11-28] Modified: scripts/gen_audio.py — Pack-aware tree, word field and macOS voices
+- [2026-11-28] Created: scripts/check_parity.py, tests/test_parity.py — French/Spanish similarity gates (layout, schema, drift) + parity table
+- [2026-11-28] Created: content-es/README.md — Spanish content tree scaffold

@@ -20,10 +20,11 @@ from pydantic import BaseModel, ConfigDict
 from sqlalchemy import delete
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.lang import current_pack
 from app.loaders import load_keyed_yaml
 from app.speech.tables import SpeakingTopicRow
 
-DEFAULT_CONTENT_ROOT = "content"
+DEFAULT_CONTENT_ROOT = current_pack().content_dir
 
 
 class TopicError(Exception):

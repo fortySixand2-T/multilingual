@@ -5,6 +5,7 @@ Run it after authoring, before pytest::
 
     python scripts/check_content.py            # all levels
     python scripts/check_content.py b1 b2      # just these
+    LANGUAGE=es python scripts/check_content.py   # the Spanish tree (content-es/)
 
 Most of these rules exist because the rule was broken at least once. YAML is
 forgiving in exactly the ways content authoring is fragile: `en: true` parses as
@@ -21,13 +22,14 @@ from __future__ import annotations
 import re
 import sys
 import unicodedata
-from pathlib import Path
 
 from app.comprehension.loader import load_sets
 from app.content.loader import load_content
+from app.lang import REPO_ROOT, current_pack
 from app.speech.topics import load_topics
 
-CONTENT_ROOT = Path(__file__).resolve().parents[1] / "content"
+PACK = current_pack()
+CONTENT_ROOT = PACK.content_root
 
 # Legacy lessons whose `new_vocab` is not yet fully practiced by their own
 # exercises. Now EMPTY: every word at every level is taught by the lesson that
@@ -38,7 +40,7 @@ KNOWN_GAPS: dict[tuple[str, str], set[str]] = {}
 
 # `vouloir` in a1/verbs-01 is shown only as the conjugated word_bank answer
 # "veux", which a headword match cannot see.
-KNOWN_CONJUGATED_ONLY = {("a1", "verbs-01"): {"vouloir"}}
+KNOWN_CONJUGATED_ONLY = {"fr": {("a1", "verbs-01"): {"vouloir"}}, "es": {}}[PACK.code]
 
 # One spelling per part of speech. `adj` vs `adjective` drifted in four entries
 # before this was checked.
@@ -50,9 +52,12 @@ KNOWN_POS = {"noun", "verb", "adjective", "adverb", "numeral", "phrase", "interj
 # value rounded down to a multiple of 5, and `check_comprehension_covers_vocab`
 # refuses to let a level sit 5+ points above its floor -- so coverage ratchets
 # up and can never silently regress when the bank next grows.
-MIN_COMPREHENSION_COVERAGE = {"a1": 95, "a2": 100, "b1": 100, "b2": 100}
+MIN_COMPREHENSION_COVERAGE = {
+    "fr": {"a1": 95, "a2": 100, "b1": 100, "b2": 100},
+    "es": {},  # set per level once its comprehension library lands
+}[PACK.code]
 
-_ARTICLES = ("le ", "la ", "les ", "l'", "un ", "une ", "des ")
+_ARTICLES = PACK.articles
 
 
 def norm(s: str) -> str:
@@ -238,7 +243,7 @@ def check_path_covers_lessons(level, bundle, report):
 
 def unit_icons() -> set[str]:
     """The icon keys the Learn path can draw (`UNIT_ICONS` in web/src/screens/Path.tsx)."""
-    src = (CONTENT_ROOT.parent / "web/src/screens/Path.tsx").read_text(encoding="utf-8")
+    src = (REPO_ROOT / "web/src/screens/Path.tsx").read_text(encoding="utf-8")
     block = re.search(r"UNIT_ICONS[^{]*\{(.*?)\};", src, re.S).group(1)
     return set(re.findall(r"(\w+):", block))
 
@@ -372,6 +377,12 @@ def check_global(levels: list[str]) -> list[str]:
         if bundle is None:
             failures.extend(errors)
             continue
+        failures += [
+            f"{level}: id {cid!r} lacks the {PACK.id_prefix!r} prefix — {PACK.name} ids "
+            "must never collide with another language's in a shared DB"
+            for cid in content_ids(bundle)
+            if not PACK.owns_id(cid)
+        ]
         for vid in bundle.vocab:
             if vid in seen_vocab:
                 failures.append(
@@ -390,6 +401,14 @@ def check_global(levels: list[str]) -> list[str]:
                 seen_ex[ex.id] = f"{level}/{lid}"
     failures += tcf_deck_failures(levels, bank)
     return failures
+
+
+def content_ids(bundle) -> list[str]:
+    """Every id a level's content writes as a DB key."""
+    ids = [u.id for u in bundle.path.units] + list(bundle.vocab)
+    for lid, lesson in bundle.lessons.items():
+        ids += [lid, *(ex.id for ex in lesson.exercises)]
+    return ids
 
 
 def tcf_deck_failures(levels: list[str], bank: dict[str, str]) -> list[str]:

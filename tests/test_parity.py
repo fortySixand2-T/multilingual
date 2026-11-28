@@ -1,0 +1,50 @@
+"""The French/Spanish similarity gates (scripts/check_parity.py) and the Spanish
+content invariants, as CI gates."""
+
+from __future__ import annotations
+
+import os
+import subprocess
+import sys
+
+from app.lang import PACKS, get_pack
+from scripts.check_parity import check_drift, check_layout, counts, levels
+
+
+def test_spanish_layout_is_the_french_layout():
+    assert check_layout() == []
+
+
+def test_no_code_branches_on_a_language_code():
+    assert check_drift() == []
+
+
+def test_every_spanish_level_loads():
+    es = PACKS["es"].content_root
+    failures = [f for lvl in levels(es) for f in counts(es, lvl)[1]]
+    assert failures == []
+
+
+def test_spanish_content_passes_every_french_invariant():
+    """check_content.py binds its pack at import, so run it fresh as Spanish."""
+    if not levels(PACKS["es"].content_root):
+        return  # nothing authored yet
+    env = {**os.environ, "LANGUAGE": "es", "PYTHONPATH": os.getcwd()}
+    run = subprocess.run(
+        [sys.executable, "scripts/check_content.py"], env=env, capture_output=True, text=True
+    )
+    assert run.returncode == 0, run.stdout + run.stderr
+
+
+def test_french_ids_are_unprefixed_and_spanish_ids_are_owned():
+    fr, es = get_pack("fr"), get_pack("es")
+    assert fr.owns_id("chien") and fr.owns_id("animals-01.e1")
+    assert es.owns_id("es_perro") and es.owns_id("es-animals-01.e1")
+    assert not es.owns_id("perro") and not es.owns_id("espana")
+
+
+def test_spanish_vocab_spells_its_word_field_es():
+    from app.content.models import Vocab
+
+    v = Vocab.model_validate({"id": "es_perro", "es": "el perro", "en": "dog"})
+    assert v.fr == "el perro" and v.model_dump()["fr"] == "el perro"

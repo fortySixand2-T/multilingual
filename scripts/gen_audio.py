@@ -4,7 +4,7 @@
 Audio is a *build artifact* regenerated from version-controlled text, so the text
 stays the single source of truth:
 
-  - vocab cards (`audio`)        <- the French word (`fr`)
+  - vocab cards (`audio`)        <- the word (`fr:` or `es:`, per pack)
   - listening comprehension      <- the set `script` (transcript)
   - lesson `listen_type` drills  <- the exercise `answer`
 
@@ -25,12 +25,14 @@ from pathlib import Path
 
 import yaml
 
-CONTENT_ROOT = Path(__file__).resolve().parent.parent / "content"
+from app.lang import current_pack
 
+# The language pack (LANGUAGE env, default fr) picks the tree and the voices:
 # accent tag (ComprehensionSet.accent) -> installed macOS voice.
-# Default is Québécois — the platform targets TEF Canada.
-VOICE_BY_ACCENT = {"qc": "Amélie", "fr": "Jacques"}
-DEFAULT_VOICE = "Amélie"
+PACK = current_pack()
+CONTENT_ROOT = PACK.content_root
+VOICE_BY_ACCENT = PACK.say_voices
+DEFAULT_VOICE = PACK.default_say_voice
 
 
 def _voice(accent: str | None) -> str:
@@ -54,7 +56,7 @@ def collect(level: str) -> list[tuple[str, str, str]]:
                 # every vocab word gets a pronunciation clip, keyed by convention
                 # `<level>/audio/<id>.mp3` (matches get_vocab in app/content/api.py)
                 ref = card.get("audio") or f"{level}/audio/{card['id']}.mp3"
-                jobs.append((Path(ref).name, card["fr"], DEFAULT_VOICE))
+                jobs.append((Path(ref).name, card[PACK.code], DEFAULT_VOICE))
                 # dual-gender words also get a feminine clip `<id>_f.mp3` from `fem`
                 if card.get("gender") == "mf" and card.get("fem"):
                     jobs.append((f"{card['id']}_f.mp3", card["fem"], DEFAULT_VOICE))

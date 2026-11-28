@@ -20,9 +20,10 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.comprehension.loader import load_sets
 from app.comprehension.models import ComprehensionSet
 from app.comprehension.tables import ComprehensionSetRow
+from app.lang import current_pack
 from app.storage.interface import ObjectStorage
 
-DEFAULT_CONTENT_ROOT = "content"
+DEFAULT_CONTENT_ROOT = current_pack().content_dir
 
 
 async def sync_sets(session: AsyncSession, level: str, sets: dict[str, ComprehensionSet]) -> None:
