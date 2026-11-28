@@ -8,4 +8,4 @@ prompt: |
   Algunas personas prefieren vivir en la ciudad, otras en el campo.
   ¿Y tú? ¿Dónde prefieres vivir? Da tu opinión y justifícala con ejemplos
   concretos de tu vida diaria.
-target_vocab: [es_calle, es_estacion, es_banco, es_lejos, es_cerca]
+target_vocab: [es_calle, es_estacion_de_tren, es_banco, es_lejos, es_cerca]

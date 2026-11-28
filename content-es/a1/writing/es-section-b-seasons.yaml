@@ -8,4 +8,4 @@ prompt: |
   ¿Cuál es tu estación favorita del año? Explica por qué te gusta y justifica tu
   elección con ejemplos concretos: el tiempo que hace, lo que haces y cómo te
   sientes en esa época del año.
-target_vocab: [es_sol, es_lluvia, es_nieve, es_calor, es_frio, es_verano]
+target_vocab: [es_sol, es_lluvia, es_nieve, es_calor, es_frio, es_estacion]

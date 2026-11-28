@@ -866,3 +866,11 @@
 - [2026-11-28] Created: tests/test_lang_backend.py — LANGUAGE=es prompts, STT/TTS lang, voices, openers, framing, degraded lexicon
 - [2026-11-28] Modified: scripts/docker-entrypoint.sh, start.sh — Levels and cross-level exams from the pack
 - [2026-11-28] Modified: Dockerfile — Copies content-es/ into the image
+- [2026-11-28] Created: scripts/build_vocab_ipa_es.py — Rule-based Castilian IPA transcriber; --write fills ipa/fem_ipa in content-es vocab
+- [2026-11-28] Created: tests/test_build_vocab_ipa_es.py — Spanish IPA rules (stress, glides, r/ɾ, θ, ʝ, exceptions, YAML quoting)
+- [2026-11-28] Created: content-es/a1/vocab/*.yaml — 23 Spanish A1 vocab files (461 cards) mirroring the French files and tags, with IPA
+- [2026-11-28] Created: content-es/a1/lessons/*.yaml — 52 Spanish A1 lessons (es-<frid>) mirroring the French structure
+- [2026-11-28] Created: content-es/a1/path.yaml — 24 units (es-a1.u1–u24) with the French titles, icons and unlock chain
+- [2026-11-28] Created: content-es/a1/audio/*.mp3 — 522 TTS clips (Mónica): vocab plus listen_type clips
+- [2026-11-28] Deleted: content-es/a1/speaking/es-section-{a,b}-placeholder.yaml — Superseded by the real A1 speaking topics
+- [2026-11-28] Modified: content-es/a1/writing/es-section-b-{seasons,city-country}.yaml — target_vocab mirrors French (saison → es_estacion, gare → es_estacion_de_tren)
