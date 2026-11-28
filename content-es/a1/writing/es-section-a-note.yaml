@@ -1,0 +1,10 @@
+id: es-write-a-note
+level: a1
+section: A
+title: "Dejar una nota a un compañero"
+min_words: 40
+max_words: 100
+prompt: |
+  Hoy sales de la oficina más temprano. Deja una nota a un compañero de trabajo:
+  explica por qué te vas, qué tiene que hacer él en tu lugar, y dale las gracias.
+target_vocab: [es_gracias, es_hoy, es_manana, es_hora]

@@ -1,0 +1,10 @@
+id: es-write-b-technology
+level: a1
+section: B
+title: "El teléfono en el día a día"
+min_words: 150
+max_words: 250
+prompt: |
+  Hoy en día, mucha gente usa el teléfono todo el día. ¿Crees que es algo
+  bueno? Da tu opinión y justifícala con ejemplos concretos de tu experiencia.
+target_vocab: [es_hora, es_dia, es_ahora, es_noche]

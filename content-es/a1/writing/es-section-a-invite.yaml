@@ -1,0 +1,11 @@
+id: es-write-a-invite
+level: a1
+section: A
+title: "Responder a una invitación"
+min_words: 40
+max_words: 100
+prompt: |
+  Tu amigo o amiga te envía este mensaje: « ¡Hola! El sábado por la noche hago
+  una fiesta en mi casa. ¿Puedes venir? ¡Trae algo para beber! »
+  Responde al mensaje: acepta o rechaza la invitación, y haz una pregunta.
+target_vocab: [es_sabado, es_noche, es_gracias, es_hora, es_zumo]
