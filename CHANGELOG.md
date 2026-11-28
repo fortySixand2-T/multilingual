@@ -847,3 +847,10 @@
 - [2026-11-28] Modified: web/src/api.ts — Language type and api.health()
 - [2026-11-28] Modified: web/src/main.tsx — Wrapped the app in LanguageProvider
 - [2026-11-28] Modified: web/src/screens/{MyDeck,Speaking,Lesson,WritingTask}.tsx — Language name and target-language placeholders from the pack
+- [2026-11-28] Created: app/tutor/prompts/es/{a1,a2,b1,b2}_drill.md — Spanish drill tutor prompts (DELE/SIELE)
+- [2026-11-28] Created: app/speech/prompts/es/{examiner,conversation}.md — Spanish speaking examiner and conversation-partner prompts
+- [2026-11-28] Created: app/assessment/prompts/es/writing_grader.md — Spanish writing grader (same JSON schema and reference keys)
+- [2026-11-28] Created: app/ai/prompts/es/pairwise_judge.md — Spanish pairwise judge prompt
+- [2026-11-28] Created: content-es/a1/speaking/*.yaml — 11 Spanish A1 speaking topics (5 conversation, 3 A, 3 B)
+- [2026-11-28] Created: content-es/a1/writing/*.yaml, calibration/samples.yaml — 8 Spanish A1 writing tasks + grader calibration samples
+- [2026-11-28] Modified: tests/test_parity.py — Spanish prompts keep the French placeholders, JSON keys and reference keys
