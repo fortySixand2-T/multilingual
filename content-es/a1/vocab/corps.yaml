@@ -1,0 +1,103 @@
+- id: es_cara
+  es: la cara
+  ipa: la ˈkaɾa
+  en: face
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_pelo
+  es: el pelo
+  ipa: el ˈpelo
+  en: hair
+  gender: m
+  pos: noun
+  tags: [body]
+
+- id: es_ojos
+  es: los ojos
+  ipa: los ˈoxos
+  en: eyes
+  gender: m
+  pos: noun
+  tags: [body]
+
+- id: es_boca
+  es: la boca
+  ipa: la ˈboka
+  en: mouth
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_nariz
+  es: la nariz
+  ipa: la naˈɾiθ
+  en: nose
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_oreja
+  es: la oreja
+  ipa: la oˈɾexa
+  en: ear
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_diente
+  es: el diente
+  ipa: el ˈdjente
+  en: tooth
+  gender: m
+  pos: noun
+  tags: [body]
+
+- id: es_cuello
+  es: el cuello
+  ipa: el ˈkweʝo
+  en: neck
+  gender: m
+  pos: noun
+  tags: [body]
+
+- id: es_hombro
+  es: el hombro
+  ipa: el ˈombɾo
+  en: shoulder
+  gender: m
+  pos: noun
+  tags: [body]
+
+- id: es_dedo
+  es: el dedo
+  ipa: el ˈdedo
+  en: finger
+  gender: m
+  pos: noun
+  tags: [body]
+
+- id: es_rodilla
+  es: la rodilla
+  ipa: la roˈdiʝa
+  en: knee
+  gender: f
+  pos: noun
+  tags: [body]
+
+- id: es_corazon
+  es: el corazón
+  ipa: el koɾaˈθon
+  en: heart
+  gender: m
+  pos: noun
+  tags: [body]
+
+- id: es_piel
+  es: la piel
+  ipa: la pjel
+  en: skin
+  gender: f
+  pos: noun
+  tags: [body]

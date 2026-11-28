@@ -1,0 +1,60 @@
+id: es-shopping-03
+title: "Shopping — review"
+grammar_point: "asking the price"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_dependiente, es_cliente, es_pagar, es_gratis, es_cambio, es_recibo, es_cesta, es_probarse]
+pass_threshold: 8.0
+exercises:
+  - id: es-shopping-03.e1
+    type: mcq
+    prompt: "“¿Puedo probármelo?” — what do you want to do?"
+    options: ["try it on", "pay for it", "return it"]
+    answer: "try it on"
+    explain: "probarse = to try on (clothes)."
+
+  - id: es-shopping-03.e2
+    type: translate
+    prompt: "Translate: “to pay”"
+    answer: pagar
+
+  - id: es-shopping-03.e3
+    type: word_bank
+    prompt: "Build: “Can I pay by card?”"
+    tokens: ["¿Puedo", pagar, con, "tarjeta?", dinero]
+    answer: ["¿Puedo", pagar, con, "tarjeta?"]
+
+  - id: es-shopping-03.e4
+    type: mcq
+    prompt: "“Es gratis.” = ?"
+    options: ["It's free.", "It's cheap.", "It's expensive."]
+    answer: "It's free."
+    explain: "gratis = free of charge."
+
+  - id: es-shopping-03.e5
+    type: match_pairs
+    pairs:
+      - ["el dependiente", "shop assistant"]
+      - ["el cliente", customer]
+      - ["la cesta", basket]
+
+  - id: es-shopping-03.e6
+    type: match_pairs
+    pairs:
+      - ["el recibo", receipt]
+      - ["el cambio", "change (coins)"]
+      - ["la caja", checkout]
+
+  - id: es-shopping-03.e7
+    type: match_pairs
+    pairs:
+      - [pagar, "to pay"]
+      - [comprar, "to buy"]
+      - [probarse, "to try on"]
+
+  - id: es-shopping-03.e8
+    type: mcq
+    prompt: "The shop assistant gives you some coins back. That's…"
+    options: ["el cambio", "el recibo", "la cesta"]
+    answer: "el cambio"
+    explain: "el cambio = the change."

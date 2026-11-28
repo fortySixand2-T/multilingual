@@ -1,0 +1,61 @@
+id: es-greetings-03
+title: "Greetings — review"
+grammar_point: "formal vs informal"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_bienvenido, es_buenas_noches, es_hasta_manana, es_lo_siento, es_disculpa, es_senor, es_senora, es_senorita]
+pass_threshold: 8.0
+exercises:
+  - id: es-greetings-03.e1
+    type: mcq
+    prompt: "It's 10 pm. You greet a neighbour with…"
+    options: ["buenos días", "buenas noches", "buenas tardes"]
+    answer: "buenas noches"
+    explain: "After dark, ‘buenas noches’ means both good evening and good night."
+
+  - id: es-greetings-03.e2
+    type: translate
+    prompt: "Translate: “see you tomorrow”"
+    answer: "hasta mañana"
+    accept: ["hasta manana"]
+
+  - id: es-greetings-03.e3
+    type: word_bank
+    prompt: "Build: “Welcome, sir.”"
+    tokens: [Bienvenido, señor, señora, Adiós]
+    answer: [Bienvenido, señor]
+
+  - id: es-greetings-03.e4
+    type: match_pairs
+    pairs:
+      - ["lo siento", "I'm sorry"]
+      - [disculpa, "excuse me (casual)"]
+      - ["hasta mañana", "see you tomorrow"]
+
+  - id: es-greetings-03.e5
+    type: mcq
+    prompt: "“la señorita” = ?"
+    options: ["the lady", "the young lady", "the grandmother"]
+    answer: "the young lady"
+    explain: "señorita = miss, young lady; señora = Mrs, lady."
+
+  - id: es-greetings-03.e6
+    type: match_pairs
+    pairs:
+      - ["señor", "Mr / sir"]
+      - ["señora", "Mrs / madam"]
+      - ["señorita", "Miss"]
+
+  - id: es-greetings-03.e7
+    type: match_pairs
+    pairs:
+      - [bienvenido, welcome]
+      - ["buenas noches", "good night"]
+      - [hola, hi]
+
+  - id: es-greetings-03.e8
+    type: mcq
+    prompt: "You bump into someone in the street. You say…"
+    options: ["Lo siento", "Bienvenido", "Hasta mañana"]
+    answer: "Lo siento"
+    explain: "‘lo siento’ = I'm sorry; ‘perdón’ also works."

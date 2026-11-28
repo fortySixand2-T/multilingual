@@ -1,0 +1,139 @@
+- id: es_tiempo
+  es: el tiempo
+  ipa: el ˈtjempo
+  en: time; weather
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_vez
+  es: la vez
+  ipa: la beθ
+  en: "time (occasion): una vez, dos veces"
+  gender: f
+  pos: noun
+  tags: [time]
+
+- id: es_fin_de_semana
+  es: el fin de semana
+  ipa: el fin de seˈmana
+  en: weekend
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_noche
+  es: la noche
+  ipa: la ˈnotʃe
+  en: night
+  gender: f
+  pos: noun
+  tags: [time]
+
+- id: es_la_manana
+  es: la mañana
+  ipa: la maˈɲana
+  en: morning
+  gender: f
+  pos: noun
+  tags: [time]
+
+- id: es_vida
+  es: la vida
+  ipa: la ˈbida
+  en: life
+  gender: f
+  pos: noun
+  tags: [time]
+
+- id: es_momento
+  es: el momento
+  ipa: el moˈmento
+  en: moment
+  gender: m
+  pos: noun
+  tags: [time]
+
+- id: es_siempre
+  es: siempre
+  ipa: ˈsjempɾe
+  en: always
+  pos: adverb
+  tags: [time]
+
+- id: es_nunca
+  es: nunca
+  ipa: ˈnunka
+  en: never
+  pos: adverb
+  tags: [time]
+
+- id: es_a_menudo
+  es: a menudo
+  ipa: a meˈnudo
+  en: often
+  pos: adverb
+  tags: [time]
+
+- id: es_a_veces
+  es: a veces
+  ipa: a ˈbeθes
+  en: sometimes
+  pos: adverb
+  tags: [time]
+
+- id: es_ya
+  es: ya
+  ipa: ʝa
+  en: already
+  pos: adverb
+  tags: [time]
+
+- id: es_todavia
+  es: todavía
+  ipa: todaˈbia
+  en: "still, yet"
+  pos: adverb
+  tags: [time]
+
+- id: es_pronto
+  es: pronto
+  ipa: ˈpɾonto
+  en: soon
+  pos: adverb
+  tags: [time]
+
+- id: es_mucho_tiempo
+  es: mucho tiempo
+  ipa: ˈmutʃo ˈtjempo
+  en: a long time
+  pos: adverb
+  tags: [time]
+
+- id: es_primero
+  es: primero
+  ipa: pɾiˈmeɾo
+  en: first (in a sequence)
+  pos: adverb
+  tags: [time]
+
+- id: es_despues
+  es: después
+  ipa: desˈpwes
+  en: "afterwards, then"
+  pos: adverb
+  tags: [time]
+
+- id: es_al_final
+  es: al final
+  ipa: al fiˈnal
+  en: "finally, in the end"
+  pos: adverb
+  tags: [time]
+
+- id: es_luego
+  es: luego
+  ipa: ˈlwego
+  en: "then, later"
+  pos: adverb
+  tags: [time]

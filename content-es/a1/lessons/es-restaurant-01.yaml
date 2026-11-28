@@ -1,0 +1,32 @@
+id: es-restaurant-01
+title: "Ordering at a restaurant"
+grammar_point: "polite requests with « quisiera »"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_restaurante, es_menu, es_camarero, es_pedir, es_cuenta]
+pass_threshold: 8.0
+exercises:
+  - id: es-restaurant-01.e1
+    type: mcq
+    prompt: "“Quisiera el menú, por favor.” — what are you asking for?"
+    options: ["the menu", "the bill", "the waiter"]
+    answer: "the menu"
+    explain: "‘quisiera’ = I would like — the polite way to ask for something."
+
+  - id: es-restaurant-01.e2
+    type: listen_type
+    audio_ref: a1/audio/la-cuenta-es.mp3
+    answer: "la cuenta"
+    prompt: "Type what you hear."
+
+  - id: es-restaurant-01.e3
+    type: word_bank
+    prompt: "Build: “Waiter, I would like to order.”"
+    tokens: [Camarero, quisiera, pedir, cuenta]
+    answer: [Camarero, quisiera, pedir]
+
+  - id: es-restaurant-01.e4
+    type: translate
+    prompt: "Translate: “the restaurant”"
+    answer: "el restaurante"
+    accept: [restaurante]

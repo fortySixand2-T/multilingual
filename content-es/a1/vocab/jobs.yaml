@@ -1,0 +1,199 @@
+- id: es_enfermero
+  es: el enfermero
+  ipa: el enfeɾˈmeɾo
+  en: nurse
+  gender: mf
+  fem: la enfermera
+  fem_ipa: la enfeɾˈmeɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_policia
+  es: el policía
+  ipa: el poliˈθia
+  en: "police officer (la policía is also \"the police\")"
+  gender: mf
+  fem: la policía
+  fem_ipa: la poliˈθia
+  pos: noun
+  tags: [jobs]
+
+- id: es_bombero
+  es: el bombero
+  ipa: el bomˈbeɾo
+  en: firefighter
+  gender: mf
+  fem: la bombera
+  fem_ipa: la bomˈbeɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_panadero
+  es: el panadero
+  ipa: el panaˈdeɾo
+  en: baker
+  gender: mf
+  fem: la panadera
+  fem_ipa: la panaˈdeɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_cocinero
+  es: el cocinero
+  ipa: el koθiˈneɾo
+  en: cook
+  gender: mf
+  fem: la cocinera
+  fem_ipa: la koθiˈneɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_peluquero
+  es: el peluquero
+  ipa: el peluˈkeɾo
+  en: hairdresser
+  gender: mf
+  fem: la peluquera
+  fem_ipa: la peluˈkeɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_cartero
+  es: el cartero
+  ipa: el kaɾˈteɾo
+  en: mail carrier
+  gender: mf
+  fem: la cartera
+  fem_ipa: la kaɾˈteɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_conductor
+  es: el conductor
+  ipa: el kondukˈtoɾ
+  en: driver
+  gender: mf
+  fem: la conductora
+  fem_ipa: la kondukˈtoɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_mecanico
+  es: el mecánico
+  ipa: el meˈkaniko
+  en: mechanic
+  gender: mf
+  fem: la mecánica
+  fem_ipa: la meˈkanika
+  pos: noun
+  tags: [jobs]
+
+- id: es_electricista
+  es: el electricista
+  ipa: el elektɾiˈθista
+  en: electrician
+  gender: mf
+  fem: la electricista
+  fem_ipa: la elektɾiˈθista
+  pos: noun
+  tags: [jobs]
+
+- id: es_fontanero
+  es: el fontanero
+  ipa: el fontaˈneɾo
+  en: "plumber (Latin America: el plomero)"
+  gender: mf
+  fem: la fontanera
+  fem_ipa: la fontaˈneɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_abogado
+  es: el abogado
+  ipa: el aboˈgado
+  en: lawyer
+  gender: mf
+  fem: la abogada
+  fem_ipa: la aboˈgada
+  pos: noun
+  tags: [jobs]
+
+- id: es_ingeniero
+  es: el ingeniero
+  ipa: el inxeˈnjeɾo
+  en: engineer
+  gender: mf
+  fem: la ingeniera
+  fem_ipa: la inxeˈnjeɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_cajero
+  es: el cajero
+  ipa: el kaˈxeɾo
+  en: cashier
+  gender: mf
+  fem: la cajera
+  fem_ipa: la kaˈxeɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_jardinero
+  es: el jardinero
+  ipa: el xaɾdiˈneɾo
+  en: gardener
+  gender: mf
+  fem: la jardinera
+  fem_ipa: la xaɾdiˈneɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_farmaceutico
+  es: el farmacéutico
+  ipa: el faɾmaˈθewtiko
+  en: pharmacist
+  gender: mf
+  fem: la farmacéutica
+  fem_ipa: la faɾmaˈθewtika
+  pos: noun
+  tags: [jobs]
+
+- id: es_traductor
+  es: el traductor
+  ipa: el tɾadukˈtoɾ
+  en: translator
+  gender: mf
+  fem: la traductora
+  fem_ipa: la tɾadukˈtoɾa
+  pos: noun
+  tags: [jobs]
+
+- id: es_musico
+  es: el músico
+  ipa: el ˈmusiko
+  en: musician
+  gender: mf
+  fem: la música
+  fem_ipa: la ˈmusika
+  pos: noun
+  tags: [jobs]
+
+- id: es_actor
+  es: el actor
+  ipa: el akˈtoɾ
+  en: actor
+  gender: mf
+  fem: la actriz
+  fem_ipa: la akˈtɾiθ
+  pos: noun
+  tags: [jobs]
+
+- id: es_director
+  es: el director
+  ipa: el diɾekˈtoɾ
+  en: "director, manager"
+  gender: mf
+  fem: la directora
+  fem_ipa: la diɾekˈtoɾa
+  pos: noun
+  tags: [jobs]

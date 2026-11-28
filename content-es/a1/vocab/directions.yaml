@@ -1,0 +1,138 @@
+- id: es_izquierda
+  es: la izquierda
+  ipa: la iθˈkjeɾda
+  en: left (a la izquierda)
+  gender: f
+  pos: noun
+  tags: [directions]
+
+- id: es_derecha
+  es: la derecha
+  ipa: la deˈɾetʃa
+  en: right (a la derecha)
+  gender: f
+  pos: noun
+  tags: [directions]
+
+- id: es_todo_recto
+  es: todo recto
+  ipa: ˈtodo ˈrekto
+  en: "straight ahead (Latin America: derecho)"
+  pos: phrase
+  tags: [directions]
+
+- id: es_calle
+  es: la calle
+  ipa: la ˈkaʝe
+  en: street
+  gender: f
+  pos: noun
+  tags: [city]
+
+- id: es_estacion_de_tren
+  es: la estación de tren
+  ipa: la estaˈθjon de tɾen
+  en: train station
+  gender: f
+  pos: noun
+  tags: [city]
+
+- id: es_hospital
+  es: el hospital
+  ipa: el ospiˈtal
+  en: hospital
+  gender: m
+  pos: noun
+  tags: [city]
+
+- id: es_banco
+  es: el banco
+  ipa: el ˈbanko
+  en: bank; bench
+  gender: m
+  pos: noun
+  tags: [city]
+
+- id: es_aqui
+  es: aquí
+  ipa: aˈki
+  en: here
+  pos: adverb
+  tags: [directions]
+
+- id: es_alli
+  es: allí
+  ipa: aˈʝi
+  en: over there
+  pos: adverb
+  tags: [directions]
+
+- id: es_lejos
+  es: lejos
+  ipa: ˈlexos
+  en: far (lejos de = far from)
+  pos: adverb
+  tags: [directions]
+
+- id: es_cerca
+  es: cerca
+  ipa: ˈθeɾka
+  en: near (cerca de = near)
+  pos: adverb
+  tags: [directions]
+
+- id: es_esquina
+  es: la esquina
+  ipa: la esˈkina
+  en: corner (of a street)
+  gender: f
+  pos: noun
+  tags: [directions]
+
+- id: es_semaforo
+  es: el semáforo
+  ipa: el seˈmafoɾo
+  en: traffic light
+  gender: m
+  pos: noun
+  tags: [city]
+
+- id: es_puente
+  es: el puente
+  ipa: el ˈpwente
+  en: bridge
+  gender: m
+  pos: noun
+  tags: [city]
+
+- id: es_plaza
+  es: la plaza
+  ipa: la ˈplaθa
+  en: square
+  gender: f
+  pos: noun
+  tags: [city]
+
+- id: es_cruce
+  es: el cruce
+  ipa: el ˈkɾuθe
+  en: crossroads
+  gender: m
+  pos: noun
+  tags: [directions]
+
+- id: es_norte
+  es: el norte
+  ipa: el ˈnoɾte
+  en: north
+  gender: m
+  pos: noun
+  tags: [directions]
+
+- id: es_sur
+  es: el sur
+  ipa: el suɾ
+  en: south
+  gender: m
+  pos: noun
+  tags: [directions]

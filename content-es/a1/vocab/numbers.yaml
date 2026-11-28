@@ -1,0 +1,153 @@
+- id: es_uno
+  es: uno
+  ipa: ˈuno
+  en: "one (un before a masculine noun: un café)"
+  pos: numeral
+  tags: [numbers]
+
+- id: es_dos
+  es: dos
+  ipa: dos
+  en: two
+  pos: numeral
+  tags: [numbers]
+
+- id: es_tres
+  es: tres
+  ipa: tɾes
+  en: three
+  pos: numeral
+  tags: [numbers]
+
+- id: es_cuatro
+  es: cuatro
+  ipa: ˈkwatɾo
+  en: four
+  pos: numeral
+  tags: [numbers]
+
+- id: es_cinco
+  es: cinco
+  ipa: ˈθinko
+  en: five
+  pos: numeral
+  tags: [numbers]
+
+- id: es_seis
+  es: seis
+  ipa: sejs
+  en: six
+  pos: numeral
+  tags: [numbers]
+
+- id: es_siete
+  es: siete
+  ipa: ˈsjete
+  en: seven
+  pos: numeral
+  tags: [numbers]
+
+- id: es_ocho
+  es: ocho
+  ipa: ˈotʃo
+  en: eight
+  pos: numeral
+  tags: [numbers]
+
+- id: es_nueve
+  es: nueve
+  ipa: ˈnwebe
+  en: nine
+  pos: numeral
+  tags: [numbers]
+
+- id: es_diez
+  es: diez
+  ipa: djeθ
+  en: ten
+  pos: numeral
+  tags: [numbers]
+
+- id: es_once
+  es: once
+  ipa: ˈonθe
+  en: eleven
+  pos: numeral
+  tags: [numbers]
+
+- id: es_doce
+  es: doce
+  ipa: ˈdoθe
+  en: twelve
+  pos: numeral
+  tags: [numbers]
+
+- id: es_veinte
+  es: veinte
+  ipa: ˈbejnte
+  en: twenty
+  pos: numeral
+  tags: [numbers]
+
+- id: es_cien
+  es: cien
+  ipa: θjen
+  en: a hundred
+  pos: numeral
+  tags: [numbers]
+
+- id: es_trece
+  es: trece
+  ipa: ˈtɾeθe
+  en: thirteen
+  pos: numeral
+  tags: [numbers]
+
+- id: es_catorce
+  es: catorce
+  ipa: kaˈtoɾθe
+  en: fourteen
+  pos: numeral
+  tags: [numbers]
+
+- id: es_quince
+  es: quince
+  ipa: ˈkinθe
+  en: fifteen
+  pos: numeral
+  tags: [numbers]
+
+- id: es_dieciseis
+  es: dieciséis
+  ipa: djeθiˈsejs
+  en: sixteen
+  pos: numeral
+  tags: [numbers]
+
+- id: es_treinta
+  es: treinta
+  ipa: ˈtɾejnta
+  en: thirty
+  pos: numeral
+  tags: [numbers]
+
+- id: es_cuarenta
+  es: cuarenta
+  ipa: kwaˈɾenta
+  en: forty
+  pos: numeral
+  tags: [numbers]
+
+- id: es_cincuenta
+  es: cincuenta
+  ipa: θinˈkwenta
+  en: fifty
+  pos: numeral
+  tags: [numbers]
+
+- id: es_mil
+  es: mil
+  ipa: mil
+  en: a thousand
+  pos: numeral
+  tags: [numbers]

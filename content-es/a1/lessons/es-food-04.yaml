@@ -1,0 +1,63 @@
+id: es-food-04
+title: "Ordering a meal"
+grammar_point: "no word for “some”: quiero pan, quiero agua"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_pan, es_queso, es_carne, es_verdura, es_huevo, es_pescado, es_manzana, es_pollo, es_arroz, es_sopa, es_vino, es_cerveza, es_reserva, es_cien]
+pass_threshold: 8.0
+exercises:
+  - id: es-food-04.e1
+    type: match_pairs
+    pairs:
+      - ["el pan", bread]
+      - ["el queso", cheese]
+      - ["la carne", meat]
+      - ["la verdura", vegetables]
+
+  - id: es-food-04.e2
+    type: match_pairs
+    pairs:
+      - ["el huevo", egg]
+      - ["el pescado", fish]
+      - ["la manzana", apple]
+      - ["el pollo", chicken]
+      - ["el arroz", rice]
+
+  - id: es-food-04.e3
+    type: mcq
+    prompt: "“I'd like some bread.” → “Quiero ___.”"
+    options: [pan, "del pan", "un pan"]
+    answer: pan
+    explain: "Spanish has no partitive: quiero pan, quiero agua, ¿hay queso?"
+
+  - id: es-food-04.e4
+    type: mcq
+    prompt: "“una sopa de pescado” = ?"
+    options: ["a fish soup", "a chicken soup", "a vegetable soup"]
+    answer: "a fish soup"
+    explain: "la sopa = soup; el pescado = fish (as food)."
+
+  - id: es-food-04.e5
+    type: word_bank
+    prompt: "Build: “A beer and a glass of wine, please.”"
+    tokens: [Una, cerveza, y, una, copa, de, vino, por, favor, un]
+    answer: [Una, cerveza, y, una, copa, de, vino, por, favor]
+
+  - id: es-food-04.e6
+    type: mcq
+    prompt: "The bill says 100 €. That's…"
+    options: ["cien euros", "mil euros", "diez euros"]
+    answer: "cien euros"
+    explain: "100 = cien; 1000 = mil."
+
+  - id: es-food-04.e7
+    type: translate
+    prompt: "Translate: “a reservation for two”"
+    answer: "una reserva para dos"
+    accept: ["reserva para dos"]
+
+  - id: es-food-04.e8
+    type: listen_type
+    audio_ref: a1/audio/arroz-es.mp3
+    answer: arroz
+    prompt: "Type the food you hear."

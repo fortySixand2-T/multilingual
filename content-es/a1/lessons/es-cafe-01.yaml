@@ -1,0 +1,20 @@
+id: es-cafe-01
+title: "At the café"
+grammar_point: "indefinite article un/una"
+grammar_category: "Articles & determiners"
+est_minutes: 5
+new_vocab: [es_cafe, es_agua]
+pass_threshold: 8.0
+exercises:
+  - id: es-cafe-01.e1
+    type: mcq
+    prompt: "“Un café, por favor.” — what are you ordering?"
+    options: ["a coffee", "a tea", "a water"]
+    answer: "a coffee"
+    explain: "café is masculine, so: un café, el café."
+
+  - id: es-cafe-01.e2
+    type: translate
+    prompt: "Translate: “a water” (agua is feminine, but a stressed a- takes un)"
+    answer: "un agua"
+    accept: ["agua", "el agua"]

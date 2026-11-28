@@ -1,0 +1,61 @@
+id: es-restaurant-03
+title: "At the restaurant — review"
+grammar_point: "ordering a full meal"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [es_tenedor, es_servilleta, es_plato_del_dia, es_mantel, es_chef, es_buen_provecho, es_delicioso, es_vegetariano]
+pass_threshold: 8.0
+exercises:
+  - id: es-restaurant-03.e1
+    type: mcq
+    prompt: "The waiter brings your food and says…"
+    options: ["¡Buen provecho!", "¡Hasta mañana!", "¡Lo siento!"]
+    answer: "¡Buen provecho!"
+    explain: "‘buen provecho’ = enjoy your meal."
+
+  - id: es-restaurant-03.e2
+    type: translate
+    prompt: "Translate: “the dish of the day”"
+    answer: "el plato del día"
+    accept: ["plato del día", "el plato del dia"]
+
+  - id: es-restaurant-03.e3
+    type: word_bank
+    prompt: "Build: “I am vegetarian.” (a man speaking)"
+    tokens: [Soy, vegetariano, vegetariana, es]
+    answer: [Soy, vegetariano]
+
+  - id: es-restaurant-03.e4
+    type: mcq
+    prompt: "“¡Está delicioso!” means…"
+    options: ["It's delicious!", "It's expensive!", "It's cold!"]
+    answer: "It's delicious!"
+    explain: "delicioso = delicious."
+
+  - id: es-restaurant-03.e5
+    type: match_pairs
+    pairs:
+      - ["el tenedor", fork]
+      - ["la servilleta", napkin]
+      - ["el mantel", tablecloth]
+
+  - id: es-restaurant-03.e6
+    type: match_pairs
+    pairs:
+      - ["el chef", chef]
+      - ["el camarero", waiter]
+      - ["la cuenta", bill]
+
+  - id: es-restaurant-03.e7
+    type: match_pairs
+    pairs:
+      - [delicioso, delicious]
+      - [vegetariano, vegetarian]
+      - ["buen provecho", "enjoy your meal"]
+
+  - id: es-restaurant-03.e8
+    type: mcq
+    prompt: "You need something to eat your salad with. You ask for…"
+    options: ["un tenedor", "una servilleta", "un mantel"]
+    answer: "un tenedor"
+    explain: "el tenedor = fork."

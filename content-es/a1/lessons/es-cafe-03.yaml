@@ -1,0 +1,60 @@
+id: es-cafe-03
+title: "At the café — review"
+grammar_point: "ordering politely"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_chocolate_caliente, es_limonada, es_taza, es_propina, es_churro, es_terraza, es_hielo, es_limon]
+pass_threshold: 8.0
+exercises:
+  - id: es-cafe-03.e1
+    type: mcq
+    prompt: "You leave a little extra money for the waiter. That's…"
+    options: ["la propina", "la taza", "la terraza"]
+    answer: "la propina"
+    explain: "la propina = the tip."
+
+  - id: es-cafe-03.e2
+    type: translate
+    prompt: "Translate: “a hot chocolate”"
+    answer: "un chocolate caliente"
+    accept: ["chocolate caliente"]
+
+  - id: es-cafe-03.e3
+    type: word_bank
+    prompt: "Build: “A lemonade with ice, please.”"
+    tokens: [Una, limonada, con, hielo, por, favor, un]
+    answer: [Una, limonada, con, hielo, por, favor]
+
+  - id: es-cafe-03.e4
+    type: mcq
+    prompt: "In Spain, you dip a ___ in your hot chocolate."
+    options: [churro, "limón", hielo]
+    answer: churro
+    explain: "Chocolate con churros is a classic Spanish breakfast or snack."
+
+  - id: es-cafe-03.e5
+    type: match_pairs
+    pairs:
+      - ["la taza", cup]
+      - ["la propina", tip]
+      - ["la terraza", terrace]
+
+  - id: es-cafe-03.e6
+    type: match_pairs
+    pairs:
+      - ["el limón", lemon]
+      - ["el hielo", ice]
+      - ["el churro", churro]
+
+  - id: es-cafe-03.e7
+    type: match_pairs
+    pairs:
+      - ["el chocolate caliente", "hot chocolate"]
+      - ["la limonada", lemonade]
+      - ["el café", coffee]
+
+  - id: es-cafe-03.e8
+    type: word_bank
+    prompt: "Build: “A tea with lemon on the terrace.”"
+    tokens: [Un, "té", con, "limón", en, la, terraza, taza]
+    answer: [Un, "té", con, "limón", en, la, terraza]

@@ -1,0 +1,56 @@
+id: es-adverbs-01
+title: "Very, a lot, too much"
+grammar_point: "muy + adjective, mucho after a verb, mucho/a + noun"
+grammar_category: "Adjectives & comparison"
+est_minutes: 7
+new_vocab: [es_muy, es_mucho, es_poco, es_demasiado, es_bastante, es_tambien, es_bien, es_mal, es_mejor, es_deprisa, es_de_verdad]
+pass_threshold: 8.0
+exercises:
+  - id: es-adverbs-01.e1
+    type: match_pairs
+    pairs:
+      - [muy, very]
+      - [mucho, a lot]
+      - [poco, not much]
+      - [demasiado, too much]
+
+  - id: es-adverbs-01.e2
+    type: match_pairs
+    pairs:
+      - [bastante, enough]
+      - ["también", also]
+      - [bien, well]
+      - [mal, badly]
+
+  - id: es-adverbs-01.e3
+    type: match_pairs
+    pairs:
+      - [mejor, better]
+      - [deprisa, quickly]
+      - [de verdad, really]
+
+  - id: es-adverbs-01.e4
+    type: mcq
+    prompt: "“Ella es ___ alta.”"
+    options: [muy, mucho]
+    answer: muy
+    explain: "muy goes with an adjective (muy alta)."
+
+  - id: es-adverbs-01.e5
+    type: mcq
+    prompt: "“Me gusta ___ el chocolate.”"
+    options: [mucho, muy]
+    answer: mucho
+    explain: "mucho goes with a verb (me gusta mucho)."
+
+  - id: es-adverbs-01.e6
+    type: word_bank
+    prompt: "Build: “I have too much work”"
+    tokens: [Tengo, demasiado, trabajo, muy]
+    answer: [Tengo, demasiado, trabajo]
+
+  - id: es-adverbs-01.e7
+    type: translate
+    prompt: "Translate: “I'm better” (feeling better)"
+    answer: "estoy mejor"
+    accept: ["Estoy mejor"]

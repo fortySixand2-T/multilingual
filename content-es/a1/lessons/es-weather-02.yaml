@@ -1,0 +1,39 @@
+id: es-weather-02
+title: "Kinds of weather"
+grammar_point: "« hay » + weather noun"
+grammar_category: "Articles & determiners"
+est_minutes: 5
+new_vocab: [es_nieve, es_viento, es_nube, es_buen_tiempo, es_tormenta]
+pass_threshold: 8.0
+exercises:
+  - id: es-weather-02.e1
+    type: mcq
+    prompt: "“Hay tormenta.” = ?"
+    options: ["There's a storm.", "It's snowing.", "It's windy."]
+    answer: "There's a storm."
+    explain: "hay + a weather noun, usually with no article: hay tormenta, hay niebla."
+
+  - id: es-weather-02.e2
+    type: translate
+    prompt: "Translate: “nice weather”"
+    answer: "buen tiempo"
+    accept: ["hace buen tiempo"]
+
+  - id: es-weather-02.e3
+    type: listen_type
+    audio_ref: a1/audio/nieve-es.mp3
+    answer: nieve
+    prompt: "Type the word you hear."
+
+  - id: es-weather-02.e4
+    type: word_bank
+    prompt: "Build: “It's windy today.”"
+    tokens: [Hace, viento, hoy, nube]
+    answer: [Hace, viento, hoy]
+
+  - id: es-weather-02.e5
+    type: match_pairs
+    pairs:
+      - ["la nieve", snow]
+      - ["el viento", wind]
+      - ["la nube", cloud]

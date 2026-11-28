@@ -1,0 +1,33 @@
+id: es-shopping-01
+title: "At the shop"
+grammar_point: "« ¿cuánto cuesta? »"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_tienda, es_precio, es_comprar, es_caro, es_tarjeta]
+pass_threshold: 8.0
+exercises:
+  - id: es-shopping-01.e1
+    type: mcq
+    prompt: "“¿Cuánto cuesta?” = ?"
+    options: ["How much is it?", "Where is it?", "What is it?"]
+    answer: "How much is it?"
+    explain: "cuesta = it costs; for several things: ¿cuánto cuestan?"
+
+  - id: es-shopping-01.e2
+    type: translate
+    prompt: "Translate: “to buy”"
+    answer: comprar
+
+  - id: es-shopping-01.e3
+    type: match_pairs
+    pairs:
+      - ["la tienda", shop]
+      - ["el precio", price]
+      - ["la tarjeta", card]
+
+  - id: es-shopping-01.e4
+    type: mcq
+    prompt: "Fifty euros for a coffee? ¡Es muy ___!"
+    options: [caro, barato, gratis]
+    answer: caro
+    explain: "caro = expensive; barato = cheap."

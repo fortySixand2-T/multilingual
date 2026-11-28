@@ -1,0 +1,66 @@
+id: es-adjectives-02
+title: "More describing words"
+grammar_point: "adjective position: usually after the noun"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [es_importante, es_posible, es_verdadero, es_falso, es_solo, es_otro, es_barato, es_ultimo, es_proximo, es_libre, es_ocupado, es_listo, es_ligero, es_pesado, es_alto]
+pass_threshold: 8.0
+exercises:
+  - id: es-adjectives-02.e1
+    type: match_pairs
+    pairs:
+      - [importante, important]
+      - [posible, possible]
+      - [verdadero, "true"]
+      - [falso, "false"]
+      - [solo, alone]
+
+  - id: es-adjectives-02.e2
+    type: match_pairs
+    pairs:
+      - [barato, cheap]
+      - ["último", last]
+      - ["próximo", next]
+      - [libre, free]
+      - [ocupado, busy]
+
+  - id: es-adjectives-02.e3
+    type: match_pairs
+    pairs:
+      - [ligero, light]
+      - [pesado, heavy]
+      - [alto, tall]
+      - [listo, ready]
+      - [otro, other]
+
+  - id: es-adjectives-02.e4
+    type: mcq
+    prompt: "“la semana ___” (next week)"
+    options: ["próxima", "próximo", "próximas"]
+    answer: "próxima"
+    explain: "semana is feminine → la semana próxima (or la próxima semana)."
+
+  - id: es-adjectives-02.e5
+    type: mcq
+    prompt: "Which adjective often goes BEFORE the noun?"
+    options: ["último", importante, libre]
+    answer: "último"
+    explain: "Most adjectives follow the noun (un libro importante), but último, próximo and otro usually go before: el último día, otro café."
+
+  - id: es-adjectives-02.e6
+    type: word_bank
+    prompt: "Build: “I am ready” (a man speaking)"
+    tokens: ["Estoy", listo, lista, soy]
+    answer: ["Estoy", listo]
+
+  - id: es-adjectives-02.e7
+    type: translate
+    prompt: "Translate: “it's heavy”"
+    answer: "es pesado"
+    accept: ["Es pesado", "pesa mucho", "está pesado"]
+
+  - id: es-adjectives-02.e8
+    type: listen_type
+    audio_ref: a1/audio/ocupado-es.mp3
+    answer: ocupado
+    prompt: "Type the adjective you hear."

@@ -1,0 +1,38 @@
+id: es-couleurs-02
+title: "More colours"
+grammar_point: "describing things with colours"
+grammar_category: "Adjectives & comparison"
+est_minutes: 5
+new_vocab: [es_blanco, es_gris, es_rosa, es_naranja, es_marron]
+pass_threshold: 8.0
+exercises:
+  - id: es-couleurs-02.e1
+    type: mcq
+    prompt: "“una camisa blanca” = ?"
+    options: ["a white shirt", "a grey shirt", "a pink shirt"]
+    answer: "a white shirt"
+    explain: "blanco becomes blanca with a feminine noun."
+
+  - id: es-couleurs-02.e2
+    type: translate
+    prompt: "Translate: “grey”"
+    answer: gris
+
+  - id: es-couleurs-02.e3
+    type: listen_type
+    audio_ref: a1/audio/naranja-es.mp3
+    answer: naranja
+    prompt: "Type the colour you hear."
+
+  - id: es-couleurs-02.e4
+    type: word_bank
+    prompt: "Build: “The shoes are brown.”"
+    tokens: [Los, zapatos, son, marrones, "marrón"]
+    answer: [Los, zapatos, son, marrones]
+
+  - id: es-couleurs-02.e5
+    type: match_pairs
+    pairs:
+      - [blanco, white]
+      - [rosa, pink]
+      - [naranja, orange]

@@ -1,0 +1,159 @@
+- id: es_cine
+  es: el cine
+  ipa: el ˈθine
+  en: "cinema, movie theatre"
+  gender: m
+  pos: noun
+  tags: [places]
+
+- id: es_teatro
+  es: el teatro
+  ipa: el teˈatɾo
+  en: theatre
+  gender: m
+  pos: noun
+  tags: [places]
+
+- id: es_piscina
+  es: la piscina
+  ipa: la pisˈθina
+  en: swimming pool
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_estadio
+  es: el estadio
+  ipa: el esˈtadjo
+  en: stadium
+  gender: m
+  pos: noun
+  tags: [places]
+
+- id: es_zoo
+  es: el zoo
+  ipa: el ˈθoo
+  en: zoo
+  gender: m
+  pos: noun
+  tags: [places]
+
+- id: es_libreria
+  es: la librería
+  ipa: la libɾeˈɾia
+  en: bookshop (a library is la biblioteca)
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_carniceria
+  es: la carnicería
+  ipa: la kaɾniθeˈɾia
+  en: "butcher's shop"
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_pasteleria
+  es: la pastelería
+  ipa: la pasteleˈɾia
+  en: pastry shop
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_peluqueria
+  es: la peluquería
+  ipa: la pelukeˈɾia
+  en: hair salon
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_guarderia
+  es: la guardería
+  ipa: la gwaɾdeˈɾia
+  en: "daycare, nursery"
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_universidad
+  es: la universidad
+  ipa: la unibeɾsiˈdad
+  en: university
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_supermercado
+  es: el supermercado
+  ipa: el supeɾmeɾˈkado
+  en: supermarket
+  gender: m
+  pos: noun
+  tags: [places]
+
+- id: es_centro_comercial
+  es: el centro comercial
+  ipa: el ˈθentɾo komeɾˈθjal
+  en: shopping mall
+  gender: m
+  pos: noun
+  tags: [places]
+
+- id: es_gasolinera
+  es: la gasolinera
+  ipa: la gasoliˈneɾa
+  en: "gas station, petrol station"
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_clinica
+  es: la clínica
+  ipa: la ˈklinika
+  en: clinic
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_camping
+  es: el camping
+  ipa: el ˈkampin
+  en: "campsite, campground"
+  gender: m
+  pos: noun
+  tags: [places]
+
+- id: es_gimnasio
+  es: el gimnasio
+  ipa: el ximˈnasjo
+  en: gym
+  gender: m
+  pos: noun
+  tags: [places]
+
+- id: es_fruteria
+  es: la frutería
+  ipa: la fɾuteˈɾia
+  en: "greengrocer's, fruit shop"
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_lavanderia
+  es: la lavandería
+  ipa: la labandeˈɾia
+  en: laundromat
+  gender: f
+  pos: noun
+  tags: [places]
+
+- id: es_parque_infantil
+  es: el parque infantil
+  ipa: el ˈpaɾke infanˈtil
+  en: playground
+  gender: m
+  pos: noun
+  tags: [places]

@@ -1,0 +1,38 @@
+id: es-directions-02
+title: "Places in town"
+grammar_point: "« hay » + place"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_hospital, es_banco, es_aqui, es_alli, es_lejos]
+pass_threshold: 8.0
+exercises:
+  - id: es-directions-02.e1
+    type: mcq
+    prompt: "“¿Hay un banco por aquí?” = ?"
+    options: ["Is there a bank around here?", "Where is the bank?", "The bank is closed."]
+    answer: "Is there a bank around here?"
+    explain: "hay = there is / there are; it never changes."
+
+  - id: es-directions-02.e2
+    type: translate
+    prompt: "Translate: “far”"
+    answer: lejos
+
+  - id: es-directions-02.e3
+    type: listen_type
+    audio_ref: a1/audio/hospital-es.mp3
+    answer: hospital
+    prompt: "Type the word you hear."
+
+  - id: es-directions-02.e4
+    type: word_bank
+    prompt: "Build: “There is a hospital over there.”"
+    tokens: [Hay, un, hospital, "allí", "aquí"]
+    answer: [Hay, un, hospital, "allí"]
+
+  - id: es-directions-02.e5
+    type: match_pairs
+    pairs:
+      - ["aquí", here]
+      - ["allí", "over there"]
+      - [lejos, far]

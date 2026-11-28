@@ -1,0 +1,39 @@
+id: es-couleurs-01
+title: "Basic colours"
+grammar_point: "colours as adjectives: rojo / roja"
+grammar_category: "Adjectives & comparison"
+est_minutes: 5
+new_vocab: [es_rojo, es_azul, es_verde, es_amarillo, es_negro]
+pass_threshold: 8.0
+exercises:
+  - id: es-couleurs-01.e1
+    type: mcq
+    prompt: "“la casa roja” — what colour is the house?"
+    options: [red, blue, green]
+    answer: red
+    explain: "Colours agree: el coche rojo, la casa roja. Colours ending in -e or a consonant don't change: verde, azul."
+
+  - id: es-couleurs-01.e2
+    type: translate
+    prompt: "Translate: “a black cat”"
+    answer: "un gato negro"
+    accept: ["gato negro"]
+
+  - id: es-couleurs-01.e3
+    type: listen_type
+    audio_ref: a1/audio/amarillo-es.mp3
+    answer: amarillo
+    prompt: "Type the colour you hear."
+
+  - id: es-couleurs-01.e4
+    type: word_bank
+    prompt: "Build: “The sky is blue.”"
+    tokens: [El, cielo, es, azul, verde]
+    answer: [El, cielo, es, azul]
+
+  - id: es-couleurs-01.e5
+    type: match_pairs
+    pairs:
+      - [rojo, red]
+      - [verde, green]
+      - [amarillo, yellow]

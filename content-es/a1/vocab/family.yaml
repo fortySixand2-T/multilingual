@@ -1,0 +1,145 @@
+- id: es_familia
+  es: la familia
+  ipa: la faˈmilja
+  en: family
+  gender: f
+  pos: noun
+  tags: [family]
+
+- id: es_madre
+  es: la madre
+  ipa: la ˈmadɾe
+  en: mother
+  gender: f
+  pos: noun
+  tags: [family]
+
+- id: es_padre
+  es: el padre
+  ipa: el ˈpadɾe
+  en: father
+  gender: m
+  pos: noun
+  tags: [family]
+
+- id: es_hermano
+  es: el hermano
+  ipa: el eɾˈmano
+  en: brother
+  gender: m
+  pos: noun
+  tags: [family]
+
+- id: es_hermana
+  es: la hermana
+  ipa: la eɾˈmana
+  en: sister
+  gender: f
+  pos: noun
+  tags: [family]
+
+- id: es_hijo
+  es: el hijo
+  ipa: el ˈixo
+  en: son
+  gender: m
+  pos: noun
+  tags: [family]
+
+- id: es_hija
+  es: la hija
+  ipa: la ˈixa
+  en: daughter
+  gender: f
+  pos: noun
+  tags: [family]
+
+- id: es_nino
+  es: el niño
+  ipa: el ˈniɲo
+  en: "child, boy"
+  gender: mf
+  fem: la niña
+  fem_ipa: la ˈniɲa
+  pos: noun
+  tags: [family]
+
+- id: es_marido
+  es: el marido
+  ipa: el maˈɾido
+  en: husband
+  gender: m
+  pos: noun
+  tags: [family]
+
+- id: es_esposa
+  es: la esposa
+  ipa: la esˈposa
+  en: wife
+  gender: f
+  pos: noun
+  tags: [family]
+
+- id: es_abuela
+  es: la abuela
+  ipa: la aˈbwela
+  en: grandmother
+  gender: f
+  pos: noun
+  tags: [family]
+
+- id: es_abuelo
+  es: el abuelo
+  ipa: el aˈbwelo
+  en: grandfather
+  gender: m
+  pos: noun
+  tags: [family]
+
+- id: es_tio
+  es: el tío
+  ipa: el ˈtio
+  en: uncle
+  gender: m
+  pos: noun
+  tags: [family]
+
+- id: es_tia
+  es: la tía
+  ipa: la ˈtia
+  en: aunt
+  gender: f
+  pos: noun
+  tags: [family]
+
+- id: es_primo
+  es: el primo
+  ipa: el ˈpɾimo
+  en: cousin (m)
+  gender: m
+  pos: noun
+  tags: [family]
+
+- id: es_prima
+  es: la prima
+  ipa: la ˈpɾima
+  en: cousin (f)
+  gender: f
+  pos: noun
+  tags: [family]
+
+- id: es_bebe
+  es: el bebé
+  ipa: el beˈbe
+  en: baby
+  gender: m
+  pos: noun
+  tags: [family]
+
+- id: es_padres
+  es: los padres
+  ipa: los ˈpadɾes
+  en: parents
+  gender: m
+  pos: noun
+  tags: [family]
