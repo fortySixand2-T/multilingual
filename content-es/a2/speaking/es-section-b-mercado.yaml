@@ -1,0 +1,23 @@
+id: es-speak-a2-b-mercado
+level: a2
+section: B
+title: "¿Mercado o supermercado?"
+prompt: |
+  «¿Es mejor hacer la compra en el mercado o en el supermercado?»
+  Da tu opinión y defiéndela con ejemplos concretos.
+points:
+  - "el precio de los productos"
+  - "la calidad y lo fresco que está todo"
+  - "el tiempo que se tarda"
+  - "el trato con los vendedores"
+openers:
+  - es: "¡Buenos días! Una pregunta de todos los días: ¿prefiere hacer la compra en el mercado o en el supermercado? ¿Por qué?"
+    en: "Good morning! An everyday question: do you prefer shopping at the market or the supermarket? Why?"
+  - es: "¡Buenos días! Yo siempre voy al supermercado, es más práctico. ¿Y usted qué opina?"
+    en: "Good morning! I always go to the supermarket, it's more convenient. What do you think?"
+  - es: "¡Buenos días! Dicen que en el mercado todo es mejor pero más caro. ¿Está de acuerdo?"
+    en: "Good morning! People say everything is better at the market but more expensive. Do you agree?"
+  - es: "Yo creo que el mercado es demasiado caro y poco práctico. Usted no está de acuerdo, ¿verdad?"
+    en: "I think the market is too expensive and not convenient. You don't agree, do you?"
+  - es: "¡Buenas tardes! Los sábados por la mañana, ¿adónde va a hacer la compra? ¿Y por qué?"
+    en: "Good evening! On Saturday mornings, where do you go to do your shopping? And why?"

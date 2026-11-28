@@ -1,0 +1,11 @@
+id: es-write-a2-travel
+level: a2
+section: B
+title: "¿Viajar o quedarse en casa?"
+min_words: 160
+max_words: 260
+prompt: |
+  En vacaciones, a algunas personas les gusta viajar lejos y otras prefieren
+  quedarse en casa. ¿Y tú, qué prefieres? Da tu opinión y justifícala con
+  ejemplos concretos.
+target_vocab: [es_viaje, es_vacaciones, es_avion, es_visitar, es_estancia]

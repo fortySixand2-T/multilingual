@@ -1,0 +1,11 @@
+id: es-write-a2-landlord
+level: a2
+section: A
+title: "Una nota al casero"
+min_words: 60
+max_words: 120
+prompt: |
+  Hay un problema en tu piso (por ejemplo, la calefacción no funciona). Escribe
+  una nota a tu casero: describe el problema, di desde cuándo pasa y pide que lo
+  arregle pronto.
+target_vocab: [es_piso, es_alquiler, es_habitacion, es_ventana, es_llave]

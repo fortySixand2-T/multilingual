@@ -1,0 +1,11 @@
+id: es-write-a2-remote-work
+level: a2
+section: B
+title: "El teletrabajo"
+min_words: 160
+max_words: 260
+prompt: |
+  Cada vez más personas trabajan desde casa. ¿Crees que es algo bueno? Da tu
+  opinión y justifícala con ejemplos concretos de tu experiencia o de la de tus
+  familiares y amigos.
+target_vocab: [es_trabajo, es_oficina, es_companero, es_ordenador, es_reunion]

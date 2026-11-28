@@ -1,0 +1,24 @@
+id: es-speak-a2-a-vivienda
+level: a2
+section: A
+title: "Alquilar un piso"
+prompt: |
+  Buscas un piso para alquilar. Llamas por teléfono a la inmobiliaria: haces
+  preguntas para saber el alquiler, el barrio, el tamaño de la vivienda y la
+  fecha en que está libre.
+points:
+  - el alquiler y los gastos de comunidad
+  - el barrio y el transporte
+  - el número de habitaciones
+  - la fecha en que está libre
+openers:
+  - es: "Inmobiliaria Centro, buenos días. ¿En qué puedo ayudarle?"
+    en: "Centro estate agency, good morning. How can I help you?"
+  - es: "¿Diga? Buenos días, Inmobiliaria del Parque, dígame."
+    en: "Hello? Good morning, Parque estate agency, go ahead."
+  - es: "Buenos días, agencia de alquiler. ¿Llama por un piso?"
+    en: "Good morning, rental agency. Are you calling about a flat?"
+  - es: "Sí, buenos días. ¿Ha visto uno de nuestros anuncios? Dígame."
+    en: "Yes, good morning. Did you see one of our listings? Go ahead."
+  - es: "Inmobiliaria, dígame. ¿Busca para alquilar o para comprar?"
+    en: "Estate agency, go ahead. Are you looking to rent or to buy?"
