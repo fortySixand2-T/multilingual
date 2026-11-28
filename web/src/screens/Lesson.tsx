@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { api, Exercise, Lesson as LessonT, LessonResult } from "../api";
 import AudioButton from "../AudioButton";
 import { shuffleLesson } from "../shuffle";
+import { useLanguage } from "../language";
 
 // Case, spacing and the French space before ? ! : ; are not part of a right answer.
 const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, " ").replace(/ (?=[?!:;])/g, "");
@@ -205,11 +206,12 @@ function WordBank({ ex, disabled, onChecked }: SubProps) {
 
 function ListenType({ ex, disabled, onChecked }: SubProps) {
   const [val, setVal] = useState("");
+  const { ui } = useLanguage();
   return (
     <div className="exercise">
       <div className="prompt">Type what you hear</div>
       <AudioButton audioKey={ex.audio_ref} label="🔊 Play" slow style={{ marginBottom: 12 }} />
-      <input className="text-input" value={val} disabled={disabled} onChange={(e) => setVal(e.target.value)} placeholder="écrivez ici…" />
+      <input className="text-input" value={val} disabled={disabled} onChange={(e) => setVal(e.target.value)} placeholder={ui.type_here} />
       {!disabled && (
         <button className="btn wide" style={{ marginTop: 16 }} disabled={!val.trim()} onClick={() => onChecked(norm(val) === norm(ex.answer))}>Check</button>
       )}
@@ -220,10 +222,11 @@ function ListenType({ ex, disabled, onChecked }: SubProps) {
 function Translate({ ex, disabled, onChecked }: SubProps) {
   const [val, setVal] = useState("");
   const accept = [ex.answer as string, ...((ex.accept as string[]) ?? [])];
+  const { ui } = useLanguage();
   return (
     <div className="exercise">
       <div className="prompt">{ex.prompt}</div>
-      <input className="text-input" value={val} disabled={disabled} onChange={(e) => setVal(e.target.value)} placeholder="traduisez…" />
+      <input className="text-input" value={val} disabled={disabled} onChange={(e) => setVal(e.target.value)} placeholder={ui.translate_here} />
       {!disabled && (
         <button className="btn wide" style={{ marginTop: 16 }} disabled={!val.trim()} onClick={() => onChecked(accept.some((a) => norm(a) === norm(val)))}>Check</button>
       )}

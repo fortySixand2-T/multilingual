@@ -441,7 +441,16 @@ export type GrammarItem = {
   grammar_category: string; // grammatical family; "" if the lesson predates categories
 };
 
+// The server's language pack (GET /health); see language.tsx.
+export type Language = {
+  code: string;
+  name: string; // English name, for UI copy: "French"
+  locale: string; // BCP-47: "fr-CA"
+  ui: { lookup_example: string; type_here: string; translate_here: string; answer_here: string };
+};
+
 export const api = {
+  health: () => req<{ language?: Language }>("/health"),
   signup: (b: { email: string; password: string; invite_code: string; display_name: string }) =>
     req<TokenResponse>("/auth/signup", { method: "POST", body: JSON.stringify(b) }),
   login: (b: { email: string; password: string }) =>
