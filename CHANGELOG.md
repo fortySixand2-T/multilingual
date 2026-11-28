@@ -887,3 +887,7 @@
 - [2026-11-28] Modified: web/src/screens/Exam.tsx, Exam.test.tsx — Diploma copy comes from the format; one mock group per diploma; DELE screen test
 - [2026-11-28] Created: content-es/a1/exam/es-dele-{1,2,3}.yaml — DELE A1 mocks (real DELE section order and timings, 4 speaking tareas)
 - [2026-11-28] Created: content-es/a1/exam/es-mock-{1,2,3}.yaml — Spanish A1 level practice mocks
+- [2026-11-28] Created: docker-compose.es.yml — Standalone Spanish (LANGUAGE=es) stack: own project/DB/port 9001, shares the French stack's Ollama, Whisper on CPU
+- [2026-11-28] Modified: Dockerfile — Fetches the Spanish Piper voice (es_ES-davefx-medium)
+- [2026-11-28] Modified: .github/workflows/ci.yml — clean-deploy boots the image as French and Spanish and smoke-tests both
+- [2026-11-28] Modified: docs/hosting.md — Spanish instance section

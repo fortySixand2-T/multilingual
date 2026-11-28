@@ -80,35 +80,50 @@ jobs:
       - uses: actions/checkout@v4
       - name: "Build the production image (multi-stage: SPA + API)"
         run: docker build -t tef-app .
-      - name: Boot via the real entrypoint (migrations + content sync, then serve)
+      - name: Boot via the real entrypoint (migrations + content sync, then serve) — French and Spanish
         run: |
-          docker run -d --name tef-app -p 9000:9000 -v /app/data \
-            -e DATABASE_URL="sqlite+aiosqlite:///./data/tef.db" \
-            -e STORAGE_BACKEND=local \
-            -e INVITE_CODES=ci-001 \
-            -e JWT_SECRET=ci-secret-key-long-enough-for-hs256-testing \
-            -e OLLAMA_BASE_URL=http://127.0.0.1:11434 \
-            tef-app
+          # Same image, two packs: fr on 9000 (the box's stack), es on 9001 (docker-compose.es.yml).
+          for spec in fr:9000 es:9001; do
+            docker run -d --name "tef-${spec%%:*}" -p "${spec##*:}:9000" -v /app/data \
+              -e LANGUAGE="${spec%%:*}" \
+              -e DATABASE_URL="sqlite+aiosqlite:///./data/tef.db" \
+              -e STORAGE_BACKEND=local \
+              -e INVITE_CODES=ci-001 \
+              -e JWT_SECRET=ci-secret-key-long-enough-for-hs256-testing \
+              -e OLLAMA_BASE_URL=http://127.0.0.1:11434 \
+              tef-app
+          done
       - name: Wait for a clean boot (healthy within 4 min)
         run: |
-          for i in $(seq 1 48); do
-            if curl -fsS http://localhost:9000/health >/dev/null 2>&1; then
-              echo "healthy after $((i * 5))s"; curl -s http://localhost:9000/health; echo; ok=1; break
-            fi
-            sleep 5
+          for port in 9000 9001; do
+            ok=0
+            for i in $(seq 1 48); do
+              if curl -fsS "http://localhost:$port/health" >/dev/null 2>&1; then
+                echo "$port healthy after $((i * 5))s"; curl -s "http://localhost:$port/health"; echo; ok=1; break
+              fi
+              sleep 5
+            done
+            [ "$ok" = 1 ] || { echo "app on $port never became healthy"; exit 1; }
           done
-          [ "${ok:-0}" = 1 ] || { echo "app never became healthy"; exit 1; }
-      - name: Smoke — signup then real content served (proves migrations + sync worked)
+      - name: Smoke — signup then real content served in the pack's language (proves migrations + sync worked)
         run: |
           set -euo pipefail
-          TOKEN=$(curl -fsS -X POST http://localhost:9000/auth/signup \
-            -H 'content-type: application/json' \
-            -d '{"email":"ci@x.test","password":"pw12345678","invite_code":"ci-001","display_name":"CI"}' \
-            | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
-          UNITS=$(curl -fsS "http://localhost:9000/content/path?level=a1" -H "authorization: Bearer $TOKEN" \
-            | python3 -c "import sys,json;print(len(json.load(sys.stdin)['units']))")
-          echo "a1 units served: $UNITS"
-          test "$UNITS" -gt 0
+          for spec in fr:9000 es:9001; do
+            lang=${spec%%:*}; url="http://localhost:${spec##*:}"
+            test "$(curl -fsS "$url/health" | python3 -c "import sys,json;print(json.load(sys.stdin)['language']['code'])")" = "$lang"
+            TOKEN=$(curl -fsS -X POST "$url/auth/signup" \
+              -H 'content-type: application/json' \
+              -d '{"email":"ci@x.test","password":"pw12345678","invite_code":"ci-001","display_name":"CI"}' \
+              | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
+            curl -fsS "$url/content/path?level=a1" -H "authorization: Bearer $TOKEN" | LANG_CODE=$lang python3 -c "
+          import json, os, sys
+          units = json.load(sys.stdin)['units']
+          print(os.environ['LANG_CODE'], 'a1 units served:', len(units), units[0]['id'])
+          assert units, 'no units'
+          # Spanish ids are pack-prefixed; French ids predate packs.
+          assert units[0]['id'].startswith('es-') == (os.environ['LANG_CODE'] == 'es')
+          "
+          done
       - name: Container logs on failure
         if: failure()
-        run: docker logs tef-app || true
+        run: docker logs tef-fr || true; docker logs tef-es || true
