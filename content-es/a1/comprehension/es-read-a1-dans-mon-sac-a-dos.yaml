@@ -1,0 +1,36 @@
+id: es-read-a1-dans-mon-sac-a-dos
+level: a1
+skill: reading
+title: "En mi mochila"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Tengo una mochila azul. Dentro hay un estuche. En el estuche hay un bolígrafo, un
+  lápiz, una goma y una regla. También tengo un cuaderno y unas hojas de papel. Para
+  la clase de plástica, llevo unas tijeras y pegamento. ¡Los lunes mi mochila es muy
+  pesada!
+questions:
+  - id: es-read-a1-dans-mon-sac-a-dos.q1
+    prompt: "¿Qué hay en el estuche?"
+    options:
+      - "Un bolígrafo, un lápiz, una goma y una regla"
+      - "Un cuaderno y unas hojas"
+      - "Unas tijeras y pegamento"
+    answer: "Un bolígrafo, un lápiz, una goma y una regla"
+    explain: "« En el estuche hay un bolígrafo, un lápiz, una goma y una regla. »"
+  - id: es-read-a1-dans-mon-sac-a-dos.q2
+    prompt: "¿Qué lleva la persona para la clase de plástica?"
+    options:
+      - "Unas tijeras y pegamento"
+      - "Una regla"
+      - "Un diccionario"
+    answer: "Unas tijeras y pegamento"
+    explain: "« Para la clase de plástica, llevo unas tijeras y pegamento. »"
+  - id: es-read-a1-dans-mon-sac-a-dos.q3
+    prompt: "¿Cómo es la mochila los lunes?"
+    options:
+      - "Es muy pesada"
+      - "Está vacía"
+      - "Es pequeña"
+    answer: "Es muy pesada"
+    explain: "« ¡Los lunes mi mochila es muy pesada! »"

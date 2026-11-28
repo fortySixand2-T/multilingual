@@ -1,0 +1,24 @@
+id: es-listen-phone-msg
+level: a1
+skill: listening
+title: "Un mensaje en el contestador"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-phone-msg.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Hola, soy la doctora Martínez. Llamo para confirmar su cita del miércoles a las
+  catorce horas. Si no puede venir, llámeme antes del martes. Gracias, que tenga un
+  buen día.
+questions:
+  - id: es-listen-phone-msg.q1
+    prompt: "¿Quién deja el mensaje?"
+    options: ["La doctora Martínez", "Un amigo", "El banco"]
+    answer: "La doctora Martínez"
+    explain: "« soy la doctora Martínez »."
+  - id: es-listen-phone-msg.q2
+    prompt: "¿Cuándo es la cita?"
+    options: ["El miércoles a las 14 h", "El martes a las 14 h", "El miércoles a las 4 h"]
+    answer: "El miércoles a las 14 h"
+    explain: "« su cita del miércoles a las catorce horas »."

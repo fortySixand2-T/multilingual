@@ -1,0 +1,28 @@
+id: es-listen-intro
+level: a1
+skill: listening
+title: "Me presento"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-intro.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Hola, me llamo Lucía. Tengo veinticinco años y vivo en Valencia.
+  Soy enfermera. Me gusta la música y el cine. Aprendo inglés por la noche.
+questions:
+  - id: es-listen-intro.q1
+    prompt: "¿Dónde vive Lucía?"
+    options: ["En Valencia", "En Madrid", "En Sevilla"]
+    answer: "En Valencia"
+    explain: "« vivo en Valencia »."
+  - id: es-listen-intro.q2
+    prompt: "¿Cuál es su profesión?"
+    options: [Enfermera, Profesora, Camarera]
+    answer: Enfermera
+    explain: "« Soy enfermera. »"
+  - id: es-listen-intro.q3
+    prompt: "¿Qué idioma aprende?"
+    options: ["El inglés", "El francés", "El italiano"]
+    answer: "El inglés"
+    explain: "« Aprendo inglés por la noche. »"

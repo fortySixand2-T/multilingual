@@ -1,0 +1,28 @@
+id: es-read-postcard
+level: a1
+skill: reading
+title: "Una postal"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  Querida mamá:
+  Estoy en Málaga desde el lunes. Hace muy buen tiempo y calor. Voy a la playa
+  todos los días ¡y como muchos helados! Mañana visito un museo.
+  Vuelvo el sábado. Besos,
+  Carmen
+questions:
+  - id: es-read-postcard.q1
+    prompt: "¿Dónde está Carmen?"
+    options: ["En Málaga", "En Madrid", "En casa"]
+    answer: "En Málaga"
+    explain: "« Estoy en Málaga desde el lunes. »"
+  - id: es-read-postcard.q2
+    prompt: "¿Qué tiempo hace?"
+    options: ["Buen tiempo y calor", "Frío", "Llueve"]
+    answer: "Buen tiempo y calor"
+    explain: "« Hace muy buen tiempo y calor. »"
+  - id: es-read-postcard.q3
+    prompt: "¿Cuándo vuelve?"
+    options: ["El sábado", "El lunes", "Mañana"]
+    answer: "El sábado"
+    explain: "« Vuelvo el sábado. »"

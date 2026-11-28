@@ -1,0 +1,29 @@
+id: es-listen-directions
+level: a1
+skill: listening
+title: "Para ir a la estación"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-directions.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Para ir a la estación de tren, siga todo recto y luego gire a la izquierda en la
+  segunda calle. La estación está a la derecha, al lado del banco. Está a cinco
+  minutos a pie.
+questions:
+  - id: es-listen-directions.q1
+    prompt: "¿Dónde hay que girar a la izquierda?"
+    options: ["En la segunda calle", "En la primera calle", "Delante del banco"]
+    answer: "En la segunda calle"
+    explain: "« gire a la izquierda en la segunda calle »."
+  - id: es-listen-directions.q2
+    prompt: "¿Al lado de qué está la estación?"
+    options: ["El banco", "El café", "El hospital"]
+    answer: "El banco"
+    explain: "« al lado del banco »."
+  - id: es-listen-directions.q3
+    prompt: "¿Cuánto tiempo a pie?"
+    options: ["Cinco minutos", "Quince minutos", "Una hora"]
+    answer: "Cinco minutos"
+    explain: "« Está a cinco minutos a pie. »"

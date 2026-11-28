@@ -1,0 +1,37 @@
+id: es-read-a1-deux-appartements
+level: a1
+skill: reading
+title: "Dos pisos"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  El primer piso es grande y limpio. Está en un edificio viejo, pero la cocina es
+  nueva. El camino al trabajo es corto y fácil. El segundo es bonito pero pequeño. El
+  dueño es joven y simpático. El camino es largo y difícil: el autobús es lento,
+  nunca rápido. El wifi es débil, no fuerte. No es un piso malo y es barato, pero
+  prefiero el primero.
+questions:
+  - id: es-read-a1-deux-appartements.q1
+    prompt: "¿Cómo es el primer piso?"
+    options:
+      - "Grande y limpio"
+      - "Bonito pero pequeño"
+      - "Nuevo y caro"
+    answer: "Grande y limpio"
+    explain: "« El primer piso es grande y limpio. »"
+  - id: es-read-a1-deux-appartements.q2
+    prompt: "¿Cómo es el camino del segundo piso?"
+    options:
+      - "Largo y difícil"
+      - "Corto y fácil"
+      - "Rápido"
+    answer: "Largo y difícil"
+    explain: "« El camino es largo y difícil »."
+  - id: es-read-a1-deux-appartements.q3
+    prompt: "¿Qué piso prefiere la persona?"
+    options:
+      - "El primero"
+      - "El segundo"
+      - "Ninguno de los dos"
+    answer: "El primero"
+    explain: "« prefiero el primero »."

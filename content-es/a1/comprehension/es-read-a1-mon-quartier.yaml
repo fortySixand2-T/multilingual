@@ -1,0 +1,38 @@
+id: es-read-a1-mon-quartier
+level: a1
+skill: reading
+title: "Mi barrio"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Vivo en un barrio agradable. Aquí es fácil encontrar de todo: hay tiendas
+  en todas partes. Hay una piscina y un estadio cerca de mi casa. Los
+  sábados voy al teatro o al zoo con mis hijos. Para los libros hay una librería. Para
+  la carne hay una carnicería y para los pasteles, una pastelería. El supermercado
+  abre todos los días. La tienda de la esquina cierra a medianoche. El centro
+  comercial está un poco lejos.
+questions:
+  - id: es-read-a1-mon-quartier.q1
+    prompt: "¿Adónde va la persona los sábados?"
+    options:
+      - "Al teatro o al zoo"
+      - "A la piscina"
+      - "Al centro comercial"
+    answer: "Al teatro o al zoo"
+    explain: "« Los sábados voy al teatro o al zoo con mis hijos. »"
+  - id: es-read-a1-mon-quartier.q2
+    prompt: "¿Dónde se compran los pasteles?"
+    options:
+      - "En la pastelería"
+      - "En la carnicería"
+      - "En la librería"
+    answer: "En la pastelería"
+    explain: "« para los pasteles, una pastelería »."
+  - id: es-read-a1-mon-quartier.q3
+    prompt: "¿A qué hora cierra la tienda de la esquina?"
+    options:
+      - "A medianoche"
+      - "A mediodía"
+      - "No cierra nunca"
+    answer: "A medianoche"
+    explain: "« La tienda de la esquina cierra a medianoche. »"

@@ -1,0 +1,36 @@
+id: es-read-a1-photo-de-famille
+level: a1
+skill: reading
+title: "Una foto de familia"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  En la foto están mis padres. Mi padre tiene en brazos a un bebé: es mi hermana
+  pequeña. A la izquierda, mi abuela lleva un vestido azul y mi abuelo, un sombrero.
+  Mi tía y su marido están detrás. Delante están mi primo y mi prima. Mi hermano y su
+  esposa llegan con su hijo y su hija. Todos los niños se ríen.
+questions:
+  - id: es-read-a1-photo-de-famille.q1
+    prompt: "¿Quién tiene al bebé?"
+    options:
+      - "El padre"
+      - "La abuela"
+      - "La tía"
+    answer: "El padre"
+    explain: "« Mi padre tiene en brazos a un bebé »."
+  - id: es-read-a1-photo-de-famille.q2
+    prompt: "¿Qué lleva la abuela?"
+    options:
+      - "Un vestido azul"
+      - "Un sombrero"
+      - "Un abrigo"
+    answer: "Un vestido azul"
+    explain: "« mi abuela lleva un vestido azul »."
+  - id: es-read-a1-photo-de-famille.q3
+    prompt: "¿Con quién llega el hermano?"
+    options:
+      - "Con su esposa, su hijo y su hija"
+      - "Con su tía y su marido"
+      - "Con sus primos"
+    answer: "Con su esposa, su hijo y su hija"
+    explain: "« Mi hermano y su esposa llegan con su hijo y su hija. »"

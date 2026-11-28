@@ -1,0 +1,45 @@
+id: es-read-a1-le-nouveau-voisin
+level: a1
+skill: reading
+title: "El nuevo vecino"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Un hombre llega a nuestra calle con su mujer y su chico. El nombre del papá es
+  Karim y su apellido es Haddad. Es alto y guapo. El chico tiene casi diez
+  años, la edad de los juegos: juega sobre todo fuera, con sus amigos. La gente de la
+  calle está contenta de verdad: preparan juntos una pequeña comida para los nuevos
+  vecinos. ¿Quizás el sábado?
+questions:
+  - id: es-read-a1-le-nouveau-voisin.q1
+    prompt: "¿Quién llega a la calle?"
+    options:
+      - "Un hombre, su mujer y su chico"
+      - "Una señora y su hija"
+      - "Un médico"
+    answer: "Un hombre, su mujer y su chico"
+    explain: "« Un hombre llega a nuestra calle con su mujer y su chico. »"
+  - id: es-read-a1-le-nouveau-voisin.q2
+    prompt: "¿Cuál es el apellido del papá?"
+    options:
+      - "Haddad"
+      - "Karim"
+      - "García"
+    answer: "Haddad"
+    explain: "« su apellido es Haddad »."
+  - id: es-read-a1-le-nouveau-voisin.q3
+    prompt: "¿Dónde juega el chico?"
+    options:
+      - "Sobre todo fuera"
+      - "Sobre todo en el colegio"
+      - "Solo en su habitación"
+    answer: "Sobre todo fuera"
+    explain: "« juega sobre todo fuera »."
+  - id: es-read-a1-le-nouveau-voisin.q4
+    prompt: "¿Qué hace la gente de la calle?"
+    options:
+      - "Prepara una comida para los vecinos"
+      - "Se va de vacaciones"
+      - "No dice nada"
+    answer: "Prepara una comida para los vecinos"
+    explain: "« preparan juntos una pequeña comida para los nuevos vecinos »."

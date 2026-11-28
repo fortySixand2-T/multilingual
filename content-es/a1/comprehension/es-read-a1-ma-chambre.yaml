@@ -1,0 +1,36 @@
+id: es-read-a1-ma-chambre
+level: a1
+skill: reading
+title: "Mi habitación"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  En mi habitación hay una cama y una silla. Al lado de la cama hay una lámpara
+  pequeña. Mi ropa está en el armario. Mis calcetines están en el cajón. Mis libros
+  están en la estantería. Hay una alfombra azul en el suelo y una cortina blanca en
+  la ventana. El espejo está detrás de la puerta. Me gusta leer en el balcón.
+questions:
+  - id: es-read-a1-ma-chambre.q1
+    prompt: "¿Dónde está la ropa?"
+    options:
+      - "En el armario"
+      - "En el cajón"
+      - "En la estantería"
+    answer: "En el armario"
+    explain: "« Mi ropa está en el armario. »"
+  - id: es-read-a1-ma-chambre.q2
+    prompt: "¿Qué hay en la ventana?"
+    options:
+      - "Una cortina blanca"
+      - "Una alfombra azul"
+      - "Un espejo"
+    answer: "Una cortina blanca"
+    explain: "« una cortina blanca en la ventana »."
+  - id: es-read-a1-ma-chambre.q3
+    prompt: "¿Dónde le gusta leer a la persona?"
+    options:
+      - "En el balcón"
+      - "En el cajón"
+      - "En la silla"
+    answer: "En el balcón"
+    explain: "« Me gusta leer en el balcón. »"

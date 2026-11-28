@@ -1,0 +1,36 @@
+id: es-read-a1-journee-a-l-ecole
+level: a1
+skill: reading
+title: "Un día en el colegio"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  La clase empieza a las ocho. El profesor escribe la lección en la pizarra. Cada
+  alumno copia las palabras en su cuaderno. Cuando no entiendo una palabra, la busco
+  en el diccionario. A las diez es el recreo: salimos al patio. Por la tarde, tenemos
+  deberes para mañana.
+questions:
+  - id: es-read-a1-journee-a-l-ecole.q1
+    prompt: "¿Dónde escribe el profesor la lección?"
+    options:
+      - "En la pizarra"
+      - "En el cuaderno"
+      - "En el diccionario"
+    answer: "En la pizarra"
+    explain: "« El profesor escribe la lección en la pizarra. »"
+  - id: es-read-a1-journee-a-l-ecole.q2
+    prompt: "¿Qué hace la persona para entender una palabra?"
+    options:
+      - "La busca en el diccionario"
+      - "Pregunta al profesor"
+      - "Copia la palabra en la pizarra"
+    answer: "La busca en el diccionario"
+    explain: "« la busco en el diccionario »."
+  - id: es-read-a1-journee-a-l-ecole.q3
+    prompt: "¿Qué hay a las diez?"
+    options:
+      - "El recreo"
+      - "Los deberes"
+      - "La lección"
+    answer: "El recreo"
+    explain: "« A las diez es el recreo »."

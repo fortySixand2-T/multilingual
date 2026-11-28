@@ -1,0 +1,22 @@
+id: es-listen-greet-01
+level: a1
+skill: listening
+title: "Un saludo (España)"
+time_limit_seconds: 90
+allow_replay: false          # no-replay: exam-style listening
+accent: es                   # Spain Spanish accent
+audio_ref: a1/audio/es-greet-es.mp3
+script: |
+  Buenos días, señora. ¿Cómo está usted hoy?
+pass_threshold: 0.5
+questions:
+  - id: es-listen-greet-01.q1
+    prompt: "What greeting is used?"
+    options: ["Buenos días", "Buenas noches", "Hola"]
+    answer: "Buenos días"
+    explain: "The speaker opens with « Buenos días »."
+  - id: es-listen-greet-01.q2
+    prompt: "Is the register formal or casual?"
+    options: ["Formal", "Casual"]
+    answer: "Formal"
+    explain: "« Buenos días, señora » is a formal register."

@@ -1,0 +1,28 @@
+id: es-read-menu
+level: a1
+skill: reading
+title: "El menú del día"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  MENÚ DEL DÍA — 15 €
+  Primer plato: sopa de verduras o ensalada verde
+  Segundo plato: pollo con arroz, o pescado con patatas
+  Postre: queso o tarta de manzana
+  Bebida incluida: agua o vino.
+questions:
+  - id: es-read-menu.q1
+    prompt: "¿Cuánto cuesta el menú del día?"
+    options: ["15 €", "5 €", "50 €"]
+    answer: "15 €"
+    explain: "« MENÚ DEL DÍA — 15 € »."
+  - id: es-read-menu.q2
+    prompt: "¿Qué segundo plato se puede elegir?"
+    options: ["Pollo con arroz", "Sopa de verduras", "Tarta de manzana"]
+    answer: "Pollo con arroz"
+    explain: "El pollo con arroz es un segundo plato; la sopa es un primer plato."
+  - id: es-read-menu.q3
+    prompt: "¿Qué bebida está incluida?"
+    options: ["Agua o vino", "Cerveza", "Zumo de naranja"]
+    answer: "Agua o vino"
+    explain: "« Bebida incluida: agua o vino. »"

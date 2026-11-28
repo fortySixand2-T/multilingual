@@ -1,0 +1,23 @@
+id: es-listen-cafe-order
+level: a1
+skill: listening
+title: "En la barra de la cafetería"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-cafe-order.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  ¡Buenos días! Quería un café y unos churros, por favor.
+  Claro. ¿Paga con tarjeta o en efectivo? Con tarjeta, gracias.
+questions:
+  - id: es-listen-cafe-order.q1
+    prompt: "¿Qué pide la persona?"
+    options: ["Un café y unos churros", "Un té", "Una sopa"]
+    answer: "Un café y unos churros"
+    explain: "« Quería un café y unos churros, por favor. »"
+  - id: es-listen-cafe-order.q2
+    prompt: "¿Cómo paga?"
+    options: ["Con tarjeta", "En efectivo", "No paga"]
+    answer: "Con tarjeta"
+    explain: "« Con tarjeta, gracias. »"

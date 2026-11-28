@@ -1,0 +1,28 @@
+id: es-listen-weather
+level: a1
+skill: listening
+title: "El tiempo"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-weather.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Este es el pronóstico para mañana. Por la mañana, va a hacer frío con viento.
+  Por la tarde, vuelve el sol y hará más calor. Esta semana no hay lluvia.
+questions:
+  - id: es-listen-weather.q1
+    prompt: "¿Qué tiempo hace por la mañana?"
+    options: ["Frío con viento", "Calor y sol", "Nieve"]
+    answer: "Frío con viento"
+    explain: "« va a hacer frío con viento »."
+  - id: es-listen-weather.q2
+    prompt: "¿Qué pasa por la tarde?"
+    options: ["Vuelve el sol", "Llueve", "Nieva"]
+    answer: "Vuelve el sol"
+    explain: "« vuelve el sol y hará más calor »."
+  - id: es-listen-weather.q3
+    prompt: "¿Va a llover esta semana?"
+    options: ["No", "Sí", "No se sabe"]
+    answer: "No"
+    explain: "« Esta semana no hay lluvia. »"

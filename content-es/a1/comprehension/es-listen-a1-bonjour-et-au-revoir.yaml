@@ -1,0 +1,39 @@
+id: es-listen-a1-bonjour-et-au-revoir
+level: a1
+skill: listening
+title: "Hola y adiós"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-a1-bonjour-et-au-revoir.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  ¡Hola! ¿Qué tal? Bien, gracias. Bienvenida a nuestra clase. Este es el señor
+  García y esta es la señorita Ruiz. ¡Encantada! Disculpe, llego tarde. Lo siento.
+  No pasa nada. Muchas gracias. De nada. Perdón, tengo que irme. ¡Adiós! ¡Buenas
+  noches!
+questions:
+  - id: es-listen-a1-bonjour-et-au-revoir.q1
+    prompt: "¿Qué le dicen a la persona nueva?"
+    options:
+      - "Bienvenida a nuestra clase"
+      - "Buenas noches"
+      - "De nada"
+    answer: "Bienvenida a nuestra clase"
+    explain: "« Bienvenida a nuestra clase. »"
+  - id: es-listen-a1-bonjour-et-au-revoir.q2
+    prompt: "¿Por qué la persona dice « lo siento »?"
+    options:
+      - "Llega tarde"
+      - "Se va pronto"
+      - "No entiende"
+    answer: "Llega tarde"
+    explain: "« Disculpe, llego tarde. Lo siento. »"
+  - id: es-listen-a1-bonjour-et-au-revoir.q3
+    prompt: "¿Qué se responde a « muchas gracias »?"
+    options:
+      - "De nada"
+      - "Encantado"
+      - "¿Qué tal?"
+    answer: "De nada"
+    explain: "« Muchas gracias. De nada. »"

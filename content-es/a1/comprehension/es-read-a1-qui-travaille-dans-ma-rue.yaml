@@ -1,0 +1,37 @@
+id: es-read-a1-qui-travaille-dans-ma-rue
+level: a1
+skill: reading
+title: "¿Quién trabaja en mi calle?"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Por la mañana, el panadero abre su tienda. El cartero trae las cartas. Un policía
+  pasa en coche. El conductor del autobús espera a los niños. Cuando hay un problema
+  con el agua, llamamos al fontanero. Cuando hay un problema con la luz, llamamos al
+  electricista. El mecánico arregla los coches y el peluquero corta el pelo. El
+  bombero viene pocas veces.
+questions:
+  - id: es-read-a1-qui-travaille-dans-ma-rue.q1
+    prompt: "¿Quién trae las cartas?"
+    options:
+      - "El cartero"
+      - "El policía"
+      - "El panadero"
+    answer: "El cartero"
+    explain: "« El cartero trae las cartas. »"
+  - id: es-read-a1-qui-travaille-dans-ma-rue.q2
+    prompt: "¿A quién llaman cuando hay un problema con el agua?"
+    options:
+      - "Al fontanero"
+      - "Al electricista"
+      - "Al mecánico"
+    answer: "Al fontanero"
+    explain: "« Cuando hay un problema con el agua, llamamos al fontanero. »"
+  - id: es-read-a1-qui-travaille-dans-ma-rue.q3
+    prompt: "¿Qué hace el peluquero?"
+    options:
+      - "Corta el pelo"
+      - "Arregla los coches"
+      - "Abre su tienda por la mañana"
+    answer: "Corta el pelo"
+    explain: "« el peluquero corta el pelo »."

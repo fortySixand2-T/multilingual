@@ -1,0 +1,37 @@
+id: es-read-a1-une-semaine-chargee
+level: a1
+skill: reading
+title: "Una semana muy ocupada"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  El lunes dejo a mi hijo en la guardería. El martes tengo clase en la universidad.
+  El miércoles voy a la peluquería. El jueves hago deporte en el gimnasio. El viernes
+  lavo mi ropa en la lavandería. El sábado tengo que ir a la clínica. Antes de salir,
+  paro en la gasolinera y compro fruta en la frutería. El domingo, los niños juegan
+  en el parque infantil. En verano, vamos de camping.
+questions:
+  - id: es-read-a1-une-semaine-chargee.q1
+    prompt: "¿Adónde va la persona el martes?"
+    options:
+      - "A la universidad"
+      - "A la guardería"
+      - "Al gimnasio"
+    answer: "A la universidad"
+    explain: "« El martes tengo clase en la universidad. »"
+  - id: es-read-a1-une-semaine-chargee.q2
+    prompt: "¿Qué hace el viernes?"
+    options:
+      - "Lava su ropa en la lavandería"
+      - "Va a la peluquería"
+      - "Va a la clínica"
+    answer: "Lava su ropa en la lavandería"
+    explain: "« El viernes lavo mi ropa en la lavandería. »"
+  - id: es-read-a1-une-semaine-chargee.q3
+    prompt: "¿Dónde juegan los niños el domingo?"
+    options:
+      - "En el parque infantil"
+      - "En el camping"
+      - "En el gimnasio"
+    answer: "En el parque infantil"
+    explain: "« El domingo, los niños juegan en el parque infantil. »"
