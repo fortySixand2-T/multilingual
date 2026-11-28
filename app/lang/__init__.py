@@ -41,6 +41,8 @@ class LanguagePack:
     # The free-conversation openers, spoken as-is (no LLM call), and their English.
     canned_openers: dict[str, str]
     canned_openers_en: dict[str, str]
+    # Speaking topic section -> the exam task it rehearses, named in the examiner framing.
+    speaking_sections: dict[str, str]
     # Dir of the lexicon tables (`<code>_gloss.tsv.gz`, `_forms`, `_conj`, `_gender`)
     # behind My-deck lookup and word extras; None = no lexicon yet, those features off.
     lexicon_dir: str | None = None
@@ -118,6 +120,10 @@ PACKS: dict[str, LanguagePack] = {
                 "To start, could you introduce yourself in a few words?"
             ),
         },
+        speaking_sections={
+            "A": "TEF Expression Orale — Section A: obtenir des informations",
+            "B": "TEF Expression Orale — Section B: donner son opinion",
+        },
         lexicon_dir="app/content/data",
     ),
     "es": LanguagePack(
@@ -146,6 +152,10 @@ PACKS: dict[str, LanguagePack] = {
                 "Hello! We're going to have a little conversation in Spanish. "
                 "To start, could you introduce yourself in a few words?"
             ),
+        },
+        speaking_sections={
+            "A": "DELE Expresión e interacción orales — Tarea A: obtener información",
+            "B": "DELE Expresión e interacción orales — Tarea B: argumentar una opinión",
         },
     ),
 }
