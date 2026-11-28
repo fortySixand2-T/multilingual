@@ -1,0 +1,55 @@
+id: es-verbs-a2-04
+title: "Moving and handling"
+grammar_point: "the tú imperative: gira, siéntate; negative no toques, no te muevas"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [es_sentarse, es_moverse, es_empujar, es_tocar, es_girar, es_esconder, es_servir, es_retomar, es_quedar, es_saludar]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbs-a2-04.e1
+    type: match_pairs
+    pairs:
+      - ["sentarse", "to sit down"]
+      - ["moverse", "to move"]
+      - ["empujar", "to push"]
+      - ["tocar", "to touch"]
+
+  - id: es-verbs-a2-04.e2
+    type: match_pairs
+    pairs:
+      - ["girar", "to turn"]
+      - ["esconder", "to hide"]
+      - ["servir", "to serve"]
+
+  - id: es-verbs-a2-04.e3
+    type: match_pairs
+    pairs:
+      - ["retomar", "to resume"]
+      - ["quedar", "to meet up"]
+      - ["saludar", "to greet"]
+
+  - id: es-verbs-a2-04.e4
+    type: mcq
+    prompt: "“___ a la izquierda y luego sigue todo recto.” (to a friend)"
+    options: ["Gira", "Girar", "Girado"]
+    answer: "Gira"
+    explain: "The positive tú imperative looks like the él form of the present: gira, sigue, toca."
+
+  - id: es-verbs-a2-04.e5
+    type: mcq
+    prompt: "Your friend is standing. You say: “¡___!”"
+    options: ["Siéntate", "Siéntese te", "Sentarse"]
+    answer: "Siéntate"
+    explain: "sentarse in the tú imperative: siéntate (usted: siéntese). The pronoun attaches to a positive command."
+
+  - id: es-verbs-a2-04.e6
+    type: word_bank
+    prompt: "Build: “Don't touch the paintings.”"
+    tokens: ["No", "toques", "los", "cuadros", "empuja"]
+    answer: ["No", "toques", "los", "cuadros"]
+
+  - id: es-verbs-a2-04.e7
+    type: translate
+    prompt: "Translate: “don't move!” (to a friend)"
+    answer: "¡no te muevas!"
+    accept: ["¡No te muevas!", "no te muevas", "No te muevas", "no te muevas!"]

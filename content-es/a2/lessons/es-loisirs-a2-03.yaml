@@ -1,0 +1,55 @@
+id: es-loisirs-a2-03
+title: "Free time — review"
+grammar_point: "jugar a / hacer / ir a + infinitive in context"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_pintar, es_dibujar, es_viajar, es_pescar, es_fotografia, es_juego, es_equipo, es_concierto]
+pass_threshold: 8.0
+exercises:
+  - id: es-loisirs-a2-03.e1
+    type: mcq
+    prompt: "“El fin de semana ___ al fútbol.”"
+    options: ["juego", "jugar", "juegas"]
+    answer: "juego"
+    explain: "yo juego = I play; un juego = a game."
+
+  - id: es-loisirs-a2-03.e2
+    type: translate
+    prompt: "Translate: “a book”"
+    answer: "un libro"
+    accept: ["libro"]
+
+  - id: es-loisirs-a2-03.e3
+    type: word_bank
+    prompt: "Build: “I go for a walk.”"
+    tokens: ["Doy", "un", "paseo", "deporte"]
+    answer: ["Doy", "un", "paseo"]
+
+  - id: es-loisirs-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["el deporte", "sport"]
+      - ["el libro", "book"]
+      - ["el ocio", "leisure, free time"]
+
+  - id: es-loisirs-a2-03.e5
+    type: mcq
+    prompt: "“nadar” means…"
+    options: ["to swim", "to sing", "to play"]
+    answer: "to swim"
+    explain: "nadar = to swim."
+
+  - id: es-loisirs-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["viajar", "to travel"]
+      - ["la fotografía", "photography"]
+      - ["el equipo", "team"]
+      - ["el concierto", "concert"]
+
+  - id: es-loisirs-a2-03.e7
+    type: mcq
+    prompt: "“Los domingos voy al río a ___ truchas.” (to fish)"
+    options: ["pescar", "pintar", "dibujar"]
+    answer: "pescar"
+    explain: "pescar = to fish; pintar (to paint) and dibujar (to draw) are arts."

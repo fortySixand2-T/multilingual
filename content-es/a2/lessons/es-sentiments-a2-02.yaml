@@ -1,0 +1,38 @@
+id: es-sentiments-a2-02
+title: "How do you feel?"
+grammar_point: "estar + emotion adjective (estoy enfadada); ser feliz; tener miedo"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [es_feliz, es_enfadado, es_miedo, es_odiar, es_molestar]
+pass_threshold: 8.0
+exercises:
+  - id: es-sentiments-a2-02.e1
+    type: mcq
+    prompt: "Soy muy ___: ¡sonrío todo el día! (happy)"
+    options: ["feliz", "triste", "cansado"]
+    answer: "feliz"
+    explain: "feliz = happy (same form for a man or a woman; plural felices)."
+
+  - id: es-sentiments-a2-02.e2
+    type: translate
+    prompt: "Translate: “to hate”"
+    answer: "odiar"
+
+  - id: es-sentiments-a2-02.e3
+    type: listen_type
+    audio_ref: a2/audio/miedo-es.mp3
+    answer: "miedo"
+    prompt: "Type the word you hear."
+
+  - id: es-sentiments-a2-02.e4
+    type: word_bank
+    prompt: "Build: “The noise bothers me.”"
+    tokens: ["Me", "molesta", "el", "ruido", "miedo"]
+    answer: ["Me", "molesta", "el", "ruido"]
+
+  - id: es-sentiments-a2-02.e5
+    type: match_pairs
+    pairs:
+      - ["feliz", "happy"]
+      - ["el miedo", "fear"]
+      - ["enfadado", "angry"]

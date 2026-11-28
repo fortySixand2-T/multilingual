@@ -1,0 +1,32 @@
+id: es-cuisine-a2-01
+title: "Following a recipe"
+grammar_point: "tú imperative for recipe steps: añade, mezcla, precalienta"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_cocinar, es_receta, es_horno, es_anadir, es_mezclar]
+pass_threshold: 8.0
+exercises:
+  - id: es-cuisine-a2-01.e1
+    type: mcq
+    prompt: "Para hacer una tarta, sigo una ___."
+    options: ["receta", "maleta", "reunión"]
+    answer: "receta"
+    explain: "la receta = the recipe."
+
+  - id: es-cuisine-a2-01.e2
+    type: translate
+    prompt: "Translate: “to cook”"
+    answer: "cocinar"
+
+  - id: es-cuisine-a2-01.e3
+    type: word_bank
+    prompt: "Build: “I mix the sugar.”"
+    tokens: ["Mezclo", "el", "azúcar", "añado"]
+    answer: ["Mezclo", "el", "azúcar"]
+
+  - id: es-cuisine-a2-01.e4
+    type: mcq
+    prompt: "“Precalienta el ___ a 180 grados.” (Preheat the oven…)"
+    options: ["horno", "frigorífico", "armario"]
+    answer: "horno"
+    explain: "el horno = the oven. Recipes use the tú imperative, which looks like the él form: precalienta, añade (añadir), mezcla (mezclar)."

@@ -1,0 +1,55 @@
+id: es-transport-a2-03
+title: "Getting around — review"
+grammar_point: "transport in context: hay tráfico, el tren tiene retraso"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_tren, es_taxi, es_barco, es_anden, es_horario, es_retraso, es_gasolina, es_carne_de_conducir]
+pass_threshold: 8.0
+exercises:
+  - id: es-transport-a2-03.e1
+    type: mcq
+    prompt: "Cojo el ___ para ir al trabajo."
+    options: ["metro", "horno", "billete"]
+    answer: "metro"
+    explain: "el metro = the underground."
+
+  - id: es-transport-a2-03.e2
+    type: translate
+    prompt: "Translate: “a ticket”"
+    answer: "un billete"
+    accept: ["billete", "un boleto", "boleto"]
+
+  - id: es-transport-a2-03.e3
+    type: word_bank
+    prompt: "Build: “There is a lot of traffic.”"
+    tokens: ["Hay", "mucho", "tráfico"]
+    answer: ["Hay", "mucho", "tráfico"]
+
+  - id: es-transport-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["el autobús", "bus"]
+      - ["el coche", "car"]
+      - ["conducir", "to drive"]
+
+  - id: es-transport-a2-03.e5
+    type: mcq
+    prompt: "“conducir” means…"
+    options: ["to drive", "to walk", "to fly"]
+    answer: "to drive"
+    explain: "conducir = to drive."
+
+  - id: es-transport-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["el taxi", "taxi"]
+      - ["el barco", "boat"]
+      - ["el horario", "timetable"]
+      - ["la gasolina", "petrol"]
+      - ["el carné de conducir", "driving licence"]
+
+  - id: es-transport-a2-03.e7
+    type: word_bank
+    prompt: "Build: “The train is ten minutes late.”"
+    tokens: ["El", "tren", "tiene", "un", "retraso", "de", "diez", "minutos", "andén"]
+    answer: ["El", "tren", "tiene", "un", "retraso", "de", "diez", "minutos"]

@@ -1,0 +1,47 @@
+id: es-reflexives-a2-01
+title: "Reflexive verbs"
+grammar_point: "reflexive pronouns in the past and in commands: se casaron, nos divertimos, no te preocupes"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [es_divertirse, es_preocuparse, es_casarse, es_callarse, es_interesarse_por, es_acercarse_a]
+pass_threshold: 8.0
+exercises:
+  - id: es-reflexives-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["divertirse", "to have fun"]
+      - ["preocuparse", "to worry"]
+      - ["casarse", "to get married"]
+
+  - id: es-reflexives-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["callarse", "to be quiet"]
+      - ["interesarse por", "to be interested in"]
+      - ["acercarse a", "to come closer to"]
+
+  - id: es-reflexives-a2-01.e3
+    type: mcq
+    prompt: "“___ en junio.” (They got married in June)"
+    options: ["Se casaron", "Casaron se", "Se casó"]
+    answer: "Se casaron"
+    explain: "The reflexive pronoun goes before a conjugated verb, in any tense: se casaron, nos divertimos, me he preocupado."
+
+  - id: es-reflexives-a2-01.e4
+    type: mcq
+    prompt: "“No ___, todo va bien.” (Don't worry)"
+    options: ["te preocupes", "preocúpate", "te preocupas"]
+    answer: "te preocupes"
+    explain: "A negative command keeps the pronoun in front: no te preocupes. A positive one attaches it: ¡cállate!"
+
+  - id: es-reflexives-a2-01.e5
+    type: word_bank
+    prompt: "Build: “I'm interested in music.”"
+    tokens: ["Me", "intereso", "por", "la", "música", "de"]
+    answer: ["Me", "intereso", "por", "la", "música"]
+
+  - id: es-reflexives-a2-01.e6
+    type: translate
+    prompt: "Translate: “We had fun!”"
+    answer: "¡nos divertimos!"
+    accept: ["¡Nos divertimos!", "nos divertimos", "Nos divertimos", "¡Nos hemos divertido!", "nos hemos divertido", "¡nos divertimos mucho!", "nos divertimos mucho"]

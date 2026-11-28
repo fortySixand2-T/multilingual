@@ -1,0 +1,39 @@
+id: es-ville-a2-03
+title: "My neighbourhood & review"
+grammar_point: "consolidating city vocabulary: compro pan en la panadería, vivo en el centro"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_centro, es_barrio, es_panaderia]
+pass_threshold: 8.0
+exercises:
+  - id: es-ville-a2-03.e1
+    type: mcq
+    prompt: "“Compro el pan en la ___.” (I buy bread at the…)"
+    options: ["panadería", "biblioteca", "comisaría"]
+    answer: "panadería"
+    explain: "la panadería = the bakery."
+
+  - id: es-ville-a2-03.e2
+    type: translate
+    prompt: "Translate: “the neighbourhood”"
+    answer: "el barrio"
+    accept: ["barrio"]
+
+  - id: es-ville-a2-03.e3
+    type: listen_type
+    audio_ref: a2/audio/panaderia-es.mp3
+    answer: "panadería"
+    prompt: "Type the place you hear."
+
+  - id: es-ville-a2-03.e4
+    type: word_bank
+    prompt: "Build: “the town centre”"
+    tokens: ["el", "centro", "barrio"]
+    answer: ["el", "centro"]
+
+  - id: es-ville-a2-03.e5
+    type: match_pairs
+    pairs:
+      - ["el centro", "town centre"]
+      - ["el barrio", "neighbourhood"]
+      - ["la panadería", "bakery"]

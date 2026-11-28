@@ -1,0 +1,78 @@
+id: es-emergencies-a2-01
+title: "Emergencies"
+grammar_point: "the usted imperative in an emergency: ¡llame!, ¡ayúdeme!, ¡no se mueva!"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 9
+new_vocab: [es_accidente, es_ambulancia, es_herida, es_herido, es_socorro, es_urgencias, es_ladron, es_robo, es_incendio, es_alarma, es_peligro, es_ayudar, es_llamar, es_avisar, es_testigo, es_denuncia, es_averia, es_grua, es_primeros_auxilios, es_extintor]
+pass_threshold: 8.0
+exercises:
+  - id: es-emergencies-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["el accidente", "accident"]
+      - ["la ambulancia", "ambulance"]
+      - ["la herida", "injury"]
+      - ["el socorro", "help"]
+      - ["las urgencias", "A&E, emergency room"]
+
+  - id: es-emergencies-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["el ladrón", "thief"]
+      - ["el robo", "theft"]
+      - ["el incendio", "fire"]
+      - ["la alarma", "alarm"]
+      - ["el peligro", "danger"]
+
+  - id: es-emergencies-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["el testigo", "witness"]
+      - ["la denuncia", "police report"]
+      - ["la avería", "breakdown"]
+      - ["la grúa", "tow truck"]
+      - ["el extintor", "fire extinguisher"]
+
+  - id: es-emergencies-a2-01.e4
+    type: mcq
+    prompt: "“¡___ al 112!” (Call 112! — to a stranger)"
+    options: ["Llame", "Llamar", "Usted llama"]
+    answer: "Llame"
+    explain: "The usted imperative swaps the vowel: llamar → ¡llame!, ayudar → ¡ayúdeme! Pronouns attach to the end."
+
+  - id: es-emergencies-a2-01.e5
+    type: mcq
+    prompt: "Your car won't start. You say: “Tengo una ___.”"
+    options: ["avería", "denuncia", "robo"]
+    answer: "avería"
+    explain: "tener una avería = to have broken down; then you call la grúa."
+
+  - id: es-emergencies-a2-01.e6
+    type: word_bank
+    prompt: "Build: “Help me, please!”"
+    tokens: ["¡Ayúdeme,", "por", "favor!", "Llame"]
+    answer: ["¡Ayúdeme,", "por", "favor!"]
+
+  - id: es-emergencies-a2-01.e7
+    type: translate
+    prompt: "Translate: “first aid”"
+    answer: "los primeros auxilios"
+    accept: ["primeros auxilios"]
+
+  - id: es-emergencies-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/incendio-es.mp3
+    answer: "incendio"
+    prompt: "Type the word you hear."
+
+  - id: es-emergencies-a2-01.e9
+    type: match_pairs
+    pairs:
+      - ["avisar", "to warn, to let know"]
+
+  - id: es-emergencies-a2-01.e10
+    type: mcq
+    prompt: "“Está ___: ¡llame a una ambulancia!”"
+    options: ["herido", "cansado", "contento"]
+    answer: "herido"
+    explain: "herido = injured; ayudar = to help: ¡ayúdenos!"

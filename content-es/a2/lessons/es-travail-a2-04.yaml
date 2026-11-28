@@ -1,0 +1,71 @@
+id: es-travail-a2-04
+title: "Getting hired"
+grammar_point: "pretérito perfecto for recent news: he solicitado, me han contratado"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_curriculum, es_empleado, es_empresario, es_tarea, es_descanso, es_baja_medica, es_salario_minimo, es_nomina, es_jornada_completa, es_media_jornada, es_turno, es_solicitar, es_contratar, es_trabajar, es_encargado, es_seguridad_laboral, es_herramienta]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-a2-04.e1
+    type: match_pairs
+    pairs:
+      - ["el currículum", "CV / résumé"]
+      - ["el empleado", "employee"]
+      - ["el empresario", "employer"]
+      - ["la tarea", "task"]
+      - ["el descanso", "break"]
+
+  - id: es-travail-a2-04.e2
+    type: match_pairs
+    pairs:
+      - ["la jornada completa", "full time"]
+      - ["la media jornada", "part time"]
+      - ["el turno", "work shift"]
+      - ["la nómina", "payslip"]
+      - ["el salario mínimo", "minimum wage"]
+
+  - id: es-travail-a2-04.e3
+    type: match_pairs
+    pairs:
+      - ["solicitar", "to apply for"]
+      - ["contratar", "to hire"]
+      - ["trabajar", "to work"]
+      - ["el encargado", "supervisor"]
+      - ["la herramienta", "tool"]
+
+  - id: es-travail-a2-04.e4
+    type: mcq
+    prompt: "“Esta semana trabajo en el ___ de noche.” (shift)"
+    options: ["turno", "descanso", "paro"]
+    answer: "turno"
+    explain: "el turno = a work shift: el turno de mañana, de tarde, de noche."
+
+  - id: es-travail-a2-04.e5
+    type: mcq
+    prompt: "“Ayer ___ un puesto en un hotel.” (I have applied for — solicitar)"
+    options: ["he solicitado", "he contratado", "he trabajado"]
+    answer: "he solicitado"
+    explain: "Pretérito perfecto = haber + participle: he solicitado, has trabajado, me han contratado. In Spain it is used for recent events, and ‘ayer’ normally takes the indefinido (solicité) — but ‘hoy’, ‘esta semana’ and ‘ya’ take the perfecto."
+
+  - id: es-travail-a2-04.e6
+    type: word_bank
+    prompt: "Build: “I work part time.”"
+    tokens: ["Trabajo", "a", "media", "jornada", "completa"]
+    answer: ["Trabajo", "a", "media", "jornada"]
+
+  - id: es-travail-a2-04.e7
+    type: translate
+    prompt: "Translate: “sick leave”"
+    answer: "la baja médica"
+    accept: ["baja médica", "una baja médica", "baja medica"]
+
+  - id: es-travail-a2-04.e8
+    type: listen_type
+    audio_ref: a2/audio/empresario-es.mp3
+    answer: "empresario"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-a2-04.e9
+    type: match_pairs
+    pairs:
+      - ["la seguridad laboral", "workplace safety"]

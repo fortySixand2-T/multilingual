@@ -1,0 +1,39 @@
+id: es-ville-a2-02
+title: "Services & culture"
+grammar_point: "en + place for where something happens: leo en la biblioteca"
+grammar_category: "Sentence structures"
+est_minutes: 5
+new_vocab: [es_biblioteca, es_comisaria, es_iglesia, es_museo, es_quiosco]
+pass_threshold: 8.0
+exercises:
+  - id: es-ville-a2-02.e1
+    type: mcq
+    prompt: "“Leo en la ___.” (I read at the library)"
+    options: ["biblioteca", "iglesia", "librería"]
+    answer: "biblioteca"
+    explain: "la biblioteca = the library; la librería = a bookshop (a false friend)."
+
+  - id: es-ville-a2-02.e2
+    type: translate
+    prompt: "Translate: “the museum”"
+    answer: "el museo"
+    accept: ["museo"]
+
+  - id: es-ville-a2-02.e3
+    type: listen_type
+    audio_ref: a2/audio/iglesia-es.mp3
+    answer: "iglesia"
+    prompt: "Type the place you hear."
+
+  - id: es-ville-a2-02.e4
+    type: word_bank
+    prompt: "Build: “at the kiosk”"
+    tokens: ["en", "el", "quiosco", "museo"]
+    answer: ["en", "el", "quiosco"]
+
+  - id: es-ville-a2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la comisaría", "police station"]
+      - ["el museo", "museum"]
+      - ["el quiosco", "newsstand"]

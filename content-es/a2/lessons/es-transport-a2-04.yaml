@@ -1,0 +1,71 @@
+id: es-transport-a2-04
+title: "Taking the bus & the car"
+grammar_point: "subir a / bajar de + vehicle: subo al autobús, bajo del tren"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_guagua, es_camion, es_moto, es_asiento, es_maletero, es_motor, es_freno, es_volante, es_faro, es_rueda, es_deposito, es_de_ida_y_vuelta, es_de_ida, es_validar, es_subir, es_bajar, es_perder]
+pass_threshold: 8.0
+exercises:
+  - id: es-transport-a2-04.e1
+    type: match_pairs
+    pairs:
+      - ["la guagua", "bus (Canaries / Caribbean)"]
+      - ["el camión", "lorry / truck"]
+      - ["la moto", "motorbike"]
+      - ["el asiento", "seat"]
+      - ["el maletero", "boot / trunk"]
+
+  - id: es-transport-a2-04.e2
+    type: match_pairs
+    pairs:
+      - ["el motor", "engine"]
+      - ["el freno", "brake"]
+      - ["el volante", "steering wheel"]
+      - ["el faro", "headlight"]
+      - ["la rueda", "wheel"]
+
+  - id: es-transport-a2-04.e3
+    type: match_pairs
+    pairs:
+      - ["de ida y vuelta", "return (ticket)"]
+      - ["de ida", "one-way"]
+      - ["validar", "to validate"]
+      - ["subir", "to get on"]
+      - ["bajar", "to get off"]
+
+  - id: es-transport-a2-04.e4
+    type: mcq
+    prompt: "“___ al autobús en la plaza.” (I get on)"
+    options: ["Subo", "Bajo", "Pierdo"]
+    answer: "Subo"
+    explain: "subir a = to get on (a + el = al); bajar de = to get off (de + el = del): bajo del tren."
+
+  - id: es-transport-a2-04.e5
+    type: mcq
+    prompt: "“He ___ el autobús.” (I've missed it)"
+    options: ["perdido", "validado", "subido"]
+    answer: "perdido"
+    explain: "perder = to miss (a bus, a train) — and also to lose."
+
+  - id: es-transport-a2-04.e6
+    type: word_bank
+    prompt: "Build: “A return ticket, please.”"
+    tokens: ["Un", "billete", "de", "ida", "y", "vuelta,", "por", "favor", "sencillo"]
+    answer: ["Un", "billete", "de", "ida", "y", "vuelta,", "por", "favor"]
+
+  - id: es-transport-a2-04.e7
+    type: translate
+    prompt: "Translate: “the steering wheel”"
+    answer: "el volante"
+    accept: ["volante"]
+
+  - id: es-transport-a2-04.e8
+    type: listen_type
+    audio_ref: a2/audio/camion-es.mp3
+    answer: "camión"
+    prompt: "Type the word you hear."
+
+  - id: es-transport-a2-04.e9
+    type: match_pairs
+    pairs:
+      - ["el depósito", "fuel tank"]

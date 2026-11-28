@@ -1,0 +1,39 @@
+id: es-voyage-a2-02
+title: "At the airport"
+grammar_point: "para + infinitive (purpose) and a/al for destinations: voy al aeropuerto para coger el avión"
+grammar_category: "Sentence structures"
+est_minutes: 6
+new_vocab: [es_maleta, es_aeropuerto, es_pasaporte, es_playa, es_visitar]
+pass_threshold: 8.0
+exercises:
+  - id: es-voyage-a2-02.e1
+    type: mcq
+    prompt: "Para coger el avión, voy al ___."
+    options: ["aeropuerto", "hotel", "playa"]
+    answer: "aeropuerto"
+    explain: "el aeropuerto = the airport. a + el contracts to al: voy al aeropuerto. para + infinitive = in order to."
+
+  - id: es-voyage-a2-02.e2
+    type: translate
+    prompt: "Translate: “a suitcase”"
+    answer: "una maleta"
+    accept: ["maleta"]
+
+  - id: es-voyage-a2-02.e3
+    type: listen_type
+    audio_ref: a2/audio/pasaporte-es.mp3
+    answer: "pasaporte"
+    prompt: "Type the word you hear."
+
+  - id: es-voyage-a2-02.e4
+    type: word_bank
+    prompt: "Build: “I visit the beach.”"
+    tokens: ["Visito", "la", "playa", "maleta"]
+    answer: ["Visito", "la", "playa"]
+
+  - id: es-voyage-a2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la maleta", "suitcase"]
+      - ["el pasaporte", "passport"]
+      - ["la playa", "beach"]

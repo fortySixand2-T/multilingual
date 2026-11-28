@@ -1,0 +1,34 @@
+id: es-loisirs-a2-01
+title: "Free time"
+grammar_point: "jugar a (games, sports) vs hacer / practicar (activities): juego al fútbol, hago deporte"
+grammar_category: "Sentence structures"
+est_minutes: 6
+new_vocab: [es_ocio, es_deporte, es_jugar, es_nadar, es_libro]
+pass_threshold: 8.0
+exercises:
+  - id: es-loisirs-a2-01.e1
+    type: mcq
+    prompt: "“El fin de semana ___ al fútbol.”"
+    options: ["juego", "jugar", "hago"]
+    answer: "juego"
+    explain: "jugar (u→ue): juego, juegas, juega… In Spain it takes a + article: jugar al fútbol, jugar a las cartas."
+
+  - id: es-loisirs-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["nadar", "to swim"]
+      - ["leer", "to read"]
+      - ["correr", "to run"]
+
+  - id: es-loisirs-a2-01.e3
+    type: translate
+    prompt: "Translate: “a book”"
+    answer: "un libro"
+    accept: ["libro"]
+
+  - id: es-loisirs-a2-01.e4
+    type: mcq
+    prompt: "“Hago ___ tres veces por semana.”"
+    options: ["deporte", "concierto", "jardín"]
+    answer: "deporte"
+    explain: "hacer deporte = to do sport (no article). El ocio = leisure, free time."

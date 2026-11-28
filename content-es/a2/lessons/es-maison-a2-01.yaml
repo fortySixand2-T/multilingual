@@ -1,0 +1,27 @@
+id: es-maison-a2-01
+title: "Rooms in the house"
+grammar_point: "estar + en for location: la cama está en el dormitorio"
+grammar_category: "Sentence structures"
+est_minutes: 5
+new_vocab: [es_casa, es_dormitorio, es_salon, es_jardin, es_alquiler]
+pass_threshold: 8.0
+exercises:
+  - id: es-maison-a2-01.e1
+    type: mcq
+    prompt: "Dormimos en el ___."
+    options: ["dormitorio", "salón", "jardín"]
+    answer: "dormitorio"
+    explain: "el dormitorio = the bedroom. Location uses estar: la cama está en el dormitorio."
+
+  - id: es-maison-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["el salón", "living room"]
+      - ["el jardín", "garden"]
+      - ["el alquiler", "rent"]
+
+  - id: es-maison-a2-01.e3
+    type: translate
+    prompt: "Translate: “the house”"
+    answer: "la casa"
+    accept: ["casa"]

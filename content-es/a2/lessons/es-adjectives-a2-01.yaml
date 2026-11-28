@@ -1,0 +1,61 @@
+id: es-adjectives-a2-01
+title: "Sure, fair, the same"
+grammar_point: "comparatives más / menos … que and the irregulars mejor / peor; agreement loco → loca, bajo → baja"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [es_seguro, es_justo, es_loco, es_duro, es_sencillo, es_cierto, es_igual, es_peor, es_bajo]
+pass_threshold: 8.0
+exercises:
+  - id: es-adjectives-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["seguro", "sure; safe"]
+      - ["justo", "fair; just right"]
+      - ["loco", "crazy"]
+
+  - id: es-adjectives-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["duro", "hard"]
+      - ["sencillo", "simple"]
+      - ["cierto", "true, certain"]
+
+  - id: es-adjectives-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["igual", "the same, alike"]
+      - ["peor", "worse; worst"]
+      - ["bajo", "low; short"]
+
+  - id: es-adjectives-a2-01.e4
+    type: mcq
+    prompt: "“¡Está completamente ___!” (about Marta)"
+    options: ["loca", "loco", "locos"]
+    answer: "loca"
+    explain: "loco → loca for a woman; estar loco por = to be mad about."
+
+  - id: es-adjectives-a2-01.e5
+    type: mcq
+    prompt: "“Esta tarta es ___ que la otra.” (worse)"
+    options: ["peor", "más mala", "mejor"]
+    answer: "peor"
+    explain: "bueno and malo have irregular comparatives: mejor (better), peor (worse). Other adjectives use más / menos … que: más caro que."
+
+  - id: es-adjectives-a2-01.e6
+    type: mcq
+    prompt: "“Habla en voz ___.” (quietly)"
+    options: ["baja", "bajo", "bajas"]
+    answer: "baja"
+    explain: "voz is feminine, so bajo → baja: en voz baja."
+
+  - id: es-adjectives-a2-01.e7
+    type: word_bank
+    prompt: "Build: “It's not fair.”"
+    tokens: ["No", "es", "justo", "duro"]
+    answer: ["No", "es", "justo"]
+
+  - id: es-adjectives-a2-01.e8
+    type: translate
+    prompt: "Translate: “Are you sure?” (to a friend)"
+    answer: "¿estás seguro?"
+    accept: ["¿Estás seguro?", "estás seguro", "¿Estás segura?", "¿estás segura?", "estás segura", "estas seguro", "estas segura"]

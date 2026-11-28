@@ -1,0 +1,54 @@
+id: es-vetements-a2-03
+title: "Clothes — review"
+grammar_point: "adjective agreement: una corbata azul, unos guantes negros"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [es_jersey, es_pantalones_cortos, es_calcetin, es_guante, es_bufanda, es_cinturon, es_corbata, es_color]
+pass_threshold: 8.0
+exercises:
+  - id: es-vetements-a2-03.e1
+    type: mcq
+    prompt: "Cuando hace frío, llevo un ___."
+    options: ["abrigo", "vestido", "pantalones cortos"]
+    answer: "abrigo"
+    explain: "el abrigo = the coat; los pantalones cortos = shorts."
+
+  - id: es-vetements-a2-03.e2
+    type: translate
+    prompt: "Translate: “to wear”"
+    answer: "llevar"
+
+  - id: es-vetements-a2-03.e3
+    type: word_bank
+    prompt: "Build: “a red dress”"
+    tokens: ["un", "vestido", "rojo", "azul"]
+    answer: ["un", "vestido", "rojo"]
+
+  - id: es-vetements-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["el abrigo", "coat"]
+      - ["el vestido", "dress"]
+      - ["los zapatos", "shoes"]
+
+  - id: es-vetements-a2-03.e5
+    type: mcq
+    prompt: "“los zapatos” are…"
+    options: ["shoes", "a hat", "a skirt"]
+    answer: "shoes"
+    explain: "los zapatos = shoes. In winter add a jersey (jumper)."
+
+  - id: es-vetements-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["el calcetín", "sock"]
+      - ["la bufanda", "scarf"]
+      - ["el cinturón", "belt"]
+      - ["el color", "colour"]
+
+  - id: es-vetements-a2-03.e7
+    type: mcq
+    prompt: "“Lleva una ___ azul y unos guantes negros.”"
+    options: ["corbata", "jersey", "cinturón"]
+    answer: "corbata"
+    explain: "The adjective agrees: una corbata roja, unos guantes negros. azul only changes for number: azul / azules."

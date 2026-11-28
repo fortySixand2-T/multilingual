@@ -1,0 +1,33 @@
+id: es-sentiments-a2-01
+title: "Feelings & opinions"
+grammar_point: "creo que / pienso que + indicative; me encanta(n) works like gustar"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_contento, es_triste, es_cansado, es_encantar, es_pensar]
+pass_threshold: 8.0
+exercises:
+  - id: es-sentiments-a2-01.e1
+    type: mcq
+    prompt: "“¡Hoy estoy muy ___!” (happy, pleased)"
+    options: ["contento", "enfermo", "tarde"]
+    answer: "contento"
+    explain: "estar contento = to be happy, pleased (a mood, so estar)."
+
+  - id: es-sentiments-a2-01.e2
+    type: translate
+    prompt: "Translate: “to think”"
+    answer: "pensar"
+    accept: ["creer"]
+
+  - id: es-sentiments-a2-01.e3
+    type: word_bank
+    prompt: "Build: “We love music.”"
+    tokens: ["Nos", "encanta", "la", "música", "odiamos"]
+    answer: ["Nos", "encanta", "la", "música"]
+
+  - id: es-sentiments-a2-01.e4
+    type: mcq
+    prompt: "“Pienso que está ___: no ha dormido.”"
+    options: ["cansado", "contento", "sorprendido"]
+    answer: "cansado"
+    explain: "pensar (e→ie): pienso que + indicative. Me cae bien Marcos, pero hoy está triste."

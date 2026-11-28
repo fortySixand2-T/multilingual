@@ -1,0 +1,39 @@
+id: es-routine-a2-01
+title: "My morning routine"
+grammar_point: "reflexive verbs in the present: me levanto, te duchas, se viste"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [es_levantarse, es_lavarse, es_acostarse, es_despertarse, es_vestirse]
+pass_threshold: 8.0
+exercises:
+  - id: es-routine-a2-01.e1
+    type: mcq
+    prompt: "“Yo ___ a las siete.” (I get up — levantarse)"
+    options: ["me levanto", "levanto", "me lavo"]
+    answer: "me levanto"
+    explain: "A reflexive verb carries its pronoun: levantarse → yo me levanto, tú te levantas, él se levanta."
+
+  - id: es-routine-a2-01.e2
+    type: listen_type
+    audio_ref: a2/audio/acostarse-es.mp3
+    answer: "acostarse"
+    prompt: "Type the verb you hear."
+
+  - id: es-routine-a2-01.e3
+    type: word_bank
+    prompt: "Build: “I wash in the morning.” (lavarse)"
+    tokens: ["Me", "lavo", "por", "la", "mañana", "te"]
+    answer: ["Me", "lavo", "por", "la", "mañana"]
+
+  - id: es-routine-a2-01.e4
+    type: translate
+    prompt: "Translate: “to wake up”"
+    answer: "despertarse"
+    accept: ["despertar"]
+
+  - id: es-routine-a2-01.e5
+    type: mcq
+    prompt: "“Por la mañana tengo que ___ pronto para ir al trabajo.” (to get up)"
+    options: ["levantarme", "lavarme", "vestirme"]
+    answer: "levantarme"
+    explain: "After tengo que the pronoun joins the infinitive: levantarme, lavarme, vestirme — from levantarse, lavarse, vestirse (e→i: me visto)."

@@ -1,0 +1,79 @@
+id: es-sports-a2-01
+title: "Sports"
+grammar_point: "jugar al + ball game (juego al tenis) vs hacer / practicar + sport (hago natación)"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [es_futbol, es_ciclismo, es_baloncesto, es_tenis, es_natacion, es_atletismo, es_esqui, es_patin, es_pista_de_hielo, es_partido, es_entrenamiento, es_entrenador, es_jugador, es_balon, es_raqueta, es_marcar, es_calentamiento, es_gimnasia, es_maraton, es_cancha]
+pass_threshold: 8.0
+exercises:
+  - id: es-sports-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["el fútbol", "football"]
+      - ["el ciclismo", "cycling"]
+      - ["el tenis", "tennis"]
+      - ["la natación", "swimming"]
+      - ["el esquí", "skiing"]
+
+  - id: es-sports-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["la pista de hielo", "ice rink"]
+      - ["el partido", "match"]
+      - ["el entrenador", "coach"]
+      - ["el jugador", "player"]
+      - ["la cancha", "court, pitch"]
+
+  - id: es-sports-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["el balón", "ball"]
+      - ["la raqueta", "racket"]
+      - ["el calentamiento", "warm-up"]
+      - ["la gimnasia", "gymnastics"]
+      - ["el maratón", "marathon"]
+
+  - id: es-sports-a2-01.e4
+    type: mcq
+    prompt: "The Tour de France and the Vuelta a España are races in…"
+    options: ["el ciclismo", "el fútbol", "el esquí"]
+    answer: "el ciclismo"
+    explain: "el ciclismo = cycling; un ciclista = a cyclist."
+
+  - id: es-sports-a2-01.e5
+    type: mcq
+    prompt: "“___ al tenis.”"
+    options: ["Juego", "Hago", "Voy"]
+    answer: "Juego"
+    explain: "jugar al + ball game: juego al tenis. But hacer / practicar + other sports: hago natación."
+
+  - id: es-sports-a2-01.e6
+    type: word_bank
+    prompt: "Build: “I do gymnastics.”"
+    tokens: ["Hago", "gimnasia", "juego"]
+    answer: ["Hago", "gimnasia"]
+
+  - id: es-sports-a2-01.e7
+    type: translate
+    prompt: "Translate: “to score a goal”"
+    answer: "marcar un gol"
+    accept: ["marcar", "meter un gol"]
+
+  - id: es-sports-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/entrenamiento-es.mp3
+    answer: "entrenamiento"
+    prompt: "Type the word you hear."
+
+  - id: es-sports-a2-01.e9
+    type: match_pairs
+    pairs:
+      - ["el baloncesto", "basketball"]
+      - ["el atletismo", "athletics"]
+
+  - id: es-sports-a2-01.e10
+    type: mcq
+    prompt: "“Los sábados voy a la pista de hielo con mis ___.” (skates)"
+    options: ["patines", "bicicletas", "esquís"]
+    answer: "patines"
+    explain: "el patín (plural patines) = a skate; patinar = to skate."

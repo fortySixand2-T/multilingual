@@ -1,0 +1,38 @@
+id: es-voyage-a2-01
+title: "Talking about a trip"
+grammar_point: "pretérito indefinido, regular verbs: visité, reservamos, viajaste"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_viaje, es_vacaciones, es_hotel, es_reservar, es_irse]
+pass_threshold: 8.0
+exercises:
+  - id: es-voyage-a2-01.e1
+    type: mcq
+    prompt: "“El año pasado ___ Madrid.” (I visited — indefinido of visitar)"
+    options: ["visité", "visitar", "visito"]
+    answer: "visité"
+    explain: "Indefinido of -ar verbs: visité, visitaste, visitó, visitamos, visitasteis, visitaron. The accent matters: visito = I visit, visitó = he visited."
+
+  - id: es-voyage-a2-01.e2
+    type: listen_type
+    audio_ref: a2/audio/vacaciones-es.mp3
+    answer: "vacaciones"
+    prompt: "Type the word you hear."
+
+  - id: es-voyage-a2-01.e3
+    type: word_bank
+    prompt: "Build: “We booked a hotel.”"
+    tokens: ["Reservamos", "un", "hotel", "reservé"]
+    answer: ["Reservamos", "un", "hotel"]
+
+  - id: es-voyage-a2-01.e4
+    type: translate
+    prompt: "Translate: “to book”"
+    answer: "reservar"
+
+  - id: es-voyage-a2-01.e5
+    type: mcq
+    prompt: "“El verano pasado hice un ___ por Andalucía.”"
+    options: ["viaje", "salida", "billete"]
+    answer: "viaje"
+    explain: "hacer un viaje = to take a trip; hice is the irregular indefinido of hacer. irse = to leave: me fui a las ocho (I left at eight)."

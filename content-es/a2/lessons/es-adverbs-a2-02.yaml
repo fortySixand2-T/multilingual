@@ -1,0 +1,46 @@
+id: es-adverbs-a2-02
+title: "Less, rather, elsewhere"
+grammar_point: "menos … que (less … than) and más bien (rather): menos caro que el taxi"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [es_menos, es_mas_bien, es_alrededor, es_en_otro_sitio, es_de_pie]
+pass_threshold: 8.0
+exercises:
+  - id: es-adverbs-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["menos", "less"]
+      - ["más bien", "rather"]
+      - ["alrededor", "around"]
+
+  - id: es-adverbs-a2-02.e2
+    type: match_pairs
+    pairs:
+      - ["en otro sitio", "elsewhere"]
+      - ["de pie", "standing"]
+
+  - id: es-adverbs-a2-02.e3
+    type: mcq
+    prompt: "“El autobús es ___ caro que el taxi.”"
+    options: ["menos", "más bien", "incluso"]
+    answer: "menos"
+    explain: "menos + adjective + que = less … than; más + adjective + que = more … than."
+
+  - id: es-adverbs-a2-02.e4
+    type: mcq
+    prompt: "“No es feo; es ___ bonito.” (rather)"
+    options: ["más bien", "menos", "en otro sitio"]
+    answer: "más bien"
+    explain: "más bien = rather, more like."
+
+  - id: es-adverbs-a2-02.e5
+    type: word_bank
+    prompt: "Build: “Let's eat somewhere else.”"
+    tokens: ["Comamos", "en", "otro", "sitio", "alrededor"]
+    answer: ["Comamos", "en", "otro", "sitio"]
+
+  - id: es-adverbs-a2-02.e6
+    type: translate
+    prompt: "Translate: “I'm on my feet at six” (use de pie)"
+    answer: "a las seis ya estoy de pie"
+    accept: ["A las seis ya estoy de pie", "estoy de pie a las seis", "Estoy de pie a las seis", "a las seis estoy de pie", "A las seis estoy de pie"]

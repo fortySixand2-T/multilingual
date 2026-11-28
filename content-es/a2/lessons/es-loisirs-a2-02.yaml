@@ -1,0 +1,39 @@
+id: es-loisirs-a2-02
+title: "Music and films"
+grammar_point: "ir a + infinitive for plans: voy a bailar, vamos a ver una película"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_musica, es_pelicula, es_bailar, es_cantar, es_paseo]
+pass_threshold: 8.0
+exercises:
+  - id: es-loisirs-a2-02.e1
+    type: mcq
+    prompt: "Escucho ___."
+    options: ["música", "paseo", "película"]
+    answer: "música"
+    explain: "la música = music; escuchar música (no article). Dar un paseo = to go for a walk."
+
+  - id: es-loisirs-a2-02.e2
+    type: translate
+    prompt: "Translate: “a film”"
+    answer: "una película"
+    accept: ["película", "pelicula", "una pelicula"]
+
+  - id: es-loisirs-a2-02.e3
+    type: listen_type
+    audio_ref: a2/audio/cantar-es.mp3
+    answer: "cantar"
+    prompt: "Type the verb you hear."
+
+  - id: es-loisirs-a2-02.e4
+    type: word_bank
+    prompt: "Build: “Tonight I'm going to dance.”"
+    tokens: ["Esta", "noche", "voy", "a", "bailar", "cantar"]
+    answer: ["Esta", "noche", "voy", "a", "bailar"]
+
+  - id: es-loisirs-a2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la música", "music"]
+      - ["bailar", "to dance"]
+      - ["cantar", "to sing"]

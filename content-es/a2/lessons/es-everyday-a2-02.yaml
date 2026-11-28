@@ -1,0 +1,61 @@
+id: es-everyday-a2-02
+title: "Where, and what you notice"
+grammar_point: "places with de: al lado de, al fondo de (a + el = al, de + el = del)"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_lugar, es_lado, es_fondo, es_linea, es_ruido, es_luz, es_voz, es_imagen, es_silencio, es_cuerpo]
+pass_threshold: 8.0
+exercises:
+  - id: es-everyday-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["el lugar", "place, spot"]
+      - ["el lado", "side"]
+      - ["el fondo", "end; bottom"]
+      - ["la línea", "line"]
+
+  - id: es-everyday-a2-02.e2
+    type: match_pairs
+    pairs:
+      - ["el ruido", "noise"]
+      - ["la luz", "light"]
+      - ["la voz", "voice"]
+
+  - id: es-everyday-a2-02.e3
+    type: match_pairs
+    pairs:
+      - ["la imagen", "picture, image"]
+      - ["el silencio", "silence"]
+      - ["el cuerpo", "body"]
+
+  - id: es-everyday-a2-02.e4
+    type: mcq
+    prompt: "“La farmacia está ___ banco.” (next to)"
+    options: ["al lado del", "al fondo del", "lejos"]
+    answer: "al lado del"
+    explain: "al lado de = next to; de + el = del: al lado del banco."
+
+  - id: es-everyday-a2-02.e5
+    type: mcq
+    prompt: "“Gira a la derecha ___ la calle.” (at the end of)"
+    options: ["al fondo de", "al lado de", "en el borde de"]
+    answer: "al fondo de"
+    explain: "al fondo de = at the (far) end of; also al final de la calle."
+
+  - id: es-everyday-a2-02.e6
+    type: word_bank
+    prompt: "Build: “There's too much noise.”"
+    tokens: ["Hay", "demasiado", "ruido", "voz"]
+    answer: ["Hay", "demasiado", "ruido"]
+
+  - id: es-everyday-a2-02.e7
+    type: translate
+    prompt: "Translate: “turn off the light” (to a friend)"
+    answer: "apaga la luz"
+    accept: ["Apaga la luz", "¡Apaga la luz!", "apaga la luz!"]
+
+  - id: es-everyday-a2-02.e8
+    type: listen_type
+    audio_ref: a2/audio/voz-es.mp3
+    answer: "voz"
+    prompt: "Type the word you hear."

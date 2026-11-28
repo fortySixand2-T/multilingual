@@ -1,0 +1,56 @@
+id: es-sentiments-a2-03
+title: "Feelings & opinions — review"
+grammar_point: "creo que / pienso que + estar + emotion adjective, with agreement (orgullosa, preocupada)"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_preocupado, es_sorprendido, es_aburrido, es_orgulloso, es_celoso, es_reir, es_llorar, es_sonreir]
+pass_threshold: 8.0
+exercises:
+  - id: es-sentiments-a2-03.e1
+    type: mcq
+    prompt: "“¡Hoy estoy muy ___!” (happy, pleased)"
+    options: ["contento", "enfermo", "tarde"]
+    answer: "contento"
+    explain: "estar contento = to be happy, pleased."
+
+  - id: es-sentiments-a2-03.e2
+    type: translate
+    prompt: "Translate: “to think”"
+    answer: "pensar"
+    accept: ["creer"]
+
+  - id: es-sentiments-a2-03.e3
+    type: word_bank
+    prompt: "Build: “We love music.”"
+    tokens: ["Nos", "encanta", "la", "música", "odiamos"]
+    answer: ["Nos", "encanta", "la", "música"]
+
+  - id: es-sentiments-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["triste", "sad"]
+      - ["encantar", "to love (a thing)"]
+      - ["molestar", "to bother"]
+
+  - id: es-sentiments-a2-03.e5
+    type: mcq
+    prompt: "“odiar” means…"
+    options: ["to hate", "to love", "to hope"]
+    answer: "to hate"
+    explain: "odiar = to hate."
+
+  - id: es-sentiments-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["sorprendido", "surprised"]
+      - ["aburrido", "bored"]
+      - ["reír", "to laugh"]
+      - ["llorar", "to cry"]
+      - ["sonreír", "to smile"]
+
+  - id: es-sentiments-a2-03.e7
+    type: mcq
+    prompt: "“Creo que está muy ___: ha ganado el partido.” (about Lucía)"
+    options: ["orgullosa", "preocupada", "celosa"]
+    answer: "orgullosa"
+    explain: "The adjective agrees: orgulloso → orgullosa, preocupado → preocupada, celoso → celosa."

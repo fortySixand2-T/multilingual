@@ -1,0 +1,46 @@
+id: es-adverbs-a2-01
+title: "Since, so, like"
+grammar_point: "desde / desde hace + present for something still going on: vivo aquí desde hace dos años"
+grammar_category: "Logical connectors"
+est_minutes: 6
+new_vocab: [es_desde, es_entonces, es_asi, es_incluso, es_tan]
+pass_threshold: 8.0
+exercises:
+  - id: es-adverbs-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["desde", "since; from"]
+      - ["entonces", "so, then"]
+      - ["así", "like this, so"]
+
+  - id: es-adverbs-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["incluso", "even"]
+      - ["tan", "so (tan cansado)"]
+
+  - id: es-adverbs-a2-01.e3
+    type: mcq
+    prompt: "“___ en Madrid desde 2020.” (I've lived in Madrid since 2020)"
+    options: ["Vivo", "He vivido", "Vivía"]
+    answer: "Vivo"
+    explain: "desde (since) and desde hace (for) take the present when the action is still going on: vivo aquí desde hace dos años."
+
+  - id: es-adverbs-a2-01.e4
+    type: mcq
+    prompt: "“Llueve, ___ me quedo en casa.”"
+    options: ["entonces", "así", "incluso"]
+    answer: "entonces"
+    explain: "entonces = so, then (a consequence); también: así que."
+
+  - id: es-adverbs-a2-01.e5
+    type: word_bank
+    prompt: "Build: “It's so beautiful!”"
+    tokens: ["¡Es", "tan", "bonito!", "así"]
+    answer: ["¡Es", "tan", "bonito!"]
+
+  - id: es-adverbs-a2-01.e6
+    type: translate
+    prompt: "Translate: “even on Sundays”"
+    answer: "incluso los domingos"
+    accept: ["Incluso los domingos", "incluso el domingo", "Incluso el domingo"]

@@ -1,0 +1,39 @@
+id: es-tech-a2-01
+title: "Devices & the internet"
+grammar_point: "everyday tech nouns; en internet (no article)"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_ordenador, es_movil, es_internet, es_correo_electronico, es_pantalla]
+pass_threshold: 8.0
+exercises:
+  - id: es-tech-a2-01.e1
+    type: mcq
+    prompt: "“Te envío un ___.” (I'll send you an email)"
+    options: ["correo electrónico", "pantalla", "ordenador"]
+    answer: "correo electrónico"
+    explain: "un correo electrónico (or just un correo) = an email."
+
+  - id: es-tech-a2-01.e2
+    type: translate
+    prompt: "Translate: “the computer”"
+    answer: "el ordenador"
+    accept: ["ordenador", "un ordenador", "la computadora", "computadora"]
+
+  - id: es-tech-a2-01.e3
+    type: listen_type
+    audio_ref: a2/audio/movil-es.mp3
+    answer: "móvil"
+    prompt: "Type the word you hear."
+
+  - id: es-tech-a2-01.e4
+    type: word_bank
+    prompt: "Build: “on the internet”"
+    tokens: ["en", "internet", "pantalla"]
+    answer: ["en", "internet"]
+
+  - id: es-tech-a2-01.e5
+    type: match_pairs
+    pairs:
+      - ["el ordenador", "computer"]
+      - ["el correo electrónico", "email"]
+      - ["la pantalla", "screen"]
