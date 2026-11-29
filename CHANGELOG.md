@@ -916,3 +916,11 @@
 - [2026-11-28] Created: content-es/b1/exam/es-mock-{1..5}.yaml — Spanish B1 level practice mocks mirroring French B1
 - [2026-11-28] Modified: scripts/check_content.py — Spanish B1 comprehension coverage floor 100
 - [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test also covers b1
+- [2026-11-28] Created: content-es/b2/vocab/*.yaml (20 files) — Spanish B2 vocab, 535 cards with IPA, mirroring French B2 decks (incl. the 32 B2 writing target ids)
+- [2026-11-28] Created: content-es/b2/lessons/*.yaml (49 files) — Spanish B2 lessons mirroring French B2 shapes, grammar rewritten for Spanish
+- [2026-11-28] Created: content-es/b2/path.yaml — Spanish B2 path, 28 units mirroring French unlock chain
+- [2026-11-28] Created: content-es/b2/audio/*.mp3 (596 files) — Spanish B2 vocab and listen_type audio (Mónica)
+- [2026-11-28] Created: content-es/b2/speaking/es-section-*.yaml (6) — Spanish B2 speaking topics (3 Section A, 3 Section B)
+- [2026-11-28] Created: content-es/b2/writing/es-section-*.yaml (8) — Spanish B2 writing tasks, targets in the B2 bank
+- [2026-11-28] Modified: scripts/build_vocab_ipa_es.py — IPA exceptions for PIB (spelled out) and the loanword software
+- [2026-11-28] Modified: content-es/b2/vocab/{economie,sciences,technologie}.yaml — regenerated IPA for PIB and software

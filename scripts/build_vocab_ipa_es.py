@@ -43,6 +43,8 @@ EXCEPTIONS: dict[str, str] = {
     "chef": "tʃef",
     "camping": "ˈkampin",
     "zoo": "ˈθoo",
+    "pib": "peiˈbe",  # an acronym, spelled out letter by letter
+    "software": "ˈsoftweɾ",  # English loanword
 }
 
 # Unstressed function words of 2+ syllables (monosyllables are never marked anyway).
