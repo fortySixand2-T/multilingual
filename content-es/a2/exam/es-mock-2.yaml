@@ -1,0 +1,18 @@
+id: es-a2-mock-2
+level: a2
+title: "Práctica de nivel — A2 (2)"
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-a2-jobad]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-a2-doctor]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-a2-hotel, es-write-a2-travel]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Usted reserva una habitación de hotel por teléfono. Haga la conversación."
+      - "Hable de su trabajo o de sus estudios: qué hace y qué le gusta."
