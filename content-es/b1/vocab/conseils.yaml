@@ -1,0 +1,143 @@
+- id: es_consejo
+  es: el consejo
+  ipa: el konˈsexo
+  en: "advice, a piece of advice"
+  gender: m
+  pos: noun
+  tags: [advice]
+
+- id: es_solucion
+  es: la solución
+  ipa: la soluˈθjon
+  en: solution
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_problema
+  es: el problema
+  ipa: el pɾoˈblema
+  en: "problem (masculine despite the -a)"
+  gender: m
+  pos: noun
+  tags: [advice]
+
+- id: es_eleccion
+  es: la elección
+  ipa: la elekˈθjon
+  en: choice
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_consecuencia
+  es: la consecuencia
+  ipa: la konseˈkwenθja
+  en: consequence
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_riesgo
+  es: el riesgo
+  ipa: el ˈrjesgo
+  en: risk
+  gender: m
+  pos: noun
+  tags: [advice]
+
+- id: es_ventaja
+  es: la ventaja
+  ipa: la benˈtaxa
+  en: advantage
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_inconveniente
+  es: el inconveniente
+  ipa: el inkonbeˈnjente
+  en: drawback
+  gender: m
+  pos: noun
+  tags: [advice]
+
+- id: es_hipotesis
+  es: la hipótesis
+  ipa: la iˈpotesis
+  en: hypothesis
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_sugerencia
+  es: la sugerencia
+  ipa: la suxeˈɾenθja
+  en: suggestion
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_error
+  es: el error
+  ipa: el eˈroɾ
+  en: mistake
+  gender: m
+  pos: noun
+  tags: [advice]
+
+- id: es_prudencia
+  es: la prudencia
+  ipa: la pɾuˈdenθja
+  en: caution
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_recomendacion
+  es: la recomendación
+  ipa: la rekomendaˈθjon
+  en: recommendation
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_alternativa
+  es: la alternativa
+  ipa: la alteɾnaˈtiba
+  en: alternative
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_precaucion
+  es: la precaución
+  ipa: la pɾekawˈθjon
+  en: precaution
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_duda
+  es: la duda
+  ipa: la ˈduda
+  en: doubt
+  gender: f
+  pos: noun
+  tags: [advice]
+
+- id: es_termino_medio
+  es: el término medio
+  ipa: el ˈteɾmino ˈmedjo
+  en: "compromise, middle ground"
+  gender: m
+  pos: noun
+  tags: [advice]
+
+- id: es_balance
+  es: el balance
+  ipa: el baˈlanθe
+  en: "assessment, review (hacer balance = to take stock)"
+  gender: m
+  pos: noun
+  tags: [advice]

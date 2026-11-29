@@ -1,0 +1,286 @@
+- id: es_vivienda
+  es: la vivienda
+  ipa: la biˈbjenda
+  en: "housing, home"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_fianza
+  es: la fianza
+  ipa: la ˈfjanθa
+  en: security deposit
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_inquilino
+  es: el inquilino
+  ipa: el inkiˈlino
+  en: "tenant (la inquilina)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_propietario
+  es: el propietario
+  ipa: el pɾopjeˈtaɾjo
+  en: "owner, landlord (la propietaria)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_contrato_de_alquiler
+  es: el contrato de alquiler
+  ipa: el konˈtɾato de alkiˈleɾ
+  en: "lease, rental contract"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_edificio
+  es: el edificio
+  ipa: el ediˈfiθjo
+  en: building
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_vecindario
+  es: el vecindario
+  ipa: el beθinˈdaɾjo
+  en: "neighbourhood, the neighbours"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_piso_compartido
+  es: el piso compartido
+  ipa: el ˈpiso kompaɾˈtido
+  en: "flatshare (Latin America: el departamento compartido)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_mudanza
+  es: la mudanza
+  ipa: la muˈdanθa
+  en: "move, moving house"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_gastos_de_comunidad
+  es: los gastos de comunidad
+  ipa: los ˈgastos de komuniˈdad
+  en: "service charges (building upkeep, Spain)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_inmobiliaria
+  es: la inmobiliaria
+  ipa: la inmobiˈljaɾja
+  en: "estate agency, real estate agency"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_superficie
+  es: la superficie
+  ipa: la supeɾˈfiθje
+  en: floor area
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_calefaccion
+  es: la calefacción
+  ipa: la kalefakˈθjon
+  en: heating
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_mobiliario
+  es: el mobiliario
+  ipa: el mobiˈljaɾjo
+  en: furnishings
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_entrar_a_vivir
+  es: entrar a vivir
+  ipa: enˈtɾaɾ a biˈbiɾ
+  en: to move in
+  pos: verb
+  tags: [housing]
+
+- id: es_hipoteca
+  es: la hipoteca
+  ipa: la ipoˈteka
+  en: mortgage
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_afueras
+  es: las afueras
+  ipa: las aˈfweɾas
+  en: "outskirts, suburbs"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_comunidad_de_vecinos
+  es: la comunidad de vecinos
+  ipa: la komuniˈdad de beˈθinos
+  en: "residents' association, condo (Spain)"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_subalquiler
+  es: el subalquiler
+  ipa: el subalkiˈleɾ
+  en: sublet
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_inventario
+  es: el inventario
+  ipa: el inbenˈtaɾjo
+  en: "inventory, condition report"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_aval_bancario
+  es: el aval bancario
+  ipa: el aˈbal banˈkaɾjo
+  en: "bank guarantee (extra security for a lease)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_portero
+  es: el portero
+  ipa: el poɾˈteɾo
+  en: "doorman, building caretaker (la portera)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_administrador_de_fincas
+  es: el administrador de fincas
+  ipa: el administɾaˈdoɾ de ˈfinkas
+  en: "property manager (Spain)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_reforma
+  es: la reforma
+  ipa: la reˈfoɾma
+  en: "renovation, building works (Spain)"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_aislamiento
+  es: el aislamiento
+  ipa: el ajslaˈmjento
+  en: insulation
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_humedad
+  es: la humedad
+  ipa: la umeˈdad
+  en: "damp, humidity"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_moho
+  es: el moho
+  ipa: el ˈmoo
+  en: mould
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_gotera
+  es: la gotera
+  ipa: la goˈteɾa
+  en: "leak (from the ceiling)"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_fontaneria
+  es: la fontanería
+  ipa: la fontaneˈɾia
+  en: "plumbing (Latin America: la plomería)"
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_electricidad
+  es: la electricidad
+  ipa: la elektɾiθiˈdad
+  en: electricity
+  gender: f
+  pos: noun
+  tags: [housing]
+
+- id: es_aire_acondicionado
+  es: el aire acondicionado
+  ipa: el ˈajɾe akondiθjoˈnado
+  en: air conditioning
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_termostato
+  es: el termostato
+  ipa: el teɾmosˈtato
+  en: thermostat
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_trastero
+  es: el trastero
+  ipa: el tɾasˈteɾo
+  en: "storage room, box room (Spain)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_almacenamiento
+  es: el almacenamiento
+  ipa: el almaθenaˈmjento
+  en: storage space
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_desahucio
+  es: el desahucio
+  ipa: el deˈsawθjo
+  en: "eviction (Spain; Latin America: el desalojo)"
+  gender: m
+  pos: noun
+  tags: [housing]
+
+- id: es_juzgado
+  es: el juzgado
+  ipa: el xuθˈgado
+  en: "court (where housing disputes go)"
+  gender: m
+  pos: noun
+  tags: [housing]

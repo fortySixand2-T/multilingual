@@ -1,0 +1,163 @@
+- id: es_novela
+  es: la novela
+  ipa: la noˈbela
+  en: novel
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_poesia
+  es: la poesía
+  ipa: la poeˈsia
+  en: poetry
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_obra_de_teatro
+  es: la obra de teatro
+  ipa: la ˈobɾa de teˈatɾo
+  en: "play (theatre)"
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_escenario
+  es: el escenario
+  ipa: el esθeˈnaɾjo
+  en: stage
+  gender: m
+  pos: noun
+  tags: [arts]
+
+- id: es_publico
+  es: el público
+  ipa: el ˈpubliko
+  en: audience
+  gender: m
+  pos: noun
+  tags: [arts]
+
+- id: es_realizador
+  es: el realizador
+  ipa: el realiθaˈdoɾ
+  en: film director
+  gender: mf
+  fem: la realizadora
+  fem_ipa: la realiθaˈdoɾa
+  pos: noun
+  tags: [arts]
+
+- id: es_rodaje
+  es: el rodaje
+  ipa: el roˈdaxe
+  en: "filming, shoot"
+  gender: m
+  pos: noun
+  tags: [arts]
+
+- id: es_personaje
+  es: el personaje
+  ipa: el peɾsoˈnaxe
+  en: character
+  gender: m
+  pos: noun
+  tags: [arts]
+
+- id: es_trama
+  es: la trama
+  ipa: la ˈtɾama
+  en: plot
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_cancion
+  es: la canción
+  ipa: la kanˈθjon
+  en: song
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_cantautor
+  es: el cantautor
+  ipa: el kantawˈtoɾ
+  en: singer-songwriter
+  gender: mf
+  fem: la cantautora
+  fem_ipa: la kantawˈtoɾa
+  pos: noun
+  tags: [arts]
+
+- id: es_orquesta
+  es: la orquesta
+  ipa: la oɾˈkesta
+  en: orchestra
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_instrumento
+  es: el instrumento
+  ipa: el instɾuˈmento
+  en: instrument
+  gender: m
+  pos: noun
+  tags: [arts]
+
+- id: es_galeria
+  es: la galería
+  ipa: la galeˈɾia
+  en: gallery
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_taller
+  es: el taller
+  ipa: el taˈʝeɾ
+  en: "workshop, studio"
+  gender: m
+  pos: noun
+  tags: [arts]
+
+- id: es_critica
+  es: la crítica
+  ipa: la ˈkɾitika
+  en: "review (of a book, film…)"
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_venta_de_entradas
+  es: la venta de entradas
+  ipa: la ˈbenta de enˈtɾadas
+  en: "ticket sales, box office (Latin America: la venta de boletos)"
+  gender: f
+  pos: noun
+  tags: [arts]
+
+- id: es_ensayo
+  es: el ensayo
+  ipa: el enˈsaʝo
+  en: rehearsal
+  gender: m
+  pos: noun
+  tags: [arts]
+
+- id: es_lienzo
+  es: el lienzo
+  ipa: el ˈljenθo
+  en: canvas
+  gender: m
+  pos: noun
+  tags: [arts]
+
+- id: es_danza
+  es: la danza
+  ipa: la ˈdanθa
+  en: "dance (the art)"
+  gender: f
+  pos: noun
+  tags: [arts]

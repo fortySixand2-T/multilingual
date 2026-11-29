@@ -1,0 +1,156 @@
+- id: es_actualizacion
+  es: la actualización
+  ipa: la aktwaliθaˈθjon
+  en: update
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_copia_de_seguridad
+  es: la copia de seguridad
+  ipa: la ˈkopja de seguɾiˈdad
+  en: backup
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_pirateo
+  es: el pirateo
+  ipa: el piɾaˈteo
+  en: hacking
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_virus
+  es: el virus
+  ipa: el ˈbiɾus
+  en: virus
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_navegador
+  es: el navegador
+  ipa: el nabegaˈdoɾ
+  en: browser
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_buscador
+  es: el buscador
+  ipa: el buskaˈdoɾ
+  en: search engine
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_datos_moviles
+  es: los datos móviles
+  ipa: los ˈdatos ˈmobiles
+  en: mobile data
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_conexion
+  es: la conexión
+  ipa: la konekˈsjon
+  en: connection
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_banda_ancha
+  es: la banda ancha
+  ipa: la ˈbanda ˈantʃa
+  en: broadband
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_wifi
+  es: el wifi
+  ipa: el ˈwifi
+  en: wi-fi
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_impresora
+  es: la impresora
+  ipa: la impɾeˈsoɾa
+  en: printer
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_altavoz
+  es: el altavoz
+  ipa: el altaˈboθ
+  en: "speaker (Latin America: la bocina, el parlante)"
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_cargador
+  es: el cargador
+  ipa: el kaɾgaˈdoɾ
+  en: charger
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_bateria
+  es: la batería
+  ipa: la bateˈɾia
+  en: battery
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_plataforma
+  es: la plataforma
+  ipa: la plataˈfoɾma
+  en: platform
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_configuracion
+  es: la configuración
+  ipa: la konfiguɾaˈθjon
+  en: "settings (Latin America also: los ajustes)"
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_tutorial
+  es: el tutorial
+  ipa: el tutoˈɾjal
+  en: tutorial
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_instalar
+  es: instalar
+  ipa: instaˈlaɾ
+  en: to install
+  pos: verb
+  tags: [technology]
+
+- id: es_enchufar
+  es: enchufar
+  ipa: entʃuˈfaɾ
+  en: "to plug in (Latin America also: conectar)"
+  pos: verb
+  tags: [technology]
+
+- id: es_compartir
+  es: compartir
+  ipa: kompaɾˈtiɾ
+  en: to share
+  pos: verb
+  tags: [technology]

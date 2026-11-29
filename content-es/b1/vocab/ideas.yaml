@@ -1,0 +1,175 @@
+- id: es_verdad
+  es: la verdad
+  ipa: la beɾˈdad
+  en: truth
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_paz
+  es: la paz
+  ipa: la paθ
+  en: peace
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_guerra
+  es: la guerra
+  ipa: la ˈgera
+  en: war
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_amor
+  es: el amor
+  ipa: el aˈmoɾ
+  en: love
+  gender: m
+  pos: noun
+  tags: [ideas]
+
+- id: es_mente
+  es: la mente
+  ipa: la ˈmente
+  en: mind
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_alma
+  es: el alma
+  ipa: el ˈalma
+  en: "soul (feminine: el alma, las almas)"
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_estado
+  es: el estado
+  ipa: el esˈtado
+  en: "state, condition"
+  gender: m
+  pos: noun
+  tags: [ideas]
+
+- id: es_orden
+  es: el orden
+  ipa: el ˈoɾden
+  en: order
+  gender: m
+  pos: noun
+  tags: [ideas]
+
+- id: es_sentido
+  es: el sentido
+  ipa: el senˈtido
+  en: meaning; sense; direction
+  gender: m
+  pos: noun
+  tags: [ideas]
+
+- id: es_fuerza
+  es: la fuerza
+  ipa: la ˈfweɾθa
+  en: strength
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_muerte
+  es: la muerte
+  ipa: la ˈmweɾte
+  en: death
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_necesidad
+  es: la necesidad
+  ipa: la neθesiˈdad
+  en: need
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_ganas
+  es: las ganas
+  ipa: las ˈganas
+  en: "wish, urge (tener ganas de = to feel like)"
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_placer
+  es: el placer
+  ipa: el plaˈθeɾ
+  en: pleasure
+  gender: m
+  pos: noun
+  tags: [ideas]
+
+- id: es_suerte
+  es: la suerte
+  ipa: la ˈsweɾte
+  en: luck
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_acuerdo
+  es: el acuerdo
+  ipa: el aˈkweɾdo
+  en: "agreement (estar de acuerdo = to agree)"
+  gender: m
+  pos: noun
+  tags: [ideas]
+
+- id: es_causa
+  es: la causa
+  ipa: la ˈkawsa
+  en: cause
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_atencion
+  es: la atención
+  ipa: la atenˈθjon
+  en: "attention (prestar atención = to pay attention)"
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_promesa
+  es: la promesa
+  ipa: la pɾoˈmesa
+  en: "promise (cumplir una promesa = to keep a promise)"
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_ilusion
+  es: la ilusión
+  ipa: la iluˈsjon
+  en: "hope, dream, excitement (me hace ilusión = I'm looking forward to it)"
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_mirada
+  es: la mirada
+  ipa: la miˈɾada
+  en: "look, gaze"
+  gender: f
+  pos: noun
+  tags: [ideas]
+
+- id: es_culpa
+  es: la culpa
+  ipa: la ˈkulpa
+  en: "fault, blame (tener la culpa = to be to blame)"
+  gender: f
+  pos: noun
+  tags: [ideas]

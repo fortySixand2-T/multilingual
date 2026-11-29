@@ -1,0 +1,307 @@
+- id: es_candidatura
+  es: la candidatura
+  ipa: la kandidaˈtuɾa
+  en: job application
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_reclutador
+  es: el reclutador
+  ipa: el reklutaˈdoɾ
+  en: recruiter
+  gender: mf
+  fem: la reclutadora
+  fem_ipa: la reklutaˈdoɾa
+  pos: noun
+  tags: [work]
+
+- id: es_contratacion
+  es: la contratación
+  ipa: la kontɾataˈθjon
+  en: hiring
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_despido
+  es: el despido
+  ipa: el desˈpido
+  en: "dismissal, layoff"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_ascenso
+  es: el ascenso
+  ipa: el asˈθenso
+  en: promotion
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_responsabilidad
+  es: la responsabilidad
+  ipa: la responsabiliˈdad
+  en: responsibility
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_teletrabajo
+  es: el teletrabajo
+  ipa: el teletɾaˈbaxo
+  en: remote work
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_productividad
+  es: la productividad
+  ipa: la pɾoduktibiˈdad
+  en: productivity
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_autonomo
+  es: el autónomo
+  ipa: el awˈtonomo
+  en: "self-employed worker, freelancer (Latin America: el trabajador independiente)"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_sindicato
+  es: el sindicato
+  ipa: el sindiˈkato
+  en: trade union
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_remuneracion
+  es: la remuneración
+  ipa: la remuneɾaˈθjon
+  en: pay
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_objetivo
+  es: el objetivo
+  ipa: el obxeˈtibo
+  en: "goal, target"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_traslado
+  es: el traslado
+  ipa: el tɾasˈlado
+  en: "job transfer, relocation"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_jerarquia
+  es: la jerarquía
+  ipa: la xeɾaɾˈkia
+  en: hierarchy
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_reconversion
+  es: la reconversión
+  ipa: la rekonbeɾˈsjon
+  en: "career change, retraining"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_negociacion
+  es: la negociación
+  ipa: la negoθjaˈθjon
+  en: negotiation
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_trayectoria
+  es: la trayectoria
+  ipa: la tɾaʝekˈtoɾja
+  en: "career path, track record"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_dimision
+  es: la dimisión
+  ipa: la dimiˈsjon
+  en: "resignation (Latin America: la renuncia)"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_carta_de_presentacion
+  es: la carta de presentación
+  ipa: la ˈkaɾta de pɾesentaˈθjon
+  en: cover letter
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_oferta_de_empleo
+  es: la oferta de empleo
+  ipa: la oˈfeɾta de emˈpleo
+  en: job offer
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_vacante
+  es: la vacante
+  ipa: la baˈkante
+  en: "vacancy, open position"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_periodo_de_prueba
+  es: el periodo de prueba
+  ipa: el peˈɾjodo de ˈpɾweba
+  en: probationary period
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_convenio_colectivo
+  es: el convenio colectivo
+  ipa: el konˈbenjo kolekˈtibo
+  en: collective agreement
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_horas_extra
+  es: las horas extra
+  ipa: las ˈoɾas ˈekstɾa
+  en: overtime
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_beneficios_sociales
+  es: los beneficios sociales
+  ipa: los beneˈfiθjos soˈθjales
+  en: benefits package
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_subsidio_de_desempleo
+  es: el subsidio de desempleo
+  ipa: el subˈsidjo de desemˈpleo
+  en: "unemployment benefit (Latin America: el seguro de desempleo)"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_cotizacion
+  es: la cotización
+  ipa: la kotiθaˈθjon
+  en: "contribution (to social security)"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_jubilacion
+  es: la jubilación
+  ipa: la xubilaˈθjon
+  en: retirement
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_antiguedad
+  es: la antigüedad
+  ipa: la antigweˈdad
+  en: seniority
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_mentoria
+  es: la mentoría
+  ipa: la mentoˈɾia
+  en: mentoring
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_red_de_contactos
+  es: la red de contactos
+  ipa: la red de konˈtaktos
+  en: "network of contacts, networking"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_supervisor
+  es: el supervisor
+  ipa: el supeɾbiˈsoɾ
+  en: supervisor
+  gender: mf
+  fem: la supervisora
+  fem_ipa: la supeɾbiˈsoɾa
+  pos: noun
+  tags: [work]
+
+- id: es_portafolio
+  es: el portafolio
+  ipa: el poɾtaˈfoljo
+  en: portfolio
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_proceso_de_seleccion
+  es: el proceso de selección
+  ipa: el pɾoˈθeso de selekˈθjon
+  en: "recruitment process, selection process"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_referencia
+  es: la referencia
+  ipa: la refeˈɾenθja
+  en: reference
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_contrato_indefinido
+  es: el contrato indefinido
+  ipa: el konˈtɾato indefiˈnido
+  en: permanent contract
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_permiso_parental
+  es: el permiso parental
+  ipa: el peɾˈmiso paɾenˈtal
+  en: parental leave
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_horario_flexible
+  es: el horario flexible
+  ipa: el oˈɾaɾjo flekˈsible
+  en: flexible hours
+  gender: m
+  pos: noun
+  tags: [work]

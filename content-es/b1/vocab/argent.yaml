@@ -1,0 +1,291 @@
+- id: es_presupuesto
+  es: el presupuesto
+  ipa: el pɾesuˈpwesto
+  en: budget
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_importe
+  es: el importe
+  ipa: el imˈpoɾte
+  en: "amount, sum (of an expense or a bill)"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_ahorro
+  es: el ahorro
+  ipa: el aˈoro
+  en: "saving (los ahorros = one's savings)"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_credito
+  es: el crédito
+  ipa: el ˈkɾedito
+  en: "credit, loan"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_deuda
+  es: la deuda
+  ipa: la ˈdewda
+  en: debt
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_extracto
+  es: el extracto
+  ipa: el eksˈtɾakto
+  en: "bank statement, statement of account"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_hacienda
+  es: la Hacienda
+  ipa: la aˈθjenda
+  en: "the tax office, the taxman (Spain; Latin America: el SAT, la AFIP…)"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_ingresos
+  es: los ingresos
+  ipa: los inˈgɾesos
+  en: income
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_compra
+  es: la compra
+  ipa: la ˈkompɾa
+  en: purchase
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_oferta
+  es: la oferta
+  ipa: la oˈfeɾta
+  en: "special offer, deal"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_reembolso
+  es: el reembolso
+  ipa: el reemˈbolso
+  en: "refund, repayment"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_calderilla
+  es: la calderilla
+  ipa: la kaldeˈɾiʝa
+  en: "small change, coins (Spain; Latin America: el sencillo, el cambio)"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_poder_adquisitivo
+  es: el poder adquisitivo
+  ipa: el poˈdeɾ adkisiˈtibo
+  en: purchasing power
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_consumidor
+  es: el consumidor
+  ipa: el konsumiˈdoɾ
+  en: consumer
+  gender: mf
+  fem: la consumidora
+  fem_ipa: la konsumiˈdoɾa
+  pos: noun
+  tags: [money]
+
+- id: es_cargo
+  es: el cargo
+  ipa: el ˈkaɾgo
+  en: "charge, direct debit (on an account)"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_transferencia
+  es: la transferencia
+  ipa: la tɾansfeˈɾenθja
+  en: bank transfer
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_descubierto
+  es: el descubierto
+  ipa: el deskuˈbjeɾto
+  en: "overdraft (Latin America: el sobregiro)"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_prestamo
+  es: el préstamo
+  ipa: el ˈpɾestamo
+  en: "loan, borrowing"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_cuenta_de_ahorro
+  es: la cuenta de ahorro
+  ipa: la ˈkwenta de aˈoro
+  en: savings account
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_interes
+  es: el interés
+  ipa: el inteˈɾes
+  en: "interest (on money)"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_tipo_de_interes
+  es: el tipo de interés
+  ipa: el ˈtipo de inteˈɾes
+  en: "interest rate (Latin America: la tasa de interés)"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_prestamo_bancario
+  es: el préstamo bancario
+  ipa: el ˈpɾestamo banˈkaɾjo
+  en: bank loan
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_quiebra
+  es: la quiebra
+  ipa: la ˈkjebɾa
+  en: bankruptcy
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_historial_crediticio
+  es: el historial crediticio
+  ipa: el istoˈɾjal kɾediˈtiθjo
+  en: "credit history, credit score (Latin America: el puntaje crediticio)"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_linea_de_credito
+  es: la línea de crédito
+  ipa: la ˈlinea de ˈkɾedito
+  en: line of credit
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_inversion
+  es: la inversión
+  ipa: la inbeɾˈsjon
+  en: investment
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_fondo_de_inversion
+  es: el fondo de inversión
+  ipa: el ˈfondo de inbeɾˈsjon
+  en: investment fund
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_corredor_de_bolsa
+  es: el corredor de bolsa
+  ipa: el koreˈdoɾ de ˈbolsa
+  en: stockbroker
+  gender: mf
+  fem: la corredora de bolsa
+  fem_ipa: la koreˈdoɾa de ˈbolsa
+  pos: noun
+  tags: [money]
+
+- id: es_herencia
+  es: la herencia
+  ipa: la eˈɾenθja
+  en: "inheritance, estate"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_testamento
+  es: el testamento
+  ipa: el testaˈmento
+  en: will
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_donacion
+  es: la donación
+  ipa: la donaˈθjon
+  en: donation
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_declaracion_de_la_renta
+  es: la declaración de la renta
+  ipa: la deklaɾaˈθjon de la ˈrenta
+  en: "income-tax return (Latin America: la declaración de impuestos)"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_deduccion_fiscal
+  es: la deducción fiscal
+  ipa: la dedukˈθjon fisˈkal
+  en: "tax deduction, tax credit"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_comisiones_bancarias
+  es: las comisiones bancarias
+  ipa: las komiˈsjones banˈkaɾjas
+  en: bank fees
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_saldo
+  es: el saldo
+  ipa: el ˈsaldo
+  en: "balance (of an account)"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_divisa
+  es: la divisa
+  ipa: la diˈbisa
+  en: foreign currency
+  gender: f
+  pos: noun
+  tags: [money]
