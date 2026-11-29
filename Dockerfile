@@ -53,6 +53,16 @@ RUN mkdir -p /app/voices \
     && curl -fsSL -o /app/voices/es_ES-davefx-medium.onnx.json \
       https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json
 
+# Newer voices (es_ES-davefx) list English diphthongs ("aɪ", "oʊ"…) as multi-codepoint
+# phonemes, which this 2023 piper binary refuses to load (SIGABRT). espeak never emits
+# them for these languages, so drop them from the id map; the model is untouched.
+# Then synthesize one line per voice so an unloadable voice fails the build, not a
+# learner's first Speaking turn.
+RUN python -c 'import json, pathlib; \
+[p.write_text(json.dumps({**d, "phoneme_id_map": {k: v for k, v in d["phoneme_id_map"].items() if len(k) == 1}})) \
+ for p in pathlib.Path("/app/voices").glob("*.onnx.json") for d in [json.loads(p.read_text())]]'
+RUN for m in /app/voices/*.onnx; do echo "Bonjour, hola." | piper --model "$m" --output_file /dev/null || exit 1; done
+
 WORKDIR /app
 # Dependency layer (cached until the lock changes). --no-install-project: install
 # deps only; the app runs from the copied source below.

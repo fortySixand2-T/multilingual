@@ -936,3 +936,4 @@
 - [2026-11-29] Modified: app/lang/__init__.py — packs carry `brand` / `brand_mark` UI strings (TEF Prep 🍁 / DELE Prep 🇪🇸)
 - [2026-11-29] Modified: web/src/{App.tsx,screens/Login.tsx,language.tsx,api.ts} — header, login and page title read the brand from the language pack
 - [2026-11-29] Modified: tests/test_parity.py — every pack must label the same ui strings
+- [2026-11-29] Modified: Dockerfile — strip multi-codepoint phonemes from Piper voice configs (es_ES-davefx crashed piper 2023.11) and smoke-synthesize every voice at build time
