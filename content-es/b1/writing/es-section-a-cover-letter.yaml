@@ -1,0 +1,12 @@
+id: es-write-b1-cover-letter
+level: b1
+section: A
+title: "Carta de presentación"
+min_words: 80
+max_words: 150
+prompt: |
+  Has visto una oferta de empleo que te interesa. Escribe un breve correo de
+  presentación a la persona encargada de la selección: preséntate, explica por
+  qué te interesa el puesto, habla de una experiencia útil y pide una
+  entrevista.
+target_vocab: [es_candidatura, es_objetivo, es_responsabilidad, es_contratacion]

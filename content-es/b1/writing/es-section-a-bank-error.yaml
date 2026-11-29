@@ -1,0 +1,11 @@
+id: es-write-b1-bank-error
+level: b1
+section: A
+title: "Un error en tu cuenta"
+min_words: 80
+max_words: 150
+prompt: |
+  Al revisar el extracto de tu cuenta, ves un cargo que no has autorizado.
+  Escribe un correo electrónico a tu banco: explica el problema, indica el
+  importe y la fecha del cargo, y pide un reembolso rápido.
+target_vocab: [es_cargo, es_reembolso, es_extracto, es_transferencia, es_importe]

@@ -1,0 +1,12 @@
+id: es-write-b1-social-media
+level: b1
+section: B
+title: "Informarse en las redes sociales"
+min_words: 180
+max_words: 300
+prompt: |
+  Cada vez más personas se informan solo a través de las redes sociales. ¿Crees
+  que es una buena manera de seguir la actualidad? Da tu opinión en un texto
+  argumentativo: presenta las ventajas y los inconvenientes, y justifica tu
+  postura con ejemplos concretos.
+target_vocab: [es_red_social, es_informacion, es_rumor, es_influencia, es_debate]
