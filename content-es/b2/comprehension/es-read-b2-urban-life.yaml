@@ -1,0 +1,68 @@
+id: es-read-b2-urban-life
+level: b2
+skill: reading
+title: "La ciudad del mañana"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Más de la mitad de la humanidad vive hoy en ciudades, y la proporción no deja de
+  crecer. La ciudad atrae porque concentra las oportunidades: facilita el acceso al
+  empleo, a la atención sanitaria y a la cultura. Pero también acumula dificultades.
+  La falta de vivienda asequible empuja a muchas familias hacia la periferia; en
+  Madrid o en Barcelona, la lista de espera para una vivienda de protección oficial
+  se cuenta en años. La dispersión urbana alarga los desplazamientos y satura las
+  carreteras de cada metrópolis.
+  Ante estos retos, el urbanismo busca nuevas respuestas. Muchas ciudades invierten
+  en el transporte público y en su infraestructura, multiplican los carriles bici y
+  apuestan por el acondicionamiento de cada zona verde para combatir la isla de calor
+  que convierte los veranos en un suplicio. Algunas defienden la idea de la « ciudad
+  de los quince minutos », en la que todo lo esencial estaría a un cuarto de hora de
+  casa, a pie o en bicicleta. Esta forma de entender la movilidad cambia la relación
+  con el barrio.
+  Sin embargo, estas transformaciones tienen a veces efectos perversos. La
+  regeneración urbana de un barrio hace subir a veces los precios, hasta el punto de
+  expulsar a los más modestos: es la gentrificación. Aumentar la densidad sin cuidar
+  la calidad de vida tampoco es una solución. La ciudad del mañana deberá, por tanto,
+  conciliar ecología, justicia social y calidad de vida. Porque una ciudad agradable
+  solo vale si sigue siendo accesible para todos.
+questions:
+  - id: es-read-b2-urban-life.q1
+    prompt: "¿De qué trata principalmente el texto?"
+    options:
+      - "De las oportunidades y los retos de la vida en la ciudad"
+      - "De la historia de la arquitectura"
+      - "De las ventajas de vivir en el campo"
+    answer: "De las oportunidades y los retos de la vida en la ciudad"
+    explain: "El texto sopesa las ventajas, los retos y los proyectos de la ciudad del mañana."
+  - id: es-read-b2-urban-life.q2
+    prompt: "¿Por qué atrae la ciudad, según el texto?"
+    options:
+      - "Facilita el acceso al empleo, a la atención sanitaria y a la cultura"
+      - "La vivienda es allí más barata"
+      - "Los desplazamientos son allí más cortos"
+    answer: "Facilita el acceso al empleo, a la atención sanitaria y a la cultura"
+    explain: "« facilita el acceso al empleo, a la atención sanitaria y a la cultura »."
+  - id: es-read-b2-urban-life.q3
+    prompt: "¿Qué es la « ciudad de los quince minutos »?"
+    options:
+      - "Una ciudad en la que todo lo esencial está a un cuarto de hora de casa"
+      - "Una ciudad en la que los trenes pasan cada quince minutos"
+      - "Una ciudad construida en quince años"
+    answer: "Una ciudad en la que todo lo esencial está a un cuarto de hora de casa"
+    explain: "« en la que todo lo esencial estaría a un cuarto de hora de casa »."
+  - id: es-read-b2-urban-life.q4
+    prompt: "¿Qué efecto perverso puede tener la regeneración urbana de un barrio?"
+    options:
+      - "Hacer subir los precios y expulsar a los más modestos"
+      - "Hacer bajar el valor de las viviendas"
+      - "Vaciar el barrio de todos sus comercios"
+    answer: "Hacer subir los precios y expulsar a los más modestos"
+    explain: "« La regeneración urbana de un barrio hace subir a veces los precios, hasta el punto de expulsar a los más modestos »."
+  - id: es-read-b2-urban-life.q5
+    prompt: "¿Cuál es la conclusión del autor?"
+    options:
+      - "Una ciudad agradable solo vale si sigue siendo accesible para todos"
+      - "Hay que dejar de construir ciudades"
+      - "La ecología debe prevalecer sobre la justicia social"
+    answer: "Una ciudad agradable solo vale si sigue siendo accesible para todos"
+    explain: "« una ciudad agradable solo vale si sigue siendo accesible para todos »."

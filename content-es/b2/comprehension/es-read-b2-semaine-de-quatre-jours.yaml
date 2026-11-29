@@ -1,0 +1,59 @@
+id: es-read-b2-semaine-de-quatre-jours
+level: b2
+skill: reading
+title: "La semana de cuatro días, ¿una buena idea?"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Desde hace dos años, una cuarentena de pymes españolas participa en el programa
+  piloto que el Ministerio de Industria decidió poner en marcha: sus empleados
+  trabajan cuatro días por semana, sin rebaja de sueldo. Cabía esperar resultados
+  espectaculares. Los primeros balances son más matizados, pero alentadores.
+  Las encuestas internas parecen poner de manifiesto un claro retroceso del
+  desgaste profesional y una mayor facilidad para conciliar la vida laboral y la
+  familiar. Según los directivos, la productividad no ha bajado, y la menor
+  rotación de personal que suele derivarse de ello compensa el coste de la medida.
+  Algunas empresas, sin embargo, han tenido que hacer frente a dificultades
+  inesperadas: en atención al cliente, por ejemplo, era fácil toparse con
+  problemas de organización, porque los clientes no dejaban de llamar el viernes.
+  Los especialistas insisten en que una reforma así debe tener en cuenta la
+  naturaleza de cada puesto; impuesta sin matices, podría desembocar en jornadas
+  más largas y más agotadoras. Los sindicatos, por su parte, quieren velar por que
+  todos los trabajadores puedan beneficiarse de ella, y no solo los de oficina, en
+  un país que apenas acaba de debatir la reducción legal a 37,5 horas semanales.
+  Para muchos expertos, la cuestión debe depender de la negociación colectiva,
+  sector por sector, y no de una ley única. Solo así la medida podrá contribuir a un
+  trabajo mejor repartido.
+questions:
+  - id: es-read-b2-semaine-de-quatre-jours.q1
+    prompt: "Antes del programa piloto, ¿qué cabía esperar?"
+    options:
+      - "Resultados espectaculares"
+      - "Un fracaso total"
+      - "Una bajada de los salarios"
+    answer: "Resultados espectaculares"
+    explain: "« Cabía esperar resultados espectaculares »."
+  - id: es-read-b2-semaine-de-quatre-jours.q2
+    prompt: "¿Qué parecen poner de manifiesto las encuestas internas?"
+    options:
+      - "Un claro retroceso del desgaste profesional"
+      - "Un aumento del absentismo"
+      - "Una bajada de la productividad"
+    answer: "Un claro retroceso del desgaste profesional"
+    explain: "« poner de manifiesto un claro retroceso del desgaste profesional »."
+  - id: es-read-b2-semaine-de-quatre-jours.q3
+    prompt: "Según los especialistas, ¿qué debe tener en cuenta una reforma así?"
+    options:
+      - "La naturaleza de cada puesto"
+      - "La edad de los empleados"
+      - "El tamaño de las oficinas"
+    answer: "La naturaleza de cada puesto"
+    explain: "« una reforma así debe tener en cuenta la naturaleza de cada puesto »."
+  - id: es-read-b2-semaine-de-quatre-jours.q4
+    prompt: "Según muchos expertos, ¿de qué debe depender la cuestión?"
+    options:
+      - "De la negociación colectiva, sector por sector"
+      - "De una ley única para todo el país"
+      - "De la decisión de cada empleado"
+    answer: "De la negociación colectiva, sector por sector"
+    explain: "« la cuestión debe depender de la negociación colectiva, sector por sector »."

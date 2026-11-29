@@ -1,0 +1,72 @@
+id: es-read-b2-mental-health
+level: b2
+skill: reading
+title: "Hablar de salud mental, pero ¿con qué palabras?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Durante mucho tiempo, quien sufría ansiedad callaba. Hoy se habla de salud mental,
+  a veces demasiado deprisa y con palabras aproximadas.
+  Primer malentendido: el vocabulario. Un ejemplo basta para ilustrar este
+  deslizamiento. Un trastorno no es una emoción pasajera, y una fobia no es un simple
+  miedo. La depresión, por su parte, no suele derivarse de una falta de voluntad:
+  tiende a revelarse resistente a los consejos mejor intencionados. La negación,
+  tanto en el paciente como en su entorno, retrasa todavía más la primera cita con un
+  psicólogo. Y en la sanidad pública esa cita puede tardar meses: España cuenta con
+  unos seis psicólogos clínicos por cada cien mil habitantes, muy lejos de la media
+  europea.
+  Segundo malentendido: el desgaste profesional. Se presenta de buen grado como una
+  fragilidad individual, cuando depende sobre todo de la organización del trabajo. La
+  carga mental, invisible y permanente, es su parte peor reconocida. Constatar que un
+  empleado se derrumba no enseña nada si uno se niega a poner en tela de juicio lo que le ha
+  llevado hasta ahí.
+  ¿Hay que esperarlo todo, entonces, de la terapia? Los especialistas recomiendan más
+  bien una combinación. La atención plena puede atenuar algunos síntomas sin
+  suprimirlos; la autoestima se reconstruye despacio; el afrontamiento de un trauma
+  requiere tiempo, y a veces más.
+  Queda la resiliencia, palabra que se ha vuelto sospechosa a fuerza de usarse. No
+  designa la capacidad de aguantarlo todo en solitario. Supone, al contrario, un
+  entorno capaz de empatía, una percepción justa de lo que el otro atraviesa, y la
+  conciencia de que nuestros comportamientos más automáticos escapan en parte a
+  nuestra voluntad: ese inconsciente del que tan poco se habla.
+questions:
+  - id: es-read-b2-mental-health.q1
+    prompt: "¿Qué primer malentendido denuncia el texto?"
+    options:
+      - "El uso aproximado del vocabulario: un trastorno no es una emoción pasajera"
+      - "El coste demasiado alto de las consultas privadas"
+      - "La falta de interés de los jóvenes por la psicología"
+    answer: "El uso aproximado del vocabulario: un trastorno no es una emoción pasajera"
+    explain: "« Primer malentendido: el vocabulario. Un ejemplo basta para ilustrar este deslizamiento. Un trastorno no es una emoción pasajera »."
+  - id: es-read-b2-mental-health.q2
+    prompt: "¿Cómo presenta el texto el desgaste profesional?"
+    options:
+      - "Como algo que depende de la organización del trabajo, y no de una fragilidad individual"
+      - "Como un trastorno puramente genético"
+      - "Como una consecuencia directa de la terapia"
+    answer: "Como algo que depende de la organización del trabajo, y no de una fragilidad individual"
+    explain: "« Se presenta de buen grado como una fragilidad individual, cuando depende sobre todo de la organización del trabajo »."
+  - id: es-read-b2-mental-health.q3
+    prompt: "Según el texto, ¿qué retrasa la negación?"
+    options:
+      - "La primera cita con un psicólogo"
+      - "El reconocimiento de la carga mental por parte de la empresa"
+      - "La publicación de los resultados de una terapia"
+    answer: "La primera cita con un psicólogo"
+    explain: "« La negación… retrasa todavía más la primera cita con un psicólogo »."
+  - id: es-read-b2-mental-health.q4
+    prompt: "¿Qué dicen los especialistas de la atención plena?"
+    options:
+      - "Puede atenuar algunos síntomas sin suprimirlos"
+      - "Sustituye con ventaja a cualquier terapia"
+      - "Agrava la ansiedad en la mayoría de los casos"
+    answer: "Puede atenuar algunos síntomas sin suprimirlos"
+    explain: "« La atención plena puede atenuar algunos síntomas sin suprimirlos »."
+  - id: es-read-b2-mental-health.q5
+    prompt: "¿Cómo define el texto la resiliencia?"
+    options:
+      - "No como la capacidad de aguantarlo todo en solitario, sino como un entorno capaz de empatía"
+      - "Como una fuerza innata que se tiene o no se tiene"
+      - "Como la negativa a hablar del propio trauma"
+    answer: "No como la capacidad de aguantarlo todo en solitario, sino como un entorno capaz de empatía"
+    explain: "« No designa la capacidad de aguantarlo todo en solitario. Supone, al contrario, un entorno capaz de empatía »."

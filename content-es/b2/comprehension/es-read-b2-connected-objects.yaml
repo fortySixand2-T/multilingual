@@ -1,0 +1,68 @@
+id: es-read-b2-connected-objects
+level: b2
+skill: reading
+title: "¿Sabe demasiado el objeto conectado?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Un reloj cuenta nuestros pasos, un termostato aprende nuestras costumbres, un
+  altavoz espera a que le hablemos. Cada dispositivo conectado presta un servicio
+  real, y cuesta concebir uno que no diga nada de nosotros; juntos, dibujan una
+  vigilancia suave que nadie ha elegido de verdad.
+  Los fabricantes invocan el hallazgo y la experimentación: no se puede, dicen,
+  frenar una tecnología antes de conocer sus usos. El argumento se sostiene. Pero
+  olvida que la fiabilidad de un sensor no garantiza nada en cuanto al uso de los
+  datos que produce. En robótica como en otros campos, el problema casi nunca es el
+  aparato; es lo que se conecta detrás.
+  Viene luego la cuestión de la privacidad. Un historial de desplazamientos dice más
+  que un expediente médico, y la ciberseguridad de estos aparatos sigue siendo, para
+  muchos, el eslabón débil: contraseña de fábrica, actualizaciones abandonadas al cabo
+  de dos años. El reglamento europeo de protección de datos obliga a informar al
+  usuario, pero pocos leen las condiciones. La opinión pública se inquieta a
+  trompicones, al ritmo de las filtraciones que salen a la luz.
+  Queda un efecto más discreto. La dependencia de estos asistentes digitales se
+  instala sin una manipulación particular: simplemente dejamos de saber hacer las
+  cosas sin ellos. Algunos ven en ello la culminación de un consumismo corriente;
+  otros, la prolongación de un individualismo cómodo. En ambos casos, la cuestión no
+  es desenchufarlo todo, sino decidir qué aceptamos delegar.
+questions:
+  - id: es-read-b2-connected-objects.q1
+    prompt: "Según el texto, ¿qué dibujan juntos los objetos conectados?"
+    options:
+      - "Una vigilancia suave que nadie ha elegido de verdad"
+      - "Un servicio que nunca resulta útil"
+      - "Una protección reforzada de la vida privada"
+    answer: "Una vigilancia suave que nadie ha elegido de verdad"
+    explain: "« juntos, dibujan una vigilancia suave que nadie ha elegido de verdad »."
+  - id: es-read-b2-connected-objects.q2
+    prompt: "¿Qué pone de relieve el autor para debilitar el argumento de los fabricantes?"
+    options:
+      - "La fiabilidad de un sensor no garantiza nada en cuanto al uso de los datos"
+      - "La experimentación siempre es inútil"
+      - "El hallazgo científico debe prohibirse"
+    answer: "La fiabilidad de un sensor no garantiza nada en cuanto al uso de los datos"
+    explain: "« la fiabilidad de un sensor no garantiza nada en cuanto al uso de los datos que produce »."
+  - id: es-read-b2-connected-objects.q3
+    prompt: "¿Por qué la ciberseguridad de estos aparatos es el eslabón débil?"
+    options:
+      - "Contraseñas de fábrica y actualizaciones abandonadas al cabo de dos años"
+      - "Los aparatos nunca están conectados a internet"
+      - "Los fabricantes publican parches con demasiada frecuencia"
+    answer: "Contraseñas de fábrica y actualizaciones abandonadas al cabo de dos años"
+    explain: "« contraseña de fábrica, actualizaciones abandonadas al cabo de dos años »."
+  - id: es-read-b2-connected-objects.q4
+    prompt: "¿Cómo se instala la dependencia de estos asistentes?"
+    options:
+      - "Sin una manipulación particular: simplemente dejamos de saber hacer las cosas sin ellos"
+      - "Tras una campaña publicitaria agresiva"
+      - "Por una obligación legal"
+    answer: "Sin una manipulación particular: simplemente dejamos de saber hacer las cosas sin ellos"
+    explain: "« La dependencia de estos asistentes digitales se instala sin una manipulación particular »."
+  - id: es-read-b2-connected-objects.q5
+    prompt: "¿Cuál es la pregunta final que plantea el texto?"
+    options:
+      - "Decidir qué aceptamos delegar, en lugar de desenchufarlo todo"
+      - "Saber qué aparato comprar primero"
+      - "Elegir entre consumismo y robótica"
+    answer: "Decidir qué aceptamos delegar, en lugar de desenchufarlo todo"
+    explain: "« la cuestión no es desenchufarlo todo, sino decidir qué aceptamos delegar »."

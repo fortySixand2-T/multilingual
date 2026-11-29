@@ -1,0 +1,81 @@
+id: es-read-b2-democracy
+level: b2
+skill: reading
+title: "¿Sufre la democracia una falta de confianza?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  En muchos países, la participación en las elecciones no deja de bajar. La
+  abstención alcanza a veces niveles récord, en particular entre los jóvenes. En
+  España no es raro que unos comicios autonómicos movilicen a poco más de la mitad
+  del censo, y la noche del escrutinio se comenta tanto la cifra de ausentes como el
+  nombre del ganador. ¿Hay que ver en ello un rechazo de la democracia en sí? Nada es
+  menos seguro. Muchos ciudadanos afirman seguir apegados a sus principios —la
+  libertad, la igualdad, el Estado de derecho— al tiempo que se declaran
+  decepcionados por la manera en que funciona. Reprochan a los responsables políticos
+  no cumplir sus promesas y parecer alejados de sus preocupaciones: cuando un
+  candidato promete en campaña electoral lo que ningún ministro cumplirá después, el
+  sufragio universal pierde algo de su sentido. Algunos denuncian también la
+  influencia del dinero y los casos de corrupción, que alimentan la desconfianza.
+  Cada sumario que llega a un tribunal, cada diputado imputado a mitad de mandato,
+  erosiona un poco más la fe en la justicia y en el poder.
+  Las encuestas reflejan además un clima crispado. El populismo y el extremismo
+  prosperan allí donde el gobierno y la oposición solo se hablan a gritos, y donde la
+  mayoría parlamentaria depende de una coalición frágil o del apoyo de una minoría
+  decisiva. Cada vez que el presidente del Gobierno tiene que negociar los
+  presupuestos voto a voto en el Congreso de los Diputados, se reabre el debate sobre
+  las reglas del juego. Unos piden reformar la ley electoral y su circunscripción
+  provincial; otros, una reforma constitucional que avance hacia el federalismo; y no
+  faltan quienes recuerdan que la Constitución ya consagra la soberanía nacional, un
+  Estado aconfesional —la laicidad, a la española— y el derecho de cada comunidad
+  autónoma a gobernarse. Cabe dudar de que el problema sea solo de diseño.
+  Porque la abstención no es la única forma de expresión política. Las peticiones,
+  las manifestaciones y el compromiso asociativo atraen a cada vez más personas,
+  sobre todo a las que ya no votan. Para algunos observadores, no es la democracia lo
+  que está en crisis, sino una determinada manera de practicarla. Proponen asociar
+  más a los ciudadanos a las decisiones, por ejemplo mediante consultas o presupuestos
+  participativos como los que ya organizan muchos ayuntamientos. Otros, por el
+  contrario, temen que estos mecanismos nunca puedan sustituir al voto. En el
+  supuesto de que ambos tengan razón, una cosa es segura: devolver la confianza no se
+  decreta, se construye con el tiempo.
+questions:
+  - id: es-read-b2-democracy.q1
+    prompt: "¿Qué pregunta central plantea el texto?"
+    options:
+      - "¿Refleja la abstención un rechazo de la democracia?"
+      - "¿Cómo organizar materialmente unas elecciones?"
+      - "¿Por qué viajan tanto los jóvenes?"
+    answer: "¿Refleja la abstención un rechazo de la democracia?"
+    explain: "« ¿Hay que ver en ello un rechazo de la democracia en sí? »."
+  - id: es-read-b2-democracy.q2
+    prompt: "¿Qué piensan muchos ciudadanos de la democracia?"
+    options:
+      - "Siguen apegados a sus principios pero decepcionados por su funcionamiento"
+      - "La rechazan por completo"
+      - "La consideran perfecta"
+    answer: "Siguen apegados a sus principios pero decepcionados por su funcionamiento"
+    explain: "« seguir apegados a sus principios… al tiempo que se declaran decepcionados por la manera en que funciona »."
+  - id: es-read-b2-democracy.q3
+    prompt: "¿Qué alimenta la desconfianza de los ciudadanos?"
+    options:
+      - "La influencia del dinero y los casos de corrupción"
+      - "El excesivo número de elecciones"
+      - "La gratuidad del voto"
+    answer: "La influencia del dinero y los casos de corrupción"
+    explain: "« la influencia del dinero y los casos de corrupción, que alimentan la desconfianza »."
+  - id: es-read-b2-democracy.q4
+    prompt: "¿Qué muestra el compromiso con las peticiones y las manifestaciones?"
+    options:
+      - "Que la abstención no es la única forma de expresión política"
+      - "Que ya nadie se interesa por la política"
+      - "Que el voto se ha vuelto obligatorio"
+    answer: "Que la abstención no es la única forma de expresión política"
+    explain: "« la abstención no es la única forma de expresión política… atraen a cada vez más personas »."
+  - id: es-read-b2-democracy.q5
+    prompt: "¿Cuál es la conclusión del texto?"
+    options:
+      - "Devolver la confianza se construye con el tiempo"
+      - "Hay que suprimir las elecciones"
+      - "La democracia ha fracasado definitivamente"
+    answer: "Devolver la confianza se construye con el tiempo"
+    explain: "« devolver la confianza no se decreta, se construye con el tiempo »."

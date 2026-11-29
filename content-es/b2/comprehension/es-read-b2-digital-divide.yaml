@@ -1,0 +1,68 @@
+id: es-read-b2-digital-divide
+level: b2
+skill: reading
+title: "¿Se agranda la brecha digital?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  El auge de lo digital debía acercar a los ciudadanos. También ha abierto una brecha
+  digital que durante mucho tiempo se subestimó. Conectarse no basta: hace falta
+  además entender qué se hace con nuestros datos.
+  Tomemos la explotación de datos. Cada servicio gratuito vive de nuestro rastro
+  digital. La anonimización se presenta como una garantía, pero sigue siendo
+  imperfecta; solo un cifrado sólido protege de verdad los intercambios. Las empresas
+  invocan de buen grado la transparencia, rara vez la interoperabilidad, que sin
+  embargo permitiría cambiar de proveedor sin perderlo todo.
+  Viene luego la cuestión de los algoritmos. Un sistema de aprendizaje automático
+  reproduce los sesgos de los datos con que se le alimenta. Su despliegue a gran
+  escala convierte un error aislado en una injusticia sistemática. La moderación de
+  contenidos plantea el mismo problema: confiada a máquinas, se vuelve opaca.
+  Otras inquietudes son más materiales. La obsolescencia programada obliga a comprar
+  de nuevo aparatos que todavía funcionan. La computación en la nube concentra
+  nuestros archivos en manos de unos pocos actores extranjeros, lo que reaviva el
+  debate sobre la soberanía digital europea. Frente a ello, los defensores del
+  software libre recuerdan que una patente protege a su propietario, nunca al
+  usuario.
+  Queda la hiperconexión, esa sensación de no poder parar nunca. Ningún prototipo,
+  ninguna ley la resolverá por sí sola: exige sobre todo cautela y vigilancia.
+questions:
+  - id: es-read-b2-digital-divide.q1
+    prompt: "Según el texto, ¿por qué no basta con conectarse?"
+    options:
+      - "También hay que entender qué se hace con nuestros datos"
+      - "La red es demasiado lenta en la mayoría de las regiones"
+      - "Los aparatos cuestan demasiado"
+    answer: "También hay que entender qué se hace con nuestros datos"
+    explain: "« hace falta además entender qué se hace con nuestros datos »."
+  - id: es-read-b2-digital-divide.q2
+    prompt: "¿Qué dice el texto de la anonimización?"
+    options:
+      - "Presentada como una garantía, sigue siendo imperfecta"
+      - "Protege mejor que el cifrado"
+      - "Ahora es obligatoria en todas partes"
+    answer: "Presentada como una garantía, sigue siendo imperfecta"
+    explain: "« La anonimización se presenta como una garantía, pero sigue siendo imperfecta »."
+  - id: es-read-b2-digital-divide.q3
+    prompt: "¿Por qué es arriesgado el despliegue de un sistema de aprendizaje automático?"
+    options:
+      - "Convierte los sesgos de los datos en una injusticia sistemática"
+      - "Ralentiza mucho los servicios en línea"
+      - "Hace inútil el cifrado"
+    answer: "Convierte los sesgos de los datos en una injusticia sistemática"
+    explain: "« reproduce los sesgos… Su despliegue a gran escala convierte un error aislado en una injusticia sistemática »."
+  - id: es-read-b2-digital-divide.q4
+    prompt: "¿Qué argumento esgrimen los defensores del software libre?"
+    options:
+      - "Una patente protege a su propietario, nunca al usuario"
+      - "La computación en la nube garantiza la soberanía digital"
+      - "La obsolescencia programada no existe"
+    answer: "Una patente protege a su propietario, nunca al usuario"
+    explain: "« una patente protege a su propietario, nunca al usuario »."
+  - id: es-read-b2-digital-divide.q5
+    prompt: "¿Qué concluye el texto sobre la hiperconexión?"
+    options:
+      - "Ninguna ley la resolverá por sí sola: exige vigilancia"
+      - "Un prototipo reciente ya la ha resuelto"
+      - "Desaparecerá con el fin de la brecha digital"
+    answer: "Ninguna ley la resolverá por sí sola: exige vigilancia"
+    explain: "« Ningún prototipo, ninguna ley la resolverá por sí sola: exige sobre todo cautela y vigilancia »."

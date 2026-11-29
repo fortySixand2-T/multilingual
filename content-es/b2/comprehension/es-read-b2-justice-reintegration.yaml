@@ -1,0 +1,71 @@
+id: es-read-b2-justice-reintegration
+level: b2
+skill: reading
+title: "¿Castigar o reinsertar?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Tras cada juicio muy mediático, vuelve la misma pregunta: ¿estuvo la condena a la
+  altura? El veredicto rara vez satisface a todo el mundo, y el debate se desliza
+  enseguida hacia la reincidencia.
+  Los partidarios de la mano dura esgrimen un razonamiento sencillo. Una sanción
+  débil crea una sensación de impunidad; la detención, en cambio, protege al menos a
+  la sociedad mientras dura. Añaden que la prescripción demasiado corta de algunos
+  delitos impide juzgar casos que, sin embargo, son graves. Muchos llegan a respaldar
+  la prisión permanente revisable como única respuesta a los crímenes más atroces.
+  Sus adversarios no llegan a cuestionar la necesidad de castigar, sino la eficacia
+  de la cárcel por sí sola. Recuerdan que la Constitución española ordena orientar
+  las penas de prisión hacia la reeducación y la reinserción social. Los estudios
+  sobre reinserción muestran que un condenado acompañado a su salida —con un tercer
+  grado, un empleo, un techo— reincide claramente menos. Un magistrado con
+  experiencia lo dirá sin rodeos: un delito cometido a los veinte años no lo dice todo
+  de una vida, y castigar con la cárcel un delito leve suele fabricar al delincuente
+  que se pretendía evitar.
+  Entre ambos, la jurisprudencia avanza con prudencia. Recuerda que la presunción de
+  inocencia no es un privilegio, sino una condición de legitimidad, y que un recurso
+  de casación ante el Tribunal Supremo sirve precisamente para corregir el error. El
+  alegato de un abogado no tiene otra función.
+  Quedan las víctimas, que con frecuencia lamentan sentirse olvidadas. La
+  indemnización, cuando llega, llega tarde, y ninguna acción judicial lo repara todo.
+  La equidad, aquí, no es un eslogan: es el único criterio que se sostiene.
+questions:
+  - id: es-read-b2-justice-reintegration.q1
+    prompt: "¿Hacia dónde se desliza el debate tras un juicio mediático?"
+    options:
+      - "Hacia la cuestión de la reincidencia"
+      - "Hacia el coste de los tribunales"
+      - "Hacia la formación de los abogados"
+    answer: "Hacia la cuestión de la reincidencia"
+    explain: "« el debate se desliza enseguida hacia la reincidencia »."
+  - id: es-read-b2-justice-reintegration.q2
+    prompt: "¿Qué argumento esgrimen los partidarios de la mano dura?"
+    options:
+      - "Una sanción débil crea una sensación de impunidad"
+      - "La detención impide cualquier reinserción"
+      - "La prescripción siempre es demasiado larga"
+    answer: "Una sanción débil crea una sensación de impunidad"
+    explain: "« Una sanción débil crea una sensación de impunidad »."
+  - id: es-read-b2-justice-reintegration.q3
+    prompt: "¿Qué demuestran los estudios sobre reinserción?"
+    options:
+      - "Un condenado acompañado a su salida reincide claramente menos"
+      - "La cárcel basta para evitar la reincidencia"
+      - "El acompañamiento no tiene ningún efecto medible"
+    answer: "Un condenado acompañado a su salida reincide claramente menos"
+    explain: "« un condenado acompañado a su salida… reincide claramente menos »."
+  - id: es-read-b2-justice-reintegration.q4
+    prompt: "Según el texto, ¿qué es la presunción de inocencia?"
+    options:
+      - "Una condición de legitimidad, y no un privilegio"
+      - "Una protección pensada sobre todo para los magistrados"
+      - "Un sustituto del recurso de casación"
+    answer: "Una condición de legitimidad, y no un privilegio"
+    explain: "« la presunción de inocencia no es un privilegio, sino una condición de legitimidad »."
+  - id: es-read-b2-justice-reintegration.q5
+    prompt: "¿Qué dice el texto de la indemnización a las víctimas?"
+    options:
+      - "Llega tarde y ninguna acción judicial lo repara todo"
+      - "Repara íntegramente el perjuicio"
+      - "Se abona antes del veredicto"
+    answer: "Llega tarde y ninguna acción judicial lo repara todo"
+    explain: "« La indemnización, cuando llega, llega tarde, y ninguna acción judicial lo repara todo »."

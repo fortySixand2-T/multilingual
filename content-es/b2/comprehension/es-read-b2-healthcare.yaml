@@ -1,0 +1,81 @@
+id: es-read-b2-healthcare
+level: b2
+skill: reading
+title: "Un sistema sanitario bajo presión"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  El Sistema Nacional de Salud, del que España presume con razón, afronta desafíos
+  nuevos. El envejecimiento de la población multiplica los casos de enfermedad
+  crónica, mientras que el personal sanitario, en cambio, no aumenta al mismo ritmo.
+  Cada vez más pacientes acumulan varias dolencias —lo que los médicos llaman
+  comorbilidad—, y eso conlleva más consultas, más pruebas y más gasto. Las urgencias
+  están a menudo saturadas, y la lista de espera para ver a un especialista supera en
+  algunas comunidades los cien días; incluso en atención primaria, la demora para una
+  simple cita con el médico de cabecera llega a veces a dos semanas. Cada derivación
+  al hospital se convierte en una carrera de obstáculos. Quien puede permitírselo
+  contrata una mutua o un seguro privado; quien no, espera.
+  En este contexto, la prevención aparece como una solución esencial. El cribado
+  precoz, el fomento de la actividad física y una mejor nutrición cuestan mucho menos
+  que tratar enfermedades ya instaladas. La obesidad infantil, la desnutrición de
+  muchos mayores que viven solos, la adicción al tabaco o al alcohol: todo ello se
+  combate mejor antes que después. La pandemia lo demostró a gran escala: la
+  epidemia y el contagio, el confinamiento y la cuarentena, cada nueva variante y, por
+  fin, la vacuna y la inmunización masiva fueron una lección de salud pública. Sin
+  embargo, la prevención sigue siendo la gran olvidada de las políticas sanitarias,
+  porque sus efectos solo se ven a largo plazo. Lo mismo ocurre con la salud mental o
+  con la drogadicción: un programa de reducción de daños evita una sobredosis y
+  acompaña el síndrome de abstinencia, pero rara vez abre un telediario.
+  Las nuevas tecnologías suscitan también grandes esperanzas: consultas a distancia
+  o inteligencia artificial capaz de detectar algunos síntomas más deprisa que un
+  médico. Pero plantean serias dudas, sobre todo en cuanto a la protección de los
+  datos personales. Tampoco hay que olvidar el final del recorrido: la atención
+  domiciliaria, los cuidados paliativos y, desde 2021, la ley de eutanasia exigen una
+  cantidad de recursos que no siempre llega. La esperanza de vida en España está
+  entre las más altas del mundo, pero vivir más años no garantiza ni la curación ni un
+  remedio para todo.
+  Por último, un sistema sanitario eficaz no basta si no es equitativo: el acceso a
+  la atención no debería depender de la renta ni del lugar donde se vive. Reformar la
+  sanidad es, por tanto, buscar un equilibrio delicado entre coste, calidad y
+  justicia social.
+questions:
+  - id: es-read-b2-healthcare.q1
+    prompt: "¿Qué reto principal describe el texto?"
+    options:
+      - "Un sistema sanitario bajo presión: más enfermos, menos profesionales"
+      - "El cierre de todas las farmacias"
+      - "La desaparición completa de las enfermedades"
+    answer: "Un sistema sanitario bajo presión: más enfermos, menos profesionales"
+    explain: "« El envejecimiento de la población multiplica los casos de enfermedad crónica, mientras que el personal sanitario, en cambio, no aumenta al mismo ritmo »."
+  - id: es-read-b2-healthcare.q2
+    prompt: "¿Por qué se presenta la prevención como esencial?"
+    options:
+      - "Cuesta mucho menos que tratar enfermedades ya instaladas"
+      - "Sustituye por completo al personal sanitario"
+      - "Suprime los datos personales"
+    answer: "Cuesta mucho menos que tratar enfermedades ya instaladas"
+    explain: "« El cribado precoz… cuestan mucho menos que tratar enfermedades ya instaladas »."
+  - id: es-read-b2-healthcare.q3
+    prompt: "¿Por qué sigue descuidada la prevención?"
+    options:
+      - "Sus efectos solo se ven a largo plazo"
+      - "La ley la prohíbe"
+      - "No interesa a ningún médico"
+    answer: "Sus efectos solo se ven a largo plazo"
+    explain: "« la prevención sigue siendo la gran olvidada de las políticas sanitarias, porque sus efectos solo se ven a largo plazo »."
+  - id: es-read-b2-healthcare.q4
+    prompt: "¿Qué problema plantean las nuevas tecnologías sanitarias?"
+    options:
+      - "La protección de los datos personales"
+      - "Curan a los pacientes demasiado deprisa"
+      - "Suprimen todas las citas"
+    answer: "La protección de los datos personales"
+    explain: "« plantean serias dudas, sobre todo en cuanto a la protección de los datos personales »."
+  - id: es-read-b2-healthcare.q5
+    prompt: "¿Qué equilibrio considera necesario el autor?"
+    options:
+      - "Un equilibrio entre coste, calidad y justicia social"
+      - "Una elección definitiva entre salud y economía"
+      - "La sustitución de los médicos por máquinas"
+    answer: "Un equilibrio entre coste, calidad y justicia social"
+    explain: "« buscar un equilibrio delicado entre coste, calidad y justicia social »."
