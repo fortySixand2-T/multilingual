@@ -1,0 +1,59 @@
+id: es-listen-b2-territory-water
+level: b2
+skill: listening
+title: "El territorio encaja los golpes"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-territory-water.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Nuestro invitado de hoy, el biólogo Marcos Lavín, vuelve de una gira por los
+  Pirineos. Marcos, ¿qué ha observado? El permafrost de alta montaña se degrada más
+  rápido de lo previsto, y eso desestabiliza laderas enteras. Más al sur, la
+  alternancia entre sequía e inundación castiga cada año las mismas tierras; la
+  última DANA fue una catástrofe y vino a poner de manifiesto lo que ya sabíamos. La cuenca hidrográfica ya no retiene nada allí
+  donde el humedal se ha desecado: basta con ver Doñana. ¿Tiene la culpa la
+  deforestación? En parte. La reforestación ayuda, pero no sustituye a un área
+  protegida bien gestionada. Y cada extinción de una especie nos cuesta más cara que
+  lo que se ahorra talando. ¿Está amenazada el agua potable? Localmente, sí, y los
+  trasvases no pueden ser la única forma de hacer frente a la sequía. En la
+  ciudad, la isla de calor viene a acentuar todo esto, y solo los árboles y la
+  sombra consiguen atenuar sus efectos. ¿Qué puede hacer un ciudadano? Menos de lo que le cuentan, pero no
+  nada. El compostaje reduce lo que acaba en el vertedero. El envase retornable
+  funciona allí donde se aplica en serio. La valorización de los residuos ha
+  progresado de verdad. Y el activismo ha conseguido más leyes que la buena
+  voluntad individual.
+questions:
+  - id: es-listen-b2-territory-water.q1
+    prompt: "¿Qué ha observado Marcos Lavín en los Pirineos?"
+    options:
+      - "El permafrost se degrada más rápido de lo previsto y desestabiliza laderas"
+      - "La reforestación ya lo ha reparado todo"
+      - "El agua potable es ahora abundante"
+    answer: "El permafrost se degrada más rápido de lo previsto y desestabiliza laderas"
+    explain: "« El permafrost de alta montaña se degrada más rápido de lo previsto, y eso desestabiliza laderas enteras »."
+  - id: es-listen-b2-territory-water.q2
+    prompt: "¿Por qué la cuenca hidrográfica ya no retiene nada?"
+    options:
+      - "Porque el humedal se ha desecado"
+      - "Porque la isla de calor se ha desplazado"
+      - "Porque el envase retornable no se aplica"
+    answer: "Porque el humedal se ha desecado"
+    explain: "« La cuenca hidrográfica ya no retiene nada allí donde el humedal se ha desecado »."
+  - id: es-listen-b2-territory-water.q3
+    prompt: "¿Qué dice de la reforestación?"
+    options:
+      - "Ayuda, pero no sustituye a un área protegida bien gestionada"
+      - "Compensa por completo la deforestación"
+      - "Provoca la extinción de especies"
+    answer: "Ayuda, pero no sustituye a un área protegida bien gestionada"
+    explain: "« La reforestación ayuda, pero no sustituye a un área protegida bien gestionada »."
+  - id: es-listen-b2-territory-water.q4
+    prompt: "¿Qué conclusión saca sobre la acción ciudadana?"
+    options:
+      - "Cuenta, pero el activismo ha conseguido más leyes que la buena voluntad individual"
+      - "No sirve absolutamente para nada"
+      - "Basta para sustituir cualquier normativa"
+    answer: "Cuenta, pero el activismo ha conseguido más leyes que la buena voluntad individual"
+    explain: "« Menos de lo que le cuentan, pero no nada… el activismo ha conseguido más leyes que la buena voluntad individual »."

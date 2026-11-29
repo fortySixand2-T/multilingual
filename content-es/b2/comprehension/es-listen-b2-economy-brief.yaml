@@ -1,0 +1,72 @@
+id: es-listen-b2-economy-brief
+level: b2
+skill: listening
+title: "Inflación, deuda: ¿de qué hablamos realmente?"
+time_limit_seconds: 240
+audio_ref: b2/audio/es-listen-b2-economy-brief.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Crónica económica. Nos acompaña el economista Pedro Navarro. Pedro, la inflación
+  por fin baja. Baja, pero el daño ya está hecho. Cuando el banco central sube el
+  tipo oficial para frenarla, también frena la inversión y a veces empuja la
+  economía hacia la recesión. Es un remedio amargo. El último informe del Banco de
+  España lo dice claro: la coyuntura mejora y el descenso de la tasa de paro
+  continúa; aun así, muchas familias no notan ningún alza de su poder
+  adquisitivo. ¿Y la deuda pública? Se habla
+  mal de ella. Un déficit no es una falta moral: todo depende de lo que financia.
+  Endeudarse para una infraestructura útil no es lo mismo que endeudarse para una
+  promesa electoral. Y un superávit anunciado justo antes de unas elecciones no
+  sirve para demostrar nada. Lo que cuenta es la relación con el PIB, nunca el
+  importe bruto. Hay quien suele sostener lo contrario, pero en términos reales
+  nuestro modelo suele adolecer de otra cosa: de baja productividad. ¿Y la
+  austeridad? En España ya la conocemos: reduce el déficit a
+  corto plazo y el crecimiento a largo plazo, y la reactivación tarda años en
+  llegar. ¿Y los hogares? Su endeudamiento sigue siendo el verdadero punto débil,
+  sobre todo después de la burbuja inmobiliaria alimentada por la especulación, que
+  en todo el sector acabó por desembocar en una crisis bancaria. La
+  rentabilidad de una vivienda nunca debería sustituir a una política de vivienda.
+  ¿Una última palabra sobre el comercio exterior? El libre comercio hizo bajar los
+  precios; la vuelta del arancel los hace subir. La globalización también trajo
+  deslocalización y desigualdad, y ahora el proteccionismo vuelve a estar de moda.
+  La pandemia ya puso a prueba el abastecimiento. Y una multinacional se marcha en
+  cuanto el lucro está en otra parte, por mucha inversión extranjera que se haya
+  celebrado al llegar. Cuando anuncia una reestructuración, el accionista celebra y
+  la plantilla paga. La libre competencia crea riqueza, pero no reparte sola la
+  que genera, ni acaba sola con la pobreza. Nuestra exportación depende de mercados que no controlamos, y nuestra
+  importación, de un monopolio o dos. Más vale una ayuda estatal bien dirigida que
+  un discurso sobre la soberanía.
+questions:
+  - id: es-listen-b2-economy-brief.q1
+    prompt: "¿Qué efecto secundario atribuye Pedro a la subida del tipo oficial?"
+    options:
+      - "Frena la inversión y a veces empuja hacia la recesión"
+      - "Hace desaparecer de inmediato la deuda pública"
+      - "Aumenta la rentabilidad de las viviendas"
+    answer: "Frena la inversión y a veces empuja hacia la recesión"
+    explain: "« también frena la inversión y a veces empuja la economía hacia la recesión »."
+  - id: es-listen-b2-economy-brief.q2
+    prompt: "Según él, ¿cómo hay que juzgar un déficit?"
+    options:
+      - "Por lo que financia y por su relación con el PIB, no por su importe bruto"
+      - "Solo por su importe en euros"
+      - "Por el superávit anunciado el año anterior"
+    answer: "Por lo que financia y por su relación con el PIB, no por su importe bruto"
+    explain: "« todo depende de lo que financia… Lo que cuenta es la relación con el PIB, nunca el importe bruto »."
+  - id: es-listen-b2-economy-brief.q3
+    prompt: "¿Qué le reprocha a la austeridad?"
+    options:
+      - "Reduce el déficit a corto plazo y el crecimiento a largo plazo"
+      - "Dispara la inflación de inmediato"
+      - "Solo beneficia al banco central"
+    answer: "Reduce el déficit a corto plazo y el crecimiento a largo plazo"
+    explain: "« reduce el déficit a corto plazo y el crecimiento a largo plazo »."
+  - id: es-listen-b2-economy-brief.q4
+    prompt: "¿Qué dice del comercio exterior?"
+    options:
+      - "El libre comercio hizo bajar los precios y el arancel los hace subir"
+      - "La exportación solo depende de decisiones nacionales"
+      - "El monopolio siempre hace bajar los precios"
+    answer: "El libre comercio hizo bajar los precios y el arancel los hace subir"
+    explain: "« El libre comercio hizo bajar los precios; la vuelta del arancel los hace subir »."

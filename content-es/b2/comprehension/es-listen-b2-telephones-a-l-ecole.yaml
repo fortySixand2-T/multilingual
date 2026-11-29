@@ -1,0 +1,46 @@
+id: es-listen-b2-telephones-a-l-ecole
+level: b2
+skill: listening
+title: "Debate: los móviles en el instituto"
+time_limit_seconds: 150
+audio_ref: b2/audio/es-listen-b2-telephones-a-l-ecole.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Desde septiembre, los móviles están prohibidos en los institutos de la comunidad
+  autónoma. La directora de un instituto de Getafe acepta posicionarse. Según ella,
+  los alumnos han aprendido a prescindir de su pantalla durante los recreos, y la
+  medida ha podido contribuir a un clima más tranquilo, también en la hora de
+  tutoría. Reconoce, sin embargo, que a algunos padres les cuesta admitir la norma:
+  quieren poder localizar a su hijo en todo momento. Los datos de la primera
+  evaluación, añade, todavía no permiten sacar conclusiones, y sin la implicación
+  de las familias la norma se queda a medias. Para un investigador en
+  educación, prohibir no basta. Hay que velar por enseñar a los jóvenes a usar lo
+  digital con espíritu crítico, en lugar de recurrir a la prohibición como única
+  respuesta.
+questions:
+  - id: es-listen-b2-telephones-a-l-ecole.q1
+    prompt: "Según la directora, ¿de qué han aprendido a prescindir los alumnos?"
+    options:
+      - "De su pantalla durante los recreos"
+      - "De sus libros de texto en papel"
+      - "De las clases en línea en casa"
+    answer: "De su pantalla durante los recreos"
+    explain: "« los alumnos han aprendido a prescindir de su pantalla durante los recreos »."
+  - id: es-listen-b2-telephones-a-l-ecole.q2
+    prompt: "¿Qué parecen temer algunos padres?"
+    options:
+      - "No poder localizar a su hijo en todo momento"
+      - "Que su hijo saque peores notas en clase"
+      - "Que el instituto compre tabletas para todos los alumnos"
+    answer: "No poder localizar a su hijo en todo momento"
+    explain: "« quieren poder localizar a su hijo en todo momento »."
+  - id: es-listen-b2-telephones-a-l-ecole.q3
+    prompt: "¿Qué propone el investigador en educación?"
+    options:
+      - "Enseñar a los jóvenes a usar lo digital con espíritu crítico"
+      - "Prohibir los móviles en casa igual que en el instituto"
+      - "Suprimir los recreos para que los alumnos se queden en clase"
+    answer: "Enseñar a los jóvenes a usar lo digital con espíritu crítico"
+    explain: "« Hay que velar por enseñar a los jóvenes a usar lo digital con espíritu crítico »."

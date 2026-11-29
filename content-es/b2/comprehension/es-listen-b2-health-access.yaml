@@ -1,0 +1,63 @@
+id: es-listen-b2-health-access
+level: b2
+skill: listening
+title: "Encontrar médico, esperar turno"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-health-access.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Buenos días a todos. ¿Sigue en pie nuestro sistema sanitario? Se lo preguntamos a
+  la doctora Elena Ruiz. Doctora, empecemos por la lista de espera. Se alarga, eso
+  es innegable. Un paciente sin médico de cabecera acaba en urgencias, donde cuesta
+  diez veces más. En algunas comunidades, la demora para una derivación al
+  especialista ya supera los dos meses, y falta personal sanitario. Pero la espera
+  no es el único indicador: la esperanza de vida sigue aumentando, y el cribado
+  precoz salva vidas cada semana. Hay que alegrarse de ello, aunque la brecha
+  social persiste: en los barrios pobres se vive menos. ¿Qué habría que cambiar? Llevar los cuidados al
+  domicilio. La atención domiciliaria cuesta menos y se adapta mejor a una
+  enfermedad crónica, sobre todo con el envejecimiento de la población. Si no, ¿quién
+  va a hacerse cargo de tantos mayores que viven solos? Lo mismo
+  vale para los cuidados paliativos, y para la eutanasia, ahora que la ley la
+  permite: morir en el hospital no tiene nada de inevitable. ¿Y la salud pública?
+  Es el punto ciego. Apenas nos preocupamos de financiar la prevención: la
+  nutrición, la actividad física. Esperamos al primer síntoma, y luego el remedio y
+  la curación, en lugar de evitar la enfermedad. Todo el mundo debería poder contar
+  con un médico de cabecera que lo conozca. ¿Una última palabra? Sí: dejemos de creer que una mutua
+  privada resolverá el problema. Desplaza la lista de espera, no la acorta. Y una
+  persona con discapacidad sigue esperando, como siempre, porque la asistencia
+  social llega tarde y la red de protección social tiene agujeros.
+questions:
+  - id: es-listen-b2-health-access.q1
+    prompt: "¿Por qué es un problema un paciente sin médico de cabecera?"
+    options:
+      - "Acaba en urgencias, donde cuesta diez veces más"
+      - "Acaba por renunciar a curarse"
+      - "Tiene que contratar una mutua privada obligatoria"
+    answer: "Acaba en urgencias, donde cuesta diez veces más"
+    explain: "« Un paciente sin médico de cabecera acaba en urgencias, donde cuesta diez veces más »."
+  - id: es-listen-b2-health-access.q2
+    prompt: "¿De qué avance se alegra la doctora?"
+    options:
+      - "La esperanza de vida aumenta y el cribado precoz salva vidas"
+      - "La lista de espera se acorta cada año"
+      - "El número de médicos de cabecera se ha duplicado"
+    answer: "La esperanza de vida aumenta y el cribado precoz salva vidas"
+    explain: "« la esperanza de vida sigue aumentando, y el cribado precoz salva vidas »."
+  - id: es-listen-b2-health-access.q3
+    prompt: "¿Qué propone para una enfermedad crónica?"
+    options:
+      - "Llevar los cuidados al domicilio"
+      - "Alargar las estancias en el hospital"
+      - "Reservar los cuidados paliativos a los casos graves"
+    answer: "Llevar los cuidados al domicilio"
+    explain: "« Llevar los cuidados al domicilio. La atención domiciliaria… se adapta mejor a una enfermedad crónica »."
+  - id: es-listen-b2-health-access.q4
+    prompt: "¿Qué piensa de una mutua privada?"
+    options:
+      - "Desplaza la lista de espera sin acortarla"
+      - "Resolvería lo esencial del problema"
+      - "Haría bajar el coste de las urgencias"
+    answer: "Desplaza la lista de espera sin acortarla"
+    explain: "« Desplaza la lista de espera, no la acorta »."

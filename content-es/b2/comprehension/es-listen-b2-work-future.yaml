@@ -1,0 +1,65 @@
+id: es-listen-b2-work-future
+level: b2
+skill: listening
+title: "El trabajo del futuro: ¿hay que tenerle miedo?"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-work-future.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Bienvenidos a nuestro programa. Hoy, una pregunta que inquieta: ¿cómo será el
+  trabajo del futuro? Nos acompaña Nadia Bermejo, economista. Nadia, ¿va a destruir
+  la automatización nuestros empleos? Entiendo la preocupación, pero sigo siendo
+  optimista. Algunos oficios van a desaparecer, es cierto, pero aparecerán otros, a
+  menudo con más cualificación. La robótica ya ha transformado las fábricas de
+  coches de Valladolid o de Martorell sin vaciarlas. El verdadero reto es la
+  formación: habrá que recualificarse sin parar a lo largo de toda la carrera. La
+  formación dual y la recualificación de los mayores de cincuenta años serán
+  claves. Y ya hay escasez de mano de obra cualificada: las empresas compiten por
+  la captación de talento y luego por la retención de talento, y la polivalencia
+  se ha convertido en una exigencia. La competitividad de un país no puede basarse
+  solo en salarios bajos. Hará falta una buena orientación profesional desde el
+  instituto, facilitar la inserción laboral de los jóvenes y la movilidad laboral
+  de todos, para que cualquiera pueda aspirar a un empleo estable. ¿Y la precariedad, de la que tanto se habla? Es el punto negro. La
+  flexibilidad puede ser una oportunidad, pero cuando se sufre, se convierte en una
+  fuente de estrés y de desigualdades, y hace imposible la conciliación laboral.
+  Nadie puede conciliar con un horario que cambia cada semana, y eso suele
+  conllevar más bajas y más rotación.
+  ¿Qué habría que hacer, según usted? Hay que acompañar las transiciones: invertir
+  en formación, pero también proteger mejor a los trabajadores, sea cual sea su
+  estatus. Para resumir: lo que venga va a depender de nosotros. El progreso técnico no es una fatalidad: todo depende de las reglas que
+  elijamos.
+questions:
+  - id: es-listen-b2-work-future.q1
+    prompt: "Según Nadia, ¿qué efecto tendrá la automatización en el empleo?"
+    options:
+      - "Algunos oficios desaparecerán, pero aparecerán otros más cualificados"
+      - "Desaparecerán absolutamente todos los empleos"
+      - "Nada cambiará en el mundo laboral"
+    answer: "Algunos oficios desaparecerán, pero aparecerán otros más cualificados"
+    explain: "« Algunos oficios van a desaparecer… pero aparecerán otros, a menudo con más cualificación »."
+  - id: es-listen-b2-work-future.q2
+    prompt: "¿Cuál es, para ella, el verdadero reto?"
+    options:
+      - "La formación y la recualificación a lo largo de toda la carrera"
+      - "La bajada general de los salarios"
+      - "La desaparición de las empresas"
+    answer: "La formación y la recualificación a lo largo de toda la carrera"
+    explain: "« El verdadero reto es la formación: habrá que recualificarse sin parar »."
+  - id: es-listen-b2-work-future.q3
+    prompt: "¿Qué dice Nadia de la flexibilidad?"
+    options:
+      - "Cuando se sufre, se convierte en fuente de estrés y de desigualdades"
+      - "Siempre es algo bueno"
+      - "En realidad no existe"
+    answer: "Cuando se sufre, se convierte en fuente de estrés y de desigualdades"
+    explain: "« cuando se sufre, se convierte en una fuente de estrés y de desigualdades »."
+  - id: es-listen-b2-work-future.q4
+    prompt: "¿Cuál es la postura final de Nadia?"
+    options:
+      - "El progreso depende de las reglas que elijamos"
+      - "El progreso técnico es una fatalidad inevitable"
+      - "Hay que detener todo progreso técnico"
+    answer: "El progreso depende de las reglas que elijamos"
+    explain: "« El progreso técnico no es una fatalidad: todo depende de las reglas que elijamos »."

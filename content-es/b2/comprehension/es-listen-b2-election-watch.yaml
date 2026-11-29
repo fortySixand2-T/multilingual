@@ -1,0 +1,65 @@
+id: es-listen-b2-election-watch
+level: b2
+skill: listening
+title: "Lo que hay que vigilar durante la campaña"
+time_limit_seconds: 240
+audio_ref: b2/audio/es-listen-b2-election-watch.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Análisis político con la politóloga Clara Durán. Clara, arranca la campaña
+  electoral de cara a los comicios. ¿Qué hay que vigilar? La encuesta nacional,
+  desde luego que no. Lo que decide es la circunscripción: un candidato puede
+  perder votos y ganar escaños. Nuestro escrutinio es proporcional sobre el papel,
+  pero la circunscripción provincial favorece a los grandes partidos, y eso es una
+  decisión, no un accidente. ¿Es probable un gobierno en minoría? Mucho. Y una
+  minoría no es una catástrofe: obliga a una coalición, y por tanto a negociar con
+  la oposición. Un mandato obtenido con el treinta y cinco por ciento de los votos
+  merece algo de modestia, y más con una abstención alta. ¿Los grandes temas? La
+  laicidad volverá, como en cada ciclo: la religión en la escuela, los acuerdos con
+  la Iglesia. El federalismo también: lo que reclama cada comunidad autónoma, quien
+  pide un referéndum y lo que el Congreso de los Diputados aprueba después. Cada
+  partido promete una reforma constitucional que nunca llega, y los conflictos
+  acaban ante el Tribunal Constitucional, como si la justicia pudiera zanjar lo
+  que la política no se atreve a decidir. Veremos al presidente del
+  Gobierno prometer, a sus partidarios respaldarlo sin matizar y a algún ministro
+  rectificar tres días más tarde. Y el desenlace, como siempre, se decidirá en la
+  última semana. ¿Y el populismo? Prospera cuando ya nadie cree en
+  el sufragio universal, y cada caso de corrupción le da munición. Conviene
+  subrayar que el derecho al voto se conquistó; no cayó del cielo. La frontera con
+  el extremismo es estrecha, y se cruza poco a poco. La democracia no se defiende
+  sola, y la constitución solo protege a quienes la leen.
+questions:
+  - id: es-listen-b2-election-watch.q1
+    prompt: "Según Clara, ¿qué hay que vigilar en lugar de la encuesta nacional?"
+    options:
+      - "La circunscripción, porque se pueden perder votos y ganar escaños"
+      - "El importe de los gastos de campaña"
+      - "El número de debates televisados"
+    answer: "La circunscripción, porque se pueden perder votos y ganar escaños"
+    explain: "« Lo que decide es la circunscripción: un candidato puede perder votos y ganar escaños »."
+  - id: es-listen-b2-election-watch.q2
+    prompt: "¿Cómo valora un gobierno en minoría?"
+    options:
+      - "No es una catástrofe: obliga a una coalición, y por tanto a negociar"
+      - "Es el peor escenario posible"
+      - "Hace que el escrutinio sea proporcional"
+    answer: "No es una catástrofe: obliga a una coalición, y por tanto a negociar"
+    explain: "« una minoría no es una catástrofe: obliga a una coalición, y por tanto a negociar »."
+  - id: es-listen-b2-election-watch.q3
+    prompt: "¿Qué grandes temas anuncia?"
+    options:
+      - "La laicidad y el federalismo"
+      - "Únicamente la reforma del escrutinio"
+      - "La constitución y nada más"
+    answer: "La laicidad y el federalismo"
+    explain: "« La laicidad volverá, como en cada ciclo… El federalismo también »."
+  - id: es-listen-b2-election-watch.q4
+    prompt: "Según ella, ¿cuándo prospera el populismo?"
+    options:
+      - "Cuando ya nadie cree en el sufragio universal"
+      - "Cuando la coalición gobierna demasiado tiempo"
+      - "Cuando hay demasiadas encuestas"
+    answer: "Cuando ya nadie cree en el sufragio universal"
+    explain: "« Prospera cuando ya nadie cree en el sufragio universal »."
