@@ -1,0 +1,145 @@
+- id: es_medio_ambiente
+  es: el medio ambiente
+  ipa: el ˈmedjo amˈbjente
+  en: environment
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_contaminacion
+  es: la contaminación
+  ipa: la kontaminaˈθjon
+  en: pollution
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_clima
+  es: el clima
+  ipa: el ˈklima
+  en: "climate (masculine despite the -a)"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_calentamiento_global
+  es: el calentamiento global
+  ipa: el kalentaˈmjento gloˈbal
+  en: global warming
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_reciclaje
+  es: el reciclaje
+  ipa: el reθiˈklaxe
+  en: recycling
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_residuo
+  es: el residuo
+  ipa: el reˈsidwo
+  en: "waste (los residuos; everyday: la basura)"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_planeta
+  es: el planeta
+  ipa: el plaˈneta
+  en: "planet (masculine despite the -a)"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_naturaleza
+  es: la naturaleza
+  ipa: la natuɾaˈleθa
+  en: nature
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_consumo
+  es: el consumo
+  ipa: el konˈsumo
+  en: consumption
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_desperdicio
+  es: el desperdicio
+  ipa: el despeɾˈdiθjo
+  en: "waste, squandering"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_ciudadano
+  es: el ciudadano
+  ipa: el θjudaˈdano
+  en: citizen
+  gender: mf
+  fem: la ciudadana
+  fem_ipa: la θjudaˈdana
+  pos: noun
+  tags: [environment]
+
+- id: es_solidaridad
+  es: la solidaridad
+  ipa: la solidaɾiˈdad
+  en: solidarity
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_biodiversidad
+  es: la biodiversidad
+  ipa: la bjodibeɾsiˈdad
+  en: biodiversity
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_desarrollo_sostenible
+  es: el desarrollo sostenible
+  ipa: el desaˈroʝo sosteˈnible
+  en: "sustainable development (Latin America also: sustentable)"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_recursos_naturales
+  es: los recursos naturales
+  ipa: los reˈkuɾsos natuˈɾales
+  en: natural resources
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_especie
+  es: la especie
+  ipa: la esˈpeθje
+  en: species
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_transicion
+  es: la transición
+  ipa: la tɾansiˈθjon
+  en: transition
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_huella_de_carbono
+  es: la huella de carbono
+  ipa: la ˈweʝa de kaɾˈbono
+  en: carbon footprint
+  gender: f
+  pos: noun
+  tags: [environment]

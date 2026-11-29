@@ -1,0 +1,39 @@
+id: es-mode-de-vie-b1-02
+title: "Managing stress"
+grammar_point: "el subjuntivo de deseo y consejo: ojalá…, te recomiendo que…"
+grammar_category: "Subjunctive"
+est_minutes: 6
+new_vocab: [es_estres, es_relajacion, es_energia, es_reposo]
+pass_threshold: 8.0
+exercises:
+  - id: es-mode-de-vie-b1-02.e1
+    type: mcq
+    prompt: "“Ojalá ___ menos estrés este año.” (I have)"
+    options: ["tenga", "tengo", "tener"]
+    answer: "tenga"
+    explain: "ojalá + subjuntivo expresses a wish. el estrés = stress."
+
+  - id: es-mode-de-vie-b1-02.e2
+    type: translate
+    prompt: "Translate: “relaxation”"
+    answer: "la relajación"
+    accept: ["relajación"]
+
+  - id: es-mode-de-vie-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/energia-es.mp3
+    answer: "energía"
+    prompt: "Type the word you hear."
+
+  - id: es-mode-de-vie-b1-02.e4
+    type: word_bank
+    prompt: "Build: “The doctor recommends that I rest.”"
+    tokens: ["El", "médico", "me", "recomienda", "que", "descanse", "descanso"]
+    answer: ["El", "médico", "me", "recomienda", "que", "descanse"]
+
+  - id: es-mode-de-vie-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["el estrés", "stress"]
+      - ["la relajación", "relaxation"]
+      - ["el reposo", "rest"]

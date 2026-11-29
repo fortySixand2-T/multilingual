@@ -1,0 +1,53 @@
+id: es-medias-b1-03
+title: "Social media & opinions — review"
+grammar_point: "el estilo indirecto: dice que…, dijo que…"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_red_social, es_rumor, es_debate, es_influencia, es_prensa, es_reportaje, es_censura, es_desinformacion, es_audiencia, es_fuente]
+pass_threshold: 8.0
+exercises:
+  - id: es-medias-b1-03.e1
+    type: mcq
+    prompt: "“El periodista dijo que la noticia ___ falsa.” (was)"
+    options: ["era", "es", "será"]
+    answer: "era"
+    explain: "Reported speech in the past: dijo que + imperfect. la red social = social network; la fuente = source."
+
+  - id: es-medias-b1-03.e2
+    type: translate
+    prompt: "Translate: “the social network”"
+    answer: "la red social"
+    accept: ["red social", "las redes sociales"]
+
+  - id: es-medias-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/fuente-es.mp3
+    answer: "fuente"
+    prompt: "Type the word you hear."
+
+  - id: es-medias-b1-03.e4
+    type: word_bank
+    prompt: "Build: “She says that the rumour is false.”"
+    tokens: ["Dice", "que", "el", "rumor", "es", "falso", "era"]
+    answer: ["Dice", "que", "el", "rumor", "es", "falso"]
+
+  - id: es-medias-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["el debate", "debate"]
+      - ["la influencia", "influence"]
+      - ["la prensa", "the press"]
+
+  - id: es-medias-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["el reportaje", "report"]
+      - ["la censura", "censorship"]
+      - ["la audiencia", "audience"]
+
+  - id: es-medias-b1-03.e7
+    type: mcq
+    prompt: "“Me contó que en las redes sociales hay mucha ___.” (disinformation)"
+    options: ["desinformación", "censura", "prensa"]
+    answer: "desinformación"
+    explain: "la desinformación = disinformation; me contó que = he told me that."

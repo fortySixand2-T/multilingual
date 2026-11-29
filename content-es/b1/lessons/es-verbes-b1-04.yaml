@@ -1,0 +1,60 @@
+id: es-verbes-b1-04
+title: "It seems, it's worth it"
+grammar_point: "expresiones impersonales: resulta que, vale la pena, basta con, se trata de"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_resultar, es_valer, es_bastar, es_tratarse_de, es_existir, es_ignorar, es_impedir, es_parecerse_a, es_desaparecer]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbes-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["resultar", "to turn out"]
+      - ["valer", "to be worth"]
+      - ["bastar", "to be enough"]
+
+  - id: es-verbes-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["tratarse de", "to be about"]
+      - ["existir", "to exist"]
+      - ["ignorar", "to not know"]
+
+  - id: es-verbes-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["impedir", "to prevent"]
+      - ["parecerse a", "to look like"]
+      - ["desaparecer", "to disappear"]
+
+  - id: es-verbes-b1-04.e4
+    type: mcq
+    prompt: "“___ la pena visitar Granada.”"
+    options: ["Vale", "Basta", "Resulta"]
+    answer: "Vale"
+    explain: "valer la pena = to be worth it: vale la pena."
+
+  - id: es-verbes-b1-04.e5
+    type: mcq
+    prompt: "“No es grave: se ___ de un pequeño error.”"
+    options: ["trata", "basta", "vale"]
+    answer: "trata"
+    explain: "tratarse de = to be about: se trata de…"
+
+  - id: es-verbes-b1-04.e6
+    type: mcq
+    prompt: "“___ con rellenar el formulario.” (it's enough)"
+    options: ["Basta", "Vale", "Trata"]
+    answer: "Basta"
+    explain: "bastar con + infinitive = it's enough to."
+
+  - id: es-verbes-b1-04.e7
+    type: word_bank
+    prompt: "Build: “You look like your father.”"
+    tokens: ["Te", "pareces", "a", "tu", "padre", "pareció"]
+    answer: ["Te", "pareces", "a", "tu", "padre"]
+
+  - id: es-verbes-b1-04.e8
+    type: translate
+    prompt: "Translate: “it turns out that”"
+    answer: "resulta que"

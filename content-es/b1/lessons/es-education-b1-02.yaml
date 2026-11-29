@@ -1,0 +1,39 @@
+id: es-education-b1-02
+title: "Exams and university"
+grammar_point: "los relativos: que, quien, donde"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [es_competencia, es_examen, es_subvencion, es_facultad]
+pass_threshold: 8.0
+exercises:
+  - id: es-education-b1-02.e1
+    type: mcq
+    prompt: "“La profesora con ___ hablé me dio una subvención.” (whom)"
+    options: ["quien", "que", "donde"]
+    answer: "quien"
+    explain: "After a preposition, a person is quien: con quien. una subvención = a grant."
+
+  - id: es-education-b1-02.e2
+    type: translate
+    prompt: "Translate: “the exam”"
+    answer: "el examen"
+    accept: ["examen"]
+
+  - id: es-education-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/facultad-es.mp3
+    answer: "facultad"
+    prompt: "Type the word you hear."
+
+  - id: es-education-b1-02.e4
+    type: word_bank
+    prompt: "Build: “The faculty where I study is big.”"
+    tokens: ["La", "facultad", "donde", "estudio", "es", "grande", "quien"]
+    answer: ["La", "facultad", "donde", "estudio", "es", "grande"]
+
+  - id: es-education-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["la competencia", "competence"]
+      - ["el examen", "exam"]
+      - ["la subvención", "grant"]

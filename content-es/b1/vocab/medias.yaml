@@ -1,0 +1,143 @@
+- id: es_actualidad
+  es: la actualidad
+  ipa: la aktwaliˈdad
+  en: "current affairs, the news"
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_periodico
+  es: el periódico
+  ipa: el peˈɾjodiko
+  en: newspaper
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_cadena
+  es: la cadena
+  ipa: la kaˈdena
+  en: TV channel
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_programa
+  es: el programa
+  ipa: el pɾoˈgɾama
+  en: "programme, show (masculine despite the -a)"
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_publicidad
+  es: la publicidad
+  ipa: la publiθiˈdad
+  en: advertising
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_red_social
+  es: la red social
+  ipa: la red soˈθjal
+  en: social network
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_suscripcion
+  es: la suscripción
+  ipa: la suskɾipˈθjon
+  en: subscription
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_informacion
+  es: la información
+  ipa: la infoɾmaˈθjon
+  en: information
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_periodista
+  es: el periodista
+  ipa: el peɾjoˈdista
+  en: "journalist (el/la periodista)"
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_rumor
+  es: el rumor
+  ipa: el ruˈmoɾ
+  en: rumour
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_debate
+  es: el debate
+  ipa: el deˈbate
+  en: debate
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_influencia
+  es: la influencia
+  ipa: la inˈflwenθja
+  en: influence
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_prensa
+  es: la prensa
+  ipa: la ˈpɾensa
+  en: the press
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_reportaje
+  es: el reportaje
+  ipa: el repoɾˈtaxe
+  en: "report, feature"
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_censura
+  es: la censura
+  ipa: la θenˈsuɾa
+  en: censorship
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_desinformacion
+  es: la desinformación
+  ipa: la desinfoɾmaˈθjon
+  en: disinformation
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_audiencia
+  es: la audiencia
+  ipa: la awˈdjenθja
+  en: "audience, ratings"
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_fuente
+  es: la fuente
+  ipa: la ˈfwente
+  en: source
+  gender: f
+  pos: noun
+  tags: [media]

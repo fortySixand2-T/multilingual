@@ -1,0 +1,39 @@
+id: es-logement-b1-02
+title: "The lease and the neighbourhood"
+grammar_point: "el condicional de cortesía: me gustaría alquilar…"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_contrato_de_alquiler, es_edificio, es_vecindario, es_piso_compartido]
+pass_threshold: 8.0
+exercises:
+  - id: es-logement-b1-02.e1
+    type: mcq
+    prompt: "“Me ___ vivir en un piso compartido.” (would like)"
+    options: ["gustaría", "gusta", "gustará"]
+    answer: "gustaría"
+    explain: "Me gustaría + infinitive = a polite wish. el piso compartido = flatshare."
+
+  - id: es-logement-b1-02.e2
+    type: translate
+    prompt: "Translate: “the lease”"
+    answer: "el contrato de alquiler"
+    accept: ["contrato de alquiler"]
+
+  - id: es-logement-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/edificio-es.mp3
+    answer: "edificio"
+    prompt: "Type the word you hear."
+
+  - id: es-logement-b1-02.e4
+    type: word_bank
+    prompt: "Build: “Could you tell me about the neighbourhood?”"
+    tokens: ["¿Podría", "hablarme", "del", "vecindario?", "puede"]
+    answer: ["¿Podría", "hablarme", "del", "vecindario?"]
+
+  - id: es-logement-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["el contrato de alquiler", "lease"]
+      - ["el edificio", "building"]
+      - ["el piso compartido", "flatshare"]

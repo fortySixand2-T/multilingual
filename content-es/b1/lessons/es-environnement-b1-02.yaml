@@ -1,0 +1,39 @@
+id: es-environnement-b1-02
+title: "Reduce & recycle"
+grammar_point: "comparativos y superlativos: mejor que, el más alto de"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [es_reciclaje, es_residuo, es_consumo, es_desperdicio]
+pass_threshold: 8.0
+exercises:
+  - id: es-environnement-b1-02.e1
+    type: mcq
+    prompt: "“Reciclar es ___ que tirarlo todo a la basura.” (better)"
+    options: ["mejor", "más bueno", "peor"]
+    answer: "mejor"
+    explain: "bueno → mejor (irregular comparative). el reciclaje = recycling."
+
+  - id: es-environnement-b1-02.e2
+    type: translate
+    prompt: "Translate: “waste (squandering)”"
+    answer: "el desperdicio"
+    accept: ["desperdicio"]
+
+  - id: es-environnement-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/residuo-es.mp3
+    answer: "residuo"
+    prompt: "Type the word you hear."
+
+  - id: es-environnement-b1-02.e4
+    type: word_bank
+    prompt: "Build: “Our consumption is the highest in the region.”"
+    tokens: ["Nuestro", "consumo", "es", "el", "más", "alto", "de", "la", "región", "que"]
+    answer: ["Nuestro", "consumo", "es", "el", "más", "alto", "de", "la", "región"]
+
+  - id: es-environnement-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["el reciclaje", "recycling"]
+      - ["el residuo", "waste"]
+      - ["el desperdicio", "waste"]

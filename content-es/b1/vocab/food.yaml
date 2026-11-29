@@ -1,0 +1,155 @@
+- id: es_racion
+  es: la ración
+  ipa: la raˈθjon
+  en: "serving, portion"
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_ingesta
+  es: la ingesta
+  ipa: la inˈxesta
+  en: intake
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_caloria
+  es: la caloría
+  ipa: la kaloˈɾia
+  en: calorie
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_proteina
+  es: la proteína
+  ipa: la pɾoteˈina
+  en: protein
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_hidrato_de_carbono
+  es: el hidrato de carbono
+  ipa: el iˈdɾato de kaɾˈbono
+  en: carbohydrate
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_grasa
+  es: la grasa
+  ipa: la ˈgɾasa
+  en: "fat (nutrient)"
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_fibra
+  es: la fibra
+  ipa: la ˈfibɾa
+  en: fibre
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_vitamina
+  es: la vitamina
+  ipa: la bitaˈmina
+  en: vitamin
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_complemento_alimenticio
+  es: el complemento alimenticio
+  ipa: el kompleˈmento alimenˈtiθjo
+  en: dietary supplement
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_dieta
+  es: la dieta
+  ipa: la ˈdjeta
+  en: diet
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_picoteo
+  es: el picoteo
+  ipa: el pikoˈteo
+  en: "snacking, nibbling (Spain)"
+  gender: m
+  pos: noun
+  tags: [food]
+
+- id: es_digestion
+  es: la digestión
+  ipa: la dixesˈtjon
+  en: digestion
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_intolerancia
+  es: la intolerancia
+  ipa: la intoleˈɾanθja
+  en: intolerance
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_fecha_de_caducidad
+  es: la fecha de caducidad
+  ipa: la ˈfetʃa de kaduθiˈdad
+  en: "expiry date (Latin America: la fecha de vencimiento)"
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_procedencia
+  es: la procedencia
+  ipa: la pɾoθeˈdenθja
+  en: "origin, source"
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_trazabilidad
+  es: la trazabilidad
+  ipa: la tɾaθabiliˈdad
+  en: traceability
+  gender: f
+  pos: noun
+  tags: [food]
+
+- id: es_congelado
+  es: congelado
+  ipa: konxeˈlado
+  en: frozen
+  pos: adjective
+  tags: [food]
+
+- id: es_procesado
+  es: procesado
+  ipa: pɾoθeˈsado
+  en: processed
+  pos: adjective
+  tags: [food]
+
+- id: es_sazonar
+  es: sazonar
+  ipa: saθoˈnaɾ
+  en: to season
+  pos: verb
+  tags: [food]
+
+- id: es_cocer_a_fuego_lento
+  es: cocer a fuego lento
+  ipa: koˈθeɾ a ˈfwego ˈlento
+  en: to simmer
+  pos: verb
+  tags: [food]

@@ -1,0 +1,46 @@
+id: es-argent-b1-03
+title: "Spending and saving (review)"
+grammar_point: "repaso: el dinero y el consumo"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_compra, es_oferta, es_reembolso, es_calderilla, es_poder_adquisitivo, es_consumidor, es_cargo, es_transferencia, es_descubierto, es_prestamo]
+pass_threshold: 8.0
+exercises:
+  - id: es-argent-b1-03.e1
+    type: mcq
+    prompt: "“Pago con ___: tengo muchas monedas.” (small change)"
+    options: ["calderilla", "transferencia", "préstamo"]
+    answer: "calderilla"
+    explain: "la calderilla = small change; una transferencia = a bank transfer; un préstamo = a loan."
+
+  - id: es-argent-b1-03.e2
+    type: translate
+    prompt: "Translate: “purchasing power”"
+    answer: "el poder adquisitivo"
+    accept: ["poder adquisitivo"]
+
+  - id: es-argent-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/reembolso-es.mp3
+    answer: "reembolso"
+    prompt: "Type the word you hear."
+
+  - id: es-argent-b1-03.e4
+    type: word_bank
+    prompt: "Build: “The consumer compares the offers.”"
+    tokens: ["El", "consumidor", "compara", "las", "ofertas", "compra"]
+    answer: ["El", "consumidor", "compara", "las", "ofertas"]
+
+  - id: es-argent-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["la compra", "purchase"]
+      - ["el cargo", "charge"]
+      - ["el descubierto", "overdraft"]
+
+  - id: es-argent-b1-03.e6
+    type: mcq
+    prompt: "“Pido un ___ para comprar un coche.” (loan)"
+    options: ["préstamo", "descubierto", "reembolso"]
+    answer: "préstamo"
+    explain: "un préstamo = a loan; un descubierto = an overdraft; un cargo = a charge on your account."

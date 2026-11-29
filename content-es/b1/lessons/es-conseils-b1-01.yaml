@@ -1,0 +1,39 @@
+id: es-conseils-b1-01
+title: "Giving advice"
+grammar_point: "el condicional para aconsejar: deberías, yo que tú…"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_consejo, es_solucion, es_problema, es_sugerencia]
+pass_threshold: 8.0
+exercises:
+  - id: es-conseils-b1-01.e1
+    type: mcq
+    prompt: "“Yo que tú, ___ con el jefe.” (I would talk)"
+    options: ["hablaría", "hablaré", "hablo"]
+    answer: "hablaría"
+    explain: "Yo que tú + condicional gives advice. un consejo = a piece of advice."
+
+  - id: es-conseils-b1-01.e2
+    type: translate
+    prompt: "Translate: “the solution”"
+    answer: "la solución"
+    accept: ["solución"]
+
+  - id: es-conseils-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/problema-es.mp3
+    answer: "problema"
+    prompt: "Type the word you hear."
+
+  - id: es-conseils-b1-01.e4
+    type: word_bank
+    prompt: "Build: “You should listen to his suggestion.”"
+    tokens: ["Deberías", "escuchar", "su", "sugerencia", "debes"]
+    answer: ["Deberías", "escuchar", "su", "sugerencia"]
+
+  - id: es-conseils-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["el consejo", "advice"]
+      - ["la solución", "solution"]
+      - ["el problema", "problem"]

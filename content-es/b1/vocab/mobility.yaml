@@ -1,0 +1,160 @@
+- id: es_zona_azul
+  es: la zona azul
+  ipa: la ˈθona aˈθul
+  en: "paid street parking (Spain)"
+  gender: f
+  pos: noun
+  tags: [mobility]
+
+- id: es_autopista
+  es: la autopista
+  ipa: la awtoˈpista
+  en: motorway
+  gender: f
+  pos: noun
+  tags: [mobility]
+
+- id: es_peaje
+  es: el peaje
+  ipa: el peˈaxe
+  en: toll
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_senal_de_trafico
+  es: la señal de tráfico
+  ipa: la seˈɲal de ˈtɾafiko
+  en: road sign
+  gender: f
+  pos: noun
+  tags: [mobility]
+
+- id: es_limite_de_velocidad
+  es: el límite de velocidad
+  ipa: el ˈlimite de beloθiˈdad
+  en: speed limit
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_casco
+  es: el casco
+  ipa: el ˈkasko
+  en: helmet
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_desvio
+  es: el desvío
+  ipa: el desˈbio
+  en: detour
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_obras
+  es: las obras
+  ipa: las ˈobɾas
+  en: "roadworks, building works"
+  gender: f
+  pos: noun
+  tags: [mobility]
+
+- id: es_transbordo
+  es: el transbordo
+  ipa: el tɾansˈboɾdo
+  en: "transfer, change (between lines)"
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_lanzadera
+  es: la lanzadera
+  ipa: la lanθaˈdeɾa
+  en: "shuttle (bus)"
+  gender: f
+  pos: noun
+  tags: [mobility]
+
+- id: es_trayecto
+  es: el trayecto
+  ipa: el tɾaˈʝekto
+  en: "trip, journey"
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_abono_de_transporte
+  es: el abono de transporte
+  ipa: el aˈbono de tɾansˈpoɾte
+  en: "travel pass (Latin America: el pase)"
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_punto_de_recarga
+  es: el punto de recarga
+  ipa: el ˈpunto de reˈkaɾga
+  en: charging point
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_electrico
+  es: eléctrico
+  ipa: eˈlektɾiko
+  en: electric
+  pos: adjective
+  tags: [mobility]
+
+- id: es_neumatico
+  es: el neumático
+  ipa: el newˈmatiko
+  en: "tyre (Latin America: la llanta)"
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_reparacion
+  es: la reparación
+  ipa: la repaɾaˈθjon
+  en: repair
+  gender: f
+  pos: noun
+  tags: [mobility]
+
+- id: es_seguro_del_coche
+  es: el seguro del coche
+  ipa: el seˈguɾo del ˈkotʃe
+  en: "car insurance (Latin America: el seguro del carro, del auto)"
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_pasajero
+  es: el pasajero
+  ipa: el pasaˈxeɾo
+  en: passenger
+  gender: mf
+  fem: la pasajera
+  fem_ipa: la pasaˈxeɾa
+  pos: noun
+  tags: [mobility]
+
+- id: es_coche_compartido
+  es: el coche compartido
+  ipa: el ˈkotʃe kompaɾˈtido
+  en: "car sharing (Latin America: el carro compartido)"
+  gender: m
+  pos: noun
+  tags: [mobility]
+
+- id: es_patinete_electrico
+  es: el patinete eléctrico
+  ipa: el patiˈnete eˈlektɾiko
+  en: "e-scooter (Latin America: el scooter eléctrico)"
+  gender: m
+  pos: noun
+  tags: [mobility]

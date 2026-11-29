@@ -1,0 +1,143 @@
+- id: es_bienestar
+  es: el bienestar
+  ipa: el bjenesˈtaɾ
+  en: well-being
+  gender: m
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_equilibrio
+  es: el equilibrio
+  ipa: el ekiˈlibɾjo
+  en: balance
+  gender: m
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_alimentacion
+  es: la alimentación
+  ipa: la alimentaˈθjon
+  en: "diet, nutrition"
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_sueno
+  es: el sueño
+  ipa: el ˈsweɲo
+  en: "sleep; sleepiness (tener sueño = to be sleepy)"
+  gender: m
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_estres
+  es: el estrés
+  ipa: el esˈtɾes
+  en: stress
+  gender: m
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_relajacion
+  es: la relajación
+  ipa: la relaxaˈθjon
+  en: relaxation
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_energia
+  es: la energía
+  ipa: la eneɾˈxia
+  en: energy
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_esfuerzo
+  es: el esfuerzo
+  ipa: el esˈfweɾθo
+  en: effort
+  gender: m
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_fuerza_de_voluntad
+  es: la fuerza de voluntad
+  ipa: la ˈfweɾθa de bolunˈtad
+  en: willpower
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_forma_fisica
+  es: la forma física
+  ipa: la ˈfoɾma ˈfisika
+  en: "fitness (estar en forma = to be fit)"
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_prevencion
+  es: la prevención
+  ipa: la pɾebenˈθjon
+  en: prevention
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_reposo
+  es: el reposo
+  ipa: el reˈposo
+  en: rest
+  gender: m
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_realizacion_personal
+  es: la realización personal
+  ipa: la realiθaˈθjon peɾsoˈnal
+  en: "fulfilment, self-fulfilment"
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_ejercicio
+  es: el ejercicio
+  ipa: el exeɾˈθiθjo
+  en: exercise
+  gender: m
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_agotamiento
+  es: el agotamiento
+  ipa: el agotaˈmjento
+  en: "exhaustion, burnout"
+  gender: m
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_higiene
+  es: la higiene
+  ipa: la iˈxjene
+  en: hygiene
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_vitalidad
+  es: la vitalidad
+  ipa: la bitaliˈdad
+  en: vitality
+  gender: f
+  pos: noun
+  tags: [lifestyle]
+
+- id: es_sedentarismo
+  es: el sedentarismo
+  ipa: el sedentaˈɾismo
+  en: sedentary lifestyle
+  gender: m
+  pos: noun
+  tags: [lifestyle]

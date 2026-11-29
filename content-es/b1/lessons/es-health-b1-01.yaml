@@ -1,0 +1,66 @@
+id: es-health-b1-01
+title: "Seeing a doctor"
+grammar_point: "el pluscuamperfecto: ya había tomado…"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_consulta, es_diagnostico, es_tratamiento, es_cirugia, es_analisis, es_radiografia, es_especialista, es_medico_de_cabecera, es_seguro_medico, es_tarjeta_sanitaria, es_seguimiento, es_recuperacion, es_dolor, es_alergia, es_antibiotico, es_efectos_secundarios, es_hospitalizacion, es_ir_al_medico]
+pass_threshold: 8.0
+exercises:
+  - id: es-health-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["la consulta", "consultation"]
+      - ["el diagnóstico", "diagnosis"]
+      - ["el tratamiento", "treatment"]
+      - ["la cirugía", "surgery"]
+      - ["el análisis", "test"]
+
+  - id: es-health-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["la radiografía", "X-ray"]
+      - ["el especialista", "specialist"]
+      - ["el médico de cabecera", "family doctor"]
+      - ["el seguro médico", "health insurance"]
+      - ["la tarjeta sanitaria", "health card"]
+
+  - id: es-health-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["el seguimiento", "follow-up"]
+      - ["la recuperación", "recovery"]
+      - ["el dolor", "pain"]
+      - ["la alergia", "allergy"]
+      - ["el antibiótico", "antibiotic"]
+
+  - id: es-health-b1-01.e4
+    type: mcq
+    prompt: "“Cuando llegué a la consulta, ya ___ el antibiótico.” (I had taken)"
+    options: ["había tomado", "he tomado", "tomaba"]
+    answer: "había tomado"
+    explain: "Pluscuamperfecto = había + participle: an action before another past action."
+
+  - id: es-health-b1-01.e5
+    type: mcq
+    prompt: "“El médico me había avisado de los ___.” (side effects)"
+    options: ["efectos secundarios", "diagnósticos", "seguimientos"]
+    answer: "efectos secundarios"
+    explain: "los efectos secundarios = side effects; me había avisado = he had warned me."
+
+  - id: es-health-b1-01.e6
+    type: word_bank
+    prompt: "Build: “I need to see a doctor.”"
+    tokens: ["Necesito", "ir", "al", "médico", "había"]
+    answer: ["Necesito", "ir", "al", "médico"]
+
+  - id: es-health-b1-01.e7
+    type: translate
+    prompt: "Translate: “the hospital stay”"
+    answer: "la hospitalización"
+    accept: ["hospitalización"]
+
+  - id: es-health-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/radiografia-es.mp3
+    answer: "radiografía"
+    prompt: "Type the word you hear."

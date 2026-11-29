@@ -1,0 +1,78 @@
+id: es-logement-b1-04
+title: "Problems with your apartment"
+grammar_point: "informar de un problema: hay…, hay que…, se ha roto…"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [es_subalquiler, es_inventario, es_aval_bancario, es_portero, es_administrador_de_fincas, es_reforma, es_aislamiento, es_humedad, es_moho, es_gotera, es_fontaneria, es_electricidad, es_aire_acondicionado, es_termostato, es_trastero, es_almacenamiento, es_desahucio, es_juzgado]
+pass_threshold: 8.0
+exercises:
+  - id: es-logement-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["el subalquiler", "sublet"]
+      - ["el inventario", "inventory"]
+      - ["el aval bancario", "bank guarantee"]
+      - ["el portero", "doorman"]
+      - ["el administrador de fincas", "property manager"]
+
+  - id: es-logement-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["la reforma", "renovation"]
+      - ["el aislamiento", "insulation"]
+      - ["la humedad", "damp"]
+      - ["el moho", "mould"]
+      - ["la gotera", "leak"]
+
+  - id: es-logement-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["la fontanería", "plumbing"]
+      - ["la electricidad", "electricity"]
+      - ["el aire acondicionado", "air conditioning"]
+      - ["el termostato", "thermostat"]
+      - ["el trastero", "storage room"]
+
+  - id: es-logement-b1-04.e4
+    type: mcq
+    prompt: "“___ moho en el baño: hay que llamar al fontanero.” (there is)"
+    options: ["Hay", "Está", "Es"]
+    answer: "Hay"
+    explain: "hay + noun = there is; hay que + infinitive = one must. el moho = mould."
+
+  - id: es-logement-b1-04.e5
+    type: mcq
+    prompt: "“Se ha roto el aire acondicionado: ___ arreglarlo.” (it must be)"
+    options: ["hay que", "hay", "tiene"]
+    answer: "hay que"
+    explain: "hay que + infinitive = it has to be done."
+
+  - id: es-logement-b1-04.e6
+    type: word_bank
+    prompt: "Build: “There is not enough storage space.”"
+    tokens: ["No", "hay", "suficiente", "almacenamiento", "es"]
+    answer: ["No", "hay", "suficiente", "almacenamiento"]
+
+  - id: es-logement-b1-04.e7
+    type: translate
+    prompt: "Translate: “the eviction”"
+    answer: "el desahucio"
+    accept: ["desahucio"]
+
+  - id: es-logement-b1-04.e8
+    type: listen_type
+    audio_ref: b1/audio/gotera-es.mp3
+    answer: "gotera"
+    prompt: "Type the word you hear."
+
+  - id: es-logement-b1-04.e9
+    type: match_pairs
+    pairs:
+      - ["el juzgado", "court"]
+
+  - id: es-logement-b1-04.e10
+    type: mcq
+    prompt: "“Hay mucha ___ en las paredes.” (damp)"
+    options: ["humedad", "electricidad", "fontanería"]
+    answer: "humedad"
+    explain: "la humedad = damp; la gotera = a leak from the ceiling."

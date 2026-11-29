@@ -1,0 +1,53 @@
+id: es-environnement-b1-03
+title: "Citizens & society — review"
+grammar_point: "el subjuntivo de emoción: me preocupa que…, me alegra que…"
+grammar_category: "Subjunctive"
+est_minutes: 8
+new_vocab: [es_planeta, es_naturaleza, es_ciudadano, es_solidaridad, es_biodiversidad, es_desarrollo_sostenible, es_recursos_naturales, es_especie, es_transicion, es_huella_de_carbono]
+pass_threshold: 8.0
+exercises:
+  - id: es-environnement-b1-03.e1
+    type: mcq
+    prompt: "“Me preocupa que el planeta ___ tantos recursos naturales.” (loses)"
+    options: ["pierda", "pierde", "perder"]
+    answer: "pierda"
+    explain: "me preocupa que + subjuntivo: que pierda. el planeta = the planet; la naturaleza = nature."
+
+  - id: es-environnement-b1-03.e2
+    type: translate
+    prompt: "Translate: “sustainable development”"
+    answer: "el desarrollo sostenible"
+    accept: ["desarrollo sostenible"]
+
+  - id: es-environnement-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/naturaleza-es.mp3
+    answer: "naturaleza"
+    prompt: "Type the word you hear."
+
+  - id: es-environnement-b1-03.e4
+    type: word_bank
+    prompt: "Build: “I'm glad that citizens show solidarity.”"
+    tokens: ["Me", "alegra", "que", "los", "ciudadanos", "muestren", "solidaridad", "muestran"]
+    answer: ["Me", "alegra", "que", "los", "ciudadanos", "muestren", "solidaridad"]
+
+  - id: es-environnement-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["la biodiversidad", "biodiversity"]
+      - ["la especie", "species"]
+      - ["la transición", "transition"]
+
+  - id: es-environnement-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["la huella de carbono", "carbon footprint"]
+      - ["los recursos naturales", "natural resources"]
+      - ["el ciudadano", "citizen"]
+
+  - id: es-environnement-b1-03.e7
+    type: mcq
+    prompt: "“Es una pena que esta ___ desaparezca.” (species)"
+    options: ["especie", "huella", "transición"]
+    answer: "especie"
+    explain: "es una pena que + subjuntivo. la especie = species; la huella de carbono = carbon footprint."

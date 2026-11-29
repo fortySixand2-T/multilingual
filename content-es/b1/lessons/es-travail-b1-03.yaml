@@ -1,0 +1,53 @@
+id: es-travail-b1-03
+title: "Work & rights — review"
+grammar_point: "el subjuntivo de duda: no creo que…, dudo que…"
+grammar_category: "Subjunctive"
+est_minutes: 8
+new_vocab: [es_despido, es_autonomo, es_sindicato, es_remuneracion, es_traslado, es_jerarquia, es_reconversion, es_negociacion, es_trayectoria, es_dimision]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-b1-03.e1
+    type: mcq
+    prompt: "“No creo que el jefe ___ mi dimisión.” (accepts)"
+    options: ["acepte", "acepta", "aceptará"]
+    answer: "acepte"
+    explain: "no creo que + subjuntivo (doubt). la dimisión = resignation."
+
+  - id: es-travail-b1-03.e2
+    type: translate
+    prompt: "Translate: “the trade union”"
+    answer: "el sindicato"
+    accept: ["sindicato"]
+
+  - id: es-travail-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/despido-es.mp3
+    answer: "despido"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-b1-03.e4
+    type: word_bank
+    prompt: "Build: “I doubt that the negotiation will be quick.”"
+    tokens: ["Dudo", "que", "la", "negociación", "sea", "rápida", "es"]
+    answer: ["Dudo", "que", "la", "negociación", "sea", "rápida"]
+
+  - id: es-travail-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["el autónomo", "self-employed worker"]
+      - ["la remuneración", "pay"]
+      - ["el traslado", "job transfer"]
+
+  - id: es-travail-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["la jerarquía", "hierarchy"]
+      - ["la reconversión", "career change"]
+      - ["la trayectoria", "career path"]
+
+  - id: es-travail-b1-03.e7
+    type: mcq
+    prompt: "“Es posible que la empresa me ofrezca un ___ a Sevilla.” (transfer)"
+    options: ["traslado", "despido", "autónomo"]
+    answer: "traslado"
+    explain: "es posible que + subjuntivo: que me ofrezca. el traslado = job transfer."

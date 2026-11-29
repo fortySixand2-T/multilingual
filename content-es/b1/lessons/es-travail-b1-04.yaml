@@ -1,0 +1,79 @@
+id: es-travail-b1-04
+title: "Applying and being hired"
+grammar_point: "el registro formal: usted, le escribo, atentamente"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [es_carta_de_presentacion, es_oferta_de_empleo, es_vacante, es_periodo_de_prueba, es_convenio_colectivo, es_horas_extra, es_beneficios_sociales, es_subsidio_de_desempleo, es_cotizacion, es_jubilacion, es_antiguedad, es_mentoria, es_red_de_contactos, es_supervisor, es_portafolio, es_proceso_de_seleccion, es_referencia, es_contrato_indefinido, es_permiso_parental, es_horario_flexible]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["la carta de presentación", "cover letter"]
+      - ["la oferta de empleo", "job offer"]
+      - ["la vacante", "vacancy"]
+      - ["el periodo de prueba", "probationary period"]
+      - ["el convenio colectivo", "collective agreement"]
+
+  - id: es-travail-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["las horas extra", "overtime"]
+      - ["los beneficios sociales", "benefits package"]
+      - ["el subsidio de desempleo", "unemployment benefit"]
+      - ["la cotización", "contribution"]
+      - ["la jubilación", "retirement"]
+
+  - id: es-travail-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["la antigüedad", "seniority"]
+      - ["la mentoría", "mentoring"]
+      - ["la red de contactos", "network of contacts"]
+      - ["el supervisor", "supervisor"]
+      - ["el portafolio", "portfolio"]
+
+  - id: es-travail-b1-04.e4
+    type: mcq
+    prompt: "“Estimado señor: ___ escribo en relación con la vacante.”"
+    options: ["Le", "Te", "Lo"]
+    answer: "Le"
+    explain: "Formal letters use usted: le escribo. la vacante = open position."
+
+  - id: es-travail-b1-04.e5
+    type: mcq
+    prompt: "“Después del periodo de prueba me ofrecieron un ___.” (permanent contract)"
+    options: ["contrato indefinido", "permiso parental", "horario flexible"]
+    answer: "contrato indefinido"
+    explain: "el contrato indefinido = permanent contract."
+
+  - id: es-travail-b1-04.e6
+    type: word_bank
+    prompt: "Build: “I would like to know more about the selection process.”"
+    tokens: ["Me", "gustaría", "saber", "más", "sobre", "el", "proceso", "de", "selección", "gusta"]
+    answer: ["Me", "gustaría", "saber", "más", "sobre", "el", "proceso", "de", "selección"]
+
+  - id: es-travail-b1-04.e7
+    type: translate
+    prompt: "Translate: “parental leave”"
+    answer: "el permiso parental"
+    accept: ["permiso parental"]
+
+  - id: es-travail-b1-04.e8
+    type: listen_type
+    audio_ref: b1/audio/referencia-es.mp3
+    answer: "referencia"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-b1-04.e9
+    type: match_pairs
+    pairs:
+      - ["el horario flexible", "flexible hours"]
+      - ["el contrato indefinido", "permanent contract"]
+
+  - id: es-travail-b1-04.e10
+    type: mcq
+    prompt: "“¿Podría usted enviarme una ___?” (reference)"
+    options: ["referencia", "cotización", "jubilación"]
+    answer: "referencia"
+    explain: "¿Podría usted…? is the polite register. la referencia = reference."
