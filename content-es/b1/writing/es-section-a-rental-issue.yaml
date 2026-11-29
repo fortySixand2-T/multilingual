@@ -1,0 +1,12 @@
+id: es-write-b1-rental-issue
+level: b1
+section: A
+title: "Un problema en la vivienda"
+min_words: 80
+max_words: 150
+prompt: |
+  Desde que te mudaste, la calefacción de tu piso no funciona bien. Escribe un
+  correo electrónico a tu casero: describe el problema, recuérdale que la
+  calefacción está incluida en los gastos de comunidad que fija el contrato de
+  alquiler, y pide una solución rápida.
+target_vocab: [es_vivienda, es_calefaccion, es_propietario, es_contrato_de_alquiler, es_gastos_de_comunidad]

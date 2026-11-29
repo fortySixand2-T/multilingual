@@ -1,0 +1,12 @@
+id: es-write-b1-environment
+level: b1
+section: B
+title: "Los gestos individuales y el planeta"
+min_words: 180
+max_words: 300
+prompt: |
+  Algunas personas piensan que los gestos individuales (reciclar, desperdiciar
+  menos) no cambian nada frente a los grandes problemas ecológicos. ¿Estás de
+  acuerdo? Da tu opinión en un texto argumentativo y justifícala con ejemplos
+  concretos de tu vida cotidiana.
+target_vocab: [es_medio_ambiente, es_contaminacion, es_reciclaje, es_desperdicio, es_ciudadano]

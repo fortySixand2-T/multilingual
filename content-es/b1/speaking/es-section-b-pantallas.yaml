@@ -1,0 +1,23 @@
+id: es-speak-b1-b-pantallas
+level: b1
+section: B
+title: "Las pantallas y los niños"
+prompt: |
+  «¿Pasan los niños demasiado tiempo delante de las pantallas?»
+  Da tu opinión y justifícala con argumentos y ejemplos concretos.
+points:
+  - "los efectos en la salud y el sueño"
+  - "el aprendizaje y el acceso a la información"
+  - "el papel de los padres"
+  - "las alternativas (deporte, lectura, juegos)"
+openers:
+  - es: "¡Buenos días! Hablemos de las pantallas: en su opinión, ¿pasan los niños demasiado tiempo delante de ellas?"
+    en: "Good morning! Let's talk about screens: do you think children spend too much time in front of them?"
+  - es: "¡Buenos días! Muchos niños tienen una tableta desde los tres años. ¿Eso le preocupa?"
+    en: "Good morning! Many children have a tablet from the age of three. Does that worry you?"
+  - es: "¡Buenos días! Algunos padres prohíben las pantallas y otros las usan para educar. ¿Cuál es su postura?"
+    en: "Good morning! Some parents ban screens, others use them to teach. What's your position?"
+  - es: "Mi sobrino de diez años pasa cuatro horas al día con la consola. ¿Le parece normal?"
+    en: "My ten-year-old nephew spends four hours a day on his console. Do you think that's normal?"
+  - es: "¡Buenas tardes! En su opinión, ¿las pantallas son más bien útiles o más bien peligrosas para los niños?"
+    en: "Good evening! In your opinion, are screens more useful or more dangerous for children?"

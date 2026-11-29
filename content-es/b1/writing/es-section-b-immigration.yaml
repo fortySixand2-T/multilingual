@@ -1,0 +1,12 @@
+id: es-write-b1-immigration
+level: b1
+section: B
+title: "Integrarse con éxito"
+min_words: 180
+max_words: 300
+prompt: |
+  Para integrarse bien en un país nuevo, algunos piensan que lo primero es
+  aprender el idioma, y otros, que lo más importante es encontrar trabajo
+  rápidamente. ¿Qué opinas tú? Da tu opinión en un texto argumentativo sobre lo
+  que más ayuda a un inmigrante a integrarse con éxito, con ejemplos concretos.
+target_vocab: [es_integracion, es_inmigrante, es_acogida, es_tramite, es_estatus]

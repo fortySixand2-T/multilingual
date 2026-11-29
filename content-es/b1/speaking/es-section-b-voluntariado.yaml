@@ -1,0 +1,23 @@
+id: es-speak-b1-b-voluntariado
+level: b1
+section: B
+title: "El voluntariado obligatorio"
+prompt: |
+  «¿Debería ser obligatorio el voluntariado para los jóvenes?»
+  Defiende una postura clara y responde a los contraargumentos.
+points:
+  - "lo que el voluntariado aporta a los jóvenes"
+  - "la obligación y la libertad de elegir"
+  - "la utilidad para la sociedad"
+  - "comparar con otros países"
+openers:
+  - es: "¡Buenos días! Nuestro tema de hoy: ¿debería ser obligatorio el voluntariado para los jóvenes? ¿Qué opina usted?"
+    en: "Good morning! Our topic today: should volunteering be made compulsory for young people? What do you think?"
+  - es: "¡Buenos días! Algunos países imponen un servicio civil a los jóvenes. En su opinión, ¿debería ser obligatorio el voluntariado?"
+    en: "Good morning! Some countries require young people to do civic service. In your opinion, should volunteering be compulsory?"
+  - es: "¡Buenos días! El voluntariado es algo generoso, pero ¿se puede obligar a alguien a ser generoso? ¿Cuál es su opinión?"
+    en: "Good morning! Volunteering is generous, but can you force someone to be generous? What's your opinion?"
+  - es: "En mi opinión, obligar a los jóvenes a ayudar a los demás es una idea excelente. ¿Está usted de acuerdo conmigo?"
+    en: "In my view, making young people help others is an excellent idea. Do you agree with me?"
+  - es: "¡Buenas tardes! ¿Ha hecho usted alguna vez voluntariado? ¿Y cree que todos los jóvenes deberían hacerlo?"
+    en: "Good evening! Have you ever volunteered? And do you think all young people should?"
