@@ -1,0 +1,18 @@
+id: es-b1-mock-2
+level: b1
+title: "Práctica de nivel — B1 (medio ambiente y medios)"
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b1-environment-blog]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b1-radio-news]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b1-remote-request, es-write-b1-environment]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "¿Qué hace cada día para proteger el medio ambiente? Explique si sus acciones son útiles."
+      - "¿Cree que los medios de comunicación de hoy informan bien al público? Dé su opinión y ejemplos."

@@ -1,0 +1,18 @@
+id: es-b1-mock-3
+level: b1
+title: "Práctica de nivel — B1 (consejos, salud y futuro)"
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b1-advice-forum]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b1-health-tips]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b1-remote-request, es-write-b1-social-media]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Un amigo quiere cambiar de estilo de vida para estar más sano. ¿Qué consejos le daría?"
+      - "¿Cómo se imagina su vida dentro de diez años? Hable de sus planes personales y profesionales."

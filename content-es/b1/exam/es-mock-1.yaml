@@ -1,0 +1,20 @@
+id: es-b1-mock-1
+level: b1
+title: "Práctica de nivel — B1 (trabajo)"
+# Timing approximates the real exam structure (scaled for practice).
+# Level practice, not a DELE blueprint: the French B1 tree has no DELF mocks.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b1-job-offer]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b1-job-voicemail]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b1-cover-letter, es-write-b1-social-media]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Presente un empleo que le gustaría tener: ¿cuáles son las tareas y por qué le interesa ese puesto?"
+      - "En su opinión, ¿es mejor trabajar en una empresa grande o en una pequeña? Justifique su punto de vista."
