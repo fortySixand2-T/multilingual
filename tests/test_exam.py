@@ -166,7 +166,7 @@ def test_delf_a1_mocks_follow_the_delf_structure():
     assert len(ids) == len(set(ids))
 
 
-@pytest.mark.parametrize("level", ["a1", "a2", "b1"])
+@pytest.mark.parametrize("level", ["a1", "a2", "b1", "b2"])
 def test_spanish_mocks_are_dele_twins_of_the_french_mocks(level):
     """Each Spanish level tree ships a DELE mock per French DELF mock (+ level practice)
     in the same numbers as the French ones, and each Spanish comprehension set is a

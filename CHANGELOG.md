@@ -924,3 +924,9 @@
 - [2026-11-28] Created: content-es/b2/writing/es-section-*.yaml (8) — Spanish B2 writing tasks, targets in the B2 bank
 - [2026-11-28] Modified: scripts/build_vocab_ipa_es.py — IPA exceptions for PIB (spelled out) and the loanword software
 - [2026-11-28] Modified: content-es/b2/vocab/{economie,sciences,technologie}.yaml — regenerated IPA for PIB and software
+- [2026-11-28] Created: content-es/b2/comprehension/es-listen-b2-*.yaml (15) — Spanish B2 listening sets mirroring French listen-b2 (Spain settings)
+- [2026-11-28] Created: content-es/b2/audio/es-listen-b2-*.mp3 (15) — Spanish B2 listening audio (Mónica)
+- [2026-11-28] Created: content-es/b2/comprehension/es-read-b2-*.yaml (20) — Spanish B2 reading sets mirroring French read-b2 (Spain-adapted: SNS, ZBE, ley de extranjería, IMV…; all 535 B2 bank words)
+- [2026-11-28] Created: content-es/b2/exam/es-mock-{1..4}.yaml — Spanish B2 level practice mocks mirroring French B2
+- [2026-11-28] Modified: scripts/check_content.py — Spanish B2 comprehension coverage floor 100
+- [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test also covers b2
