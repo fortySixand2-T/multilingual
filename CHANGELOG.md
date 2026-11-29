@@ -898,3 +898,8 @@
 - [2026-11-28] Created: content-es/a2/speaking/*.yaml — 6 Spanish A2 speaking topics (3 section A, 3 section B)
 - [2026-11-28] Created: content-es/a2/writing/*.yaml — 8 Spanish A2 writing tasks (4 section A, 4 section B)
 - [2026-11-28] Modified: content-es/a2/writing/es-section-a-doctor.yaml — target_vocab uses A2 cards (es_centro_de_salud, es_receta_medica) instead of A1 es_medico / cooking es_receta
+- [2026-11-28] Created: content-es/a2/comprehension/ (45 es-*.yaml sets) — Spanish A2 comprehension mirroring French: 10 reading, 10 listening, 6 listen-a2, 19 read-a2; 100% A2 vocab coverage
+- [2026-11-28] Created: content-es/a2/audio/es-listen-a2-*.mp3 (16 files) — Spanish A2 listening audio (Mónica) generated with gen_audio.py
+- [2026-11-28] Modified: scripts/check_content.py — added "a2": 100 to the es MIN_COMPREHENSION_COVERAGE floor
+- [2026-11-28] Created: content-es/a2/exam/es-mock-{1,2,3}.yaml — Spanish A2 level practice mocks mirroring the French A2 mocks
+- [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test parametrized over a1 and a2
