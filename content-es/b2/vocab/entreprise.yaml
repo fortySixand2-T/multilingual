@@ -1,0 +1,159 @@
+- id: es_accionista
+  es: el accionista
+  ipa: el akθjoˈnista
+  en: shareholder
+  gender: m
+  pos: noun
+  tags: [entreprise]
+
+- id: es_gobernanza
+  es: la gobernanza
+  ipa: la gobeɾˈnanθa
+  en: governance
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_estrategia
+  es: la estrategia
+  ipa: la estɾaˈtexja
+  en: strategy
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_fusion
+  es: la fusión
+  ipa: la fuˈsjon
+  en: merger
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_adquisicion
+  es: la adquisición
+  ipa: la adkisiˈθjon
+  en: acquisition
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_filial
+  es: la filial
+  ipa: la fiˈljal
+  en: subsidiary
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_subcontratacion
+  es: la subcontratación
+  ipa: la subkontɾataˈθjon
+  en: outsourcing
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_cadena_de_suministro
+  es: la cadena de suministro
+  ipa: la kaˈdena de sumiˈnistɾo
+  en: supply chain
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_margen
+  es: el margen
+  ipa: el ˈmaɾxen
+  en: margin
+  gender: m
+  pos: noun
+  tags: [entreprise]
+
+- id: es_tesoreria
+  es: la tesorería
+  ipa: la tesoɾeˈɾia
+  en: "cash flow, treasury"
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_ronda_de_financiacion
+  es: la ronda de financiación
+  ipa: la ˈronda de finanθjaˈθjon
+  en: fundraising round
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_empresa_emergente
+  es: la empresa emergente
+  ipa: la emˈpɾesa emeɾˈxente
+  en: start-up
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_activo
+  es: el activo
+  ipa: el akˈtibo
+  en: asset
+  gender: m
+  pos: noun
+  tags: [entreprise]
+
+- id: es_pasivo
+  es: el pasivo
+  ipa: el paˈsibo
+  en: liability
+  gender: m
+  pos: noun
+  tags: [entreprise]
+
+- id: es_auditoria
+  es: la auditoría
+  ipa: la awditoˈɾia
+  en: audit
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_cumplimiento_normativo
+  es: el cumplimiento normativo
+  ipa: el kumpliˈmjento noɾmaˈtibo
+  en: "(regulatory) compliance"
+  gender: m
+  pos: noun
+  tags: [entreprise]
+
+- id: es_reestructuracion
+  es: la reestructuración
+  ipa: la reestɾuktuɾaˈθjon
+  en: restructuring
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_expansion
+  es: la expansión
+  ipa: la ekspanˈsjon
+  en: expansion
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_cuota_de_mercado
+  es: la cuota de mercado
+  ipa: la ˈkwota de meɾˈkado
+  en: market share
+  gender: f
+  pos: noun
+  tags: [entreprise]
+
+- id: es_posicionamiento
+  es: el posicionamiento
+  ipa: el posiθjonaˈmjento
+  en: positioning
+  gender: m
+  pos: noun
+  tags: [entreprise]

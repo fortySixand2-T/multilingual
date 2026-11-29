@@ -1,0 +1,279 @@
+- id: es_globalizacion
+  es: la globalización
+  ipa: la globaliθaˈθjon
+  en: globalization
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_crecimiento
+  es: el crecimiento
+  ipa: el kɾeθiˈmjento
+  en: "(economic) growth"
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_desigualdad
+  es: la desigualdad
+  ipa: la desigwalˈdad
+  en: inequality
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_libre_competencia
+  es: la libre competencia
+  ipa: la ˈlibɾe kompeˈtenθja
+  en: "free competition (in a market)"
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_precariedad
+  es: la precariedad
+  ipa: la pɾekaɾjeˈdad
+  en: "precariousness, job insecurity"
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_comercio
+  es: el comercio
+  ipa: el koˈmeɾθjo
+  en: "trade, commerce"
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_inversion_extranjera
+  es: la inversión extranjera
+  ipa: la inbeɾˈsjon ekstɾanˈxeɾa
+  en: foreign investment
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_riqueza
+  es: la riqueza
+  ipa: la riˈkeθa
+  en: wealth
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_pobreza
+  es: la pobreza
+  ipa: la poˈbɾeθa
+  en: poverty
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_multinacional
+  es: la multinacional
+  ipa: la multinaθjoˈnal
+  en: "multinational (company)"
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_deslocalizacion
+  es: la deslocalización
+  ipa: la deslokaliθaˈθjon
+  en: offshoring
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_inflacion
+  es: la inflación
+  ipa: la inflaˈθjon
+  en: inflation
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_endeudamiento
+  es: el endeudamiento
+  ipa: el endewdaˈmjento
+  en: indebtedness
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_rentabilidad
+  es: la rentabilidad
+  ipa: la rentabiliˈdad
+  en: profitability
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_mano_de_obra
+  es: la mano de obra
+  ipa: la ˈmano de ˈobɾa
+  en: "workforce, labour"
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_exportacion
+  es: la exportación
+  ipa: la ekspoɾtaˈθjon
+  en: export
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_importacion
+  es: la importación
+  ipa: la impoɾtaˈθjon
+  en: import
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_lucro
+  es: el lucro
+  ipa: el ˈlukɾo
+  en: "profit, gain (sin ánimo de lucro = non-profit)"
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_recesion
+  es: la recesión
+  ipa: la reθeˈsjon
+  en: recession
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_reactivacion
+  es: la reactivación
+  ipa: la reaktibaˈθjon
+  en: "(economic) recovery, revival"
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_austeridad
+  es: la austeridad
+  ipa: la awsteɾiˈdad
+  en: austerity
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_deficit
+  es: el déficit
+  ipa: el ˈdefiθit
+  en: deficit
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_superavit
+  es: el superávit
+  ipa: el supeˈɾabit
+  en: surplus
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_deuda_publica
+  es: la deuda pública
+  ipa: la ˈdewda ˈpublika
+  en: public debt
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_pib
+  es: el PIB
+  ipa: el pib
+  en: "GDP (el producto interior bruto)"
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_abastecimiento
+  es: el abastecimiento
+  ipa: el abasteθiˈmjento
+  en: supply
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_especulacion
+  es: la especulación
+  ipa: la espekulaˈθjon
+  en: speculation
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_burbuja_inmobiliaria
+  es: la burbuja inmobiliaria
+  ipa: la buɾˈbuxa inmobiˈljaɾja
+  en: housing bubble
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_tipo_oficial
+  es: el tipo oficial
+  ipa: el ˈtipo ofiˈθjal
+  en: "key interest rate, base rate (Latin America: la tasa de referencia)"
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_banco_central
+  es: el banco central
+  ipa: el ˈbanko θenˈtɾal
+  en: central bank
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_ayuda_estatal
+  es: la ayuda estatal
+  ipa: la aˈʝuda estaˈtal
+  en: "state aid, subsidy"
+  gender: f
+  pos: noun
+  tags: [economie]
+
+- id: es_proteccionismo
+  es: el proteccionismo
+  ipa: el pɾotekθjoˈnismo
+  en: protectionism
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_libre_comercio
+  es: el libre comercio
+  ipa: el ˈlibɾe koˈmeɾθjo
+  en: free trade
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_arancel
+  es: el arancel
+  ipa: el aɾanˈθel
+  en: "customs tariff, duty"
+  gender: m
+  pos: noun
+  tags: [economie]
+
+- id: es_monopolio
+  es: el monopolio
+  ipa: el monoˈpoljo
+  en: monopoly
+  gender: m
+  pos: noun
+  tags: [economie]

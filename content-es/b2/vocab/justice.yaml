@@ -1,0 +1,161 @@
+- id: es_jurisprudencia
+  es: la jurisprudencia
+  ipa: la xuɾispɾuˈdenθja
+  en: case law
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_magistrado
+  es: el magistrado
+  ipa: el maxisˈtɾado
+  en: "judge, magistrate"
+  gender: mf
+  fem: la magistrada
+  fem_ipa: la maxisˈtɾada
+  pos: noun
+  tags: [justice]
+
+- id: es_juicio
+  es: el juicio
+  ipa: el ˈxwiθjo
+  en: trial
+  gender: m
+  pos: noun
+  tags: [justice]
+
+- id: es_veredicto
+  es: el veredicto
+  ipa: el beɾeˈdikto
+  en: verdict
+  gender: m
+  pos: noun
+  tags: [justice]
+
+- id: es_condena
+  es: la condena
+  ipa: la konˈdena
+  en: "sentence, penalty"
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_presuncion_de_inocencia
+  es: la presunción de inocencia
+  ipa: la pɾesunˈθjon de inoˈθenθja
+  en: presumption of innocence
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_alegato
+  es: el alegato
+  ipa: el aleˈgato
+  en: "plea, closing argument"
+  gender: m
+  pos: noun
+  tags: [justice]
+
+- id: es_reincidencia
+  es: la reincidencia
+  ipa: la rejnθiˈdenθja
+  en: reoffending
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_impunidad
+  es: la impunidad
+  ipa: la impuniˈdad
+  en: impunity
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_sancion
+  es: la sanción
+  ipa: la sanˈθjon
+  en: "penalty, sanction"
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_indemnizacion
+  es: la indemnización
+  ipa: la indemniθaˈθjon
+  en: compensation
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_detencion
+  es: la detención
+  ipa: la detenˈθjon
+  en: detention
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_reinsercion
+  es: la reinserción
+  ipa: la rejnseɾˈθjon
+  en: "reintegration (into society)"
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_prescripcion
+  es: la prescripción
+  ipa: la pɾeskɾipˈθjon
+  en: statute of limitations
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_recurso_de_casacion
+  es: el recurso de casación
+  ipa: el reˈkuɾso de kasaˈθjon
+  en: appeal to the supreme court
+  gender: m
+  pos: noun
+  tags: [justice]
+
+- id: es_equidad
+  es: la equidad
+  ipa: la ekiˈdad
+  en: "fairness, equity"
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_legitimidad
+  es: la legitimidad
+  ipa: la lexitimiˈdad
+  en: legitimacy
+  gender: f
+  pos: noun
+  tags: [justice]
+
+- id: es_delito
+  es: el delito
+  ipa: el deˈlito
+  en: "offence, crime"
+  gender: m
+  pos: noun
+  tags: [justice]
+
+- id: es_delito_leve
+  es: el delito leve
+  ipa: el deˈlito ˈlebe
+  en: "misdemeanour, minor offence"
+  gender: m
+  pos: noun
+  tags: [justice]
+
+- id: es_accion_judicial
+  es: la acción judicial
+  ipa: la akˈθjon xudiˈθjal
+  en: "legal action, lawsuit"
+  gender: f
+  pos: noun
+  tags: [justice]

@@ -1,0 +1,145 @@
+- id: es_urbanismo
+  es: el urbanismo
+  ipa: el uɾbaˈnismo
+  en: urban planning
+  gender: m
+  pos: noun
+  tags: [ville]
+
+- id: es_movilidad
+  es: la movilidad
+  ipa: la mobiliˈdad
+  en: mobility
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_atasco
+  es: el atasco
+  ipa: el aˈtasko
+  en: "traffic jam (Latin America: el embotellamiento, el trancón)"
+  gender: m
+  pos: noun
+  tags: [ville]
+
+- id: es_periferia
+  es: la periferia
+  ipa: la peɾiˈfeɾja
+  en: outskirts
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_acondicionamiento
+  es: el acondicionamiento
+  ipa: el akondiθjonaˈmjento
+  en: "development, fitting-out (of a public space)"
+  gender: m
+  pos: noun
+  tags: [ville]
+
+- id: es_densidad
+  es: la densidad
+  ipa: la densiˈdad
+  en: density
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_peaton
+  es: el peatón
+  ipa: el peaˈton
+  en: pedestrian
+  gender: mf
+  fem: la peatona
+  fem_ipa: la peaˈtona
+  pos: noun
+  tags: [ville]
+
+- id: es_infraestructura
+  es: la infraestructura
+  ipa: la infɾaestɾukˈtuɾa
+  en: infrastructure
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_gentrificacion
+  es: la gentrificación
+  ipa: la xentɾifikaˈθjon
+  en: gentrification
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_vivienda_de_proteccion_oficial
+  es: la vivienda de protección oficial
+  ipa: la biˈbjenda de pɾotekˈθjon ofiˈθjal
+  en: "social housing (Spain: la VPO)"
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_transporte_publico
+  es: el transporte público
+  ipa: el tɾansˈpoɾte ˈpubliko
+  en: public transport
+  gender: m
+  pos: noun
+  tags: [ville]
+
+- id: es_via_publica
+  es: la vía pública
+  ipa: la ˈbia ˈpublika
+  en: "public roads, the street"
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_metropoli
+  es: la metrópoli
+  ipa: la meˈtɾopoli
+  en: metropolis
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_dispersion_urbana
+  es: la dispersión urbana
+  ipa: la dispeɾˈsjon uɾˈbana
+  en: urban sprawl
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_regeneracion_urbana
+  es: la regeneración urbana
+  ipa: la rexeneɾaˈθjon uɾˈbana
+  en: urban regeneration
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_carril_bici
+  es: el carril bici
+  ipa: el kaˈril ˈbiθi
+  en: "cycle lane, bike path (Latin America: la ciclovía)"
+  gender: m
+  pos: noun
+  tags: [ville]
+
+- id: es_congestion
+  es: la congestión
+  ipa: la konxesˈtjon
+  en: congestion
+  gender: f
+  pos: noun
+  tags: [ville]
+
+- id: es_zona_verde
+  es: la zona verde
+  ipa: la ˈθona ˈbeɾde
+  en: "green space, park area"
+  gender: f
+  pos: noun
+  tags: [ville]

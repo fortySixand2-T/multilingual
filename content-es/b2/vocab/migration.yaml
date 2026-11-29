@@ -1,0 +1,159 @@
+- id: es_diaspora
+  es: la diáspora
+  ipa: la ˈdjaspoɾa
+  en: diaspora
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_exilio
+  es: el exilio
+  ipa: el ekˈsiljo
+  en: exile
+  gender: m
+  pos: noun
+  tags: [migration]
+
+- id: es_expatriacion
+  es: la expatriación
+  ipa: la ekspatɾjaˈθjon
+  en: expatriation
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_asilo
+  es: el asilo
+  ipa: el aˈsilo
+  en: asylum
+  gender: m
+  pos: noun
+  tags: [migration]
+
+- id: es_apatrida
+  es: el apátrida
+  ipa: el aˈpatɾida
+  en: "stateless person (la apátrida = stateless woman)"
+  gender: m
+  pos: noun
+  tags: [migration]
+
+- id: es_cupo
+  es: el cupo
+  ipa: el ˈkupo
+  en: quota
+  gender: m
+  pos: noun
+  tags: [migration]
+
+- id: es_regularizacion
+  es: la regularización
+  ipa: la regulaɾiθaˈθjon
+  en: "regularization (of status)"
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_clandestinidad
+  es: la clandestinidad
+  ipa: la klandestiniˈdad
+  en: living without legal status
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_exodo
+  es: el éxodo
+  ipa: el ˈeksodo
+  en: exodus
+  gender: m
+  pos: noun
+  tags: [migration]
+
+- id: es_fuga_de_cerebros
+  es: la fuga de cerebros
+  ipa: la ˈfuga de θeˈɾebɾos
+  en: brain drain
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_aculturacion
+  es: la aculturación
+  ipa: la akultuɾaˈθjon
+  en: acculturation
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_asimilacion
+  es: la asimilación
+  ipa: la asimilaˈθjon
+  en: assimilation
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_coexistencia
+  es: la coexistencia
+  ipa: la koeksisˈtenθja
+  en: coexistence
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_desarraigo
+  es: el desarraigo
+  ipa: el desaˈrajgo
+  en: uprooting
+  gender: m
+  pos: noun
+  tags: [migration]
+
+- id: es_hospitalidad
+  es: la hospitalidad
+  ipa: la ospitaliˈdad
+  en: hospitality
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_xenofobia
+  es: la xenofobia
+  ipa: la senoˈfobja
+  en: xenophobia
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_flujo_migratorio
+  es: el flujo migratorio
+  ipa: el ˈfluxo migɾaˈtoɾjo
+  en: migration flow
+  gender: m
+  pos: noun
+  tags: [migration]
+
+- id: es_repatriacion
+  es: la repatriación
+  ipa: la repatɾjaˈθjon
+  en: repatriation
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_residencia_de_larga_duracion
+  es: la residencia de larga duración
+  ipa: la resiˈdenθja de ˈlaɾga duɾaˈθjon
+  en: "long-term (permanent) residence"
+  gender: f
+  pos: noun
+  tags: [migration]
+
+- id: es_inmersion_linguistica
+  es: la inmersión lingüística
+  ipa: la inmeɾˈsjon linˈgwistika
+  en: "language immersion (for newcomers or pupils)"
+  gender: f
+  pos: noun
+  tags: [migration]
