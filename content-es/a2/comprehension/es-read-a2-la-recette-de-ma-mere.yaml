@@ -1,0 +1,40 @@
+id: es-read-a2-la-recette-de-ma-mere
+level: a2
+skill: reading
+title: "La receta de mi madre"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Mi madre tiene una receta sencilla. Primero, hay que pelar las verduras con un
+  cuchillo. Después, se pone agua en una olla y se deja hervir. Hay que salar un poco.
+  Los otros ingredientes van al horno: hay que hornear veinte minutos. Luego hay que
+  probar con una cuchara. Al final, se pone todo en un plato. ¡A mi madre le encanta
+  cocinar!
+  Por la tarde, cada uno tiene su ocio. A mi padre le gusta cantar y bailar. Mi
+  hermana prefiere pintar o dibujar. Mi abuelo sale a pescar. Yo hago fotografía o doy
+  un paseo. El sábado vamos a un concierto de música.
+questions:
+  - id: es-read-a2-la-recette-de-ma-mere.q1
+    prompt: "¿Qué hay que hacer primero?"
+    options:
+      - "Pelar las verduras"
+      - "Hervir el agua"
+      - "Salar"
+    answer: "Pelar las verduras"
+    explain: "« Primero, hay que pelar las verduras con un cuchillo. »"
+  - id: es-read-a2-la-recette-de-ma-mere.q2
+    prompt: "¿Cuánto tiempo están los ingredientes en el horno?"
+    options:
+      - "Veinte minutos"
+      - "Diez minutos"
+      - "Una hora"
+    answer: "Veinte minutos"
+    explain: "« hay que hornear veinte minutos »."
+  - id: es-read-a2-la-recette-de-ma-mere.q3
+    prompt: "¿Cuál es el ocio de la hermana?"
+    options:
+      - "Pintar o dibujar"
+      - "Cantar"
+      - "La fotografía"
+    answer: "Pintar o dibujar"
+    explain: "« Mi hermana prefiere pintar o dibujar. »"

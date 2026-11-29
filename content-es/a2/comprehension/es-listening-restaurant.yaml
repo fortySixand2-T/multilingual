@@ -1,0 +1,29 @@
+id: es-listen-a2-restaurant
+level: a2
+skill: listening
+title: "En el restaurante"
+time_limit_seconds: 100
+audio_ref: a2/audio/es-listen-a2-restaurant.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Buenas noches, ¿ya han elegido? Sí, voy a tomar el pollo con verduras y, para
+  beber, un vaso de agua. ¿Y de postre? Una tarta de manzana, por favor. Muy bien,
+  ahora mismo se lo voy a traer.
+questions:
+  - id: es-listen-a2-restaurant.q1
+    prompt: "¿Qué plato principal elige el cliente?"
+    options: ["El pollo con verduras", "El pescado", "Una sopa"]
+    answer: "El pollo con verduras"
+    explain: "« voy a tomar el pollo con verduras »."
+  - id: es-listen-a2-restaurant.q2
+    prompt: "¿Qué toma para beber?"
+    options: ["Un vaso de agua", "Un café", "Un zumo"]
+    answer: "Un vaso de agua"
+    explain: "« para beber, un vaso de agua »."
+  - id: es-listen-a2-restaurant.q3
+    prompt: "¿Qué postre pide?"
+    options: ["Una tarta de manzana", "Un queso", "Un helado"]
+    answer: "Una tarta de manzana"
+    explain: "« Una tarta de manzana, por favor. »"

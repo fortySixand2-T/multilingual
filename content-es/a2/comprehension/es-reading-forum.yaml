@@ -1,0 +1,27 @@
+id: es-read-a2-forum
+level: a2
+skill: reading
+title: "Un mensaje en un foro"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  ¡Hola a todos! El mes que viene me mudo a Valencia por un trabajo nuevo. Busco
+  un piso no muy caro, cerca del metro. ¿Alguien conoce un buen barrio para gente
+  joven? ¿Y cuánto puede costar un alquiler, más o menos? ¡Gracias de antemano
+  por vuestros consejos!
+questions:
+  - id: es-read-a2-forum.q1
+    prompt: "¿Por qué se muda esta persona?"
+    options: ["Por un trabajo nuevo", "Por sus estudios", "Por su familia"]
+    answer: "Por un trabajo nuevo"
+    explain: "« por un trabajo nuevo »."
+  - id: es-read-a2-forum.q2
+    prompt: "¿Qué tipo de piso busca?"
+    options: ["No muy caro, cerca del metro", "Grande, con jardín", "En el centro"]
+    answer: "No muy caro, cerca del metro"
+    explain: "« un piso no muy caro, cerca del metro »."
+  - id: es-read-a2-forum.q3
+    prompt: "¿Qué más pregunta?"
+    options: ["El precio medio de un alquiler", "El número de un médico", "El horario del metro"]
+    answer: "El precio medio de un alquiler"
+    explain: "« cuánto puede costar un alquiler, más o menos »."

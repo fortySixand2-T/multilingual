@@ -1,0 +1,29 @@
+id: es-listen-a2-interview
+level: a2
+skill: listening
+title: "Una pequeña entrevista"
+time_limit_seconds: 100
+audio_ref: a2/audio/es-listen-a2-interview.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Hola, ¿puede presentarse? Sí, me llamo Marcos, tengo treinta años y soy cocinero
+  en un restaurante de Madrid. Me gusta mi trabajo porque me encanta cocinar. En mi
+  tiempo libre, monto en bicicleta y leo muchos libros.
+questions:
+  - id: es-listen-a2-interview.q1
+    prompt: "¿Cuál es la profesión de Marcos?"
+    options: ["Cocinero", "Camarero", "Médico"]
+    answer: "Cocinero"
+    explain: "« soy cocinero en un restaurante »."
+  - id: es-listen-a2-interview.q2
+    prompt: "¿Por qué le gusta su trabajo?"
+    options: ["Le encanta cocinar", "El sueldo es bueno", "Está cerca de su casa"]
+    answer: "Le encanta cocinar"
+    explain: "« me encanta cocinar »."
+  - id: es-listen-a2-interview.q3
+    prompt: "¿Qué hace en su tiempo libre?"
+    options: ["Monta en bicicleta y lee", "Juega al tenis", "Escucha música"]
+    answer: "Monta en bicicleta y lee"
+    explain: "« monto en bicicleta y leo muchos libros »."

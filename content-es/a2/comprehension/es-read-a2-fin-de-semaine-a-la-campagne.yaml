@@ -1,0 +1,38 @@
+id: es-read-a2-fin-de-semaine-a-la-campagne
+level: a2
+skill: reading
+title: "Un fin de semana en el campo"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Nos vamos al campo, a la sierra de Gredos. La casa está cerca de un lago, entre una
+  colina y una montaña pequeña. Hacemos una excursión por un sendero en el bosque, al
+  lado de un río. Mi hijo recoge una piedra y una rama de un árbol. En el prado, la
+  hierba está alta y hay muchas flores. Abajo, el valle está verde. En la orilla del
+  lago hay arena, y en el centro, una isla pequeña. Mi hija prefiere el mar, pero a mí
+  me gusta más esto. Por la noche miramos la luna y las estrellas.
+questions:
+  - id: es-read-a2-fin-de-semaine-a-la-campagne.q1
+    prompt: "¿Dónde está la casa?"
+    options:
+      - "Cerca de un lago, entre una colina y una montaña"
+      - "En el bosque"
+      - "En una isla"
+    answer: "Cerca de un lago, entre una colina y una montaña"
+    explain: "« La casa está cerca de un lago, entre una colina y una montaña pequeña. »"
+  - id: es-read-a2-fin-de-semaine-a-la-campagne.q2
+    prompt: "¿Qué recoge el hijo?"
+    options:
+      - "Una piedra y una rama"
+      - "Flores"
+      - "Arena"
+    answer: "Una piedra y una rama"
+    explain: "« Mi hijo recoge una piedra y una rama de un árbol. »"
+  - id: es-read-a2-fin-de-semaine-a-la-campagne.q3
+    prompt: "¿Qué miran por la noche?"
+    options:
+      - "La luna y las estrellas"
+      - "El lago"
+      - "El valle"
+    answer: "La luna y las estrellas"
+    explain: "« Por la noche miramos la luna y las estrellas. »"

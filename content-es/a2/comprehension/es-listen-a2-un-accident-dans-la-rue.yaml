@@ -1,0 +1,42 @@
+id: es-listen-a2-un-accident-dans-la-rue
+level: a2
+skill: listening
+title: "Un accidente en la calle"
+time_limit_seconds: 110
+audio_ref: a2/audio/es-listen-a2-un-accident-dans-la-rue.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  ¡Socorro! ¡Rápido, llamen al 112! Ha habido un accidente y hay un herido. Una
+  ambulancia llega en cinco minutos y lo va a llevar a urgencias. Tiene una herida
+  en el brazo. Yo sé hacer primeros auxilios; voy a ayudar. ¡Cuidado, hay peligro:
+  veo un incendio en el coche! ¡Coja el extintor! La alarma ya está sonando. Un
+  testigo dice que un ladrón ha salido corriendo después del robo de un bolso. Hay
+  que avisar a la policía y poner una denuncia. ¿Y el coche? Tiene una avería. Hay
+  que llamar a una grúa.
+questions:
+  - id: es-listen-a2-un-accident-dans-la-rue.q1
+    prompt: "¿Cuándo llega la ambulancia?"
+    options:
+      - "En cinco minutos"
+      - "En diez minutos"
+      - "En una hora"
+    answer: "En cinco minutos"
+    explain: "« Una ambulancia llega en cinco minutos »."
+  - id: es-listen-a2-un-accident-dans-la-rue.q2
+    prompt: "¿Qué dice el testigo?"
+    options:
+      - "Que un ladrón ha salido corriendo"
+      - "Que no hay ningún herido"
+      - "Que la alarma no suena"
+    answer: "Que un ladrón ha salido corriendo"
+    explain: "« Un testigo dice que un ladrón ha salido corriendo »."
+  - id: es-listen-a2-un-accident-dans-la-rue.q3
+    prompt: "¿Qué hay que hacer con el coche?"
+    options:
+      - "Llamar a una grúa"
+      - "Coger el extintor"
+      - "Poner una denuncia"
+    answer: "Llamar a una grúa"
+    explain: "« Tiene una avería. Hay que llamar a una grúa. »"

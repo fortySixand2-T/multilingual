@@ -1,0 +1,39 @@
+id: es-read-a2-le-semestre-de-lea
+level: a2
+skill: reading
+title: "El semestre de Lea"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Lea tiene que matricularse en cuatro asignaturas este semestre. Ha recibido una beca.
+  Cada mañana deja el abrigo en su taquilla. Su colegio pide uniforme. A mediodía come
+  en el comedor con un compañero de clase. Por la tarde trabaja en el laboratorio. Para
+  aprobar, tiene que repasar y memorizar muchas palabras. Un tutor la ayuda los
+  miércoles. La semana que viene tiene una presentación y una conferencia. Si suspende,
+  va a repetir curso. Espera su boletín de notas y su nota con un poco de miedo. ¡Y la
+  vuelta al cole fue hace solo dos meses!
+questions:
+  - id: es-read-a2-le-semestre-de-lea.q1
+    prompt: "¿Dónde come Lea a mediodía?"
+    options:
+      - "En el comedor"
+      - "En el laboratorio"
+      - "En su casa"
+    answer: "En el comedor"
+    explain: "« A mediodía come en el comedor con un compañero de clase. »"
+  - id: es-read-a2-le-semestre-de-lea.q2
+    prompt: "¿Qué tiene que hacer para aprobar?"
+    options:
+      - "Repasar y memorizar muchas palabras"
+      - "Cambiar de asignaturas"
+      - "Pedir una beca"
+    answer: "Repasar y memorizar muchas palabras"
+    explain: "« Para aprobar, tiene que repasar y memorizar muchas palabras. »"
+  - id: es-read-a2-le-semestre-de-lea.q3
+    prompt: "¿Qué pasa si suspende?"
+    options:
+      - "Va a repetir curso"
+      - "Pierde su taquilla"
+      - "Cambia de colegio"
+    answer: "Va a repetir curso"
+    explain: "« Si suspende, va a repetir curso. »"

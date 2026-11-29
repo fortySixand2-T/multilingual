@@ -1,0 +1,28 @@
+id: es-read-a2-itinerary
+level: a2
+skill: reading
+title: "Un itinerario de viaje"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Viaje a Madrid — itinerario
+  Día 1: llegada al aeropuerto, entrada en el hotel, cena en el centro.
+  Día 2: visita al Madrid de los Austrias por la mañana, museo por la tarde.
+  Día 3: Mercado de San Miguel y después salida al final del día.
+  No olviden su pasaporte y ropa de abrigo.
+questions:
+  - id: es-read-a2-itinerary.q1
+    prompt: "¿Qué se hace el día 2 por la mañana?"
+    options: ["Se visita el Madrid de los Austrias", "Se va al museo", "Se sale de viaje"]
+    answer: "Se visita el Madrid de los Austrias"
+    explain: "« visita al Madrid de los Austrias por la mañana »."
+  - id: es-read-a2-itinerary.q2
+    prompt: "¿Cuándo es la salida?"
+    options: ["Al final del día 3", "Por la mañana del día 1", "El día 2"]
+    answer: "Al final del día 3"
+    explain: "« después salida al final del día »."
+  - id: es-read-a2-itinerary.q3
+    prompt: "¿Qué hay que llevar?"
+    options: ["Pasaporte y ropa de abrigo", "Un bañador", "Nada especial"]
+    answer: "Pasaporte y ropa de abrigo"
+    explain: "« No olviden su pasaporte y ropa de abrigo. »"

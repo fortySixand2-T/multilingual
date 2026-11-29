@@ -1,0 +1,38 @@
+id: es-read-a2-visite-a-la-clinique
+level: a2
+skill: reading
+title: "Una visita al centro de salud"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Julia no se encuentra bien: está enferma. Tiene un resfriado y tos. Pide una cita en
+  el centro de salud. La médica le mira la garganta y le escucha los pulmones. Desde
+  ayer le empieza a doler la espalda, el brazo y el pie derecho. También le duele el
+  estómago, la barriga y un poco la pierna. La médica le mira la mano izquierda. Dice
+  que su salud es buena y que no necesita ningún medicamento. Julia pasa por la
+  farmacia antes de volver a casa.
+questions:
+  - id: es-read-a2-visite-a-la-clinique.q1
+    prompt: "¿Qué tiene Julia?"
+    options:
+      - "Un resfriado y tos"
+      - "Una gripe"
+      - "Una migraña"
+    answer: "Un resfriado y tos"
+    explain: "« Tiene un resfriado y tos. »"
+  - id: es-read-a2-visite-a-la-clinique.q2
+    prompt: "¿Qué le escucha la médica?"
+    options:
+      - "Los pulmones"
+      - "El estómago"
+      - "La espalda"
+    answer: "Los pulmones"
+    explain: "« La médica le mira la garganta y le escucha los pulmones. »"
+  - id: es-read-a2-visite-a-la-clinique.q3
+    prompt: "¿Adónde va Julia antes de volver a casa?"
+    options:
+      - "A la farmacia"
+      - "A la oficina"
+      - "A casa de su madre"
+    answer: "A la farmacia"
+    explain: "« Julia pasa por la farmacia antes de volver a casa. »"

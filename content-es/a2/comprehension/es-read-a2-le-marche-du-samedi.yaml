@@ -1,0 +1,38 @@
+id: es-read-a2-le-marche-du-samedi
+level: a2
+skill: reading
+title: "El mercado del sábado"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Los sábados estoy de pie a las siete para ir al mercado. Alrededor de la plaza hay
+  fruta, quesos y flores. ¡Me gusta tanto este lugar! Las verduras están frescas y son
+  menos caras que en el supermercado. Mi vecino Pablo, más bien, hace la compra en otro
+  sitio, en el centro comercial. Dice que allí es más sencillo aparcar. Es cierto, pero
+  para mí no es igual: la fruta allí es peor y el pan está duro. Los agricultores vienen a vender
+  sus productos aquí. Yo voy al mercado incluso cuando llueve.
+questions:
+  - id: es-read-a2-le-marche-du-samedi.q1
+    prompt: "¿A qué hora está de pie la persona los sábados?"
+    options:
+      - "A las siete"
+      - "A las seis"
+      - "A mediodía"
+    answer: "A las siete"
+    explain: "« Los sábados estoy de pie a las siete para ir al mercado. »"
+  - id: es-read-a2-le-marche-du-samedi.q2
+    prompt: "¿Cómo son las verduras del mercado?"
+    options:
+      - "Frescas y menos caras que en el supermercado"
+      - "Más caras que en el supermercado"
+      - "No muy frescas"
+    answer: "Frescas y menos caras que en el supermercado"
+    explain: "« Las verduras están frescas y son menos caras que en el supermercado. »"
+  - id: es-read-a2-le-marche-du-samedi.q3
+    prompt: "¿Dónde prefiere Pablo hacer la compra?"
+    options:
+      - "En el centro comercial"
+      - "En el mercado"
+      - "En el supermercado del barrio"
+    answer: "En el centro comercial"
+    explain: "« Mi vecino Pablo, más bien, hace la compra en otro sitio, en el centro comercial. »"
