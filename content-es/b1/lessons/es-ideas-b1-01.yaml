@@ -1,0 +1,62 @@
+id: es-ideas-b1-01
+title: "Big ideas"
+grammar_point: "el artículo definido con ideas generales: la paz, el amor"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_verdad, es_paz, es_guerra, es_amor, es_mente, es_alma, es_estado, es_orden, es_sentido, es_fuerza, es_muerte]
+pass_threshold: 8.0
+exercises:
+  - id: es-ideas-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["la verdad", "truth"]
+      - ["la paz", "peace"]
+      - ["la guerra", "war"]
+      - ["el amor", "love"]
+
+  - id: es-ideas-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["la mente", "mind"]
+      - ["el alma", "soul"]
+      - ["el estado", "state"]
+      - ["el orden", "order"]
+
+  - id: es-ideas-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["el sentido", "meaning"]
+      - ["la fuerza", "strength"]
+      - ["la muerte", "death"]
+
+  - id: es-ideas-b1-01.e4
+    type: mcq
+    prompt: "“___ amor lo puede todo.” (love, in general)"
+    options: ["El", "Un", "Lo"]
+    answer: "El"
+    explain: "General ideas take the definite article: el amor, la paz, la verdad."
+
+  - id: es-ideas-b1-01.e5
+    type: mcq
+    prompt: "“Todos queremos ___ paz.”"
+    options: ["la", "una", "el"]
+    answer: "la"
+    explain: "la paz = peace in general (feminine)."
+
+  - id: es-ideas-b1-01.e6
+    type: word_bank
+    prompt: "Build: “Death is part of life.”"
+    tokens: ["La", "muerte", "es", "parte", "de", "la", "vida", "Una"]
+    answer: ["La", "muerte", "es", "parte", "de", "la", "vida"]
+
+  - id: es-ideas-b1-01.e7
+    type: translate
+    prompt: "Translate: “the soul”"
+    answer: "el alma"
+    accept: ["alma"]
+
+  - id: es-ideas-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/fuerza-es.mp3
+    answer: "fuerza"
+    prompt: "Type the word you hear."

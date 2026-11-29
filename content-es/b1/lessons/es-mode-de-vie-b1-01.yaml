@@ -1,0 +1,39 @@
+id: es-mode-de-vie-b1-01
+title: "A balanced life"
+grammar_point: "el subjuntivo tras «es importante que»"
+grammar_category: "Subjunctive"
+est_minutes: 6
+new_vocab: [es_bienestar, es_equilibrio, es_alimentacion, es_sueno]
+pass_threshold: 8.0
+exercises:
+  - id: es-mode-de-vie-b1-01.e1
+    type: mcq
+    prompt: "“Es importante que ___ ocho horas.” (you sleep)"
+    options: ["duermas", "duermes", "dormir"]
+    answer: "duermas"
+    explain: "es importante que + subjuntivo: que duermas. el sueño = sleep."
+
+  - id: es-mode-de-vie-b1-01.e2
+    type: translate
+    prompt: "Translate: “well-being”"
+    answer: "el bienestar"
+    accept: ["bienestar"]
+
+  - id: es-mode-de-vie-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/equilibrio-es.mp3
+    answer: "equilibrio"
+    prompt: "Type the word you hear."
+
+  - id: es-mode-de-vie-b1-01.e4
+    type: word_bank
+    prompt: "Build: “It's important that your diet is varied.”"
+    tokens: ["Es", "importante", "que", "tu", "alimentación", "sea", "variada", "está"]
+    answer: ["Es", "importante", "que", "tu", "alimentación", "sea", "variada"]
+
+  - id: es-mode-de-vie-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["el bienestar", "well-being"]
+      - ["el equilibrio", "balance"]
+      - ["el sueño", "sleep"]

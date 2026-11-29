@@ -1,0 +1,47 @@
+id: es-logement-b1-03
+title: "Moving and ownership (review)"
+grammar_point: "repaso: la vivienda"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_mudanza, es_gastos_de_comunidad, es_inmobiliaria, es_superficie, es_calefaccion, es_mobiliario, es_entrar_a_vivir, es_hipoteca, es_afueras, es_comunidad_de_vecinos]
+pass_threshold: 8.0
+exercises:
+  - id: es-logement-b1-03.e1
+    type: mcq
+    prompt: "“¿Los ___ están incluidos en el alquiler?” (service charges)"
+    options: ["gastos de comunidad", "muebles", "afueras"]
+    answer: "gastos de comunidad"
+    explain: "los gastos de comunidad = building service charges (Spain)."
+
+  - id: es-logement-b1-03.e2
+    type: translate
+    prompt: "Translate: “the heating”"
+    answer: "la calefacción"
+    accept: ["calefacción"]
+
+  - id: es-logement-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/hipoteca-es.mp3
+    answer: "hipoteca"
+    prompt: "Type the word you hear."
+
+  - id: es-logement-b1-03.e4
+    type: word_bank
+    prompt: "Build: “We are going to move in on Monday.”"
+    tokens: ["Vamos", "a", "entrar", "a", "vivir", "el", "lunes", "salir"]
+    answer: ["Vamos", "a", "entrar", "a", "vivir", "el", "lunes"]
+
+  - id: es-logement-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["la mudanza", "move"]
+      - ["la inmobiliaria", "estate agency"]
+      - ["la superficie", "floor area"]
+      - ["el mobiliario", "furnishings"]
+
+  - id: es-logement-b1-03.e6
+    type: mcq
+    prompt: "“Vivimos en las ___, a veinte minutos del centro.” (outskirts)"
+    options: ["afueras", "superficies", "mudanzas"]
+    answer: "afueras"
+    explain: "las afueras = outskirts; la comunidad de vecinos = residents' association."

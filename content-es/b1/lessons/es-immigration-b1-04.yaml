@@ -1,0 +1,79 @@
+id: es-immigration-b1-04
+title: "Your immigration file"
+grammar_point: "la pasiva y el se impersonal: la solicitud fue denegada, se pagan las tasas"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [es_tarjeta_de_residencia, es_solicitante_de_asilo, es_admision_a_tramite, es_requisito, es_biometria, es_huellas_dactilares, es_antecedentes_penales, es_empadronamiento, es_fiador, es_reagrupacion_familiar, es_trabajador_cualificado, es_homologacion_de_titulos, es_convalidacion, es_permiso_de_residencia, es_renovacion, es_vencimiento, es_denegacion, es_tiempo_de_tramitacion, es_tasas, es_residencia_temporal]
+pass_threshold: 8.0
+exercises:
+  - id: es-immigration-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["la tarjeta de residencia", "residence card"]
+      - ["el solicitante de asilo", "asylum seeker"]
+      - ["la admisión a trámite", "acceptance for processing"]
+      - ["el requisito", "requirement"]
+      - ["la biometría", "biometrics"]
+
+  - id: es-immigration-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["las huellas dactilares", "fingerprints"]
+      - ["los antecedentes penales", "criminal record"]
+      - ["el empadronamiento", "registration on the town census"]
+      - ["el fiador", "guarantor"]
+      - ["la reagrupación familiar", "family reunification"]
+
+  - id: es-immigration-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["el trabajador cualificado", "skilled worker"]
+      - ["la homologación de títulos", "recognition of foreign degrees"]
+      - ["la convalidación", "recognition of prior study"]
+      - ["el permiso de residencia", "residence permit"]
+      - ["la renovación", "renewal"]
+
+  - id: es-immigration-b1-04.e4
+    type: mcq
+    prompt: "“Mi solicitud fue ___ por falta de documentos.” (refused)"
+    options: ["denegada", "denegado", "denegar"]
+    answer: "denegada"
+    explain: "Passive: ser + participle agreeing with the subject: la solicitud fue denegada. la denegación = the refusal."
+
+  - id: es-immigration-b1-04.e5
+    type: mcq
+    prompt: "“En esta oficina se ___ las tasas con tarjeta.” (are paid)"
+    options: ["pagan", "paga", "pagamos"]
+    answer: "pagan"
+    explain: "se + verb agrees with the noun: se pagan las tasas."
+
+  - id: es-immigration-b1-04.e6
+    type: word_bank
+    prompt: "Build: “The processing time is three months.”"
+    tokens: ["El", "tiempo", "de", "tramitación", "es", "de", "tres", "meses", "son"]
+    answer: ["El", "tiempo", "de", "tramitación", "es", "de", "tres", "meses"]
+
+  - id: es-immigration-b1-04.e7
+    type: translate
+    prompt: "Translate: “temporary residence”"
+    answer: "la residencia temporal"
+    accept: ["residencia temporal"]
+
+  - id: es-immigration-b1-04.e8
+    type: listen_type
+    audio_ref: b1/audio/vencimiento-es.mp3
+    answer: "vencimiento"
+    prompt: "Type the word you hear."
+
+  - id: es-immigration-b1-04.e9
+    type: match_pairs
+    pairs:
+      - ["la denegación", "refusal"]
+      - ["las tasas", "official fees"]
+
+  - id: es-immigration-b1-04.e10
+    type: mcq
+    prompt: "“Antes del ___ del permiso, pide la renovación.” (expiry)"
+    options: ["vencimiento", "requisito", "empadronamiento"]
+    answer: "vencimiento"
+    explain: "el vencimiento = expiry; la renovación = renewal."

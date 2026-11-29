@@ -1,0 +1,73 @@
+id: es-food-b1-01
+title: "Nutrition & labels"
+grammar_point: "las cantidades: demasiado, poco, bastante + sustantivo"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_racion, es_ingesta, es_caloria, es_proteina, es_hidrato_de_carbono, es_grasa, es_fibra, es_vitamina, es_complemento_alimenticio, es_dieta, es_picoteo, es_digestion, es_intolerancia, es_fecha_de_caducidad, es_procedencia, es_trazabilidad, es_congelado, es_procesado, es_sazonar, es_cocer_a_fuego_lento]
+pass_threshold: 8.0
+exercises:
+  - id: es-food-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["la ración", "serving"]
+      - ["la ingesta", "intake"]
+      - ["la caloría", "calorie"]
+      - ["la proteína", "protein"]
+      - ["el hidrato de carbono", "carbohydrate"]
+
+  - id: es-food-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["la grasa", "fat"]
+      - ["la fibra", "fibre"]
+      - ["la vitamina", "vitamin"]
+      - ["el complemento alimenticio", "dietary supplement"]
+      - ["la dieta", "diet"]
+
+  - id: es-food-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["el picoteo", "snacking"]
+      - ["la digestión", "digestion"]
+      - ["la intolerancia", "intolerance"]
+      - ["la fecha de caducidad", "expiry date"]
+      - ["la procedencia", "origin"]
+
+  - id: es-food-b1-01.e4
+    type: mcq
+    prompt: "“Este plato tiene ___ grasa: no es sano.” (too much)"
+    options: ["demasiada", "bastantes", "poca"]
+    answer: "demasiada"
+    explain: "demasiado agrees with the noun: demasiada grasa (feminine)."
+
+  - id: es-food-b1-01.e5
+    type: mcq
+    prompt: "“Mira la fecha de caducidad y la ___ del producto.” (traceability)"
+    options: ["trazabilidad", "ración", "dieta"]
+    answer: "trazabilidad"
+    explain: "la trazabilidad = traceability; la procedencia = origin."
+
+  - id: es-food-b1-01.e6
+    type: word_bank
+    prompt: "Build: “I eat few processed products.”"
+    tokens: ["Como", "pocos", "productos", "procesados", "poco"]
+    answer: ["Como", "pocos", "productos", "procesados"]
+
+  - id: es-food-b1-01.e7
+    type: translate
+    prompt: "Translate: “frozen”"
+    answer: "congelado"
+    accept: ["congelada", "congelados"]
+
+  - id: es-food-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/sazonar-es.mp3
+    answer: "sazonar"
+    prompt: "Type the word you hear."
+
+  - id: es-food-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["cocer a fuego lento", "to simmer"]
+      - ["congelado", "frozen"]
+      - ["procesado", "processed"]

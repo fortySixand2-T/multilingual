@@ -1,0 +1,72 @@
+id: es-relationships-b1-01
+title: "Relationships"
+grammar_point: "los verbos recíprocos y pronominales: se pelean, se reconcilian"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_pareja, es_amistad, es_confianza, es_discusion, es_ruptura, es_reconciliacion, es_divorcio, es_compromiso, es_soltero, es_conyuge, es_familia_politica, es_entendimiento, es_respeto, es_celos, es_apoyo, es_complicidad, es_malentendido, es_discutir, es_encuentro, es_vecino]
+pass_threshold: 8.0
+exercises:
+  - id: es-relationships-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["la pareja", "couple"]
+      - ["la amistad", "friendship"]
+      - ["la confianza", "trust"]
+      - ["la discusión", "argument"]
+      - ["la ruptura", "break-up"]
+
+  - id: es-relationships-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["la reconciliación", "reconciliation"]
+      - ["el divorcio", "divorce"]
+      - ["el compromiso", "engagement"]
+      - ["soltero", "single"]
+      - ["el cónyuge", "spouse"]
+
+  - id: es-relationships-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["la familia política", "in-laws"]
+      - ["el entendimiento", "understanding"]
+      - ["el respeto", "respect"]
+      - ["los celos", "jealousy"]
+      - ["el apoyo", "support"]
+
+  - id: es-relationships-b1-01.e4
+    type: mcq
+    prompt: "“Mis vecinos ___ todas las noches.” (argue)"
+    options: ["discuten", "discute", "discutimos"]
+    answer: "discuten"
+    explain: "discutir = to argue; el vecino = neighbour."
+
+  - id: es-relationships-b1-01.e5
+    type: mcq
+    prompt: "“Después de la discusión, ___ reconciliaron.” (they made up)"
+    options: ["se", "les", "los"]
+    answer: "se"
+    explain: "Reciprocal se: se reconciliaron = they made up. la reconciliación = reconciliation."
+
+  - id: es-relationships-b1-01.e6
+    type: word_bank
+    prompt: "Build: “It was a misunderstanding.”"
+    tokens: ["Fue", "un", "malentendido", "era"]
+    answer: ["Fue", "un", "malentendido"]
+
+  - id: es-relationships-b1-01.e7
+    type: translate
+    prompt: "Translate: “the encounter”"
+    answer: "el encuentro"
+    accept: ["encuentro"]
+
+  - id: es-relationships-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/complicidad-es.mp3
+    answer: "complicidad"
+    prompt: "Type the word you hear."
+
+  - id: es-relationships-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["discutir", "to argue"]
+      - ["el vecino", "neighbour"]

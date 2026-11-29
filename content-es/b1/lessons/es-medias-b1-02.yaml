@@ -1,0 +1,39 @@
+id: es-medias-b1-02
+title: "Television & subscriptions"
+grammar_point: "los formatos de los medios: ver un programa, cambiar de cadena"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_cadena, es_programa, es_publicidad, es_suscripcion]
+pass_threshold: 8.0
+exercises:
+  - id: es-medias-b1-02.e1
+    type: mcq
+    prompt: "“Hay demasiada ___ en esta cadena.” (advertising)"
+    options: ["publicidad", "suscripción", "audiencia"]
+    answer: "publicidad"
+    explain: "la publicidad = advertising; la cadena = TV channel."
+
+  - id: es-medias-b1-02.e2
+    type: translate
+    prompt: "Translate: “the subscription”"
+    answer: "la suscripción"
+    accept: ["suscripción"]
+
+  - id: es-medias-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/programa-es.mp3
+    answer: "programa"
+    prompt: "Type the word you hear."
+
+  - id: es-medias-b1-02.e4
+    type: word_bank
+    prompt: "Build: “Let's change channel.”"
+    tokens: ["Vamos", "a", "cambiar", "de", "cadena", "programa"]
+    answer: ["Vamos", "a", "cambiar", "de", "cadena"]
+
+  - id: es-medias-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["la cadena", "TV channel"]
+      - ["el programa", "programme"]
+      - ["la publicidad", "advertising"]

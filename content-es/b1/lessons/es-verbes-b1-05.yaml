@@ -1,0 +1,61 @@
+id: es-verbes-b1-05
+title: "Finding, saving, knocking"
+grammar_point: "los participios irregulares: descubierto, vuelto, puesto, dicho"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_descubrir, es_divisar, es_volver_a_ver, es_entregar, es_salvar, es_rezar, es_disparar, es_golpear, es_vencer]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbes-b1-05.e1
+    type: match_pairs
+    pairs:
+      - ["descubrir", "to discover"]
+      - ["divisar", "to make out"]
+      - ["volver a ver", "to see again"]
+
+  - id: es-verbes-b1-05.e2
+    type: match_pairs
+    pairs:
+      - ["entregar", "to hand in"]
+      - ["salvar", "to save"]
+      - ["rezar", "to pray"]
+
+  - id: es-verbes-b1-05.e3
+    type: match_pairs
+    pairs:
+      - ["disparar", "to shoot"]
+      - ["golpear", "to hit"]
+      - ["vencer", "to beat"]
+
+  - id: es-verbes-b1-05.e4
+    type: mcq
+    prompt: "“Hemos ___ un restaurante estupendo.” (discovered)"
+    options: ["descubierto", "descubrido", "descubrimos"]
+    answer: "descubierto"
+    explain: "descubrir → descubierto (irregular participle)."
+
+  - id: es-verbes-b1-05.e5
+    type: mcq
+    prompt: "“¿Has ___ a ver a Marta?” (gone back)"
+    options: ["vuelto", "volvido", "volver"]
+    answer: "vuelto"
+    explain: "volver → vuelto: volver a ver = to see again."
+
+  - id: es-verbes-b1-05.e6
+    type: mcq
+    prompt: "“Ya he ___ el informe al jefe.” (handed in)"
+    options: ["entregado", "entregido", "entrega"]
+    answer: "entregado"
+    explain: "entregar is regular: entregado. But poner → puesto, decir → dicho."
+
+  - id: es-verbes-b1-05.e7
+    type: word_bank
+    prompt: "Build: “The firefighters saved the cat.”"
+    tokens: ["Los", "bomberos", "salvaron", "al", "gato", "salvado"]
+    answer: ["Los", "bomberos", "salvaron", "al", "gato"]
+
+  - id: es-verbes-b1-05.e8
+    type: listen_type
+    audio_ref: b1/audio/vencer-es.mp3
+    answer: "vencer"
+    prompt: "Type the word you hear."

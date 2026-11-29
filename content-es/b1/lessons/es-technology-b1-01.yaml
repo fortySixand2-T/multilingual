@@ -1,0 +1,72 @@
+id: es-technology-b1-01
+title: "Devices & the internet"
+grammar_point: "el imperativo con pronombres: instálala, no lo desenchufes"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_actualizacion, es_copia_de_seguridad, es_pirateo, es_virus, es_navegador, es_buscador, es_datos_moviles, es_conexion, es_banda_ancha, es_wifi, es_impresora, es_altavoz, es_cargador, es_bateria, es_plataforma, es_configuracion, es_tutorial, es_instalar, es_enchufar, es_compartir]
+pass_threshold: 8.0
+exercises:
+  - id: es-technology-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["la actualización", "update"]
+      - ["la copia de seguridad", "backup"]
+      - ["el pirateo", "hacking"]
+      - ["el virus", "virus"]
+      - ["el navegador", "browser"]
+
+  - id: es-technology-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["el buscador", "search engine"]
+      - ["los datos móviles", "mobile data"]
+      - ["la conexión", "connection"]
+      - ["la banda ancha", "broadband"]
+      - ["el wifi", "wi-fi"]
+
+  - id: es-technology-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["la impresora", "printer"]
+      - ["el altavoz", "speaker"]
+      - ["el cargador", "charger"]
+      - ["la batería", "battery"]
+      - ["la plataforma", "platform"]
+
+  - id: es-technology-b1-01.e4
+    type: mcq
+    prompt: "“¿La actualización? ___ ahora.” (install it)"
+    options: ["Instálala", "Instala la", "La instala"]
+    answer: "Instálala"
+    explain: "Affirmative imperative: the pronoun is attached: instálala. instalar = to install."
+
+  - id: es-technology-b1-01.e5
+    type: mcq
+    prompt: "“No ___ desenchufes todavía.” (it — don't unplug it)"
+    options: ["lo", "le", "la"]
+    answer: "lo"
+    explain: "Negative imperative: the pronoun goes before the verb: no lo desenchufes. enchufar = to plug in."
+
+  - id: es-technology-b1-01.e6
+    type: word_bank
+    prompt: "Build: “Share the tutorial with me.”"
+    tokens: ["Comparte", "conmigo", "el", "tutorial", "compartes"]
+    answer: ["Comparte", "conmigo", "el", "tutorial"]
+
+  - id: es-technology-b1-01.e7
+    type: translate
+    prompt: "Translate: “the settings”"
+    answer: "la configuración"
+    accept: ["configuración"]
+
+  - id: es-technology-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/bateria-es.mp3
+    answer: "batería"
+    prompt: "Type the word you hear."
+
+  - id: es-technology-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["instalar", "to install"]
+      - ["enchufar", "to plug in"]

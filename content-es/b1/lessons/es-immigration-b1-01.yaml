@@ -1,0 +1,39 @@
+id: es-immigration-b1-01
+title: "Arriving in the country"
+grammar_point: "el pretérito indefinido: llegué el año pasado"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_inmigracion, es_inmigrante, es_residencia, es_ciudadania]
+pass_threshold: 8.0
+exercises:
+  - id: es-immigration-b1-01.e1
+    type: mcq
+    prompt: "“___ a España el año pasado.” (I arrived)"
+    options: ["Llegué", "Llego", "Llegaba"]
+    answer: "Llegué"
+    explain: "Indefinido for a finished event: llegué. la inmigración = immigration."
+
+  - id: es-immigration-b1-01.e2
+    type: translate
+    prompt: "Translate: “citizenship”"
+    answer: "la ciudadanía"
+    accept: ["ciudadanía"]
+
+  - id: es-immigration-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/residencia-es.mp3
+    answer: "residencia"
+    prompt: "Type the word you hear."
+
+  - id: es-immigration-b1-01.e4
+    type: word_bank
+    prompt: "Build: “The immigrant found a job.”"
+    tokens: ["El", "inmigrante", "encontró", "un", "trabajo", "encuentra"]
+    answer: ["El", "inmigrante", "encontró", "un", "trabajo"]
+
+  - id: es-immigration-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["la inmigración", "immigration"]
+      - ["el inmigrante", "immigrant"]
+      - ["la residencia", "residence"]

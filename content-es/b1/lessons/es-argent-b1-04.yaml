@@ -1,0 +1,71 @@
+id: es-argent-b1-04
+title: "Banking & taxes"
+grammar_point: "números y porcentajes: un 3 %, el tres por ciento"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_cuenta_de_ahorro, es_interes, es_tipo_de_interes, es_prestamo_bancario, es_quiebra, es_historial_crediticio, es_linea_de_credito, es_inversion, es_fondo_de_inversion, es_corredor_de_bolsa, es_herencia, es_testamento, es_donacion, es_declaracion_de_la_renta, es_deduccion_fiscal, es_comisiones_bancarias, es_saldo, es_divisa]
+pass_threshold: 8.0
+exercises:
+  - id: es-argent-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["la cuenta de ahorro", "savings account"]
+      - ["el interés", "interest"]
+      - ["el tipo de interés", "interest rate"]
+      - ["el préstamo bancario", "bank loan"]
+      - ["la quiebra", "bankruptcy"]
+
+  - id: es-argent-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["el historial crediticio", "credit history"]
+      - ["la línea de crédito", "line of credit"]
+      - ["la inversión", "investment"]
+      - ["el fondo de inversión", "investment fund"]
+      - ["el corredor de bolsa", "stockbroker"]
+
+  - id: es-argent-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["la herencia", "inheritance"]
+      - ["el testamento", "will"]
+      - ["la donación", "donation"]
+      - ["la declaración de la renta", "income-tax return"]
+      - ["la deducción fiscal", "tax deduction"]
+
+  - id: es-argent-b1-04.e4
+    type: mcq
+    prompt: "“El tipo de interés sube al cuatro ___ ciento.”"
+    options: ["por", "para", "de"]
+    answer: "por"
+    explain: "Percentages: el cuatro por ciento (4 %). el tipo de interés = the interest rate."
+
+  - id: es-argent-b1-04.e5
+    type: mcq
+    prompt: "“Antes de pagar, miro el ___ de mi cuenta.” (balance)"
+    options: ["saldo", "testamento", "fondo"]
+    answer: "saldo"
+    explain: "el saldo = the balance; las comisiones bancarias = bank fees."
+
+  - id: es-argent-b1-04.e6
+    type: word_bank
+    prompt: "Build: “The bank fees went up by 2 %.”"
+    tokens: ["Las", "comisiones", "bancarias", "subieron", "un", "dos", "por", "ciento", "bajaron"]
+    answer: ["Las", "comisiones", "bancarias", "subieron", "un", "dos", "por", "ciento"]
+
+  - id: es-argent-b1-04.e7
+    type: translate
+    prompt: "Translate: “foreign currency”"
+    answer: "la divisa"
+    accept: ["divisa", "las divisas"]
+
+  - id: es-argent-b1-04.e8
+    type: listen_type
+    audio_ref: b1/audio/saldo-es.mp3
+    answer: "saldo"
+    prompt: "Type the word you hear."
+
+  - id: es-argent-b1-04.e9
+    type: match_pairs
+    pairs:
+      - ["el saldo", "balance"]

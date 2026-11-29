@@ -1,0 +1,79 @@
+id: es-mobility-b1-01
+title: "Driving & getting around"
+grammar_point: "el se impersonal y hay que + infinitivo: no se puede aparcar"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [es_zona_azul, es_autopista, es_peaje, es_senal_de_trafico, es_limite_de_velocidad, es_casco, es_desvio, es_obras, es_transbordo, es_lanzadera, es_trayecto, es_abono_de_transporte, es_punto_de_recarga, es_electrico, es_neumatico, es_reparacion, es_seguro_del_coche, es_pasajero, es_coche_compartido, es_patinete_electrico]
+pass_threshold: 8.0
+exercises:
+  - id: es-mobility-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["la zona azul", "paid street parking"]
+      - ["la autopista", "motorway"]
+      - ["el peaje", "toll"]
+      - ["la señal de tráfico", "road sign"]
+      - ["el límite de velocidad", "speed limit"]
+
+  - id: es-mobility-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["el casco", "helmet"]
+      - ["el desvío", "detour"]
+      - ["las obras", "roadworks"]
+      - ["el transbordo", "transfer"]
+      - ["la lanzadera", "shuttle"]
+
+  - id: es-mobility-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["el trayecto", "trip"]
+      - ["el abono de transporte", "travel pass"]
+      - ["el punto de recarga", "charging point"]
+      - ["el neumático", "tyre"]
+      - ["la reparación", "repair"]
+
+  - id: es-mobility-b1-01.e4
+    type: mcq
+    prompt: "“En la zona azul no se ___ aparcar más de dos horas.”"
+    options: ["puede", "pueden", "podemos"]
+    answer: "puede"
+    explain: "se + 3rd person for general rules: no se puede = you can't."
+
+  - id: es-mobility-b1-01.e5
+    type: mcq
+    prompt: "“En moto hay que llevar ___.” (helmet)"
+    options: ["casco", "neumático", "peaje"]
+    answer: "casco"
+    explain: "el casco = helmet; el neumático = tyre."
+
+  - id: es-mobility-b1-01.e6
+    type: word_bank
+    prompt: "Build: “You have to pay the toll on the motorway.”"
+    tokens: ["Hay", "que", "pagar", "el", "peaje", "en", "la", "autopista", "se"]
+    answer: ["Hay", "que", "pagar", "el", "peaje", "en", "la", "autopista"]
+
+  - id: es-mobility-b1-01.e7
+    type: translate
+    prompt: "Translate: “car insurance”"
+    answer: "el seguro del coche"
+    accept: ["seguro del coche"]
+
+  - id: es-mobility-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/pasajero-es.mp3
+    answer: "pasajero"
+    prompt: "Type the word you hear."
+
+  - id: es-mobility-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["eléctrico", "electric"]
+      - ["el coche compartido", "car sharing"]
+
+  - id: es-mobility-b1-01.e10
+    type: mcq
+    prompt: "“Se alquila un ___ por minutos en la ciudad.” (e-scooter)"
+    options: ["patinete eléctrico", "transbordo", "desvío"]
+    answer: "patinete eléctrico"
+    explain: "el patinete eléctrico = e-scooter; se alquila = for rent."

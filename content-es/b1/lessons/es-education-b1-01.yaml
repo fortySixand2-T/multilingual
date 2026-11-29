@@ -1,0 +1,39 @@
+id: es-education-b1-01
+title: "Studying and training"
+grammar_point: "el presente de subjuntivo de necesidad y finalidad: es necesario que…, para que…"
+grammar_category: "Subjunctive"
+est_minutes: 6
+new_vocab: [es_formacion, es_titulacion, es_asignatura, es_aprendizaje]
+pass_threshold: 8.0
+exercises:
+  - id: es-education-b1-01.e1
+    type: mcq
+    prompt: "“Es necesario que ___ una formación.” (you do)"
+    options: ["hagas", "haces", "hacer"]
+    answer: "hagas"
+    explain: "es necesario que + subjuntivo: que hagas. la formación = training."
+
+  - id: es-education-b1-01.e2
+    type: translate
+    prompt: "Translate: “a degree (qualification)”"
+    answer: "la titulación"
+    accept: ["titulación", "una titulación"]
+
+  - id: es-education-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/asignatura-es.mp3
+    answer: "asignatura"
+    prompt: "Type the word you hear."
+
+  - id: es-education-b1-01.e4
+    type: word_bank
+    prompt: "Build: “I study so that my learning is faster.”"
+    tokens: ["Estudio", "para", "que", "mi", "aprendizaje", "sea", "más", "rápido", "es"]
+    answer: ["Estudio", "para", "que", "mi", "aprendizaje", "sea", "más", "rápido"]
+
+  - id: es-education-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["la formación", "training"]
+      - ["la titulación", "degree"]
+      - ["el aprendizaje", "learning"]

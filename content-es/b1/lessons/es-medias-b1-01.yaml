@@ -1,0 +1,39 @@
+id: es-medias-b1-01
+title: "Following the news"
+grammar_point: "los relativos que y lo que"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [es_actualidad, es_periodico, es_periodista, es_informacion]
+pass_threshold: 8.0
+exercises:
+  - id: es-medias-b1-01.e1
+    type: mcq
+    prompt: "“___ más me interesa es la actualidad.” (what)"
+    options: ["Lo que", "Que", "El cual"]
+    answer: "Lo que"
+    explain: "lo que = what (the thing that). la actualidad = current affairs."
+
+  - id: es-medias-b1-01.e2
+    type: translate
+    prompt: "Translate: “the newspaper”"
+    answer: "el periódico"
+    accept: ["periódico"]
+
+  - id: es-medias-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/periodista-es.mp3
+    answer: "periodista"
+    prompt: "Type the word you hear."
+
+  - id: es-medias-b1-01.e4
+    type: word_bank
+    prompt: "Build: “The information that you read is false.”"
+    tokens: ["La", "información", "que", "lees", "es", "falsa", "lo"]
+    answer: ["La", "información", "que", "lees", "es", "falsa"]
+
+  - id: es-medias-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["la actualidad", "current affairs"]
+      - ["el periódico", "newspaper"]
+      - ["la información", "information"]

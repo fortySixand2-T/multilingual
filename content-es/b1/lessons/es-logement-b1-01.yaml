@@ -1,0 +1,39 @@
+id: es-logement-b1-01
+title: "Renting a place"
+grammar_point: "los pronombres de objeto: lo, la, le, se lo"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [es_vivienda, es_fianza, es_inquilino, es_propietario]
+pass_threshold: 8.0
+exercises:
+  - id: es-logement-b1-01.e1
+    type: mcq
+    prompt: "“¿La fianza? El propietario ya ___ devolvió.” (it — to me)"
+    options: ["me la", "me lo", "la me"]
+    answer: "me la"
+    explain: "Indirect before direct: me la devolvió (la = la fianza)."
+
+  - id: es-logement-b1-01.e2
+    type: translate
+    prompt: "Translate: “the tenant”"
+    answer: "el inquilino"
+    accept: ["inquilino", "la inquilina"]
+
+  - id: es-logement-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/vivienda-es.mp3
+    answer: "vivienda"
+    prompt: "Type the word you hear."
+
+  - id: es-logement-b1-01.e4
+    type: word_bank
+    prompt: "Build: “The owner gives it to the tenant.”"
+    tokens: ["El", "propietario", "se", "la", "da", "al", "inquilino", "le"]
+    answer: ["El", "propietario", "se", "la", "da", "al", "inquilino"]
+
+  - id: es-logement-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["la vivienda", "housing"]
+      - ["la fianza", "security deposit"]
+      - ["el propietario", "owner"]

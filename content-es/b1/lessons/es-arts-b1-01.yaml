@@ -1,0 +1,73 @@
+id: es-arts-b1-01
+title: "Books, film & stage"
+grammar_point: "dar una opinión: me parece que…, trata de…"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_novela, es_poesia, es_obra_de_teatro, es_escenario, es_publico, es_realizador, es_rodaje, es_personaje, es_trama, es_cancion, es_cantautor, es_orquesta, es_instrumento, es_galeria, es_taller, es_critica, es_venta_de_entradas, es_ensayo, es_lienzo, es_danza]
+pass_threshold: 8.0
+exercises:
+  - id: es-arts-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["la novela", "novel"]
+      - ["la poesía", "poetry"]
+      - ["la obra de teatro", "play"]
+      - ["el escenario", "stage"]
+      - ["el público", "audience"]
+
+  - id: es-arts-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["el realizador", "film director"]
+      - ["el rodaje", "filming"]
+      - ["el personaje", "character"]
+      - ["la trama", "plot"]
+      - ["la canción", "song"]
+
+  - id: es-arts-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["el cantautor", "singer-songwriter"]
+      - ["la orquesta", "orchestra"]
+      - ["el instrumento", "instrument"]
+      - ["la galería", "gallery"]
+      - ["el taller", "workshop"]
+
+  - id: es-arts-b1-01.e4
+    type: mcq
+    prompt: "“La película ___ de una familia que emigra.” (is about)"
+    options: ["trata", "parece", "juega"]
+    answer: "trata"
+    explain: "tratar de = to be about: la novela trata de…; la trama = the plot."
+
+  - id: es-arts-b1-01.e5
+    type: mcq
+    prompt: "“Me parece que la ___ del periódico es muy dura.” (review)"
+    options: ["crítica", "danza", "lienzo"]
+    answer: "crítica"
+    explain: "la crítica = the review; me parece que + indicative = I think that."
+
+  - id: es-arts-b1-01.e6
+    type: word_bank
+    prompt: "Build: “I think the rehearsal went well.”"
+    tokens: ["Me", "parece", "que", "el", "ensayo", "salió", "bien", "mal"]
+    answer: ["Me", "parece", "que", "el", "ensayo", "salió", "bien"]
+
+  - id: es-arts-b1-01.e7
+    type: translate
+    prompt: "Translate: “ticket sales”"
+    answer: "la venta de entradas"
+    accept: ["venta de entradas"]
+
+  - id: es-arts-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/lienzo-es.mp3
+    answer: "lienzo"
+    prompt: "Type the word you hear."
+
+  - id: es-arts-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["la danza", "dance"]
+      - ["la crítica", "review"]
+      - ["el lienzo", "canvas"]

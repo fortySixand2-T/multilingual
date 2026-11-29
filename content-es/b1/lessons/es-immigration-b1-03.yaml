@@ -1,0 +1,46 @@
+id: es-immigration-b1-03
+title: "Administrative steps (review)"
+grammar_point: "repaso: inmigración y ciudadanía"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_tramite, es_formulario, es_administracion, es_naturalizacion, es_refugiado, es_acogida, es_adaptacion, es_solicitud, es_patrocinio, es_estatus]
+pass_threshold: 8.0
+exercises:
+  - id: es-immigration-b1-03.e1
+    type: mcq
+    prompt: "“Para pedir el visado hay que rellenar un ___.” (form)"
+    options: ["formulario", "trámite", "estatus"]
+    answer: "formulario"
+    explain: "el formulario = form; el trámite = procedure; el estatus = status."
+
+  - id: es-immigration-b1-03.e2
+    type: translate
+    prompt: "Translate: “the application”"
+    answer: "la solicitud"
+    accept: ["solicitud"]
+
+  - id: es-immigration-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/acogida-es.mp3
+    answer: "acogida"
+    prompt: "Type the word you hear."
+
+  - id: es-immigration-b1-03.e4
+    type: word_bank
+    prompt: "Build: “The refugee is waiting for his naturalisation.”"
+    tokens: ["El", "refugiado", "espera", "su", "naturalización", "estatus"]
+    answer: ["El", "refugiado", "espera", "su", "naturalización"]
+
+  - id: es-immigration-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["la administración", "administration"]
+      - ["la adaptación", "settling in"]
+      - ["el patrocinio", "sponsorship"]
+
+  - id: es-immigration-b1-03.e6
+    type: mcq
+    prompt: "“Cada ___ con la administración lleva semanas.” (procedure)"
+    options: ["trámite", "patrocinio", "formulario"]
+    answer: "trámite"
+    explain: "el trámite = a procedure, a paperwork step."

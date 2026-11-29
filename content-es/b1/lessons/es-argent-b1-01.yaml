@@ -1,0 +1,39 @@
+id: es-argent-b1-01
+title: "Managing a budget"
+grammar_point: "el comparativo: más barato que, menos caro que"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [es_presupuesto, es_importe, es_ahorro, es_credito]
+pass_threshold: 8.0
+exercises:
+  - id: es-argent-b1-01.e1
+    type: mcq
+    prompt: "“Este crédito es ___ caro que el del otro banco.” (less)"
+    options: ["menos", "más", "tan"]
+    answer: "menos"
+    explain: "menos + adjective + que = less … than. Un crédito más barato ayuda al presupuesto."
+
+  - id: es-argent-b1-01.e2
+    type: translate
+    prompt: "Translate: “the budget”"
+    answer: "el presupuesto"
+    accept: ["presupuesto"]
+
+  - id: es-argent-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/ahorro-es.mp3
+    answer: "ahorro"
+    prompt: "Type the word you hear."
+
+  - id: es-argent-b1-01.e4
+    type: word_bank
+    prompt: "Build: “The amount is higher than last month's.”"
+    tokens: ["El", "importe", "es", "más", "alto", "que", "el", "del", "mes", "pasado", "menos"]
+    answer: ["El", "importe", "es", "más", "alto", "que", "el", "del", "mes", "pasado"]
+
+  - id: es-argent-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["el presupuesto", "budget"]
+      - ["el ahorro", "saving"]
+      - ["el crédito", "credit"]
