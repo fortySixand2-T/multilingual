@@ -903,3 +903,9 @@
 - [2026-11-28] Modified: scripts/check_content.py — added "a2": 100 to the es MIN_COMPREHENSION_COVERAGE floor
 - [2026-11-28] Created: content-es/a2/exam/es-mock-{1,2,3}.yaml — Spanish A2 level practice mocks mirroring the French A2 mocks
 - [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test parametrized over a1 and a2
+- [2026-11-28] Created: content-es/b1/vocab/*.yaml — Spanish B1 vocab bank, 552 cards in 23 decks mirroring French B1, with IPA
+- [2026-11-28] Created: content-es/b1/lessons/es-*.yaml — 52 Spanish B1 lessons mirroring French B1 shape, grammar rewritten for Spanish
+- [2026-11-28] Created: content-es/b1/path.yaml — Spanish B1 path, 31 units es-b1.u1–u31 with French order/titles/icons/unlock chain
+- [2026-11-28] Created: content-es/b1/audio/*.mp3 — 613 Spanish B1 TTS clips (Mónica) for vocab and listen_type exercises
+- [2026-11-28] Created: content-es/b1/speaking/es-section-*.yaml (6) — Spanish B1 speaking topics (3 Section A, 3 Section B debates)
+- [2026-11-28] Created: content-es/b1/writing/es-section-*.yaml (8) — Spanish B1 writing tasks (4 Section A, 4 Section B essays), targets in the B1 bank
