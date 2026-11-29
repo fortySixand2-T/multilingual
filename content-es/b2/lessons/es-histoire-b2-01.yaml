@@ -1,0 +1,73 @@
+id: es-histoire-b2-01
+title: "History & memory"
+grammar_point: "el relato histórico: pretérito indefinido frente a imperfecto (y presente histórico)"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_colonizacion, es_descolonizacion, es_revolucion, es_conquista, es_tratado, es_referendum, es_monarquia, es_republica, es_imperio, es_siglo, es_epoca, es_vestigio, es_hemeroteca, es_conmemoracion, es_memoria_colectiva, es_antepasado, es_cronologia, es_relato_nacional, es_revisionismo, es_indigena]
+pass_threshold: 8.0
+exercises:
+  - id: es-histoire-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["la colonización", "colonization"]
+      - ["la descolonización", "decolonization"]
+      - ["la conquista", "conquest"]
+      - ["el tratado", "treaty"]
+      - ["la revolución", "revolution"]
+
+  - id: es-histoire-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["la monarquía", "monarchy"]
+      - ["la república", "republic"]
+      - ["el imperio", "empire"]
+      - ["el siglo", "century"]
+      - ["la época", "era"]
+
+  - id: es-histoire-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["el vestigio", "remains"]
+      - ["la conmemoración", "commemoration"]
+      - ["la memoria colectiva", "collective memory"]
+      - ["el antepasado", "ancestor"]
+      - ["el indígena", "Indigenous person"]
+
+  - id: es-histoire-b2-01.e4
+    type: mcq
+    prompt: "In Latin America, “los pueblos indígenas” are…"
+    options: ["the Indigenous peoples", "the settlers", "recent immigrants"]
+    answer: "the Indigenous peoples"
+    explain: "un indígena = an Indigenous person; los colonos = the settlers."
+
+  - id: es-histoire-b2-01.e5
+    type: mcq
+    prompt: "“Los Reyes Católicos conquistaron Granada en 1492” uses which tense?"
+    options: ["pretérito indefinido", "pretérito imperfecto", "pretérito perfecto"]
+    answer: "pretérito indefinido"
+    explain: "A completed, dated event → indefinido (conquistaron); the background description → imperfecto (era, había)."
+
+  - id: es-histoire-b2-01.e6
+    type: word_bank
+    prompt: "Build: “the referendum marked an era”"
+    tokens: ["El", "referéndum", "marcó", "una", "época", "marcaba"]
+    answer: ["El", "referéndum", "marcó", "una", "época"]
+
+  - id: es-histoire-b2-01.e7
+    type: translate
+    prompt: "Translate: “collective memory”"
+    answer: "la memoria colectiva"
+    accept: ["memoria colectiva"]
+
+  - id: es-histoire-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/cronologia-es.mp3
+    answer: "cronología"
+    prompt: "Type the word you hear."
+
+  - id: es-histoire-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["la hemeroteca", "newspaper archive"]
+      - ["el relato nacional", "national narrative"]
+      - ["el revisionismo", "revisionism"]

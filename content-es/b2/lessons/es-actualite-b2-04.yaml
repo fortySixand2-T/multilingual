@@ -1,0 +1,67 @@
+id: es-actualite-b2-04
+title: "Reading the news I"
+grammar_point: "sustantivos de cantidad y tendencia: el alza, el descenso, la tasa, la cuota"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_alza, es_descenso, es_tasa, es_cuota, es_cantidad, es_cifra, es_valor, es_calidad, es_produccion, es_venta, es_beneficio, es_sector, es_servicio, es_grupo, es_accion, es_termino]
+pass_threshold: 8.0
+exercises:
+  - id: es-actualite-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["el alza", "rise"]
+      - ["el descenso", "fall"]
+      - ["la tasa", "rate"]
+      - ["la cuota", "share"]
+      - ["la cantidad", "quantity"]
+
+  - id: es-actualite-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["la cifra", "figure"]
+      - ["el valor", "value"]
+      - ["la calidad", "quality"]
+      - ["la producción", "production"]
+      - ["la venta", "sale"]
+
+  - id: es-actualite-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["el beneficio", "profit"]
+      - ["el sector", "sector"]
+      - ["el servicio", "service"]
+      - ["el grupo", "group"]
+      - ["el término", "term"]
+      - ["la acción", "action"]
+
+  - id: es-actualite-b2-04.e4
+    type: mcq
+    prompt: "“Se espera un ___ de los precios.” (a rise)"
+    options: ["alza", "descenso", "cuota"]
+    answer: "alza"
+    explain: "el alza / un alza: a feminine noun that takes el/un before its stressed a- (las alzas). el descenso = a fall."
+
+  - id: es-actualite-b2-04.e5
+    type: mcq
+    prompt: "In business news, “una acción” is…"
+    options: ["a share in a company", "a lawsuit", "an action plan"]
+    answer: "a share in a company"
+    explain: "una acción = a share (los accionistas own them) — and also, simply, an action."
+
+  - id: es-actualite-b2-04.e6
+    type: word_bank
+    prompt: "Build: “a rise in the unemployment rate”"
+    tokens: ["un", "alza", "de", "la", "tasa", "de", "paro", "descenso"]
+    answer: ["un", "alza", "de", "la", "tasa", "de", "paro"]
+
+  - id: es-actualite-b2-04.e7
+    type: translate
+    prompt: "Translate: “market share”"
+    answer: "la cuota de mercado"
+    accept: ["cuota de mercado"]
+
+  - id: es-actualite-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/beneficio-es.mp3
+    answer: "beneficio"
+    prompt: "Type the word you hear."

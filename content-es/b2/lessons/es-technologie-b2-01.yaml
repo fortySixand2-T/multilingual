@@ -1,0 +1,73 @@
+id: es-technologie-b2-01
+title: "Data & digital society"
+grammar_point: "los sustantivos abstractos en -idad, -ción y -miento"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_aprendizaje_automatico, es_sesgo, es_anonimizacion, es_cifrado, es_soberania_digital, es_obsolescencia_programada, es_interoperabilidad, es_despliegue, es_prototipo, es_patente, es_software_libre, es_brecha_digital, es_rastro_digital, es_auge, es_moderacion_de_contenidos, es_hiperconexion, es_computacion_en_la_nube, es_explotacion_de_datos, es_transparencia, es_cautela]
+pass_threshold: 8.0
+exercises:
+  - id: es-technologie-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["el aprendizaje automático", "machine learning"]
+      - ["el sesgo", "bias"]
+      - ["la anonimización", "anonymization"]
+      - ["el cifrado", "encryption"]
+      - ["la patente", "patent"]
+
+  - id: es-technologie-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["la brecha digital", "digital divide"]
+      - ["el rastro digital", "digital footprint"]
+      - ["la soberanía digital", "digital sovereignty"]
+      - ["el software libre", "free software"]
+      - ["la interoperabilidad", "interoperability"]
+
+  - id: es-technologie-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["la obsolescencia programada", "planned obsolescence"]
+      - ["el despliegue", "rollout"]
+      - ["la moderación de contenidos", "content moderation"]
+      - ["el auge", "boom"]
+      - ["la computación en la nube", "cloud computing"]
+
+  - id: es-technologie-b2-01.e4
+    type: mcq
+    prompt: "In everyday Spanish, “la nube” is short for…"
+    options: ["la computación en la nube", "el cifrado", "el despliegue"]
+    answer: "la computación en la nube"
+    explain: "la computación en la nube = cloud computing; guardar algo en la nube = to save it to the cloud."
+
+  - id: es-technologie-b2-01.e5
+    type: mcq
+    prompt: "“un sesgo algorítmico” is…"
+    options: ["an algorithmic bias", "a patent", "a rollout"]
+    answer: "an algorithmic bias"
+    explain: "el sesgo = bias; la patente = a patent; el despliegue = a rollout."
+
+  - id: es-technologie-b2-01.e6
+    type: word_bank
+    prompt: "Build: “the digital divide is widening”"
+    tokens: ["La", "brecha", "digital", "se", "amplía", "amplíe"]
+    answer: ["La", "brecha", "digital", "se", "amplía"]
+
+  - id: es-technologie-b2-01.e7
+    type: translate
+    prompt: "Translate: “transparency”"
+    answer: "la transparencia"
+    accept: ["transparencia"]
+
+  - id: es-technologie-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/hiperconexion-es.mp3
+    answer: "hiperconexión"
+    prompt: "Type the word you hear."
+
+  - id: es-technologie-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["el prototipo", "prototype"]
+      - ["la explotación de datos", "data exploitation"]
+      - ["la cautela", "caution"]

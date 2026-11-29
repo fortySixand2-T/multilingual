@@ -1,0 +1,46 @@
+id: es-culture-b2-02
+title: "The arts, cause & consequence"
+grammar_point: "la causa: gracias a, debido a, puesto que"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_tradicion, es_identidad_cultural, es_legado, es_obra_maestra, es_escultura, es_literatura]
+pass_threshold: 8.0
+exercises:
+  - id: es-culture-b2-02.e1
+    type: mcq
+    prompt: "“___ al mecenazgo, el festival pudo celebrarse.” (Thanks to sponsorship…)"
+    options: ["Gracias", "Debido", "A pesar"]
+    answer: "Gracias"
+    explain: "gracias a = thanks to (a welcome cause); debido a = due to (neutral)."
+
+  - id: es-culture-b2-02.e2
+    type: translate
+    prompt: "Translate: “a masterpiece”"
+    answer: "la obra maestra"
+    accept: ["obra maestra", "una obra maestra"]
+
+  - id: es-culture-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/tradicion-es.mp3
+    answer: "tradición"
+    prompt: "Type the word you hear."
+
+  - id: es-culture-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The museum was closed because of the works.”"
+    tokens: ["El", "museo", "estaba", "cerrado", "debido", "a", "las", "obras", "gracias"]
+    answer: ["El", "museo", "estaba", "cerrado", "debido", "a", "las", "obras"]
+
+  - id: es-culture-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la identidad cultural", "cultural identity"]
+      - ["la escultura", "sculpture"]
+      - ["la literatura", "literature"]
+
+  - id: es-culture-b2-02.e6
+    type: mcq
+    prompt: "“La ciudad atrae visitantes ___ conserva un rico legado cultural.” (…since it preserves a rich legacy.)"
+    options: ["puesto que", "a pesar de que", "para que"]
+    answer: "puesto que"
+    explain: "puesto que (= since, given that) + indicativo introduces a cause the reader accepts."

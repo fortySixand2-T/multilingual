@@ -1,0 +1,46 @@
+id: es-politique-b2-01
+title: "Democracy & concession"
+grammar_point: "la concesión con sustantivo: a pesar de, pese a"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_democracia, es_justicia, es_ley, es_derecho, es_tribunal, es_igualdad]
+pass_threshold: 8.0
+exercises:
+  - id: es-politique-b2-01.e1
+    type: mcq
+    prompt: "“___ la corrupción, el gobierno fue reelegido.” (Despite corruption…)"
+    options: ["A pesar de", "Aunque", "Para que"]
+    answer: "A pesar de"
+    explain: "a pesar de / pese a + noun = despite; aunque needs a verb (aunque hubo corrupción)."
+
+  - id: es-politique-b2-01.e2
+    type: translate
+    prompt: "Translate: “democracy”"
+    answer: "la democracia"
+    accept: ["democracia"]
+
+  - id: es-politique-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/justicia-es.mp3
+    answer: "justicia"
+    prompt: "Type the word you hear."
+
+  - id: es-politique-b2-01.e4
+    type: word_bank
+    prompt: "Build: “In spite of the reform, inequalities persist.”"
+    tokens: ["Pese", "a", "la", "reforma", "las", "desigualdades", "persisten", "aunque"]
+    answer: ["Pese", "a", "la", "reforma", "las", "desigualdades", "persisten"]
+
+  - id: es-politique-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["la ley", "law"]
+      - ["el tribunal", "court"]
+      - ["la igualdad", "equality"]
+
+  - id: es-politique-b2-01.e6
+    type: mcq
+    prompt: "“Pese a la reforma, este ___ sigue siendo frágil.” (…this right remains fragile.)"
+    options: ["derecho", "tribunal", "igualdad"]
+    answer: "derecho"
+    explain: "el derecho = a right (and also law as a field)."

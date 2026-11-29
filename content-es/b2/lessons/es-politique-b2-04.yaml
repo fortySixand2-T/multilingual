@@ -1,0 +1,73 @@
+id: es-politique-b2-04
+title: "Elections & institutions"
+grammar_point: "la hipótesis: si + imperfecto de subjuntivo → condicional"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 9
+new_vocab: [es_sufragio_universal, es_circunscripcion, es_candidato, es_campana_electoral, es_encuesta, es_coalicion, es_oposicion, es_mayoria, es_minoria, es_laicidad, es_federalismo, es_comunidad_autonoma, es_congreso_de_los_diputados, es_presidente_del_gobierno, es_ministro, es_populismo, es_extremismo]
+pass_threshold: 8.0
+exercises:
+  - id: es-politique-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["el sufragio universal", "universal suffrage"]
+      - ["la circunscripción", "constituency"]
+      - ["el candidato", "candidate"]
+      - ["la campaña electoral", "election campaign"]
+      - ["la encuesta", "poll"]
+
+  - id: es-politique-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["la coalición", "coalition"]
+      - ["la oposición", "the opposition"]
+      - ["la mayoría", "majority"]
+      - ["la minoría", "minority"]
+      - ["el federalismo", "federalism"]
+
+  - id: es-politique-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["la laicidad", "secularism"]
+      - ["el Congreso de los Diputados", "Congress of Deputies"]
+      - ["el presidente del Gobierno", "prime minister"]
+      - ["el populismo", "populism"]
+      - ["el extremismo", "extremism"]
+
+  - id: es-politique-b2-04.e4
+    type: mcq
+    prompt: "Spain's lower house of parliament is called…"
+    options: ["el Congreso de los Diputados", "el Senado", "la Asamblea Nacional"]
+    answer: "el Congreso de los Diputados"
+    explain: "el Congreso de los Diputados elects el presidente del Gobierno, who then appoints each ministro."
+
+  - id: es-politique-b2-04.e5
+    type: mcq
+    prompt: "“Si el partido ___ más escaños, gobernaría solo.”"
+    options: ["tuviera", "tiene", "tendrá"]
+    answer: "tuviera"
+    explain: "si + imperfecto de subjuntivo (tuviera / tuviese) → condicional (gobernaría)."
+
+  - id: es-politique-b2-04.e6
+    type: word_bank
+    prompt: "Build: “the polls predict a minority government”"
+    tokens: ["Las", "encuestas", "prevén", "un", "gobierno", "en", "minoría", "prevean"]
+    answer: ["Las", "encuestas", "prevén", "un", "gobierno", "en", "minoría"]
+
+  - id: es-politique-b2-04.e7
+    type: translate
+    prompt: "Translate: “secularism”"
+    answer: "la laicidad"
+    accept: ["laicidad", "el laicismo"]
+
+  - id: es-politique-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/circunscripcion-es.mp3
+    answer: "circunscripción"
+    prompt: "Type the word you hear."
+
+  - id: es-politique-b2-04.e9
+    type: mcq
+    prompt: "Andalucía es una ___ española."
+    options: ["comunidad autónoma", "circunscripción", "coalición"]
+    answer: "comunidad autónoma"
+    explain: "Spain is divided into 17 comunidades autónomas (autonomous regions)."

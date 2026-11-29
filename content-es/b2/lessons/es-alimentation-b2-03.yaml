@@ -1,0 +1,45 @@
+id: es-alimentation-b2-03
+title: "Responsible consumption & emphasis"
+grammar_point: "el énfasis: lo que … es"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_cabana_ganadera, es_semilla, es_autosuficiencia, es_etiquetado, es_productor, es_producto_basico]
+pass_threshold: 8.0
+exercises:
+  - id: es-alimentation-b2-03.e1
+    type: mcq
+    prompt: "“___ importa es el precio del producto básico.” (What matters is the price of the staple.)"
+    options: ["Lo que", "El que", "Qué"]
+    answer: "Lo que"
+    explain: "lo que + verb + es … puts the focus on what follows: lo que importa es…"
+
+  - id: es-alimentation-b2-03.e2
+    type: translate
+    prompt: "Translate: “a producer”"
+    answer: "el productor"
+    accept: ["productor", "un productor", "la productora"]
+
+  - id: es-alimentation-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/semilla-es.mp3
+    answer: "semilla"
+    prompt: "Type the word you hear."
+
+  - id: es-alimentation-b2-03.e4
+    type: word_bank
+    prompt: "Build: “What consumers want is transparency.”"
+    tokens: ["Lo", "que", "quieren", "los", "consumidores", "es", "transparencia", "cual"]
+    answer: ["Lo", "que", "quieren", "los", "consumidores", "es", "transparencia"]
+
+  - id: es-alimentation-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["la semilla", "seed"]
+      - ["el etiquetado", "labelling"]
+      - ["la autosuficiencia", "self-sufficiency"]
+
+  - id: es-alimentation-b2-03.e6
+    type: word_bank
+    prompt: "Build: “What worries breeders is the size of the herd.”"
+    tokens: ["Lo", "que", "preocupa", "a", "los", "ganaderos", "es", "el", "tamaño", "de", "la", "cabaña", "ganadera", "cual"]
+    answer: ["Lo", "que", "preocupa", "a", "los", "ganaderos", "es", "el", "tamaño", "de", "la", "cabaña", "ganadera"]

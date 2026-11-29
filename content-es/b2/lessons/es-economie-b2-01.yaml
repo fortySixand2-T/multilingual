@@ -1,0 +1,39 @@
+id: es-economie-b2-01
+title: "Globalization & the conditional"
+grammar_point: "la hipótesis posible: si + imperfecto de subjuntivo → condicional"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [es_globalizacion, es_crecimiento, es_desigualdad, es_libre_competencia, es_precariedad, es_comercio]
+pass_threshold: 8.0
+exercises:
+  - id: es-economie-b2-01.e1
+    type: mcq
+    prompt: "“Si las desigualdades disminuyeran, la sociedad ___ más estable.” (…society would be more stable.)"
+    options: ["sería", "será", "sea"]
+    answer: "sería"
+    explain: "si + imperfecto de subjuntivo (disminuyeran) → condicional (sería). Never *si disminuirían."
+
+  - id: es-economie-b2-01.e2
+    type: translate
+    prompt: "Translate: “globalization”"
+    answer: "la globalización"
+    accept: ["globalización", "la mundialización"]
+
+  - id: es-economie-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/libre-competencia-es.mp3
+    answer: "libre competencia"
+    prompt: "Type the word you hear."
+
+  - id: es-economie-b2-01.e4
+    type: word_bank
+    prompt: "Build: “If there were more free competition, prices would fall.”"
+    tokens: ["Si", "hubiera", "más", "libre", "competencia", "los", "precios", "bajarían", "bajarán"]
+    answer: ["Si", "hubiera", "más", "libre", "competencia", "los", "precios", "bajarían"]
+
+  - id: es-economie-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["el crecimiento", ""]
+      - ["la precariedad", "precariousness"]
+      - ["el comercio", "trade"]

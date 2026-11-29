@@ -1,0 +1,72 @@
+id: es-economie-b2-04
+title: "The economy & the state"
+grammar_point: "comparar y describir tendencias: crecer un 2 %, con respecto a"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [es_recesion, es_reactivacion, es_austeridad, es_deficit, es_superavit, es_deuda_publica, es_pib, es_abastecimiento, es_especulacion, es_burbuja_inmobiliaria, es_tipo_oficial, es_banco_central, es_ayuda_estatal, es_proteccionismo, es_libre_comercio, es_arancel, es_monopolio]
+pass_threshold: 8.0
+exercises:
+  - id: es-economie-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["la recesión", "recession"]
+      - ["la reactivación", ""]
+      - ["la austeridad", "austerity"]
+      - ["el déficit", "deficit"]
+      - ["el superávit", "surplus"]
+
+  - id: es-economie-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["la deuda pública", "public debt"]
+      - ["el PIB", "GDP"]
+      - ["el tipo oficial", "key interest rate"]
+      - ["el banco central", "central bank"]
+      - ["la ayuda estatal", "state aid"]
+
+  - id: es-economie-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["el proteccionismo", "protectionism"]
+      - ["el libre comercio", "free trade"]
+      - ["el arancel", "customs tariff"]
+      - ["el monopolio", "monopoly"]
+      - ["la burbuja inmobiliaria", "housing bubble"]
+
+  - id: es-economie-b2-04.e4
+    type: mcq
+    prompt: "“El PIB creció ___ 2 % con respecto a 2025.”"
+    options: ["un", "a", "en"]
+    answer: "un"
+    explain: "A change is given with un: creció un 2 % (grew by 2 %); con respecto a = compared with."
+
+  - id: es-economie-b2-04.e5
+    type: mcq
+    prompt: "“el tipo oficial” is set by…"
+    options: ["el banco central", "el gobierno", "los accionistas"]
+    answer: "el banco central"
+    explain: "el tipo oficial = the key interest rate, set by el banco central (in the eurozone, the ECB)."
+
+  - id: es-economie-b2-04.e6
+    type: word_bank
+    prompt: "Build: “the country is in recession”"
+    tokens: ["El", "país", "está", "en", "recesión", "es"]
+    answer: ["El", "país", "está", "en", "recesión"]
+
+  - id: es-economie-b2-04.e7
+    type: translate
+    prompt: "Translate: “free trade”"
+    answer: "el libre comercio"
+    accept: ["libre comercio"]
+
+  - id: es-economie-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/austeridad-es.mp3
+    answer: "austeridad"
+    prompt: "Type the word you hear."
+
+  - id: es-economie-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["el abastecimiento", "supply"]
+      - ["la especulación", "speculation"]

@@ -1,0 +1,39 @@
+id: es-environnement-b2-03
+title: "Climate risks — gerund & participle review"
+grammar_point: "repaso del gerundio: aun + gerundio (concesión), causa y modo"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_catastrofe, es_sequia, es_inundacion, es_viaje_compartido, es_compostaje, es_energia_limpia]
+pass_threshold: 8.0
+exercises:
+  - id: es-environnement-b2-03.e1
+    type: mcq
+    prompt: "“___ la urgencia climática, algunos se niegan a actuar.” (Even while acknowledging…)"
+    options: ["Aun reconociendo", "Reconocido", "Para reconocer"]
+    answer: "Aun reconociendo"
+    explain: "aun + gerundio = even though / even while: aun reconociendo = even while acknowledging."
+
+  - id: es-environnement-b2-03.e2
+    type: translate
+    prompt: "Translate: “drought”"
+    answer: "la sequía"
+    accept: ["sequía"]
+
+  - id: es-environnement-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/inundacion-es.mp3
+    answer: "inundación"
+    prompt: "Type the word you hear."
+
+  - id: es-environnement-b2-03.e4
+    type: word_bank
+    prompt: "Build: “By composting, we reduce our waste.”"
+    tokens: ["Haciendo", "compostaje", "reducimos", "nuestros", "residuos", "hecho"]
+    answer: ["Haciendo", "compostaje", "reducimos", "nuestros", "residuos"]
+
+  - id: es-environnement-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["el viaje compartido", "ride-sharing"]
+      - ["la catástrofe", "disaster"]
+      - ["la energía limpia", "clean energy"]

@@ -1,0 +1,39 @@
+id: es-politique-b2-03
+title: "Power — strong concession"
+grammar_point: "la concesión fuerte: aun cuando + imperfecto de subjuntivo"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [es_reforma_constitucional, es_poder, es_gobierno, es_constitucion, es_abstencion, es_soberania]
+pass_threshold: 8.0
+exercises:
+  - id: es-politique-b2-03.e1
+    type: mcq
+    prompt: "“___ cambiara el poder, la constitución se mantendría.” (Even if power were to change…)"
+    options: ["Aun cuando", "A pesar de", "Gracias a"]
+    answer: "Aun cuando"
+    explain: "aun cuando (= even if) + imperfecto de subjuntivo → condicional: aun cuando cambiara…, se mantendría."
+
+  - id: es-politique-b2-03.e2
+    type: translate
+    prompt: "Translate: “the government”"
+    answer: "el gobierno"
+    accept: ["gobierno"]
+
+  - id: es-politique-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/poder-es.mp3
+    answer: "poder"
+    prompt: "Type the word you hear."
+
+  - id: es-politique-b2-03.e4
+    type: word_bank
+    prompt: "Build: “Despite the abstention, the vote is valid.”"
+    tokens: ["A", "pesar", "de", "la", "abstención", "la", "votación", "es", "válida", "aunque"]
+    answer: ["A", "pesar", "de", "la", "abstención", "la", "votación", "es", "válida"]
+
+  - id: es-politique-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["la reforma constitucional", "constitutional reform"]
+      - ["la soberanía", "sovereignty"]
+      - ["la constitución", "constitution"]

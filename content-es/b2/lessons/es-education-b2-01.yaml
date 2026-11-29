@@ -1,0 +1,73 @@
+id: es-education-b2-01
+title: "Education debates"
+grammar_point: "expresar la causa: debido a, a falta de, gracias a"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_abandono_escolar, es_asiduidad, es_excelencia, es_meritocracia, es_elitismo, es_divulgacion, es_formacion_dual, es_temario, es_evaluacion, es_supervision, es_acompanamiento, es_tutoria, es_mezcla_social, es_orientacion_profesional, es_insercion_laboral, es_saber_hacer, es_autodidacta, es_financiacion, es_desercion, es_exigencia]
+pass_threshold: 8.0
+exercises:
+  - id: es-education-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["el abandono escolar", "dropping out"]
+      - ["la asiduidad", "regular attendance"]
+      - ["la meritocracia", "meritocracy"]
+      - ["el elitismo", "elitism"]
+      - ["la divulgación", "popularization"]
+
+  - id: es-education-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["la formación dual", "work-study"]
+      - ["la supervisión", "supervision"]
+      - ["el acompañamiento", "support"]
+      - ["la tutoría", "tutoring"]
+      - ["la orientación profesional", "career guidance"]
+
+  - id: es-education-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["la mezcla social", "social mix"]
+      - ["la inserción laboral", "entry into the workforce"]
+      - ["el saber hacer", "know-how"]
+      - ["el autodidacta", "self-taught person"]
+      - ["la exigencia", "requirement"]
+
+  - id: es-education-b2-01.e4
+    type: mcq
+    prompt: "“___ a la falta de financiación, el temario se recortó.”"
+    options: ["Debido", "Gracias", "A fin"]
+    answer: "Debido"
+    explain: "debido a = due to (a neutral or negative cause); a falta de + noun = for lack of."
+
+  - id: es-education-b2-01.e5
+    type: mcq
+    prompt: "“el abandono escolar” is…"
+    options: ["dropping out of school", "a scholarship", "a school board"]
+    answer: "dropping out of school"
+    explain: "el abandono escolar = leaving school early; una beca = a scholarship."
+
+  - id: es-education-b2-01.e6
+    type: word_bank
+    prompt: "Build: “thanks to the funding, the project continues”"
+    tokens: ["Gracias", "a", "la", "financiación", "el", "proyecto", "continúa", "debido"]
+    answer: ["Gracias", "a", "la", "financiación", "el", "proyecto", "continúa"]
+
+  - id: es-education-b2-01.e7
+    type: translate
+    prompt: "Translate: “know-how”"
+    answer: "el saber hacer"
+    accept: ["saber hacer"]
+
+  - id: es-education-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/meritocracia-es.mp3
+    answer: "meritocracia"
+    prompt: "Type the word you hear."
+
+  - id: es-education-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["la excelencia", "excellence"]
+      - ["la evaluación", "assessment"]
+      - ["la deserción", "withdrawal"]

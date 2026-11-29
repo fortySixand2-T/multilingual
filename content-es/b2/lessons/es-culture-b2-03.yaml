@@ -1,0 +1,46 @@
+id: es-culture-b2-03
+title: "Cultural life — consequence & synthesis"
+grammar_point: "la consecuencia: de ahí que + subjuntivo, por consiguiente"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_pintura, es_festival, es_representacion, es_mecenazgo, es_conservacion, es_difusion]
+pass_threshold: 8.0
+exercises:
+  - id: es-culture-b2-03.e1
+    type: mcq
+    prompt: "“La entrada es gratuita; de ahí que el museo ___ a un público amplio.” (…hence the museum draws…)"
+    options: ["atraiga", "atrae", "atraerá"]
+    answer: "atraiga"
+    explain: "de ahí que (= hence, which is why) takes the subjunctive: atraiga."
+
+  - id: es-culture-b2-03.e2
+    type: translate
+    prompt: "Translate: “a painting”"
+    answer: "la pintura"
+    accept: ["pintura", "una pintura"]
+
+  - id: es-culture-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/festival-es.mp3
+    answer: "festival"
+    prompt: "Type the word you hear."
+
+  - id: es-culture-b2-03.e4
+    type: word_bank
+    prompt: "Build: “Thanks to dissemination, art reaches everyone.”"
+    tokens: ["Gracias", "a", "la", "difusión", "el", "arte", "llega", "a", "todos", "debido"]
+    answer: ["Gracias", "a", "la", "difusión", "el", "arte", "llega", "a", "todos"]
+
+  - id: es-culture-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["la representación", "performance"]
+      - ["el mecenazgo", "patronage"]
+      - ["la difusión", "dissemination"]
+
+  - id: es-culture-b2-03.e6
+    type: mcq
+    prompt: "“El museo restauró sus lienzos; ___, la conservación de las obras está garantizada.”"
+    options: ["por consiguiente", "aunque", "a menos que"]
+    answer: "por consiguiente"
+    explain: "por consiguiente = consequently (+ indicativo); aunque = although; a menos que = unless."
