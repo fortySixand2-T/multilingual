@@ -101,6 +101,8 @@ PACKS: dict[str, LanguagePack] = {
         default_accent="qc",
         id_prefix="",
         ui={
+            "brand": "TEF Prep",
+            "brand_mark": "🍁",
             "lookup_example": "e.g. épanouissement",
             "type_here": "écrivez ici…",
             "translate_here": "traduisez…",
@@ -146,6 +148,8 @@ PACKS: dict[str, LanguagePack] = {
         default_accent="es",
         id_prefix="es",
         ui={
+            "brand": "DELE Prep",
+            "brand_mark": "🇪🇸",
             "lookup_example": "e.g. madrugada",
             "type_here": "escribe aquí…",
             "translate_here": "traduce…",

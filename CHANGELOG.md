@@ -933,3 +933,6 @@
 - [2026-11-28] Modified: scripts/check_content.py — id-prefix gate now covers comprehension sets, speaking topics, writing tasks and exam blueprints (all DB keys)
 - [2026-11-28] Modified: web/src/screens/Lesson.tsx — typed-answer check treats Spanish ¿ ¡ as optional
 - [2026-11-28] Modified: web/src/screens/Lesson.test.tsx — test for optional ¿ ¡
+- [2026-11-29] Modified: app/lang/__init__.py — packs carry `brand` / `brand_mark` UI strings (TEF Prep 🍁 / DELE Prep 🇪🇸)
+- [2026-11-29] Modified: web/src/{App.tsx,screens/Login.tsx,language.tsx,api.ts} — header, login and page title read the brand from the language pack
+- [2026-11-29] Modified: tests/test_parity.py — every pack must label the same ui strings

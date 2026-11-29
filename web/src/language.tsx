@@ -11,6 +11,8 @@ export const FRENCH: Language = {
   name: "French",
   locale: "fr-CA",
   ui: {
+    brand: "TEF Prep",
+    brand_mark: "🍁",
     lookup_example: "e.g. épanouissement",
     type_here: "écrivez ici…",
     translate_here: "traduisez…",
@@ -28,7 +30,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     api
       .health()
       .then((h) => {
-        if (!cancelled && h.language) setLanguage(h.language);
+        if (!cancelled && h.language) {
+          setLanguage(h.language);
+          document.title = h.language.ui.brand;
+        }
       })
       .catch(() => {});
     return () => {

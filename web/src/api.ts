@@ -447,7 +447,7 @@ export type Language = {
   code: string;
   name: string; // English name, for UI copy: "French"
   locale: string; // BCP-47: "fr-CA"
-  ui: { lookup_example: string; type_here: string; translate_here: string; answer_here: string };
+  ui: { brand: string; brand_mark: string; lookup_example: string; type_here: string; translate_here: string; answer_here: string };
 };
 
 export const api = {

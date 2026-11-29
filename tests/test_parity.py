@@ -74,3 +74,10 @@ def test_spanish_prompts_keep_french_placeholders():
         assert es.is_file(), f"{es.relative_to(REPO_ROOT)} is missing"
         missing = marks(fr.read_text(encoding="utf-8")) - marks(es.read_text(encoding="utf-8"))
         assert not missing, f"{es.relative_to(REPO_ROOT)} drops {sorted(missing)}"
+
+
+def test_every_pack_labels_the_same_ui_strings():
+    """The SPA reads pack.ui keys by name (web/src/language.tsx), so a key one pack
+    lacks would render as blank text in that language's app."""
+    keys = {code: set(pack.ui) for code, pack in PACKS.items()}
+    assert len({frozenset(k) for k in keys.values()}) == 1, keys
