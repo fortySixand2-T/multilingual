@@ -4,7 +4,7 @@
   en: shareholder
   gender: m
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_gobernanza
   es: la gobernanza
@@ -12,7 +12,7 @@
   en: governance
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_estrategia
   es: la estrategia
@@ -20,7 +20,7 @@
   en: strategy
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_fusion
   es: la fusión
@@ -28,7 +28,7 @@
   en: merger
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_adquisicion
   es: la adquisición
@@ -36,7 +36,7 @@
   en: acquisition
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_filial
   es: la filial
@@ -44,7 +44,7 @@
   en: subsidiary
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_subcontratacion
   es: la subcontratación
@@ -52,7 +52,7 @@
   en: outsourcing
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_cadena_de_suministro
   es: la cadena de suministro
@@ -60,7 +60,7 @@
   en: supply chain
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_margen
   es: el margen
@@ -68,7 +68,7 @@
   en: margin
   gender: m
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_tesoreria
   es: la tesorería
@@ -76,7 +76,7 @@
   en: "cash flow, treasury"
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_ronda_de_financiacion
   es: la ronda de financiación
@@ -84,7 +84,7 @@
   en: fundraising round
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_empresa_emergente
   es: la empresa emergente
@@ -92,7 +92,7 @@
   en: start-up
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_activo
   es: el activo
@@ -100,7 +100,7 @@
   en: asset
   gender: m
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_pasivo
   es: el pasivo
@@ -108,7 +108,7 @@
   en: liability
   gender: m
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_auditoria
   es: la auditoría
@@ -116,7 +116,7 @@
   en: audit
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_cumplimiento_normativo
   es: el cumplimiento normativo
@@ -124,7 +124,7 @@
   en: "(regulatory) compliance"
   gender: m
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_reestructuracion
   es: la reestructuración
@@ -132,7 +132,7 @@
   en: restructuring
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_expansion
   es: la expansión
@@ -140,7 +140,7 @@
   en: expansion
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_cuota_de_mercado
   es: la cuota de mercado
@@ -148,7 +148,7 @@
   en: market share
   gender: f
   pos: noun
-  tags: [entreprise]
+  tags: [business]
 
 - id: es_posicionamiento
   es: el posicionamiento
@@ -156,4 +156,4 @@
   en: positioning
   gender: m
   pos: noun
-  tags: [entreprise]
+  tags: [business]

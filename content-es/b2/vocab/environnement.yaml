@@ -4,7 +4,7 @@
   en: energy transition
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_cambio_climatico
   es: el cambio climático
@@ -12,7 +12,7 @@
   en: climate change
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_efecto_invernadero
   es: el efecto invernadero
@@ -20,14 +20,14 @@
   en: greenhouse effect
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_renovable
   es: renovable
   ipa: renoˈbable
   en: renewable
   pos: adjective
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_sostenibilidad
   es: la sostenibilidad
@@ -35,7 +35,7 @@
   en: sustainability
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_deforestacion
   es: la deforestación
@@ -43,7 +43,7 @@
   en: deforestation
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_pesticida
   es: el pesticida
@@ -51,7 +51,7 @@
   en: pesticide
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_sobreconsumo
   es: el sobreconsumo
@@ -59,7 +59,7 @@
   en: overconsumption
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_sobriedad
   es: la sobriedad
@@ -67,7 +67,7 @@
   en: "restraint, frugality (la sobriedad energética = energy restraint)"
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_extincion
   es: la extinción
@@ -75,7 +75,7 @@
   en: extinction
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_contaminador
   es: el contaminador
@@ -85,7 +85,7 @@
   fem: la contaminadora
   fem_ipa: la kontaminaˈdoɾa
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_activismo
   es: el activismo
@@ -93,7 +93,7 @@
   en: activism
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_catastrofe
   es: la catástrofe
@@ -101,7 +101,7 @@
   en: "disaster, catastrophe"
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_sequia
   es: la sequía
@@ -109,7 +109,7 @@
   en: drought
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_inundacion
   es: la inundación
@@ -117,7 +117,7 @@
   en: flood
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_viaje_compartido
   es: el viaje compartido
@@ -125,7 +125,7 @@
   en: "ride-sharing, carpooling"
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_compostaje
   es: el compostaje
@@ -133,7 +133,7 @@
   en: composting
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_energia_limpia
   es: la energía limpia
@@ -141,7 +141,7 @@
   en: "clean energy, green energy"
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_dioxido_de_carbono
   es: el dióxido de carbono
@@ -149,7 +149,7 @@
   en: "carbon dioxide (CO2)"
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_neutralidad_de_carbono
   es: la neutralidad de carbono
@@ -157,7 +157,7 @@
   en: carbon neutrality
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_mitigacion
   es: la mitigación
@@ -165,7 +165,7 @@
   en: mitigation
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_agua_potable
   es: el agua potable
@@ -173,7 +173,7 @@
   en: drinking water
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_cuenca_hidrografica
   es: la cuenca hidrográfica
@@ -181,7 +181,7 @@
   en: "river basin, watershed"
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_humedal
   es: el humedal
@@ -189,7 +189,7 @@
   en: wetland
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_area_protegida
   es: el área protegida
@@ -197,7 +197,7 @@
   en: protected area
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_reforestacion
   es: la reforestación
@@ -205,7 +205,7 @@
   en: reforestation
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_combustible_fosil
   es: el combustible fósil
@@ -213,7 +213,7 @@
   en: fossil fuel
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_energia_hidroelectrica
   es: la energía hidroeléctrica
@@ -221,7 +221,7 @@
   en: hydroelectric power
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_aerogenerador
   es: el aerogenerador
@@ -229,7 +229,7 @@
   en: wind turbine
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_geotermia
   es: la geotermia
@@ -237,7 +237,7 @@
   en: geothermal energy
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_envase_retornable
   es: el envase retornable
@@ -245,7 +245,7 @@
   en: "returnable (deposit) container"
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_vertedero
   es: el vertedero
@@ -253,7 +253,7 @@
   en: "landfill (site)"
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_valorizacion
   es: la valorización
@@ -261,7 +261,7 @@
   en: "recovery, repurposing (of waste)"
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_isla_de_calor
   es: la isla de calor
@@ -269,7 +269,7 @@
   en: heat island
   gender: f
   pos: noun
-  tags: [environnement]
+  tags: [environment]
 
 - id: es_permafrost
   es: el permafrost
@@ -277,4 +277,4 @@
   en: permafrost
   gender: m
   pos: noun
-  tags: [environnement]
+  tags: [environment]

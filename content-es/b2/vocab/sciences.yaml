@@ -4,14 +4,14 @@
   en: artificial intelligence
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_digital
   es: digital
   ipa: dixiˈtal
   en: digital
   pos: adjective
-  tags: [sciences]
+  tags: [science]
 
 - id: es_dato
   es: el dato
@@ -19,7 +19,7 @@
   en: "(piece of) data (los datos = data)"
   gender: m
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_algoritmo
   es: el algoritmo
@@ -27,7 +27,7 @@
   en: algorithm
   gender: m
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_innovacion
   es: la innovación
@@ -35,7 +35,7 @@
   en: innovation
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_dispositivo_conectado
   es: el dispositivo conectado
@@ -43,7 +43,7 @@
   en: connected device
   gender: m
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_ciberseguridad
   es: la ciberseguridad
@@ -51,7 +51,7 @@
   en: cybersecurity
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_privacidad
   es: la privacidad
@@ -59,7 +59,7 @@
   en: privacy
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_etica
   es: la ética
@@ -67,7 +67,7 @@
   en: ethics
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_automatizacion
   es: la automatización
@@ -75,7 +75,7 @@
   en: automation
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_software
   es: el software
@@ -83,7 +83,7 @@
   en: software
   gender: m
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_usuario
   es: el usuario
@@ -93,7 +93,7 @@
   fem: la usuaria
   fem_ipa: la uˈswaɾja
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_hallazgo
   es: el hallazgo
@@ -101,7 +101,7 @@
   en: "discovery, finding"
   gender: m
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_experimentacion
   es: la experimentación
@@ -109,7 +109,7 @@
   en: experimentation
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_fiabilidad
   es: la fiabilidad
@@ -117,7 +117,7 @@
   en: "reliability (Latin America: la confiabilidad)"
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_dependencia
   es: la dependencia
@@ -125,7 +125,7 @@
   en: "dependence, reliance"
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_robotica
   es: la robótica
@@ -133,7 +133,7 @@
   en: robotics
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]
 
 - id: es_vigilancia
   es: la vigilancia
@@ -141,4 +141,4 @@
   en: "surveillance, monitoring"
   gender: f
   pos: noun
-  tags: [sciences]
+  tags: [science]

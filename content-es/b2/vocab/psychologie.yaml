@@ -4,7 +4,7 @@
   en: anxiety
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_depresion
   es: la depresión
@@ -12,7 +12,7 @@
   en: depression
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_desgaste_profesional
   es: el desgaste profesional
@@ -20,7 +20,7 @@
   en: burnout
   gender: m
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_resiliencia
   es: la resiliencia
@@ -28,7 +28,7 @@
   en: resilience
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_autoestima
   es: la autoestima
@@ -36,7 +36,7 @@
   en: self-esteem
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_empatia
   es: la empatía
@@ -44,7 +44,7 @@
   en: empathy
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_terapia
   es: la terapia
@@ -52,7 +52,7 @@
   en: therapy
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_psicologo
   es: el psicólogo
@@ -60,7 +60,7 @@
   en: "psychologist (la psicóloga = female psychologist)"
   gender: m
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_trastorno
   es: el trastorno
@@ -68,7 +68,7 @@
   en: disorder
   gender: m
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_fobia
   es: la fobia
@@ -76,7 +76,7 @@
   en: phobia
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_negacion
   es: la negación
@@ -84,7 +84,7 @@
   en: denial
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_emocion
   es: la emoción
@@ -92,7 +92,7 @@
   en: emotion
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_comportamiento
   es: el comportamiento
@@ -100,7 +100,7 @@
   en: behaviour
   gender: m
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_percepcion
   es: la percepción
@@ -108,7 +108,7 @@
   en: perception
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_conciencia
   es: la conciencia
@@ -116,7 +116,7 @@
   en: "awareness, conscience"
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_inconsciente
   es: el inconsciente
@@ -124,7 +124,7 @@
   en: the unconscious
   gender: m
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_trauma
   es: el trauma
@@ -132,7 +132,7 @@
   en: trauma
   gender: m
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_carga_mental
   es: la carga mental
@@ -140,7 +140,7 @@
   en: mental load
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_atencion_plena
   es: la atención plena
@@ -148,7 +148,7 @@
   en: mindfulness
   gender: f
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]
 
 - id: es_afrontamiento
   es: el afrontamiento
@@ -156,4 +156,4 @@
   en: coping
   gender: m
   pos: noun
-  tags: [psychologie]
+  tags: [psychology]

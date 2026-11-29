@@ -4,7 +4,7 @@
   en: urban planning
   gender: m
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_movilidad
   es: la movilidad
@@ -12,7 +12,7 @@
   en: mobility
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_atasco
   es: el atasco
@@ -20,7 +20,7 @@
   en: "traffic jam (Latin America: el embotellamiento, el trancón)"
   gender: m
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_periferia
   es: la periferia
@@ -28,7 +28,7 @@
   en: outskirts
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_acondicionamiento
   es: el acondicionamiento
@@ -36,7 +36,7 @@
   en: "development, fitting-out (of a public space)"
   gender: m
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_densidad
   es: la densidad
@@ -44,7 +44,7 @@
   en: density
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_peaton
   es: el peatón
@@ -54,7 +54,7 @@
   fem: la peatona
   fem_ipa: la peaˈtona
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_infraestructura
   es: la infraestructura
@@ -62,7 +62,7 @@
   en: infrastructure
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_gentrificacion
   es: la gentrificación
@@ -70,7 +70,7 @@
   en: gentrification
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_vivienda_de_proteccion_oficial
   es: la vivienda de protección oficial
@@ -78,7 +78,7 @@
   en: "social housing (Spain: la VPO)"
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_transporte_publico
   es: el transporte público
@@ -86,7 +86,7 @@
   en: public transport
   gender: m
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_via_publica
   es: la vía pública
@@ -94,7 +94,7 @@
   en: "public roads, the street"
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_metropoli
   es: la metrópoli
@@ -102,7 +102,7 @@
   en: metropolis
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_dispersion_urbana
   es: la dispersión urbana
@@ -110,7 +110,7 @@
   en: urban sprawl
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_regeneracion_urbana
   es: la regeneración urbana
@@ -118,7 +118,7 @@
   en: urban regeneration
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_carril_bici
   es: el carril bici
@@ -126,7 +126,7 @@
   en: "cycle lane, bike path (Latin America: la ciclovía)"
   gender: m
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_congestion
   es: la congestión
@@ -134,7 +134,7 @@
   en: congestion
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]
 
 - id: es_zona_verde
   es: la zona verde
@@ -142,4 +142,4 @@
   en: "green space, park area"
   gender: f
   pos: noun
-  tags: [ville]
+  tags: [city]

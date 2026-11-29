@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { api, Readiness as ReadinessData } from "../api";
+import { useLanguage } from "../language";
 
 // Per-skill CLB readiness from finished mock exams: a bar per skill toward the
 // CLB 7 goal, the weakest skill highlighted with a nudge to practise it, and each
@@ -14,6 +15,7 @@ const SKILLS: { key: string; label: string; to: string }[] = [
 
 export default function Readiness() {
   const nav = useNavigate();
+  const { ui } = useLanguage();
   const [data, setData] = useState<ReadinessData | null>(null);
   const [error, setError] = useState("");
 
@@ -29,7 +31,7 @@ export default function Readiness() {
       <div>
         <h1>Exam readiness</h1>
         <div className="card center">
-          <p>Finish a mock exam to see your per-skill CLB estimate and where to focus.</p>
+          <p>Finish a mock exam to see your per-skill {ui.estimate} and where to focus.</p>
           <button className="btn" onClick={() => nav("/exam")}>Go to Mock exams</button>
         </div>
       </div>
@@ -43,13 +45,13 @@ export default function Readiness() {
     <div>
       <h1>Exam readiness</h1>
       <p className="muted" style={{ marginTop: -10 }}>
-        Estimated from {data.attempts} finished mock{data.attempts > 1 ? "s" : ""} — best CLB per
-        skill toward the CLB {target} goal. Estimate only, not an official TEF result.
+        Estimated from {data.attempts} finished mock{data.attempts > 1 ? "s" : ""} — best {ui.scale} per
+        skill toward the {ui.scale} {target} goal. Estimate only, not an official {ui.exam} result.
       </p>
 
       <div className="card">
         <div className="node-title">
-          {data.target_met ? `🎉 On target — overall CLB ${data.overall}` : `Overall CLB ${data.overall ?? "—"} / ${target}`}
+          {data.target_met ? `🎉 On target — overall ${ui.scale} ${data.overall}` : `Overall ${ui.scale} ${data.overall ?? "—"} / ${target}`}
         </div>
         {data.weakest_skill && !data.target_met && (
           <div className="node-sub">
@@ -70,7 +72,7 @@ export default function Readiness() {
               </div>
               <div className="grow" />
               <div className="node-sub">
-                best CLB {r.best}
+                best {ui.scale} {r.best}
                 {r.recent !== r.best && <> · recent {r.recent}</>}
                 {r.trend.length > 1 && <> · trend {r.trend.join("→")}</>}
               </div>

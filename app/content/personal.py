@@ -43,11 +43,13 @@ def normalize_lemma(fr: str) -> str:
 
 
 def slugify(fr: str) -> str:
-    """ASCII lowercase id from a French lemma (café -> cafe). Same convention as the
+    """ASCII lowercase id from a lemma (café -> cafe, año -> anho). Same convention as the
     content ids and scripts/import_anki, so a personal 'chat' and a global 'chat' share
     a slug — the `uv:` prefix is what keeps their card keys distinct."""
+    # ñ is a letter of its own (año is not ano): spell it "nh" before accents are folded.
+    fr = unicodedata.normalize("NFC", fr).lower().replace("ñ", "nh")
     ascii_ = "".join(c for c in unicodedata.normalize("NFD", fr) if unicodedata.category(c) != "Mn")
-    return re.sub(r"[^a-z0-9]+", "_", ascii_.lower()).strip("_")
+    return re.sub(r"[^a-z0-9]+", "_", ascii_).strip("_")
 
 
 def clamp_slug(slug: str, size: int) -> str:

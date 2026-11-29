@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 import { api, BoardMember } from "../api";
+import { useLanguage } from "../language";
 
 export default function GroupBoard() {
+  const { ui } = useLanguage();
   const [members, setMembers] = useState<BoardMember[] | null>(null);
   const [error, setError] = useState("");
 
@@ -15,7 +17,7 @@ export default function GroupBoard() {
   return (
     <div>
       <h1>Group board</h1>
-      <p className="muted" style={{ marginTop: -10 }}>Everyone pulling toward CLB 7 together.</p>
+      <p className="muted" style={{ marginTop: -10 }}>Everyone pulling toward {ui.scale} 7 together.</p>
       <div className="card" style={{ padding: 0, overflow: "hidden" }}>
         {members.length === 0 && <div className="row muted">No one's earned XP yet — be first!</div>}
         {members.map((m, i) => (

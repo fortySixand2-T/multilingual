@@ -95,6 +95,9 @@ export default function WritingTask() {
   );
 }
 
+// The 1-12 band, read as the CEFR level it is aligned to (see the grader prompt).
+const CEFR = ["A1", "A1", "A1", "A2", "B1", "B1", "B2", "B2", "C1", "C1", "C2", "C2"];
+
 function Feedback({
   task,
   grade,
@@ -106,13 +109,16 @@ function Feedback({
   feedback: WritingFeedback;
   onEdit: () => void;
 }) {
+  const { ui } = useLanguage();
   const clb = feedback.clb_estimate;
   return (
     <div>
       <div className="card center stack">
         <div style={{ fontSize: 14 }} className="muted">Estimated level</div>
-        <div style={{ fontSize: 44, fontWeight: 800, color: clbColor(clb) }}>CLB {clb}</div>
-        <div className="muted">{clb >= 7 ? "≈ B2 — target reached 🎯" : "target: CLB 7 (≈ B2)"}</div>
+        <div style={{ fontSize: 44, fontWeight: 800, color: clbColor(clb) }}>{ui.scale} {clb}</div>
+        <div className="muted">
+          {!ui.goal_label ? `≈ ${CEFR[clb - 1]}` : clb >= 7 ? "≈ B2 — target reached 🎯" : ui.goal_label}
+        </div>
         <div className="btn-row center" style={{ justifyContent: "center" }}>
           <span className="pill">{grade.word_count} words</span>
           {grade.meets_min_words === false && <span className="pill" style={{ color: "var(--coral)" }}>below min length</span>}

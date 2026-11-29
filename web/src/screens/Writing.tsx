@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { api, WritingTaskSummary } from "../api";
+import { useLanguage } from "../language";
 import { useLevel } from "../level";
 
 const SECTION_LABEL: Record<string, string> = {
@@ -13,6 +14,7 @@ export default function Writing() {
   const { level } = useLevel();
   const [tasks, setTasks] = useState<WritingTaskSummary[] | null>(null);
   const [error, setError] = useState("");
+  const { ui } = useLanguage();
 
   useEffect(() => {
     setTasks(null);
@@ -27,7 +29,7 @@ export default function Writing() {
     <div>
       <h1>Writing</h1>
       <p className="muted" style={{ marginTop: -10 }}>
-        Write a response and get rubric feedback with a CLB estimate.
+        Write a response and get rubric feedback with a {ui.estimate}.
       </p>
 
       {(["A", "B"] as const).map((section) => {

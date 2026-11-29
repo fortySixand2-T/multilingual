@@ -4,7 +4,7 @@
   en: "society; company (una sociedad anónima = a public limited company)"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_sector
   es: el sector
@@ -12,7 +12,7 @@
   en: sector
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_beneficio
   es: el beneficio
@@ -20,7 +20,7 @@
   en: "profit (los beneficios = profits)"
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_alza
   es: el alza
@@ -28,7 +28,7 @@
   en: "rise, increase (al alza = rising)"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_descenso
   es: el descenso
@@ -36,7 +36,7 @@
   en: "fall, decrease"
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_venta
   es: la venta
@@ -44,7 +44,7 @@
   en: "sale (las ventas = sales)"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_cifra
   es: la cifra
@@ -52,7 +52,7 @@
   en: "figure, number"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_tasa
   es: la tasa
@@ -60,7 +60,7 @@
   en: "rate (la tasa de paro = the unemployment rate)"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_valor
   es: el valor
@@ -68,7 +68,7 @@
   en: value
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_informe
   es: el informe
@@ -76,7 +76,7 @@
   en: report
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_produccion
   es: la producción
@@ -84,7 +84,7 @@
   en: production
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_grupo
   es: el grupo
@@ -92,7 +92,7 @@
   en: "group (un grupo empresarial = a business group)"
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_cuota
   es: la cuota
@@ -100,7 +100,7 @@
   en: "share, portion (la cuota de mercado = market share)"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_pais
   es: el país
@@ -108,7 +108,7 @@
   en: country
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_mundo
   es: el mundo
@@ -116,7 +116,7 @@
   en: world
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_situacion
   es: la situación
@@ -124,7 +124,7 @@
   en: situation
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_cuestion
   es: la cuestión
@@ -132,7 +132,7 @@
   en: "question, issue, matter"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_ejemplo
   es: el ejemplo
@@ -140,7 +140,7 @@
   en: example
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_efecto
   es: el efecto
@@ -148,7 +148,7 @@
   en: effect
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_supuesto
   es: el supuesto
@@ -156,7 +156,7 @@
   en: "case, assumption (en el supuesto de que = in the event that)"
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_termino
   es: el término
@@ -164,7 +164,7 @@
   en: "term (a word; a time limit)"
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_inicio
   es: el inicio
@@ -172,7 +172,7 @@
   en: "beginning, start"
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_razon
   es: la razón
@@ -180,7 +180,7 @@
   en: reason
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_cantidad
   es: la cantidad
@@ -188,7 +188,7 @@
   en: "quantity, number, amount"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_desenlace
   es: el desenlace
@@ -196,7 +196,7 @@
   en: "outcome, ending"
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_accion
   es: la acción
@@ -204,7 +204,7 @@
   en: "action; share (in a company)"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_calidad
   es: la calidad
@@ -212,7 +212,7 @@
   en: quality
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_coyuntura
   es: la coyuntura
@@ -220,7 +220,7 @@
   en: "juncture, (economic) climate, circumstances"
   gender: f
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_servicio
   es: el servicio
@@ -228,32 +228,32 @@
   en: service
   gender: m
   pos: noun
-  tags: [actualite]
+  tags: [news]
 
 - id: es_economico
   es: económico
   ipa: ekoˈnomiko
   en: economic
   pos: adjective
-  tags: [actualite]
+  tags: [news]
 
 - id: es_politico
   es: político
   ipa: poˈlitiko
   en: political
   pos: adjective
-  tags: [actualite]
+  tags: [news]
 
 - id: es_en_particular
   es: en particular
   ipa: en paɾtikuˈlaɾ
   en: "in particular, notably"
   pos: adverb
-  tags: [actualite]
+  tags: [news]
 
 - id: es_aun_asi
   es: aun así
   ipa: awn aˈsi
   en: "even so, nevertheless"
   pos: adverb
-  tags: [actualite]
+  tags: [news]

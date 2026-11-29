@@ -151,3 +151,43 @@ def test_french_lexicon_still_loads():
 def test_pack_levels_come_from_the_content_tree():
     assert PACKS["fr"].levels == ["a1", "a2", "b1", "b2"]
     assert PACKS["fr"].cross_level_exams == ["tef"]
+
+
+def test_spanish_vocab_review_strips_spanish_articles_and_names_no_french_word(spanish):
+    """QA 1194/1196: el/los/las/una cards must normalise like the bare lemma."""
+    from app.speech.vocab_review import _extract_system, _norm
+
+    assert [_norm(w) for w in ("el abogado", "las abejas", "una alfombra")] == [
+        "abogado",
+        "abejas",
+        "alfombra",
+    ]
+    assert "mot" not in _extract_system(spanish.name)
+
+
+def test_french_vocab_review_still_strips_french_articles():
+    from app.speech.vocab_review import _norm
+
+    assert [_norm(w) for w in ("le chat", "de la bière", "l'été", "du pain")] == [
+        "chat",
+        "bière",
+        "été",
+        "pain",
+    ]
+
+
+def test_spanish_prompts_cover_tarea_a_roleplay_wrong_language_and_task_level(spanish):
+    """QA 1195/1193/1253: prompt rules, es files only."""
+    examiner = _text(APP / "speech/prompts/es/examiner.md")
+    assert "answer their questions directly" in examiner and "usted" in examiner
+    grader = _text(APP / "assessment/prompts/es/writing_grader.md")
+    assert "Wrong language" in grader and "not in Spanish" in grader
+    assert "target." not in grader and "B2 level" not in grader
+
+
+def test_exam_note_names_the_packs_exam(spanish):
+    from app.exam.clb import aggregate_report
+
+    assert (
+        aggregate_report({"reading": 5})["note"] == "Estimate only — not an official DELE result."
+    )

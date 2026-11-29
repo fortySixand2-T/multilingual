@@ -9,10 +9,12 @@ import {
   ExamSectionResult,
 } from "../api";
 import { DIPLOMA_FORMATS, DIPLOMAS, diplomaOfId, isDiploma, isDiplomaReport } from "../diplomas";
+import { useLanguage } from "../language";
 import { useLevel } from "../level";
 
 export default function Exam() {
   const { level } = useLevel();
+  const { ui } = useLanguage();
   // The TEF Canada mock is one exam for every level; diplomas + level practice are per level.
   const [tefMocks, setTefMocks] = useState<ExamBlueprintSummary[]>([]);
   const [blueprints, setBlueprints] = useState<ExamBlueprintSummary[]>([]);
@@ -104,7 +106,7 @@ export default function Exam() {
           Practice each section (opens in a new tab), then record your result.{" "}
           {diploma
             ? `Each ${diploma.section} is marked /25 — you pass with ${diploma.rule}.`
-            : "Finish for your CLB estimate."}
+            : `Finish for your ${ui.estimate}.`}
         </p>
         <div className="stack">
           {attempt.blueprint.sections.map((s) => (
@@ -125,7 +127,7 @@ export default function Exam() {
             ? "Record every section to finish"
             : diploma
               ? `Finish & see ${diploma.name} result`
-              : "Finish & see CLB report"}
+              : `Finish & see ${ui.scale} report`}
         </button>
         {error && <div className="feedback no" style={{ marginTop: 12 }}>{error}</div>}
       </div>
@@ -167,7 +169,7 @@ export default function Exam() {
       <MockList
         icon="📝"
         title="Level practice"
-        sub={`TEF-style sections using ${level.toUpperCase()} material · CLB estimate`}
+        sub={`${ui.exam}-style sections using ${level.toUpperCase()} material · ${ui.estimate}`}
         mocks={blueprints.filter((b) => !isDiploma(b.format))}
         onStart={start}
       />
@@ -268,6 +270,7 @@ function SectionRow({
   recorded: boolean;
   onRecord: (body: ExamSectionResult) => Promise<void>;
 }) {
+  const { ui } = useLanguage();
   const isComprehension = section.skill === "reading" || section.skill === "listening";
   const [correct, setCorrect] = useState("");
   const [total, setTotal] = useState("");
@@ -307,17 +310,17 @@ function SectionRow({
         <div className="btn-row" style={{ marginTop: 12, alignItems: "center" }}>
           {isComprehension ? (
             <>
-              <input className="text-input" style={{ width: 80 }} placeholder="correct" value={correct} onChange={(e) => setCorrect(e.target.value)} />
+              <input className="text-input" style={{ width: 96 }} placeholder="correct" value={correct} onChange={(e) => setCorrect(e.target.value)} />
               <span className="muted">/</span>
-              <input className="text-input" style={{ width: 80 }} placeholder="total" value={total} onChange={(e) => setTotal(e.target.value)} />
+              <input className="text-input" style={{ width: 96 }} placeholder="total" value={total} onChange={(e) => setTotal(e.target.value)} />
             </>
           ) : diploma ? (
             <>
-              <input className="text-input" style={{ width: 80 }} placeholder="points" inputMode="decimal" value={score} onChange={(e) => setScore(e.target.value)} />
+              <input className="text-input" style={{ width: 96 }} placeholder="points" inputMode="decimal" value={score} onChange={(e) => setScore(e.target.value)} />
               <span className="muted">/ 25</span>
             </>
           ) : (
-            <label className="muted">CLB&nbsp;
+            <label className="muted">{ui.scale}&nbsp;
               <select className="text-input" style={{ width: "auto", display: "inline-block" }} value={clb} onChange={(e) => setClb(e.target.value)}>
                 {Array.from({ length: 12 }, (_, i) => i + 1).map((n) => <option key={n} value={n}>{n}</option>)}
               </select>
@@ -331,9 +334,10 @@ function SectionRow({
 }
 
 function ReportCard({ report, compact = false }: { report: ExamReport; compact?: boolean }) {
+  const { ui } = useLanguage();
   const diploma = isDiplomaReport(report);
   const good = diploma ? report.passed : report.target_met;
-  const headline = diploma ? `${report.total} / ${report.max}` : `CLB ${report.overall ?? "—"}`;
+  const headline = diploma ? `${report.total} / ${report.max}` : `${ui.scale} ${report.overall ?? "—"}`;
   return (
     <div className={compact ? "" : "card stack center"}>
       {!compact && (
@@ -347,7 +351,7 @@ function ReportCard({ report, compact = false }: { report: ExamReport; compact?:
       <div className="btn-row" style={{ justifyContent: compact ? "flex-start" : "center", flexWrap: "wrap", marginTop: 6 }}>
         {Object.entries(report.per_skill).map(([skill, v]) => (
           <span key={skill} className="pill" style={{ textTransform: "capitalize" }}>
-            {skill}: {diploma ? `${v}/25` : `CLB ${v}`}
+            {skill}: {diploma ? `${v}/25` : `${ui.scale} ${v}`}
           </span>
         ))}
         {compact && (

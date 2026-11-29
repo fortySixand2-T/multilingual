@@ -4,7 +4,7 @@
   en: colonization
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_descolonizacion
   es: la descolonización
@@ -12,7 +12,7 @@
   en: decolonization
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_revolucion
   es: la revolución
@@ -20,7 +20,7 @@
   en: revolution
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_conquista
   es: la conquista
@@ -28,7 +28,7 @@
   en: conquest
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_tratado
   es: el tratado
@@ -36,7 +36,7 @@
   en: treaty
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_referendum
   es: el referéndum
@@ -44,7 +44,7 @@
   en: referendum
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_monarquia
   es: la monarquía
@@ -52,7 +52,7 @@
   en: monarchy
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_republica
   es: la república
@@ -60,7 +60,7 @@
   en: republic
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_imperio
   es: el imperio
@@ -68,7 +68,7 @@
   en: empire
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_siglo
   es: el siglo
@@ -76,7 +76,7 @@
   en: century
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_epoca
   es: la época
@@ -84,7 +84,7 @@
   en: era
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_vestigio
   es: el vestigio
@@ -92,7 +92,7 @@
   en: "remains, relic"
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_hemeroteca
   es: la hemeroteca
@@ -100,7 +100,7 @@
   en: "newspaper archive, periodicals library"
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_conmemoracion
   es: la conmemoración
@@ -108,7 +108,7 @@
   en: commemoration
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_memoria_colectiva
   es: la memoria colectiva
@@ -116,7 +116,7 @@
   en: collective memory
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_antepasado
   es: el antepasado
@@ -124,7 +124,7 @@
   en: ancestor
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_cronologia
   es: la cronología
@@ -132,7 +132,7 @@
   en: timeline
   gender: f
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_relato_nacional
   es: el relato nacional
@@ -140,7 +140,7 @@
   en: national narrative
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_revisionismo
   es: el revisionismo
@@ -148,7 +148,7 @@
   en: revisionism
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]
 
 - id: es_indigena
   es: el indígena
@@ -156,4 +156,4 @@
   en: "Indigenous person (los pueblos indígenas = Indigenous peoples)"
   gender: m
   pos: noun
-  tags: [histoire]
+  tags: [history]

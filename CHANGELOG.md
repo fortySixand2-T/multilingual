@@ -937,3 +937,27 @@
 - [2026-11-29] Modified: web/src/{App.tsx,screens/Login.tsx,language.tsx,api.ts} — header, login and page title read the brand from the language pack
 - [2026-11-29] Modified: tests/test_parity.py — every pack must label the same ui strings
 - [2026-11-29] Modified: Dockerfile — strip multi-codepoint phonemes from Piper voice configs (es_ES-davefx crashed piper 2023.11) and smoke-synthesize every voice at build time
+- [2026-11-29] Created: qa/rounds/066-plan.md — Spanish (DELE) instance QA round plan
+- [2026-11-29] Modified: qa/issues/1193-1196,1210-1216,1230-1235,1250-1257 — Added Triage blocks and set status (round 066)
+- [2026-11-29] Modified: app/lang/__init__.py — review_articles, readiness_counts_diplomas fields; ui keys exam/scale/estimate/goal_label (qa 1194, 1252, 1253, 1254)
+- [2026-11-29] Modified: app/speech/vocab_review.py — strip the pack's articles; neutral extraction example (qa 1194, 1196)
+- [2026-11-29] Modified: app/speech/api.py — vocab-review docstring no longer says French (qa 1196)
+- [2026-11-29] Modified: app/speech/prompts/es/examiner.md — Tarea A answers in role, one register (qa 1195)
+- [2026-11-29] Modified: app/assessment/prompts/es/writing_grader.md — wrong-language rule; no B2-target claim (qa 1193, 1253)
+- [2026-11-29] Modified: app/content/personal.py — slugify keeps ñ distinct (qa 1230)
+- [2026-11-29] Modified: app/content/api.py — /content/path returns lesson_titles for prefixed-id packs (qa 1250)
+- [2026-11-29] Modified: app/api/health.py — language.has_lexicon (qa 1251)
+- [2026-11-29] Modified: app/exam/clb.py — pack-aware exam note, band_from_points (qa 1252, 1254)
+- [2026-11-29] Modified: app/exam/api.py — readiness counts diploma attempts for packs that opt in (qa 1254)
+- [2026-11-29] Modified: scripts/check_content.py — flag match_pairs rows sharing right-hand text (qa 1215)
+- [2026-11-29] Modified: content-es/b1/lessons/es-environnement-b1-02.yaml, es-ideas-b1-03.yaml — distinct glosses (qa 1215)
+- [2026-11-29] Modified: content-es/b2/vocab/*.yaml — English tag names (qa 1255)
+- [2026-11-29] Modified: tests/test_lang_backend.py, test_personal_vocab.py, test_progress.py, test_exam.py, test_content_invariants.py — tests for qa 1193-1196, 1215, 1230, 1250, 1252, 1254
+- [2026-11-29] Modified: web/src/screens/Lesson.tsx — closing . ? ! optional in typed answers (qa 1213)
+- [2026-11-29] Modified: web/src/screens/Path.tsx, api.ts — show lesson titles (qa 1250)
+- [2026-11-29] Modified: web/src/Credits.tsx, language.tsx — Lexique credit only with a lexicon (qa 1251)
+- [2026-11-29] Modified: web/src/screens/{Exam,Readiness,Writing,WritingTask,GroupBoard}.tsx — scale/exam wording from the language pack; CEFR level on Spanish writing result (qa 1252, 1253)
+- [2026-11-29] Modified: web/src/screens/Decks.tsx — hide empty Verbs section (qa 1255)
+- [2026-11-29] Modified: web/src/screens/Exam.tsx — wider record inputs (qa 1256)
+- [2026-11-29] Modified: web/src/**/*.test.tsx — tests for qa 1213, 1250, 1251, 1255
+- [2026-11-29] Modified: qa/issues/1193,1194,1195,1196,1213,1215,1230,1250-1256 — status done with Fix lines

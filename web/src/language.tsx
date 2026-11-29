@@ -17,7 +17,12 @@ export const FRENCH: Language = {
     type_here: "écrivez ici…",
     translate_here: "traduisez…",
     answer_here: "Écrivez votre réponse ici…",
+    exam: "TEF",
+    scale: "CLB",
+    estimate: "CLB estimate",
+    goal_label: "target: CLB 7 (≈ B2)",
   },
+  has_lexicon: true,
 };
 
 const Ctx = createContext<Language>(FRENCH);

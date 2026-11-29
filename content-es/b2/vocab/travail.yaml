@@ -4,7 +4,7 @@
   en: entrepreneurship
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_gestion
   es: la gestión
@@ -12,7 +12,7 @@
   en: management
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_captacion_de_talento
   es: la captación de talento
@@ -20,7 +20,7 @@
   en: "talent acquisition, recruitment"
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_cualificacion
   es: la cualificación
@@ -28,7 +28,7 @@
   en: "qualification (Latin America: la calificación)"
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_penosidad
   es: la penosidad
@@ -36,7 +36,7 @@
   en: "hardship (of a job)"
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_acoso_laboral
   es: el acoso laboral
@@ -44,7 +44,7 @@
   en: workplace harassment
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_reconocimiento
   es: el reconocimiento
@@ -52,7 +52,7 @@
   en: recognition
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_flexibilidad
   es: la flexibilidad
@@ -60,7 +60,7 @@
   en: flexibility
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_competitividad
   es: la competitividad
@@ -68,7 +68,7 @@
   en: competitiveness
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_gratificacion
   es: la gratificación
@@ -76,7 +76,7 @@
   en: bonus
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_excedencia
   es: la excedencia
@@ -84,7 +84,7 @@
   en: "leave of absence (from a job)"
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_escasez
   es: la escasez
@@ -92,7 +92,7 @@
   en: shortage
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_recualificacion
   es: la recualificación
@@ -100,7 +100,7 @@
   en: reskilling
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_absentismo
   es: el absentismo
@@ -108,7 +108,7 @@
   en: "absenteeism (Latin America: el ausentismo)"
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_rendimiento
   es: el rendimiento
@@ -116,7 +116,7 @@
   en: "output, performance, yield"
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_directivo
   es: el directivo
@@ -126,7 +126,7 @@
   fem: la directiva
   fem_ipa: la diɾekˈtiba
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_movilidad_laboral
   es: la movilidad laboral
@@ -134,7 +134,7 @@
   en: job mobility
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_sindicalismo
   es: el sindicalismo
@@ -142,7 +142,7 @@
   en: trade unionism
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_falta_de_personal
   es: la falta de personal
@@ -150,7 +150,7 @@
   en: understaffing
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_sobrecarga_de_trabajo
   es: la sobrecarga de trabajo
@@ -158,7 +158,7 @@
   en: work overload
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_conciliacion_laboral
   es: la conciliación laboral
@@ -166,7 +166,7 @@
   en: work-life balance
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_igualdad_salarial
   es: la igualdad salarial
@@ -174,7 +174,7 @@
   en: equal pay
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_techo_de_cristal
   es: el techo de cristal
@@ -182,7 +182,7 @@
   en: "glass ceiling (Latin America: el techo de vidrio)"
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_precarizacion
   es: la precarización
@@ -190,7 +190,7 @@
   en: growing job insecurity
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_uberizacion
   es: la uberización
@@ -198,7 +198,7 @@
   en: gig-economy shift
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_subcontratista
   es: el subcontratista
@@ -206,7 +206,7 @@
   en: subcontractor
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_polivalencia
   es: la polivalencia
@@ -214,7 +214,7 @@
   en: versatility
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_retencion_de_talento
   es: la retención de talento
@@ -222,7 +222,7 @@
   en: staff retention
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_rotacion_de_personal
   es: la rotación de personal
@@ -230,7 +230,7 @@
   en: staff turnover
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_clima_laboral
   es: el clima laboral
@@ -238,7 +238,7 @@
   en: workplace atmosphere
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_medicina_del_trabajo
   es: la medicina del trabajo
@@ -246,7 +246,7 @@
   en: occupational health
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_accidente_laboral
   es: el accidente laboral
@@ -254,7 +254,7 @@
   en: workplace accident
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_conflicto_laboral
   es: el conflicto laboral
@@ -262,7 +262,7 @@
   en: labour dispute
   gender: m
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_negociacion_colectiva
   es: la negociación colectiva
@@ -270,7 +270,7 @@
   en: collective bargaining
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]
 
 - id: es_huelga
   es: la huelga
@@ -278,4 +278,4 @@
   en: strike
   gender: f
   pos: noun
-  tags: [travail]
+  tags: [work]

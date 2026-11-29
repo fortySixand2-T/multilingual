@@ -185,6 +185,8 @@ export type PathView = {
   units: Unit[];
   passed_lessons: string[];
   waived_lessons: string[];
+  // Lesson id -> title, for packs whose ids aren't readable ("es-greetings-01"); empty for French.
+  lesson_titles?: Record<string, string>;
 };
 export type Exercise = Record<string, any> & { id: string; type: string };
 export type Lesson = {
@@ -447,7 +449,13 @@ export type Language = {
   code: string;
   name: string; // English name, for UI copy: "French"
   locale: string; // BCP-47: "fr-CA"
-  ui: { brand: string; brand_mark: string; lookup_example: string; type_here: string; translate_here: string; answer_here: string };
+  ui: { brand: string; brand_mark: string; lookup_example: string; type_here: string; translate_here: string; answer_here: string;
+    exam: string; // "TEF" / "DELE"
+    scale: string; // "CLB" / "Band"
+    estimate: string; // "CLB estimate"
+    goal_label: string; // fixed writing target ("" = none: show the result's CEFR level)
+  };
+  has_lexicon?: boolean;
 };
 
 export const api = {

@@ -33,3 +33,18 @@ def test_coverage_gate_names_the_uncovered_headwords(monkeypatch):
     )
     assert len(problems) == 1
     assert "uncovered: " in problems[0] and "permettre de" in problems[0]
+
+
+def test_match_pairs_with_a_duplicated_right_hand_text_is_flagged():
+    """QA 1215: two identical tiles can't be told apart."""
+    from types import SimpleNamespace
+
+    ex = SimpleNamespace(
+        id="l.e1",
+        type="match_pairs",
+        pairs=[["el residuo", "waste"], ["el desperdicio", "waste"], ["el reciclaje", "recycling"]],
+    )
+    bundle = SimpleNamespace(lessons={"l": SimpleNamespace(exercises=[ex])})
+    problems: list[str] = []
+    check_content.check_exercise_shapes("b1", bundle, problems.append)
+    assert len(problems) == 1 and "'waste'" in problems[0]

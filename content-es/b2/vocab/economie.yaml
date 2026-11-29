@@ -4,7 +4,7 @@
   en: globalization
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_crecimiento
   es: el crecimiento
@@ -12,7 +12,7 @@
   en: "(economic) growth"
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_desigualdad
   es: la desigualdad
@@ -20,7 +20,7 @@
   en: inequality
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_libre_competencia
   es: la libre competencia
@@ -28,7 +28,7 @@
   en: "free competition (in a market)"
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_precariedad
   es: la precariedad
@@ -36,7 +36,7 @@
   en: "precariousness, job insecurity"
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_comercio
   es: el comercio
@@ -44,7 +44,7 @@
   en: "trade, commerce"
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_inversion_extranjera
   es: la inversión extranjera
@@ -52,7 +52,7 @@
   en: foreign investment
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_riqueza
   es: la riqueza
@@ -60,7 +60,7 @@
   en: wealth
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_pobreza
   es: la pobreza
@@ -68,7 +68,7 @@
   en: poverty
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_multinacional
   es: la multinacional
@@ -76,7 +76,7 @@
   en: "multinational (company)"
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_deslocalizacion
   es: la deslocalización
@@ -84,7 +84,7 @@
   en: offshoring
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_inflacion
   es: la inflación
@@ -92,7 +92,7 @@
   en: inflation
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_endeudamiento
   es: el endeudamiento
@@ -100,7 +100,7 @@
   en: indebtedness
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_rentabilidad
   es: la rentabilidad
@@ -108,7 +108,7 @@
   en: profitability
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_mano_de_obra
   es: la mano de obra
@@ -116,7 +116,7 @@
   en: "workforce, labour"
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_exportacion
   es: la exportación
@@ -124,7 +124,7 @@
   en: export
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_importacion
   es: la importación
@@ -132,7 +132,7 @@
   en: import
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_lucro
   es: el lucro
@@ -140,7 +140,7 @@
   en: "profit, gain (sin ánimo de lucro = non-profit)"
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_recesion
   es: la recesión
@@ -148,7 +148,7 @@
   en: recession
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_reactivacion
   es: la reactivación
@@ -156,7 +156,7 @@
   en: "(economic) recovery, revival"
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_austeridad
   es: la austeridad
@@ -164,7 +164,7 @@
   en: austerity
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_deficit
   es: el déficit
@@ -172,7 +172,7 @@
   en: deficit
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_superavit
   es: el superávit
@@ -180,7 +180,7 @@
   en: surplus
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_deuda_publica
   es: la deuda pública
@@ -188,7 +188,7 @@
   en: public debt
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_pib
   es: el PIB
@@ -196,7 +196,7 @@
   en: "GDP (el producto interior bruto)"
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_abastecimiento
   es: el abastecimiento
@@ -204,7 +204,7 @@
   en: supply
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_especulacion
   es: la especulación
@@ -212,7 +212,7 @@
   en: speculation
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_burbuja_inmobiliaria
   es: la burbuja inmobiliaria
@@ -220,7 +220,7 @@
   en: housing bubble
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_tipo_oficial
   es: el tipo oficial
@@ -228,7 +228,7 @@
   en: "key interest rate, base rate (Latin America: la tasa de referencia)"
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_banco_central
   es: el banco central
@@ -236,7 +236,7 @@
   en: central bank
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_ayuda_estatal
   es: la ayuda estatal
@@ -244,7 +244,7 @@
   en: "state aid, subsidy"
   gender: f
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_proteccionismo
   es: el proteccionismo
@@ -252,7 +252,7 @@
   en: protectionism
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_libre_comercio
   es: el libre comercio
@@ -260,7 +260,7 @@
   en: free trade
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_arancel
   es: el arancel
@@ -268,7 +268,7 @@
   en: "customs tariff, duty"
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]
 
 - id: es_monopolio
   es: el monopolio
@@ -276,4 +276,4 @@
   en: monopoly
   gender: m
   pos: noun
-  tags: [economie]
+  tags: [economy]

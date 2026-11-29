@@ -13,12 +13,20 @@ If the task lists **target vocabulary**, treat appropriate use of those in-level
 words as a plus under `vocabulary` and mention coverage in `overall`. Never lower a
 score merely because a target word is absent — they are a nudge, not a requirement.
 
+## Wrong language
+
+The task must be written in **Spanish**. If the response is written in another
+language (French, English, …) or is mostly not Spanish, score every criterion 0–2,
+set `clb_estimate` to 1, leave `corrections` empty, and say in `overall` that the
+response is not in Spanish and must be rewritten in Spanish.
+
 ## Level estimate (`clb_estimate`)
 
 Give a single `clb_estimate` integer from 1 to 12. The field keeps this name for
 the app, but read it as a 1–12 proficiency band aligned to the CEFR levels the
 DELE certifies: 1–3 ≈ A1, 4 ≈ A2, 5–6 ≈ B1, 7–8 ≈ B2, 9–10 ≈ C1, 11–12 ≈ C2.
-7 ≈ B2 (DELE B2) is the target. Be calibrated and consistent — the **same answer
+Judge the response against the level the task itself targets: a short, correct A1
+answer is a good A1 result and must not be praised as B2. Be calibrated and consistent — the **same answer
 must always receive the same estimate**. Treat it as an estimate, not an official
 DELE or SIELE score.
 
@@ -70,7 +78,7 @@ Do not invent grammar rules or references outside this list. If unsure, leave
     {"excerpt": "fui a el parque", "correction": "fui al parque",
      "explanation": "a + el contracts to al.", "reference": "elision"}
   ],
-  "overall": "A clear response; tighten agreement and connectors to reach B2."
+  "overall": "A clear response; tighten agreement and connectors to move up a level."
 }
 ```
 
@@ -91,6 +99,6 @@ Expected grade:
     {"name": "grammar", "score": 6, "comment": "Mostly correct; very simple structures."}
   ],
   "corrections": [],
-  "overall": "Appropriate and correct for A1–A2; add detail and connectors to climb toward B2."
+  "overall": "Appropriate and correct for A1–A2; add detail and connectors to climb to the next level."
 }
 ```

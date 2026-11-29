@@ -26,6 +26,9 @@ class LanguagePack:
     content_dir: str  # content tree, relative to the repo root
     # Leading articles stripped before matching a headword in exercise text.
     articles: tuple[str, ...]
+    # Leading articles (and partitives) the speaking vocab review strips from a word
+    # before matching it to a course card; longest first, so "de la " beats "la ".
+    review_articles: tuple[str, ...]
     # accent tag (ComprehensionSet.accent) -> macOS `say` voice for gen_audio.py
     say_voices: dict[str, str]
     default_accent: str
@@ -49,6 +52,9 @@ class LanguagePack:
     # Dir of the lexicon tables (`<code>_gloss.tsv.gz`, `_forms`, `_conj`, `_gender`)
     # behind My-deck lookup and word extras; None = no lexicon yet, those features off.
     lexicon_dir: str | None = None
+    # Finished diploma mocks (points per skill) count toward the Readiness card too.
+    # False keeps the French behavior: diploma points aren't CLB bands, so they don't.
+    readiness_counts_diplomas: bool = False
 
     @property
     def content_root(self) -> Path:
@@ -96,6 +102,21 @@ PACKS: dict[str, LanguagePack] = {
         locale="fr-CA",  # TEF Canada; matches the Québécois default accent
         content_dir="content",
         articles=("le ", "la ", "les ", "l'", "un ", "une ", "des "),
+        review_articles=(
+            "de la ",
+            "de l'",
+            "l'",
+            "d'",
+            "le ",
+            "la ",
+            "les ",
+            "un ",
+            "une ",
+            "des ",
+            "du ",
+            "au ",
+            "aux ",
+        ),
         # Default is Québécois — the platform targets TEF Canada.
         say_voices={"qc": "Amélie", "fr": "Jacques"},
         default_accent="qc",
@@ -107,6 +128,10 @@ PACKS: dict[str, LanguagePack] = {
             "type_here": "écrivez ici…",
             "translate_here": "traduisez…",
             "answer_here": "Écrivez votre réponse ici…",
+            "exam": "TEF",
+            "scale": "CLB",
+            "estimate": "CLB estimate",
+            "goal_label": "target: CLB 7 (≈ B2)",
         },
         piper_voice="/app/voices/fr_FR-upmc-medium.onnx",
         # upmc reads sentences well but garbles single words (Whisper recognized 5/24
@@ -144,6 +169,7 @@ PACKS: dict[str, LanguagePack] = {
         locale="es-ES",
         content_dir="content-es",
         articles=("el ", "la ", "los ", "las ", "un ", "una ", "unos ", "unas ", "lo "),
+        review_articles=("el ", "la ", "los ", "las ", "un ", "una ", "unos ", "unas ", "lo "),
         say_voices={"es": "Mónica", "mx": "Paulina"},
         default_accent="es",
         id_prefix="es",
@@ -154,6 +180,10 @@ PACKS: dict[str, LanguagePack] = {
             "type_here": "escribe aquí…",
             "translate_here": "traduce…",
             "answer_here": "Escribe tu respuesta aquí…",
+            "exam": "DELE",
+            "scale": "Band",
+            "estimate": "level estimate",
+            "goal_label": "",  # no single target level: the result shows its own CEFR level
         },
         piper_voice="/app/voices/es_ES-davefx-medium.onnx",
         piper_word_voice="/app/voices/es_ES-davefx-medium.onnx",
@@ -178,6 +208,7 @@ PACKS: dict[str, LanguagePack] = {
             "A": "DELE Expresión e interacción orales — Tarea A: obtener información",
             "B": "DELE Expresión e interacción orales — Tarea B: argumentar una opinión",
         },
+        readiness_counts_diplomas=True,
     ),
 }
 

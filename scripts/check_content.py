@@ -148,6 +148,9 @@ def check_exercise_shapes(level, bundle, report):
                 for pair in ex.pairs:
                     if len(pair) != 2 or not all(isinstance(x, str) for x in pair):
                         report(f"{where}: malformed pair {pair!r} (unquoted comma or bool?)")
+                rights = [pair[1] for pair in ex.pairs if len(pair) == 2]
+                for dup in sorted({r for r in rights if rights.count(r) > 1}):
+                    report(f"{where}: two rows share the right-hand text {dup!r}")
             elif ex.type == "mcq":
                 if not all(isinstance(o, str) for o in ex.options):
                     report(f"{where}: non-string mcq option (unquoted yes/no/true?)")

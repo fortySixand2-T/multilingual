@@ -1,9 +1,9 @@
 """End-of-conversation vocab review: mine a speaking session's transcript for
-French words worth adding to the learner's review deck.
+words worth adding to the learner's review deck.
 
 Two decoupled steps so each is testable in isolation:
   1. `extract_review_words` — one lightweight LLM pass over the session's turns
-     returns candidate French lemmas (compute; runs the router in a worker thread).
+     returns candidate lemmas (compute; runs the router in a worker thread).
   2. `resolve_to_vocab` — matches those lemmas against the content catalog and the
      learner's existing SRS cards, returning only *new, known* words to suggest.
 
@@ -45,7 +45,7 @@ def _extract_system(language: str) -> str:
         "and that are useful everyday vocabulary. Use dictionary form (infinitive verbs, "
         "singular nouns WITHOUT article). Skip proper nouns, function words (articles, "
         "pronouns, prepositions), and trivial words a learner already knows. "
-        f'Reply with STRICT JSON only, no prose: {{"words": ["mot", ...]}}, at most '
+        f'Reply with STRICT JSON only, no prose: {{"words": ["word", ...]}}, at most '
         f"{_MAX_WORDS} words."
     )
 
@@ -105,28 +105,13 @@ def _norm(word: str, *, article: bool = True) -> str:
     """Normalize for matching: lowercase, strip a leading article (unless `article` is
     False), trim punctuation."""
     w = word.strip().lower().replace("\u2019", "'").replace("\u2018", "'")  # QA 1020
-    for art in _ARTICLES if article else ():
+    for art in current_pack().review_articles if article else ():
         if w.startswith(art):
             w = w[len(art) :]
             break
     return w.strip(" .,;:!?\"'()")
 
 
-_ARTICLES = (
-    "de la ",
-    "de l'",
-    "l'",
-    "d'",
-    "le ",
-    "la ",
-    "les ",
-    "un ",
-    "une ",
-    "des ",
-    "du ",
-    "au ",
-    "aux ",
-)
 _PHRASES = {"d'accord"}  # "d'" here is no article: d'accord is not the word accord
 
 

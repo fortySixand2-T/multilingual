@@ -23,6 +23,7 @@ from app.exam.clb import (
     DIPLOMAS,
     SECTION_MAX,
     aggregate_report,
+    band_from_points,
     clb_from_fraction,
     diploma_points,
     diploma_report,
@@ -30,6 +31,7 @@ from app.exam.clb import (
 )
 from app.exam.models import Skill
 from app.exam.tables import ExamAttempt, ExamBlueprintRow
+from app.lang import current_pack
 from app.progress.models import UserProgress
 from app.progress.service import record_activity
 from app.users.models import User
@@ -348,13 +350,18 @@ async def readiness(
     )
 
     series: dict[str, list[int]] = {}
-    # Diploma points aren't CLB bands — readiness tracks the TEF/CLB mocks only.
-    rows = [a for a in rows if (a.clb_report or {}).get("format") not in DIPLOMAS]
+    # Diploma points aren't CLB bands: a pack that counts them converts points to a
+    # band, the others track the TEF/CLB mocks only.
+    counts_diplomas = current_pack().readiness_counts_diplomas
+    rows = [
+        a for a in rows if counts_diplomas or (a.clb_report or {}).get("format") not in DIPLOMAS
+    ]
     for attempt in rows:
-        per_skill = (attempt.clb_report or {}).get("per_skill") or {}
-        for skill, clb in per_skill.items():
-            if clb is not None:
-                series.setdefault(skill, []).append(clb)
+        report = attempt.clb_report or {}
+        convert = band_from_points if report.get("format") in DIPLOMAS else int
+        for skill, value in (report.get("per_skill") or {}).items():
+            if value is not None:
+                series.setdefault(skill, []).append(convert(value))
 
     if not series:
         return {

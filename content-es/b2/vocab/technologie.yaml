@@ -4,7 +4,7 @@
   en: machine learning
   gender: m
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_sesgo
   es: el sesgo
@@ -12,7 +12,7 @@
   en: bias
   gender: m
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_anonimizacion
   es: la anonimización
@@ -20,7 +20,7 @@
   en: anonymization
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_cifrado
   es: el cifrado
@@ -28,7 +28,7 @@
   en: encryption
   gender: m
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_soberania_digital
   es: la soberanía digital
@@ -36,7 +36,7 @@
   en: digital sovereignty
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_obsolescencia_programada
   es: la obsolescencia programada
@@ -44,7 +44,7 @@
   en: planned obsolescence
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_interoperabilidad
   es: la interoperabilidad
@@ -52,7 +52,7 @@
   en: interoperability
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_despliegue
   es: el despliegue
@@ -60,7 +60,7 @@
   en: rollout
   gender: m
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_prototipo
   es: el prototipo
@@ -68,7 +68,7 @@
   en: prototype
   gender: m
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_patente
   es: la patente
@@ -76,7 +76,7 @@
   en: patent
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_software_libre
   es: el software libre
@@ -84,7 +84,7 @@
   en: "free software, open-source software"
   gender: m
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_brecha_digital
   es: la brecha digital
@@ -92,7 +92,7 @@
   en: digital divide
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_rastro_digital
   es: el rastro digital
@@ -100,7 +100,7 @@
   en: "digital footprint, digital trail"
   gender: m
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_auge
   es: el auge
@@ -108,7 +108,7 @@
   en: "boom, rapid growth"
   gender: m
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_moderacion_de_contenidos
   es: la moderación de contenidos
@@ -116,7 +116,7 @@
   en: content moderation
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_hiperconexion
   es: la hiperconexión
@@ -124,7 +124,7 @@
   en: hyperconnectivity
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_computacion_en_la_nube
   es: la computación en la nube
@@ -132,7 +132,7 @@
   en: cloud computing
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_explotacion_de_datos
   es: la explotación de datos
@@ -140,7 +140,7 @@
   en: data exploitation
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_transparencia
   es: la transparencia
@@ -148,7 +148,7 @@
   en: transparency
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]
 
 - id: es_cautela
   es: la cautela
@@ -156,4 +156,4 @@
   en: "caution, wariness"
   gender: f
   pos: noun
-  tags: [technologie]
+  tags: [technology]

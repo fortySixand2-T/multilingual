@@ -583,3 +583,35 @@ def test_dele_mock_scores_in_two_groups_and_stays_out_of_readiness():
         assert rep["format"] == "dele" and rep["total"] == 72 and rep["passed"] is False
         assert "DELE" in rep["note"]
         assert client.get("/exam/readiness").json()["attempts"] == 0
+
+
+def test_spanish_readiness_counts_a_finished_dele_mock(monkeypatch):
+    """QA 1254: Spanish leads with DELE diploma mocks, so Readiness must reflect them
+    (points /25 become a band); the French pack keeps ignoring diploma attempts."""
+    from app.config.settings import get_settings
+
+    monkeypatch.setenv("LANGUAGE", "es")
+    get_settings.cache_clear()
+    try:
+        with _acting_as(9005):
+            if not client.get("/exam/blueprints", params={"level": "dele-test"}).json()[
+                "blueprints"
+            ]:
+                _run(_add_dele_blueprint())
+            aid = client.post("/exam/start", json={"blueprint_id": "es-dele-test"}).json()[
+                "attempt_id"
+            ]
+            for skill in ("reading", "listening"):
+                client.post(
+                    f"/exam/{aid}/section", json={"skill": skill, "correct": 8, "total": 10}
+                )
+            client.post(f"/exam/{aid}/section", json={"skill": "writing", "score": 15})
+            client.post(f"/exam/{aid}/section", json={"skill": "speaking", "score": 5})
+            client.post(f"/exam/{aid}/finish")
+            r = client.get("/exam/readiness").json()
+        assert r["attempts"] == 1
+        assert r["per_skill"]["writing"]["best"] == 7  # 15/25 -> band 7
+        assert r["weakest_skill"] == "speaking" and r["overall"] == 2
+    finally:
+        monkeypatch.delenv("LANGUAGE")
+        get_settings.cache_clear()

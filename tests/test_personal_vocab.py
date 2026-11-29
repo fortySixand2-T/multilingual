@@ -927,3 +927,12 @@ def test_a_typed_article_of_the_other_gender_skips_the_course_card():
     other = preview("la mémoire")
     assert "in_course" not in other and other["enrichment"]["en"] == "memory"
     assert other["enrichment"]["fr"] == "mémoire"  # the headword, stored under a noun key
+
+
+def test_enye_is_its_own_letter_in_the_card_key():
+    """QA 1230: año and ano are different words; other accents still fold."""
+    assert P.personal_key("año") == "uv:anho"
+    assert P.personal_key("ano") == "uv:ano"
+    assert P.personal_key("Peña") != P.personal_key("pena")
+    assert P.personal_key("café") == "uv:cafe"
+    assert P.personal_key("ñ") == P.personal_key("ñ")  # decomposed ñ too

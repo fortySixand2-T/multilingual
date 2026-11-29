@@ -4,7 +4,7 @@
   en: professional ethics
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_linea_editorial
   es: la línea editorial
@@ -12,7 +12,7 @@
   en: editorial stance
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_redaccion
   es: la redacción
@@ -20,7 +20,7 @@
   en: "newsroom, editorial team"
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_portada
   es: la portada
@@ -28,7 +28,7 @@
   en: front page
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_editorial
   es: el editorial
@@ -36,7 +36,7 @@
   en: editorial
   gender: m
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_columna
   es: la columna
@@ -44,7 +44,7 @@
   en: "column (in a newspaper)"
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_periodismo_de_investigacion
   es: el periodismo de investigación
@@ -52,7 +52,7 @@
   en: investigative journalism
   gender: m
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_verificacion_de_datos
   es: la verificación de datos
@@ -60,7 +60,7 @@
   en: fact-checking
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_sensacionalismo
   es: el sensacionalismo
@@ -68,7 +68,7 @@
   en: sensationalism
   gender: m
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_tratamiento_informativo
   es: el tratamiento informativo
@@ -76,7 +76,7 @@
   en: "news coverage, framing"
   gender: m
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_cobertura_mediatica
   es: la cobertura mediática
@@ -84,7 +84,7 @@
   en: media coverage
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_pluralismo
   es: el pluralismo
@@ -92,7 +92,7 @@
   en: pluralism
   gender: m
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_independencia
   es: la independencia
@@ -100,7 +100,7 @@
   en: independence
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_suscriptor
   es: el suscriptor
@@ -110,7 +110,7 @@
   fem: la suscriptora
   fem_ipa: la suskɾipˈtoɾa
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_audiencia_televisiva
   es: la audiencia televisiva
@@ -118,7 +118,7 @@
   en: "TV ratings, viewing figures"
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_viralidad
   es: la viralidad
@@ -126,7 +126,7 @@
   en: virality
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_polarizacion
   es: la polarización
@@ -134,7 +134,7 @@
   en: "polarization, divide"
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_burbuja_informativa
   es: la burbuja informativa
@@ -142,7 +142,7 @@
   en: filter bubble
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_contraste_de_fuentes
   es: el contraste de fuentes
@@ -150,7 +150,7 @@
   en: "cross-checking (of sources)"
   gender: m
   pos: noun
-  tags: [medias]
+  tags: [media]
 
 - id: es_credibilidad
   es: la credibilidad
@@ -158,4 +158,4 @@
   en: credibility
   gender: f
   pos: noun
-  tags: [medias]
+  tags: [media]

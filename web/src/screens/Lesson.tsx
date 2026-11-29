@@ -6,9 +6,16 @@ import { shuffleLesson } from "../shuffle";
 import { useLanguage } from "../language";
 
 // Case, spacing and the French space before ? ! : ; are not part of a right answer.
-// Spanish opening marks (¿ ¡) are optional when typing: learners often lack them on the keyboard.
+// Spanish opening marks (¿ ¡) are optional when typing: learners often lack them on the keyboard,
+// and so is the closing . ? ! (QA 1213).
 const norm = (s: string) =>
-  s.replace(/[¿¡]/g, "").trim().toLowerCase().replace(/\s+/g, " ").replace(/ (?=[?!:;])/g, "");
+  s
+    .replace(/[¿¡]/g, "")
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .replace(/ (?=[?!:;])/g, "")
+    .replace(/[.?!]+$/, "");
 
 /** The expected answer as text, for exercises where the learner types or builds it. */
 const answerText = (ex: Exercise) =>

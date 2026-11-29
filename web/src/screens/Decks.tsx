@@ -50,6 +50,8 @@ export default function Decks() {
         Flip through a theme to memorize — {cards.length} words across {levels.length} levels.
       </p>
 
+      {/* No verb data (a pack without a lexicon) means empty decks: hide the section. */}
+      {cards.some((c) => c.verb_group) && (
       <section style={{ marginTop: 20 }}>
         <h3 style={{ margin: "0 0 4px" }}>Verbs</h3>
         <p className="muted" style={{ marginTop: 0, fontSize: 14 }}>
@@ -73,6 +75,7 @@ export default function Decks() {
           </div>
         ))}
       </section>
+      )}
 
       {tcfDecks.length > 0 && (
         <section style={{ marginTop: 20 }}>

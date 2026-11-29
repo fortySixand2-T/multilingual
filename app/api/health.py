@@ -24,5 +24,6 @@ def health(request: Request) -> dict:
             "name": pack.name,
             "locale": pack.locale,
             "ui": pack.ui,
+            "has_lexicon": pack.has_lexicon,
         },
     }

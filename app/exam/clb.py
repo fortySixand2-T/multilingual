@@ -8,6 +8,8 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass
 
+from app.lang import current_pack
+
 # comprehension score fraction -> CLB band (approximate; calibrate against real data later)
 _BANDS: list[tuple[float, int]] = [
     (0.90, 9),
@@ -37,7 +39,7 @@ def aggregate_report(per_skill: dict[str, int]) -> dict:
         "per_skill": per_skill,
         "overall": overall,
         "target_met": overall is not None and overall >= 7,  # CLB 7 goal
-        "note": "Estimate only — not an official TEF result.",
+        "note": f"Estimate only — not an official {current_pack().ui['exam']} result.",
     }
 
 
@@ -87,6 +89,12 @@ def half_point(points: float) -> float:
 def diploma_points(fraction: float) -> float:
     """Comprehension score fraction -> diploma points /25."""
     return half_point(max(0.0, min(1.0, fraction)) * SECTION_MAX)
+
+
+def band_from_points(points: float) -> int:
+    """Diploma points /25 -> the 1-12 band the Readiness card tracks (15/25, the usual
+    diploma pass mark, lands on the band-7 goal)."""
+    return max(1, round(points / SECTION_MAX * 12))
 
 
 def diploma_report(fmt: str, per_skill: dict[str, float]) -> dict:

@@ -356,7 +356,7 @@ async def session_vocab_review(
     ai_router: AIRouter = Depends(get_ai_router),
     settings: Settings = Depends(get_settings),
 ) -> dict:
-    """End-of-conversation debrief: mine this session's transcript for French words
+    """End-of-conversation debrief: mine this session's transcript for words
     worth reviewing and return the ones that map to real vocab cards (and aren't
     already in the learner's review deck). Read-only — the learner confirms which to
     add, then the client seeds them via POST /srs/add. Empty/unknown session → [].

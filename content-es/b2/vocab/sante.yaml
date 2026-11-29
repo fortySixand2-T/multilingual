@@ -4,7 +4,7 @@
   en: epidemic
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_vacuna
   es: la vacuna
@@ -12,7 +12,7 @@
   en: vaccine
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_sistema_sanitario
   es: el sistema sanitario
@@ -20,7 +20,7 @@
   en: "health(care) system"
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_obesidad
   es: la obesidad
@@ -28,7 +28,7 @@
   en: obesity
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_esperanza_de_vida
   es: la esperanza de vida
@@ -36,7 +36,7 @@
   en: life expectancy
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_cribado
   es: el cribado
@@ -44,7 +44,7 @@
   en: "screening (Latin America: el tamizaje)"
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_personal_sanitario
   es: el personal sanitario
@@ -52,7 +52,7 @@
   en: "health workers, healthcare staff"
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_remedio
   es: el remedio
@@ -60,7 +60,7 @@
   en: remedy
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_curacion
   es: la curación
@@ -68,7 +68,7 @@
   en: "recovery, cure"
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_sintoma
   es: el síntoma
@@ -76,7 +76,7 @@
   en: symptom
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_contagio
   es: el contagio
@@ -84,7 +84,7 @@
   en: contagion
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_nutricion
   es: la nutrición
@@ -92,7 +92,7 @@
   en: nutrition
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_actividad_fisica
   es: la actividad física
@@ -100,7 +100,7 @@
   en: physical activity
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_envejecimiento
   es: el envejecimiento
@@ -108,7 +108,7 @@
   en: ageing
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_discapacidad
   es: la discapacidad
@@ -116,7 +116,7 @@
   en: disability
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_mutua
   es: la mutua
@@ -124,7 +124,7 @@
   en: "private health insurer, mutual insurance company"
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_adiccion
   es: la adicción
@@ -132,7 +132,7 @@
   en: addiction
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_lista_de_espera
   es: la lista de espera
@@ -140,7 +140,7 @@
   en: waiting list
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_salud_publica
   es: la salud pública
@@ -148,7 +148,7 @@
   en: public health
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_salud_mental
   es: la salud mental
@@ -156,7 +156,7 @@
   en: mental health
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_confinamiento
   es: el confinamiento
@@ -164,7 +164,7 @@
   en: lockdown
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_cuarentena
   es: la cuarentena
@@ -172,7 +172,7 @@
   en: quarantine
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_variante
   es: la variante
@@ -180,7 +180,7 @@
   en: variant
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_inmunizacion
   es: la inmunización
@@ -188,7 +188,7 @@
   en: immunization
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_demora
   es: la demora
@@ -196,7 +196,7 @@
   en: "delay, waiting time (for treatment)"
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_derivacion
   es: la derivación
@@ -204,7 +204,7 @@
   en: "referral (to a specialist)"
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_atencion_domiciliaria
   es: la atención domiciliaria
@@ -212,7 +212,7 @@
   en: home care
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_cuidados_paliativos
   es: los cuidados paliativos
@@ -220,7 +220,7 @@
   en: palliative care
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_eutanasia
   es: la eutanasia
@@ -228,7 +228,7 @@
   en: "euthanasia, assisted dying"
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_enfermedad_cronica
   es: la enfermedad crónica
@@ -236,7 +236,7 @@
   en: chronic illness
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_comorbilidad
   es: la comorbilidad
@@ -244,7 +244,7 @@
   en: comorbidity
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_desnutricion
   es: la desnutrición
@@ -252,7 +252,7 @@
   en: malnutrition
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_drogadiccion
   es: la drogadicción
@@ -260,7 +260,7 @@
   en: drug addiction
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_sobredosis
   es: la sobredosis
@@ -268,7 +268,7 @@
   en: overdose
   gender: f
   pos: noun
-  tags: [sante]
+  tags: [health]
 
 - id: es_sindrome_de_abstinencia
   es: el síndrome de abstinencia
@@ -276,4 +276,4 @@
   en: "withdrawal (symptoms)"
   gender: m
   pos: noun
-  tags: [sante]
+  tags: [health]

@@ -35,5 +35,5 @@ exercises:
     type: match_pairs
     pairs:
       - ["el reciclaje", "recycling"]
-      - ["el residuo", "waste"]
-      - ["el desperdicio", "waste"]
+      - ["el residuo", "waste (rubbish)"]
+      - ["el desperdicio", "waste (squandering)"]

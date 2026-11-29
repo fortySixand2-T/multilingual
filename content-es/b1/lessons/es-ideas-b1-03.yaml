@@ -9,8 +9,8 @@ exercises:
   - id: es-ideas-b1-03.e1
     type: match_pairs
     pairs:
-      - ["la manera", "way"]
-      - ["el modo", "way"]
+      - ["la manera", "way (manner)"]
+      - ["el modo", "way (mode)"]
       - ["el género", "kind"]
       - ["la parte", "part"]
 

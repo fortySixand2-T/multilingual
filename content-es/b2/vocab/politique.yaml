@@ -4,7 +4,7 @@
   en: democracy
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_justicia
   es: la justicia
@@ -12,7 +12,7 @@
   en: justice
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_ley
   es: la ley
@@ -20,7 +20,7 @@
   en: law
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_derecho
   es: el derecho
@@ -28,7 +28,7 @@
   en: "right; law (as a field)"
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_tribunal
   es: el tribunal
@@ -36,7 +36,7 @@
   en: court
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_igualdad
   es: la igualdad
@@ -44,7 +44,7 @@
   en: equality
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_libertad
   es: la libertad
@@ -52,7 +52,7 @@
   en: freedom
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_comicios
   es: los comicios
@@ -60,7 +60,7 @@
   en: "elections, polls"
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_escrutinio
   es: el escrutinio
@@ -68,7 +68,7 @@
   en: "vote count, ballot"
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_diputado
   es: el diputado
@@ -78,7 +78,7 @@
   fem: la diputada
   fem_ipa: la dipuˈtada
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_mandato
   es: el mandato
@@ -86,7 +86,7 @@
   en: "mandate, term of office"
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_corrupcion
   es: la corrupción
@@ -94,7 +94,7 @@
   en: corruption
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_reforma_constitucional
   es: la reforma constitucional
@@ -102,7 +102,7 @@
   en: constitutional reform
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_poder
   es: el poder
@@ -110,7 +110,7 @@
   en: power
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_gobierno
   es: el gobierno
@@ -118,7 +118,7 @@
   en: government
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_constitucion
   es: la constitución
@@ -126,7 +126,7 @@
   en: constitution
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_abstencion
   es: la abstención
@@ -134,7 +134,7 @@
   en: abstention
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_soberania
   es: la soberanía
@@ -142,7 +142,7 @@
   en: sovereignty
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_sufragio_universal
   es: el sufragio universal
@@ -150,7 +150,7 @@
   en: universal suffrage
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_circunscripcion
   es: la circunscripción
@@ -158,7 +158,7 @@
   en: constituency
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_candidato
   es: el candidato
@@ -168,7 +168,7 @@
   fem: la candidata
   fem_ipa: la kandiˈdata
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_campana_electoral
   es: la campaña electoral
@@ -176,7 +176,7 @@
   en: election campaign
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_encuesta
   es: la encuesta
@@ -184,7 +184,7 @@
   en: "poll, survey"
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_coalicion
   es: la coalición
@@ -192,7 +192,7 @@
   en: coalition
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_oposicion
   es: la oposición
@@ -200,7 +200,7 @@
   en: the opposition
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_mayoria
   es: la mayoría
@@ -208,7 +208,7 @@
   en: majority
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_minoria
   es: la minoría
@@ -216,7 +216,7 @@
   en: minority
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_laicidad
   es: la laicidad
@@ -224,7 +224,7 @@
   en: secularism
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_federalismo
   es: el federalismo
@@ -232,7 +232,7 @@
   en: federalism
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_comunidad_autonoma
   es: la comunidad autónoma
@@ -240,7 +240,7 @@
   en: "autonomous community (one of Spain's regions)"
   gender: f
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_congreso_de_los_diputados
   es: el Congreso de los Diputados
@@ -248,7 +248,7 @@
   en: "Congress of Deputies (Spain's lower house)"
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_presidente_del_gobierno
   es: el presidente del Gobierno
@@ -256,7 +256,7 @@
   en: "prime minister (Spain: President of the Government)"
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_ministro
   es: el ministro
@@ -264,7 +264,7 @@
   en: "minister (la ministra = female minister)"
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_populismo
   es: el populismo
@@ -272,7 +272,7 @@
   en: populism
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
 
 - id: es_extremismo
   es: el extremismo
@@ -280,4 +280,4 @@
   en: extremism
   gender: m
   pos: noun
-  tags: [politique]
+  tags: [politics]
