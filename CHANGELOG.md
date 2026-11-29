@@ -962,3 +962,5 @@
 - [2026-11-29] Modified: web/src/**/*.test.tsx — tests for qa 1213, 1250, 1251, 1255
 - [2026-11-29] Modified: qa/issues/1193,1194,1195,1196,1213,1215,1230,1250-1256 — status done with Fix lines
 - [2026-11-29] Modified: qa/rounds/066-plan.md — appended round outcomes
+- [2026-11-29] Modified: app/speech/topics.py — Section A framing: stay in role and answer with concrete details (live 7B kept coaching instead; QA 066 / 1195 follow-up)
+- [2026-11-29] Modified: tests/test_speaking_topics.py — Section A framing asserts the answer-in-role rule

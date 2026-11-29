@@ -91,8 +91,11 @@ def framing(topic: SpeakingTopic) -> str:
         return (
             f"\n\n## Today's task ({current_pack().speaking_sections['A']})\n"
             f"The learner is practising this task: «{topic.prompt}». Play the relevant role and "
-            "let THEM lead by asking you questions to get the information they need. Answer "
-            "naturally, and if they stall, prompt them for the next question they could ask."
+            "let THEM lead by asking you questions to get the information they need. Stay in "
+            "that role for the whole conversation: answer each question they ask directly, in "
+            "role, with concrete invented details (prices, times, places). Do not comment on "
+            "their question or ask them to ask more. Only if their turn contains no question at "
+            "all, suggest one thing they could ask next."
             f"{hint}"
         )
     return (
