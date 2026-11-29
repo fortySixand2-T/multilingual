@@ -1,0 +1,65 @@
+id: es-listen-b2-addiction-crisis
+level: b2
+skill: listening
+title: "Adicciones: salir del modelo solo represivo"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-addiction-crisis.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Seguimos con Karim Belkacem, educador social, que lleva veinte años trabajando en
+  la prevención de la drogadicción en Madrid. Karim, las cifras de sobredosis
+  preocupan. Y deben preocupar. Detrás de cada sobredosis hay una adicción que no se
+  trató a tiempo y, a menudo, un problema de salud mental que nadie atendió: un
+  trastorno de ansiedad, una depresión, un trauma de la infancia. ¿Basta con
+  superar el síndrome de abstinencia? Nunca. Sin acompañamiento, la recaída es la
+  norma. Hace falta terapia, un psicólogo de referencia y tiempo para reconstruir
+  la autoestima y aprender estrategias de afrontamiento. Al principio casi siempre
+  hay negación; tomar conciencia lleva tiempo. La resiliencia no se decreta. Y esta epidemia de sobredosis tiene
+  algo particular: afecta a todos los ambientes. Se ha comparado mucho esta crisis
+  con la del virus. La comparación tiene sus límites. Durante la pandemia aceptamos
+  el confinamiento y la cuarentena, seguimos cada variante y organizamos la
+  inmunización masiva. La vacuna funcionó porque se financió la campaña. Aquí
+  financiamos sobre todo la represión: más detención y menos reinserción. ¿Algo
+  más? Sí. La desnutrición y la obesidad responden a la misma lógica: tratamos las
+  comorbilidades una a una en lugar de atacar las condiciones de vida. Razonamos
+  como si el contagio fuera el único riesgo colectivo. Y, mientras tanto, la
+  estigmatización y la falta de empatía hacen que muchos tarden años en pedir
+  ayuda, y no es de extrañar que muchos acaben en la marginación, a veces en el
+  sinhogarismo. Solo podemos deplorar esa percepción social. A nadie se le ocurre
+  privar de tratamiento a un diabético; con un adicto,
+  todavía nos cuesta concebir que el comportamiento forme parte de la enfermedad.
+questions:
+  - id: es-listen-b2-addiction-crisis.q1
+    prompt: "Según Karim, ¿qué hay detrás de cada sobredosis?"
+    options:
+      - "Una adicción no tratada a tiempo y, a menudo, un problema de salud mental"
+      - "Un simple accidente aislado"
+      - "Una falta de información del público"
+    answer: "Una adicción no tratada a tiempo y, a menudo, un problema de salud mental"
+    explain: "« hay una adicción que no se trató a tiempo y, a menudo, un problema de salud mental que nadie atendió »."
+  - id: es-listen-b2-addiction-crisis.q2
+    prompt: "¿Basta con superar el síndrome de abstinencia, según él?"
+    options:
+      - "Nunca: sin acompañamiento, la recaída es la norma"
+      - "Resuelve la mayoría de los casos"
+      - "Ahora está prohibido"
+    answer: "Nunca: sin acompañamiento, la recaída es la norma"
+    explain: "« Nunca. Sin acompañamiento, la recaída es la norma »."
+  - id: es-listen-b2-addiction-crisis.q3
+    prompt: "¿Qué diferencia establece con la pandemia?"
+    options:
+      - "Se financió la campaña de inmunización; aquí se financia sobre todo la represión"
+      - "La pandemia nunca afectó a todos los ambientes"
+      - "El confinamiento costó menos que la represión"
+    answer: "Se financió la campaña de inmunización; aquí se financia sobre todo la represión"
+    explain: "« La vacuna funcionó porque se financió la campaña. Aquí financiamos sobre todo la represión »."
+  - id: es-listen-b2-addiction-crisis.q4
+    prompt: "¿Qué lamenta en la forma de tratar la obesidad y la desnutrición?"
+    options:
+      - "Se tratan las comorbilidades una a una en lugar de atacar las condiciones de vida"
+      - "Se confunden con la drogadicción"
+      - "Se consideran contagiosas"
+    answer: "Se tratan las comorbilidades una a una en lugar de atacar las condiciones de vida"
+    explain: "« tratamos las comorbilidades una a una en lugar de atacar las condiciones de vida »."

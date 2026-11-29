@@ -1,0 +1,61 @@
+id: es-listen-b2-exhibition-debate
+level: b2
+skill: listening
+title: "Una exposición que incomoda"
+time_limit_seconds: 240
+audio_ref: b2/audio/es-listen-b2-exhibition-debate.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Cultura y sociedad. Se une a nosotros el conservador Julián Ruiz. Julián, su
+  exposición está rodeada de polémica desde el primer día. Tenía que incomodar;
+  ahora bien, no de esta manera. Hubo incluso una pequeña manifestación delante del
+  museo, y la opinión pública se ha dividido. Queríamos suscitar preguntas, no
+  ofender a nadie. Presentamos una escultura contemporánea justo al
+  lado de una pintura del siglo diecisiete, del Siglo de Oro. Un grupo de visitantes
+  ve en ello un insulto a nuestro legado; otros, la mejor representación posible de
+  lo que es una tradición viva. ¿Es una obra maestra? No me corresponde a mí
+  decirlo. Lo que me interesa es el momento en que alguien se detiene delante de una
+  obra de arte. Un militante nos pidió que retiráramos una obra. Nos negamos. La
+  libertad de expresión solo tiene valor si protege también lo que molesta. ¿Y la
+  identidad cultural en todo esto? Se invoca sobre todo para cerrar la discusión.
+  Me impresionó el testimonio de un visitante mayor: no entendía la obra, pero
+  quería que su nieta la viera. Puedo dar fe de ello: lo vi volver con ella dos
+  días después. Eso es una brecha generacional que se puede cruzar. Un museo
+  público tiene que reflejar la diversidad del país; la inclusión empieza por ahí.
+  El civismo también es eso, como la tolerancia: se aprende delante de lo que no
+  compartimos, no delante de lo que confirma cada prejuicio. Nuestra difusión en línea empieza la semana que viene.
+questions:
+  - id: es-listen-b2-exhibition-debate.q1
+    prompt: "¿Cómo describe Julián la reacción del público?"
+    options:
+      - "Unos ven un insulto al legado; otros, una tradición viva"
+      - "Todo el mundo ha aplaudido la exposición"
+      - "Nadie ha ido a verla"
+    answer: "Unos ven un insulto al legado; otros, una tradición viva"
+    explain: "« Un grupo de visitantes ve en ello un insulto a nuestro legado; otros, la mejor representación posible de lo que es una tradición viva »."
+  - id: es-listen-b2-exhibition-debate.q2
+    prompt: "¿Por qué se negó a retirar una obra?"
+    options:
+      - "La libertad de expresión solo tiene valor si protege lo que molesta"
+      - "El militante no había rellenado el formulario correcto"
+      - "La obra pesaba demasiado para moverla"
+    answer: "La libertad de expresión solo tiene valor si protege lo que molesta"
+    explain: "« La libertad de expresión solo tiene valor si protege también lo que molesta »."
+  - id: es-listen-b2-exhibition-debate.q3
+    prompt: "¿Qué dice de la identidad cultural?"
+    options:
+      - "Se invoca sobre todo para cerrar la discusión"
+      - "Justifica la retirada de algunas obras"
+      - "Solo afecta a las obras antiguas"
+    answer: "Se invoca sobre todo para cerrar la discusión"
+    explain: "« Se invoca sobre todo para cerrar la discusión »."
+  - id: es-listen-b2-exhibition-debate.q4
+    prompt: "¿Por qué le impresionó el testimonio del visitante mayor?"
+    options:
+      - "No entendía la obra, pero quería que su nieta la viera"
+      - "Exigió que le devolvieran el dinero de la entrada"
+      - "Ya conocía toda la exposición"
+    answer: "No entendía la obra, pero quería que su nieta la viera"
+    explain: "« no entendía la obra, pero quería que su nieta la viera »."

@@ -1,0 +1,66 @@
+id: es-listen-b2-media-interview
+level: b2
+skill: listening
+title: "Informarse en la era de las redes sociales"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-media-interview.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Hoy nos acompaña Lea Fontán, especialista en medios de comunicación. Lea, se dice
+  que la desinformación nunca había estado tan presente. ¿Es cierto? En realidad,
+  los bulos siempre han existido. Lo que ha cambiado es la velocidad: un rumor
+  puede dar la vuelta al mundo en pocos minutos. En plena hiperconexión, nadie se
+  para a pensar. Y las redes sociales favorecen los
+  contenidos que provocan una emoción fuerte, sean verdaderos o falsos. El algoritmo
+  premia la viralidad, no la credibilidad, y cada uno acaba encerrado en su burbuja
+  informativa, lo que alimenta la polarización. ¿Cómo puede protegerse el público?
+  La primera regla es desconfiar de lo que nos hace reaccionar demasiado rápido.
+  Después, hay que comprobar la fuente: ¿quién habla, y con qué interés? Detrás de
+  un vídeo puede haber un creador de contenido serio o una campaña de manipulación.
+  También aconsejo contrastar varios medios antes de compartir nada; el contraste
+  de fuentes es la base de la verificación de datos. Pero, en el fondo, la
+  responsabilidad no es solo individual: las plataformas y la escuela también
+  tienen un papel esencial que desempeñar. Las plataformas, con una moderación de
+  contenidos seria; la escuela, enseñando a dudar y a sospechar de lo que parece
+  demasiado perfecto. Y los propios medios, con más periodismo
+  de investigación y menos sensacionalismo. Una redacción que respeta su
+  deontología, que separa la columna de opinión de la información y que no fabrica
+  cada portada para el clic gana algo más valioso que la audiencia televisiva: la
+  confianza de cada suscriptor. El pluralismo, una línea editorial clara y un
+  tratamiento informativo honesto valen más que cualquier cobertura mediática
+  de última hora.
+questions:
+  - id: es-listen-b2-media-interview.q1
+    prompt: "Según Lea, ¿qué ha cambiado de verdad con la desinformación?"
+    options:
+      - "La velocidad a la que se propaga"
+      - "Que acaba de aparecer"
+      - "Que ha desaparecido por completo"
+    answer: "La velocidad a la que se propaga"
+    explain: "« los bulos siempre han existido. Lo que ha cambiado es la velocidad »."
+  - id: es-listen-b2-media-interview.q2
+    prompt: "¿Por qué las redes sociales favorecen la desinformación?"
+    options:
+      - "Dan prioridad a los contenidos que provocan una emoción fuerte"
+      - "Verifican automáticamente cada información"
+      - "Eliminan sistemáticamente los rumores"
+    answer: "Dan prioridad a los contenidos que provocan una emoción fuerte"
+    explain: "« las redes sociales favorecen los contenidos que provocan una emoción fuerte »."
+  - id: es-listen-b2-media-interview.q3
+    prompt: "¿Qué consejo da Lea para protegerse?"
+    options:
+      - "Comprobar la fuente y contrastar varios medios antes de compartir"
+      - "Compartir la información lo antes posible"
+      - "No volver a leer nunca las noticias"
+    answer: "Comprobar la fuente y contrastar varios medios antes de compartir"
+    explain: "« comprobar la fuente… contrastar varios medios antes de compartir nada »."
+  - id: es-listen-b2-media-interview.q4
+    prompt: "Según Lea, ¿a quién le corresponde luchar contra la desinformación?"
+    options:
+      - "No solo a los individuos, sino también a las plataformas y a la escuela"
+      - "Únicamente a los periodistas profesionales"
+      - "A nadie en particular"
+    answer: "No solo a los individuos, sino también a las plataformas y a la escuela"
+    explain: "« la responsabilidad no es solo individual: las plataformas y la escuela también tienen un papel »."

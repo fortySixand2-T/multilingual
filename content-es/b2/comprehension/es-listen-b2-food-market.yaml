@@ -1,0 +1,60 @@
+id: es-listen-b2-food-market
+level: b2
+skill: listening
+title: "En el mercado: encuentro con un productor"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-food-market.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Esta mañana estamos en el mercado de abastos, con Julián, horticultor. Julián,
+  usted vende en circuito corto: ¿qué cambia eso para usted? Muchísimo. Al vender
+  directamente, fijo un precio justo y mantengo el contacto con quienes se comen mis
+  verduras. Sin intermediarios, el agricultor se gana mejor la vida y el cliente
+  suele pagar menos. ¿Sus productos son ecológicos? Sí, pero prefiero hablar de
+  sentido común. La agricultura que defiendo se basa en la sostenibilidad, no en
+  una etiqueta. Uso muy pocos tratamientos, ni un solo pesticida si puedo
+  evitarlo, siempre que el tiempo lo permita. Guardo mi propia semilla, y el
+  fertilizante sale del estiércol de un vecino que tiene ovejas. El verdadero
+  problema, hoy, es el desperdicio alimentario: todavía se tira demasiada comida.
+  Por ejemplo, la cantidad que sobra en un mercado un sábado. Lo que no vendo va al
+  banco de alimentos del barrio, que funciona gracias al voluntariado de una entidad
+  social. Entre productores también practicamos la ayuda mutua.
+  ¿Un consejo para nuestros oyentes? Compren de temporada, y no duden en cocinar las
+  verduras un poco estropeadas. Así pueden beneficiarse de buenos precios sin
+  renunciar a la calidad. Lo que cuenta no es el aspecto, sino el sabor y el
+  respeto por el trabajo del productor.
+questions:
+  - id: es-listen-b2-food-market.q1
+    prompt: "¿Qué cambia para Julián la venta en circuito corto?"
+    options:
+      - "Fija un precio justo y mantiene el contacto con sus clientes"
+      - "Vende mucho más barato a intermediarios"
+      - "Nunca ve a sus clientes"
+    answer: "Fija un precio justo y mantiene el contacto con sus clientes"
+    explain: "« fijo un precio justo y mantengo el contacto con quienes se comen mis verduras »."
+  - id: es-listen-b2-food-market.q2
+    prompt: "Según él, ¿qué ventaja tiene vender sin intermediarios?"
+    options:
+      - "El agricultor se gana mejor la vida y el cliente paga menos"
+      - "Solo gana el intermediario"
+      - "Nadie sale ganando"
+    answer: "El agricultor se gana mejor la vida y el cliente paga menos"
+    explain: "« el agricultor se gana mejor la vida y el cliente suele pagar menos »."
+  - id: es-listen-b2-food-market.q3
+    prompt: "¿Cuál es, para Julián, el verdadero problema hoy?"
+    options:
+      - "El desperdicio: se tira demasiada comida"
+      - "La falta de clientes en el mercado"
+      - "El precio de las semillas"
+    answer: "El desperdicio: se tira demasiada comida"
+    explain: "« El verdadero problema, hoy, es el desperdicio alimentario »."
+  - id: es-listen-b2-food-market.q4
+    prompt: "¿Qué consejo final da a los oyentes?"
+    options:
+      - "Comprar de temporada y cocinar las verduras un poco estropeadas"
+      - "Comprar solo productos perfectos"
+      - "Dejar de comprar verduras"
+    answer: "Comprar de temporada y cocinar las verduras un poco estropeadas"
+    explain: "« Compren de temporada, y no duden en cocinar las verduras un poco estropeadas »."
