@@ -1,0 +1,73 @@
+id: es-read-b2-food-system
+level: b2
+skill: reading
+title: "Alimentar al mundo sin destruir el planeta"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  ¿Cómo alimentar a casi diez mil millones de seres humanos sin agotar el planeta? Es
+  uno de los grandes retos del siglo. La agricultura intensiva, nacida después de la
+  guerra, permitió producir mucho y a bajo precio. Pero tiene un coste: uso masivo de
+  fertilizantes y pesticidas, agotamiento de los suelos, contaminación del agua y
+  declive de la biodiversidad. En España, los purines de una cabaña ganadera porcina
+  cada vez mayor y los nitratos de los regadíos han llevado el Mar Menor al borde del
+  colapso. Ante estos límites, se desarrollan nuevas prácticas. La agricultura
+  ecológica, la venta en circuito corto y la reducción del desperdicio alimentario
+  seducen a una parte creciente de los consumidores. Sin embargo, estas soluciones no
+  generan unanimidad. Algunos consideran que lo ecológico, menos productivo, no podría
+  alimentar a toda la población mundial: una mala cosecha basta para disparar el
+  precio de un producto básico. Otros responden que una gran parte de los alimentos
+  producidos hoy se desperdicia o sirve para alimentar al ganado en lugar de a las
+  personas. El debate va, por tanto, más allá de la técnica agrícola: afecta a
+  nuestros hábitos alimentarios. Comer menos carne y menos comida basura, preferir los
+  productos de temporada y locales, fiarse de una denominación de origen o de un
+  etiquetado claro, aceptar pagar un precio justo al agricultor y al productor: son
+  cambios que suponen una toma de conciencia colectiva. Detrás asoman otras
+  preguntas: la soberanía alimentaria de un país que importa buena parte del pienso,
+  la autosuficiencia de las explotaciones familiares, el control de las semillas por
+  unas pocas multinacionales, el reparto del valor a lo largo de la cadena productiva
+  o el futuro de la ganadería extensiva, sin la cual el campo se vacía. Porque quizá
+  la cuestión no sea solo producir más, sino producir y consumir de otra manera.
+  Alimentar al mundo de forma sostenible no dependerá de una única solución
+  milagrosa, sino de un conjunto de decisiones, desde el campo hasta el plato.
+questions:
+  - id: es-read-b2-food-system.q1
+    prompt: "¿Qué gran reto presenta el texto?"
+    options:
+      - "Alimentar a la humanidad sin agotar el planeta"
+      - "Construir nuevas fábricas agrícolas"
+      - "Exportar cada vez más carne"
+    answer: "Alimentar a la humanidad sin agotar el planeta"
+    explain: "« ¿Cómo alimentar a casi diez mil millones de seres humanos sin agotar el planeta? »."
+  - id: es-read-b2-food-system.q2
+    prompt: "Según el texto, ¿cuál es el « coste » de la agricultura intensiva?"
+    options:
+      - "Agotamiento de los suelos, contaminación del agua y declive de la biodiversidad"
+      - "Una producción demasiado baja"
+      - "Unos precios que se han vuelto demasiado altos"
+    answer: "Agotamiento de los suelos, contaminación del agua y declive de la biodiversidad"
+    explain: "« uso masivo de fertilizantes y pesticidas, agotamiento de los suelos, contaminación del agua y declive de la biodiversidad »."
+  - id: es-read-b2-food-system.q3
+    prompt: "¿Qué responden los defensores de lo ecológico a sus críticos?"
+    options:
+      - "Una gran parte de los alimentos se desperdicia o sirve para alimentar al ganado"
+      - "Lo ecológico es más productivo que la agricultura intensiva"
+      - "Habría que comer mucha más carne"
+    answer: "Una gran parte de los alimentos se desperdicia o sirve para alimentar al ganado"
+    explain: "« una gran parte de los alimentos producidos hoy se desperdicia o sirve para alimentar al ganado »."
+  - id: es-read-b2-food-system.q4
+    prompt: "¿Por qué el debate « va más allá de la técnica agrícola »?"
+    options:
+      - "Porque también afecta a nuestros hábitos alimentarios"
+      - "Porque la técnica no tiene ninguna importancia"
+      - "Porque los agricultores rechazan cualquier cambio"
+    answer: "Porque también afecta a nuestros hábitos alimentarios"
+    explain: "« afecta a nuestros hábitos alimentarios »."
+  - id: es-read-b2-food-system.q5
+    prompt: "¿Cuál es la conclusión del autor?"
+    options:
+      - "No hay una solución única; hay que producir y consumir de otra manera"
+      - "Basta con producir cada vez más"
+      - "Lo ecológico lo resolverá todo por sí solo"
+    answer: "No hay una solución única; hay que producir y consumir de otra manera"
+    explain: "« no dependerá de una única solución milagrosa, sino de un conjunto de decisiones, desde el campo hasta el plato »."

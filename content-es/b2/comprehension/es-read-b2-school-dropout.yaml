@@ -1,0 +1,72 @@
+id: es-read-b2-school-dropout
+level: b2
+skill: reading
+title: "El abandono escolar no es una fatalidad"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  El abandono escolar rara vez sorprende a quienes lo observan de cerca. Se instala
+  despacio, detrás de una asiduidad que se resquebraja y de unas evaluaciones cada
+  vez peores. Cuando llega la deserción propiamente dicha, la situación lleva meses
+  deteriorándose. España conoce bien el fenómeno: su tasa de abandono escolar
+  temprano, aunque ha bajado mucho desde el inicio de la década pasada, sigue
+  estando entre las más altas de la Unión Europea, y la repetición de curso,
+  frecuente, empuja a muchos alumnos hacia la salida.
+  Se acusa a menudo a un temario demasiado cargado o a una divulgación del saber
+  demasiado abstracta. La realidad es más incómoda. La exigencia, por sí sola, no
+  desanima a nadie; la exigencia sin supervisión, sí. Allí donde la mezcla social
+  retrocede, los alumnos frágiles se encuentran solos ante las dificultades, y los
+  centros más desfavorecidos concentran todos los problemas a la vez.
+  Las soluciones existen. El acompañamiento individual y la tutoría dan resultados
+  medibles, como muestran los programas de refuerzo del tipo PROA+ en los centros de
+  zonas vulnerables. La formación dual, que alterna clases y empresa, devuelve a
+  algunos jóvenes el gusto por aprender al mostrarles adónde conduce un saber hacer
+  concreto. Pero para ello hace falta que la orientación profesional no sirva para
+  apartar discretamente a los alumnos más frágiles hacia las ramas peor valoradas.
+  Queda una cuestión de fondo. La meritocracia promete premiar el esfuerzo; en la
+  práctica, la excelencia sigue estando muy ligada al origen social, y el elitismo de
+  algunos itinerarios lo agrava. Se cita de buen grado al autodidacta que triunfó sin
+  título, pero es una excepción: la inserción laboral depende hoy del título mucho más
+  que del talento. Por eso la financiación de la escuela pública no es un gasto, sino
+  una inversión.
+questions:
+  - id: es-read-b2-school-dropout.q1
+    prompt: "Según el texto, ¿cómo se instala el abandono escolar?"
+    options:
+      - "Despacio, detrás de una asiduidad que se resquebraja y de evaluaciones cada vez peores"
+      - "De forma brutal, de un día para otro"
+      - "Sobre todo durante los primeros años de primaria"
+    answer: "Despacio, detrás de una asiduidad que se resquebraja y de evaluaciones cada vez peores"
+    explain: "« Se instala despacio, detrás de una asiduidad que se resquebraja y de unas evaluaciones cada vez peores »."
+  - id: es-read-b2-school-dropout.q2
+    prompt: "¿Qué piensa el autor de la exigencia escolar?"
+    options:
+      - "Solo desanima cuando no va acompañada de supervisión"
+      - "Es la causa principal del abandono"
+      - "Debería suprimirse en los centros desfavorecidos"
+    answer: "Solo desanima cuando no va acompañada de supervisión"
+    explain: "« La exigencia, por sí sola, no desanima a nadie; la exigencia sin supervisión, sí »."
+  - id: es-read-b2-school-dropout.q3
+    prompt: "¿Por qué la formación dual devuelve a algunos jóvenes el gusto por aprender?"
+    options:
+      - "Porque les muestra adónde conduce un saber hacer concreto"
+      - "Porque suprime todas las evaluaciones"
+      - "Porque está mejor pagada que cualquier empleo"
+    answer: "Porque les muestra adónde conduce un saber hacer concreto"
+    explain: "« al mostrarles adónde conduce un saber hacer concreto »."
+  - id: es-read-b2-school-dropout.q4
+    prompt: "¿Qué condición pone el autor a la orientación profesional?"
+    options:
+      - "Que no sirva para apartar discretamente a los alumnos más frágiles"
+      - "Que se decida únicamente según las notas"
+      - "Que se suprima en secundaria"
+    answer: "Que no sirva para apartar discretamente a los alumnos más frágiles"
+    explain: "« hace falta que la orientación profesional no sirva para apartar discretamente a los alumnos más frágiles »."
+  - id: es-read-b2-school-dropout.q5
+    prompt: "¿Por qué el ejemplo del autodidacta es engañoso?"
+    options:
+      - "Porque la inserción laboral depende hoy del título mucho más que del talento"
+      - "Porque los autodidactas nunca triunfan"
+      - "Porque el talento ya no tiene ningún valor"
+    answer: "Porque la inserción laboral depende hoy del título mucho más que del talento"
+    explain: "« la inserción laboral depende hoy del título mucho más que del talento »."

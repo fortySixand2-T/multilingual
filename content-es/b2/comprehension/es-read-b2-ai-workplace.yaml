@@ -1,0 +1,71 @@
+id: es-read-b2-ai-workplace
+level: b2
+skill: reading
+title: "¿Va a quitarnos el empleo la inteligencia artificial?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Desde hace unos años, la inteligencia artificial se abre paso en el mundo del
+  trabajo. Hay programas de software que analizan datos, redactan informes e incluso
+  toman decisiones antes reservadas a los humanos. Muchos temen una oleada de
+  despidos, en particular en las tareas repetitivas: según un informe reciente, la
+  automatización podría afectar a una cifra considerable de puestos del sector
+  administrativo. Sin embargo, la historia de las revoluciones tecnológicas invita a
+  la prudencia: cada gran innovación ha destruido oficios, pero ha creado otros, a
+  menudo imprevistos. El verdadero reto no sería, por tanto, la desaparición del
+  trabajo, sino su transformación. Hay expertos que se atreven a sostener que las
+  competencias más buscadas serán pronto las que las máquinas dominan mal: la
+  creatividad, el espíritu crítico y la relación humana. Ahora bien, hace falta que
+  los trabajadores tengan acceso a una formación continua de calidad. Sin ese
+  esfuerzo, la tecnología corre el riesgo de acentuar las desigualdades entre quienes
+  saben adaptarse y los demás. Algunas empresas lo han entendido e invierten en la
+  recualificación de su plantilla, porque saben que necesitan contar con equipos
+  formados; otras se limitan a automatizar para reducir costes a corto plazo. Y no
+  faltan directivos que confían más en el rendimiento medido por una aplicación que
+  en el criterio de sus propios equipos. La cuestión ética nunca anda lejos: conviene
+  plantearse hasta dónde delegar nuestras decisiones en un algoritmo cuyo
+  funcionamiento a veces desconocemos. Para muchos investigadores, el futuro no
+  dependerá de la máquina en sí, sino de las decisiones políticas y sociales que
+  tomemos. En suma, la inteligencia artificial no es ni una amenaza ni una promesa:
+  es lo que decidamos hacer con ella.
+questions:
+  - id: es-read-b2-ai-workplace.q1
+    prompt: "¿Cuál es la idea central del texto?"
+    options:
+      - "La IA transformará el trabajo más que suprimirlo"
+      - "La IA hará desaparecer todos los empleos"
+      - "La IA no tendrá ningún efecto en el trabajo"
+    answer: "La IA transformará el trabajo más que suprimirlo"
+    explain: "« El verdadero reto no sería, por tanto, la desaparición del trabajo, sino su transformación »."
+  - id: es-read-b2-ai-workplace.q2
+    prompt: "¿Por qué la historia de las revoluciones tecnológicas « invita a la prudencia »?"
+    options:
+      - "Cada innovación ha destruido oficios pero ha creado otros"
+      - "Las máquinas nunca han cambiado nada en el trabajo"
+      - "Las revoluciones siempre han suprimido el trabajo de forma definitiva"
+    answer: "Cada innovación ha destruido oficios pero ha creado otros"
+    explain: "« cada gran innovación ha destruido oficios, pero ha creado otros, a menudo imprevistos »."
+  - id: es-read-b2-ai-workplace.q3
+    prompt: "Según el texto, ¿qué podría acentuar las desigualdades?"
+    options:
+      - "La falta de una formación continua de calidad"
+      - "La creatividad de los trabajadores"
+      - "La desaparición de los algoritmos"
+    answer: "La falta de una formación continua de calidad"
+    explain: "« Sin ese esfuerzo, la tecnología corre el riesgo de acentuar las desigualdades »."
+  - id: es-read-b2-ai-workplace.q4
+    prompt: "¿Cómo contrapone el texto unas empresas a otras?"
+    options:
+      - "Unas forman a su plantilla, otras automatizan para reducir costes"
+      - "Todas se niegan a usar la IA"
+      - "Todas despiden a toda su plantilla"
+    answer: "Unas forman a su plantilla, otras automatizan para reducir costes"
+    explain: "Contraste entre « invierten en la recualificación de su plantilla » y « se limitan a automatizar para reducir costes »."
+  - id: es-read-b2-ai-workplace.q5
+    prompt: "¿Cuál es la postura final del autor sobre la IA?"
+    options:
+      - "Su efecto dependerá de las decisiones humanas, sociales y políticas"
+      - "Es una amenaza segura para la humanidad"
+      - "Es una promesa de progreso garantizada"
+    answer: "Su efecto dependerá de las decisiones humanas, sociales y políticas"
+    explain: "« el futuro no dependerá de la máquina en sí, sino de las decisiones políticas y sociales que tomemos »; « es lo que decidamos hacer con ella »."

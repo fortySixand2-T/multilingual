@@ -1,0 +1,72 @@
+id: es-read-b2-social-safety-net
+level: b2
+skill: reading
+title: "¿Se deshilacha la red de protección?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Se habla mucho de convivencia, menos de lo que la amenaza en silencio. La falta de
+  vivienda asequible ya no es solo cosa de las grandes ciudades: afecta a ciudades
+  medianas que no lo esperaban. El sinhogarismo, por su parte, ha cambiado de rostro.
+  En la cola de un banco de alimentos ya no se encuentra solo a personas sin empleo:
+  en ella se cruzan ahora personas que trabajan.
+  La red de protección social aguanta, pero se deshilacha. La asistencia social y el
+  Ingreso Mínimo Vital, creado en 2020, siguen siendo indispensables, y el
+  voluntariado de cada entidad social tapa los agujeros que el Estado deja; la ayuda
+  mutua entre vecinos hace el resto. Sin embargo, una parte importante de los hogares
+  con derecho a la prestación nunca la solicita, por desconocimiento o por vergüenza.
+  Y un amortiguador no es una solución: evita la caída sin corregir la pendiente.
+  La brecha social se mide también en otros terrenos. La brecha generacional se
+  amplía en el acceso a la vivienda, y la discriminación en la contratación sigue
+  siendo una realidad bien documentada. El mecanismo es conocido. El prejuicio
+  precede, la estigmatización sigue y la marginación remata el trabajo: la exclusión
+  rara vez es un accidente.
+  Los medios de comunicación desempeñan aquí un papel ambiguo. Una polémica bien
+  orquestada por un creador de contenido puede hacer más ruido que diez informes
+  serios, y la libertad de expresión no impide que un debate se envenene. Frente a
+  ello, la diversidad, la inclusión, la tolerancia o el civismo no son palabras
+  vacías, siempre que se traduzcan en actos.
+  ¿Qué esperar, entonces, de la movilización? Un militante sabe que la implicación
+  cotidiana pesa más que una manifestación aislada. La cohesión social se construye
+  cuando una reivindicación encuentra por fin un interlocutor.
+questions:
+  - id: es-read-b2-social-safety-net.q1
+    prompt: "Según el texto, ¿qué ha cambiado en la falta de vivienda asequible?"
+    options:
+      - "Ahora afecta a ciudades medianas que no lo esperaban"
+      - "Ha desaparecido de las grandes ciudades"
+      - "Solo afecta ya a los estudiantes"
+    answer: "Ahora afecta a ciudades medianas que no lo esperaban"
+    explain: "« afecta a ciudades medianas que no lo esperaban »."
+  - id: es-read-b2-social-safety-net.q2
+    prompt: "¿Qué muestra la cola de un banco de alimentos?"
+    options:
+      - "Que en ella se cruzan ahora personas que trabajan"
+      - "Que solo acuden personas sin empleo"
+      - "Que el sinhogarismo ha desaparecido"
+    answer: "Que en ella se cruzan ahora personas que trabajan"
+    explain: "« en ella se cruzan ahora personas que trabajan »."
+  - id: es-read-b2-social-safety-net.q3
+    prompt: "¿Qué límite señala el autor de la red de protección social?"
+    options:
+      - "Es un amortiguador que evita la caída sin corregir la pendiente"
+      - "Cuesta demasiado y debería suprimirse"
+      - "Basta para acabar con la pobreza"
+    answer: "Es un amortiguador que evita la caída sin corregir la pendiente"
+    explain: "« un amortiguador no es una solución: evita la caída sin corregir la pendiente »."
+  - id: es-read-b2-social-safety-net.q4
+    prompt: "¿Cómo describe el texto el mecanismo de la exclusión?"
+    options:
+      - "Prejuicio, estigmatización y marginación se encadenan"
+      - "Es casi siempre un accidente individual"
+      - "Depende únicamente del nivel de estudios"
+    answer: "Prejuicio, estigmatización y marginación se encadenan"
+    explain: "« El prejuicio precede, la estigmatización sigue y la marginación remata el trabajo »."
+  - id: es-read-b2-social-safety-net.q5
+    prompt: "Según la conclusión, ¿cuándo se construye la cohesión social?"
+    options:
+      - "Cuando una reivindicación encuentra por fin un interlocutor"
+      - "Cuando se multiplican las manifestaciones aisladas"
+      - "Cuando los medios evitan cualquier polémica"
+    answer: "Cuando una reivindicación encuentra por fin un interlocutor"
+    explain: "« La cohesión social se construye cuando una reivindicación encuentra por fin un interlocutor »."

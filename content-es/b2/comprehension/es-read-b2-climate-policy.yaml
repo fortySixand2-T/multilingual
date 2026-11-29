@@ -1,0 +1,78 @@
+id: es-read-b2-climate-policy
+level: b2
+skill: reading
+title: "Salvar el planeta: ¿de quién es la responsabilidad?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Frente al cambio climático, una pregunta vuelve una y otra vez: ¿quién debe actuar
+  primero? Para algunos, la responsabilidad es ante todo individual. Cada uno podría
+  reducir su huella de carbono comiendo menos carne, apostando por el viaje
+  compartido o limitando su sobreconsumo; devolver cada envase retornable, practicar
+  el compostaje y llevar menos residuos al vertedero serían otros gestos útiles.
+  Sumados, tendrían un efecto real. Para otros, esta visión es una trampa: haría
+  recaer el peso del problema sobre los ciudadanos, cuando unas pocas grandes
+  empresas están en el origen de la mayoría de las emisiones. Según ellos, sin leyes
+  vinculantes ni una transición energética ambiciosa, los esfuerzos personales
+  seguirán siendo insuficientes: el gran contaminador no es quien olvida reciclar,
+  sino quien sigue quemando combustible fósil y lanzando a la atmósfera millones de
+  toneladas de dióxido de carbono. El activismo climático lo repite: la sobriedad de
+  unos pocos no compensa la inercia de los demás.
+  España sabe bien lo que está en juego. Cada sequía vacía los embalses de una cuenca
+  hidrográfica entera y amenaza el agua potable de comarcas enteras; cada inundación
+  repentina recuerda que la catástrofe ya no es una hipótesis. Doñana, área protegida
+  y uno de los grandes humedales de Europa, se seca. A escala del planeta, el deshielo
+  del permafrost, la deforestación y la extinción de especies agravan el efecto
+  invernadero. Ante esto, la mitigación pasa por la energía limpia: el aerogenerador
+  y la placa solar, la energía hidroeléctrica, incluso la geotermia. Una energía
+  renovable abundante, la reforestación y la valorización de los residuos son
+  condiciones de la neutralidad de carbono, no lujos.
+  La verdad está seguramente entre ambas posturas. Los cambios de comportamiento
+  crean una demanda nueva, a la que las empresas y los gobiernos acaban respondiendo.
+  A la inversa, ningún hábito puede generalizarse si las infraestructuras no
+  acompañan: no se puede pedir a la gente que coja menos el coche si no existe
+  ninguna alternativa. El debate enfrenta, pues, a menudo a dos bandos, cuando en
+  realidad son complementarios. Lo que más falta no es buena voluntad, sino
+  coordinación entre los ciudadanos, las empresas y el Estado. Porque la
+  sostenibilidad no se decreta: se construye en todos los niveles a la vez.
+questions:
+  - id: es-read-b2-climate-policy.q1
+    prompt: "¿Qué pregunta está en el centro del texto?"
+    options:
+      - "A quién corresponde la responsabilidad de actuar contra el cambio climático"
+      - "Cómo fabricar coches eléctricos"
+      - "Por qué la carne es cada vez más cara"
+    answer: "A quién corresponde la responsabilidad de actuar contra el cambio climático"
+    explain: "« una pregunta vuelve una y otra vez: ¿quién debe actuar primero? »."
+  - id: es-read-b2-climate-policy.q2
+    prompt: "Según los partidarios de la responsabilidad individual, ¿cómo hay que actuar?"
+    options:
+      - "Reducir la propia huella de carbono con gestos cotidianos"
+      - "Esperar únicamente las decisiones del Estado"
+      - "No cambiar nada de los propios hábitos"
+    answer: "Reducir la propia huella de carbono con gestos cotidianos"
+    explain: "« Cada uno podría reducir su huella de carbono comiendo menos carne… limitando su sobreconsumo »."
+  - id: es-read-b2-climate-policy.q3
+    prompt: "¿Por qué otros critican esta visión individual?"
+    options:
+      - "Hace recaer el peso sobre los ciudadanos cuando son grandes empresas las que más emiten"
+      - "Cuesta demasiado a las empresas"
+      - "Prohíbe por completo el viaje compartido"
+    answer: "Hace recaer el peso sobre los ciudadanos cuando son grandes empresas las que más emiten"
+    explain: "« haría recaer el peso del problema sobre los ciudadanos, cuando unas pocas grandes empresas están en el origen de la mayoría de las emisiones »."
+  - id: es-read-b2-climate-policy.q4
+    prompt: "Según el texto, ¿por qué son importantes las infraestructuras?"
+    options:
+      - "Sin alternativa, no se puede pedir a la gente que cambie sus hábitos"
+      - "Porque sustituyen a las leyes"
+      - "Porque aumentan las emisiones"
+    answer: "Sin alternativa, no se puede pedir a la gente que cambie sus hábitos"
+    explain: "« no se puede pedir a la gente que coja menos el coche si no existe ninguna alternativa »."
+  - id: es-read-b2-climate-policy.q5
+    prompt: "¿Cuál es la postura final del autor?"
+    options:
+      - "Los dos enfoques son complementarios; hace falta coordinación"
+      - "Solo deben actuar los ciudadanos"
+      - "Solo el Estado puede hacer algo"
+    answer: "Los dos enfoques son complementarios; hace falta coordinación"
+    explain: "« en realidad son complementarios… Lo que más falta no es buena voluntad, sino coordinación »."

@@ -1,0 +1,81 @@
+id: es-read-b2-collective-memory
+level: b2
+skill: reading
+title: "¿De quién es la memoria colectiva?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Cada país cultiva un relato nacional. En la escuela se aprenden fechas, una
+  cronología tranquilizadora, unas cuantas grandes figuras. Sin embargo, ese relato
+  nunca es neutral: elige lo que hay que recordar y, sobre todo, lo que más vale
+  olvidar.
+  Tomemos la llegada a América. Durante siglos, la colonización se presentó como una
+  conquista civilizadora; la descolonización impuso otra lectura. Los pueblos
+  indígenas, durante mucho tiempo ausentes de los libros de texto, figuran ahora en
+  ellos, a veces en unas pocas líneas nada más. Los archivos y la hemeroteca, en
+  cambio, no se dejan resumir tan fácilmente: guardan lo que la versión oficial
+  prefería callar.
+  ¿Hay que reescribir entonces la historia en cada época? Los historiadores
+  distinguen con cuidado dos gestos. Releer las fuentes, comparar un tratado con su
+  aplicación, constatar que un imperio mintió sobre sus intenciones: ese es el
+  trabajo normal de la disciplina. Negar hechos probados para servir a una causa es
+  revisionismo, y nada más.
+  Quedan los símbolos. ¿Hay que retirar una estatua, conservar un vestigio, organizar
+  una conmemoración? España lleva décadas discutiendo qué hacer con el legado del
+  franquismo: la ley de memoria democrática ha cambiado nombres de calles y ha
+  resignificado el antiguo Valle de los Caídos. El paso de una monarquía a una
+  república y de nuevo a una monarquía, el resultado del referéndum de 1978, la
+  huella de una revolución o de una guerra: cada sociedad zanja la cuestión a su
+  manera.
+  El patrimonio tampoco es inocente. La conservación de una obra maestra en un museo
+  nacional, la difusión de una pintura o de una escultura en los manuales, el
+  mecenazgo que financia una exposición o un festival: todo ello construye una
+  identidad cultural. Un artista puede inspirarse en el pasado sin elegir el papel
+  que su creación acabará desempeñando, y la literatura, la tradición popular o el
+  espectáculo forman parte de esa misma representación colectiva. Una obra de arte
+  puede incluso cambiar de sentido de una época a otra, según lo que un museo decida
+  exponer.
+  Nuestros antepasados no dejaron instrucciones, y todavía nos extraña que cada
+  generación vuelva a abrir el expediente. La memoria colectiva se discute; quizá sea
+  esa su única definición sólida.
+questions:
+  - id: es-read-b2-collective-memory.q1
+    prompt: "¿Qué dice el texto del relato nacional?"
+    options:
+      - "Nunca es neutral: elige lo que hay que recordar y lo que más vale olvidar"
+      - "Lo fijan los historiadores de una vez por todas"
+      - "Solo contiene fechas comprobables"
+    answer: "Nunca es neutral: elige lo que hay que recordar y lo que más vale olvidar"
+    explain: "« Sin embargo, ese relato nunca es neutral: elige lo que hay que recordar y, sobre todo, lo que más vale olvidar »."
+  - id: es-read-b2-collective-memory.q2
+    prompt: "¿Cómo se presentó durante mucho tiempo la colonización?"
+    options:
+      - "Como una conquista civilizadora"
+      - "Como una catástrofe reconocida desde el principio"
+      - "Como un simple episodio comercial"
+    answer: "Como una conquista civilizadora"
+    explain: "« la colonización se presentó como una conquista civilizadora »."
+  - id: es-read-b2-collective-memory.q3
+    prompt: "¿Qué lugar ocupan los pueblos indígenas en los libros de texto?"
+    options:
+      - "Ausentes durante mucho tiempo, ahora figuran en ellos, a veces en unas pocas líneas"
+      - "Ocupan la mayoría de los capítulos"
+      - "Se los ha retirado recientemente"
+    answer: "Ausentes durante mucho tiempo, ahora figuran en ellos, a veces en unas pocas líneas"
+    explain: "« durante mucho tiempo ausentes de los libros de texto, figuran ahora en ellos, a veces en unas pocas líneas nada más »."
+  - id: es-read-b2-collective-memory.q4
+    prompt: "¿Qué distinción establecen los historiadores?"
+    options:
+      - "Releer las fuentes es el trabajo normal de la disciplina; negar hechos probados es revisionismo"
+      - "Toda relectura del pasado es revisionismo"
+      - "Solo pueden consultarse los archivos oficiales"
+    answer: "Releer las fuentes es el trabajo normal de la disciplina; negar hechos probados es revisionismo"
+    explain: "« ese es el trabajo normal de la disciplina. Negar hechos probados para servir a una causa es revisionismo »."
+  - id: es-read-b2-collective-memory.q5
+    prompt: "¿Con qué idea termina el texto?"
+    options:
+      - "La memoria colectiva se discute"
+      - "Cada estatua debe conservarse intacta"
+      - "Los antepasados fijaron la regla que hay que seguir"
+    answer: "La memoria colectiva se discute"
+    explain: "« La memoria colectiva se discute; quizá sea esa su única definición sólida »."
