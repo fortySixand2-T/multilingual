@@ -1,0 +1,60 @@
+id: es-read-b1-mettre-de-l-ordre
+level: b1
+skill: reading
+title: "Poner orden en tus finanzas"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Siempre dejamos las finanzas para más tarde. Sin embargo, basta una mañana para
+  verlo todo claro.
+  Primera etapa: la planificación. Apunta tus ingresos, tus gastos fijos y lo que
+  queda. Fija una prioridad, una sola, y una cantidad que alcanzar en seis meses en
+  tu cuenta de ahorro. Conviene prever también los gastos que llegan una vez al año,
+  como el seguro o la vuelta al cole. La motivación siempre baja al cabo de tres semanas; es la
+  constancia la que marca la diferencia, no el entusiasmo del principio.
+  Mira después lo que cuesta sin que se vea: las comisiones bancarias que te cobran
+  cada mes, la transferencia periódica olvidada desde hace dos años, la línea de
+  crédito usada como si fuera una cuenta corriente. Revisa tu historial crediticio
+  una vez al año, porque decide el tipo de interés que te ofrecerán para un préstamo
+  bancario.
+  Si ahorras, aprende la diferencia entre ahorrar e invertir. Una inversión puede
+  bajar, también la de un fondo de inversión. Un corredor de bolsa puede
+  aconsejarte, pero le pagan por ello. Desconfía de cualquier rentabilidad prometida
+  en una divisa que no conoces.
+  Piensa, por último, en el largo plazo. Tu declaración de la renta suele esconder
+  una deducción fiscal que olvidas pedir a Hacienda. Un testamento le ahorra a tu
+  familia una herencia complicada, y una donación en vida también tiene sus reglas. Y si llega un obstáculo serio —una quiebra, por
+  ejemplo—, háblalo pronto: el verdadero progreso siempre empieza ahí.
+questions:
+  - id: es-read-b1-mettre-de-l-ordre.q1
+    prompt: "Según el texto, ¿qué marca la diferencia?"
+    options:
+      - "La constancia, no el entusiasmo del principio"
+      - "La cantidad de los ingresos"
+      - "El número de prioridades fijadas"
+    answer: "La constancia, no el entusiasmo del principio"
+    explain: "« es la constancia la que marca la diferencia, no el entusiasmo del principio »."
+  - id: es-read-b1-mettre-de-l-ordre.q2
+    prompt: "¿Por qué revisar el historial crediticio cada año?"
+    options:
+      - "Decide el tipo de interés que te ofrecerán para un préstamo bancario"
+      - "Elimina las comisiones bancarias"
+      - "Sustituye a la declaración de la renta"
+    answer: "Decide el tipo de interés que te ofrecerán para un préstamo bancario"
+    explain: "« decide el tipo de interés que te ofrecerán para un préstamo bancario »."
+  - id: es-read-b1-mettre-de-l-ordre.q3
+    prompt: "¿Qué dice el texto de un corredor de bolsa?"
+    options:
+      - "Puede aconsejarte, pero le pagan por ello"
+      - "Garantiza la rentabilidad de una inversión"
+      - "Gestiona la herencia de una familia"
+    answer: "Puede aconsejarte, pero le pagan por ello"
+    explain: "« Un corredor de bolsa puede aconsejarte, pero le pagan por ello »."
+  - id: es-read-b1-mettre-de-l-ordre.q4
+    prompt: "¿Qué aconseja el autor si llega un obstáculo serio?"
+    options:
+      - "Hablarlo pronto"
+      - "Esperar a que la situación se arregle sola"
+      - "Cambiar de divisa"
+    answer: "Hablarlo pronto"
+    explain: "« si llega un obstáculo serio —una quiebra, por ejemplo—, háblalo pronto »."

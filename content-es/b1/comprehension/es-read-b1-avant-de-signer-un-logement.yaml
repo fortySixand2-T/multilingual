@@ -1,0 +1,60 @@
+id: es-read-b1-avant-de-signer-un-logement
+level: b1
+skill: reading
+title: "Antes de firmar por una vivienda"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Visitar una vivienda lleva veinte minutos. Vivir en ella lleva años. Esto es lo
+  que hay que mirar.
+  Primero, el estado del edificio. Busca manchas de humedad en la parte baja de las
+  paredes, sobre todo en el trastero o en el sótano: el moho se limpia, una gotera
+  vuelve. Abre los grifos para juzgar la fontanería y pregunta cuándo se revisó la
+  electricidad. Comprueba el aislamiento en invierno y el aire acondicionado en
+  verano; pregunta también quién controla el termostato si la calefacción es central.
+  Después, las cuestiones de dinero. En un piso, infórmate en la comunidad de
+  vecinos sobre las obras previstas: la junta puede aprobar una reforma cara después
+  de tu llegada, y el administrador de fincas te pasará la derrama. Pregunta también
+  cuánto son los gastos de comunidad. Si compras, compara las ofertas de hipoteca en
+  vez de aceptar la primera. En las afueras, el alquiler baja, pero el transporte
+  sube.
+  En el momento de firmar, haz el inventario en serio, con fotos. Es lo que decidirá
+  si recuperas tu fianza. Algunos propietarios piden además un aval bancario. Apunta
+  el nombre del portero, cómo localizarlo y quién se encarga de las reparaciones.
+  Dos situaciones que conviene conocer. Un subalquiler tiene que estar autorizado
+  por escrito; si no, se vuelve en tu contra. Y un desahucio no se decide con un
+  simple mensaje: pasa siempre por el juzgado.
+  Lo demás —el mobiliario, el almacenamiento— siempre se arregla.
+questions:
+  - id: es-read-b1-avant-de-signer-un-logement.q1
+    prompt: "¿Qué diferencia hace el texto entre el moho y una gotera?"
+    options:
+      - "El moho se limpia, una gotera vuelve"
+      - "Los dos desaparecen después de una reforma"
+      - "Una gotera nunca afecta al sótano"
+    answer: "El moho se limpia, una gotera vuelve"
+    explain: "« el moho se limpia, una gotera vuelve »."
+  - id: es-read-b1-avant-de-signer-un-logement.q2
+    prompt: "¿Qué riesgo señala el texto en un piso con comunidad de vecinos?"
+    options:
+      - "La junta puede aprobar una reforma cara después de tu llegada"
+      - "El portero puede cambiar el termostato"
+      - "La hipoteca sube automáticamente"
+    answer: "La junta puede aprobar una reforma cara después de tu llegada"
+    explain: "« la junta puede aprobar una reforma cara después de tu llegada »."
+  - id: es-read-b1-avant-de-signer-un-logement.q3
+    prompt: "¿Por qué hay que hacer el inventario en serio?"
+    options:
+      - "Es lo que decidirá si recuperas tu fianza"
+      - "Sustituye al contrato de subalquiler"
+      - "Fija el importe del alquiler"
+    answer: "Es lo que decidirá si recuperas tu fianza"
+    explain: "« Es lo que decidirá si recuperas tu fianza »."
+  - id: es-read-b1-avant-de-signer-un-logement.q4
+    prompt: "¿Cómo se decide un desahucio?"
+    options:
+      - "Pasa siempre por el juzgado"
+      - "Con un simple mensaje del propietario"
+      - "Por una decisión del portero"
+    answer: "Pasa siempre por el juzgado"
+    explain: "« un desahucio no se decide con un simple mensaje: pasa siempre por el juzgado »."

@@ -1,0 +1,54 @@
+id: es-read-b1-lease-signing
+level: b1
+skill: reading
+title: "Antes de firmar el contrato de alquiler"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Alquilar un piso por primera vez puede parecer complicado. Antes de firmar el
+  contrato de alquiler, es importante leer bien cada cláusula. Comprueba primero el
+  importe del alquiler y quién paga los gastos de comunidad, el IBI y los
+  suministros, porque la luz, el agua o el gas no siempre están incluidos. Por ley,
+  el propietario pide una fianza de un mes de alquiler, que debe depositar en el
+  organismo de su comunidad autónoma y devolverte al final del contrato si la
+  vivienda está en buen estado. Piensa también en hacer un inventario del piso antes
+  de entrar a vivir, con fotos, para evitar cualquier conflicto en el momento
+  de irte. Si quieres marcharte, el preaviso es de treinta días, y solo después de
+  los seis primeros meses. Si eliges un piso compartido, cada inquilino debe
+  conocer sus responsabilidades y su parte de los gastos. En caso de problema, como
+  una avería de la calefacción, avisa rápidamente al propietario por escrito.
+  Por último, guarda una copia de todos tus documentos importantes: estas sencillas
+  precauciones te ahorrarán muchos disgustos durante tu estancia.
+questions:
+  - id: es-read-b1-lease-signing.q1
+    prompt: "¿Qué hay que hacer antes de firmar el contrato de alquiler?"
+    options:
+      - "Leer bien cada cláusula"
+      - "Pagar un año de alquiler por adelantado"
+      - "Cambiar todos los muebles"
+    answer: "Leer bien cada cláusula"
+    explain: "« Antes de firmar el contrato de alquiler, es importante leer bien cada cláusula »."
+  - id: es-read-b1-lease-signing.q2
+    prompt: "¿Por qué hay que comprobar quién paga los gastos y los suministros?"
+    options:
+      - "Porque la luz, el agua o el gas no siempre están incluidos"
+      - "Porque los prohíbe la ley"
+      - "Porque sustituyen al alquiler"
+    answer: "Porque la luz, el agua o el gas no siempre están incluidos"
+    explain: "« la luz, el agua o el gas no siempre están incluidos »."
+  - id: es-read-b1-lease-signing.q3
+    prompt: "¿Cuándo se devuelve la fianza?"
+    options:
+      - "Al final del contrato si la vivienda está en buen estado"
+      - "Cada mes con el alquiler"
+      - "Nunca"
+    answer: "Al final del contrato si la vivienda está en buen estado"
+    explain: "« devolverte al final del contrato si la vivienda está en buen estado »."
+  - id: es-read-b1-lease-signing.q4
+    prompt: "¿Qué hay que hacer si se estropea la calefacción?"
+    options:
+      - "Avisar rápidamente al propietario por escrito"
+      - "Arreglarla uno mismo sin avisar"
+      - "Irse inmediatamente del piso"
+    answer: "Avisar rápidamente al propietario por escrito"
+    explain: "« avisa rápidamente al propietario por escrito »."

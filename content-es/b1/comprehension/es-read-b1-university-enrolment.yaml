@@ -1,0 +1,40 @@
+id: es-read-b1-university-enrolment
+level: b1
+skill: reading
+title: "Matricularse en la universidad"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Después del bachillerato y de aprobar el examen de acceso, Lucía decidió seguir
+  estudios universitarios. Primero eligió un grado de Ciencias en la facultad de su
+  ciudad y luego hizo la inscripción en línea, eligiendo cada asignatura del primer
+  curso. Como sus padres no podían pagar toda la matrícula, pidió una beca del
+  Ministerio. La titulación dura cuatro años y termina con la redacción de un
+  trabajo de fin de grado; más adelante, quizá haga una tesis de investigación.
+  Lucía aprecia sobre todo la autonomía que le da la vida de estudiante, aunque los
+  exámenes de final de curso siguen siendo estresantes.
+questions:
+  - id: es-read-b1-university-enrolment.q1
+    prompt: "¿Qué hizo Lucía después del bachillerato?"
+    options:
+      - "Siguió estudios universitarios"
+      - "Buscó un empleo"
+      - "Viajó durante un año"
+    answer: "Siguió estudios universitarios"
+    explain: "« Lucía decidió seguir estudios universitarios »."
+  - id: es-read-b1-university-enrolment.q2
+    prompt: "¿Por qué pidió una beca?"
+    options:
+      - "Porque sus padres no podían pagar toda la matrícula"
+      - "Porque tenía malas notas"
+      - "Porque quería cambiar de grado"
+    answer: "Porque sus padres no podían pagar toda la matrícula"
+    explain: "« sus padres no podían pagar toda la matrícula »."
+  - id: es-read-b1-university-enrolment.q3
+    prompt: "¿Cómo termina la titulación?"
+    options:
+      - "Con la redacción de un trabajo de fin de grado"
+      - "Con unas prácticas obligatorias"
+      - "Con un simple examen oral"
+    answer: "Con la redacción de un trabajo de fin de grado"
+    explain: "« termina con la redacción de un trabajo de fin de grado »."

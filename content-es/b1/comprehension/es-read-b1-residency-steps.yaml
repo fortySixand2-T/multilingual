@@ -1,0 +1,40 @@
+id: es-read-b1-residency-steps
+level: b1
+skill: reading
+title: "Los trámites para instalarse"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Cuando se llega a un país nuevo, los trámites administrativos de inmigración
+  pueden parecer complicados. En España, el primer paso suele ser obtener un permiso de trabajo o
+  un visado según el estatus de cada uno. Después hay que rellenar varios
+  formularios y presentar una solicitud de residencia ante la administración, en la
+  Oficina de Extranjería. Al cabo de unos años, algunos inmigrantes piden la
+  nacionalidad por residencia, el equivalente español de la naturalización. Los
+  servicios de acogida ayudan a los recién llegados en su integración y en su
+  instalación.
+questions:
+  - id: es-read-b1-residency-steps.q1
+    prompt: "¿Cuál suele ser el primer paso?"
+    options:
+      - "Obtener un permiso de trabajo o un visado"
+      - "Comprar una casa"
+      - "Hacer un examen de idioma"
+    answer: "Obtener un permiso de trabajo o un visado"
+    explain: "« obtener un permiso de trabajo o un visado según el estatus de cada uno »."
+  - id: es-read-b1-residency-steps.q2
+    prompt: "¿Ante quién se presenta la solicitud de residencia?"
+    options:
+      - "Ante la administración"
+      - "Ante una empresa"
+      - "Ante un banco"
+    answer: "Ante la administración"
+    explain: "« presentar una solicitud de residencia ante la administración »."
+  - id: es-read-b1-residency-steps.q3
+    prompt: "¿Quién ayuda a los recién llegados?"
+    options:
+      - "Los servicios de acogida"
+      - "Los vecinos del barrio"
+      - "Las inmobiliarias"
+    answer: "Los servicios de acogida"
+    explain: "« Los servicios de acogida ayudan a los recién llegados »."

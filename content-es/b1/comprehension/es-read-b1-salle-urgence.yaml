@@ -1,0 +1,56 @@
+id: es-read-b1-salle-urgence
+level: b1
+skill: reading
+title: "Lo que pasa de verdad en urgencias"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Mucha gente llega a urgencias pensando que la atenderán por orden de llegada. No
+  funciona así.
+  En la entrada, una enfermera hace el triaje. Evalúa la gravedad: un caso agudo
+  pasa antes que un caso menos grave, aunque este lleve tres horas esperando. Una
+  persona que llega en camilla con un paramédico no se ha colado; su estado lo
+  exigía. Los casos más graves pasan directamente a la UCI.
+  Quizá te hagan una extracción de sangre antes incluso de instalarte. Si se
+  considera que lo tuyo es contagioso, te pondrán aparte: no es un castigo, es la
+  norma.
+  Una hospitalización no siempre es necesaria. Cuando lo es, es más corta que antes:
+  después de una cirugía, muchas veces se vuelve a casa el mismo día. La
+  convalecencia se hace en casa, y la recuperación depende mucho de lo que hagas
+  después. La fisioterapia y la rehabilitación no son extras: evitan una segunda
+  operación.
+  Una última palabra: la vacunación sigue siendo la forma más sencilla de construir
+  una inmunidad. Vacía las salas de espera.
+questions:
+  - id: es-read-b1-salle-urgence.q1
+    prompt: "¿En qué orden se atiende a los pacientes en urgencias?"
+    options:
+      - "Según el triaje: un caso agudo pasa antes que un caso menos grave"
+      - "Estrictamente por orden de llegada"
+      - "Según la hora de la cita pedida de antemano"
+    answer: "Según el triaje: un caso agudo pasa antes que un caso menos grave"
+    explain: "« una enfermera hace el triaje… un caso agudo pasa antes que un caso menos grave »."
+  - id: es-read-b1-salle-urgence.q2
+    prompt: "¿Por qué se pone aparte a un paciente que se considera contagioso?"
+    options:
+      - "No es un castigo, es la norma"
+      - "Para hacerle esperar más"
+      - "Para evitar hacerle una extracción de sangre"
+    answer: "No es un castigo, es la norma"
+    explain: "« no es un castigo, es la norma »."
+  - id: es-read-b1-salle-urgence.q3
+    prompt: "¿Qué dice el texto de la duración de una hospitalización después de una cirugía?"
+    options:
+      - "Es más corta que antes: muchas veces se vuelve a casa el mismo día"
+      - "Siempre dura varias semanas"
+      - "Sustituye a la convalecencia en casa"
+    answer: "Es más corta que antes: muchas veces se vuelve a casa el mismo día"
+    explain: "« después de una cirugía, muchas veces se vuelve a casa el mismo día »."
+  - id: es-read-b1-salle-urgence.q4
+    prompt: "¿Cómo presenta el texto la fisioterapia y la rehabilitación?"
+    options:
+      - "No son extras: evitan una segunda operación"
+      - "Son cuidados reservados a los casos graves"
+      - "Sustituyen a la recuperación en casa"
+    answer: "No son extras: evitan una segunda operación"
+    explain: "« La fisioterapia y la rehabilitación no son extras: evitan una segunda operación »."

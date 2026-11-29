@@ -1,0 +1,74 @@
+id: es-read-b1-cafe-philo
+level: b1
+skill: reading
+title: "El café filosófico de los jueves"
+time_limit_seconds: 240
+pass_threshold: 0.6
+passage: |
+  Cada jueves por la tarde, la biblioteca del barrio organiza un café filosófico.
+  Este mes, la pregunta era sencilla: «¿Se puede vivir en paz con todo el mundo?»
+
+  Cada uno tomó la palabra por turnos. Un estudiante explicó que la paz no cae del
+  cielo: hay que actuar, todos los días, para mantenerla. Según él, la guerra
+  empieza cuando dejamos de prestar atención al otro, y la fuerza no permite
+  resolver un conflicto; solo puede impedir que el otro hable. «Vencer no es lo
+  mismo que llegar a un acuerdo», añadió. «Golpear o disparar nunca ha convencido a
+  nadie, ni siquiera por una buena causa.»
+
+  Un hombre contó que, después de su divorcio, vivió meses de celos y de discusiones
+  con su ex cónyuge, hasta que llegó la reconciliación. «Ya no somos pareja, pero hay
+  entendimiento, y hasta complicidad cuando hablamos de nuestros hijos. A veces, tras
+  una ruptura, basta un malentendido para discutir de nuevo.» Una chica soltera
+  añadió que la amistad también exige esfuerzo, y que con la familia política pasa
+  lo mismo.
+
+  Una señora mayor quiso relatar su historia y habló del amor. Perdió a su marido el año pasado y, desde su
+  muerte, ese sentimiento no la ha abandonado: «El amor no puede desaparecer, cambia
+  de forma.» Contó que todavía siente su mirada cuando pasea por el parque, y que
+  ha dejado de buscar la culpa en sí misma.
+
+  Después, un hombre, el tipo de persona que siempre tiene un chiste preparado,
+  recordó que existen tantas maneras de dar sentido a la vida: algunos prefieren
+  rezar, otros prefieren crear, con la música o la pintura. «Lo que cuenta —dijo— es
+  salvar un poco del alma en un mundo con prisa. A veces basta con el placer de un
+  buen rato con amigos.» Otra participante habló de la suerte y de la necesidad de
+  mantener la ilusión, sobre todo cuando la mente está cansada.
+
+  Al final, la biblioteca invitó a una ronda de café, y de golpe todo el mundo se
+  puso a hablar a la vez. Durante el resto de la velada, la discusión siguió en
+  pequeños grupos. La moderadora concluyó que el asunto no estaba resuelto y que se
+  volvería a hablar de ello a su regreso de vacaciones, el mes siguiente. Según ella, este tipo de velada ayuda sobre todo
+  a desarrollar el espíritu crítico.
+questions:
+  - id: es-read-b1-cafe-philo.q1
+    prompt: "Según el estudiante, ¿qué hay que hacer por la paz?"
+    options:
+      - "Actuar todos los días para mantenerla"
+      - "Esperar tranquilamente a que llegue"
+      - "Usar la fuerza cuando es útil"
+    answer: "Actuar todos los días para mantenerla"
+    explain: "« hay que actuar, todos los días, para mantenerla »."
+  - id: es-read-b1-cafe-philo.q2
+    prompt: "¿Qué piensa el estudiante de la fuerza?"
+    options:
+      - "Solo puede impedir que el otro hable"
+      - "Permite resolver los conflictos rápidamente"
+      - "Es necesaria para mantener la paz"
+    answer: "Solo puede impedir que el otro hable"
+    explain: "« solo puede impedir que el otro hable »."
+  - id: es-read-b1-cafe-philo.q3
+    prompt: "¿Qué dice la señora mayor del amor?"
+    options:
+      - "No desaparece, cambia de forma"
+      - "Desaparece poco a poco con el tiempo"
+      - "Se vuelve más débil con los años"
+    answer: "No desaparece, cambia de forma"
+    explain: "« El amor no puede desaparecer, cambia de forma »."
+  - id: es-read-b1-cafe-philo.q4
+    prompt: "Según la moderadora, ¿para qué sirve este tipo de velada?"
+    options:
+      - "Para desarrollar el espíritu crítico"
+      - "Para encontrar una respuesta definitiva al debate"
+      - "Para conocer a los músicos del barrio"
+    answer: "Para desarrollar el espíritu crítico"
+    explain: "« este tipo de velada ayuda sobre todo a desarrollar el espíritu crítico »."

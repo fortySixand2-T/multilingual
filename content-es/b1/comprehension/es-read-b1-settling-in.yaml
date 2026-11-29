@@ -1,0 +1,54 @@
+id: es-read-b1-settling-in
+level: b1
+skill: reading
+title: "Instalarse bien en un país nuevo"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Llegar a un país nuevo es una aventura apasionante, pero las primeras semanas
+  exigen organización. En cuanto llegas a España, varios trámites administrativos
+  son necesarios: obtener el NIE y el número de la Seguridad Social, empadronarse en
+  el ayuntamiento, abrir una cuenta bancaria y encontrar vivienda. Muchas
+  asociaciones de acogida ayudan gratis a los recién llegados a rellenar sus
+  formularios y a entender sus derechos. Aprender o mejorar el idioma suele ser la
+  clave de una buena integración, porque facilita la búsqueda de empleo y la
+  relación con los vecinos. Participar en actividades locales, como cursos o
+  fiestas del barrio, también ayuda a hacer amigos. Al acabar de llegar, es normal sentirse un poco
+  perdido al principio: cada persona avanza a su ritmo, y la adaptación lleva su
+  tiempo. Al cabo de unos meses, la mayoría de los inmigrantes conocen mejor su
+  ciudad y se sienten más a gusto. Algunos deciden más adelante pedir la
+  nacionalidad o la ciudadanía del país. Lo importante es no dudar en pedir ayuda a
+  tu alrededor.
+questions:
+  - id: es-read-b1-settling-in.q1
+    prompt: "¿Qué trámites son necesarios nada más llegar?"
+    options:
+      - "Obtener el NIE y el número de la Seguridad Social, empadronarse, abrir una cuenta y encontrar vivienda"
+      - "Comprar un coche y un terreno"
+      - "Hacer un examen en la universidad"
+    answer: "Obtener el NIE y el número de la Seguridad Social, empadronarse, abrir una cuenta y encontrar vivienda"
+    explain: "« obtener el NIE y el número de la Seguridad Social, empadronarse en el ayuntamiento, abrir una cuenta bancaria y encontrar vivienda »."
+  - id: es-read-b1-settling-in.q2
+    prompt: "¿Cómo ayudan las asociaciones de acogida a los recién llegados?"
+    options:
+      - "Ayudándoles gratis a rellenar los formularios y a entender sus derechos"
+      - "Prestándoles dinero"
+      - "Ofreciéndoles un empleo garantizado"
+    answer: "Ayudándoles gratis a rellenar los formularios y a entender sus derechos"
+    explain: "« ayudan gratis a los recién llegados a rellenar sus formularios y a entender sus derechos »."
+  - id: es-read-b1-settling-in.q3
+    prompt: "¿Por qué es importante el idioma?"
+    options:
+      - "Facilita la búsqueda de empleo y la relación con los vecinos"
+      - "Es obligatorio para votar"
+      - "Sustituye a los trámites administrativos"
+    answer: "Facilita la búsqueda de empleo y la relación con los vecinos"
+    explain: "« facilita la búsqueda de empleo y la relación con los vecinos »."
+  - id: es-read-b1-settling-in.q4
+    prompt: "¿Cómo se sienten la mayoría de los inmigrantes al cabo de unos meses?"
+    options:
+      - "Más a gusto y conociendo mejor su ciudad"
+      - "Igual de perdidos que al principio"
+      - "Listos para volver a su país"
+    answer: "Más a gusto y conociendo mejor su ciudad"
+    explain: "« la mayoría de los inmigrantes conocen mejor su ciudad y se sienten más a gusto »."

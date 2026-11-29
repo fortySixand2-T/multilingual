@@ -1,0 +1,34 @@
+id: es-read-b1-job-offer
+level: b1
+skill: reading
+title: "Una oferta de empleo"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Nuestra empresa busca un auxiliar administrativo para un puesto a jornada
+  completa. El candidato ideal tendrá ya una primera experiencia y sentido de la
+  responsabilidad. Ofrecemos un contrato indefinido tras el periodo de prueba, una
+  remuneración interesante, dos días de teletrabajo por semana y posibilidades
+  reales de ascenso. Las condiciones siguen el convenio colectivo del sector, con
+  beneficios sociales y un plus por antigüedad. Contratación inmediata. Para optar al puesto, envía tu candidatura antes del 30 de
+  marzo. El reclutador contactará después con las personas seleccionadas para una
+  entrevista.
+questions:
+  - id: es-read-b1-job-offer.q1
+    prompt: "¿Cuántos días de teletrabajo se ofrecen?"
+    options: ["Dos días por semana", "Todos los días", "Ninguno"]
+    answer: "Dos días por semana"
+    explain: "« dos días de teletrabajo por semana »."
+  - id: es-read-b1-job-offer.q2
+    prompt: "¿Qué hay que hacer antes del 30 de marzo?"
+    options: ["Enviar la candidatura", "Empezar a trabajar", "Llamar al reclutador"]
+    answer: "Enviar la candidatura"
+    explain: "« envía tu candidatura antes del 30 de marzo »."
+  - id: es-read-b1-job-offer.q3
+    prompt: "¿Qué hará después el reclutador?"
+    options:
+      - "Contactará con las personas seleccionadas"
+      - "Publicará otra oferta"
+      - "Subirá la remuneración"
+    answer: "Contactará con las personas seleccionadas"
+    explain: "« El reclutador contactará después con las personas seleccionadas »."

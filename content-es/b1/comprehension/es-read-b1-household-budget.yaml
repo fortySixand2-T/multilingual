@@ -1,0 +1,40 @@
+id: es-read-b1-household-budget
+level: b1
+skill: reading
+title: "Gestionar bien el presupuesto"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Para evitar las deudas, es importante gestionar bien el presupuesto cada mes. Se
+  aconseja apuntar todos los gastos y apartar un poco de dinero gracias al ahorro.
+  Mucha gente paga sus recibos por domiciliación bancaria para no olvidar nada, y
+  revisa el extracto de la cuenta para comprobar cada cargo y el saldo disponible.
+  Pero cuidado con el crédito: pedir un préstamo a veces es útil, pero quedarse en
+  descubierto sale caro. De este modo, el dinero no se escapa sin darse cuenta.
+  Comparando precios y aprovechando las ofertas, uno protege
+  su poder adquisitivo.
+questions:
+  - id: es-read-b1-household-budget.q1
+    prompt: "¿Qué se aconseja hacer cada mes?"
+    options:
+      - "Apuntar todos los gastos"
+      - "Cerrar la cuenta bancaria"
+      - "Pedir más préstamos"
+    answer: "Apuntar todos los gastos"
+    explain: "« apuntar todos los gastos »."
+  - id: es-read-b1-household-budget.q2
+    prompt: "¿Por qué pagar los recibos por domiciliación bancaria?"
+    options:
+      - "Para no olvidar nada"
+      - "Para pagar menos impuestos"
+      - "Para ganar puntos de fidelidad"
+    answer: "Para no olvidar nada"
+    explain: "« por domiciliación bancaria para no olvidar nada »."
+  - id: es-read-b1-household-budget.q3
+    prompt: "¿Cómo se protege el poder adquisitivo?"
+    options:
+      - "Comparando precios y aprovechando las ofertas"
+      - "Comprándolo todo a crédito"
+      - "Ignorando los recibos"
+    answer: "Comparando precios y aprovechando las ofertas"
+    explain: "« Comparando precios y aprovechando las ofertas, uno protege su poder adquisitivo »."
