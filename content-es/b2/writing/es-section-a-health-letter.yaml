@@ -1,0 +1,12 @@
+id: es-write-b2-health-letter
+level: b2
+section: A
+title: "Carta al hospital"
+min_words: 120
+max_words: 200
+prompt: |
+  Los tiempos de espera en las urgencias de tu ciudad no dejan de aumentar.
+  Escribe una carta a la dirección del hospital: describe el problema con
+  precisión, explica sus consecuencias para los pacientes y propón al menos una
+  solución concreta. Adopta un tono formal y argumentado.
+target_vocab: [es_lista_de_espera, es_personal_sanitario, es_sistema_sanitario, es_cribado]

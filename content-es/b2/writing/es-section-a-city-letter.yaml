@@ -1,0 +1,12 @@
+id: es-write-b2-city-letter
+level: b2
+section: A
+title: "Carta al alcalde"
+min_words: 120
+max_words: 200
+prompt: |
+  A tu barrio le faltan zonas verdes y carriles bici. Escribe una carta al
+  alcalde de tu ciudad: describe la situación actual, explica sus consecuencias
+  en la calidad de vida de los vecinos y propón dos actuaciones de
+  acondicionamiento concretas. Adopta un tono formal y argumentado.
+target_vocab: [es_zona_verde, es_carril_bici, es_acondicionamiento, es_movilidad]

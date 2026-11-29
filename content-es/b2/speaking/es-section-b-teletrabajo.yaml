@@ -1,0 +1,23 @@
+id: es-speak-b2-b-teletrabajo
+level: b2
+section: B
+title: "El teletrabajo"
+prompt: |
+  «¿Es el teletrabajo algo positivo para los trabajadores y las empresas?»
+  Desarrolla una postura matizada, con argumentos estructurados y ejemplos.
+points:
+  - "la conciliación entre la vida laboral y la personal"
+  - "la productividad y las relaciones entre compañeros"
+  - "los costes para la empresa y el medio ambiente"
+  - "las desigualdades entre profesiones"
+openers:
+  - es: "¡Buenos días! ¿Es el teletrabajo algo positivo para los trabajadores y las empresas? ¿Cuál es su postura?"
+    en: "Good morning! Is remote working a good thing for employees and companies? What's your position?"
+  - es: "¡Buenos días! En los últimos años el teletrabajo se ha generalizado. En su opinión, ¿es un avance?"
+    en: "Good morning! In recent years remote working has become widespread. In your view, is it progress?"
+  - es: "¡Buenos días! Algunas empresas piden a sus empleados que vuelvan a la oficina. ¿Las entiende?"
+    en: "Good morning! Some companies are asking staff to come back to the office. Do you understand why?"
+  - es: "Mi jefe dice que el teletrabajo acaba con el espíritu de equipo. ¿Comparte usted su opinión?"
+    en: "My boss says remote working kills team spirit. Do you share his view?"
+  - es: "¡Buenas tardes! Si pudiera elegir, ¿trabajaría en casa o en la oficina? ¿Y por qué?"
+    en: "Good evening! If you could choose, would you work from home or at the office? And why?"

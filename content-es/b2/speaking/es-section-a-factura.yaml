@@ -1,0 +1,23 @@
+id: es-speak-b2-a-factura
+level: b2
+section: A
+title: "Reclamar una factura"
+prompt: |
+  Tu factura de la luz se ha duplicado sin explicación. Llamas al servicio de
+  atención al cliente para entenderlo y conseguir que te la regularicen.
+points:
+  - "pedir que te detallen la factura"
+  - "qué podría explicar la subida"
+  - "qué necesitas como prueba por escrito"
+  - "obtener un compromiso con fecha"
+openers:
+  - es: "Atención al cliente, buenos días. Me llamo Lucía, ¿en qué puedo ayudarle?"
+    en: "Customer service, good morning. My name is Lucía, how can I help you?"
+  - es: "Buenos días, atención al cliente de la compañía eléctrica. ¿Puede indicarme el motivo de su llamada?"
+    en: "Good morning, electricity company customer service. Could you tell me why you're calling?"
+  - es: "Buenos días y gracias por esperar. Le escucho, ¿qué problema tiene con su factura?"
+    en: "Good morning and thank you for waiting. I'm listening, what's the problem with your bill?"
+  - es: "Departamento de reclamaciones, buenos días. ¿Podría darme su número de cliente y explicarme la situación?"
+    en: "Complaints department, good morning. Could you give me your customer number and explain the situation?"
+  - es: "Sí, dígame. Se trata de una factura, ¿verdad?"
+    en: "Yes, go ahead. It's about a bill, is that right?"
