@@ -1,0 +1,13 @@
+id: es-write-b2-work-essay
+level: b2
+section: B
+title: "La flexibilidad laboral"
+min_words: 250
+max_words: 350
+prompt: |
+  «La flexibilidad laboral es, ante todo, un avance para los trabajadores.»
+  ¿Compartes esta opinión? En un texto argumentativo y estructurado, presenta
+  las ventajas y los límites de la flexibilidad en el trabajo, ilústralos con
+  ejemplos precisos y da tu postura personal en la conclusión. Cuida los
+  conectores lógicos.
+target_vocab: [es_flexibilidad, es_reconocimiento, es_competitividad, es_penosidad]

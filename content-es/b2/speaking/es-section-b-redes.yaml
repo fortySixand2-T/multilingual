@@ -1,0 +1,23 @@
+id: es-speak-b2-b-redes
+level: b2
+section: B
+title: "Las redes sociales y la información"
+prompt: |
+  «¿Son las redes sociales una amenaza para la calidad de la información?»
+  Defiende un punto de vista argumentado, matizando y dando ejemplos.
+points:
+  - "la difusión de noticias falsas"
+  - "el acceso rápido y democratizado a la información"
+  - "el papel de los algoritmos y de las burbujas de filtro"
+  - "la responsabilidad de las plataformas y de los usuarios"
+openers:
+  - es: "¡Buenos días! ¿Son las redes sociales una amenaza para la calidad de la información? ¿Cuál es su punto de vista?"
+    en: "Good morning! Are social networks a threat to the quality of information? What's your point of view?"
+  - es: "¡Buenos días! Hoy en día mucha gente se informa solo a través de las redes sociales. ¿Le parece preocupante?"
+    en: "Good morning! Today many people get their news only from social media. Does that seem worrying to you?"
+  - es: "¡Buenos días! Las redes sociales difunden bulos, pero también dan voz a todo el mundo. ¿Cómo lo ve usted?"
+    en: "Good morning! Social media spreads hoaxes, but it also gives everyone a voice. How do you see it?"
+  - es: "Personalmente, me informo sobre todo por las redes sociales y me parece muy eficaz. ¿Le parezco ingenuo?"
+    en: "Personally, I get my news mostly from social media, and I find it very effective. Do you think I'm naive?"
+  - es: "¡Buenas tardes! ¿Hay que fiarse de una información encontrada en las redes sociales? ¿Cuál es su postura?"
+    en: "Good evening! Should you trust information found on social media? What's your position?"

@@ -1,0 +1,12 @@
+id: es-write-b2-food-essay
+level: b2
+section: B
+title: "¿Comer menos carne?"
+min_words: 250
+max_words: 350
+prompt: |
+  «Para preservar el planeta, todos deberíamos reducir mucho nuestro consumo de
+  carne.» ¿Compartes esta opinión? En un texto argumentativo y estructurado,
+  presenta los argumentos a favor y en contra, ilústralos con ejemplos precisos
+  y da tu postura personal en la conclusión. Cuida los conectores lógicos.
+target_vocab: [es_ganaderia, es_agricultura, es_soberania_alimentaria, es_autosuficiencia]

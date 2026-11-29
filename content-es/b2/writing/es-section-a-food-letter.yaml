@@ -1,0 +1,13 @@
+id: es-write-b2-food-letter
+level: b2
+section: A
+title: "Carta al comedor"
+min_words: 120
+max_words: 200
+prompt: |
+  El comedor de tu lugar de trabajo (o de estudios) ofrece comida de mala
+  calidad y desperdicia muchísimo. Escribe una carta al responsable: describe
+  los problemas que has observado, explica sus consecuencias y propón mejoras
+  concretas (productos locales, lucha contra el desperdicio). Adopta un tono
+  formal y argumentado.
+target_vocab: [es_comida_basura, es_desperdicio_alimentario, es_circuito_corto, es_productor]
