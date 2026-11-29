@@ -1,0 +1,19 @@
+id: es-a2-mock-3
+level: a2
+title: "Práctica de nivel — A2 (3)"
+# Third blueprint — health & getting around, exercising the newer writing tasks.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-a2-itinerary]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-a2-directions-transport]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-a2-doctor, es-write-a2-public-transport]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Usted pide cita en el centro de salud. Describa sus síntomas y haga sus preguntas."
+      - "¿Prefiere el transporte público o el coche? Justifique su elección con ejemplos."

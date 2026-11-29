@@ -166,18 +166,22 @@ def test_delf_a1_mocks_follow_the_delf_structure():
     assert len(ids) == len(set(ids))
 
 
-def test_spanish_a1_mocks_are_dele_twins_of_the_french_mocks():
-    """The Spanish A1 tree ships DELE mocks (+ level practice) in the same numbers as
-    the French ones, and each Spanish comprehension set is a French set's twin:
-    `es-` + its id, same skill. Parsed without the reference check, which the content
-    gates (check_parity, check_content) run against the Spanish sets themselves."""
+@pytest.mark.parametrize("level", ["a1", "a2"])
+def test_spanish_mocks_are_dele_twins_of_the_french_mocks(level):
+    """Each Spanish level tree ships a DELE mock per French DELF mock (+ level practice)
+    in the same numbers as the French ones, and each Spanish comprehension set is a
+    French set's twin: `es-` + its id, same skill. Parsed without the reference check,
+    which the content gates (check_parity, check_content) run against the Spanish sets."""
     es = get_pack("es")
-    bps = load_keyed_yaml(es.content_root / "a1" / "exam", ExamBlueprint, duplicate_error=ExamError)
-    french = load_blueprints(CONTENT_ROOT, "a1")
-    fr_sets = load_sets(CONTENT_ROOT, "a1")
+    bps = load_keyed_yaml(
+        es.content_root / level / "exam", ExamBlueprint, duplicate_error=ExamError
+    )
+    french = load_blueprints(CONTENT_ROOT, level)
+    fr_sets = load_sets(CONTENT_ROOT, level)
     assert len(bps) == len(french) and all(es.owns_id(i) for i in bps)
     dele = [b for b in bps.values() if b.format == "dele"]
-    assert len(dele) == 3
+    assert len(dele) == sum(b.format == "delf" for b in french.values())
+    assert {b.format for b in bps.values()} <= {"dele", "tef"}
     for bp in dele:
         # DELE A1 order: lectura, auditiva, escritas, orales; 4 tareas per comprehension
         # test and 4 speaking tareas (presentación, tema, conversación, láminas)
@@ -186,7 +190,7 @@ def test_spanish_a1_mocks_are_dele_twins_of_the_french_mocks():
         assert len(bp.sections[3].speaking_prompts) == 4
     ids = [i for bp in dele for s in bp.sections for i in s.comprehension_set_ids]
     assert len(ids) == len(set(ids))
-    tasks = load_tasks(es.content_root, "a1")
+    tasks = load_tasks(es.content_root, level)
     for bp in bps.values():
         for sec in bp.sections:
             for sid in sec.comprehension_set_ids:
