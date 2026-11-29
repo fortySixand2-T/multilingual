@@ -1,0 +1,67 @@
+id: es-listen-b2-union-bargaining
+level: b2
+skill: listening
+title: "Negociar cuando el trabajo cambia de forma"
+time_limit_seconds: 240
+audio_ref: b2/audio/es-listen-b2-union-bargaining.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Recibimos a Natalia Costa, asesora sindical. Natalia, se anuncia el declive del
+  sindicalismo. Se anuncia desde hace cuarenta años. Lo que ha cambiado es el
+  terreno: la precarización y la uberización han creado trabajadores a los que
+  nuestras estructuras no llegan. En la construcción, el subcontratista del
+  subcontratista ni siquiera sabe qué convenio le toca. Es difícil preparar una negociación colectiva
+  cuando cada uno es oficialmente autónomo, como les pasaba a los repartidores
+  antes de la ley rider, que solían toparse con una aplicación en lugar de un jefe.
+  Les venden emprendimiento; heredan sobre todo el riesgo.
+  ¿Qué defienden ustedes como prioridad? Tres cosas. La igualdad salarial, porque la
+  brecha persiste incluso en el mismo puesto. El techo de cristal, porque solo se ve
+  en las estadísticas: quien pide una excedencia para cuidar de un familiar suele
+  ser una mujer, y quien cobra la gratificación por rendimiento, un hombre. Eso es
+  discriminación, aunque no lo parezca, y la carga mental viene incluida. Y la
+  penosidad, la gran olvidada de los convenios: una
+  espalda destrozada a los cincuenta años, nadie lo llama accidente laboral. ¿Cumple
+  su papel la medicina del trabajo? Mal, por falta de medios. Se limita a constatar,
+  no previene. Y con la falta de personal, la sobrecarga de trabajo y el desgaste
+  profesional se han vuelto la norma. Luego la gestión se sorprende del absentismo
+  y de la rotación de personal, cuando lo que falta es reconocimiento y un buen
+  clima laboral. ¿Y el acoso laboral? Una denuncia ante la
+  Inspección de Trabajo rara vez prospera por sí sola. Sin movilización, ninguna
+  reivindicación llega a la mesa. Por eso, en cualquier
+  conflicto laboral, la huelga sigue siendo una herramienta: no la primera, pero la
+  única que cambia de verdad la correlación de fuerzas.
+questions:
+  - id: es-listen-b2-union-bargaining.q1
+    prompt: "Según Natalia, ¿qué ha cambiado?"
+    options:
+      - "El terreno: la precarización y la uberización crean trabajadores fuera de las estructuras"
+      - "El número de convenios firmados cada año"
+      - "La duración legal de la jornada"
+    answer: "El terreno: la precarización y la uberización crean trabajadores fuera de las estructuras"
+    explain: "« la precarización y la uberización han creado trabajadores a los que nuestras estructuras no llegan »."
+  - id: es-listen-b2-union-bargaining.q2
+    prompt: "¿Qué dice del emprendimiento que se les vende a esos trabajadores?"
+    options:
+      - "Heredan sobre todo el riesgo"
+      - "Les garantiza una mejor protección"
+      - "Facilita la negociación colectiva"
+    answer: "Heredan sobre todo el riesgo"
+    explain: "« Les venden emprendimiento; heredan sobre todo el riesgo »."
+  - id: es-listen-b2-union-bargaining.q3
+    prompt: "¿Qué lamenta a propósito de la penosidad?"
+    options:
+      - "Es la gran olvidada de los convenios: una espalda destrozada no se trata como accidente laboral"
+      - "Ya está bien cubierta por la medicina del trabajo"
+      - "Solo afecta a los directivos"
+    answer: "Es la gran olvidada de los convenios: una espalda destrozada no se trata como accidente laboral"
+    explain: "« Y la penosidad, la gran olvidada de los convenios: una espalda destrozada a los cincuenta años, nadie lo llama accidente laboral »."
+  - id: es-listen-b2-union-bargaining.q4
+    prompt: "¿Qué lugar le da a la huelga?"
+    options:
+      - "No es la primera herramienta, pero sí la única que cambia de verdad la correlación de fuerzas"
+      - "El primer reflejo que hay que tener"
+      - "Un medio ya inútil"
+    answer: "No es la primera herramienta, pero sí la única que cambia de verdad la correlación de fuerzas"
+    explain: "« la huelga sigue siendo una herramienta: no la primera, pero la única que cambia de verdad la correlación de fuerzas »."

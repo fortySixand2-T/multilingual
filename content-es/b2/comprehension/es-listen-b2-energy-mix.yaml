@@ -1,0 +1,61 @@
+id: es-listen-b2-energy-mix
+level: b2
+skill: listening
+title: "Una sola tecnología no bastará"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-energy-mix.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Bienvenidos a nuestra crónica de energía. Nos acompaña la ingeniera Sofía Torres.
+  Sofía, la neutralidad de carbono en 2050, ¿es realista? Siempre que dejemos de
+  creer que una sola tecnología bastará. El sol es nuestra gran baza, el
+  aerogenerador lo complementa bien, la energía hidroeléctrica depende cada vez más
+  de la sequía y la geotermia sigue muy infrautilizada. Las renovables ya suponen
+  la mitad de la producción eléctrica, una cuota impensable hace veinte años, pero
+  cada fuente renovable tiene sus límites. ¿Hay que apostarlo todo a la energía limpia, entonces? No, y ese es
+  el principal malentendido. Sustituir un combustible fósil por otra fuente sin
+  reducir la demanda no cambia gran cosa si mantenemos el mismo sobreconsumo. Hay
+  que tener en cuenta toda la cadena, desde la mina hasta el enchufe; la
+  sostenibilidad no se mide solo en la factura. La sobriedad no es una palabrota: es la
+  palanca más barata de la que disponemos. ¿Y los gases de efecto invernadero?
+  Bajan, pero demasiado despacio, por falta de medidas que estemos dispuestos a
+  poner en marcha. La mitigación cuesta hoy mucho menos que la adaptación al cambio
+  climático que pagaremos mañana. ¿Y el contaminador paga de verdad cada tonelada de
+  dióxido de carbono que emite? Pocas veces el precio real. Mientras sea así, todos
+  los cálculos seguirán falseados, y la transición energética avanzará a
+  trompicones.
+questions:
+  - id: es-listen-b2-energy-mix.q1
+    prompt: "Según Sofía, ¿con qué condición es realista la neutralidad de carbono?"
+    options:
+      - "Siempre que dejemos de creer que una sola tecnología bastará"
+      - "Siempre que apostemos solo por la energía hidroeléctrica"
+      - "Siempre que abandonemos la geotermia"
+    answer: "Siempre que dejemos de creer que una sola tecnología bastará"
+    explain: "« Siempre que dejemos de creer que una sola tecnología bastará »."
+  - id: es-listen-b2-energy-mix.q2
+    prompt: "¿Cuál es, según ella, el principal malentendido?"
+    options:
+      - "Creer que basta con sustituir un combustible fósil sin reducir la demanda"
+      - "Pensar que el aerogenerador es demasiado caro"
+      - "Creer que la geotermia ya se usa en todas partes"
+    answer: "Creer que basta con sustituir un combustible fósil sin reducir la demanda"
+    explain: "« Sustituir un combustible fósil por otra fuente sin reducir la demanda no cambia gran cosa »."
+  - id: es-listen-b2-energy-mix.q3
+    prompt: "¿Cómo presenta la sobriedad?"
+    options:
+      - "Como la palanca más barata de la que disponemos"
+      - "Como una obligación inútil"
+      - "Como una solución reservada a las empresas"
+    answer: "Como la palanca más barata de la que disponemos"
+    explain: "« es la palanca más barata de la que disponemos »."
+  - id: es-listen-b2-energy-mix.q4
+    prompt: "¿Qué dice del contaminador?"
+    options:
+      - "Pocas veces paga el precio real, lo que falsea todos los cálculos"
+      - "Ya paga la totalidad de los costes"
+      - "Financia la mayor parte de la mitigación"
+    answer: "Pocas veces paga el precio real, lo que falsea todos los cálculos"
+    explain: "« Pocas veces el precio real. Mientras sea así, todos los cálculos seguirán falseados »."

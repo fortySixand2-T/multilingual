@@ -1,0 +1,65 @@
+id: es-listen-b2-feeding-the-city
+level: b2
+skill: listening
+title: "Construir y alimentar la ciudad"
+time_limit_seconds: 240
+audio_ref: b2/audio/es-listen-b2-feeding-the-city.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Hoy, mesa redonda con el urbanista Iñaki Gil y la agrónoma Rita Sánchez. Iñaki,
+  cada vez se construye más lejos. La dispersión urbana sigue siendo la solución
+  perezosa. Cada nuevo barrio de la periferia añade congestión, sale caro en
+  infraestructuras y deja poca zona verde. Y luego llegan los atascos en cada
+  entrada de la ciudad. Un buen urbanismo aumenta la densidad sin expulsar a nadie:
+  rehabilitar un edificio antiguo suele valer más que derribarlo. Eso es
+  regeneración urbana. ¿Y la gentrificación? Ese es el riesgo, sí. Sin vivienda de
+  protección oficial prevista desde el principio, se mejora un barrio para quienes
+  todavía no viven en él. Sin vivienda asequible no hay cohesión social, solo
+  exclusión con mejores fachadas. Usted suele abogar por la densidad; ¿y el resto?
+  El resto lo decide la movilidad: el transporte público, el
+  carril bici, el viaje compartido y el acondicionamiento de una vía pública
+  pensada para el peatón. Rita, ¿y la alimentación en
+  todo esto? Una metrópoli nunca será autosuficiente. Pero la autosuficiencia
+  regional sí es alcanzable. Nuestra cadena productiva es corta sobre el papel y
+  larga en la realidad. ¿En concreto? Inspirarse en lo que funciona en otros
+  sitios, proteger la huerta cercana, apoyar una ganadería de pequeño tamaño en
+  lugar de una cabaña ganadera industrial, garantizar que cada cosecha encuentre
+  comprador. ¿Y la comida basura? Gana porque es barata. Un etiquetado claro ayuda,
+  pero un producto básico sano demasiado caro sigue siendo inaccesible. La
+  soberanía alimentaria empieza ahí, no en los discursos sobre la denominación de
+  origen.
+questions:
+  - id: es-listen-b2-feeding-the-city.q1
+    prompt: "¿Qué le reprocha Iñaki a la dispersión urbana?"
+    options:
+      - "Añade congestión, sale cara y deja poca zona verde"
+      - "Aumenta demasiado la densidad de los barrios céntricos"
+      - "Impide rehabilitar cualquier edificio"
+    answer: "Añade congestión, sale cara y deja poca zona verde"
+    explain: "« Cada nuevo barrio de la periferia añade congestión, sale caro en infraestructuras y deja poca zona verde »."
+  - id: es-listen-b2-feeding-the-city.q2
+    prompt: "Según él, ¿cómo se evita la gentrificación?"
+    options:
+      - "Previendo vivienda de protección oficial desde el principio"
+      - "Prohibiendo cualquier aumento de la densidad"
+      - "Quitando el transporte público del barrio"
+    answer: "Previendo vivienda de protección oficial desde el principio"
+    explain: "« Sin vivienda de protección oficial prevista desde el principio, se mejora un barrio para quienes todavía no viven en él »."
+  - id: es-listen-b2-feeding-the-city.q3
+    prompt: "¿Qué dice Rita de la autosuficiencia?"
+    options:
+      - "Una metrópoli nunca lo será, pero la autosuficiencia regional es alcanzable"
+      - "Cada ciudad puede alimentarse sola"
+      - "La autosuficiencia no tiene ningún interés"
+    answer: "Una metrópoli nunca lo será, pero la autosuficiencia regional es alcanzable"
+    explain: "« Una metrópoli nunca será autosuficiente. Pero la autosuficiencia regional sí es alcanzable »."
+  - id: es-listen-b2-feeding-the-city.q4
+    prompt: "¿Por qué el etiquetado no basta contra la comida basura?"
+    options:
+      - "Porque un producto básico sano demasiado caro sigue siendo inaccesible"
+      - "Porque nadie sabe leer una etiqueta"
+      - "Porque la denominación de origen está mal definida"
+    answer: "Porque un producto básico sano demasiado caro sigue siendo inaccesible"
+    explain: "« Un etiquetado claro ayuda, pero un producto básico sano demasiado caro sigue siendo inaccesible »."
