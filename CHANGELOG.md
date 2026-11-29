@@ -930,3 +930,6 @@
 - [2026-11-28] Created: content-es/b2/exam/es-mock-{1..4}.yaml — Spanish B2 level practice mocks mirroring French B2
 - [2026-11-28] Modified: scripts/check_content.py — Spanish B2 comprehension coverage floor 100
 - [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test also covers b2
+- [2026-11-28] Modified: scripts/check_content.py — id-prefix gate now covers comprehension sets, speaking topics, writing tasks and exam blueprints (all DB keys)
+- [2026-11-28] Modified: web/src/screens/Lesson.tsx — typed-answer check treats Spanish ¿ ¡ as optional
+- [2026-11-28] Modified: web/src/screens/Lesson.test.tsx — test for optional ¿ ¡

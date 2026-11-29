@@ -6,7 +6,9 @@ import { shuffleLesson } from "../shuffle";
 import { useLanguage } from "../language";
 
 // Case, spacing and the French space before ? ! : ; are not part of a right answer.
-const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, " ").replace(/ (?=[?!:;])/g, "");
+// Spanish opening marks (¿ ¡) are optional when typing: learners often lack them on the keyboard.
+const norm = (s: string) =>
+  s.replace(/[¿¡]/g, "").trim().toLowerCase().replace(/\s+/g, " ").replace(/ (?=[?!:;])/g, "");
 
 /** The expected answer as text, for exercises where the learner types or builds it. */
 const answerText = (ex: Exercise) =>

@@ -83,6 +83,15 @@ describe("Lesson — typed answers and feedback", () => {
     expect(screen.getByText("Correct!")).toBeInTheDocument();
   });
 
+  it("treats Spanish opening marks as optional", async () => {
+    typedLesson({ type: "translate", prompt: "Where is it?", answer: "¿dónde está?" });
+    const user = userEvent.setup();
+    renderLesson();
+    await user.type(await screen.findByPlaceholderText("traduisez…"), "Dónde está?");
+    await user.click(screen.getByRole("button", { name: "Check" }));
+    expect(screen.getByText("Correct!")).toBeInTheDocument();
+  });
+
   it("shows the expected answer after a wrong translation", async () => {
     typedLesson({ type: "translate", prompt: "Name?", answer: "quel est votre nom ?" });
     const user = userEvent.setup();

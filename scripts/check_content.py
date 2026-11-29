@@ -23,8 +23,10 @@ import re
 import sys
 import unicodedata
 
+from app.assessment.loader import load_tasks
 from app.comprehension.loader import load_sets
 from app.content.loader import load_content
+from app.exam.loader import load_blueprints
 from app.lang import REPO_ROOT, current_pack
 from app.speech.topics import load_topics
 
@@ -380,7 +382,7 @@ def check_global(levels: list[str]) -> list[str]:
         failures += [
             f"{level}: id {cid!r} lacks the {PACK.id_prefix!r} prefix — {PACK.name} ids "
             "must never collide with another language's in a shared DB"
-            for cid in content_ids(bundle)
+            for cid in content_ids(bundle, level)
             if not PACK.owns_id(cid)
         ]
         for vid in bundle.vocab:
@@ -403,11 +405,13 @@ def check_global(levels: list[str]) -> list[str]:
     return failures
 
 
-def content_ids(bundle) -> list[str]:
-    """Every id a level's content writes as a DB key."""
+def content_ids(bundle, level: str) -> list[str]:
+    """Every id a level's content writes as a DB key (attempts and reviews store them)."""
     ids = [u.id for u in bundle.path.units] + list(bundle.vocab)
     for lid, lesson in bundle.lessons.items():
         ids += [lid, *(ex.id for ex in lesson.exercises)]
+    for loader in (load_sets, load_topics, load_tasks, load_blueprints):
+        ids += list(loader(CONTENT_ROOT, level))
     return ids
 
 
