@@ -1,0 +1,19 @@
+id: es-b2-mock-4
+level: b2
+title: "Práctica de nivel — B2 (alimentación y agricultura)"
+# Timing approximates the real exam structure (scaled for practice).
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b2-food-system]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b2-food-market]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b2-food-letter, es-write-b2-food-essay]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "En su opinión, ¿hay que cambiar nuestra forma de producir y consumir los alimentos para proteger el planeta? Desarrolle un punto de vista argumentado."
+      - "¿Cree que comer productos locales y de temporada debería convertirse en una prioridad? Justifique su postura con ejemplos concretos."

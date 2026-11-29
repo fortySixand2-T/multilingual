@@ -1,0 +1,19 @@
+id: es-b2-mock-1
+level: b2
+title: "Práctica de nivel — B2 (tecnología y sociedad)"
+# Timing approximates the real exam structure (scaled for practice).
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b2-ai-workplace]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b2-tech-ethics-debate]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b2-open-letter, es-write-b2-misinformation]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "En su opinión, ¿hay que alegrarse o preocuparse por el lugar cada vez mayor de la inteligencia artificial en nuestras vidas? Desarrolle un punto de vista matizado."
+      - "Hay quien piensa que ya no se puede confiar en la información en internet. ¿Qué opina usted? Justifique su postura con ejemplos concretos."

@@ -1,0 +1,19 @@
+id: es-b2-mock-2
+level: b2
+title: "Práctica de nivel — B2 (salud, medio ambiente y cultura)"
+# Timing approximates the real exam structure (scaled for practice).
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b2-healthcare]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b2-culture-radio]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b2-health-letter, es-write-b2-ecology]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "En su opinión, ¿la responsabilidad de luchar contra el cambio climático es ante todo individual o colectiva? Desarrolle un punto de vista matizado."
+      - "¿Cree que el acceso a la cultura debería ser gratuito para todos? Justifique su postura con ejemplos concretos."
