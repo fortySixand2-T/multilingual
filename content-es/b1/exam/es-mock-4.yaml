@@ -1,0 +1,18 @@
+id: es-b1-mock-4
+level: b1
+title: "Práctica de nivel — B1 (educación y vivienda)"
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b1-university-enrolment]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b1-landlord-message]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b1-rental-issue, es-write-b1-education]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Cuente su trayectoria de estudios: ¿qué asignaturas prefería y por qué?"
+      - "¿Es mejor compartir piso o vivir solo en su propia vivienda? Justifique su punto de vista."
