@@ -909,3 +909,10 @@
 - [2026-11-28] Created: content-es/b1/audio/*.mp3 — 613 Spanish B1 TTS clips (Mónica) for vocab and listen_type exercises
 - [2026-11-28] Created: content-es/b1/speaking/es-section-*.yaml (6) — Spanish B1 speaking topics (3 Section A, 3 Section B debates)
 - [2026-11-28] Created: content-es/b1/writing/es-section-*.yaml (8) — Spanish B1 writing tasks (4 Section A, 4 Section B essays), targets in the B1 bank
+- [2026-11-28] Created: content-es/b1/comprehension/es-read-b1-*.yaml — 30 Spanish B1 reading sets mirroring French read-b1-* (Spain-adapted; covers all 552 B1 bank words)
+- [2026-11-28] Created: content-es/b1/comprehension/es-listen-b1-*.yaml (19) — Spanish B1 listening sets mirroring French, set in Spain
+- [2026-11-28] Created: content-es/b1/comprehension/es-tcf-b1-*.yaml (6) — Spanish B1 single-paper reading sets with topic vocab decks (exam: tcf kept as the structural tag)
+- [2026-11-28] Created: content-es/b1/audio/es-listen-b1-*.mp3 (19) — Spanish B1 listening audio (Mónica)
+- [2026-11-28] Created: content-es/b1/exam/es-mock-{1..5}.yaml — Spanish B1 level practice mocks mirroring French B1
+- [2026-11-28] Modified: scripts/check_content.py — Spanish B1 comprehension coverage floor 100
+- [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test also covers b1
