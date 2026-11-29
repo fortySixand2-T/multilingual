@@ -1,0 +1,74 @@
+id: es-tcf-b1-sante
+level: b1
+skill: reading
+exam: tcf
+topic: salud
+vocab: [es_vacunacion, es_gripe, es_tarjeta_sanitaria, es_centro_de_salud, es_receta, es_antibiotico, es_dosis, es_tratamiento, es_efectos_secundarios, es_medicamento, es_extraccion_de_sangre, es_seguimiento, es_medico_de_cabecera, es_clinica, es_dolor, es_leve, es_fiebre, es_grave, es_paciente, es_urgencias]
+title: "TCF · Cuidar la salud"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Documento 1 — Cartel en el centro de salud
+
+  Campaña de vacunación contra la gripe: del 1 de octubre al 30 de noviembre, sin
+  cita previa, de lunes a sábado. La vacuna es gratuita para las personas mayores de
+  65 años y para las mujeres embarazadas. Traiga su tarjeta sanitaria.
+
+  Documento 2 — Receta (fragmento)
+
+  Antibiótico: un comprimido por la mañana y otro por la noche durante siete días, en
+  mitad de la comida. No supere la dosis indicada. Continúe el tratamiento hasta el
+  final, aunque se sienta mejor. Si nota efectos secundarios importantes (granos,
+  dificultad para respirar), deje el medicamento y vaya al médico inmediatamente.
+
+  Documento 3 — Mensaje de una clínica
+
+  Buenos días, señora López: ya tenemos los resultados de su extracción de sangre. No
+  muestran nada grave, pero su médico de cabecera quiere hacer un seguimiento dentro
+  de tres meses. Puede pedir cita en línea o llamando a recepción. No es necesario
+  que llame antes de esa fecha.
+
+  Documento 4 — Fragmento de un artículo
+
+  Cada invierno, las urgencias están llenas. Sin embargo, una parte de los pacientes
+  podría recibir atención en otro lugar. Para un dolor leve o una fiebre ligera, las
+  autoridades aconsejan llamar primero a una línea de información sanitaria, donde
+  una enfermera orienta a la persona hacia el servicio adecuado. Así se reduce la
+  espera para los casos realmente graves.
+questions:
+  - id: es-tcf-b1-sante.q1
+    prompt: "Documento 1: ¿quién puede vacunarse sin pagar?"
+    options:
+      - "Las personas mayores de 65 años"
+      - "Todos los pacientes del centro"
+      - "Los niños menores de 5 años"
+      - "Las personas que han pedido cita"
+    answer: "Las personas mayores de 65 años"
+    explain: "« La vacuna es gratuita para las personas mayores de 65 años y para las mujeres embarazadas »."
+  - id: es-tcf-b1-sante.q2
+    prompt: "Documento 2: ¿qué debe hacer el paciente si se siente mejor después de tres días?"
+    options:
+      - "Seguir tomando el medicamento"
+      - "Dejar el tratamiento"
+      - "Tomar un solo comprimido al día"
+      - "Volver al médico"
+    answer: "Seguir tomando el medicamento"
+    explain: "« Continúe el tratamiento hasta el final, aunque se sienta mejor »."
+  - id: es-tcf-b1-sante.q3
+    prompt: "Documento 3: ¿qué debe hacer la señora López?"
+    options:
+      - "Pedir cita para un seguimiento dentro de tres meses"
+      - "Llamar a la clínica enseguida"
+      - "Repetir el análisis mañana"
+      - "Ir a urgencias"
+    answer: "Pedir cita para un seguimiento dentro de tres meses"
+    explain: "« su médico de cabecera quiere hacer un seguimiento dentro de tres meses »."
+  - id: es-tcf-b1-sante.q4
+    prompt: "Documento 4: ¿por qué se aconseja llamar a una línea de información sanitaria?"
+    options:
+      - "Para reducir la espera en urgencias"
+      - "Para conseguir un medicamento gratis"
+      - "Para hablar directamente con un especialista"
+      - "Para no pagar la consulta"
+    answer: "Para reducir la espera en urgencias"
+    explain: "« Así se reduce la espera para los casos realmente graves »."

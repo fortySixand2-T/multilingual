@@ -1,0 +1,45 @@
+id: es-listen-b1-future-plans
+level: b1
+skill: listening
+title: "Mis proyectos para el año"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-future-plans.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  El año que viene, por fin realizaré un viejo proyecto: haré una formación para
+  cambiar de carrera. La decisión ya está tomada y mi meta es clara. Quiero aprender a programar y
+  voy a comenzar a estudiar en septiembre. En mi empresa no espero ningún ascenso, y
+  prefiero cambiar de trayectoria mucho antes de la jubilación. Tengo una mentora, y
+  esa mentoría me ayuda mucho; también voy a cuidar mi red de contactos y preparar un
+  portafolio. Será un
+  verdadero reto, pero es una buena oportunidad. Al principio, voy a mantener mi
+  empleo actual y estudiaré por la tarde. Mi objetivo es superar esta etapa sin
+  demasiado estrés. Necesitaré planificación, constancia y mucha motivación, porque
+  seguro que aparecerá algún obstáculo. Mi prioridad seguirá siendo mi familia. No
+  tengo miedo al fracaso: cada pequeño progreso ya será un éxito. Si todo va bien,
+  encontraré un nuevo trabajo dentro de dos años. Será un giro en mi vida, pero
+  tengo ambición y quiero lograr algo distinto en el futuro.
+questions:
+  - id: es-listen-b1-future-plans.q1
+    prompt: "¿Cuál es el proyecto de la persona?"
+    options:
+      - "Hacer una formación para cambiar de carrera"
+      - "Comprar una casa"
+      - "Irse de vacaciones"
+    answer: "Hacer una formación para cambiar de carrera"
+    explain: "« haré una formación para cambiar de carrera »."
+  - id: es-listen-b1-future-plans.q2
+    prompt: "¿Qué hará al principio?"
+    options:
+      - "Mantener su empleo y estudiar por la tarde"
+      - "Dejar de trabajar"
+      - "Viajar al extranjero"
+    answer: "Mantener su empleo y estudiar por la tarde"
+    explain: "« voy a mantener mi empleo actual y estudiaré por la tarde »."
+  - id: es-listen-b1-future-plans.q3
+    prompt: "¿Cuándo espera encontrar un nuevo trabajo?"
+    options: ["Dentro de dos años", "El mes que viene", "Dentro de diez años"]
+    answer: "Dentro de dos años"
+    explain: "« encontraré un nuevo trabajo dentro de dos años »."

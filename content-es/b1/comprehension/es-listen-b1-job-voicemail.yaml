@@ -1,0 +1,36 @@
+id: es-listen-b1-job-voicemail
+level: b1
+skill: listening
+title: "Mensaje: una entrevista"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-job-voicemail.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Buenos días, soy la señora García, del departamento de selección de personal. He
+  recibido su candidatura y su carta de presentación, y su perfil nos interesa
+  mucho. Es para la vacante de nuestra oferta de empleo de administrativo. Le
+  propongo una entrevista el jueves que viene a las dos de la tarde, en nuestras
+  oficinas del centro. Es la segunda fase del proceso de selección. Traiga una copia
+  de su currículum y, si puede, una referencia de su último empleo. Si esa fecha no
+  le viene bien, llámeme antes del miércoles. Gracias y hasta pronto.
+questions:
+  - id: es-listen-b1-job-voicemail.q1
+    prompt: "¿Quién deja este mensaje?"
+    options:
+      - "Una reclutadora"
+      - "Una compañera"
+      - "Una clienta"
+    answer: "Una reclutadora"
+    explain: "« la señora García, del departamento de selección de personal »."
+  - id: es-listen-b1-job-voicemail.q2
+    prompt: "¿Cuándo es la entrevista?"
+    options: ["El jueves a las 14:00", "El miércoles por la mañana", "El viernes a las 16:00"]
+    answer: "El jueves a las 14:00"
+    explain: "« una entrevista el jueves que viene a las dos de la tarde »."
+  - id: es-listen-b1-job-voicemail.q3
+    prompt: "¿Qué hay que llevar?"
+    options: ["Una copia de su currículum", "Una carta de sus padres", "Un ordenador"]
+    answer: "Una copia de su currículum"
+    explain: "« Traiga una copia de su currículum »."

@@ -1,0 +1,75 @@
+id: es-tcf-b1-logement
+level: b1
+skill: reading
+exam: tcf
+topic: vivienda
+vocab: [es_vivienda, es_inquilino, es_propietario, es_edificio, es_piso_compartido, es_alquiler, es_gastos, es_calefaccion, es_electricidad, es_fianza, es_inventario, es_portero, es_fontaneria, es_obras, es_comunidad_de_vecinos, es_factura, es_compartir, es_llave, es_habitacion]
+title: "TCF · Encontrar vivienda"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Documento 1 — Aviso en el portal del edificio
+
+  Estimados vecinos: el martes 12 de marzo, de 9:00 a 13:00, habrá obras de
+  fontanería. Se cortará el agua en todo el edificio durante esas horas. Les rogamos
+  que no usen la lavadora esa mañana. El portero estará disponible en la planta baja
+  para cualquier pregunta. La comunidad de vecinos.
+
+  Documento 2 — Anuncio
+
+  Habitación en piso compartido, cerca del metro, 550 € al mes, gastos incluidos
+  (calefacción, electricidad, internet). Cocina y salón compartidos con dos
+  estudiantes. Disponible el 1 de julio. Fianza de un mes. No se admiten animales.
+
+  Documento 3 — Correo de una propietaria
+
+  Buenos días, señor Diallo: le confirmo nuestra cita del viernes para revisar el
+  inventario de salida. Comprobaré las paredes, el suelo y los electrodomésticos de
+  la cocina. Si todo está en buen estado, le devolveré la fianza en quince días. No
+  olvide dejar las llaves y darme su nueva dirección.
+
+  Documento 4 — Fragmento de un artículo
+
+  En las grandes ciudades, cada vez más jóvenes eligen el piso compartido. El
+  alquiler suele ser demasiado caro para una sola persona, y compartir una vivienda
+  también permite romper la soledad. Sin embargo, la vida en común exige reglas
+  claras: quién paga las facturas, quién hace la limpieza, quién puede invitar a
+  amigos. Según una asociación de inquilinos, la mayoría de los conflictos no nacen
+  del dinero, sino de pequeños hábitos del día a día.
+questions:
+  - id: es-tcf-b1-logement.q1
+    prompt: "Documento 1: ¿qué se pide a los vecinos del edificio?"
+    options:
+      - "No poner la lavadora el martes por la mañana"
+      - "Salir de su piso durante las obras"
+      - "Ayudar al portero en la planta baja"
+      - "Arreglar ellos mismos su fontanería"
+    answer: "No poner la lavadora el martes por la mañana"
+    explain: "« Les rogamos que no usen la lavadora esa mañana »."
+  - id: es-tcf-b1-logement.q2
+    prompt: "Documento 2: ¿qué está incluido en el precio de la habitación?"
+    options:
+      - "La calefacción, la electricidad e internet"
+      - "Las comidas que preparan los compañeros de piso"
+      - "La fianza"
+      - "Un sitio para un animal"
+    answer: "La calefacción, la electricidad e internet"
+    explain: "« gastos incluidos (calefacción, electricidad, internet) »."
+  - id: es-tcf-b1-logement.q3
+    prompt: "Documento 3: ¿con qué condición recuperará el señor Diallo su fianza?"
+    options:
+      - "Si la vivienda está en buen estado"
+      - "Si encuentra un nuevo inquilino"
+      - "Si paga el alquiler del viernes"
+      - "Si se queda las llaves quince días"
+    answer: "Si la vivienda está en buen estado"
+    explain: "« Si todo está en buen estado, le devolveré la fianza »."
+  - id: es-tcf-b1-logement.q4
+    prompt: "Documento 4: según la asociación, ¿de dónde vienen la mayoría de las discusiones entre compañeros de piso?"
+    options:
+      - "De los pequeños hábitos de todos los días"
+      - "Del reparto de las facturas"
+      - "Del precio demasiado alto del alquiler"
+      - "De la soledad de los jóvenes"
+    answer: "De los pequeños hábitos de todos los días"
+    explain: "« la mayoría de los conflictos no nacen del dinero, sino de pequeños hábitos del día a día »."

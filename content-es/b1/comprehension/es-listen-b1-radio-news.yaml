@@ -1,0 +1,39 @@
+id: es-listen-b1-radio-news
+level: b1
+skill: listening
+title: "El informativo de la radio"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-radio-news.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Estas son las noticias de esta mañana. Debido al calentamiento global, la ciudad
+  lanza un nuevo programa de reciclaje a partir del mes que viene. Los vecinos
+  podrán separar sus residuos más fácilmente gracias a unos contenedores nuevos y
+  gratuitos. El ayuntamiento espera reducir el desperdicio y animar a los
+  ciudadanos a consumir mejor. Según la alcaldesa, es una cuestión de solidaridad
+  con el planeta. Después de la publicidad, hablaremos del debate sobre el
+  transporte público.
+questions:
+  - id: es-listen-b1-radio-news.q1
+    prompt: "¿Qué lanza la ciudad el mes que viene?"
+    options:
+      - "Un programa de reciclaje"
+      - "Una nueva cadena de televisión"
+      - "Un periódico gratuito"
+    answer: "Un programa de reciclaje"
+    explain: "« la ciudad lanza un nuevo programa de reciclaje »."
+  - id: es-listen-b1-radio-news.q2
+    prompt: "¿Qué reciben los vecinos?"
+    options: ["Contenedores nuevos y gratuitos", "Dinero", "Un coche"]
+    answer: "Contenedores nuevos y gratuitos"
+    explain: "« unos contenedores nuevos y gratuitos »."
+  - id: es-listen-b1-radio-news.q3
+    prompt: "¿De qué se hablará después de la publicidad?"
+    options:
+      - "Del transporte público"
+      - "Del deporte"
+      - "Del tiempo"
+    answer: "Del transporte público"
+    explain: "« hablaremos del debate sobre el transporte público »."

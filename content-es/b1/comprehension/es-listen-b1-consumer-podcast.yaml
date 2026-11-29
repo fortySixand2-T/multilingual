@@ -1,0 +1,55 @@
+id: es-listen-b1-consumer-podcast
+level: b1
+skill: listening
+title: "Columna: consumir de otra manera"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-consumer-podcast.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Buenos días y bienvenidos a su columna de la mañana. Hoy hablamos de una tendencia
+  que gana terreno: consumir menos, pero consumir mejor. Cada vez más gente repara
+  sus objetos en lugar de tirarlos, compra de segunda mano o pide prestado lo que
+  solo necesita una vez. Este cambio no es solo una cuestión de dinero, aunque el
+  poder adquisitivo de muchos consumidores ha bajado: es también una manera de
+  reducir el desperdicio y de proteger el medio ambiente. Los comercios lo han
+  entendido bien y ahora proponen talleres de reparación o productos de segunda
+  mano. Antes de cada compra, conviene fijarse en la procedencia del producto y
+  desconfiar de una oferta demasiado buena. Claro, este hábito exige un poco más de
+  tiempo y de organización. Pero según un estudio reciente, las personas que
+  consumen así suelen sentirse más satisfechas con sus compras, porque reflexionan
+  más antes de gastar. Como ven, comprar menos a veces puede significar vivir mejor.
+questions:
+  - id: es-listen-b1-consumer-podcast.q1
+    prompt: "¿Cuál es el tema de la columna?"
+    options:
+      - "Consumir menos, pero consumir mejor"
+      - "Abrir una nueva gran tienda"
+      - "Ahorrar electricidad en casa"
+    answer: "Consumir menos, pero consumir mejor"
+    explain: "« una tendencia que gana terreno: consumir menos, pero consumir mejor »."
+  - id: es-listen-b1-consumer-podcast.q2
+    prompt: "¿Qué hace cada vez más gente, según la columna?"
+    options:
+      - "Repara, compra de segunda mano o pide prestado"
+      - "Compra siempre objetos nuevos"
+      - "Tira sus objetos en cuanto están gastados"
+    answer: "Repara, compra de segunda mano o pide prestado"
+    explain: "« repara sus objetos en lugar de tirarlos, compra de segunda mano o pide prestado »."
+  - id: es-listen-b1-consumer-podcast.q3
+    prompt: "¿Por qué este cambio no es solo una cuestión de dinero?"
+    options:
+      - "Porque reduce el desperdicio y protege el medio ambiente"
+      - "Porque al final cuesta más caro"
+      - "Porque lo impone una nueva ley"
+    answer: "Porque reduce el desperdicio y protege el medio ambiente"
+    explain: "« es también una manera de reducir el desperdicio y de proteger el medio ambiente »."
+  - id: es-listen-b1-consumer-podcast.q4
+    prompt: "¿Con qué idea termina la columna?"
+    options:
+      - "Comprar menos puede significar vivir mejor"
+      - "Hay que comprar lo más posible"
+      - "La reparación es una pérdida de tiempo"
+    answer: "Comprar menos puede significar vivir mejor"
+    explain: "« comprar menos a veces puede significar vivir mejor »."

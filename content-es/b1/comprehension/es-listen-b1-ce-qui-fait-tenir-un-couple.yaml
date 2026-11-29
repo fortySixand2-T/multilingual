@@ -1,0 +1,61 @@
+id: es-listen-b1-ce-qui-fait-tenir-un-couple
+level: b1
+skill: listening
+title: "Lo que mantiene unida a una pareja"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-ce-qui-fait-tenir-un-couple.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Nuestra invitada, la mediadora familiar Ana Blanco. Ana, ¿qué mantiene unida a una
+  pareja? No la ausencia de conflictos. Discutir no es el problema; la gente que
+  nunca discute rara vez se escucha. Lo que cuenta es la complicidad y el apoyo,
+  sobre todo cuando uno de los dos está mal. Y, claro, la confianza y el respeto. El amor no basta, y una buena pareja no
+  tiene por qué parecerse a la de las películas. Al principio todo es ilusión; con
+  los años, lo que cuenta es la mirada que uno sigue teniendo sobre el otro. Una
+  promesa no cumplida pesa mucho. En una pareja nadie gana una guerra: se busca la
+  paz, y hay que acostumbrarse a disculparse.
+  ¿Los celos son una señal? A menudo, sí, pero no la que creemos: hablan de uno
+  mismo más que del otro. ¿Y los malentendidos? Casi todos vienen de algo no dicho.
+  Un malentendido repetido se convierte en una ruptura, igual que una discusión que
+  nunca termina. ¿Qué le diría a alguien que duda? Un compromiso no arregla nada, un
+  divorcio tampoco. Estar soltero no es una sala de espera; a veces el mejor
+  encuentro llega cuando uno no lo busca. ¿Y la familia política? Es el tema que
+  nunca se toca antes y que siempre vuelve después. Hablen de ello pronto con su
+  cónyuge: el entendimiento se construye. Pedir perdón no cuesta nada. Una
+  reconciliación sigue siendo posible, pero necesita a dos personas. La amistad,
+  por cierto, sigue las mismas reglas, e incluso la relación con un vecino.
+questions:
+  - id: es-listen-b1-ce-qui-fait-tenir-un-couple.q1
+    prompt: "¿Qué piensa Ana de las parejas que nunca discuten?"
+    options:
+      - "Rara vez se escuchan"
+      - "Son las más sólidas"
+      - "Todas terminan en divorcio"
+    answer: "Rara vez se escuchan"
+    explain: "« la gente que nunca discute rara vez se escucha »."
+  - id: es-listen-b1-ce-qui-fait-tenir-un-couple.q2
+    prompt: "¿Qué dice de los celos?"
+    options:
+      - "Hablan de uno mismo más que del otro"
+      - "Demuestran el cariño"
+      - "Siempre anuncian una ruptura"
+    answer: "Hablan de uno mismo más que del otro"
+    explain: "« hablan de uno mismo más que del otro »."
+  - id: es-listen-b1-ce-qui-fait-tenir-un-couple.q3
+    prompt: "¿De dónde vienen casi todos los malentendidos, según ella?"
+    options:
+      - "De algo no dicho"
+      - "De la familia política"
+      - "De la falta de dinero"
+    answer: "De algo no dicho"
+    explain: "« Casi todos vienen de algo no dicho »."
+  - id: es-listen-b1-ce-qui-fait-tenir-un-couple.q4
+    prompt: "¿Qué dice de la reconciliación?"
+    options:
+      - "Sigue siendo posible, pero necesita a dos personas"
+      - "Siempre llega después de un compromiso"
+      - "Es imposible después de un malentendido"
+    answer: "Sigue siendo posible, pero necesita a dos personas"
+    explain: "« Una reconciliación sigue siendo posible, pero necesita a dos personas »."

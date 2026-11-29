@@ -1,0 +1,74 @@
+id: es-tcf-b1-demarches
+level: b1
+skill: reading
+exam: tcf
+topic: trámites
+vocab: [es_renovacion, es_permiso_de_trabajo, es_vencimiento, es_formulario, es_tasas, es_denegacion, es_tiempo_de_tramitacion, es_biometria, es_huellas_dactilares, es_pasaporte, es_cita, es_homologacion_de_titulos, es_solicitud, es_rellenar, es_tramite, es_empadronamiento, es_tarjeta_sanitaria, es_cuenta_bancaria, es_certificado]
+title: "TCF · Trámites administrativos"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Documento 1 — Aviso en la web de un servicio público
+
+  Renovación del permiso de trabajo: presente su solicitud al menos treinta días
+  antes de la fecha de vencimiento. El formulario se rellena en línea. Las tasas son
+  de 16 € y no se devuelven en caso de denegación. El tiempo de tramitación actual es
+  de unos cuatro meses.
+
+  Documento 2 — Carta de citación
+
+  Señora: le citamos el 18 de junio a las 14:00 en la oficina de extranjería para la
+  toma de sus datos de biometría (foto y huellas dactilares). Traiga esta carta y su
+  pasaporte. Si no puede venir, avísenos al menos 48 horas antes para fijar otra
+  cita.
+
+  Documento 3 — Correo de una asociación de acogida
+
+  Hola, Ahmed: como quedamos, te envío la lista de documentos para tu solicitud de
+  homologación de títulos: copia del título, certificado de notas y traducción
+  oficial si los documentos no están en español. Nuestra asesora puede ayudarte a
+  rellenar el formulario el jueves por la tarde.
+
+  Documento 4 — Fragmento de un testimonio
+
+  Cuando llegué, los trámites me parecían interminables: el empadronamiento, la
+  tarjeta sanitaria, el número de la Seguridad Social, la cuenta bancaria… Lo que me
+  salvó fue la asociación de acogida de mi barrio. En lugar de correr de una oficina
+  a otra, tuve una sola persona que me explicaba cada etapa. Hoy soy voluntaria allí.
+questions:
+  - id: es-tcf-b1-demarches.q1
+    prompt: "Documento 1: ¿qué pasa si deniegan la solicitud?"
+    options:
+      - "No se devuelven las tasas"
+      - "El tiempo de tramitación es más corto"
+      - "Se puede volver a solicitar sin pagar"
+      - "El permiso se prorroga cuatro meses"
+    answer: "No se devuelven las tasas"
+    explain: "« Las tasas son de 16 € y no se devuelven en caso de denegación »."
+  - id: es-tcf-b1-demarches.q2
+    prompt: "Documento 2: ¿qué debe hacer la persona si no está disponible el 18 de junio?"
+    options:
+      - "Avisar a la oficina dos días antes"
+      - "Enviar su foto por correo"
+      - "Ir al día siguiente sin cita"
+      - "Enviar una copia de su pasaporte"
+    answer: "Avisar a la oficina dos días antes"
+    explain: "« avísenos al menos 48 horas antes para fijar otra cita »."
+  - id: es-tcf-b1-demarches.q3
+    prompt: "Documento 3: ¿en qué caso debe Ahmed presentar una traducción oficial?"
+    options:
+      - "Si sus documentos no están en español"
+      - "Si su título tiene más de diez años"
+      - "Si rellena el formulario solo"
+      - "Si la asesora no está disponible"
+    answer: "Si sus documentos no están en español"
+    explain: "« traducción oficial si los documentos no están en español »."
+  - id: es-tcf-b1-demarches.q4
+    prompt: "Documento 4: ¿qué ayudó a esta persona?"
+    options:
+      - "Tener una sola persona para guiarla"
+      - "Ir ella misma a todas las oficinas"
+      - "Abrir una cuenta bancaria en línea"
+      - "Hacerse voluntaria nada más llegar"
+    answer: "Tener una sola persona para guiarla"
+    explain: "« tuve una sola persona que me explicaba cada etapa »."
