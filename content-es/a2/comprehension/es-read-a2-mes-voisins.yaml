@@ -1,0 +1,38 @@
+id: es-read-a2-mes-voisins
+level: a2
+skill: reading
+title: "Mis vecinos"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  El señor Ruiz es alto y delgado. Es calvo, lleva gafas y tiene una barba blanca. Es
+  muy educado y siempre honrado. Su mujer está un poco gorda, pero es muy simpática y
+  amable. Es habladora: ¡habla con todo el mundo! Su hijo es tímido y serio. También es
+  curioso: hace muchas preguntas. Mi amigo dice que es perezoso, pero no es verdad: es
+  muy paciente. Su hija es graciosa, valiente y generosa. Su novio también vive en el
+  barrio.
+questions:
+  - id: es-read-a2-mes-voisins.q1
+    prompt: "¿Cómo es el señor Ruiz?"
+    options:
+      - "Alto y delgado, con gafas y barba"
+      - "Bajo y gordo"
+      - "Joven y tímido"
+    answer: "Alto y delgado, con gafas y barba"
+    explain: "« El señor Ruiz es alto y delgado. Es calvo, lleva gafas y tiene una barba blanca. »"
+  - id: es-read-a2-mes-voisins.q2
+    prompt: "¿Por qué se dice que su mujer es habladora?"
+    options:
+      - "Habla con todo el mundo"
+      - "Hace muchas preguntas"
+      - "Es muy educada"
+    answer: "Habla con todo el mundo"
+    explain: "« Es habladora: ¡habla con todo el mundo! »"
+  - id: es-read-a2-mes-voisins.q3
+    prompt: "¿Qué piensa el autor cuando su amigo dice que el hijo es perezoso?"
+    options:
+      - "Que no es verdad"
+      - "Que tiene razón"
+      - "Que el hijo es tímido"
+    answer: "Que no es verdad"
+    explain: "« Mi amigo dice que es perezoso, pero no es verdad »."

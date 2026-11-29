@@ -1,0 +1,27 @@
+id: es-read-a2-recipe
+level: a2
+skill: reading
+title: "Una receta sencilla"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Tortilla francesa con queso (para 2 personas)
+  Casca cuatro huevos en un cuenco y mezcla bien. Añade sal y queso.
+  Calienta una sartén con un poco de aceite. Echa los huevos y deja cocinar
+  cinco minutos. Sirve la tortilla caliente con una ensalada.
+questions:
+  - id: es-read-a2-recipe.q1
+    prompt: "¿Cuántos huevos hacen falta?"
+    options: ["Cuatro", "Dos", "Cinco"]
+    answer: "Cuatro"
+    explain: "« Casca cuatro huevos »."
+  - id: es-read-a2-recipe.q2
+    prompt: "¿Qué se añade a los huevos?"
+    options: ["Sal y queso", "Azúcar", "Leche"]
+    answer: "Sal y queso"
+    explain: "« Añade sal y queso. »"
+  - id: es-read-a2-recipe.q3
+    prompt: "¿Cuánto tiempo hay que cocinarla?"
+    options: ["Cinco minutos", "Dos minutos", "Quince minutos"]
+    answer: "Cinco minutos"
+    explain: "« deja cocinar cinco minutos »."

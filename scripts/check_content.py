@@ -54,7 +54,7 @@ KNOWN_POS = {"noun", "verb", "adjective", "adverb", "numeral", "phrase", "interj
 # up and can never silently regress when the bank next grows.
 MIN_COMPREHENSION_COVERAGE = {
     "fr": {"a1": 95, "a2": 100, "b1": 100, "b2": 100},
-    "es": {"a1": 100},
+    "es": {"a1": 100, "a2": 100},
 }[PACK.code]
 
 _ARTICLES = PACK.articles

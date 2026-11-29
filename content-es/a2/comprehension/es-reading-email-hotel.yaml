@@ -1,0 +1,29 @@
+id: es-read-a2-email-hotel
+level: a2
+skill: reading
+title: "Un correo electrónico a un hotel"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Estimados señores:
+  Me gustaría reservar una habitación para dos personas del 12 al 15 de agosto,
+  es decir, tres noches. Llegaremos hacia las 18 h. ¿El desayuno está incluido
+  en el precio? ¿Tienen aparcamiento para los clientes?
+  Les pido que me confirmen la reserva.
+  Atentamente, Julián Bernal
+questions:
+  - id: es-read-a2-email-hotel.q1
+    prompt: "¿Cuántas noches quiere reservar Julián?"
+    options: ["Tres noches", "Dos noches", "Quince noches"]
+    answer: "Tres noches"
+    explain: "« del 12 al 15 de agosto, es decir, tres noches »."
+  - id: es-read-a2-email-hotel.q2
+    prompt: "¿Qué pregunta sobre el desayuno?"
+    options: ["Si está incluido en el precio", "A qué hora se sirve", "Si hay restaurante"]
+    answer: "Si está incluido en el precio"
+    explain: "« ¿El desayuno está incluido en el precio? »"
+  - id: es-read-a2-email-hotel.q3
+    prompt: "¿Qué otra pregunta hace?"
+    options: ["Si hay aparcamiento", "Si hay piscina", "El precio de una noche"]
+    answer: "Si hay aparcamiento"
+    explain: "« ¿Tienen aparcamiento para los clientes? »"

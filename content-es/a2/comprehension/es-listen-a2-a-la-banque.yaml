@@ -1,0 +1,44 @@
+id: es-listen-a2-a-la-banque
+level: a2
+skill: listening
+title: "En el banco"
+time_limit_seconds: 110
+audio_ref: a2/audio/es-listen-a2-a-la-banque.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Buenos días, quería abrir una cuenta bancaria. Muy bien. Aquí tiene su tarjeta.
+  Puede sacar dinero en el cajero automático o venir a la ventanilla. ¿Puedo pagar
+  con cheque? Sí, claro, y también en efectivo. He perdido mi cartera: había una
+  moneda y mis papeles. No pasa nada, el seguro le va a ayudar. ¿Y si un día
+  necesito pedir prestado? El banco le puede prestar dinero, pero luego hay que
+  reembolsar el préstamo. Y también hay que ahorrar, no solo gastar. Apunte sus
+  gastos y guarde cada factura. La tarifa es de cinco euros al mes, más el
+  impuesto, pero los jóvenes tienen un descuento. ¿Cuánto me va a costar al año?
+  Unos sesenta euros. Uno no se hace rico rápido, pero tampoco es pobre.
+questions:
+  - id: es-listen-a2-a-la-banque.q1
+    prompt: "¿Dónde se puede sacar dinero?"
+    options:
+      - "En el cajero automático o en la ventanilla"
+      - "Solo en la ventanilla"
+      - "Con un cheque"
+    answer: "En el cajero automático o en la ventanilla"
+    explain: "« Puede sacar dinero en el cajero automático o venir a la ventanilla. »"
+  - id: es-listen-a2-a-la-banque.q2
+    prompt: "¿Qué ha perdido el cliente?"
+    options:
+      - "Su cartera"
+      - "Su tarjeta"
+      - "Su cheque"
+    answer: "Su cartera"
+    explain: "« He perdido mi cartera: había una moneda y mis papeles. »"
+  - id: es-listen-a2-a-la-banque.q3
+    prompt: "¿Qué consejo da la empleada?"
+    options:
+      - "Hay que ahorrar, no solo gastar"
+      - "Hay que pedir prestado cada mes"
+      - "No hay que pagar el impuesto"
+    answer: "Hay que ahorrar, no solo gastar"
+    explain: "« también hay que ahorrar, no solo gastar »."

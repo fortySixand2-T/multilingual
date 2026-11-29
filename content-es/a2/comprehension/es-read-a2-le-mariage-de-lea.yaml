@@ -1,0 +1,48 @@
+id: es-read-a2-le-mariage-de-lea
+level: a2
+skill: reading
+title: "La boda de Lea"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  El sábado, mi prima Lea va a casarse con Karim, su novio. ¡Le gusta soñar con este
+  día desde que tenía diez años! Ayer tuvimos que repetir la ceremonia dos veces. Mi
+  padre va a acompañar a nuestra abuela en coche y a recogerla a medianoche para
+  llevarla a casa. Durante la ceremonia hay que callarse y no gritar. Después, todo el
+  mundo va a besar a los novios y a darles la mano. Luego vamos a bailar, cantar y
+  saltar para divertirse. Mi hermano pequeño empieza a interesarse por la música: va a
+  tocar el piano. Lea está un poco nerviosa, pero dice que no hay que preocuparse: todo
+  está listo. Solo tiene miedo de romper el vestido.
+questions:
+  - id: es-read-a2-le-mariage-de-lea.q1
+    prompt: "¿Cuántas veces ha repetido la familia la ceremonia?"
+    options:
+      - "Dos veces"
+      - "Una vez"
+      - "Diez veces"
+    answer: "Dos veces"
+    explain: "« Ayer tuvimos que repetir la ceremonia dos veces. »"
+  - id: es-read-a2-le-mariage-de-lea.q2
+    prompt: "¿Quién va a llevar a la abuela a casa?"
+    options:
+      - "El padre"
+      - "Lea"
+      - "Karim"
+    answer: "El padre"
+    explain: "« Mi padre va a acompañar a nuestra abuela en coche y a recogerla a medianoche para llevarla a casa. »"
+  - id: es-read-a2-le-mariage-de-lea.q3
+    prompt: "¿Qué hay que hacer durante la ceremonia?"
+    options:
+      - "Callarse"
+      - "Cantar"
+      - "Tocar el piano"
+    answer: "Callarse"
+    explain: "« Durante la ceremonia hay que callarse y no gritar. »"
+  - id: es-read-a2-le-mariage-de-lea.q4
+    prompt: "¿Qué va a hacer el hermano pequeño?"
+    options:
+      - "Tocar el piano"
+      - "Bailar con Lea"
+      - "Llevar a la abuela"
+    answer: "Tocar el piano"
+    explain: "« Mi hermano pequeño empieza a interesarse por la música: va a tocar el piano. »"

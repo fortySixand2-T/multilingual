@@ -1,0 +1,29 @@
+id: es-listen-a2-past-holiday
+level: a2
+skill: listening
+title: "Mis últimas vacaciones"
+time_limit_seconds: 110
+audio_ref: a2/audio/es-listen-a2-past-holiday.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  El verano pasado fui a Cádiz con unos amigos. Alquilamos una casa pequeña cerca
+  de la playa. Hizo muy buen tiempo toda la semana. Nadamos, comimos pescado
+  fresco y visitamos varios pueblos. Fue precioso.
+questions:
+  - id: es-listen-a2-past-holiday.q1
+    prompt: "¿Adónde fue el verano pasado?"
+    options: ["A Cádiz", "A Madrid", "A Francia"]
+    answer: "A Cádiz"
+    explain: "« fui a Cádiz con unos amigos »."
+  - id: es-listen-a2-past-holiday.q2
+    prompt: "¿Dónde se alojaron?"
+    options: ["En una casa cerca de la playa", "En un hotel", "En casa de la familia"]
+    answer: "En una casa cerca de la playa"
+    explain: "« Alquilamos una casa pequeña cerca de la playa. »"
+  - id: es-listen-a2-past-holiday.q3
+    prompt: "¿Qué tiempo hizo?"
+    options: ["Muy buen tiempo", "Llovió", "Hizo frío"]
+    answer: "Muy buen tiempo"
+    explain: "« Hizo muy buen tiempo toda la semana. »"

@@ -1,0 +1,28 @@
+id: es-read-a2-complaint
+level: a2
+skill: reading
+title: "Una carta de reclamación"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Estimados señores:
+  La semana pasada compré un abrigo en su tienda. Al volver a casa, vi un agujero
+  en la manga. Me gustaría cambiar el abrigo o que me reembolsen el dinero. Adjunto
+  el tique de compra. Espero su respuesta.
+  Atentamente, Clara Domínguez
+questions:
+  - id: es-read-a2-complaint.q1
+    prompt: "¿Qué problema tiene el abrigo?"
+    options: ["Tiene un agujero en la manga", "Es demasiado pequeño", "El color no es el correcto"]
+    answer: "Tiene un agujero en la manga"
+    explain: "« vi un agujero en la manga »."
+  - id: es-read-a2-complaint.q2
+    prompt: "¿Qué pide la clienta?"
+    options: ["Un cambio o el reembolso del dinero", "Un regalo", "Solo una disculpa"]
+    answer: "Un cambio o el reembolso del dinero"
+    explain: "« cambiar el abrigo o que me reembolsen el dinero »."
+  - id: es-read-a2-complaint.q3
+    prompt: "¿Qué adjunta a la carta?"
+    options: ["El tique de compra", "Una foto", "El abrigo"]
+    answer: "El tique de compra"
+    explain: "« Adjunto el tique de compra. »"

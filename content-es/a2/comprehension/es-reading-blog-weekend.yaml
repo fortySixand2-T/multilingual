@@ -1,0 +1,27 @@
+id: es-read-a2-blog-weekend
+level: a2
+skill: reading
+title: "Mi fin de semana (blog)"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Este fin de semana he visitado a mi hermana en Salamanca. El sábado dimos un
+  paseo largo por el centro histórico y comimos en un restaurante pequeño.
+  El domingo llovió, así que nos quedamos en casa y vimos una película. Volví el
+  domingo por la noche, cansado pero contento.
+questions:
+  - id: es-read-a2-blog-weekend.q1
+    prompt: "¿A quién ha visitado el autor?"
+    options: ["A su hermana", "A su hermano", "A un compañero"]
+    answer: "A su hermana"
+    explain: "« he visitado a mi hermana en Salamanca »."
+  - id: es-read-a2-blog-weekend.q2
+    prompt: "¿Por qué se quedaron en casa el domingo?"
+    options: ["Llovió", "Estaban enfermos", "Hacía demasiado calor"]
+    answer: "Llovió"
+    explain: "« El domingo llovió, así que nos quedamos en casa »."
+  - id: es-read-a2-blog-weekend.q3
+    prompt: "¿Cómo se sentía el autor al volver?"
+    options: ["Cansado pero contento", "Triste", "Enfadado"]
+    answer: "Cansado pero contento"
+    explain: "« cansado pero contento »."

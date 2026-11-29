@@ -1,0 +1,39 @@
+id: es-read-a2-le-club-de-sport
+level: a2
+skill: reading
+title: "El club deportivo"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Mi hijo juega al fútbol y al baloncesto. Su hermana prefiere la natación y el
+  atletismo. Los sábados hay un partido en la cancha que está cerca del colegio. Antes
+  del partido, el entrenador pide un calentamiento. El entrenamiento dura una hora.
+  Cada jugador quiere marcar un gol, pero si el equipo va a perder, no pasa nada. En
+  invierno vamos a la pista de hielo con nuestros patines, o hacemos esquí en la
+  sierra. Mi mujer hace gimnasia y prepara un maratón. Yo hago ciclismo. Para el tenis
+  hace falta una raqueta; para el fútbol, un balón. ¡En casa nos encanta el deporte!
+questions:
+  - id: es-read-a2-le-club-de-sport.q1
+    prompt: "¿Qué pide el entrenador antes del partido?"
+    options:
+      - "Un calentamiento"
+      - "Una hora de entrenamiento"
+      - "Un balón nuevo"
+    answer: "Un calentamiento"
+    explain: "« Antes del partido, el entrenador pide un calentamiento. »"
+  - id: es-read-a2-le-club-de-sport.q2
+    prompt: "¿Qué hace la familia en invierno?"
+    options:
+      - "Va a la pista de hielo o hace esquí"
+      - "Juega al baloncesto"
+      - "Hace natación"
+    answer: "Va a la pista de hielo o hace esquí"
+    explain: "« En invierno vamos a la pista de hielo con nuestros patines, o hacemos esquí en la sierra. »"
+  - id: es-read-a2-le-club-de-sport.q3
+    prompt: "¿Qué prepara la mujer?"
+    options:
+      - "Un maratón"
+      - "Una carrera de esquí"
+      - "Un partido de fútbol"
+    answer: "Un maratón"
+    explain: "« Mi mujer hace gimnasia y prepara un maratón. »"
