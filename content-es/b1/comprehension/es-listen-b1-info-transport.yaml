@@ -1,0 +1,56 @@
+id: es-listen-b1-info-transport
+level: b1
+skill: listening
+title: "El tráfico de la mañana"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-info-transport.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  El tráfico, con Julia Moreno. Julia, ¿qué hay que saber esta mañana? Primero, hay
+  obras en la autopista, con un desvío hasta el viernes. Reduzcan la velocidad:
+  superar allí el límite de velocidad sale caro, porque baja a cincuenta. Respeten
+  cada señal de tráfico. ¿Y el transporte público? El transbordo hacia el centro se
+  hace ahora con una lanzadera gratuita. Aun así, guarden su abono de transporte: lo
+  revisan. ¿Un consejo para los conductores? Revisen los neumáticos antes de la
+  primera helada, y vuelvan a leer el seguro del coche: muchos conductores no saben
+  lo que cubre de verdad, por ejemplo una reparación o un pasajero herido. Aparcar
+  en el centro sigue siendo caro, incluso en la zona azul; el coche compartido suele
+  salir más barato que un coche propio, y el trayecto es más agradable. ¿Y el peaje?
+  Sin cambios. Para quienes conducen un coche eléctrico, esta semana se añade un
+  nuevo punto de recarga. Por último, en patinete eléctrico como en bicicleta: el
+  casco no es obligatorio en todas partes, pero el hospital no hace diferencias.
+questions:
+  - id: es-listen-b1-info-transport.q1
+    prompt: "¿Qué pasa en la autopista?"
+    options:
+      - "Hay obras, con un desvío hasta el viernes"
+      - "Una lanzadera gratuita sustituye a los coches"
+      - "El peaje ha subido"
+    answer: "Hay obras, con un desvío hasta el viernes"
+    explain: "« hay obras en la autopista, con un desvío hasta el viernes »."
+  - id: es-listen-b1-info-transport.q2
+    prompt: "¿Qué hay que guardar a pesar de la lanzadera gratuita?"
+    options:
+      - "El abono de transporte, porque lo revisan"
+      - "El casco de la bicicleta"
+      - "El seguro del coche"
+    answer: "El abono de transporte, porque lo revisan"
+    explain: "« Aun así, guarden su abono de transporte: lo revisan »."
+  - id: es-listen-b1-info-transport.q3
+    prompt: "¿Qué dice Julia sobre aparcar en el centro?"
+    options:
+      - "Sigue siendo caro; el coche compartido suele salir más barato que un coche propio"
+      - "Esta semana es gratis"
+      - "Está reservado a los coches eléctricos"
+    answer: "Sigue siendo caro; el coche compartido suele salir más barato que un coche propio"
+    explain: "« Aparcar en el centro sigue siendo caro, incluso en la zona azul; el coche compartido suele salir más barato que un coche propio »."
+  - id: es-listen-b1-info-transport.q4
+    prompt: "¿Qué dice sobre el casco?"
+    options:
+      - "No es obligatorio en todas partes, pero el hospital no hace diferencias"
+      - "Ahora es obligatorio en patinete"
+      - "Viene incluido con el coche compartido"
+    answer: "No es obligatorio en todas partes, pero el hospital no hace diferencias"
+    explain: "« el casco no es obligatorio en todas partes, pero el hospital no hace diferencias »."

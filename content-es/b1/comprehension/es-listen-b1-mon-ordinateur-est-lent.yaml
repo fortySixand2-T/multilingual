@@ -1,0 +1,57 @@
+id: es-listen-b1-mon-ordinateur-est-lent
+level: b1
+skill: listening
+title: "Mi ordenador va lento"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-mon-ordinateur-est-lent.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Columna de tecnología, con Samir. Samir, mi ordenador va lento. ¿Por dónde
+  empiezo? Por la configuración. Mire lo que se abre solo al arrancar y haga la
+  actualización que lleva tres meses aplazando. Después, borre el historial del
+  navegador. ¿Y la conexión? Pruebe la velocidad antes de culpar a su tarifa de
+  banda ancha. A menudo el problema viene del wifi, no del proveedor: aleje el
+  router del microondas; se va a reír, pero funciona. Y si usa los datos móviles,
+  mire cuántos le quedan. ¿Una palabra sobre la seguridad? Solo una: la copia de
+  seguridad. Un pirateo, un virus, un café derramado: es la misma pérdida. Copie sus
+  archivos en otro sitio hoy mismo, por ejemplo en una plataforma en la nube. ¿Y lo
+  demás? Una impresora que ya no responde, un altavoz mudo: nueve de cada diez
+  veces, basta con desenchufar, esperar y volver a enchufar. Si la batería dura diez
+  minutos, cambie la batería y no el aparato; a veces es solo el cargador. Antes de
+  instalar otro programa o de llamar a alguien, intente apañarse solo. Busque un
+  tutorial: su buscador ya conoce su problema. Y luego, no olvide compartir el truco.
+questions:
+  - id: es-listen-b1-mon-ordinateur-est-lent.q1
+    prompt: "¿Por dónde aconseja Samir empezar?"
+    options:
+      - "Por la configuración y la actualización aplazada desde hace tres meses"
+      - "Por cambiar la batería"
+      - "Por comprar un ordenador nuevo"
+    answer: "Por la configuración y la actualización aplazada desde hace tres meses"
+    explain: "« Por la configuración. Mire lo que se abre solo al arrancar y haga la actualización que lleva tres meses aplazando »."
+  - id: es-listen-b1-mon-ordinateur-est-lent.q2
+    prompt: "¿Qué hay que hacer antes de culpar a la tarifa?"
+    options:
+      - "Probar la velocidad, porque el problema viene a menudo del wifi"
+      - "Cambiar de proveedor enseguida"
+      - "Borrar el historial del navegador"
+    answer: "Probar la velocidad, porque el problema viene a menudo del wifi"
+    explain: "« Pruebe la velocidad antes de culpar a su tarifa de banda ancha. A menudo el problema viene del wifi, no del proveedor »."
+  - id: es-listen-b1-mon-ordinateur-est-lent.q3
+    prompt: "¿Por qué insiste en la copia de seguridad?"
+    options:
+      - "Un pirateo y un café derramado causan la misma pérdida"
+      - "Acelera la conexión"
+      - "Sustituye a la actualización"
+    answer: "Un pirateo y un café derramado causan la misma pérdida"
+    explain: "« Un pirateo, un virus, un café derramado: es la misma pérdida »."
+  - id: es-listen-b1-mon-ordinateur-est-lent.q4
+    prompt: "¿Qué aconseja antes de llamar a alguien?"
+    options:
+      - "Buscar un tutorial, porque el buscador ya conoce el problema"
+      - "Desenchufar la impresora para siempre"
+      - "Cambiar el altavoz"
+    answer: "Buscar un tutorial, porque el buscador ya conoce el problema"
+    explain: "« Busque un tutorial: su buscador ya conoce su problema »."

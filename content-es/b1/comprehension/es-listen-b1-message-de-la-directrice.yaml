@@ -1,0 +1,42 @@
+id: es-listen-b1-message-de-la-directrice
+level: b1
+skill: listening
+title: "Un mensaje de la directora"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-message-de-la-directrice.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Hola, Julián, soy Marta. Te llamo por el problema con el programa de nóminas. Sé
+  que tu equipo intenta resolverlo desde el lunes. Quería proponerte una reunión el
+  jueves por la mañana con el proveedor. Eso debería permitirnos encontrar una
+  solución antes de final de mes. Mientras tanto, hay que mantener el sistema
+  antiguo. Alguien de tu equipo tendrá que encargarse de avisar a los empleados de
+  que su sueldo llegará en la fecha de siempre. Llámame antes del mediodía, por
+  favor.
+questions:
+  - id: es-listen-b1-message-de-la-directrice.q1
+    prompt: "¿Por qué llama Marta a Julián?"
+    options:
+      - "Por un problema con el programa de nóminas"
+      - "Para cancelar la reunión con el proveedor"
+      - "Para hablar de su sueldo del mes que viene"
+    answer: "Por un problema con el programa de nóminas"
+    explain: "« Te llamo por el problema con el programa de nóminas »."
+  - id: es-listen-b1-message-de-la-directrice.q2
+    prompt: "¿Qué propone Marta?"
+    options:
+      - "Una reunión el jueves por la mañana con el proveedor"
+      - "Un programa nuevo para el equipo de Julián"
+      - "Un día libre el lunes para todo el equipo"
+    answer: "Una reunión el jueves por la mañana con el proveedor"
+    explain: "« Quería proponerte una reunión el jueves por la mañana con el proveedor »."
+  - id: es-listen-b1-message-de-la-directrice.q3
+    prompt: "¿Qué hay que hacer mientras tanto?"
+    options:
+      - "Mantener el sistema antiguo"
+      - "Pagar a los empleados por adelantado"
+      - "Cambiar de proveedor"
+    answer: "Mantener el sistema antiguo"
+    explain: "« Mientras tanto, hay que mantener el sistema antiguo »."

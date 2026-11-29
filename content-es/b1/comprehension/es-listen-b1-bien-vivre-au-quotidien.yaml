@@ -1,0 +1,62 @@
+id: es-listen-b1-bien-vivre-au-quotidien
+level: b1
+skill: listening
+title: "Vivir bien en el día a día"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-bien-vivre-au-quotidien.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Vivir bien, con la doctora Fátima Haddad. Doctora, ¿por dónde empezamos? Por el
+  sedentarismo. No es la falta de deporte lo que nos cansa, es estar sentados ocho
+  horas. Un ejercicio corto, todos los días, vale más que una hora el sábado. ¿Y la
+  alimentación? La misma lógica: regular mejor que perfecta. No hace falta una dieta
+  estricta: una ración normal, verduras con fibra y vitaminas, algo de proteína, un
+  hidrato de carbono integral y menos grasa. Hay que evitar el picoteo, que
+  perjudica la digestión, y comer con placer. Antes de tomar un complemento
+  alimenticio, conviene ir al médico. Con una buena higiene
+  del sueño, es lo que devuelve la vitalidad y la energía. La prevención siempre
+  cuesta menos que el tratamiento. ¿Ve a menudo el agotamiento? Cada vez más, y casi
+  siempre empieza con el estrés. Y no se cura con vacaciones: se cura cambiando lo
+  que lo ha producido. El reposo ayuda, pero no basta. El bienestar y la realización
+  personal no son un lujo: son una cuestión de equilibrio, de esfuerzo y de un poco
+  de fuerza de voluntad. La forma física llega después. ¿Y la relajación? Diez
+  minutos al día. ¿Usted ve un vínculo con el medio ambiente? Directo. Caminar,
+  comer productos de cercanía, tirar menos comida: es bueno para usted y para el
+  planeta. Menos consumo, menos desperdicio, menos contaminación y una huella de
+  carbono más pequeña. El clima, la biodiversidad, los recursos naturales como el
+  agua: esa transición empieza en una cocina. Eso es el desarrollo sostenible.
+questions:
+  - id: es-listen-b1-bien-vivre-au-quotidien.q1
+    prompt: "¿Qué nos cansa, según la doctora?"
+    options:
+      - "Estar sentados ocho horas, más que la falta de deporte"
+      - "Hacer una hora de deporte el sábado"
+      - "Comer demasiado a menudo"
+    answer: "Estar sentados ocho horas, más que la falta de deporte"
+    explain: "« No es la falta de deporte lo que nos cansa, es estar sentados ocho horas »."
+  - id: es-listen-b1-bien-vivre-au-quotidien.q2
+    prompt: "¿Cómo describe una buena alimentación?"
+    options:
+      - "Regular mejor que perfecta"
+      - "Perfecta cada día"
+      - "Reservada a los deportistas"
+    answer: "Regular mejor que perfecta"
+    explain: "« La misma lógica: regular mejor que perfecta »."
+  - id: es-listen-b1-bien-vivre-au-quotidien.q3
+    prompt: "¿Cómo se cura el agotamiento, según ella?"
+    options:
+      - "Cambiando lo que lo ha producido, no con vacaciones"
+      - "Con dos semanas de reposo completo"
+      - "Con más ejercicio"
+    answer: "Cambiando lo que lo ha producido, no con vacaciones"
+    explain: "« no se cura con vacaciones: se cura cambiando lo que lo ha producido »."
+  - id: es-listen-b1-bien-vivre-au-quotidien.q4
+    prompt: "¿Qué vínculo ve con el medio ambiente?"
+    options:
+      - "Caminar, comer productos de cercanía y tirar menos comida es bueno para uno y para el planeta"
+      - "El medio ambiente no tiene nada que ver con la salud"
+      - "El desarrollo sostenible empieza en las fábricas"
+    answer: "Caminar, comer productos de cercanía y tirar menos comida es bueno para uno y para el planeta"
+    explain: "« Caminar, comer productos de cercanía, tirar menos comida: es bueno para usted y para el planeta »."

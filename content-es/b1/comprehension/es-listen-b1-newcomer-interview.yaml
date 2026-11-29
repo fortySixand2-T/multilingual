@@ -1,0 +1,55 @@
+id: es-listen-b1-newcomer-interview
+level: b1
+skill: listening
+title: "Entrevista: una nueva vida en España"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-newcomer-interview.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Amina, usted llegó a Sevilla hace tres años. ¿Cómo fueron sus comienzos?
+  Sinceramente, los primeros meses fueron difíciles. Hablaba español, pero el acento
+  y algunas expresiones me sorprendían. Y luego, el verano… ¡no imaginaba que haría
+  tanto calor! Al principio vivía en un albergue, y después en un piso compartido.
+  ¿Qué es lo que más la ayudó? Sin dudarlo, la gente. Mis vecinos me explicaron cómo
+  funcionaba todo, y una asociación de acogida me ayudó con los trámites: el
+  empadronamiento, la tarjeta sanitaria, la homologación de títulos. Allí también
+  conocí a otros recién llegados, y eso me tranquilizó mucho. La adaptación lleva su
+  tiempo. ¿Y hoy se siente en casa? Sí, cada vez más. Tengo un empleo, amigos, y el
+  año que viene pienso solicitar la nacionalidad. Mi marido llegará pronto gracias a
+  la reagrupación familiar. No siempre es fácil, pero no me arrepiento de mi
+  elección.
+questions:
+  - id: es-listen-b1-newcomer-interview.q1
+    prompt: "¿Por qué fueron difíciles los primeros meses para Amina?"
+    options:
+      - "El acento, algunas expresiones y el calor la sorprendían"
+      - "No hablaba nada de español"
+      - "No conseguía encontrar una vivienda"
+    answer: "El acento, algunas expresiones y el calor la sorprendían"
+    explain: "« el acento y algunas expresiones me sorprendían. Y luego, el verano… tanto calor »."
+  - id: es-listen-b1-newcomer-interview.q2
+    prompt: "¿Qué es lo que más la ayudó a instalarse?"
+    options:
+      - "La gente: sus vecinos, una asociación de acogida, otros recién llegados"
+      - "Una ayuda económica del Gobierno"
+      - "Unas clases en la universidad"
+    answer: "La gente: sus vecinos, una asociación de acogida, otros recién llegados"
+    explain: "« Sin dudarlo, la gente » — vecinos, asociación de acogida y otros recién llegados."
+  - id: es-listen-b1-newcomer-interview.q3
+    prompt: "¿Cómo se siente Amina hoy?"
+    options:
+      - "Cada vez más en casa"
+      - "Siempre extranjera y aislada"
+      - "Lista para irse del país"
+    answer: "Cada vez más en casa"
+    explain: "« Sí, cada vez más. Tengo un empleo, amigos »."
+  - id: es-listen-b1-newcomer-interview.q4
+    prompt: "¿Qué piensa hacer el año que viene?"
+    options:
+      - "Solicitar la nacionalidad"
+      - "Mudarse a otro país"
+      - "Dejar de trabajar"
+    answer: "Solicitar la nacionalidad"
+    explain: "« el año que viene pienso solicitar la nacionalidad »."
