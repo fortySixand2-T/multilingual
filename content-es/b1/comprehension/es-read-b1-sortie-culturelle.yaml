@@ -1,0 +1,58 @@
+id: es-read-b1-sortie-culturelle
+level: b1
+skill: reading
+title: "Una salida cultural sin arruinarse"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Solemos creer que salir cuesta caro. Depende sobre todo del momento en que se
+  reserva.
+  Empecemos por el teatro. Una obra de teatro cuesta menos entre semana, y la venta
+  de entradas ofrece a veces butacas de última hora. Algunos teatros abren incluso
+  un ensayo al público: se ve a los actores trabajar sobre el escenario,
+  equivocarse, volver a empezar. Muchas veces es más interesante que el espectáculo
+  terminado.
+  En cuanto a la música, una orquesta local rara vez pide el precio de una gran
+  sala. Si tocas un instrumento, oirás cosas que los demás no notan. Una canción
+  bien escrita se sostiene sin decorado, y un buen cantautor no necesita un gran
+  micrófono.
+  Las artes plásticas son las más baratas de todas. Una galería de barrio es
+  gratuita. Un taller abierto te deja hablar con alguien que pinta: pregunta por qué
+  ese lienzo se quedó sin terminar, aprenderás más que leyendo diez críticas.
+  Por último, el cine y la literatura. Un realizador cuenta con gusto su rodaje en
+  las proyecciones especiales. Una novela cuesta lo que un café, un libro de poesía
+  todavía menos: sigue la trama, pero fíjate sobre todo en cómo cambia un
+  personaje. La danza, por su parte, solo pide un escenario y curiosidad.
+questions:
+  - id: es-read-b1-sortie-culturelle.q1
+    prompt: "Según el texto, ¿por qué asistir a un ensayo?"
+    options:
+      - "Se ve a los actores trabajar, equivocarse y volver a empezar"
+      - "Las butacas siempre son gratuitas"
+      - "El espectáculo dura más"
+    answer: "Se ve a los actores trabajar, equivocarse y volver a empezar"
+    explain: "« se ve a los actores trabajar sobre el escenario, equivocarse, volver a empezar. Muchas veces es más interesante que el espectáculo terminado »."
+  - id: es-read-b1-sortie-culturelle.q2
+    prompt: "¿Qué ventaja le da el texto a quien toca un instrumento?"
+    options:
+      - "Oye cosas que los demás no notan"
+      - "Entra gratis a la orquesta"
+      - "Puede subir al escenario"
+    answer: "Oye cosas que los demás no notan"
+    explain: "« Si tocas un instrumento, oirás cosas que los demás no notan »."
+  - id: es-read-b1-sortie-culturelle.q3
+    prompt: "¿Qué aconseja el texto en un taller abierto?"
+    options:
+      - "Preguntar por qué un lienzo se quedó sin terminar"
+      - "Comprar un lienzo antes de irse"
+      - "Leer diez críticas antes de entrar"
+    answer: "Preguntar por qué un lienzo se quedó sin terminar"
+    explain: "« pregunta por qué ese lienzo se quedó sin terminar, aprenderás más que leyendo diez críticas »."
+  - id: es-read-b1-sortie-culturelle.q4
+    prompt: "Según el autor, ¿en qué hay que fijarse sobre todo al leer una novela?"
+    options:
+      - "En cómo cambia un personaje"
+      - "En la longitud de la trama"
+      - "En el nombre del realizador"
+    answer: "En cómo cambia un personaje"
+    explain: "« sigue la trama, pero fíjate sobre todo en cómo cambia un personaje »."

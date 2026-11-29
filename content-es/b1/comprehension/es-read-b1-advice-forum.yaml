@@ -1,0 +1,48 @@
+id: es-read-b1-advice-forum
+level: b1
+skill: reading
+title: "Foro: ¿cambiar de profesión?"
+time_limit_seconds: 240
+pass_threshold: 0.6
+passage: |
+  «Hola a todos. Tengo un buen puesto, pero sueño con cambiar de profesión. El
+  problema es que este cambio supone un verdadero riesgo económico. Tengo muchas
+  dudas: ¿es mejor optar por la seguridad o arriesgarse a perderlo todo? ¿Qué
+  haríais vosotros en mi lugar? Cualquier sugerencia es bienvenida.»
+
+  Respuesta de Marcos: «Yo que tú no tomaría una decisión demasiado deprisa. Antes
+  deberías formarte por las tardes y mantener tu empleo actual. Cada elección tiene
+  sus ventajas y sus inconvenientes; lo más importante es preparar tu proyecto con
+  prudencia. Tu ambición es legítima, y quizá sea una oportunidad: mucha gente da un
+  giro a su carrera y consigue lograr el éxito. Pero no suele tratarse de valentía,
+  sino de método. No se trata de negarse a cambiar, sino de tratar de hacerlo bien:
+  estudia cada hipótesis con calma. Mi recomendación: fíjate una meta clara y avanza por etapas. Un
+  fracaso no es el fin del mundo, pero sí tiene consecuencias. Busca un término
+  medio: quizá exista la alternativa de reducir tu jornada mientras pruebas. Y haz
+  balance cada seis meses: si ves progreso, sigue adelante; si no, habrás cometido
+  un error pequeño en vez de uno grande.»
+questions:
+  - id: es-read-b1-advice-forum.q1
+    prompt: "¿Cuál es el problema de la primera persona?"
+    options:
+      - "El cambio supone un riesgo económico"
+      - "Ha perdido su empleo"
+      - "Odia a sus compañeros"
+    answer: "El cambio supone un riesgo económico"
+    explain: "« este cambio supone un verdadero riesgo económico »."
+  - id: es-read-b1-advice-forum.q2
+    prompt: "¿Qué le aconseja Marcos hacer primero?"
+    options:
+      - "Formarse por las tardes y mantener su empleo"
+      - "Dimitir inmediatamente"
+      - "Olvidarse de ese proyecto"
+    answer: "Formarse por las tardes y mantener su empleo"
+    explain: "« Antes deberías formarte por las tardes y mantener tu empleo actual »."
+  - id: es-read-b1-advice-forum.q3
+    prompt: "Según Marcos, ¿qué es lo más importante?"
+    options:
+      - "Preparar su proyecto con prudencia"
+      - "Decidir muy deprisa"
+      - "Ganar más dinero"
+    answer: "Preparar su proyecto con prudencia"
+    explain: "« lo más importante es preparar tu proyecto con prudencia »."

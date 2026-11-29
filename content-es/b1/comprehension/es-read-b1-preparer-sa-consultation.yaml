@@ -1,0 +1,59 @@
+id: es-read-b1-preparer-sa-consultation
+level: b1
+skill: reading
+title: "Preparar la consulta"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Una consulta en el centro de salud rara vez dura más de diez minutos. Antes de ir
+  al médico, merece la pena prepararla.
+  Apunta primero tus síntomas y desde cuándo duran. Si tienes un dolor, intenta
+  describirlo: dónde, en qué momento, con qué intensidad. Un médico de cabecera hace
+  un diagnóstico a partir de lo que tú dices tanto como de lo que él observa.
+  Lleva tu tarjeta sanitaria. Sin ella, el médico no puede ver tu historial, y si
+  todavía no estás dado de alta en el sistema, te pueden cobrar la visita aunque
+  tengas derecho a la sanidad pública. Si tienes un seguro médico privado, lleva
+  también esa tarjeta. Piensa además en la lista de tus medicamentos: una alergia no
+  avisada puede convertir un problema leve en una urgencia grave.
+  Quizá el médico pida un análisis de sangre o una radiografía, o decida
+  recomendar una visita al especialista. No es preocupante: muchas veces es lo que permite evitar un
+  tratamiento inútil. Un antibiótico, por ejemplo, no actúa contra un virus.
+  Si te recetan un medicamento, lee la dosis y respétala. Pregunta qué efectos
+  secundarios son normales y cuáles deben hacerte volver a llamar al centro. Cuidarse
+  bien lleva unos días más, pero al final uno acaba por curarse. Dejarlo a la primera
+  mejoría es volver a empezar dos semanas después.
+  Un último reflejo: un dolor que empeora se consulta pronto, y el seguimiento a
+  tiempo siempre es más sencillo que el tardío.
+questions:
+  - id: es-read-b1-preparer-sa-consultation.q1
+    prompt: "¿En qué se basa un médico de cabecera para hacer un diagnóstico?"
+    options:
+      - "En lo que dice el paciente tanto como en lo que él observa"
+      - "Únicamente en una radiografía"
+      - "Únicamente en la lista de medicamentos"
+    answer: "En lo que dice el paciente tanto como en lo que él observa"
+    explain: "« hace un diagnóstico a partir de lo que tú dices tanto como de lo que él observa »."
+  - id: es-read-b1-preparer-sa-consultation.q2
+    prompt: "¿Por qué hay que avisar de una alergia?"
+    options:
+      - "Porque una alergia no avisada puede convertir un problema leve en una urgencia"
+      - "Porque reduce el precio de la consulta"
+      - "Porque el médico no puede recetar sin eso"
+    answer: "Porque una alergia no avisada puede convertir un problema leve en una urgencia"
+    explain: "« una alergia no avisada puede convertir un problema leve en una urgencia grave »."
+  - id: es-read-b1-preparer-sa-consultation.q3
+    prompt: "¿Por qué un análisis o una radiografía no es preocupante?"
+    options:
+      - "Muchas veces es lo que permite evitar un tratamiento inútil"
+      - "Siempre sustituye a un antibiótico"
+      - "Acorta la consulta"
+    answer: "Muchas veces es lo que permite evitar un tratamiento inútil"
+    explain: "« muchas veces es lo que permite evitar un tratamiento inútil »."
+  - id: es-read-b1-preparer-sa-consultation.q4
+    prompt: "¿Qué pasa si se deja un tratamiento a la primera mejoría?"
+    options:
+      - "Se vuelve a empezar dos semanas después"
+      - "Uno se cura más deprisa"
+      - "Los efectos secundarios desaparecen"
+    answer: "Se vuelve a empezar dos semanas después"
+    explain: "« Dejarlo a la primera mejoría es volver a empezar dos semanas después »."

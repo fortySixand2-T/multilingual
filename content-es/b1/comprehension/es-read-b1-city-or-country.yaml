@@ -1,0 +1,67 @@
+id: es-read-b1-city-or-country
+level: b1
+skill: reading
+title: "¿Irse a vivir al campo?"
+time_limit_seconds: 330
+pass_threshold: 0.6
+passage: |
+  Cada año, miles de personas dejan la ciudad para instalarse en un pueblo.
+  Cansadas del ruido, de la contaminación y del precio de la vivienda, sueñan con
+  espacio, tranquilidad y una vida más cerca de la naturaleza. El teletrabajo ha
+  hecho posible esta elección para muchos: ahora se puede vivir lejos de la oficina.
+  En el campo, las casas suelen ser más grandes y más baratas, y el vecindario más
+  cercano. Sin embargo, no todo es tan sencillo. Las tiendas, los colegios y los
+  hospitales a veces están lejos, y el transporte público es escaso. Sin coche, la
+  vida puede complicarse muy deprisa: cada trayecto al médico o al supermercado se
+  convierte en una excursión por la autopista, y en algunos pueblos ni siquiera hay
+  un punto de recarga para el coche eléctrico. Hay quien lo resuelve con el coche
+  compartido entre vecinos, o con la lanzadera que algunos ayuntamientos ponen hasta
+  la estación. Hay que sumar el seguro del coche, algún peaje y, cuando hay obras en
+  la carretera, un desvío de media hora. No obstante, en la ciudad tampoco es gratis
+  moverse: la zona azul, el abono de transporte y dos transbordos diarios cansan a
+  cualquiera. Algunos echan de menos también el ambiente de la ciudad
+  y sus muchas actividades. Al cabo de unos meses, una parte de estos nuevos
+  habitantes acaba volviendo. Para los demás, en cambio, este cambio de vida cumple
+  todas sus promesas. Por lo tanto, todo depende de lo que cada uno busque de
+  verdad.
+questions:
+  - id: es-read-b1-city-or-country.q1
+    prompt: "¿De qué trata principalmente este texto?"
+    options:
+      - "De las ventajas y los inconvenientes de instalarse en el campo"
+      - "De la construcción de nuevas ciudades"
+      - "Del precio de la gasolina en el campo"
+    answer: "De las ventajas y los inconvenientes de instalarse en el campo"
+    explain: "El texto sopesa lo bueno (tranquilidad, espacio) y lo malo (servicios lejanos) de una mudanza así."
+  - id: es-read-b1-city-or-country.q2
+    prompt: "¿Por qué el teletrabajo ha facilitado esta elección?"
+    options:
+      - "Porque ahora se puede vivir lejos de la oficina"
+      - "Porque aumenta los sueldos"
+      - "Porque elimina los impuestos municipales"
+    answer: "Porque ahora se puede vivir lejos de la oficina"
+    explain: "« El teletrabajo ha hecho posible esta elección … ahora se puede vivir lejos de la oficina »."
+  - id: es-read-b1-city-or-country.q3
+    prompt: "¿Por qué el coche suele ser necesario en el campo?"
+    options:
+      - "Porque las tiendas, los colegios y el transporte están lejos o son escasos"
+      - "Porque lo obliga la ley"
+      - "Porque las casas son demasiado pequeñas"
+    answer: "Porque las tiendas, los colegios y el transporte están lejos o son escasos"
+    explain: "« Las tiendas, los colegios y los hospitales a veces están lejos, y el transporte público es escaso »."
+  - id: es-read-b1-city-or-country.q4
+    prompt: "¿Qué da a entender que una parte de los habitantes «acaba volviendo»?"
+    options:
+      - "La vida en el campo no le conviene a todo el mundo"
+      - "A nadie le gusta realmente el campo"
+      - "La ciudad está prohibida para las familias"
+    answer: "La vida en el campo no le conviene a todo el mundo"
+    explain: "La vuelta de algunos muestra que este modo de vida no le conviene a todos; de ahí la conclusión matizada."
+  - id: es-read-b1-city-or-country.q5
+    prompt: "¿Qué conclusión propone el texto?"
+    options:
+      - "La buena elección depende de lo que busque cada uno"
+      - "Siempre hay que preferir la ciudad"
+      - "El campo es mejor para todo el mundo"
+    answer: "La buena elección depende de lo que busque cada uno"
+    explain: "« Por lo tanto, todo depende de lo que cada uno busque de verdad »."

@@ -1,0 +1,57 @@
+id: es-read-b1-lire-une-etiquette
+level: b1
+skill: reading
+title: "Saber leer una etiqueta"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Saber leer una etiqueta cambia muchas cosas.
+  Mira primero la ración indicada. Las calorías que aparecen rara vez corresponden a
+  lo que uno come de verdad. Una ingesta de trescientas calorías por una ración de
+  treinta gramos parece razonable, hasta que se vacía el paquete.
+  Luego vienen las tres grandes familias: las proteínas, los hidratos de carbono y
+  las grasas. Ninguna es mala en sí misma; lo que cuenta es el equilibrio. Un
+  hidrato de carbono complejo, como el del pan integral, sacia más que el azúcar. La fibra,
+  por su parte, ayuda a la digestión y calma el picoteo entre comidas. Una vitamina
+  tomada como complemento alimenticio nunca sustituirá a una fruta.
+  Conviene fijarse en la fecha de caducidad y en la procedencia. La trazabilidad de un
+  producto congelado suele ser mejor que la de un producto fresco vendido a granel.
+  Un alimento procesado no es necesariamente malo, pero cuanto más larga es la lista
+  de ingredientes, más hay que desconfiar.
+  Por último, una palabra sobre las dietas. Seguir una dieta estricta sin motivo
+  médico rara vez funciona. Si tienes una intolerancia, habla con un profesional.
+  Para lo demás, aprende a sazonar con sencillez y a cocer a fuego lento: sale más
+  barato y da más gusto.
+questions:
+  - id: es-read-b1-lire-une-etiquette.q1
+    prompt: "¿Por qué hay que mirar la ración indicada?"
+    options:
+      - "Porque las calorías que aparecen rara vez corresponden a lo que uno come de verdad"
+      - "Porque la ración indica la fecha de caducidad"
+      - "Porque sustituye a la lista de ingredientes"
+    answer: "Porque las calorías que aparecen rara vez corresponden a lo que uno come de verdad"
+    explain: "« Las calorías que aparecen rara vez corresponden a lo que uno come de verdad »."
+  - id: es-read-b1-lire-une-etiquette.q2
+    prompt: "¿Qué dice el texto de las proteínas, los hidratos de carbono y las grasas?"
+    options:
+      - "Ninguna familia es mala en sí misma: lo que cuenta es el equilibrio"
+      - "Hay que eliminar las grasas"
+      - "Solo las proteínas son útiles"
+    answer: "Ninguna familia es mala en sí misma: lo que cuenta es el equilibrio"
+    explain: "« Ninguna es mala en sí misma; lo que cuenta es el equilibrio »."
+  - id: es-read-b1-lire-une-etiquette.q3
+    prompt: "¿Qué dice el texto de la trazabilidad de un producto congelado?"
+    options:
+      - "Suele ser mejor que la de un producto fresco vendido a granel"
+      - "No existe para los congelados"
+      - "Depende solo del precio"
+    answer: "Suele ser mejor que la de un producto fresco vendido a granel"
+    explain: "« La trazabilidad de un producto congelado suele ser mejor que la de un producto fresco vendido a granel »."
+  - id: es-read-b1-lire-une-etiquette.q4
+    prompt: "¿Qué aconseja el autor sobre las dietas?"
+    options:
+      - "Una dieta estricta sin motivo médico rara vez funciona"
+      - "Hay que seguir una dieta estricta todo el año"
+      - "Una intolerancia se resuelve sola con el tiempo"
+    answer: "Una dieta estricta sin motivo médico rara vez funciona"
+    explain: "« Seguir una dieta estricta sin motivo médico rara vez funciona »."

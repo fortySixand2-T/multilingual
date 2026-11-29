@@ -1,0 +1,62 @@
+id: es-read-b1-why-volunteer
+level: b1
+skill: reading
+title: "Dar tu tiempo"
+time_limit_seconds: 330
+pass_threshold: 0.6
+passage: |
+  En todo el mundo, millones de personas dedican una parte de su tiempo libre a
+  ayudar a los demás, sin cobrar. Reparten comidas, acompañan a personas mayores,
+  protegen la naturaleza o enseñan español a los recién llegados. Podría pensarse
+  que estos voluntarios son simplemente generosos. La realidad es más rica. Muchos
+  explican que reciben tanto como dan: nuevos encuentros, la sensación de ser útiles,
+  una forma de realización personal y, a veces, incluso competencias útiles para
+  encontrar empleo. Para los jóvenes, el voluntariado es también una manera de
+  descubrir una profesión, ampliar su red de contactos o enriquecer su currículum.
+  Para las personas que han llegado a la jubilación, permite seguir activas y
+  mantener un vínculo con la sociedad. Las asociaciones, por su parte, no podrían
+  funcionar sin este apoyo gratuito y sin el compromiso de tanta gente. Sin
+  embargo, cada vez les cuesta más encontrar voluntarios regulares, porque el tiempo
+  libre se ha vuelto valioso. Por lo tanto, fomentar el voluntariado es un reto
+  importante para el futuro de muchos servicios.
+questions:
+  - id: es-read-b1-why-volunteer.q1
+    prompt: "¿Cuál es el tema principal del texto?"
+    options:
+      - "Las razones por las que la gente hace voluntariado"
+      - "La historia de las asociaciones españolas"
+      - "El sueldo que se paga a los voluntarios"
+    answer: "Las razones por las que la gente hace voluntariado"
+    explain: "El texto explora lo que motiva a los voluntarios, más allá de la simple generosidad."
+  - id: es-read-b1-why-volunteer.q2
+    prompt: "¿Qué quiere decir el autor cuando escribe que los voluntarios «reciben tanto como dan»?"
+    options:
+      - "El voluntariado también les aporta beneficios personales"
+      - "En realidad a los voluntarios se les paga en secreto"
+      - "Dan demasiado de su propio dinero"
+    answer: "El voluntariado también les aporta beneficios personales"
+    explain: "Encuentros, sensación de utilidad, competencias: beneficios personales, no solo entrega."
+  - id: es-read-b1-why-volunteer.q3
+    prompt: "¿Por qué interesa el voluntariado a los jóvenes?"
+    options:
+      - "Ayuda a descubrir una profesión y a enriquecer su currículum"
+      - "Sustituye por completo a sus estudios"
+      - "Es obligatorio antes de trabajar"
+    answer: "Ayuda a descubrir una profesión y a enriquecer su currículum"
+    explain: "« una manera de descubrir una profesión, ampliar su red de contactos o enriquecer su currículum »."
+  - id: es-read-b1-why-volunteer.q4
+    prompt: "¿Qué problema tienen las asociaciones?"
+    options:
+      - "Les cuesta encontrar voluntarios regulares"
+      - "Tienen demasiados voluntarios"
+      - "Rechazan la ayuda gratuita"
+    answer: "Les cuesta encontrar voluntarios regulares"
+    explain: "« cada vez les cuesta más encontrar voluntarios regulares »."
+  - id: es-read-b1-why-volunteer.q5
+    prompt: "¿Cuál es la intención del autor?"
+    options:
+      - "Mostrar que el voluntariado es útil y merece que se fomente"
+      - "Desanimar a la gente a hacer voluntariado"
+      - "Criticar el funcionamiento de las asociaciones"
+    answer: "Mostrar que el voluntariado es útil y merece que se fomente"
+    explain: "La conclusión: « fomentar el voluntariado es un reto importante para el futuro de muchos servicios »."

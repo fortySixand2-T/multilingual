@@ -1,0 +1,64 @@
+id: es-read-b1-bien-s-installer
+level: b1
+skill: reading
+title: "Foro: instalarse bien en Madrid"
+time_limit_seconds: 240
+pass_threshold: 0.6
+passage: |
+  Nadia llegó a Madrid hace dos años y comparte sus consejos en un foro.
+
+  «Para instalarse bien, antes incluso de mudarse, lo primero es informarse: sobre el barrio, los precios, los
+  trámites. Algunos anuncios parecen una ganga, pero hay que desconfiar de los
+  alquileres demasiado bajos. Tomaos vuestro tiempo antes de decidir firmar un
+  contrato de alquiler. Puede valer la pena pagar un poco más por un barrio
+  tranquilo: desde mi ventana se puede divisar la sierra, y no me arrepiento de
+  nada. También os recomiendo guardar una copia de cada documento antes de
+  entregarlo en la administración. Id cuanto antes al ayuntamiento a
+  empadronaros, porque sin el empadronamiento no os darán la tarjeta sanitaria. Y,
+  sobre todo, no hay que olvidarse de renovar los papeles antes de la fecha límite.
+
+  Al principio quise hacerlo todo sola. ¿Mi error? Intentar entenderlo todo en una
+  semana. Necesité meses para conseguir seguir una conversación rápida. Hasta que un
+  día me di cuenta de que ya no necesitaba traducir en mi cabeza. Hay que saber
+  apañarse, pero también hay que aceptar pedir ayuda: cuando viajo, una vecina tiene
+  la amabilidad de encargarse de mi gato.
+
+  Lo más duro fueron los horarios. Hay que acostumbrarse a comer a las tres y a
+  cenar a las diez. Mi consejo: apuntarse a un club deportivo desde el primer año;
+  ahí se hacen amigos de verdad. Incluso se puede comenzar a buscar un club antes de
+  llegar. Hoy tengo muchas ganas de volver a ver a mi familia en Casablanca este
+  verano, pero es bonito acordarse de los comienzos: estoy orgullosa del camino
+  recorrido.»
+questions:
+  - id: es-read-b1-bien-s-installer.q1
+    prompt: "Según Nadia, ¿de qué hay que desconfiar?"
+    options:
+      - "De los alquileres demasiado bajos"
+      - "De los vecinos demasiado curiosos"
+      - "De los barrios demasiado tranquilos"
+    answer: "De los alquileres demasiado bajos"
+    explain: "« hay que desconfiar de los alquileres demasiado bajos »."
+  - id: es-read-b1-bien-s-installer.q2
+    prompt: "¿Cuál fue el error de Nadia al principio?"
+    options:
+      - "Intentar entenderlo todo en una semana"
+      - "Firmar un contrato demasiado deprisa sin visitar el piso"
+      - "Olvidarse de renovar su tarjeta sanitaria"
+    answer: "Intentar entenderlo todo en una semana"
+    explain: "« ¿Mi error? Intentar entenderlo todo en una semana »."
+  - id: es-read-b1-bien-s-installer.q3
+    prompt: "¿Qué le permitió a Nadia darse cuenta de sus progresos?"
+    options:
+      - "Ya no necesitaba traducir en su cabeza"
+      - "Por fin encontró un empleo estable"
+      - "Sus vecinos la felicitaron por su español"
+    answer: "Ya no necesitaba traducir en su cabeza"
+    explain: "« me di cuenta de que ya no necesitaba traducir en mi cabeza »."
+  - id: es-read-b1-bien-s-installer.q4
+    prompt: "¿Qué aconseja Nadia para adaptarse a la vida en Madrid?"
+    options:
+      - "Apuntarse a un club deportivo desde el primer año"
+      - "Volver a Marruecos cada invierno para ver a su familia"
+      - "Quedarse en casa todas las tardes hasta acostumbrarse"
+    answer: "Apuntarse a un club deportivo desde el primer año"
+    explain: "« apuntarse a un club deportivo desde el primer año »."

@@ -1,0 +1,63 @@
+id: es-read-b1-chercher-un-emploi
+level: b1
+skill: reading
+title: "Buscar trabajo de otra manera"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Responder a una oferta de empleo ya no basta. Muchos puestos se cubren antes
+  incluso de que se publique la vacante.
+  De ahí la importancia de la red de contactos. Hablar con alguien que ya ejerce la
+  profesión te enseñará en veinte minutos lo que un anuncio no dirá nunca. La
+  mentoría va más lejos: una persona con experiencia te relee, te corrige, te
+  presenta a otros. Se consigue pidiéndolo, sin más.
+  Tu carta de presentación debe responder a una sola pregunta: ¿por qué tú, para
+  este puesto? Un portafolio, cuando la profesión se presta, vale más que una página
+  de más. Prepara también tus referencias: avísalas antes de que las llame el
+  reclutador.
+  En el proceso de selección se evalúa tanto tu manera de trabajar con los demás
+  como tus competencias. Infórmate sobre la jerarquía de la empresa y sobre el papel
+  exacto del supervisor: es con él con quien pasarás tus jornadas.
+  Conseguido el puesto, empieza el periodo de prueba. Durante esas semanas te
+  observan, pero tú también observas. Si el trabajo no corresponde a lo que te
+  prometieron, dilo pronto.
+  Y si ya tienes empleo, lo sensato es ponerse a buscar en serio antes de presentar
+  la dimisión, y no dejar el puesto sin otra oferta firmada. Un traslado dentro de tu propia empresa también
+  puede ser una salida.
+  Dos últimas palabras. La negociación no trata solo del sueldo: el horario flexible
+  y la formación cuentan lo mismo. Y una reconversión no es un fracaso, como tampoco
+  lo es hacerse autónomo después de diez años como asalariado. Una trayectoria
+  profesional, como un ascenso, no siempre sigue una línea recta.
+questions:
+  - id: es-read-b1-chercher-un-emploi.q1
+    prompt: "Según el texto, ¿por qué es importante la red de contactos?"
+    options:
+      - "Muchos puestos se cubren antes de que se publique la vacante"
+      - "Sustituye por completo a la carta de presentación"
+      - "Garantiza un periodo de prueba más corto"
+    answer: "Muchos puestos se cubren antes de que se publique la vacante"
+    explain: "« Muchos puestos se cubren antes incluso de que se publique la vacante. De ahí la importancia de la red de contactos »."
+  - id: es-read-b1-chercher-un-emploi.q2
+    prompt: "¿A qué pregunta debe responder la carta de presentación?"
+    options:
+      - "¿Por qué tú, para este puesto?"
+      - "¿Cuánto quieres ganar?"
+      - "¿Cuándo puedes empezar?"
+    answer: "¿Por qué tú, para este puesto?"
+    explain: "« debe responder a una sola pregunta: ¿por qué tú, para este puesto? »."
+  - id: es-read-b1-chercher-un-emploi.q3
+    prompt: "¿Qué aconseja el texto sobre el periodo de prueba?"
+    options:
+      - "Te observan, pero tú también observas: di pronto si el puesto no corresponde"
+      - "No hay que decir nada antes de que termine el periodo de prueba"
+      - "Solo sirve para fijar el sueldo"
+    answer: "Te observan, pero tú también observas: di pronto si el puesto no corresponde"
+    explain: "« te observan, pero tú también observas. Si el trabajo no corresponde a lo que te prometieron, dilo pronto »."
+  - id: es-read-b1-chercher-un-emploi.q4
+    prompt: "Según el autor, ¿sobre qué trata la negociación?"
+    options:
+      - "No solo sobre el sueldo: el horario y la formación cuentan lo mismo"
+      - "Únicamente sobre el sueldo"
+      - "Únicamente sobre la duración del periodo de prueba"
+    answer: "No solo sobre el sueldo: el horario y la formación cuentan lo mismo"
+    explain: "« La negociación no trata solo del sueldo: el horario flexible y la formación cuentan lo mismo »."

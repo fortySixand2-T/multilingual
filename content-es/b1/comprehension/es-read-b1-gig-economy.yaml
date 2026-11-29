@@ -1,0 +1,66 @@
+id: es-read-b1-gig-economy
+level: b1
+skill: reading
+title: "Los trabajillos de las aplicaciones"
+time_limit_seconds: 330
+pass_threshold: 0.6
+passage: |
+  Desde hace unos años, cada vez más personas se ganan la vida gracias a las
+  aplicaciones, que han llegado a transformar el mercado laboral: repartir comida en bicicleta o en patinete eléctrico, llevar
+  pasajeros o hacer pequeñas tareas a demanda. Estos empleos atraen sobre todo a
+  los jóvenes, porque ofrecen una gran libertad: uno elige su horario y trabaja
+  cuando quiere. Para algunos, es la solución ideal para llegar a fin de mes o
+  pagarse los estudios. Sin embargo, esta libertad tiene un precio. Muchos trabajan
+  como autónomos y deben pagar ellos mismos su cotización a la Seguridad Social; no
+  siempre disfrutan de las mismas protecciones que los asalariados: ni vacaciones
+  pagadas, ni baja en caso de enfermedad, ni subsidio de desempleo. Sus ingresos
+  también pueden variar mucho de un mes a otro, lo que complica la gestión de un
+  presupuesto. Además, la reparación de la bici o del neumático pinchado corre de su
+  cuenta. Muchos se quejan también de la presión de las plataformas, que fijan los
+  precios y puntúan cada servicio. Los sindicatos denuncian que una plataforma puede
+  desactivar una cuenta sin explicación: un despido que no lleva ese nombre. Los defensores de este modelo recuerdan que crea
+  empleo y responde a una demanda real. Sus críticos, en cambio, reclaman mejores
+  garantías y un estatus más claro. En España, la llamada ley rider ya obliga a las
+  empresas de reparto a contratar a sus repartidores, pero el debate sigue abierto,
+  y otros países estudian normas parecidas.
+questions:
+  - id: es-read-b1-gig-economy.q1
+    prompt: "¿Qué título resume mejor este texto?"
+    options:
+      - "Trabajar con libertad, pero sin red"
+      - "El fin de las aplicaciones móviles"
+      - "Cómo hacerse repartidor en una semana"
+    answer: "Trabajar con libertad, pero sin red"
+    explain: "El texto contrapone la libertad de estos empleos a la falta de protecciones: es su idea central."
+  - id: es-read-b1-gig-economy.q2
+    prompt: "¿Qué sugiere el texto sobre los ingresos de estos trabajadores?"
+    options:
+      - "Son irregulares y complican la gestión de un presupuesto"
+      - "Aumentan con regularidad cada mes"
+      - "Los fija y los garantiza el Estado"
+    answer: "Son irregulares y complican la gestión de un presupuesto"
+    explain: "« Sus ingresos también pueden variar mucho de un mes a otro, lo que complica la gestión de un presupuesto »."
+  - id: es-read-b1-gig-economy.q3
+    prompt: "¿Por qué algunos trabajadores se quejan de las plataformas?"
+    options:
+      - "Porque fijan los precios y puntúan cada servicio"
+      - "Porque ofrecen demasiadas vacaciones"
+      - "Porque prohíben elegir el horario"
+    answer: "Porque fijan los precios y puntúan cada servicio"
+    explain: "« la presión de las plataformas, que fijan los precios y puntúan cada servicio »."
+  - id: es-read-b1-gig-economy.q4
+    prompt: "¿Qué reclaman los críticos de este modelo?"
+    options:
+      - "Mejores garantías y un estatus más claro"
+      - "La eliminación total de estos empleos"
+      - "Horarios todavía más libres"
+    answer: "Mejores garantías y un estatus más claro"
+    explain: "« Sus críticos, en cambio, reclaman mejores garantías y un estatus más claro »."
+  - id: es-read-b1-gig-economy.q5
+    prompt: "¿Cuál es la postura general del autor?"
+    options:
+      - "Presenta las ventajas y los límites sin tomar partido"
+      - "Condena con firmeza estos empleos"
+      - "Afirma que este modelo es perfecto"
+    answer: "Presenta las ventajas y los límites sin tomar partido"
+    explain: "El autor da los dos puntos de vista y concluye que « el debate sigue abierto »."

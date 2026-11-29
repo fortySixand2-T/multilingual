@@ -1,0 +1,57 @@
+id: es-read-b1-hors-saison
+level: b1
+skill: reading
+title: "Viajar fuera de temporada"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Viajar fuera de temporada sale más barato, pero exige un poco de organización.
+  Empecemos por el alojamiento. En temporada alta hay que reservar con meses de
+  antelación. Fuera de temporada, se encuentra fácilmente un albergue o una casa
+  rural a buen precio. Pero cuidado: algunos sitios cierran por completo. Comprueba
+  siempre las fechas antes de pagar.
+  El transporte también cambia. Los vuelos son más baratos, pero hacen escala más a
+  menudo. En el aeropuerto, el embarque empieza antes de lo que uno cree. Después
+  de un viaje largo, el desfase horario se nota durante dos o tres días. Lleva un
+  equipaje ligero: andarás más de lo que piensas.
+  Una vez allí, pasa primero por la oficina de turismo. Te dirán qué atracción sigue
+  abierta, qué mirador merece la pena, si queda alguna visita guiada y si todavía es
+  posible una excursión en barco o un pequeño crucero. El alquiler de coches puede
+  ser útil si los autobuses pasan con menos frecuencia.
+  Último consejo: contrata un seguro de viaje. Una cancelación llega enseguida, y
+  una escapada de tres días puede salir cara si te pones enfermo. Alojarse en el
+  extranjero sin seguro es el único riesgo de verdad del viaje. El cambio de aires,
+  en cambio, está garantizado.
+questions:
+  - id: es-read-b1-hors-saison.q1
+    prompt: "¿Qué ventaja ve el texto en el alojamiento fuera de temporada?"
+    options:
+      - "Se encuentra fácilmente un albergue o una casa rural a buen precio"
+      - "Todos los establecimientos siguen abiertos"
+      - "Hay que reservar con meses de antelación"
+    answer: "Se encuentra fácilmente un albergue o una casa rural a buen precio"
+    explain: "« Fuera de temporada, se encuentra fácilmente un albergue o una casa rural a buen precio »."
+  - id: es-read-b1-hors-saison.q2
+    prompt: "¿Qué inconveniente señala el texto en los vuelos más baratos?"
+    options:
+      - "Hacen escala más a menudo"
+      - "No permiten llevar equipaje"
+      - "Solo salen en temporada alta"
+    answer: "Hacen escala más a menudo"
+    explain: "« Los vuelos son más baratos, pero hacen escala más a menudo »."
+  - id: es-read-b1-hors-saison.q3
+    prompt: "¿Por qué pasar por la oficina de turismo al llegar?"
+    options:
+      - "Para saber qué atracción sigue abierta y qué excursión es posible"
+      - "Para comprar un seguro de viaje obligatorio"
+      - "Para reservar el vuelo de regreso"
+    answer: "Para saber qué atracción sigue abierta y qué excursión es posible"
+    explain: "« Te dirán qué atracción sigue abierta, qué mirador merece la pena, si queda alguna visita guiada y si todavía es posible una excursión en barco o un pequeño crucero »."
+  - id: es-read-b1-hors-saison.q4
+    prompt: "Según el autor, ¿cuál es el único riesgo de verdad del viaje?"
+    options:
+      - "Alojarse en el extranjero sin seguro de viaje"
+      - "El desfase horario"
+      - "Un alquiler de coches demasiado caro"
+    answer: "Alojarse en el extranjero sin seguro de viaje"
+    explain: "« Alojarse en el extranjero sin seguro es el único riesgo de verdad del viaje »."

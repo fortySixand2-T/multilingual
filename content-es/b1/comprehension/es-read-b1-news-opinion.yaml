@@ -1,0 +1,36 @@
+id: es-read-b1-news-opinion
+level: b1
+skill: reading
+title: "Las redes sociales y la información"
+time_limit_seconds: 240
+pass_threshold: 0.6
+passage: |
+  Hoy en día, mucha gente se informa únicamente en las redes sociales, y ya no lee
+  la prensa ni ve los programas de actualidad de ninguna cadena. Es rápido y
+  gratuito, pero no siempre es fiable. Un rumor puede compartirse miles de veces en
+  pocas horas, mientras que una información comprobada por un periodista necesita
+  más tiempo. En mi opinión, hay que comparar varias fuentes antes de creerse una
+  noticia. La publicidad y la influencia de ciertas cuentas, que buscan audiencia a
+  cualquier precio, hacen que el espíritu crítico sea todavía más necesario que
+  antes frente a la desinformación. No se puede ignorar, además, que cuando una red
+  social borra un mensaje, unos gritan «censura» y otros aplauden. Un buen
+  reportaje, en cambio, se toma el tiempo de explicar los hechos.
+questions:
+  - id: es-read-b1-news-opinion.q1
+    prompt: "¿Por qué la gente usa las redes sociales para informarse?"
+    options: ["Es rápido y gratuito", "Siempre es fiable", "Es obligatorio"]
+    answer: "Es rápido y gratuito"
+    explain: "« Es rápido y gratuito, pero no siempre es fiable »."
+  - id: es-read-b1-news-opinion.q2
+    prompt: "¿Qué aconseja el autor antes de creerse una noticia?"
+    options:
+      - "Comparar varias fuentes"
+      - "Compartir la noticia enseguida"
+      - "Seguir una sola cuenta"
+    answer: "Comparar varias fuentes"
+    explain: "« hay que comparar varias fuentes antes de creerse una noticia »."
+  - id: es-read-b1-news-opinion.q3
+    prompt: "Según el texto, ¿qué se comparte muy deprisa?"
+    options: ["Un rumor", "Una información comprobada", "Un periódico en papel"]
+    answer: "Un rumor"
+    explain: "« Un rumor puede compartirse miles de veces en pocas horas »."
