@@ -1,0 +1,73 @@
+id: es-entreprise-b2-01
+title: "Companies & finance"
+grammar_point: "causa y consecuencia: provocar, dar lugar a, permitir"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_accionista, es_gobernanza, es_estrategia, es_fusion, es_adquisicion, es_filial, es_subcontratacion, es_cadena_de_suministro, es_margen, es_tesoreria, es_ronda_de_financiacion, es_empresa_emergente, es_activo, es_pasivo, es_auditoria, es_cumplimiento_normativo, es_reestructuracion, es_expansion, es_cuota_de_mercado, es_posicionamiento]
+pass_threshold: 8.0
+exercises:
+  - id: es-entreprise-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["el accionista", "shareholder"]
+      - ["la gobernanza", "governance"]
+      - ["la fusión", "merger"]
+      - ["la adquisición", "acquisition"]
+      - ["la filial", "subsidiary"]
+
+  - id: es-entreprise-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["la subcontratación", "outsourcing"]
+      - ["la cadena de suministro", "supply chain"]
+      - ["el margen", "margin"]
+      - ["la tesorería", "cash flow"]
+      - ["la ronda de financiación", "fundraising round"]
+
+  - id: es-entreprise-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["la empresa emergente", "start-up"]
+      - ["la auditoría", "audit"]
+      - ["el cumplimiento normativo", ""]
+      - ["la cuota de mercado", "market share"]
+      - ["la reestructuración", "restructuring"]
+
+  - id: es-entreprise-b2-01.e4
+    type: mcq
+    prompt: "“La fusión ___ despidos.” (led to)"
+    options: ["provocó", "permitió", "impidió"]
+    answer: "provocó"
+    explain: "provocar / dar lugar a = to lead to (a consequence); permitir = to make possible; impedir = to prevent."
+
+  - id: es-entreprise-b2-01.e5
+    type: mcq
+    prompt: "In accounting, “el pasivo” is…"
+    options: ["liabilities", "assets", "revenue"]
+    answer: "liabilities"
+    explain: "el pasivo = liabilities; el activo = assets."
+
+  - id: es-entreprise-b2-01.e6
+    type: word_bank
+    prompt: "Build: “the start-up got funding”"
+    tokens: ["La", "empresa", "emergente", "consiguió", "financiación", "perdió"]
+    answer: ["La", "empresa", "emergente", "consiguió", "financiación"]
+
+  - id: es-entreprise-b2-01.e7
+    type: translate
+    prompt: "Translate: “market share”"
+    answer: "la cuota de mercado"
+    accept: ["cuota de mercado"]
+
+  - id: es-entreprise-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/tesoreria-es.mp3
+    answer: "tesorería"
+    prompt: "Type the word you hear."
+
+  - id: es-entreprise-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["la estrategia", "strategy"]
+      - ["la expansión", "expansion"]
+      - ["el posicionamiento", "positioning"]

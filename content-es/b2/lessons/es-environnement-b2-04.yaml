@@ -1,0 +1,72 @@
+id: es-environnement-b2-04
+title: "Climate & energy"
+grammar_point: "las proyecciones: futuro (aumentará), condicional (sería) y futuro de probabilidad"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_dioxido_de_carbono, es_neutralidad_de_carbono, es_mitigacion, es_agua_potable, es_cuenca_hidrografica, es_humedal, es_area_protegida, es_reforestacion, es_combustible_fosil, es_energia_hidroelectrica, es_aerogenerador, es_geotermia, es_envase_retornable, es_vertedero, es_valorizacion, es_isla_de_calor, es_permafrost]
+pass_threshold: 8.0
+exercises:
+  - id: es-environnement-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["el dióxido de carbono", "carbon dioxide"]
+      - ["la neutralidad de carbono", "carbon neutrality"]
+      - ["la mitigación", "mitigation"]
+      - ["el combustible fósil", "fossil fuel"]
+      - ["la energía hidroeléctrica", "hydroelectric power"]
+
+  - id: es-environnement-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["el aerogenerador", "wind turbine"]
+      - ["la geotermia", "geothermal energy"]
+      - ["la reforestación", "reforestation"]
+      - ["el área protegida", "protected area"]
+      - ["el humedal", "wetland"]
+
+  - id: es-environnement-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["el agua potable", "drinking water"]
+      - ["la cuenca hidrográfica", "river basin"]
+      - ["el vertedero", "landfill"]
+      - ["la valorización", "recovery"]
+      - ["el permafrost", "permafrost"]
+
+  - id: es-environnement-b2-04.e4
+    type: mcq
+    prompt: "What turns wind into electricity?"
+    options: ["el aerogenerador", "la geotermia", "el vertedero"]
+    answer: "el aerogenerador"
+    explain: "un aerogenerador = a wind turbine; la geotermia uses the earth's heat."
+
+  - id: es-environnement-b2-04.e5
+    type: mcq
+    prompt: "“Si nada cambiara, la situación ___ peor.”"
+    options: ["sería", "será", "es"]
+    answer: "sería"
+    explain: "An unlikely projection: si + imperfecto de subjuntivo → condicional (sería). A likely one: si nada cambia, será peor."
+
+  - id: es-environnement-b2-04.e6
+    type: word_bank
+    prompt: "Build: “the permafrost is melting”"
+    tokens: ["El", "permafrost", "se", "está", "derritiendo", "derrite"]
+    answer: ["El", "permafrost", "se", "está", "derritiendo"]
+
+  - id: es-environnement-b2-04.e7
+    type: translate
+    prompt: "Translate: “carbon dioxide”"
+    answer: "el dióxido de carbono"
+    accept: ["dióxido de carbono", "el CO2"]
+
+  - id: es-environnement-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/neutralidad-de-carbono-es.mp3
+    answer: "neutralidad de carbono"
+    prompt: "Type the word you hear."
+
+  - id: es-environnement-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["el envase retornable", "returnable"]
+      - ["la isla de calor", "heat island"]

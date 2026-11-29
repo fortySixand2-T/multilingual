@@ -1,0 +1,72 @@
+id: es-sante-b2-04
+title: "Public health"
+grammar_point: "las construcciones impersonales: conviene que / es imprescindible que + subjuntivo"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_salud_publica, es_salud_mental, es_confinamiento, es_cuarentena, es_variante, es_inmunizacion, es_demora, es_derivacion, es_atencion_domiciliaria, es_cuidados_paliativos, es_eutanasia, es_enfermedad_cronica, es_comorbilidad, es_desnutricion, es_drogadiccion, es_sobredosis, es_sindrome_de_abstinencia]
+pass_threshold: 8.0
+exercises:
+  - id: es-sante-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["la salud pública", "public health"]
+      - ["la salud mental", "mental health"]
+      - ["el confinamiento", "lockdown"]
+      - ["la cuarentena", "quarantine"]
+      - ["la inmunización", "immunization"]
+
+  - id: es-sante-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["la demora", "delay"]
+      - ["la derivación", "referral"]
+      - ["la atención domiciliaria", "home care"]
+      - ["los cuidados paliativos", "palliative care"]
+      - ["la enfermedad crónica", "chronic illness"]
+
+  - id: es-sante-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["la comorbilidad", "comorbidity"]
+      - ["la desnutrición", "malnutrition"]
+      - ["la drogadicción", "drug addiction"]
+      - ["la sobredosis", "overdose"]
+      - ["el síndrome de abstinencia", "withdrawal"]
+
+  - id: es-sante-b2-04.e4
+    type: mcq
+    prompt: "A long-running complaint about Spain's public health service is the…"
+    options: ["lista de espera", "cuarentena", "síndrome de abstinencia"]
+    answer: "lista de espera"
+    explain: "la lista de espera = the waiting list for surgery or a specialist."
+
+  - id: es-sante-b2-04.e5
+    type: mcq
+    prompt: "“Es imprescindible que el sistema ___ reformado.”"
+    options: ["sea", "es", "será"]
+    answer: "sea"
+    explain: "Impersonal expressions of need (conviene que, es imprescindible que) take the subjunctive."
+
+  - id: es-sante-b2-04.e6
+    type: word_bank
+    prompt: "Build: “getting a referral to a specialist is difficult”"
+    tokens: ["Conseguir", "una", "derivación", "al", "especialista", "es", "difícil", "fácil"]
+    answer: ["Conseguir", "una", "derivación", "al", "especialista", "es", "difícil"]
+
+  - id: es-sante-b2-04.e7
+    type: translate
+    prompt: "Translate: “palliative care”"
+    answer: "los cuidados paliativos"
+    accept: ["cuidados paliativos"]
+
+  - id: es-sante-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/comorbilidad-es.mp3
+    answer: "comorbilidad"
+    prompt: "Type the word you hear."
+
+  - id: es-sante-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["la variante", "variant"]
+      - ["la eutanasia", "euthanasia"]

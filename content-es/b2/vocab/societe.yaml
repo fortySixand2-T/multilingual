@@ -1,0 +1,283 @@
+- id: es_implicacion
+  es: la implicación
+  ipa: la implikaˈθjon
+  en: "involvement, commitment"
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_manipulacion
+  es: la manipulación
+  ipa: la manipulaˈθjon
+  en: manipulation
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_diversidad
+  es: la diversidad
+  ipa: la dibeɾsiˈdad
+  en: diversity
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_polemica
+  es: la polémica
+  ipa: la poˈlemika
+  en: controversy
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_libertad_de_expresion
+  es: la libertad de expresión
+  ipa: la libeɾˈtad de ekspɾeˈsjon
+  en: freedom of expression
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_civismo
+  es: el civismo
+  ipa: el θiˈbismo
+  en: civic-mindedness
+  gender: m
+  pos: noun
+  tags: [societe]
+
+- id: es_militante
+  es: el militante
+  ipa: el miliˈtante
+  en: activist
+  gender: mf
+  fem: la militante
+  fem_ipa: la miliˈtante
+  pos: noun
+  tags: [societe]
+
+- id: es_manifestacion
+  es: la manifestación
+  ipa: la manifestaˈθjon
+  en: "demonstration, protest"
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_opinion_publica
+  es: la opinión pública
+  ipa: la opiˈnjon ˈpublika
+  en: public opinion
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_medios_de_comunicacion
+  es: los medios de comunicación
+  ipa: los ˈmedjos de komunikaˈθjon
+  en: the media
+  gender: m
+  pos: noun
+  tags: [societe]
+
+- id: es_creador_de_contenido
+  es: el creador de contenido
+  ipa: el kɾeaˈdoɾ de konteˈnido
+  en: "content creator, influencer"
+  gender: mf
+  fem: la creadora de contenido
+  fem_ipa: la kɾeaˈdoɾa de konteˈnido
+  pos: noun
+  tags: [societe]
+
+- id: es_tolerancia
+  es: la tolerancia
+  ipa: la toleˈɾanθja
+  en: tolerance
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_discriminacion
+  es: la discriminación
+  ipa: la diskɾiminaˈθjon
+  en: discrimination
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_ayuda_mutua
+  es: la ayuda mutua
+  ipa: la aˈʝuda ˈmutwa
+  en: mutual aid
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_brecha_social
+  es: la brecha social
+  ipa: la ˈbɾetʃa soˈθjal
+  en: social divide
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_movilizacion
+  es: la movilización
+  ipa: la mobiliθaˈθjon
+  en: mobilization
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_reivindicacion
+  es: la reivindicación
+  ipa: la rejbindikaˈθjon
+  en: "demand, claim"
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_testimonio
+  es: el testimonio
+  ipa: el testiˈmonjo
+  en: "testimony, account"
+  gender: m
+  pos: noun
+  tags: [societe]
+
+- id: es_cohesion_social
+  es: la cohesión social
+  ipa: la koeˈsjon soˈθjal
+  en: social cohesion
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_convivencia
+  es: la convivencia
+  ipa: la konbiˈbenθja
+  en: "living together, social harmony"
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_inclusion
+  es: la inclusión
+  ipa: la inkluˈsjon
+  en: inclusion
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_exclusion
+  es: la exclusión
+  ipa: la ekskluˈsjon
+  en: exclusion
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_marginacion
+  es: la marginación
+  ipa: la maɾxinaˈθjon
+  en: marginalization
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_sinhogarismo
+  es: el sinhogarismo
+  ipa: el sinogaˈɾismo
+  en: "homelessness (las personas sin hogar = homeless people)"
+  gender: m
+  pos: noun
+  tags: [societe]
+
+- id: es_banco_de_alimentos
+  es: el banco de alimentos
+  ipa: el ˈbanko de aliˈmentos
+  en: food bank
+  gender: m
+  pos: noun
+  tags: [societe]
+
+- id: es_voluntariado
+  es: el voluntariado
+  ipa: el boluntaˈɾjado
+  en: volunteering
+  gender: m
+  pos: noun
+  tags: [societe]
+
+- id: es_entidad_social
+  es: la entidad social
+  ipa: la entiˈdad soˈθjal
+  en: "community organization, non-profit (also: la ONG)"
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_red_de_proteccion_social
+  es: la red de protección social
+  ipa: la red de pɾotekˈθjon soˈθjal
+  en: social safety net
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_asistencia_social
+  es: la asistencia social
+  ipa: la asisˈtenθja soˈθjal
+  en: "welfare, social assistance"
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_vivienda_asequible
+  es: la vivienda asequible
+  ipa: la biˈbjenda aseˈkible
+  en: affordable housing
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_brecha_generacional
+  es: la brecha generacional
+  ipa: la ˈbɾetʃa xeneɾaθjoˈnal
+  en: generation gap
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_individualismo
+  es: el individualismo
+  ipa: el indibidwaˈlismo
+  en: individualism
+  gender: m
+  pos: noun
+  tags: [societe]
+
+- id: es_consumismo
+  es: el consumismo
+  ipa: el konsuˈmismo
+  en: consumerism
+  gender: m
+  pos: noun
+  tags: [societe]
+
+- id: es_estigmatizacion
+  es: la estigmatización
+  ipa: la estigmatiθaˈθjon
+  en: stigmatization
+  gender: f
+  pos: noun
+  tags: [societe]
+
+- id: es_prejuicio
+  es: el prejuicio
+  ipa: el pɾeˈxwiθjo
+  en: prejudice
+  gender: m
+  pos: noun
+  tags: [societe]

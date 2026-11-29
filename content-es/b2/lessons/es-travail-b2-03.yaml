@@ -1,0 +1,46 @@
+id: es-travail-b2-03
+title: "Careers & the future perfect"
+grammar_point: "el futuro perfecto (habrá terminado): acción acabada antes de un momento futuro"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_recualificacion, es_absentismo, es_rendimiento, es_directivo, es_movilidad_laboral, es_sindicalismo]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-b2-03.e1
+    type: mcq
+    prompt: "“Para junio ya ___ terminado la recualificación.” (By June they will have finished…)"
+    options: ["habrán", "han", "habían"]
+    answer: "habrán"
+    explain: "futuro perfecto = haber in the future + participle: habrán terminado."
+
+  - id: es-travail-b2-03.e2
+    type: translate
+    prompt: "Translate: “an executive / manager”"
+    answer: "el directivo"
+    accept: ["directivo", "un directivo", "la directiva"]
+
+  - id: es-travail-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/rendimiento-es.mp3
+    answer: "rendimiento"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-b2-03.e4
+    type: word_bank
+    prompt: "Build: “By Monday she will have signed.”"
+    tokens: ["Para", "el", "lunes", "ya", "habrá", "firmado", "ha"]
+    answer: ["Para", "el", "lunes", "ya", "habrá", "firmado"]
+
+  - id: es-travail-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["el absentismo", "absenteeism"]
+      - ["el directivo", "executive"]
+      - ["el sindicalismo", "trade unionism"]
+
+  - id: es-travail-b2-03.e6
+    type: mcq
+    prompt: "“Dentro de un año, su movilidad laboral ___ gracias a la formación.”"
+    options: ["habrá aumentado", "aumente", "ha aumentado"]
+    answer: "habrá aumentado"
+    explain: "dentro de un año marks a future point; the change is complete by then → habrá aumentado."

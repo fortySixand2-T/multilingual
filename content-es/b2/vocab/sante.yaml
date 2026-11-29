@@ -1,0 +1,279 @@
+- id: es_epidemia
+  es: la epidemia
+  ipa: la epiˈdemja
+  en: epidemic
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_vacuna
+  es: la vacuna
+  ipa: la baˈkuna
+  en: vaccine
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_sistema_sanitario
+  es: el sistema sanitario
+  ipa: el sisˈtema saniˈtaɾjo
+  en: "health(care) system"
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_obesidad
+  es: la obesidad
+  ipa: la obesiˈdad
+  en: obesity
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_esperanza_de_vida
+  es: la esperanza de vida
+  ipa: la espeˈɾanθa de ˈbida
+  en: life expectancy
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_cribado
+  es: el cribado
+  ipa: el kɾiˈbado
+  en: "screening (Latin America: el tamizaje)"
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_personal_sanitario
+  es: el personal sanitario
+  ipa: el peɾsoˈnal saniˈtaɾjo
+  en: "health workers, healthcare staff"
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_remedio
+  es: el remedio
+  ipa: el reˈmedjo
+  en: remedy
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_curacion
+  es: la curación
+  ipa: la kuɾaˈθjon
+  en: "recovery, cure"
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_sintoma
+  es: el síntoma
+  ipa: el ˈsintoma
+  en: symptom
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_contagio
+  es: el contagio
+  ipa: el konˈtaxjo
+  en: contagion
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_nutricion
+  es: la nutrición
+  ipa: la nutɾiˈθjon
+  en: nutrition
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_actividad_fisica
+  es: la actividad física
+  ipa: la aktibiˈdad ˈfisika
+  en: physical activity
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_envejecimiento
+  es: el envejecimiento
+  ipa: el enbexeθiˈmjento
+  en: ageing
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_discapacidad
+  es: la discapacidad
+  ipa: la diskapaθiˈdad
+  en: disability
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_mutua
+  es: la mutua
+  ipa: la ˈmutwa
+  en: "private health insurer, mutual insurance company"
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_adiccion
+  es: la adicción
+  ipa: la adikˈθjon
+  en: addiction
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_lista_de_espera
+  es: la lista de espera
+  ipa: la ˈlista de esˈpeɾa
+  en: waiting list
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_salud_publica
+  es: la salud pública
+  ipa: la saˈlud ˈpublika
+  en: public health
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_salud_mental
+  es: la salud mental
+  ipa: la saˈlud menˈtal
+  en: mental health
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_confinamiento
+  es: el confinamiento
+  ipa: el konfinaˈmjento
+  en: lockdown
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_cuarentena
+  es: la cuarentena
+  ipa: la kwaɾenˈtena
+  en: quarantine
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_variante
+  es: la variante
+  ipa: la baˈɾjante
+  en: variant
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_inmunizacion
+  es: la inmunización
+  ipa: la inmuniθaˈθjon
+  en: immunization
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_demora
+  es: la demora
+  ipa: la deˈmoɾa
+  en: "delay, waiting time (for treatment)"
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_derivacion
+  es: la derivación
+  ipa: la deɾibaˈθjon
+  en: "referral (to a specialist)"
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_atencion_domiciliaria
+  es: la atención domiciliaria
+  ipa: la atenˈθjon domiθiˈljaɾja
+  en: home care
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_cuidados_paliativos
+  es: los cuidados paliativos
+  ipa: los kwiˈdados paljaˈtibos
+  en: palliative care
+  gender: m
+  pos: noun
+  tags: [sante]
+
+- id: es_eutanasia
+  es: la eutanasia
+  ipa: la ewtaˈnasja
+  en: "euthanasia, assisted dying"
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_enfermedad_cronica
+  es: la enfermedad crónica
+  ipa: la enfeɾmeˈdad ˈkɾonika
+  en: chronic illness
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_comorbilidad
+  es: la comorbilidad
+  ipa: la komoɾbiliˈdad
+  en: comorbidity
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_desnutricion
+  es: la desnutrición
+  ipa: la desnutɾiˈθjon
+  en: malnutrition
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_drogadiccion
+  es: la drogadicción
+  ipa: la dɾogadikˈθjon
+  en: drug addiction
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_sobredosis
+  es: la sobredosis
+  ipa: la sobɾeˈdosis
+  en: overdose
+  gender: f
+  pos: noun
+  tags: [sante]
+
+- id: es_sindrome_de_abstinencia
+  es: el síndrome de abstinencia
+  ipa: el ˈsindɾome de abstiˈnenθja
+  en: "withdrawal (symptoms)"
+  gender: m
+  pos: noun
+  tags: [sante]

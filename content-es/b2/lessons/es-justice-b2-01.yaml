@@ -1,0 +1,73 @@
+id: es-justice-b2-01
+title: "The courts"
+grammar_point: "la voz pasiva (fue absuelto) y la pasiva refleja (se presume) en el registro formal"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_jurisprudencia, es_magistrado, es_juicio, es_veredicto, es_condena, es_presuncion_de_inocencia, es_alegato, es_reincidencia, es_impunidad, es_sancion, es_indemnizacion, es_detencion, es_reinsercion, es_prescripcion, es_recurso_de_casacion, es_equidad, es_legitimidad, es_delito, es_delito_leve, es_accion_judicial]
+pass_threshold: 8.0
+exercises:
+  - id: es-justice-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["la jurisprudencia", "case law"]
+      - ["el magistrado", "judge"]
+      - ["el juicio", "trial"]
+      - ["el veredicto", "verdict"]
+      - ["la condena", "sentence"]
+
+  - id: es-justice-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["la presunción de inocencia", "presumption of innocence"]
+      - ["el alegato", "plea"]
+      - ["la reincidencia", "reoffending"]
+      - ["la impunidad", "impunity"]
+      - ["la sanción", "penalty"]
+
+  - id: es-justice-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["la indemnización", "compensation"]
+      - ["la detención", "detention"]
+      - ["la reinserción", "reintegration"]
+      - ["el delito", "offence"]
+      - ["el delito leve", "misdemeanour"]
+
+  - id: es-justice-b2-01.e4
+    type: mcq
+    prompt: "“El acusado ___ por el tribunal.” (was acquitted)"
+    options: ["fue absuelto", "absolvió", "es absolver"]
+    answer: "fue absuelto"
+    explain: "ser + participio (agreeing with the subject) + por + agent: fue absuelto por el tribunal."
+
+  - id: es-justice-b2-01.e5
+    type: mcq
+    prompt: "“la prescripción” in law means…"
+    options: ["the statute of limitations", "a doctor's order", "a court fee"]
+    answer: "the statute of limitations"
+    explain: "In law, la prescripción = the statute of limitations: el delito ha prescrito."
+
+  - id: es-justice-b2-01.e6
+    type: word_bank
+    prompt: "Build: “everyone is presumed innocent”"
+    tokens: ["Se", "presume", "la", "inocencia", "de", "todos", "es"]
+    answer: ["Se", "presume", "la", "inocencia", "de", "todos"]
+
+  - id: es-justice-b2-01.e7
+    type: translate
+    prompt: "Translate: “fairness”"
+    answer: "la equidad"
+    accept: ["equidad"]
+
+  - id: es-justice-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/jurisprudencia-es.mp3
+    answer: "jurisprudencia"
+    prompt: "Type the word you hear."
+
+  - id: es-justice-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["el recurso de casación", "appeal to the supreme court"]
+      - ["la legitimidad", "legitimacy"]
+      - ["la acción judicial", "legal action"]

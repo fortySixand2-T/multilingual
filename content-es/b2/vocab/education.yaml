@@ -1,0 +1,159 @@
+- id: es_abandono_escolar
+  es: el abandono escolar
+  ipa: el abanˈdono eskoˈlaɾ
+  en: "dropping out (of school)"
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_asiduidad
+  es: la asiduidad
+  ipa: la asidwiˈdad
+  en: "regular attendance, diligence"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_excelencia
+  es: la excelencia
+  ipa: la eksθeˈlenθja
+  en: excellence
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_meritocracia
+  es: la meritocracia
+  ipa: la meɾitoˈkɾaθja
+  en: meritocracy
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_elitismo
+  es: el elitismo
+  ipa: el eliˈtismo
+  en: elitism
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_divulgacion
+  es: la divulgación
+  ipa: la dibulgaˈθjon
+  en: "popularization (of knowledge)"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_formacion_dual
+  es: la formación dual
+  ipa: la foɾmaˈθjon dwal
+  en: "work-study, dual vocational training (Spain: la FP dual)"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_temario
+  es: el temario
+  ipa: el teˈmaɾjo
+  en: "syllabus, curriculum"
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_evaluacion
+  es: la evaluación
+  ipa: la ebalwaˈθjon
+  en: assessment
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_supervision
+  es: la supervisión
+  ipa: la supeɾbiˈsjon
+  en: supervision
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_acompanamiento
+  es: el acompañamiento
+  ipa: el akompaɲaˈmjento
+  en: "support, accompaniment"
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_tutoria
+  es: la tutoría
+  ipa: la tutoˈɾia
+  en: tutoring
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_mezcla_social
+  es: la mezcla social
+  ipa: la ˈmeθkla soˈθjal
+  en: "social mix, social diversity"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_orientacion_profesional
+  es: la orientación profesional
+  ipa: la oɾjentaˈθjon pɾofesjoˈnal
+  en: career guidance
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_insercion_laboral
+  es: la inserción laboral
+  ipa: la inseɾˈθjon laboˈɾal
+  en: entry into the workforce
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_saber_hacer
+  es: el saber hacer
+  ipa: el saˈbeɾ aˈθeɾ
+  en: know-how
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_autodidacta
+  es: el autodidacta
+  ipa: el awtodiˈdakta
+  en: "self-taught person (la autodidacta = self-taught woman)"
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_financiacion
+  es: la financiación
+  ipa: la finanθjaˈθjon
+  en: "funding (Latin America: el financiamiento)"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_desercion
+  es: la deserción
+  ipa: la deseɾˈθjon
+  en: "withdrawal, dropping out (of a course)"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_exigencia
+  es: la exigencia
+  ipa: la eksiˈxenθja
+  en: "requirement, demand"
+  gender: f
+  pos: noun
+  tags: [education]

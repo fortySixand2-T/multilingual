@@ -1,0 +1,46 @@
+id: es-sante-b2-03
+title: "The health system — relatives review"
+grammar_point: "repaso de relativos con preposición: a la que, para la cual, en el que"
+grammar_category: "Pronouns"
+est_minutes: 8
+new_vocab: [es_actividad_fisica, es_envejecimiento, es_discapacidad, es_mutua, es_adiccion, es_lista_de_espera]
+pass_threshold: 8.0
+exercises:
+  - id: es-sante-b2-03.e1
+    type: mcq
+    prompt: "“Esta es la mutua a ___ estoy afiliado.” (…to which I belong.)"
+    options: ["la que", "el que", "cuya"]
+    answer: "la que"
+    explain: "estar afiliado a + la mutua → a la que / a la cual."
+
+  - id: es-sante-b2-03.e2
+    type: translate
+    prompt: "Translate: “ageing”"
+    answer: "el envejecimiento"
+    accept: ["envejecimiento"]
+
+  - id: es-sante-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/discapacidad-es.mp3
+    answer: "discapacidad"
+    prompt: "Type the word you hear."
+
+  - id: es-sante-b2-03.e4
+    type: word_bank
+    prompt: "Build: “the association for which she works”"
+    tokens: ["la", "asociación", "para", "la", "cual", "trabaja", "cuyo"]
+    answer: ["la", "asociación", "para", "la", "cual", "trabaja"]
+
+  - id: es-sante-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["la mutua", "private health insurer"]
+      - ["la adicción", "addiction"]
+      - ["la lista de espera", "waiting list"]
+
+  - id: es-sante-b2-03.e6
+    type: mcq
+    prompt: "“La actividad física en ___ se inscribió se practica en grupo.” (…which he signed up for…)"
+    options: ["la que", "el que", "cuya"]
+    answer: "la que"
+    explain: "inscribirse en + la actividad → en la que / en la cual."

@@ -1,0 +1,146 @@
+- id: es_agricultura
+  es: la agricultura
+  ipa: la agɾikulˈtuɾa
+  en: agriculture
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_agricultor
+  es: el agricultor
+  ipa: el agɾikulˈtoɾ
+  en: farmer
+  gender: mf
+  fem: la agricultora
+  fem_ipa: la agɾikulˈtoɾa
+  pos: noun
+  tags: [alimentation]
+
+- id: es_ganaderia
+  es: la ganadería
+  ipa: la ganadeˈɾia
+  en: "livestock farming, cattle raising"
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_cosecha
+  es: la cosecha
+  ipa: la koˈsetʃa
+  en: harvest
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_fertilizante
+  es: el fertilizante
+  ipa: el feɾtiliˈθante
+  en: fertilizer
+  gender: m
+  pos: noun
+  tags: [alimentation]
+
+- id: es_ecologico
+  es: ecológico
+  ipa: ekoˈloxiko
+  en: "organic (Spain; Latin America: orgánico)"
+  pos: adjective
+  tags: [alimentation]
+
+- id: es_circuito_corto
+  es: el circuito corto
+  ipa: el θiɾˈkwito ˈkoɾto
+  en: "short supply chain, local sourcing"
+  gender: m
+  pos: noun
+  tags: [alimentation]
+
+- id: es_desperdicio_alimentario
+  es: el desperdicio alimentario
+  ipa: el despeɾˈdiθjo alimenˈtaɾjo
+  en: food waste
+  gender: m
+  pos: noun
+  tags: [alimentation]
+
+- id: es_comida_basura
+  es: la comida basura
+  ipa: la koˈmida baˈsuɾa
+  en: "junk food (Latin America: la comida chatarra)"
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_soberania_alimentaria
+  es: la soberanía alimentaria
+  ipa: la sobeɾaˈnia alimenˈtaɾja
+  en: food sovereignty
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_denominacion_de_origen
+  es: la denominación de origen
+  ipa: la denominaˈθjon de oˈɾixen
+  en: "designation of origin (protected local produce)"
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_cadena_productiva
+  es: la cadena productiva
+  ipa: la kaˈdena pɾodukˈtiba
+  en: "production chain, (agricultural) sector"
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_cabana_ganadera
+  es: la cabaña ganadera
+  ipa: la kaˈbaɲa ganaˈdeɾa
+  en: "livestock, herd (Latin America: el hato ganadero)"
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_semilla
+  es: la semilla
+  ipa: la seˈmiʝa
+  en: seed
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_autosuficiencia
+  es: la autosuficiencia
+  ipa: la awtosufiˈθjenθja
+  en: self-sufficiency
+  gender: f
+  pos: noun
+  tags: [alimentation]
+
+- id: es_etiquetado
+  es: el etiquetado
+  ipa: el etikeˈtado
+  en: labelling
+  gender: m
+  pos: noun
+  tags: [alimentation]
+
+- id: es_productor
+  es: el productor
+  ipa: el pɾodukˈtoɾ
+  en: producer
+  gender: mf
+  fem: la productora
+  fem_ipa: la pɾodukˈtoɾa
+  pos: noun
+  tags: [alimentation]
+
+- id: es_producto_basico
+  es: el producto básico
+  ipa: el pɾoˈdukto ˈbasiko
+  en: "staple, commodity (foodstuff)"
+  gender: m
+  pos: noun
+  tags: [alimentation]

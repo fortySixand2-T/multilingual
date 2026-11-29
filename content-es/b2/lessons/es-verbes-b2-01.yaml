@@ -1,0 +1,74 @@
+id: es-verbes-b2-01
+title: "Verbs + preposition"
+grammar_point: "verbo + preposición: a, de, en, con, por"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [es_contar_con, es_tener_en_cuenta, es_hacer_frente_a, es_renunciar_a, es_contribuir_a, es_desembocar_en, es_velar_por, es_recurrir_a, es_toparse_con, es_aspirar_a, es_beneficiarse_de, es_prescindir_de, es_dar_fe_de, es_depender_de, es_adolecer_de, es_sospechar_de, es_inspirarse_en, es_privar_de, es_convencer_de, es_hacerse_cargo_de]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbes-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["contar con", "to count on"]
+      - ["tener en cuenta", "to take into account"]
+      - ["hacer frente a", "to face"]
+      - ["renunciar a", "to give up"]
+      - ["contribuir a", "to contribute to"]
+
+  - id: es-verbes-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["desembocar en", "to lead to"]
+      - ["velar por", "to ensure"]
+      - ["recurrir a", "to resort to"]
+      - ["toparse con", "to come up against"]
+      - ["aspirar a", "to aspire to"]
+
+  - id: es-verbes-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["beneficiarse de", "to benefit from"]
+      - ["prescindir de", "to do without"]
+      - ["dar fe de", "to bear witness to"]
+      - ["depender de", "to depend on"]
+      - ["adolecer de", "to suffer from"]
+
+  - id: es-verbes-b2-01.e4
+    type: match_pairs
+    pairs:
+      - ["sospechar de", "to suspect"]
+      - ["inspirarse en", "to draw inspiration from"]
+      - ["privar de", "to deprive of"]
+      - ["convencer de", "to convince of"]
+      - ["hacerse cargo de", "to take charge of"]
+
+  - id: es-verbes-b2-01.e5
+    type: mcq
+    prompt: "“Las autoridades deben hacer frente ___ una escasez de vivienda.”"
+    options: ["a", "de", "en"]
+    answer: "a"
+    explain: "hacer frente a = to face, to deal with."
+
+  - id: es-verbes-b2-01.e6
+    type: mcq
+    prompt: "“Este asunto depende ___ la comunidad autónoma.”"
+    options: ["de", "a", "en"]
+    answer: "de"
+    explain: "depender de = to depend on / to fall under."
+
+  - id: es-verbes-b2-01.e7
+    type: word_bank
+    prompt: "Build: “We must take the residents' opinion into account.”"
+    tokens: ["Hay", "que", "tener", "en", "cuenta", "la", "opinión", "de", "los", "vecinos", "con"]
+    answer: ["Hay", "que", "tener", "en", "cuenta", "la", "opinión", "de", "los", "vecinos"]
+
+  - id: es-verbes-b2-01.e8
+    type: translate
+    prompt: "Translate: “to benefit from”"
+    answer: "beneficiarse de"
+
+  - id: es-verbes-b2-01.e9
+    type: listen_type
+    audio_ref: b2/audio/renunciar-a-es.mp3
+    answer: "renunciar a"
+    prompt: "Type the word you hear."

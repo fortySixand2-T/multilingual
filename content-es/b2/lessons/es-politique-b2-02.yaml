@@ -1,0 +1,45 @@
+id: es-politique-b2-02
+title: "Elections & « avoir beau »"
+grammar_point: "la concesión intensiva: por más que / por mucho que + subjuntivo"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_libertad, es_comicios, es_escrutinio, es_diputado, es_mandato, es_corrupcion]
+pass_threshold: 8.0
+exercises:
+  - id: es-politique-b2-02.e1
+    type: mcq
+    prompt: "“Por mucho que los diputados ___, nada cambia.” (However much MPs promise…)"
+    options: ["prometan", "prometen", "prometerán"]
+    answer: "prometan"
+    explain: "por mucho que / por más que (= however much) + subjuntivo: prometan."
+
+  - id: es-politique-b2-02.e2
+    type: translate
+    prompt: "Translate: “the elections”"
+    answer: "los comicios"
+    accept: ["comicios", "las elecciones"]
+
+  - id: es-politique-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/escrutinio-es.mp3
+    answer: "escrutinio"
+    prompt: "Type the word you hear."
+
+  - id: es-politique-b2-02.e4
+    type: word_bank
+    prompt: "Build: “However hard she tries, the law does not change.”"
+    tokens: ["Por", "más", "que", "lo", "intente", "la", "ley", "no", "cambia", "intenta"]
+    answer: ["Por", "más", "que", "lo", "intente", "la", "ley", "no", "cambia"]
+
+  - id: es-politique-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["el diputado", "member of parliament"]
+      - ["el mandato", "mandate"]
+      - ["la corrupción", "corruption"]
+
+  - id: es-politique-b2-02.e6
+    type: word_bank
+    prompt: "Build: “However much the law changes, freedom remains a right.”"
+    tokens: ["Por", "mucho", "que", "cambie", "la", "ley", "la", "libertad", "sigue", "siendo", "un", "derecho", "cambia"]
+    answer: ["Por", "mucho", "que", "cambie", "la", "ley", "la", "libertad", "sigue", "siendo", "un", "derecho"]

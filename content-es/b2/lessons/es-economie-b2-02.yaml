@@ -1,0 +1,39 @@
+id: es-economie-b2-02
+title: "Investment & the unreal past"
+grammar_point: "la hipótesis irreal del pasado: si + pluscuamperfecto de subjuntivo → condicional compuesto"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [es_inversion_extranjera, es_riqueza, es_pobreza, es_multinacional, es_deslocalizacion, es_inflacion]
+pass_threshold: 8.0
+exercises:
+  - id: es-economie-b2-02.e1
+    type: mcq
+    prompt: "“Si la empresa hubiera invertido, ___ la crisis.” (…it would have avoided the crisis.)"
+    options: ["habría evitado", "había evitado", "evitaría"]
+    answer: "habría evitado"
+    explain: "si + pluscuamperfecto de subjuntivo (hubiera invertido) → condicional compuesto (habría evitado)."
+
+  - id: es-economie-b2-02.e2
+    type: translate
+    prompt: "Translate: “poverty”"
+    answer: "la pobreza"
+    accept: ["pobreza"]
+
+  - id: es-economie-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/inversion-extranjera-es.mp3
+    answer: "inversión extranjera"
+    prompt: "Type the word you hear."
+
+  - id: es-economie-b2-02.e4
+    type: word_bank
+    prompt: "Build: “If we had reduced inflation, wealth would have grown.”"
+    tokens: ["Si", "hubiéramos", "reducido", "la", "inflación", "la", "riqueza", "habría", "crecido", "había"]
+    answer: ["Si", "hubiéramos", "reducido", "la", "inflación", "la", "riqueza", "habría", "crecido"]
+
+  - id: es-economie-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la multinacional", "multinational"]
+      - ["la deslocalización", "offshoring"]
+      - ["la riqueza", "wealth"]
