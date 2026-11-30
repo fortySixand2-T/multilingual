@@ -1012,3 +1012,8 @@
 - [2026-11-29] Modified: tests/test_personal_vocab.py — Spanish preview and from-word
 - [2026-11-29] Modified: tests/test_vocab_extra.py — Spanish forms prompt without French tidy rules
 - [2026-11-29] Modified: CHANGELOG.md — merged slice11-es-lexicon (Spanish My deck lexicon) into feat/spanish-parallel
+- [2026-11-29] Modified: tests/test_speech_integration.py — speech checks run per language (fr + es) from a LANGS table; graded A1/A2 verbatim-recall check; Spanish roundtrip with ñ/¿
+- [2026-11-29] Created: qa/fixtures/speech/{hello-es,hello-es-mexico,broken-es,accent-question-es,graded-a1..b2-es}.wav — Spanish STT fixtures (macOS say, 16 kHz mono)
+- [2026-11-29] Modified: qa/fixtures/speech/README.md — Spanish fixtures table + observed transcripts
+- [2026-11-29] Created: scripts/run_speech_integration.sh — runs the speech integration tests on the box in a throwaway container (not yet run: needs permission)
+- [2026-11-29] Created: bench/voices/{README.md,compare_voices.py,word_voices.py,words.txt,sentences-report.json,word-misses.json} — Spanish Piper voice comparison + licence-checked human-speech sources

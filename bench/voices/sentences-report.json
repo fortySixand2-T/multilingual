@@ -1,0 +1,404 @@
+{
+ "es_AR-daniela-high": {
+  "sentence_recall": 0.848,
+  "word_recall": 0.4,
+  "rtf": 0.185,
+  "rows": [
+   {
+    "line": "Hola, me llamo Lucía y vivo en Sevilla.",
+    "heard": "por la Mecha Monusila y Viva en Sevilla.",
+    "recall": 0.375
+   },
+   {
+    "line": "¿Dónde está la estación de tren? Mañana salgo a las ocho.",
+    "heard": "¿Dónde está la estación de tren?  Mañana salvo a las 8.",
+    "recall": 0.818
+   },
+   {
+    "line": "Quisiera un café con leche y una tostada, por favor.",
+    "heard": "Quisiera un café con leche y una tostada, por favor.",
+    "recall": 1.0
+   },
+   {
+    "line": "El niño tiene cinco años y su hermana tiene doce.",
+    "heard": "El niño tiene 5 años y su hermana tiene 12.",
+    "recall": 0.8
+   },
+   {
+    "line": "¡Qué día tan bonito! Vamos a la playa este fin de semana.",
+    "heard": "¡Qué día tan bonito! ¡Vamos a la playa este fin de semana!",
+    "recall": 1.0
+   },
+   {
+    "line": "Si hubiera sabido que llovía, habría traído el paraguas.",
+    "heard": "si hubiera salido que su vida habría traído el paraguas.",
+    "recall": 0.778
+   },
+   {
+    "line": "Le recomiendo que reserve la habitación con antelación.",
+    "heard": "Le recomiendo que te serve la habitación con antelación.",
+    "recall": 0.875
+   },
+   {
+    "line": "Aunque el piso es pequeño, está muy bien situado.",
+    "heard": "Aunque el piso es pequeño, está muy bien situado.",
+    "recall": 1.0
+   },
+   {
+    "line": "La reunión empieza a las nueve y media en la segunda planta.",
+    "heard": "La reunión empieza las 9 y media en la segunda planta.",
+    "recall": 0.833
+   },
+   {
+    "line": "Me duele la cabeza desde ayer; creo que necesito ir al médico.",
+    "heard": "Me duele la cabeza desde ayer, creo que necesito ir al médico.",
+    "recall": 1.0
+   },
+   {
+    "line": "madrugada. ordenador. ayuntamiento. cumpleaños. jueves.",
+    "heard": "Madruda de Abrelador Asutamiento, cumpleaños jueves.",
+    "recall": 0.4
+   },
+   {
+    "line": "lechuga. bolígrafo. señora. vacaciones. murciélago.",
+    "heard": "lechuga olígrafo senor a vacaciones muy cielado.",
+    "recall": 0.4
+   }
+  ]
+ },
+ "es_ES-carlfm-x_low": {
+  "sentence_recall": 0.915,
+  "word_recall": 0.7,
+  "rtf": 0.015,
+  "rows": [
+   {
+    "line": "Hola, me llamo Lucía y vivo en Sevilla.",
+    "heard": "Hola, me llamo Lucía y vivo en Serilla.",
+    "recall": 0.875
+   },
+   {
+    "line": "¿Dónde está la estación de tren? Mañana salgo a las ocho.",
+    "heard": "¿Dónde está la estación de tren? Mañana salgo a las 8.",
+    "recall": 0.909
+   },
+   {
+    "line": "Quisiera un café con leche y una tostada, por favor.",
+    "heard": "y si era un café con leche y una tostada, por favor.",
+    "recall": 0.9
+   },
+   {
+    "line": "El niño tiene cinco años y su hermana tiene doce.",
+    "heard": "El niño tiene 5 años y su hermana tiene 12.",
+    "recall": 0.8
+   },
+   {
+    "line": "¡Qué día tan bonito! Vamos a la playa este fin de semana.",
+    "heard": "¡Qué día tan bonito! ¡Vamos a la playa este fin de semana!",
+    "recall": 1.0
+   },
+   {
+    "line": "Si hubiera sabido que llovía, habría traído el paraguas.",
+    "heard": "si hubiera sabido que llovía, habría traído el paraguas.",
+    "recall": 1.0
+   },
+   {
+    "line": "Le recomiendo que reserve la habitación con antelación.",
+    "heard": "Le recomiendo que reserve la habitación con antelación.",
+    "recall": 1.0
+   },
+   {
+    "line": "Aunque el piso es pequeño, está muy bien situado.",
+    "heard": "aunque el piso es pequeño, está muy bien situado.",
+    "recall": 1.0
+   },
+   {
+    "line": "La reunión empieza a las nueve y media en la segunda planta.",
+    "heard": "las reunían en pieza a las 9 y media en la segunda planta.",
+    "recall": 0.75
+   },
+   {
+    "line": "Me duele la cabeza desde ayer; creo que necesito ir al médico.",
+    "heard": "Me duele la cabeza de ese ayer, creo que necesito ir al médico.",
+    "recall": 0.917
+   },
+   {
+    "line": "madrugada. ordenador. ayuntamiento. cumpleaños. jueves.",
+    "heard": "Madrugada al ordenador ayuntamiento, cumple en los jueves.",
+    "recall": 0.8
+   },
+   {
+    "line": "lechuga. bolígrafo. señora. vacaciones. murciélago.",
+    "heard": "de su gavolígrafo, señora Vacaciones Murciélago.",
+    "recall": 0.6
+   }
+  ]
+ },
+ "es_ES-davefx-medium": {
+  "sentence_recall": 0.942,
+  "word_recall": 0.8,
+  "rtf": 0.027,
+  "rows": [
+   {
+    "line": "Hola, me llamo Lucía y vivo en Sevilla.",
+    "heard": "Hola, me llamó Lucía y vivo en Sevilla.",
+    "recall": 1.0
+   },
+   {
+    "line": "¿Dónde está la estación de tren? Mañana salgo a las ocho.",
+    "heard": "¿Dónde está la estación de tren?  Mañana salvo a las 8.",
+    "recall": 0.818
+   },
+   {
+    "line": "Quisiera un café con leche y una tostada, por favor.",
+    "heard": "Quisiera un café con leche y una tostada, por favor.",
+    "recall": 1.0
+   },
+   {
+    "line": "El niño tiene cinco años y su hermana tiene doce.",
+    "heard": "El niño tiene 5 años y su hermana tiene 12.",
+    "recall": 0.8
+   },
+   {
+    "line": "¡Qué día tan bonito! Vamos a la playa este fin de semana.",
+    "heard": "¡Qué día tan bonito!  ¡Vamos a la playa este fin de semana!",
+    "recall": 1.0
+   },
+   {
+    "line": "Si hubiera sabido que llovía, habría traído el paraguas.",
+    "heard": "si hubiera sabido que yo habría traído el paraguas.",
+    "recall": 0.889
+   },
+   {
+    "line": "Le recomiendo que reserve la habitación con antelación.",
+    "heard": "Le recomiendo que reserve la habitación con antelación.",
+    "recall": 1.0
+   },
+   {
+    "line": "Aunque el piso es pequeño, está muy bien situado.",
+    "heard": "aunque el piso es pequeño y está muy bien situado.",
+    "recall": 1.0
+   },
+   {
+    "line": "La reunión empieza a las nueve y media en la segunda planta.",
+    "heard": "La remión empieza a las nueve y media en la segunda planta.",
+    "recall": 0.917
+   },
+   {
+    "line": "Me duele la cabeza desde ayer; creo que necesito ir al médico.",
+    "heard": "Me duele la cabeza desde ayer, creo que necesito ir al médico.",
+    "recall": 1.0
+   },
+   {
+    "line": "madrugada. ordenador. ayuntamiento. cumpleaños. jueves.",
+    "heard": "Madrugada, ordenador, Ayuntamiento, cumpleaños jueves.",
+    "recall": 1.0
+   },
+   {
+    "line": "lechuga. bolígrafo. señora. vacaciones. murciélago.",
+    "heard": "Lechuga Bolígrafo, señora, vacación es muy cíelago.",
+    "recall": 0.6
+   }
+  ]
+ },
+ "es_ES-sharvard-medium": {
+  "sentence_recall": 0.94,
+  "word_recall": 1.0,
+  "rtf": 0.026,
+  "rows": [
+   {
+    "line": "Hola, me llamo Lucía y vivo en Sevilla.",
+    "heard": "Hola, me llamo Lucía y vivo en Sevilla.",
+    "recall": 1.0
+   },
+   {
+    "line": "¿Dónde está la estación de tren? Mañana salgo a las ocho.",
+    "heard": "¿Dónde está la estación de tren? Mañana salgo a las 8.",
+    "recall": 0.909
+   },
+   {
+    "line": "Quisiera un café con leche y una tostada, por favor.",
+    "heard": "si hiciera un café con leche y una tostada, por favor.",
+    "recall": 0.9
+   },
+   {
+    "line": "El niño tiene cinco años y su hermana tiene doce.",
+    "heard": "El niño tiene 5 años y su hermana tiene 12.",
+    "recall": 0.8
+   },
+   {
+    "line": "¡Qué día tan bonito! Vamos a la playa este fin de semana.",
+    "heard": "qué día tan bonito. Vamos a la playa en este fin de semana.",
+    "recall": 1.0
+   },
+   {
+    "line": "Si hubiera sabido que llovía, habría traído el paraguas.",
+    "heard": "si hubiera sabido que llovía habría traído el paraguas.",
+    "recall": 1.0
+   },
+   {
+    "line": "Le recomiendo que reserve la habitación con antelación.",
+    "heard": "les recomiendo que reserve la habitación con antelación.",
+    "recall": 0.875
+   },
+   {
+    "line": "Aunque el piso es pequeño, está muy bien situado.",
+    "heard": "Aunque el piso es pequeño, está muy bien situado.",
+    "recall": 1.0
+   },
+   {
+    "line": "La reunión empieza a las nueve y media en la segunda planta.",
+    "heard": "La reunión empieza a las 9 y media en la segunda planta.",
+    "recall": 0.917
+   },
+   {
+    "line": "Me duele la cabeza desde ayer; creo que necesito ir al médico.",
+    "heard": "Me duele la cabeza desde ayer, creo que necesito ir al médico.",
+    "recall": 1.0
+   },
+   {
+    "line": "madrugada. ordenador. ayuntamiento. cumpleaños. jueves.",
+    "heard": "Madrugada ordenador ayuntamiento cumpleaños jueves.",
+    "recall": 1.0
+   },
+   {
+    "line": "lechuga. bolígrafo. señora. vacaciones. murciélago.",
+    "heard": "Lechuga bolígrafo, señora, vacaciones murciélago.",
+    "recall": 1.0
+   }
+  ]
+ },
+ "es_MX-ald-medium": {
+  "sentence_recall": 0.923,
+  "word_recall": 1.0,
+  "rtf": 0.025,
+  "rows": [
+   {
+    "line": "Hola, me llamo Lucía y vivo en Sevilla.",
+    "heard": "Hola, me llamo Lucia y vivo en Sevilla.",
+    "recall": 1.0
+   },
+   {
+    "line": "¿Dónde está la estación de tren? Mañana salgo a las ocho.",
+    "heard": "donde está la estación de tren, mañana salvo a las 8.",
+    "recall": 0.818
+   },
+   {
+    "line": "Quisiera un café con leche y una tostada, por favor.",
+    "heard": "Hiciera un café con leche y una tostada por favor.",
+    "recall": 0.9
+   },
+   {
+    "line": "El niño tiene cinco años y su hermana tiene doce.",
+    "heard": "El niño tiene cinco baños y su hermana tiene doce.",
+    "recall": 0.9
+   },
+   {
+    "line": "¡Qué día tan bonito! Vamos a la playa este fin de semana.",
+    "heard": "Que día tan bonito, vamos a la playa este fin de semana.",
+    "recall": 1.0
+   },
+   {
+    "line": "Si hubiera sabido que llovía, habría traído el paraguas.",
+    "heard": "si hubiera sabido que yo había traído el paraguas.",
+    "recall": 0.778
+   },
+   {
+    "line": "Le recomiendo que reserve la habitación con antelación.",
+    "heard": "Le recomiendo que reserve la habitación con antelación.",
+    "recall": 1.0
+   },
+   {
+    "line": "Aunque el piso es pequeño, está muy bien situado.",
+    "heard": "Aunque el piso es pequeño, está muy bien situado.",
+    "recall": 1.0
+   },
+   {
+    "line": "La reunión empieza a las nueve y media en la segunda planta.",
+    "heard": "La reunión empieza las 9 y media en la segunda planta.",
+    "recall": 0.833
+   },
+   {
+    "line": "Me duele la cabeza desde ayer; creo que necesito ir al médico.",
+    "heard": "Me duele la cabeza desde ayer, creo que necesito ir al médico.",
+    "recall": 1.0
+   },
+   {
+    "line": "madrugada. ordenador. ayuntamiento. cumpleaños. jueves.",
+    "heard": "Madrugada ordenador, Ayuntamiento cumpleaños jueves.",
+    "recall": 1.0
+   },
+   {
+    "line": "lechuga. bolígrafo. señora. vacaciones. murciélago.",
+    "heard": "Lechuga Bolígrafo, Señora Vacaciones Murciélago.",
+    "recall": 1.0
+   }
+  ]
+ },
+ "es_MX-claude-high": {
+  "sentence_recall": 0.906,
+  "word_recall": 0.8,
+  "rtf": 0.025,
+  "rows": [
+   {
+    "line": "Hola, me llamo Lucía y vivo en Sevilla.",
+    "heard": "Hola, me llamo Lucida y vivo en Sevilla.",
+    "recall": 0.875
+   },
+   {
+    "line": "¿Dónde está la estación de tren? Mañana salgo a las ocho.",
+    "heard": "donde está la estación de tren. Mañana salgo a las 8.",
+    "recall": 0.909
+   },
+   {
+    "line": "Quisiera un café con leche y una tostada, por favor.",
+    "heard": "Quisiera un café con leche y una tostada, por favor.",
+    "recall": 1.0
+   },
+   {
+    "line": "El niño tiene cinco años y su hermana tiene doce.",
+    "heard": "El niño tiene 5 años y su hermana tiene 12.",
+    "recall": 0.8
+   },
+   {
+    "line": "¡Qué día tan bonito! Vamos a la playa este fin de semana.",
+    "heard": "¡Qué dia tan bonito! ¡Vamos a la playa este fin de semana!",
+    "recall": 1.0
+   },
+   {
+    "line": "Si hubiera sabido que llovía, habría traído el paraguas.",
+    "heard": "Si hubieras sabido que yo vida, habría traído el paraguas.",
+    "recall": 0.778
+   },
+   {
+    "line": "Le recomiendo que reserve la habitación con antelación.",
+    "heard": "Le recomiendo que reserve la habitación con antelación.",
+    "recall": 1.0
+   },
+   {
+    "line": "Aunque el piso es pequeño, está muy bien situado.",
+    "heard": "Aunque el piso despequeño está muy bien situado.",
+    "recall": 0.778
+   },
+   {
+    "line": "La reunión empieza a las nueve y media en la segunda planta.",
+    "heard": "La reunión empieza a las 9 y media, en la segunda planta.",
+    "recall": 0.917
+   },
+   {
+    "line": "Me duele la cabeza desde ayer; creo que necesito ir al médico.",
+    "heard": "Me duele la cabeza desde ayer. Creo que necesito ir al médico.",
+    "recall": 1.0
+   },
+   {
+    "line": "madrugada. ordenador. ayuntamiento. cumpleaños. jueves.",
+    "heard": "Madrugada, ordenador, Ayuntamiento, cumple Años, jueves.",
+    "recall": 0.8
+   },
+   {
+    "line": "lechuga. bolígrafo. señora. vacaciones. murciélago.",
+    "heard": "Lechuga Bolígrafo, Señora Vacaciones Musielabo.",
+    "recall": 0.8
+   }
+  ]
+ }
+}

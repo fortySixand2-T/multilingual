@@ -124,6 +124,25 @@ CC-BY requires crediting the author, not just the source.
 - **`silence.wav`**: `ffmpeg -f lavfi -i anullsrc=r=16000:cl=mono -t 3 silence.wav`
 - **`empty.bin`**: `: > empty.bin` · **`not-audio.bin`**: `head -c 4096 /dev/urandom > not-audio.bin`
 
+## Spanish fixtures (Spanish pack)
+Synthesized with macOS `say` (our own audio, no licensing), resampled to 16 kHz mono
+PCM16 with `afconvert … -d LEI16@16000 -c 1 -f WAVE`. Used by
+`tests/test_speech_integration.py` (`LANGS["es"]`).
+
+| filename | voice | content | probes |
+|---|---|---|---|
+| `hello-es.wav` | Mónica (es_ES) | *"Hola, me llamo Lucía y vivo en Sevilla con mi familia."* | baseline happy path |
+| `hello-es-mexico.wav` | Paulina (es_MX) | *"Buenas tardes, quisiera reservar una mesa para cuatro personas el viernes."* | Latin American accent |
+| `broken-es.wav` | Mónica | *"Yo ir a la tienda ayer y yo comprar el pan, es muy bueno la pan."* | H6 — errors kept, not fixed |
+| `accent-question-es.wav` | Mónica | *"¿Qué tal fue mi pronunciación y mi acento?"* | H7 — no invented accent scores |
+| `graded-a1-es.wav` … `graded-b2-es.wav` | Mónica | one sentence per CEFR level (see `LANGS["es"]` and `bench/voices/README.md`) | STT ceiling by level |
+
+Observed with `small` (CPU int8): A2, B2 and both hellos verbatim; A1 banco→"Baco",
+B1 estudié→"estuve"; `broken-es` keeps its errors. No Spanish `.webm`: the browser
+codec path is language-independent and `hello-fr.webm` covers it. Licence-checked
+sources of *human* Spanish speech are listed in `bench/voices/README.md` (Tatoeba's
+Spanish audio is NC/ND — don't use it).
+
 ## Notes
 - These are **inputs only.** Reply audio comes back as `audio/wav` from Piper and
   is fetched from `/speech/audio/{turn_id}` — don't commit generated replies here.
