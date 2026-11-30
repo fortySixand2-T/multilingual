@@ -21,6 +21,7 @@ export const FRENCH: Language = {
     scale: "CLB",
     estimate: "CLB estimate",
     goal_label: "target: CLB 7 (≈ B2)",
+    topic_sets: "TCF",
   },
   has_lexicon: true,
 };

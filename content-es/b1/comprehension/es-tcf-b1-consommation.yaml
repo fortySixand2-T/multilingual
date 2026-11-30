@@ -4,7 +4,7 @@ skill: reading
 exam: tcf
 topic: consumo
 vocab: [es_compra, es_reembolso, es_plazo, es_descubierto, es_comisiones_bancarias, es_saldo, es_cargo, es_transferencia, es_linea_de_credito, es_reclamacion, es_poder_adquisitivo, es_consumidor, es_ahorro, es_presupuesto, es_credito, es_deuda, es_comparar, es_tienda, es_descuento, es_precio]
-title: "TCF · Consumir y pagar"
+title: "Textos breves · Consumir y pagar"
 time_limit_seconds: 360
 pass_threshold: 0.6
 passage: |

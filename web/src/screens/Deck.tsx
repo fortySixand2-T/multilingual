@@ -5,13 +5,15 @@ import VocabWord from "../VocabWord";
 import WordDetail from "./WordDetail";
 import Conjugation from "../Conjugation";
 import { shuffled } from "../shuffle";
+import { useLanguage } from "../language";
 
 // Flashcard study for one deck: show French (+ pronunciation), flip to the meaning,
 // mark known / still-learning. "Known" is persisted per user; "Still learning" resets
 // it. Free study — independent of the scheduled SRS review.
 export default function Deck() {
+  const { ui } = useLanguage();
   const { level = "", tag = "", group = "", topic = "" } = useParams();
-  const label = group ? `${group} verbs` : topic ? `TCF · ${topic}` : tag === "all" ? "all words" : tag;
+  const label = group ? `${group} verbs` : topic ? `${ui.topic_sets} · ${topic}` : tag === "all" ? "all words" : tag;
   const [cards, setCards] = useState<VocabCard[] | null>(null);
   const [error, setError] = useState("");
   const [idx, setIdx] = useState(0);

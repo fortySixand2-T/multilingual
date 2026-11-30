@@ -972,3 +972,7 @@
 - [2026-11-29] Created: content-es/a1/writing/es-section-a-form-{course,trip,gym}.yaml — DELE A1 escritas Tarea 1 (fill in a form) tasks
 - [2026-11-29] Modified: content-es/a1/exam/es-dele-{1,2,3}.yaml — writing section is Tarea 1 formulario + Tarea 2 texto breve, as in the real DELE A1
 - [2026-11-29] Modified: tests/test_exam.py — DELE mocks have two writing tasks
+- [2026-11-29] Modified: app/lang/__init__.py, web/src/{api.ts,language.tsx} — `topic_sets` ui label ("TCF" / "Short-text") for the exam: tcf reading sets
+- [2026-11-29] Modified: web/src/screens/{Comprehension,Decks,Deck}.tsx — topic-set group, deck heading and deck title read the pack label instead of "TCF"
+- [2026-11-29] Modified: web/src/screens/Comprehension.test.tsx — the Spanish pack's label shows, no "TCF"
+- [2026-11-29] Modified: content-es/b*/comprehension (6 TCF-twin sets) — titles "TCF · …" → "Textos breves · …"

@@ -4,7 +4,7 @@ skill: reading
 exam: tcf
 topic: trámites
 vocab: [es_renovacion, es_permiso_de_trabajo, es_vencimiento, es_formulario, es_tasas, es_denegacion, es_tiempo_de_tramitacion, es_biometria, es_huellas_dactilares, es_pasaporte, es_cita, es_homologacion_de_titulos, es_solicitud, es_rellenar, es_tramite, es_empadronamiento, es_tarjeta_sanitaria, es_cuenta_bancaria, es_certificado]
-title: "TCF · Trámites administrativos"
+title: "Textos breves · Trámites administrativos"
 time_limit_seconds: 360
 pass_threshold: 0.6
 passage: |

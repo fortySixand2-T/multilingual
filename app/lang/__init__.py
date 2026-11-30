@@ -132,6 +132,7 @@ PACKS: dict[str, LanguagePack] = {
             "scale": "CLB",
             "estimate": "CLB estimate",
             "goal_label": "target: CLB 7 (≈ B2)",
+            "topic_sets": "TCF",  # the `exam: tcf` short-document reading sets
         },
         piper_voice="/app/voices/fr_FR-upmc-medium.onnx",
         # upmc reads sentences well but garbles single words (Whisper recognized 5/24
@@ -184,6 +185,7 @@ PACKS: dict[str, LanguagePack] = {
             "scale": "Band",
             "estimate": "level estimate",
             "goal_label": "",  # no single target level: the result shows its own CEFR level
+            "topic_sets": "Short-text",  # the TCF twins: no Spanish exam has this paper
         },
         piper_voice="/app/voices/es_ES-davefx-medium.onnx",
         piper_word_voice="/app/voices/es_ES-davefx-medium.onnx",

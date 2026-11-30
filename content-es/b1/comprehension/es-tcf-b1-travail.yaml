@@ -4,7 +4,7 @@ skill: reading
 exam: tcf
 topic: trabajo
 vocab: [es_oferta_de_empleo, es_candidatura, es_entrevista, es_experiencia, es_formacion, es_contratacion, es_periodo_de_prueba, es_contrato, es_sueldo, es_propina, es_horario_flexible, es_horas_extra, es_supervisor, es_companero, es_sindicato, es_convenio_colectivo, es_reconversion, es_vacaciones, es_proyecto]
-title: "TCF · El mundo laboral"
+title: "Textos breves · El mundo laboral"
 time_limit_seconds: 360
 pass_threshold: 0.6
 passage: |

@@ -4,7 +4,7 @@ skill: reading
 exam: tcf
 topic: vivienda
 vocab: [es_vivienda, es_inquilino, es_propietario, es_edificio, es_piso_compartido, es_alquiler, es_gastos, es_calefaccion, es_electricidad, es_fianza, es_inventario, es_portero, es_fontaneria, es_obras, es_comunidad_de_vecinos, es_factura, es_compartir, es_llave, es_habitacion]
-title: "TCF · Encontrar vivienda"
+title: "Textos breves · Encontrar vivienda"
 time_limit_seconds: 360
 pass_threshold: 0.6
 passage: |

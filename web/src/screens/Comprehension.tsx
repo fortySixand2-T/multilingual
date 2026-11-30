@@ -2,8 +2,10 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { api, CompSetSummary } from "../api";
 import { useLevel } from "../level";
+import { useLanguage } from "../language";
 
 export default function Comprehension() {
+  const { ui } = useLanguage();
   const nav = useNavigate();
   const { level } = useLevel();
   const [sets, setSets] = useState<CompSetSummary[] | null>(null);
@@ -21,7 +23,7 @@ export default function Comprehension() {
   // TCF sets (short documents on one topic, four choices) are their own group.
   const groups: { skill: "reading" | "listening"; exam: "tef" | "tcf"; label: string; icon: string }[] = [
     { skill: "reading", exam: "tef", label: "Reading", icon: "📖" },
-    { skill: "reading", exam: "tcf", label: "TCF reading", icon: "📝" },
+    { skill: "reading", exam: "tcf", label: `${ui.topic_sets} reading`, icon: "📝" },
     { skill: "listening", exam: "tef", label: "Listening", icon: "🎧" },
   ];
 

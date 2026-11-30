@@ -4,7 +4,7 @@ skill: reading
 exam: tcf
 topic: medio ambiente
 vocab: [es_ayuntamiento, es_reciclaje, es_residuo, es_mueble, es_ciudadano, es_guante, es_termostato, es_calefaccion, es_factura, es_aislamiento, es_ventana, es_huella_de_carbono, es_clima, es_desperdicio, es_aplicacion, es_energia, es_reducir]
-title: "TCF · Medio ambiente y barrio"
+title: "Textos breves · Medio ambiente y barrio"
 time_limit_seconds: 360
 pass_threshold: 0.6
 passage: |

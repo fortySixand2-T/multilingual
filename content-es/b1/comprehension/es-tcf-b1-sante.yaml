@@ -4,7 +4,7 @@ skill: reading
 exam: tcf
 topic: salud
 vocab: [es_vacunacion, es_gripe, es_tarjeta_sanitaria, es_centro_de_salud, es_receta, es_antibiotico, es_dosis, es_tratamiento, es_efectos_secundarios, es_medicamento, es_extraccion_de_sangre, es_seguimiento, es_medico_de_cabecera, es_clinica, es_dolor, es_leve, es_fiebre, es_grave, es_paciente, es_urgencias]
-title: "TCF · Cuidar la salud"
+title: "Textos breves · Cuidar la salud"
 time_limit_seconds: 360
 pass_threshold: 0.6
 passage: |

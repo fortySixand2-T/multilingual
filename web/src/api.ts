@@ -454,6 +454,7 @@ export type Language = {
     scale: string; // "CLB" / "Band"
     estimate: string; // "CLB estimate"
     goal_label: string; // fixed writing target ("" = none: show the result's CEFR level)
+    topic_sets: string; // "TCF" / "Short-text": the short-document topic reading sets
   };
   has_lexicon?: boolean;
 };
