@@ -38,6 +38,8 @@ from pathlib import Path
 
 from wordfreq import zipf_frequency
 
+from app.content.loader import load_level_vocab
+from app.lang import PACKS
 from scripts import build_gloss_table as gl
 from scripts.build_conj_table import conjugation
 
@@ -94,6 +96,24 @@ OVERRIDES = {
     ("nosotros", "pronoun"): ("m", "we, us"),
     ("le", "pronoun"): ("", "to him, to her, to you (formal)"),
     ("sus", "adjective"): ("", "his, her, their, your (formal)"),
+    # everyday words whose first sense carries a definition's bracket or misses one
+    ("árbol", "noun"): ("m", "tree"),
+    ("bueno", "adjective"): ("", "good"),
+    ("malo", "adjective"): ("", "bad"),
+    ("nuevo", "adjective"): ("", "new"),
+    ("feliz", "adjective"): ("mf", "happy"),
+    ("hombre", "noun"): ("m", "man, mankind"),
+    ("niña", "noun"): ("f", "girl"),
+    ("hijo", "noun"): ("m", "son, child"),
+    ("mundo", "noun"): ("m", "world"),
+    ("noche", "noun"): ("f", "night, evening"),
+    ("semana", "noun"): ("f", "week"),
+    ("mano", "noun"): ("f", "hand"),
+    ("cabeza", "noun"): ("f", "head"),
+    ("llave", "noun"): ("f", "key"),
+    ("gafas", "noun"): ("f", "glasses"),
+    ("muñeca", "noun"): ("f", "doll, wrist"),  # "doll" is filed under muñeco's feminine
+    ("vacaciones", "noun"): ("f", "holidays, vacation"),  # a plural with its own entry
     # apocopic forms ("short for mucho"), which Wiktionary files as alternative forms
     ("muy", "adverb"): ("", "very"),
     ("mi", "adjective"): ("", "my"),
@@ -206,16 +226,31 @@ def forms_and_gender(src: Path) -> tuple[list[str], dict[str, str]]:
     return lines, gender | GENDER_OVERRIDES
 
 
+def course_verbs() -> set[str]:
+    """The infinitives the Spanish course's verb cards conjugate (darse cuenta -> dar)."""
+    pack = PACKS["es"]
+    cards = (
+        v.fr
+        for lv in pack.levels
+        for v in load_level_vocab(pack.content_root, lv).values()
+        if v.pos == "verb"
+    )
+    heads = (fr.split(" ")[0] for fr in cards)
+    return {h[:-2] if h.endswith("rse") else h for h in heads}
+
+
 def conj(src: Path) -> dict[str, list[str]]:
     """{infinitive: its six present forms} for every verb seen at least MIN_FREQ per
-    million words, all its forms counted together, as Lexique counts a lemma."""
+    million words, all its forms counted together, as Lexique counts a lemma, and every
+    verb the course conjugates however rare (sazonar)."""
+    keep = course_verbs()
     rows: dict[str, list[str]] = {}
     for d in _entries(src):
         word = d["word"]
         if d.get("pos") != "verb" or word in rows or not word.endswith(INFINITIVES):
             continue
         forms = {f["form"] for f in d.get("forms", []) if _WORD.match(f["form"])}
-        if sum(map(freq, forms | {word})) < MIN_FREQ:
+        if sum(map(freq, forms | {word})) < MIN_FREQ and word not in keep:
             continue
         present = conjugation(d, lambda _, form: freq(form), reflexive=_REFLEXIVE, skip=CONJ_SKIP)
         if present is not None:

@@ -12,10 +12,106 @@ fails the build on a language-code comparison outside this package.
 from __future__ import annotations
 
 import functools
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
+
+
+def _french_regular(head: str, forms: tuple[str, ...]) -> bool:
+    """The -er verbs (all but aller; spelling changes such as j'achète included) and the
+    -ir verbs that take -issons (finir)."""
+    if head.endswith("er") and head != "aller":
+        return True
+    return head.endswith("ir") and forms[3] == head[:-2] + "issons"
+
+
+_SPANISH_ENDINGS = {
+    "ar": ("o", "as", "a", "amos", "áis", "an"),
+    "er": ("o", "es", "e", "emos", "éis", "en"),
+    "ir": ("o", "es", "e", "imos", "ís", "en"),
+}
+
+
+def _spanish_regular(head: str, forms: tuple[str, ...]) -> bool:
+    """Every form is the stem plus its -ar / -er / -ir ending (hablo, comes, vivimos);
+    a stem change (pienso) or an irregular yo form (tengo) is irregular."""
+    endings = _SPANISH_ENDINGS.get(head[-2:])
+    return bool(endings) and forms == tuple(head[:-2] + e for e in endings)
+
+
+def _endings(gender: str, *endings: str) -> tuple[tuple[str, str, frozenset[str]], ...]:
+    return tuple((e, gender, frozenset()) for e in endings)
+
+
+@dataclass(frozen=True)
+class Lexis:
+    """The word grammar the lexicon readers need (My deck lookup, verb tables, gender).
+    The defaults are French."""
+
+    # Articles stripped off a typed word to get its lemma; longest first ("de la ").
+    lemma_articles: tuple[str, ...] = (
+        "de la ",
+        "de l'",
+        "l'",
+        "d'",
+        "le ",
+        "la ",
+        "les ",
+        "un ",
+        "une ",
+        "des ",
+    )
+    # Articles that say a noun's gender, by gender.
+    gendered_articles: tuple[tuple[str, tuple[str, ...]], ...] = (
+        ("m", ("le ", "un ")),
+        ("f", ("la ", "une ", "de la ")),
+    )
+    # A masculine article before these says nothing: Spanish "el agua" is feminine.
+    neutral_masculine_before: tuple[str, ...] = ()
+    # Articles of a plural noun, dropped when its singular becomes the card (les livres).
+    plural_articles: tuple[str, ...] = ("les", "des")
+    # Noun endings reliable enough to beat a model's gender guess, first match wins:
+    # (ending, gender, the exceptions that take the other gender).
+    gender_suffixes: tuple[tuple[str, str, frozenset[str]], ...] = (
+        ("age", "m", frozenset({"cage", "image", "nage", "page", "plage", "rage"})),
+        ("eau", "m", frozenset({"eau", "peau"})),
+        *_endings("f", "tion", "sion", "aison", "ité", "té", "ette", "ance", "ence", "ude", "esse"),
+        *_endings("m", "ment", "isme", "phone", "scope", "oir"),
+    )
+    # Accent folding keeps these letters (Spanish ñ: año is no "ano").
+    fold_keeps: str = ""
+    # Respell writes the œ ligature (boeuf -> bœuf).
+    oe_ligature: bool = True
+    # Correct words the forms table lacks, which respell would take for a misspelling.
+    keep_as_typed: frozenset[str] = frozenset({"du", "des"})
+    # Present tense: the subject and the reflexive pronoun of each person.
+    persons: tuple[str, ...] = ("je", "tu", "il / elle / on", "nous", "vous", "ils / elles")
+    reflexives: tuple[str, ...] = ("me", "te", "se", "nous", "vous", "se")
+    # A pronominal verb's prefix (se lever) or its infinitive's suffix (levantarse).
+    pronominal_prefixes: tuple[str, ...] = ("se ", "s'")
+    pronominal_suffix: str = ""
+    # je / me / te / se elide before these (j'achète), but not before the h aspiré of
+    # these verbs (je hais).
+    elides_before: str = "aeiouyâàéèêëîïôûùœh"
+    h_aspire: frozenset[str] = frozenset(
+        {"haïr", "hurler", "heurter", "hausser", "hacher", "harceler", "hâter", "hanter"}
+    )
+    # Impersonal verbs have one form, with this subject.
+    impersonal: frozenset[str] = frozenset({"falloir", "valoir mieux", "pleuvoir", "neiger"})
+    impersonal_subject: str = "il"
+    # (infinitive, its six present forms) -> True for a verb the decks call regular.
+    regular: Callable[[str, tuple[str, ...]], bool] = _french_regular
+    # Whether forms.tidy_forms applies its French agreement and elision fixes.
+    tidy_forms: bool = True
+    # The lexicon's source beside Wiktionary, credited in the footer: what it gives,
+    # its name and its URL.
+    credit: tuple[str, str, str] = (
+        "word gender and frequency",
+        "Lexique 3",
+        "http://www.lexique.org",
+    )
 
 
 @dataclass(frozen=True)
@@ -55,6 +151,7 @@ class LanguagePack:
     # Finished diploma mocks (points per skill) count toward the Readiness card too.
     # False keeps the French behavior: diploma points aren't CLB bands, so they don't.
     readiness_counts_diplomas: bool = False
+    lexis: Lexis = Lexis()
 
     @property
     def content_root(self) -> Path:
@@ -208,7 +305,39 @@ PACKS: dict[str, LanguagePack] = {
             "A": "DELE Expresión e interacción orales — Tarea A: obtener información",
             "B": "DELE Expresión e interacción orales — Tarea B: argumentar una opinión",
         },
+        lexicon_dir="app/content/data",
         readiness_counts_diplomas=True,
+        lexis=Lexis(
+            lemma_articles=("el ", "la ", "los ", "las ", "un ", "una ", "unos ", "unas "),
+            gendered_articles=(("m", ("el ", "un ")), ("f", ("la ", "una "))),
+            neutral_masculine_before=("a", "á", "ha", "há"),
+            plural_articles=("los", "las", "unos", "unas"),
+            gender_suffixes=(
+                *_endings("f", "ción", "sión", "dad", "tad", "tud", "umbre"),
+                *_endings("m", "ismo", "aje", "miento"),
+            ),
+            fold_keeps="ñ",
+            oe_ligature=False,
+            keep_as_typed=frozenset(),
+            persons=(
+                "yo",
+                "tú",
+                "él / ella / usted",
+                "nosotros",
+                "vosotros",
+                "ellos / ellas / ustedes",
+            ),
+            reflexives=("me", "te", "se", "nos", "os", "se"),
+            pronominal_prefixes=(),
+            pronominal_suffix="se",
+            elides_before="",
+            h_aspire=frozenset(),
+            impersonal=frozenset({"llover", "nevar", "granizar", "lloviznar"}),
+            impersonal_subject="",
+            regular=_spanish_regular,
+            tidy_forms=False,
+            credit=("word frequency", "wordfreq", "https://github.com/rspeer/wordfreq"),
+        ),
     ),
 }
 

@@ -23,6 +23,7 @@ export const FRENCH: Language = {
     goal_label: "target: CLB 7 (≈ B2)",
   },
   has_lexicon: true,
+  lexicon_credit: { what: "word gender and frequency", name: "Lexique 3", url: "http://www.lexique.org" },
 };
 
 const Ctx = createContext<Language>(FRENCH);

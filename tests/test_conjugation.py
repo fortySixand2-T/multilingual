@@ -54,3 +54,42 @@ def test_regular_means_the_er_and_issons_patterns():
 def test_every_course_verb_has_a_table(level):
     verbs = [v.fr for v in load_level_vocab(CONTENT, level).values() if v.pos == "verb"]
     assert verbs and [v for v in verbs if not present(v)] == []
+
+
+# --- Spanish (the pack's lexis: its persons, its pronominal -se, no elision) ----
+
+
+def test_spanish_present_has_every_person(spanish):
+    assert present("comer") == [
+        ("yo", "como"),
+        ("tú", "comes"),
+        ("él / ella / usted", "come"),
+        ("nosotros", "comemos"),
+        ("vosotros", "coméis"),
+        ("ellos / ellas / ustedes", "comen"),
+    ]
+    assert present("amar")[0] == ("yo", "amo")  # no elision before a vowel
+
+
+def test_spanish_pronominal_verbs_and_phrases_keep_their_parts(spanish):
+    assert present("levantarse")[0] == ("yo", "me levanto")
+    assert present("irse")[4] == ("vosotros", "os vais")
+    assert present("darse cuenta")[3] == ("nosotros", "nos damos cuenta")
+    assert present("llover") == [("", "llueve")]
+
+
+def test_spanish_regular_means_stem_plus_endings(spanish):
+    for word in ("hablar", "comer", "vivir", "levantarse"):
+        assert group(word) == "regular", word
+    for word in ("tener", "pensar", "ir", "ser", "salir"):
+        assert group(word) == "irregular", word
+    assert group("manger") == ""  # French verbs are not in the Spanish table
+
+
+@pytest.mark.parametrize("level", ["a1", "a2", "b1", "b2"])
+def test_every_spanish_course_verb_has_a_table(spanish, level):
+    """Bar the already-conjugated impersonal phrases, which have no table to show."""
+    verbs = [
+        v.fr for v in load_level_vocab(spanish.content_root, level).values() if v.pos == "verb"
+    ]
+    assert verbs and [v for v in verbs if not present(v)] in ([], ["hay que"], ["más vale"])

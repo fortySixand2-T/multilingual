@@ -77,7 +77,8 @@ def lookup_slug(word: str) -> str:
     key can be another's."""
     slug = fold_slug(word)
     typed = normalize_lemma(word).lower()
-    if accent_count(typed) and is_word(typed) and is_word(lexicon.fold(typed)):
+    bare = lexicon.fold(typed)  # año keeps its ñ: its slug is already its own
+    if accent_count(typed) and bare != typed and is_word(typed) and is_word(bare):
         slug = f"{slug}_{typed.encode().hex()}"
     return clamp_slug(slug + _noun_key(word), 64)
 

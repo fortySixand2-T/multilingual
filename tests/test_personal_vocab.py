@@ -948,3 +948,42 @@ def test_enye_is_its_own_letter_in_the_card_key():
     assert P.personal_key("Peña") != P.personal_key("pena")
     assert P.personal_key("café") == "uv:cafe"
     assert P.personal_key("ñ") == P.personal_key("ñ")  # decomposed ñ too
+
+
+# --- Spanish (LANGUAGE=es: its dictionary, articles and gender table) ----------
+
+_ENTRIES, _SPELLINGS = dictionary._entries, dictionary._spellings
+
+
+@pytest.fixture
+def es_dictionary(spanish, monkeypatch):
+    """The Spanish pack with its real dictionary, not the model-only stub."""
+    monkeypatch.setattr(dictionary, "_entries", _ENTRIES)
+    monkeypatch.setattr(dictionary, "_spellings", _SPELLINGS)
+    return spanish
+
+
+def _es_preview(word: str) -> dict:
+    router = FakeRouter({})
+    client, _ = _client(uid=60, router=router)
+    r = client.post("/vocab/personal/preview", json={"word": word})
+    assert r.status_code == 200, r.text
+    assert router.calls == []  # the dictionary answers, no model call
+    return r.json()["enrichment"]
+
+
+def test_spanish_preview_answers_from_the_spanish_dictionary(es_dictionary):
+    enr = _es_preview("la casa")
+    assert (enr["fr"], enr["en"], enr["gender"]) == ("casa", "house", "f")
+    assert _es_preview("el agua")["gender"] == "f"  # the feminine el
+    assert _es_preview("casas")["fr"] == "casa"
+    assert _es_preview("arbol")["fr"] == "árbol"
+
+
+def test_spanish_from_word_adds_a_verb(es_dictionary):
+    client, _ = _client(uid=61, router=FakeRouter({}))
+    r = client.post("/vocab/personal/from-word", json={"word": "barrer"})
+    assert r.status_code == 200, r.text
+    card = r.json()["card"]
+    assert (card["card_key"], card["pos"]) == ("uv:barrer", "verb")
+    assert card["en"] == "to sweep"

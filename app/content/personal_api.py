@@ -29,7 +29,7 @@ from app.api.deps import get_ai_router, get_storage, require_lexicon
 from app.config.settings import Settings, get_settings
 from app.content import dictionary, lexicon
 from app.content.api import card_audio_key
-from app.content.enrich import _POS_VALUES, GenderTable, strip_leading_article
+from app.content.enrich import _POS_VALUES, gender_table, strip_leading_article
 from app.content.lookup import (
     cached_lookup,
     fold_slug,
@@ -49,6 +49,7 @@ from app.content.personal import (
 )
 from app.content.tables import UserVocab, VocabLookup
 from app.db.session import get_session
+from app.lang import current_pack
 from app.speech.vocab_review import find_content_match
 from app.srs.service import seed_cards
 from app.storage.interface import ObjectStorage
@@ -56,9 +57,6 @@ from app.usage.service import add_usage, tokens_used_today
 from app.users.models import User
 
 router = APIRouter(prefix="/vocab/personal", tags=["personal-vocab"])
-
-# The gender table is process-wide and read-only — load once, not per request.
-_GENDER_TABLE = GenderTable.load()
 
 
 def _nfkc(word: str) -> str:
@@ -116,7 +114,7 @@ async def _lookup(
         storage,
         word,
         voice=settings.word_voice,
-        table=_GENDER_TABLE,
+        table=gender_table(),
     )
     if llm is not None:
         await add_usage(
@@ -130,11 +128,11 @@ async def _lookup(
 
 def _singular(word: str) -> str:
     """A plural noun as the word a card is for: livres -> livre, les enfants -> enfant
-    (QA 1164), so it finds the course card or shares the singular's lookup. Les / des
-    say nothing about gender, so they go too."""
+    (QA 1164), so it finds the course card or shares the singular's lookup. A plural
+    article (les / des) goes too: the singular's gender comes from the table."""
     head, _, last = word.strip().rpartition(" ")
     one = lexicon.singular(last)
-    if one == last or head.lower() not in ("", "les", "des"):
+    if one == last or head.lower() not in ("", *current_pack().lexis.plural_articles):
         return word
     return one
 

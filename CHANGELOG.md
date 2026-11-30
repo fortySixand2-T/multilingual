@@ -976,3 +976,31 @@
 - [2026-11-29] Created: app/content/data/es_conj.tsv.gz — present tense of common Spanish verbs (Wiktionary)
 - [2026-11-29] Created: app/content/data/es_forms.tsv.gz — Spanish spelling -> usual pos, frequency, singular, form note
 - [2026-11-29] Created: app/content/data/es_gender.tsv — Spanish noun gender (Wiktionary)
+- [2026-11-29] Modified: app/lang/__init__.py — Lexis dataclass (articles, gender suffixes, persons, pronominal, elision, regular verbs, credit) with French defaults; Spanish pack gets its lexis and lexicon_dir
+- [2026-11-29] Modified: app/content/conjugation.py — present/group driven by the pack's lexis (Spanish -se verbs, no elision, impersonal llover)
+- [2026-11-29] Modified: app/content/lexicon.py — fold keeps the pack's letters (ñ); œ respell and kept-as-typed words come from the pack
+- [2026-11-29] Modified: app/content/enrich.py — articles, gender suffixes and the feminine el from the pack; prompt in prompts/enrich.md sent as "<language> word:"; gender_table() per pack
+- [2026-11-29] Modified: app/content/forms.py — prompt in prompts/forms.md; French tidy rules only where the pack asks for them
+- [2026-11-29] Modified: app/content/personal_api.py — the pack's gender table and plural articles
+- [2026-11-29] Modified: app/content/lookup.py — accent fallback uses lexicon.fold so año keeps its ñ
+- [2026-11-29] Modified: app/api/health.py — language reports its lexicon credit
+- [2026-11-29] Created: app/content/prompts/enrich.md — French enrich prompt moved out of the code, unchanged
+- [2026-11-29] Created: app/content/prompts/forms.md — French forms prompt moved out of the code, unchanged
+- [2026-11-29] Created: app/content/prompts/es/enrich.md — Spanish enrich prompt
+- [2026-11-29] Created: app/content/prompts/es/forms.md — Spanish forms prompt
+- [2026-11-29] Modified: scripts/build_lexicon_es.py — always keep the course's verbs in es_conj; hand-corrected everyday glosses
+- [2026-11-29] Modified: app/content/data/es_conj.tsv.gz — rebuilt with the course's rare verbs (sazonar, deplorar, adolecer)
+- [2026-11-29] Modified: app/content/data/es_gloss.tsv.gz — rebuilt with hand-corrected everyday glosses
+- [2026-11-29] Modified: app/content/data/NOTICE.md — Spanish Wiktionary tables and the wordfreq citation and licences
+- [2026-11-29] Modified: README.md — credits name wordfreq for Spanish
+- [2026-11-29] Modified: web/src/api.ts — Language.lexicon_credit
+- [2026-11-29] Modified: web/src/language.tsx — French fallback credits Lexique
+- [2026-11-29] Modified: web/src/Credits.tsx — footer credits the pack's frequency source (wordfreq for Spanish, QA 1251)
+- [2026-11-29] Modified: web/src/Credits.test.tsx — Spanish footer credits wordfreq, not Lexique
+- [2026-11-29] Created: tests/conftest.py — shared spanish fixture
+- [2026-11-29] Modified: tests/test_lang_backend.py — Spanish reads its own lexicon; a pack without one degrades
+- [2026-11-29] Modified: tests/test_conjugation.py — Spanish present, pronominal, group and course-verb tests
+- [2026-11-29] Modified: tests/test_dictionary.py — Spanish meanings, two-meaning words and gendered entries
+- [2026-11-29] Modified: tests/test_enrich.py — Spanish articles, el agua, suffixes, respell, singular, Spanish prompt; French prompt unchanged
+- [2026-11-29] Modified: tests/test_personal_vocab.py — Spanish preview and from-word
+- [2026-11-29] Modified: tests/test_vocab_extra.py — Spanish forms prompt without French tidy rules

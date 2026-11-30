@@ -456,6 +456,7 @@ export type Language = {
     goal_label: string; // fixed writing target ("" = none: show the result's CEFR level)
   };
   has_lexicon?: boolean;
+  lexicon_credit?: { what: string; name: string; url: string }; // its source beside Wiktionary
 };
 
 export const api = {

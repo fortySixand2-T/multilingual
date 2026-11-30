@@ -22,12 +22,13 @@ from __future__ import annotations
 import functools
 import json
 import re
+from pathlib import Path
 
 import anyio
 
 from app.ai.interfaces import LLMResult, Msg
 from app.content.enrich import strip_leading_article
-from app.lang import current_pack
+from app.lang import current_pack, read_prompt
 
 _FORMS_PROFILE = "vocab_forms"
 _EXAMPLES_PROFILE = "vocab_examples"
@@ -41,23 +42,7 @@ MAX_EXAMPLE_HISTORY = 6  # how many past sentences a card keeps (newest first)
 
 # --- forms --------------------------------------------------------------------
 
-_FORMS_SYSTEM = (
-    "You are a French grammar reference. Given a French headword and its part of "
-    "speech, return its key inflected forms as STRICT JSON only, no prose:\n"
-    '{"forms": [{"label": "...", "fr": "..."}]}\n'
-    "Each `label` is a short English tag for the form; each `fr` is the French form.\n"
-    "Follow the part of speech:\n"
-    "- noun: two entries — {label:'singular', fr:'<article> <word>'} and "
-    "{label:'plural', fr:'les <plural>'}, using the correct definite article "
-    "(le/la/l') for the given gender.\n"
-    "- verb (give the infinitive's conjugation, 1st person singular 'je' unless the "
-    "verb is impersonal): four entries labelled 'présent', 'passé composé', 'futur', "
-    "'imparfait', each with its subject pronoun (e.g. 'j'ai mangé').\n"
-    "- adjective: two entries labelled 'masculine' and 'feminine', each the bare "
-    "singular adjective with NO article, e.g. heureux / heureuse.\n"
-    "Keep each `fr` to just the form (plus its article or subject pronoun where "
-    "asked). No explanations."
-)
+_PROMPT = Path(__file__).parent / "prompts" / "forms.md"
 
 # The small local model slips on agreement and elision ("un intéressante",
 # "ce ébouriffant", "je aime"), so whatever a rule can decide is decided here
@@ -226,6 +211,8 @@ def tidy_forms(forms: list[dict], fr: str, pos: str) -> list[dict]:
     forms = [{"label": f["label"], "fr": f["fr"].replace("’", "'")} for f in forms]
     # Qwen occasionally lapses into Chinese mid-form ("j'吃"); Latin script ends < U+0250.
     forms = [f for f in forms if all(ord(c) < 0x250 for c in f["fr"])]
+    if not current_pack().lexis.tidy_forms:  # the rules below are French grammar
+        return forms
     if pos == "adjective":
         return _adjective_forms(forms, lemma) if forms else []
     if pos == "verb":
@@ -268,7 +255,7 @@ async def generate_forms(
         functools.partial(
             router.run,
             _FORMS_PROFILE,
-            system=_FORMS_SYSTEM,
+            system=read_prompt(_PROMPT).rstrip("\n"),
             messages=[Msg("user", prompt)],
             temperature=0.0,  # reference data: most-likely form, not variety
             max_tokens=max_tokens,

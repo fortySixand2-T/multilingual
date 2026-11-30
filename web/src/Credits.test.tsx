@@ -18,6 +18,19 @@ describe("Credits", () => {
     expect(screen.getByText(/adapted and shortened/)).toBeInTheDocument();
   });
 
+  it("credits the Spanish pack's wordfreq, not Lexique (QA 1251)", () => {
+    vi.mocked(useLanguage).mockReturnValue({
+      ...FRENCH,
+      code: "es",
+      lexicon_credit: { what: "word frequency", name: "wordfreq", url: "https://github.com/rspeer/wordfreq" },
+    });
+    render(<Credits />);
+    expect(screen.getByRole("link", { name: "Wiktionary" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "wordfreq" })).toHaveAttribute("href", "https://github.com/rspeer/wordfreq");
+    expect(screen.queryByRole("link", { name: "Lexique 3" })).toBeNull();
+    expect(screen.getByText(/word frequency from/)).toBeInTheDocument();
+  });
+
   it("does not credit the French-only Lexique where the pack has no lexicon", () => {
     vi.mocked(useLanguage).mockReturnValue({ ...FRENCH, has_lexicon: false });
     render(<Credits />);
