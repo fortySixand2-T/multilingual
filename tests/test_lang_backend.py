@@ -121,6 +121,12 @@ def test_voices_default_to_the_pack(spanish, tmp_path):
     assert Settings(piper_word_voice=str(word)).word_voice == str(word)
 
 
+def test_spanish_word_voice_is_sharvard():
+    # bench/voices/README.md: sharvard is clearer than davefx on isolated words
+    assert PACKS["es"].piper_word_voice == "/app/voices/es_ES-sharvard-medium.onnx"
+    assert PACKS["es"].piper_voice == "/app/voices/es_ES-davefx-medium.onnx"
+
+
 def test_french_word_voice_default_is_unchanged():
     assert Settings().piper_word_voice == ""
     assert PACKS["fr"].piper_word_voice == "/app/voices/fr_FR-siwis-medium.onnx"

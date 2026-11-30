@@ -285,7 +285,9 @@ PACKS: dict[str, LanguagePack] = {
             "topic_sets": "Short-text",  # the TCF twins: no Spanish exam has this paper
         },
         piper_voice="/app/voices/es_ES-davefx-medium.onnx",
-        piper_word_voice="/app/voices/es_ES-davefx-medium.onnx",
+        # sharvard (speaker 0) for isolated words: Whisper heard 59/80 course words
+        # vs davefx 52/80 (bench/voices/README.md) — the French upmc/siwis split.
+        piper_word_voice="/app/voices/es_ES-sharvard-medium.onnx",
         prompt_dir="es",
         canned_openers={
             "conversation": "¡Hola! Me alegro de charlar con usted hoy. ¿De qué le apetece hablar?",

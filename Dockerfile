@@ -38,7 +38,8 @@ RUN curl -fsSL -o /tmp/piper.tar.gz \
 # Piper has no Canadian (fr_CA) voice; upmc is a clearer fr_FR voice than siwis
 # (default speaker 0 = "jessica"). See VOICES.md — all French voices are fr_FR.
 # siwis is fetched too, for isolated words (My deck): upmc garbles single words.
-# es_ES-davefx is the Spanish pack's voice (LANGUAGE=es, docker-compose.es.yml).
+# es_ES-davefx is the Spanish pack's voice (LANGUAGE=es, docker-compose.es.yml);
+# es_ES-sharvard (~76 MB) is its isolated-word voice, as siwis is for French.
 RUN mkdir -p /app/voices \
     && curl -fsSL -o /app/voices/fr_FR-upmc-medium.onnx \
       https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx \
@@ -51,7 +52,11 @@ RUN mkdir -p /app/voices \
     && curl -fsSL -o /app/voices/es_ES-davefx-medium.onnx \
       https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx \
     && curl -fsSL -o /app/voices/es_ES-davefx-medium.onnx.json \
-      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json \
+    && curl -fsSL -o /app/voices/es_ES-sharvard-medium.onnx \
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx \
+    && curl -fsSL -o /app/voices/es_ES-sharvard-medium.onnx.json \
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx.json
 
 # Newer voices (es_ES-davefx) list English diphthongs ("aɪ", "oʊ"…) as multi-codepoint
 # phonemes, which this 2023 piper binary refuses to load (SIGABRT). espeak never emits
