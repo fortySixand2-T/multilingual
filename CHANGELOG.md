@@ -1103,3 +1103,4 @@
 - [2026-11-30] Modified: app/assessment/grader.py, tests/test_assessment.py — Spanish wrong-language cutoff 0.4 → 0.5: a French email scoring 0.41 still reached the grader (QA 1280 follow-up)
 - [2026-11-30] Created: qa/issues/{1261,1284,1305}-*.md, Modified: qa/rounds/067-plan.md — round 067 deferred issues and outcomes
 - [2026-11-30] Modified: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — post-deploy check: maison/house still pass the lexicon guard (frequent in Spanish text); stricter rule rejected (would refuse 107 course words)
+- [2026-11-30] Created: tests/test_language_separation.py — each language keeps its own deck set: no shared content ids or audio files between packs, prefixed packs' ids all carry their prefix
