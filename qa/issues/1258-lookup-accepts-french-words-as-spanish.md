@@ -36,3 +36,12 @@ Lexicon miss falls back to the model; no language/lexicon check. Gender source "
 - Final verdict: validated
 
 Fix: 6eb0d1e: Spanish lookup refuses a word the lexicon lacks (Lexis.require_known_word, app/content/enrich.py) plus an empty-entry rule in prompts/es/enrich.md. Limitation: a French word the Spanish lexicon happens to list (maison, freq 0.91) is only caught by the prompt rule; fromage/bonjour-type words are refused deterministically.
+
+## Post-deploy check (2026-11-30, 08ef024 on the Spanish box)
+Partially fixed. `fromage`, `bonjour`, `chien`, `pain` are refused, but `maison` (and
+`house`) still return a gloss: the Spanish forms table has them (wordfreq sees them in
+Spanish text, 0.91 and 15.85 per million), so `lexicon.known()` is true. A stricter rule
+(Wiktionary gloss or >= 1 per million) would also refuse 107 real course words (atasco,
+churro, ducharse, caloría…), so it was not adopted. Residual, low: a French word that is
+also frequent in Spanish text can still be looked up. Lookups cached before the fix are
+served from `vocab_lookups` without re-checking.
