@@ -1104,3 +1104,4 @@
 - [2026-11-30] Created: qa/issues/{1261,1284,1305}-*.md, Modified: qa/rounds/067-plan.md — round 067 deferred issues and outcomes
 - [2026-11-30] Modified: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — post-deploy check: maison/house still pass the lexicon guard (frequent in Spanish text); stricter rule rejected (would refuse 107 course words)
 - [2026-11-30] Created: tests/test_language_separation.py — each language keeps its own deck set: no shared content ids or audio files between packs, prefixed packs' ids all carry their prefix
+- [2026-11-30] Renamed: content-es/*/vocab/*.yaml (91 files) — Spanish deck files get es- prefixed Spanish names (animals.yaml → es-animales.yaml); Modified: tests/test_language_separation.py — deck file names may not be shared between packs and carry the pack prefix

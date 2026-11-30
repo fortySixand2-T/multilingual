@@ -1,6 +1,6 @@
-"""Each language keeps its own deck set: no card, lesson, task or audio file is shared
-between language packs, and every prefixed pack's ids carry its prefix. Mirroring the
-French skeleton (same deck topics, same file names) is intended; sharing data is not."""
+"""Each language keeps its own deck set: no deck file, card, lesson, task or audio file
+is shared between language packs, and every prefixed pack's ids carry its prefix.
+Mirroring the French skeleton (same deck topics and sizes) is intended; sharing is not."""
 
 from __future__ import annotations
 
@@ -39,6 +39,23 @@ def test_every_pack_has_its_own_content_tree():
 def test_no_content_id_is_shared_between_languages(a, b):
     shared = _ids(PACKS[a].content_root) & _ids(PACKS[b].content_root)
     assert not shared, f"{a}/{b} share ids: {sorted(shared)[:10]}"
+
+
+def _decks(root: Path) -> set[str]:
+    return {p.name for p in root.glob("*/vocab/*.yaml")}
+
+
+@pytest.mark.parametrize("a,b", PAIRS)
+def test_no_deck_file_name_is_shared_between_languages(a, b):
+    shared = _decks(PACKS[a].content_root) & _decks(PACKS[b].content_root)
+    assert not shared, f"{a}/{b} share deck files: {sorted(shared)[:10]}"
+
+
+@pytest.mark.parametrize("code", [c for c in PACKS if PACKS[c].id_prefix])
+def test_prefixed_pack_deck_files_carry_the_prefix(code):
+    p = PACKS[code].id_prefix
+    stray = [n for n in _decks(PACKS[code].content_root) if not n.startswith(f"{p}-")]
+    assert not stray, f"{code} deck files without '{p}-': {sorted(stray)[:10]}"
 
 
 @pytest.mark.parametrize("a,b", PAIRS)
