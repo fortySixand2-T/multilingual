@@ -1099,3 +1099,6 @@
 - [2026-11-30] Modified: web/src/screens/Writing.tsx — Plain short/argumentative group labels in the DELE app (QA 1304)
 - [2026-11-30] Modified: web/src/screens/WordDetail.tsx — Wider forms label column (QA 1300)
 - [2026-11-30] Modified: qa/issues/ — round 067 fixed issues set to done with Fix lines
+- [2026-11-30] Modified: qa/rounds/067-plan.md — appended round 067 Outcomes
+- [2026-11-30] Modified: app/assessment/grader.py, tests/test_assessment.py — Spanish wrong-language cutoff 0.4 → 0.5: a French email scoring 0.41 still reached the grader (QA 1280 follow-up)
+- [2026-11-30] Created: qa/issues/{1261,1284,1305}-*.md, Modified: qa/rounds/067-plan.md — round 067 deferred issues and outcomes

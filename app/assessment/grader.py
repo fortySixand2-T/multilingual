@@ -28,9 +28,10 @@ _PROMPT = Path(__file__).parent / "prompts" / "writing_grader.md"
 _PROFILE = "writing_feedback"
 _FEATURE = "writing_feedback"
 
-# Below this share of lexicon words a submission is another language (QA 1280): Spanish
-# with typos stays near 0.6, French or English text near 0.3. Too short to tell: graded.
-_MIN_KNOWN_SHARE = 0.4
+# Below this share of lexicon words a submission is another language (QA 1280). Measured:
+# misspelled learner Spanish 0.67-1.0, French 0.23-0.41 (it shares de/que/pour…), English
+# ~0.3; Italian/Portuguese ~0.53 still reach the grader. Too short to tell: graded.
+_MIN_KNOWN_SHARE = 0.5
 _MIN_WORDS_TO_TELL = 5
 
 OVER_BUDGET_MESSAGE = "You've reached today's writing-feedback limit. Try again tomorrow."
