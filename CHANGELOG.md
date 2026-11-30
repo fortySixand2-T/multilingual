@@ -1082,3 +1082,5 @@
 - [2026-11-30] Modified: app/content/lexicon.py — known_share: how much of a text the lexicon knows (QA 1280)
 - [2026-11-30] Modified: app/assessment/grader.py — Deterministic wrong-language guard: band 1, no model call (QA 1280)
 - [2026-11-30] Modified: tests/test_assessment.py — French/English submissions are band 1; typos still graded (QA 1280)
+- [2026-11-30] Modified: app/main.py — SPA fallback for /vocab/<level>/verbs|tcf/<x> (QA 1302); shell title is the pack brand (QA 1304)
+- [2026-11-30] Modified: tests/test_spa_serving.py — Deep-link deck routes and Spanish shell title tests (QA 1302, 1304)

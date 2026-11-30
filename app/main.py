@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 from fastapi import FastAPI, Request
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.routing import APIRoute
 from fastapi.staticfiles import StaticFiles
 
@@ -22,6 +22,7 @@ from app.content.api import router as content_router
 from app.content.personal_api import router as personal_vocab_router
 from app.content.vocab_extra_api import router as vocab_extra_router
 from app.exam.api import router as exam_router
+from app.lang import current_pack
 from app.progress.api import router as progress_router
 from app.speech.api import router as speech_router
 from app.speech.factory import build_stt, build_tts
@@ -87,18 +88,27 @@ def _mount_spa(app: FastAPI, api_routers: list, web_dist: Path) -> None:
     _spa_prefix_collisions = [
         re.compile(r"^vocab$"),
         re.compile(r"^vocab/[^/]+/[^/]+$"),
+        re.compile(r"^vocab/[^/]+/(verbs|tcf)/[^/]+$"),
         re.compile(r"^comprehension$"),
         re.compile(r"^comprehension/[^/]+$"),
         re.compile(r"^exam$"),
     ]
 
+    def _shell() -> HTMLResponse:
+        # The built title is the French brand; the tab names this deployment's from the
+        # first paint, not once the language fetch lands (QA 1304).
+        page = index_html.read_text(encoding="utf-8").replace(
+            "<title>TEF Prep</title>", f"<title>{current_pack().ui['brand']}</title>"
+        )
+        return HTMLResponse(page, headers=index_headers)
+
     @app.get("/{full_path:path}", include_in_schema=False, response_model=None)
-    async def _spa(full_path: str) -> FileResponse | JSONResponse:
+    async def _spa(full_path: str) -> HTMLResponse | JSONResponse:
         if any(p.match(full_path) for p in _spa_prefix_collisions):
-            return FileResponse(index_html, headers=index_headers)
+            return _shell()
         if full_path.split("/", 1)[0] in api_prefixes:
             return JSONResponse(status_code=404, content={"detail": "Not Found"})
-        return FileResponse(index_html, headers=index_headers)
+        return _shell()
 
 
 def create_app(web_dist: Path | None = None) -> FastAPI:
