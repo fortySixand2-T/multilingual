@@ -4,7 +4,7 @@ title: POST /vocab/personal accepts arbitrary pos/gender values ("zzz", "q") and
 severity: low
 area: srs
 persona: edge-case-breaker
-status: deferred
+status: done
 found: 2026-11-29
 ---
 
@@ -30,3 +30,6 @@ Gender badge in the UI would render garbage. Single-letter "x"/"y" words also ac
 - Challenge: Own-data only, UI cannot send those values.
 - Holds up? Agree, no change.
 - Final verdict: deferred
+
+## Resolution
+- 2026-11-29: AddBody.pos/gender are closed Literal sets; test_add_rejects_unknown_pos_and_gender.

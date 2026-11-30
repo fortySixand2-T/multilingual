@@ -61,6 +61,21 @@ def test_signup_rejects_short_password():
     assert r.status_code == 422  # min 8 chars (qa issue 002)
 
 
+def test_signup_rejects_a_malformed_email():
+    # qa round 066: "x" was accepted and became an account nobody can be reached at
+    for email in ("x", "x@", "@x.com", "a b@x.com", "a@x", "a@@x.com", "a@x.com" + "m" * 250):
+        r = client.post(
+            "/auth/signup",
+            json={
+                "email": email,
+                "password": "pw123456",
+                "invite_code": "good-code",
+                "display_name": "N",
+            },
+        )
+        assert r.status_code == 422, email
+
+
 def test_signup_rejects_blank_display_name():
     # qa issue 010: a blank name fell back to email on the shared board — reject it
     for name in ("", "   "):

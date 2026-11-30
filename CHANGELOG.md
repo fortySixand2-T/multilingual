@@ -964,3 +964,8 @@
 - [2026-11-29] Modified: qa/rounds/066-plan.md — appended round outcomes
 - [2026-11-29] Modified: app/speech/topics.py — Section A framing: stay in role and answer with concrete details (live 7B kept coaching instead; QA 066 / 1195 follow-up)
 - [2026-11-29] Modified: tests/test_speaking_topics.py — Section A framing asserts the answer-in-role rule
+- [2026-11-29] Modified: app/api/auth.py — signup rejects malformed emails ("x" became an account in QA 066); login stays lenient
+- [2026-11-29] Modified: tests/test_auth.py — malformed-email signup test
+- [2026-11-29] Modified: app/content/personal_api.py — personal card pos/gender are closed sets (QA 1235)
+- [2026-11-29] Modified: tests/test_personal_vocab.py — unknown pos/gender rejected
+- [2026-11-29] Modified: qa/issues/1234-*.md, qa/issues/1235-*.md — resolutions

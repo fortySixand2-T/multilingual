@@ -4,7 +4,7 @@ title: POST /speech/opener accepts unknown level (c1) and French-looking topic i
 severity: low
 area: speech
 persona: edge-case-breaker
-status: deferred
+status: wontfix
 found: 2026-11-29
 ---
 
@@ -30,3 +30,6 @@ Level and topic are not validated against the pack.
 - Challenge: Open to raw API only; same as French; UI offers valid levels.
 - Holds up? Agree, no change.
 - Final verdict: deferred
+
+## Resolution
+- 2026-11-29: by design. The opener has no `level` field (the JSON body was ignored) and an unknown topic deliberately falls back to a free conversation, as /speech/turn documents.

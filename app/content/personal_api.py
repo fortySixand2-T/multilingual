@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import unicodedata
 from datetime import date
-from typing import Annotated
+from typing import Annotated, Literal
 
 import anyio
 from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
@@ -29,7 +29,7 @@ from app.api.deps import get_ai_router, get_storage, require_lexicon
 from app.config.settings import Settings, get_settings
 from app.content import dictionary, lexicon
 from app.content.api import card_audio_key
-from app.content.enrich import GenderTable, strip_leading_article
+from app.content.enrich import _POS_VALUES, GenderTable, strip_leading_article
 from app.content.lookup import (
     cached_lookup,
     fold_slug,
@@ -75,8 +75,10 @@ class PreviewBody(BaseModel):
 class AddBody(BaseModel):
     fr: str = Field(min_length=1, max_length=128)
     en: str = Field(min_length=1, max_length=255)
-    gender: str = Field(default="", max_length=2)
-    pos: str = Field(default="", max_length=16)
+    # Closed sets (QA 1235: "zzz"/"q" were stored and rendered as badges): the parts of
+    # speech lookup and authored cards produce, and the content model's genders.
+    gender: Literal["", "m", "f", "mf"] = ""
+    pos: Literal["", *sorted(_POS_VALUES | {"numeral", "interjection"})] = ""
     ipa: str = Field(default="", max_length=64)  # accepted, ignored: IPA comes from Piper
     source: str = Field(default="manual", max_length=32)
 

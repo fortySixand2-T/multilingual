@@ -217,6 +217,18 @@ def test_add_rejects_degenerate_words_no_blank_card():
     assert not any(d["card_key"] == "uv:" for d in due)
 
 
+def test_add_rejects_unknown_pos_and_gender():
+    # QA 1235: free-text pos/gender ("zzz", "q") were stored and rendered as badges.
+    client, _ = _client(uid=16)
+    for extra in ({"pos": "zzz"}, {"gender": "q"}):
+        r = client.post("/vocab/personal", json={"fr": "maison", "en": "house", **extra})
+        assert r.status_code == 422, extra
+    ok = client.post(
+        "/vocab/personal", json={"fr": "maison", "en": "house", "pos": "noun", "gender": "f"}
+    )
+    assert ok.status_code == 200, ok.text
+
+
 def test_card_key_never_exceeds_column_limit():
     # QA round 049 #611: a long fr (API caps it at 128) must not mint a card_key past the
     # user_vocab.card_key String(64) column, or a length-enforcing DB (Postgres) 500s.
