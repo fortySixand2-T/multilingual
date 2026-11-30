@@ -105,6 +105,9 @@ class Lexis:
     regular: Callable[[str, tuple[str, ...]], bool] = _french_regular
     # Whether forms.tidy_forms applies its French agreement and elision fixes.
     tidy_forms: bool = True
+    # Whether a word the lexicon lacks is refused rather than glossed by the model (a
+    # French word typed into the Spanish deck). Off for French: Lexique misses real words.
+    require_known_word: bool = False
     # The lexicon's source beside Wiktionary, credited in the footer: what it gives,
     # its name and its URL.
     credit: tuple[str, str, str] = (
@@ -340,6 +343,7 @@ PACKS: dict[str, LanguagePack] = {
             impersonal_subject="",
             regular=_spanish_regular,
             tidy_forms=False,
+            require_known_word=True,
             credit=("word frequency", "wordfreq", "https://github.com/rspeer/wordfreq"),
         ),
     ),

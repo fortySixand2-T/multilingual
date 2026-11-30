@@ -1018,4 +1018,60 @@
 - [2026-11-29] Created: scripts/run_speech_integration.sh — runs the speech integration tests on the box in a throwaway container (not yet run: needs permission)
 - [2026-11-29] Created: bench/voices/{README.md,compare_voices.py,word_voices.py,words.txt,sentences-report.json,word-misses.json} — Spanish Piper voice comparison + licence-checked human-speech sources
 - [2026-11-29] Verified: scripts/run_speech_integration.sh — ran on the box (throwaway container of multilingual-es-app): 15 passed, 1 skipped (fr + es, real Piper + Whisper)
+- [2026-11-30] Created: qa/rounds/067-plan.md — QA round 067 plan (Spanish regression)
 - [2026-11-30] Modified: app/lang/__init__.py, Dockerfile, tests/test_lang_backend.py — Spanish isolated-word voice is es_ES-sharvard-medium (bench: 59/80 words heard vs davefx 52/80); image fetches it
+- [2026-11-30] Created: qa/issues/1280-writing-wrong-language-still-scored-after-1193-fix.md — Round 066 fix for 1193 does not hold: French and English essays still graded as normal Spanish writing
+- [2026-11-30] Created: qa/issues/1281-readiness-band-7-on-target-after-minimal-a1-dele-pass.md — Readiness says "On target" and a "Band 7 goal" after a bare-minimum A1 DELE pass; Band scale never explained
+- [2026-11-30] Created: qa/issues/1282-typed-answer-norm-nfd-and-space-before-period.md — Typed answer check rejects decomposed accents (NFD) and a space before the final period
+- [2026-11-30] Created: qa/issues/1283-path-two-lessons-titled-places-in-town.md — Path lists two different A1 lessons with the identical title "Places in town"
+- [2026-11-30] Created: qa/issues/1284-personal-card-cuando-cuandotilde-still-collide.md — Adding "cuándo" after "cuando" silently returns the old card and drops the new meaning
+- [2026-11-30] Created: qa/issues/1285-a1-level-practice-mocks-require-150-word-essay.md — A1 level-practice mocks end with a 150-250 word argumentative essay (Section B) for a beginner
+- [2026-11-30] Created: qa/issues/1300-my-deck-forms-show-raw-tense-keys-and-only-first-person.md — QA 067 issue 1300
+- [2026-11-30] Created: qa/issues/1301-my-deck-accepts-french-word-maison-as-spanish.md — QA 067 issue 1301
+- [2026-11-30] Created: qa/issues/1302-reload-on-deck-page-returns-raw-json-404.md — QA 067 issue 1302
+- [2026-11-30] Created: qa/issues/1303-mock-points-field-over-25-disables-record-silently.md — QA 067 issue 1303
+- [2026-11-30] Created: qa/issues/1304-writing-task-shows-section-a-badge-and-tef-page-title.md — QA 067 issue 1304
+- [2026-11-30] Created: qa/issues/1305-short-text-label-capitalisation-inconsistent.md — QA 067 issue 1305
+- [2026-11-30] Created: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — QA 067 issue: lookup accepts French words
+- [2026-11-30] Created: qa/issues/1259-personal-card-gender-accepted-on-non-nouns.md — QA 067 issue: gender on verbs
+- [2026-11-30] Created: qa/issues/1260-vocab-forms-verb-tenses-wrong-and-unvalidated.md — QA 067 issue: forms wrong tenses
+- [2026-11-30] Created: qa/issues/1261-lookup-verb-forms-not-lemmatised.md — QA 067 issue: lookup inflected verbs
+- [2026-11-30] Created: qa/issues/1262-lookup-markup-accepted-and-misleading-no-letters-error.md — QA 067 issue: lookup markup
+- [2026-11-30] Modified: qa/issues/1258-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1259-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1260-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1261-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1262-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1280-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1281-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1282-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1283-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1284-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1285-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1300-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1301-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1302-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1303-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1304-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1305-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1260-vocab-forms-verb-tenses-wrong-and-unvalidated.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1280-writing-wrong-language-still-scored-after-1193-fix.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1281-readiness-band-7-on-target-after-minimal-a1-dele-pass.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1301-my-deck-accepts-french-word-maison-as-spanish.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1302-reload-on-deck-page-returns-raw-json-404.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1259-personal-card-gender-accepted-on-non-nouns.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1261-lookup-verb-forms-not-lemmatised.md — critic ruling (deferred)
+- [2026-11-30] Modified: qa/issues/1262-lookup-markup-accepted-and-misleading-no-letters-error.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1282-typed-answer-norm-nfd-and-space-before-period.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1283-path-two-lessons-titled-places-in-town.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1284-personal-card-cuando-cuandotilde-still-collide.md — critic ruling (deferred)
+- [2026-11-30] Modified: qa/issues/1285-a1-level-practice-mocks-require-150-word-essay.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1300-my-deck-forms-show-raw-tense-keys-and-only-first-person.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1303-mock-points-field-over-25-disables-record-silently.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1304-writing-task-shows-section-a-badge-and-tef-page-title.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1305-short-text-label-capitalisation-inconsistent.md — critic ruling (deferred)
+- [2026-11-30] Modified: app/lang/__init__.py — Lexis.require_known_word flag (Spanish on): QA 1258
+- [2026-11-30] Modified: app/content/enrich.py — Refuse a model-glossed word the lexicon lacks (QA 1258/1301)
+- [2026-11-30] Modified: app/content/prompts/es/enrich.md — Non-Spanish words return an empty entry (QA 1258)
+- [2026-11-30] Modified: tests/test_enrich.py — Spanish unknown-word and French-unchanged tests (QA 1258)

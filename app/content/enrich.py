@@ -279,8 +279,10 @@ async def enrich(
         fr = headword(lemma, proposed.get("fr", "")) if headword else lemma
         entry = dictionary.entry(fr, pos=want, gender=said) or proposed
         source = "dictionary" if entry is not proposed else "llm"
-    if entry is None:
-        return None, None
+    if entry is None or (
+        source == "llm" and current_pack().lexis.require_known_word and not lexicon.known(fr)
+    ):
+        return None, result  # a word the lexicon doesn't know is no word of this language
     # A dictionary entry's pos is the one its meaning belongs to ("pas": adverb, "not");
     # only the model's guess is corrected by Lexique (QA 1161).
     pos = (

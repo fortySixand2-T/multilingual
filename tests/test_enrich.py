@@ -438,3 +438,17 @@ def test_french_proposal_prompt_is_unchanged():
     assert call["messages"][0].content == "French word: zorglub"
     assert call["system"].startswith("You are a French-English lexicographer.")
     assert call["system"].endswith('If unsure of gender, use "".')
+
+
+# --- Spanish: a word the lexicon lacks is no Spanish word (QA 1258) ----------
+
+
+def test_spanish_refuses_a_word_the_lexicon_does_not_know(spanish):
+    guess = {"en": "house", "pos": "noun", "gender": "f"}
+    assert _run(E.enrich(FakeRouter(guess), "fromage"))[0] is None
+    assert _run(E.enrich(FakeRouter(guess), "bonjour"))[0] is None
+    assert _run(E.enrich(FakeRouter(guess), "casa"))[0].en == "house"
+
+
+def test_french_still_glosses_a_word_the_lexicon_lacks():
+    assert _run(E.enrich(FakeRouter({"en": "thing", "pos": "noun"}), "zxqwv"))[0].en == "thing"
