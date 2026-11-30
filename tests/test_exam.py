@@ -188,6 +188,8 @@ def test_spanish_mocks_are_dele_twins_of_the_french_mocks(level):
         assert [s.skill for s in bp.sections] == ["reading", "listening", "writing", "speaking"]
         assert all(len(s.comprehension_set_ids) == 4 for s in bp.sections[:2])
         assert len(bp.sections[3].speaking_prompts) == 4
+        # escritas: Tarea 1 (formulario) + Tarea 2 (texto breve), as in the real DELE
+        assert len(bp.sections[2].writing_task_ids) == 2, bp.id
     ids = [i for bp in dele for s in bp.sections for i in s.comprehension_set_ids]
     assert len(ids) == len(set(ids))
     tasks = load_tasks(es.content_root, level)

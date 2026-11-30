@@ -5,7 +5,7 @@ title: "DELE A1 — examen 3 (salud, ciudad y compras)"
 # DELE A1 structure: 4 pruebas /25 each (/100). APTO needs 30/50 in each group:
 # reading + writing (grupo 1) and listening + speaking (grupo 2).
 # Comprensión de lectura 45 min, comprensión auditiva 20, expresión e interacción
-# escritas 25; the oral test is 15 min preparation + 15 min with the examiner.
+# escritas 25 (Tarea 1 formulario + Tarea 2 texto breve); the oral test is 15 min preparation + 15 min with the examiner.
 sections:
   - skill: reading
     time_limit_seconds: 2700
@@ -15,7 +15,7 @@ sections:
     comprehension_set_ids: [es-listen-weather, es-listen-a1-la-liste-des-courses, es-listen-a1-au-magasin, es-listen-a1-au-musee]
   - skill: writing
     time_limit_seconds: 1500
-    writing_task_ids: [es-write-a-note]
+    writing_task_ids: [es-write-a1-form-gym, es-write-a-note]
   - skill: speaking
     time_limit_seconds: 1800
     speaking_prompts:

@@ -969,3 +969,6 @@
 - [2026-11-29] Modified: app/content/personal_api.py — personal card pos/gender are closed sets (QA 1235)
 - [2026-11-29] Modified: tests/test_personal_vocab.py — unknown pos/gender rejected
 - [2026-11-29] Modified: qa/issues/1234-*.md, qa/issues/1235-*.md — resolutions
+- [2026-11-29] Created: content-es/a1/writing/es-section-a-form-{course,trip,gym}.yaml — DELE A1 escritas Tarea 1 (fill in a form) tasks
+- [2026-11-29] Modified: content-es/a1/exam/es-dele-{1,2,3}.yaml — writing section is Tarea 1 formulario + Tarea 2 texto breve, as in the real DELE A1
+- [2026-11-29] Modified: tests/test_exam.py — DELE mocks have two writing tasks

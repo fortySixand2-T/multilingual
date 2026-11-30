@@ -1,0 +1,15 @@
+id: es-write-a1-form-course
+level: a1
+section: A
+title: "Formulario: inscripción en un curso"
+min_words: 20
+max_words: 60
+prompt: |
+  DELE A1, Tarea 1. Quieres inscribirte en una clase de español en una escuela de
+  idiomas. Completa la ficha de inscripción con frases cortas:
+  - Nombre y edad:
+  - Nacionalidad y lenguas que hablas:
+  - Profesión:
+  - Días y horas en que puedes ir a clase:
+  - ¿Por qué quieres estudiar español?
+target_vocab: [es_nombre, es_edad, es_clase, es_hablar, es_semana]

@@ -1,0 +1,15 @@
+id: es-write-a1-form-trip
+level: a1
+section: A
+title: "Formulario: un viaje de fin de semana"
+min_words: 20
+max_words: 60
+prompt: |
+  DELE A1, Tarea 1. Una agencia organiza excursiones de fin de semana. Completa
+  el formulario de reserva con frases cortas:
+  - Nombre:
+  - ¿Cuántas personas viajan? ¿Quiénes son?
+  - Día y hora de salida que prefieres:
+  - ¿Cómo vas a ir a la estación de tren?
+  - ¿Qué te gusta hacer cuando viajas?
+target_vocab: [es_nombre, es_fin_de_semana, es_estacion_de_tren, es_familia, es_sabado]
