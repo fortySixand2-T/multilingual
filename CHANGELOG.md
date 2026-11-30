@@ -1093,3 +1093,5 @@
 - [2026-11-30] Modified: web/src/screens/Lesson.test.tsx — norm test (QA 1282)
 - [2026-11-30] Modified: web/src/screens/Exam.tsx — Hint why Record is disabled (QA 1303)
 - [2026-11-30] Modified: web/src/screens/Exam.test.tsx — Out-of-range points hint test (QA 1303)
+- [2026-11-30] Modified: web/src/screens/Readiness.tsx — DELE wording: explain Band, no on-target verdict (QA 1281)
+- [2026-11-30] Created:: web/src/screens/Readiness.test.tsx — Readiness French vs DELE copy tests (QA 1281)
