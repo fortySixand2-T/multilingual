@@ -987,3 +987,33 @@ def test_spanish_from_word_adds_a_verb(es_dictionary):
     card = r.json()["card"]
     assert (card["card_key"], card["pos"]) == ("uv:barrer", "verb")
     assert card["en"] == "to sweep"
+
+
+def test_preview_rejects_markup_and_digits_as_a_headword():
+    # QA 1262: "<b>casa</b>!!" was kept as the shared headword; digits/markup are no word.
+    client, _ = _client(uid=71, router=FakeRouter({"en": "thing", "pos": "noun"}))
+    for bad in ["<b>chat</b>!!", "<script>alert(1)</script>", "123abc"]:
+        r = client.post("/vocab/personal/preview", json={"word": bad})
+        assert r.status_code == 422, bad
+        assert "letters only" in json.dumps(r.json()), bad
+    ok = client.post("/vocab/personal/preview", json={"word": "peut-être"})
+    assert ok.status_code == 200, ok.text
+
+
+def test_add_rejects_a_gender_on_a_non_noun():
+    # QA 1259: "correr" (verb) was stored as masculine.
+    client, _ = _client(uid=72)
+    for pos in ("verb", "adjective", "adverb", "interjection"):
+        r = client.post(
+            "/vocab/personal", json={"fr": "courir", "en": "to run", "pos": pos, "gender": "m"}
+        )
+        assert r.status_code == 422, pos
+    assert (
+        client.post("/vocab/personal", json={"fr": "courir", "en": "x", "pos": "verb"}).status_code
+        == 200
+    )
+    # an unset pos (manual add) keeps its gender
+    assert (
+        client.post("/vocab/personal", json={"fr": "chat", "en": "cat", "gender": "m"}).status_code
+        == 200
+    )

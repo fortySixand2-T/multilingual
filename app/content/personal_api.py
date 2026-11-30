@@ -20,7 +20,7 @@ from typing import Annotated, Literal
 
 import anyio
 from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
-from pydantic import AfterValidator, BaseModel, Field
+from pydantic import AfterValidator, BaseModel, Field, model_validator
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.router import AIRouter
@@ -63,7 +63,17 @@ def _nfkc(word: str) -> str:
     return unicodedata.normalize("NFKC", word)  # ligature glyphs (ﬁn) are letters (QA 1178)
 
 
-Word = Annotated[str, Field(min_length=1, max_length=80), AfterValidator(_nfkc)]
+def _plain_word(word: str) -> str:
+    """Letters, spaces, hyphen, apostrophe and period only (QA 1262): markup or digits
+    would become the shared headword and its audio."""
+    if not all(c.isalpha() or c in " -'\u2019." for c in word):
+        raise ValueError("enter a single word or short phrase: letters only, no markup or digits")
+    return word
+
+
+Word = Annotated[
+    str, Field(min_length=1, max_length=80), AfterValidator(_nfkc), AfterValidator(_plain_word)
+]
 
 
 class PreviewBody(BaseModel):
@@ -79,6 +89,12 @@ class AddBody(BaseModel):
     pos: Literal["", *sorted(_POS_VALUES | {"numeral", "interjection"})] = ""
     ipa: str = Field(default="", max_length=64)  # accepted, ignored: IPA comes from Piper
     source: str = Field(default="manual", max_length=32)
+
+    @model_validator(mode="after")
+    def _gender_is_for_nouns(self) -> AddBody:
+        if self.gender and self.pos not in ("", "noun"):  # QA 1259: correr is no masculine
+            raise ValueError("gender only applies to a noun")
+        return self
 
 
 async def _lookup(
