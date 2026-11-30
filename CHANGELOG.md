@@ -1077,3 +1077,5 @@
 - [2026-11-30] Modified: tests/test_enrich.py — Spanish unknown-word and French-unchanged tests (QA 1258)
 - [2026-11-30] Modified: app/content/personal_api.py — Headword must be letters only (QA 1262); gender only on a noun (QA 1259)
 - [2026-11-30] Modified: tests/test_personal_vocab.py — Markup/digit headword and gender-on-verb tests (QA 1262, 1259)
+- [2026-11-30] Modified: app/content/forms.py — Spanish forms: readable labels, no compound tenses, keep reflexive pronoun (QA 1260)
+- [2026-11-30] Modified: tests/test_forms.py — Spanish forms tidy tests (QA 1260)

@@ -204,6 +204,27 @@ def _noun_form(fr: str) -> str:
     return _elide(f"{definite} {rest}" if definite and rest else fr)
 
 
+_HABER_FORMS = frozenset("he has ha hemos habéis han había habías habíamos habíais habían".split())
+
+
+def _tidy_other(forms: list[dict], lemma: str, pos: str) -> list[dict]:
+    """Spanish: readable labels (pretérito_indefinido -> pretérito indefinido), no
+    compound tense where the prompt asks for simple ones (yo he tenido is no
+    indefinido, QA 1260), and a pronominal verb keeps its pronoun (yo me levanto)."""
+    lexis = current_pack().lexis
+    out = [{"label": f["label"].replace("_", " "), "fr": f["fr"]} for f in forms]
+    if pos != "verb":
+        return out
+    out = [f for f in out if lemma == "haber" or _HABER_FORMS.isdisjoint(f["fr"].lower().split())]
+    if lemma.endswith(lexis.pronominal_suffix):
+        subject, reflexive = lexis.persons[0], lexis.reflexives[0]
+        for f in out:
+            words = f["fr"].split(" ", 1)
+            if words[0] == subject and len(words) == 2 and reflexive not in f["fr"].split():
+                f["fr"] = f"{subject} {reflexive} {words[1]}"
+    return out
+
+
 def tidy_forms(forms: list[dict], fr: str, pos: str) -> list[dict]:
     """Rule-fix a forms list. Also applied on read, so forms stored before these rules
     existed are served corrected without rewriting the row."""
@@ -212,7 +233,7 @@ def tidy_forms(forms: list[dict], fr: str, pos: str) -> list[dict]:
     # Qwen occasionally lapses into Chinese mid-form ("j'吃"); Latin script ends < U+0250.
     forms = [f for f in forms if all(ord(c) < 0x250 for c in f["fr"])]
     if not current_pack().lexis.tidy_forms:  # the rules below are French grammar
-        return forms
+        return _tidy_other(forms, lemma, pos)
     if pos == "adjective":
         return _adjective_forms(forms, lemma) if forms else []
     if pos == "verb":
