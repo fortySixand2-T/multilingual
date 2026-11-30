@@ -1,0 +1,23 @@
+id: es-a2-mock-1
+level: a2
+title: "Práctica de nivel — A2"
+# Timing approximates the real exam structure (scaled for practice).
+# Level practice, not a DELE blueprint: the French A2 tree has no DELF mocks, so
+# there is no DELE A2 twin yet. (DELE A2 itself: comprensión de lectura 60 min,
+# comprensión auditiva 35, expresión e interacción escritas 50; the oral test is
+# 12 min preparation + 12 min with the examiner.)
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-a2-blog-weekend]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-a2-past-holiday]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-a2-weekend, es-write-a2-remote-work]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Cuente sus últimas vacaciones: dónde, con quién y qué hizo."
+      - "Describa su día normal, de la mañana a la noche."

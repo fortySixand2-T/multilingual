@@ -1,0 +1,59 @@
+id: es-read-b1-community-library
+level: b1
+skill: reading
+title: "La biblioteca del barrio"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  La biblioteca municipal abre sus puertas todos los días, excepto los lunes.
+  Ofrece libros, periódicos, películas y acceso gratuito a internet por wifi;
+  también hay una impresora a disposición del público. La inscripción es gratuita
+  para todos los vecinos de la ciudad: basta con presentar un documento de
+  identidad (DNI, NIE o pasaporte) y un certificado de empadronamiento. Cada socio
+  puede llevarse en préstamo hasta cinco documentos durante tres semanas. La
+  biblioteca organiza además actividades: talleres de lectura para niños,
+  conferencias sobre la actualidad y cursos de informática para principiantes. En
+  la sala de prensa se puede leer gratis la suscripción digital a varios diarios.
+  Hay un espacio tranquilo reservado a los estudiantes que quieren trabajar o hacer
+  investigaciones. Desde este año, es posible reservar un documento en línea, en la
+  plataforma de la red de bibliotecas, y recogerlo en el mostrador; un breve
+  tutorial en la página web explica cómo hacerlo, y el buscador del catálogo ha
+  recibido una actualización. La conexión es de banda ancha, y en las mesas se puede
+  enchufar el portátil para cargar la batería. Como no hay altavoz, hay que traer
+  auriculares. Un consejo del personal: haz una copia de seguridad de tus archivos
+  y cierra siempre tu sesión, para evitar cualquier pirateo de tus cuentas. El personal sigue disponible para
+  aconsejar a los visitantes y ayudarles a encontrar lo que buscan. La biblioteca es
+  un lugar de encuentro abierto a todos, gratuito y acogedor.
+questions:
+  - id: es-read-b1-community-library.q1
+    prompt: "¿Qué día está cerrada la biblioteca?"
+    options:
+      - "Los lunes"
+      - "Los domingos"
+      - "Los sábados"
+    answer: "Los lunes"
+    explain: "« abre sus puertas todos los días, excepto los lunes »."
+  - id: es-read-b1-community-library.q2
+    prompt: "¿Qué hace falta para inscribirse?"
+    options:
+      - "Un documento de identidad y un certificado de empadronamiento"
+      - "Pagar una cuota anual"
+      - "Vivir en otra ciudad"
+    answer: "Un documento de identidad y un certificado de empadronamiento"
+    explain: "« basta con presentar un documento de identidad (DNI, NIE o pasaporte) y un certificado de empadronamiento »."
+  - id: es-read-b1-community-library.q3
+    prompt: "¿Cuántos documentos se pueden llevar en préstamo y durante cuánto tiempo?"
+    options:
+      - "Hasta cinco documentos, durante tres semanas"
+      - "Un solo documento, durante un mes"
+      - "Todos los que se quiera, sin límite"
+    answer: "Hasta cinco documentos, durante tres semanas"
+    explain: "« puede llevarse en préstamo hasta cinco documentos durante tres semanas »."
+  - id: es-read-b1-community-library.q4
+    prompt: "¿Qué se puede hacer desde este año?"
+    options:
+      - "Reservar un documento en línea y recogerlo en el mostrador"
+      - "Llevarse libros sin inscribirse"
+      - "Quedarse los libros para siempre"
+    answer: "Reservar un documento en línea y recogerlo en el mostrador"
+    explain: "« Desde este año, es posible reservar un documento en línea … y recogerlo en el mostrador »."

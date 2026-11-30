@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { api, PersonalCard, PersonalEnrichment } from "../api";
 import AudioButton from "../AudioButton";
 import WordDetail from "./WordDetail";
+import { useLanguage } from "../language";
 
 const MAX_MEANING = 255; // the server's limit on a card's meaning
 
@@ -9,6 +10,7 @@ const MAX_MEANING = 255; // the server's limit on a card's meaning
 // IPA, pronunciation — cached server-side, so repeats are instant) → hear it, fix the
 // meaning if needed → add; it's stored and enters the normal review queue.
 export default function MyDeck() {
+  const { name, ui } = useLanguage();
   const [cards, setCards] = useState<PersonalCard[] | null>(null);
   const [error, setError] = useState("");
   const [word, setWord] = useState("");
@@ -83,19 +85,19 @@ export default function MyDeck() {
     <div>
       <h2 style={{ marginBottom: 4 }}>My deck</h2>
       <p className="muted" style={{ marginTop: 0 }}>
-        Your own French words. They join your daily reviews alongside the course vocab.
+        Your own {name} words. They join your daily reviews alongside the course vocab.
       </p>
 
       <div className="card stack" style={{ gap: 10 }}>
         <h3 style={{ margin: 0 }}>➕ Add a word to my deck</h3>
         <div className="muted" style={{ fontSize: 13 }}>
-          1. Type a French word · 2. Check its meaning and hear it · 3. Press <b>Add to my deck</b>
+          1. Type a {name} word · 2. Check its meaning and hear it · 3. Press <b>Add to my deck</b>
         </div>
         <div className="btn-row" style={{ gap: 8 }}>
           <input
             className="text-input"
             style={{ flex: 1 }}
-            placeholder="e.g. épanouissement"
+            placeholder={ui.lookup_example}
             value={word}
             onChange={(e) => setWord(e.target.value)}
             onKeyDown={(e) => e.key === "Enter" && lookup()}

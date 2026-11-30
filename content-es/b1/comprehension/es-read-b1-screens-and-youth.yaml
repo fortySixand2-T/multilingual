@@ -1,0 +1,62 @@
+id: es-read-b1-screens-and-youth
+level: b1
+skill: reading
+title: "Las pantallas, ¿un falso amigo de los adolescentes?"
+time_limit_seconds: 330
+pass_threshold: 0.6
+passage: |
+  Los adolescentes de hoy han crecido con un móvil en la mano. Lo usan para hablar
+  con sus amigos, informarse, divertirse e incluso estudiar: siguen un tutorial,
+  comparten apuntes en una plataforma o buscan en el navegador. Las redes sociales
+  les permiten mantener el contacto y compartir sus aficiones. Pero detrás de esta
+  aparente libertad se esconde una realidad más preocupante. Pasar horas delante de
+  una pantalla reduce el tiempo de sueño, la concentración y a veces las ganas de
+  salir; el sedentarismo aumenta y el bienestar baja. Algunos jóvenes comparan sin
+  parar su vida con la que ven en internet, a menudo idealizada, lo que puede dañar
+  su confianza. Esa vida perfecta no suele parecerse a la real. Los especialistas no piden prohibir las pantallas, sino aprender a
+  usarlas mejor. Fijar límites de tiempo en la configuración del móvil, dejar el
+  cargador fuera del dormitorio, desconectar los datos móviles antes de dormir y
+  dar prioridad a los encuentros reales son algunos consejos sencillos. Los padres
+  también tienen un papel que desempeñar, siempre que den ejemplo. Porque los
+  adultos, tampoco ellos, son siempre razonables con sus propias pantallas.
+questions:
+  - id: es-read-b1-screens-and-youth.q1
+    prompt: "¿Cuál es la idea principal del texto?"
+    options:
+      - "Las pantallas tienen ventajas pero también riesgos que vigilar"
+      - "Hay que prohibir las pantallas a todos los adolescentes"
+      - "Los adolescentes solo usan el móvil para estudiar"
+    answer: "Las pantallas tienen ventajas pero también riesgos que vigilar"
+    explain: "El texto reconoce primero los usos positivos y luego advierte de los peligros."
+  - id: es-read-b1-screens-and-youth.q2
+    prompt: "¿Qué significa la expresión «falso amigo» en el título?"
+    options:
+      - "Algo que parece útil pero puede hacer daño"
+      - "Un amigo que no dice la verdad"
+      - "Un amigo al que solo se conoce por internet"
+    answer: "Algo que parece útil pero puede hacer daño"
+    explain: "El texto muestra que las pantallas parecen útiles (« aparente libertad ») pero tienen riesgos."
+  - id: es-read-b1-screens-and-youth.q3
+    prompt: "¿Por qué comparar la propia vida con la que se ve en internet puede ser un problema?"
+    options:
+      - "Esa vida suele estar idealizada, lo que daña la confianza"
+      - "Hace ganar tiempo"
+      - "Mejora el sueño"
+    answer: "Esa vida suele estar idealizada, lo que daña la confianza"
+    explain: "« comparan sin parar su vida con la que ven en internet, a menudo idealizada, lo que puede dañar su confianza »."
+  - id: es-read-b1-screens-and-youth.q4
+    prompt: "¿Qué aconsejan los especialistas?"
+    options:
+      - "Usar mejor las pantallas en vez de prohibirlas"
+      - "Eliminar todas las redes sociales"
+      - "Dejar a los jóvenes totalmente libres"
+    answer: "Usar mejor las pantallas en vez de prohibirlas"
+    explain: "« no piden prohibir las pantallas, sino aprender a usarlas mejor »."
+  - id: es-read-b1-screens-and-youth.q5
+    prompt: "¿Qué da a entender la última frase del texto?"
+    options:
+      - "Los adultos también deberían vigilar su propio uso de las pantallas"
+      - "Los adultos nunca usan pantallas"
+      - "El problema solo afecta a los niños"
+    answer: "Los adultos también deberían vigilar su propio uso de las pantallas"
+    explain: "« los adultos, tampoco ellos, son siempre razonables » implica que deben dar ejemplo."

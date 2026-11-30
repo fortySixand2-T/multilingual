@@ -33,7 +33,7 @@ class FakeRouter:
         self.calls: list[dict] = []
 
     def run(self, profile, *, system, messages, **kw):
-        self.calls.append({"profile": profile, "messages": messages})
+        self.calls.append({"profile": profile, "messages": messages, "system": system})
         return LLMResult(
             text=json.dumps(self.payload),
             provider="ollama",
@@ -364,3 +364,91 @@ def test_accentless_word_with_several_spellings_asks_the_model_which(monkeypatch
     assert llm is not None  # the call is billed
     result, _ = _run(E.enrich(None, "peche", headword=_headword))
     assert (result.fr, result.en) == ("péché", "sin")
+
+
+# --- Spanish (the pack's lexis and es_* tables) --------------------------------
+
+_ENTRIES, _SPELLINGS = dictionary._entries, dictionary._spellings
+
+
+@pytest.fixture
+def es_dictionary(spanish, monkeypatch):
+    """The Spanish pack with its real dictionary, not the model-only stub."""
+    monkeypatch.setattr(dictionary, "_entries", _ENTRIES)
+    monkeypatch.setattr(dictionary, "_spellings", _SPELLINGS)
+    return spanish
+
+
+def test_spanish_articles_and_the_feminine_el(spanish):
+    assert [E.strip_leading_article(w) for w in ("el perro", "las casas", "una mesa")] == [
+        "perro",
+        "casas",
+        "mesa",
+    ]
+    assert E.strip_leading_article("le chien") == "le chien"  # French articles aren't Spanish
+    assert (E.article_gender("el perro"), E.article_gender("la casa")) == ("m", "f")
+    assert E.article_gender("el agua") == "" and E.article_gender("el hacha") == ""
+    assert E.gender_table().get("agua") == "f"
+
+
+def test_spanish_suffix_gender(spanish):
+    words = ("canción", "ciudad", "turismo", "viaje")
+    assert [E.suffix_gender(w) for w in words] == ["f", "f", "m", "m"]
+    assert E.suffix_gender("problema") == "" and E.suffix_gender("information") == ""
+
+
+def test_spanish_el_agua_is_feminine(es_dictionary):
+    result, llm = _run(E.enrich(None, "el agua", table=E.gender_table()))
+    assert (result.fr, result.en, result.gender, llm) == ("agua", "water, body of water", "f", None)
+
+
+def test_spanish_respell_puts_accents_but_keeps_words(spanish):
+    from app.content import lexicon
+
+    assert (lexicon.respell("arbol"), lexicon.respell("cancion")) == ("árbol", "canción")
+    # each is a word of its own beside its accented twin (sí, tú, más, él, año)
+    words = ("si", "tu", "mas", "el", "ano")
+    assert [lexicon.respell(w) for w in words] == list(words)
+    assert lexicon.fold("año") == "año" and lexicon.fold("canción") == "cancion"
+    assert lexicon.respell("boeuf") == "boeuf"  # no French œ
+
+
+def test_spanish_forms_singular_note_and_pos(spanish):
+    from app.content import lexicon
+
+    assert lexicon.singular("casas") == "casa"
+    assert lexicon.singular("vacaciones") == "vacaciones"  # a plural word of its own
+    assert (lexicon.form_note("buenas"), lexicon.form_note("grandes")) == ("f. pl.", "pl.")
+
+
+def test_spanish_proposal_asks_in_spanish(spanish):
+    router = FakeRouter({"fr": "zarigüeya", "en": ["opossum"], "pos": "noun", "gender": "f"})
+    result, _ = _run(E.enrich(router, "zarigüeya"))
+    call = router.calls[0]
+    assert call["messages"][0].content == "Spanish word: zarigüeya"
+    assert "arbol -> árbol, cancion -> canción" in call["system"]
+    assert "French" not in call["system"]
+    assert (result.en, result.gender) == ("opossum", "f")
+
+
+def test_french_proposal_prompt_is_unchanged():
+    router = FakeRouter({"en": "x", "pos": "noun"})
+    _run(E.propose(router, "zorglub"))
+    call = router.calls[0]
+    assert call["messages"][0].content == "French word: zorglub"
+    assert call["system"].startswith("You are a French-English lexicographer.")
+    assert call["system"].endswith('If unsure of gender, use "".')
+
+
+# --- Spanish: a word the lexicon lacks is no Spanish word (QA 1258) ----------
+
+
+def test_spanish_refuses_a_word_the_lexicon_does_not_know(spanish):
+    guess = {"en": "house", "pos": "noun", "gender": "f"}
+    assert _run(E.enrich(FakeRouter(guess), "fromage"))[0] is None
+    assert _run(E.enrich(FakeRouter(guess), "bonjour"))[0] is None
+    assert _run(E.enrich(FakeRouter(guess), "casa"))[0].en == "house"
+
+
+def test_french_still_glosses_a_word_the_lexicon_lacks():
+    assert _run(E.enrich(FakeRouter({"en": "thing", "pos": "noun"}), "zxqwv"))[0].en == "thing"

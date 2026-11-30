@@ -1,0 +1,39 @@
+id: es-immigration-b1-02
+title: "Permits and integration"
+grammar_point: "el relativo donde: el país donde vivo"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [es_nacionalidad, es_visado, es_permiso_de_trabajo, es_integracion]
+pass_threshold: 8.0
+exercises:
+  - id: es-immigration-b1-02.e1
+    type: mcq
+    prompt: "“Es el país ___ obtuve el visado.” (where)"
+    options: ["donde", "que", "quien"]
+    answer: "donde"
+    explain: "donde = where (relative): el país donde vivo."
+
+  - id: es-immigration-b1-02.e2
+    type: translate
+    prompt: "Translate: “the work permit”"
+    answer: "el permiso de trabajo"
+    accept: ["permiso de trabajo"]
+
+  - id: es-immigration-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/nacionalidad-es.mp3
+    answer: "nacionalidad"
+    prompt: "Type the word you hear."
+
+  - id: es-immigration-b1-02.e4
+    type: word_bank
+    prompt: "Build: “The city where integration is easier.”"
+    tokens: ["La", "ciudad", "donde", "la", "integración", "es", "más", "fácil", "quien"]
+    answer: ["La", "ciudad", "donde", "la", "integración", "es", "más", "fácil"]
+
+  - id: es-immigration-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["la nacionalidad", "nationality"]
+      - ["el visado", "visa"]
+      - ["la integración", "integration"]

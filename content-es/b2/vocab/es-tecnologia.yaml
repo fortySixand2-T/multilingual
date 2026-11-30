@@ -1,0 +1,159 @@
+- id: es_aprendizaje_automatico
+  es: el aprendizaje automático
+  ipa: el apɾendiˈθaxe awtoˈmatiko
+  en: machine learning
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_sesgo
+  es: el sesgo
+  ipa: el ˈsesgo
+  en: bias
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_anonimizacion
+  es: la anonimización
+  ipa: la anonimiθaˈθjon
+  en: anonymization
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_cifrado
+  es: el cifrado
+  ipa: el θiˈfɾado
+  en: encryption
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_soberania_digital
+  es: la soberanía digital
+  ipa: la sobeɾaˈnia dixiˈtal
+  en: digital sovereignty
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_obsolescencia_programada
+  es: la obsolescencia programada
+  ipa: la obsolesˈθenθja pɾogɾaˈmada
+  en: planned obsolescence
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_interoperabilidad
+  es: la interoperabilidad
+  ipa: la inteɾopeɾabiliˈdad
+  en: interoperability
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_despliegue
+  es: el despliegue
+  ipa: el desˈpljege
+  en: rollout
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_prototipo
+  es: el prototipo
+  ipa: el pɾotoˈtipo
+  en: prototype
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_patente
+  es: la patente
+  ipa: la paˈtente
+  en: patent
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_software_libre
+  es: el software libre
+  ipa: el ˈsoftweɾ ˈlibɾe
+  en: "free software, open-source software"
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_brecha_digital
+  es: la brecha digital
+  ipa: la ˈbɾetʃa dixiˈtal
+  en: digital divide
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_rastro_digital
+  es: el rastro digital
+  ipa: el ˈrastɾo dixiˈtal
+  en: "digital footprint, digital trail"
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_auge
+  es: el auge
+  ipa: el ˈawxe
+  en: "boom, rapid growth"
+  gender: m
+  pos: noun
+  tags: [technology]
+
+- id: es_moderacion_de_contenidos
+  es: la moderación de contenidos
+  ipa: la modeɾaˈθjon de konteˈnidos
+  en: content moderation
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_hiperconexion
+  es: la hiperconexión
+  ipa: la ipeɾkonekˈsjon
+  en: hyperconnectivity
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_computacion_en_la_nube
+  es: la computación en la nube
+  ipa: la komputaˈθjon en la ˈnube
+  en: cloud computing
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_explotacion_de_datos
+  es: la explotación de datos
+  ipa: la eksplotaˈθjon de ˈdatos
+  en: data exploitation
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_transparencia
+  es: la transparencia
+  ipa: la tɾanspaˈɾenθja
+  en: transparency
+  gender: f
+  pos: noun
+  tags: [technology]
+
+- id: es_cautela
+  es: la cautela
+  ipa: la kawˈtela
+  en: "caution, wariness"
+  gender: f
+  pos: noun
+  tags: [technology]

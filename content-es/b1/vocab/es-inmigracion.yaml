@@ -1,0 +1,307 @@
+- id: es_inmigracion
+  es: la inmigración
+  ipa: la inmigɾaˈθjon
+  en: immigration
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_inmigrante
+  es: el inmigrante
+  ipa: el inmiˈgɾante
+  en: "immigrant (el/la inmigrante)"
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_residencia
+  es: la residencia
+  ipa: la resiˈdenθja
+  en: residence
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_ciudadania
+  es: la ciudadanía
+  ipa: la θjudadaˈnia
+  en: citizenship
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_nacionalidad
+  es: la nacionalidad
+  ipa: la naθjonaliˈdad
+  en: nationality
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_visado
+  es: el visado
+  ipa: el biˈsado
+  en: "visa (Latin America: la visa)"
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_permiso_de_trabajo
+  es: el permiso de trabajo
+  ipa: el peɾˈmiso de tɾaˈbaxo
+  en: work permit
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_integracion
+  es: la integración
+  ipa: la integɾaˈθjon
+  en: integration
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_tramite
+  es: el trámite
+  ipa: el ˈtɾamite
+  en: "procedure, formality, paperwork step"
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_formulario
+  es: el formulario
+  ipa: el foɾmuˈlaɾjo
+  en: form
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_administracion
+  es: la administración
+  ipa: la administɾaˈθjon
+  en: administration
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_naturalizacion
+  es: la naturalización
+  ipa: la natuɾaliθaˈθjon
+  en: naturalisation
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_refugiado
+  es: el refugiado
+  ipa: el refuˈxjado
+  en: refugee
+  gender: mf
+  fem: la refugiada
+  fem_ipa: la refuˈxjada
+  pos: noun
+  tags: [immigration]
+
+- id: es_acogida
+  es: la acogida
+  ipa: la akoˈxida
+  en: "welcome, reception (of newcomers)"
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_adaptacion
+  es: la adaptación
+  ipa: la adaptaˈθjon
+  en: "settling in, adjustment"
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_solicitud
+  es: la solicitud
+  ipa: la soliθiˈtud
+  en: "application, request"
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_patrocinio
+  es: el patrocinio
+  ipa: el patɾoˈθinjo
+  en: sponsorship
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_estatus
+  es: el estatus
+  ipa: el esˈtatus
+  en: status
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_tarjeta_de_residencia
+  es: la tarjeta de residencia
+  ipa: la taɾˈxeta de resiˈdenθja
+  en: residence card
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_solicitante_de_asilo
+  es: el solicitante de asilo
+  ipa: el soliθiˈtante de aˈsilo
+  en: "asylum seeker (el/la solicitante)"
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_admision_a_tramite
+  es: la admisión a trámite
+  ipa: la admiˈsjon a ˈtɾamite
+  en: "acceptance for processing (of a file)"
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_requisito
+  es: el requisito
+  ipa: el rekiˈsito
+  en: "requirement, eligibility criterion"
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_biometria
+  es: la biometría
+  ipa: la bjomeˈtɾia
+  en: biometrics
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_huellas_dactilares
+  es: las huellas dactilares
+  ipa: las ˈweʝas daktiˈlaɾes
+  en: fingerprints
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_antecedentes_penales
+  es: los antecedentes penales
+  ipa: los anteθeˈdentes peˈnales
+  en: criminal record
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_empadronamiento
+  es: el empadronamiento
+  ipa: el empadɾonaˈmjento
+  en: "registration on the town census (Spain: el padrón)"
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_fiador
+  es: el fiador
+  ipa: el fjaˈdoɾ
+  en: "guarantor, sponsor"
+  gender: mf
+  fem: la fiadora
+  fem_ipa: la fjaˈdoɾa
+  pos: noun
+  tags: [immigration]
+
+- id: es_reagrupacion_familiar
+  es: la reagrupación familiar
+  ipa: la reagɾupaˈθjon famiˈljaɾ
+  en: family reunification
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_trabajador_cualificado
+  es: el trabajador cualificado
+  ipa: el tɾabaxaˈdoɾ kwalifiˈkado
+  en: "skilled worker (Latin America: calificado)"
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_homologacion_de_titulos
+  es: la homologación de títulos
+  ipa: la omologaˈθjon de ˈtitulos
+  en: recognition of foreign degrees
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_convalidacion
+  es: la convalidación
+  ipa: la konbalidaˈθjon
+  en: "recognition of prior study, credit transfer"
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_permiso_de_residencia
+  es: el permiso de residencia
+  ipa: el peɾˈmiso de resiˈdenθja
+  en: residence permit
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_renovacion
+  es: la renovación
+  ipa: la renobaˈθjon
+  en: renewal
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_vencimiento
+  es: el vencimiento
+  ipa: el benθiˈmjento
+  en: "expiry (of a document)"
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_denegacion
+  es: la denegación
+  ipa: la denegaˈθjon
+  en: "refusal (of an application)"
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_tiempo_de_tramitacion
+  es: el tiempo de tramitación
+  ipa: el ˈtjempo de tɾamitaˈθjon
+  en: processing time
+  gender: m
+  pos: noun
+  tags: [immigration]
+
+- id: es_tasas
+  es: las tasas
+  ipa: las ˈtasas
+  en: "official fees (pagar las tasas = to pay the application fee)"
+  gender: f
+  pos: noun
+  tags: [immigration]
+
+- id: es_residencia_temporal
+  es: la residencia temporal
+  ipa: la resiˈdenθja tempoˈɾal
+  en: temporary residence
+  gender: f
+  pos: noun
+  tags: [immigration]

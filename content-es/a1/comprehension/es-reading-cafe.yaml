@@ -1,0 +1,20 @@
+id: es-read-cafe-01
+level: a1
+skill: reading
+title: "En la cafetería"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  Marta entra en una cafetería. Dice: «Buenos días, un café, por favor».
+  El camarero responde: «Claro, señora. ¿Con azúcar?». Marta dice: «No, gracias».
+questions:
+  - id: es-read-cafe-01.q1
+    prompt: "¿Dónde está Marta?"
+    options: ["En una cafetería", "En casa", "En el parque"]
+    answer: "En una cafetería"
+    explain: "« Marta entra en una cafetería » — she enters a café."
+  - id: es-read-cafe-01.q2
+    prompt: "¿Quiere azúcar?"
+    options: ["Sí", "No", "No se sabe"]
+    answer: "No"
+    explain: "She answers « No, gracias » when offered sugar."

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useAuth } from "../auth";
+import { useLanguage } from "../language";
 
 // A ?invite=<token> link (e.g. /signup?invite=abc123) prefills the code and opens
 // signup, so a shared invite link is one click to the right form.
@@ -7,6 +8,7 @@ const inviteFromUrl = new URLSearchParams(window.location.search).get("invite") 
 
 export default function Login() {
   const { login, signup } = useAuth();
+  const { ui } = useLanguage();
   const [mode, setMode] = useState<"login" | "signup">(inviteFromUrl ? "signup" : "login");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -32,7 +34,7 @@ export default function Login() {
   return (
     <div className="auth-wrap">
       <form className="card auth-card" onSubmit={submit}>
-        <h1>🍁 TEF Prep</h1>
+        <h1>{ui.brand_mark} {ui.brand}</h1>
         <p className="muted center" style={{ marginTop: -8 }}>
           {mode === "login" ? "Welcome back." : "Join your study group."}
         </p>

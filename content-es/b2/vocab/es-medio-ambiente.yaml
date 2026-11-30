@@ -1,0 +1,280 @@
+- id: es_transicion_energetica
+  es: la transición energética
+  ipa: la tɾansiˈθjon eneɾˈxetika
+  en: energy transition
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_cambio_climatico
+  es: el cambio climático
+  ipa: el ˈkambjo kliˈmatiko
+  en: climate change
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_efecto_invernadero
+  es: el efecto invernadero
+  ipa: el eˈfekto inbeɾnaˈdeɾo
+  en: greenhouse effect
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_renovable
+  es: renovable
+  ipa: renoˈbable
+  en: renewable
+  pos: adjective
+  tags: [environment]
+
+- id: es_sostenibilidad
+  es: la sostenibilidad
+  ipa: la sostenibiliˈdad
+  en: sustainability
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_deforestacion
+  es: la deforestación
+  ipa: la defoɾestaˈθjon
+  en: deforestation
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_pesticida
+  es: el pesticida
+  ipa: el pestiˈθida
+  en: pesticide
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_sobreconsumo
+  es: el sobreconsumo
+  ipa: el sobɾekonˈsumo
+  en: overconsumption
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_sobriedad
+  es: la sobriedad
+  ipa: la sobɾjeˈdad
+  en: "restraint, frugality (la sobriedad energética = energy restraint)"
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_extincion
+  es: la extinción
+  ipa: la ekstinˈθjon
+  en: extinction
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_contaminador
+  es: el contaminador
+  ipa: el kontaminaˈdoɾ
+  en: polluter
+  gender: mf
+  fem: la contaminadora
+  fem_ipa: la kontaminaˈdoɾa
+  pos: noun
+  tags: [environment]
+
+- id: es_activismo
+  es: el activismo
+  ipa: el aktiˈbismo
+  en: activism
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_catastrofe
+  es: la catástrofe
+  ipa: la kaˈtastɾofe
+  en: "disaster, catastrophe"
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_sequia
+  es: la sequía
+  ipa: la seˈkia
+  en: drought
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_inundacion
+  es: la inundación
+  ipa: la inundaˈθjon
+  en: flood
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_viaje_compartido
+  es: el viaje compartido
+  ipa: el ˈbjaxe kompaɾˈtido
+  en: "ride-sharing, carpooling"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_compostaje
+  es: el compostaje
+  ipa: el komposˈtaxe
+  en: composting
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_energia_limpia
+  es: la energía limpia
+  ipa: la eneɾˈxia ˈlimpja
+  en: "clean energy, green energy"
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_dioxido_de_carbono
+  es: el dióxido de carbono
+  ipa: el ˈdjoksido de kaɾˈbono
+  en: "carbon dioxide (CO2)"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_neutralidad_de_carbono
+  es: la neutralidad de carbono
+  ipa: la newtɾaliˈdad de kaɾˈbono
+  en: carbon neutrality
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_mitigacion
+  es: la mitigación
+  ipa: la mitigaˈθjon
+  en: mitigation
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_agua_potable
+  es: el agua potable
+  ipa: el ˈagwa poˈtable
+  en: drinking water
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_cuenca_hidrografica
+  es: la cuenca hidrográfica
+  ipa: la ˈkwenka idɾoˈgɾafika
+  en: "river basin, watershed"
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_humedal
+  es: el humedal
+  ipa: el umeˈdal
+  en: wetland
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_area_protegida
+  es: el área protegida
+  ipa: el ˈaɾea pɾoteˈxida
+  en: protected area
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_reforestacion
+  es: la reforestación
+  ipa: la refoɾestaˈθjon
+  en: reforestation
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_combustible_fosil
+  es: el combustible fósil
+  ipa: el kombusˈtible ˈfosil
+  en: fossil fuel
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_energia_hidroelectrica
+  es: la energía hidroeléctrica
+  ipa: la eneɾˈxia idɾoeˈlektɾika
+  en: hydroelectric power
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_aerogenerador
+  es: el aerogenerador
+  ipa: el aeɾoxeneɾaˈdoɾ
+  en: wind turbine
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_geotermia
+  es: la geotermia
+  ipa: la xeoˈteɾmja
+  en: geothermal energy
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_envase_retornable
+  es: el envase retornable
+  ipa: el enˈbase retoɾˈnable
+  en: "returnable (deposit) container"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_vertedero
+  es: el vertedero
+  ipa: el beɾteˈdeɾo
+  en: "landfill (site)"
+  gender: m
+  pos: noun
+  tags: [environment]
+
+- id: es_valorizacion
+  es: la valorización
+  ipa: la baloɾiθaˈθjon
+  en: "recovery, repurposing (of waste)"
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_isla_de_calor
+  es: la isla de calor
+  ipa: la ˈisla de kaˈloɾ
+  en: heat island
+  gender: f
+  pos: noun
+  tags: [environment]
+
+- id: es_permafrost
+  es: el permafrost
+  ipa: el peɾmaˈfɾost
+  en: permafrost
+  gender: m
+  pos: noun
+  tags: [environment]

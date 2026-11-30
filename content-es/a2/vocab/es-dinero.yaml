@@ -1,0 +1,151 @@
+- id: es_cartera
+  es: la cartera
+  ipa: la kaɾˈteɾa
+  en: wallet
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_moneda
+  es: la moneda
+  ipa: la moˈneda
+  en: coin
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_cuenta_bancaria
+  es: la cuenta bancaria
+  ipa: la ˈkwenta banˈkaɾja
+  en: bank account
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_ventanilla
+  es: la ventanilla
+  ipa: la bentaˈniʝa
+  en: "counter, teller window"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_cajero_automatico
+  es: el cajero automático
+  ipa: el kaˈxeɾo awtoˈmatiko
+  en: "ATM, cash machine"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_efectivo
+  es: el efectivo
+  ipa: el efekˈtibo
+  en: cash (pagar en efectivo)
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_cheque
+  es: el cheque
+  ipa: el ˈtʃeke
+  en: cheque
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_costar
+  es: costar
+  ipa: kosˈtaɾ
+  en: to cost
+  pos: verb
+  tags: [money]
+
+- id: es_gastar
+  es: gastar
+  ipa: gasˈtaɾ
+  en: to spend
+  pos: verb
+  tags: [money]
+
+- id: es_ahorrar
+  es: ahorrar
+  ipa: aoˈraɾ
+  en: to save (money)
+  pos: verb
+  tags: [money]
+
+- id: es_pedir_prestado
+  es: pedir prestado
+  ipa: peˈdiɾ pɾesˈtado
+  en: to borrow
+  pos: phrase
+  tags: [money]
+
+- id: es_prestar
+  es: prestar
+  ipa: pɾesˈtaɾ
+  en: to lend
+  pos: verb
+  tags: [money]
+
+- id: es_reembolsar
+  es: reembolsar
+  ipa: reembolˈsaɾ
+  en: "to pay back, to refund"
+  pos: verb
+  tags: [money]
+
+- id: es_impuesto
+  es: el impuesto
+  ipa: el imˈpwesto
+  en: tax
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_tarifa
+  es: la tarifa
+  ipa: la taˈɾifa
+  en: "rate, fare"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_descuento
+  es: el descuento
+  ipa: el desˈkwento
+  en: discount
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_factura
+  es: la factura
+  ipa: la fakˈtuɾa
+  en: "bill, invoice"
+  gender: f
+  pos: noun
+  tags: [money]
+
+- id: es_gastos
+  es: los gastos
+  ipa: los ˈgastos
+  en: "expenses, costs"
+  gender: m
+  pos: noun
+  tags: [money]
+
+- id: es_rico
+  es: rico
+  ipa: ˈriko
+  en: rich
+  pos: adjective
+  tags: [money]
+
+- id: es_pobre
+  es: pobre
+  ipa: ˈpobɾe
+  en: poor
+  pos: adjective
+  tags: [money]

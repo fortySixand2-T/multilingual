@@ -1,0 +1,19 @@
+id: es-mock-3
+level: a1
+title: "Práctica de nivel — A1 (3)"
+# Third blueprint — everyday errands & seasons, exercising the newer writing tasks.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-schedule]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-shopping]
+  - skill: writing
+    time_limit_seconds: 1500
+    writing_task_ids: [es-write-a-shopping, es-write-a1-form-gym]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Usted hace la compra en el mercado. Pregunte al vendedor los precios y las cantidades."
+      - "¿Cuál es su estación favorita? Describa el tiempo que hace y lo que le gusta hacer."

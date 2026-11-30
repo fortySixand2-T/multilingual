@@ -1,0 +1,59 @@
+id: es-restaurant-02
+title: "The courses of a meal"
+grammar_point: "« quisiera » + noun"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [es_mesa, es_plato, es_primer_plato, es_postre, es_bebida, es_mantequilla, es_sal, es_pimienta, es_ensalada, es_fruta, es_platano, es_tomate, es_pastel]
+pass_threshold: 8.0
+exercises:
+  - id: es-restaurant-02.e1
+    type: mcq
+    prompt: "“el postre” is…"
+    options: ["the dessert", "the starter", "the drink"]
+    answer: "the dessert"
+    explain: "el primer plato → el segundo plato → el postre."
+
+  - id: es-restaurant-02.e2
+    type: translate
+    prompt: "Translate: “a table for two”"
+    answer: "una mesa para dos"
+    accept: ["mesa para dos"]
+
+  - id: es-restaurant-02.e3
+    type: listen_type
+    audio_ref: a1/audio/ensalada-es.mp3
+    answer: ensalada
+    prompt: "Type the word you hear."
+
+  - id: es-restaurant-02.e4
+    type: word_bank
+    prompt: "Build: “I would like a drink.”"
+    tokens: [Quisiera, una, bebida, un]
+    answer: [Quisiera, una, bebida]
+
+  - id: es-restaurant-02.e5
+    type: match_pairs
+    pairs:
+      - ["el primer plato", "the first course"]
+      - ["el plato", "the dish"]
+      - ["el postre", dessert]
+
+  - id: es-restaurant-02.e6
+    type: match_pairs
+    pairs:
+      - ["la sal", salt]
+      - ["la pimienta", pepper]
+      - ["la mantequilla", butter]
+
+  - id: es-restaurant-02.e7
+    type: match_pairs
+    pairs:
+      - ["la fruta", fruit]
+      - ["el plátano", banana]
+      - ["el tomate", tomato]
+
+  - id: es-restaurant-02.e8
+    type: word_bank
+    prompt: "Build: “I would like the cake for dessert.”"
+    tokens: [Quisiera, el, pastel, de, postre, la]
+    answer: [Quisiera, el, pastel, de, postre]

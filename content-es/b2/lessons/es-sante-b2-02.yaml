@@ -1,0 +1,46 @@
+id: es-sante-b2-02
+title: "Care & the pronoun « dont »"
+grammar_point: "el relativo posesivo cuyo / cuya y lo que"
+grammar_category: "Pronouns"
+est_minutes: 8
+new_vocab: [es_personal_sanitario, es_remedio, es_curacion, es_sintoma, es_contagio, es_nutricion]
+pass_threshold: 8.0
+exercises:
+  - id: es-sante-b2-02.e1
+    type: mcq
+    prompt: "“Es un paciente ___ síntomas han desaparecido.” (…whose symptoms have gone.)"
+    options: ["cuyos", "cuyo", "que sus"]
+    answer: "cuyos"
+    explain: "cuyo agrees with the thing possessed, not the owner: cuyos síntomas. Never *que sus."
+
+  - id: es-sante-b2-02.e2
+    type: translate
+    prompt: "Translate: “healthcare staff”"
+    answer: "el personal sanitario"
+    accept: ["personal sanitario"]
+
+  - id: es-sante-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/contagio-es.mp3
+    answer: "contagio"
+    prompt: "Type the word you hear."
+
+  - id: es-sante-b2-02.e4
+    type: word_bank
+    prompt: "Build: “This is exactly what I was talking about.”"
+    tokens: ["Es", "exactamente", "de", "lo", "que", "hablaba", "cuyo"]
+    answer: ["Es", "exactamente", "de", "lo", "que", "hablaba"]
+
+  - id: es-sante-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la curación", "recovery"]
+      - ["el síntoma", "symptom"]
+      - ["la nutrición", "nutrition"]
+
+  - id: es-sante-b2-02.e6
+    type: mcq
+    prompt: "“El remedio ___ eficacia nadie discute está agotado.” (The remedy whose effectiveness…)"
+    options: ["cuya", "cuyo", "que su"]
+    answer: "cuya"
+    explain: "cuya agrees with la eficacia (feminine)."

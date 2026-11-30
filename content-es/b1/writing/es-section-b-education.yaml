@@ -1,0 +1,13 @@
+id: es-write-b1-education
+level: b1
+section: B
+title: "¿Estudios universitarios o formación profesional?"
+min_words: 180
+max_words: 300
+prompt: |
+  Después del bachillerato, algunas personas eligen largos estudios
+  universitarios, mientras que otras prefieren una formación profesional más
+  corta. En tu opinión, ¿cuál es la mejor opción para tener éxito en la vida
+  profesional? Da tu opinión en un texto argumentativo y justifícala con
+  ejemplos concretos.
+target_vocab: [es_formacion, es_estudios, es_titulacion, es_aprendizaje, es_conocimiento]

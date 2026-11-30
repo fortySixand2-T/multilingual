@@ -1,0 +1,75 @@
+id: es-medias-b2-01
+title: "Media & credibility"
+grammar_point: "citar la fuente: según, de acuerdo con, al parecer"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_deontologia, es_linea_editorial, es_redaccion, es_portada, es_editorial, es_columna, es_periodismo_de_investigacion, es_verificacion_de_datos, es_sensacionalismo, es_tratamiento_informativo, es_cobertura_mediatica, es_pluralismo, es_independencia, es_suscriptor, es_audiencia_televisiva, es_viralidad, es_polarizacion, es_burbuja_informativa, es_contraste_de_fuentes, es_credibilidad]
+pass_threshold: 8.0
+exercises:
+  - id: es-medias-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["la deontología", "professional ethics"]
+      - ["la línea editorial", "editorial stance"]
+      - ["la redacción", "newsroom"]
+      - ["la portada", "front page"]
+      - ["el editorial", "editorial"]
+
+  - id: es-medias-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["el periodismo de investigación", "investigative journalism"]
+      - ["la verificación de datos", "fact-checking"]
+      - ["el contraste de fuentes", "cross-checking"]
+      - ["la credibilidad", "credibility"]
+      - ["el pluralismo", "pluralism"]
+
+  - id: es-medias-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["el sensacionalismo", "sensationalism"]
+      - ["la burbuja informativa", "filter bubble"]
+      - ["la viralidad", "virality"]
+      - ["la polarización", "polarization"]
+      - ["la audiencia televisiva", "TV ratings"]
+
+  - id: es-medias-b2-01.e4
+    type: mcq
+    prompt: "“___ el periódico, la reforma se aplazará.”"
+    options: ["Según", "A pesar de", "Sin embargo"]
+    answer: "Según"
+    explain: "según / de acuerdo con + source = according to; al parecer = apparently."
+
+  - id: es-medias-b2-01.e5
+    type: mcq
+    prompt: "A story on “la portada” is…"
+    options: ["on the front page", "in the opinion section", "behind a paywall"]
+    answer: "on the front page"
+    explain: "la portada = the front page; salir en portada = to make the front page."
+
+  - id: es-medias-b2-01.e6
+    type: word_bank
+    prompt: "Build: “this information must be cross-checked”"
+    tokens: ["Hay", "que", "contrastar", "esta", "información", "contrasta"]
+    answer: ["Hay", "que", "contrastar", "esta", "información"]
+
+  - id: es-medias-b2-01.e7
+    type: translate
+    prompt: "Translate: “fact-checking”"
+    answer: "la verificación de datos"
+    accept: ["verificación de datos"]
+
+  - id: es-medias-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/deontologia-es.mp3
+    answer: "deontología"
+    prompt: "Type the word you hear."
+
+  - id: es-medias-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["la columna", "column"]
+      - ["el tratamiento informativo", "news coverage"]
+      - ["la cobertura mediática", "media coverage"]
+      - ["la independencia", "independence"]
+      - ["el suscriptor", "subscriber"]

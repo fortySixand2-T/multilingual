@@ -1,0 +1,75 @@
+id: es-verbes-b1-02
+title: "Procedures & recounting"
+grammar_point: "los verbos pronominales en los trámites: inscribirse, quejarse, darse cuenta"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 9
+new_vocab: [es_inscribirse, es_informarse, es_quejarse, es_apanarse, es_encargarse_de, es_darse_cuenta, es_acostumbrarse_a, es_acordarse_de, es_desconfiar_de, es_disculparse, es_mudarse, es_arreglar, es_rellenar, es_localizar, es_alquilar, es_relatar, es_describir, es_comparar, es_fijarse_en, es_aconsejar]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbes-b1-02.e1
+    type: match_pairs
+    pairs:
+      - ["inscribirse", "to register"]
+      - ["informarse", "to find out"]
+      - ["quejarse", "to complain"]
+      - ["apañarse", "to manage"]
+      - ["encargarse de", "to take care of"]
+
+  - id: es-verbes-b1-02.e2
+    type: match_pairs
+    pairs:
+      - ["darse cuenta", "to realise"]
+      - ["acostumbrarse a", "to get used to"]
+      - ["acordarse de", "to remember"]
+      - ["desconfiar de", "to be wary of"]
+      - ["disculparse", "to apologise"]
+
+  - id: es-verbes-b1-02.e3
+    type: match_pairs
+    pairs:
+      - ["mudarse", "to move house"]
+      - ["arreglar", "to sort out"]
+      - ["rellenar", "to fill in"]
+      - ["localizar", "to reach"]
+      - ["alquilar", "to rent"]
+
+  - id: es-verbes-b1-02.e4
+    type: match_pairs
+    pairs:
+      - ["relatar", "to recount"]
+      - ["describir", "to describe"]
+      - ["comparar", "to compare"]
+      - ["fijarse en", "to notice"]
+      - ["aconsejar", "to advise"]
+
+  - id: es-verbes-b1-02.e5
+    type: mcq
+    prompt: "“Ayer ___ en el curso de español.” (I signed up)"
+    options: ["me inscribí", "inscribí", "me inscribo"]
+    answer: "me inscribí"
+    explain: "inscribirse is pronominal: me inscribí."
+
+  - id: es-verbes-b1-02.e6
+    type: mcq
+    prompt: "“¿Te ___ de mi nombre?” (remember)"
+    options: ["acuerdas", "recuerdas", "acuerda"]
+    answer: "acuerdas"
+    explain: "acordarse de = to remember: ¿te acuerdas de…?"
+
+  - id: es-verbes-b1-02.e7
+    type: word_bank
+    prompt: "Build: “I can't get used to the cold.”"
+    tokens: ["No", "consigo", "acostumbrarme", "al", "frío", "acostumbro"]
+    answer: ["No", "consigo", "acostumbrarme", "al", "frío"]
+
+  - id: es-verbes-b1-02.e8
+    type: translate
+    prompt: "Translate: “to complain”"
+    answer: "quejarse"
+    accept: ["quejarse de"]
+
+  - id: es-verbes-b1-02.e9
+    type: listen_type
+    audio_ref: b1/audio/mudarse-es.mp3
+    answer: "mudarse"
+    prompt: "Type the word you hear."

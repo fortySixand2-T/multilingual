@@ -1,0 +1,74 @@
+id: es-psychologie-b2-01
+title: "Mind & wellbeing"
+grammar_point: "el subjuntivo tras la emoción y la duda (me alegra que…, dudo que…)"
+grammar_category: "Subjunctive"
+est_minutes: 8
+new_vocab: [es_ansiedad, es_depresion, es_desgaste_profesional, es_resiliencia, es_autoestima, es_empatia, es_terapia, es_psicologo, es_trastorno, es_fobia, es_negacion, es_emocion, es_comportamiento, es_percepcion, es_conciencia, es_inconsciente, es_trauma, es_carga_mental, es_atencion_plena, es_afrontamiento]
+pass_threshold: 8.0
+exercises:
+  - id: es-psychologie-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["la ansiedad", "anxiety"]
+      - ["la depresión", "depression"]
+      - ["el desgaste profesional", "burnout"]
+      - ["la resiliencia", "resilience"]
+      - ["la autoestima", "self-esteem"]
+
+  - id: es-psychologie-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["la empatía", "empathy"]
+      - ["la terapia", "therapy"]
+      - ["el trastorno", "disorder"]
+      - ["la fobia", "phobia"]
+      - ["la negación", "denial"]
+
+  - id: es-psychologie-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["el comportamiento", "behaviour"]
+      - ["el trauma", "trauma"]
+      - ["la carga mental", "mental load"]
+      - ["la atención plena", "mindfulness"]
+      - ["el inconsciente", "the unconscious"]
+
+  - id: es-psychologie-b2-01.e4
+    type: mcq
+    prompt: "“Dudo que él ___ consciente del problema.”"
+    options: ["sea", "es", "será"]
+    answer: "sea"
+    explain: "dudar que + subjuntivo: dudo que sea. (tener conciencia de algo = to be aware of something.)"
+
+  - id: es-psychologie-b2-01.e5
+    type: mcq
+    prompt: "“la carga mental” describes…"
+    options: ["the invisible work of planning", "a physical burden", "a medical bill"]
+    answer: "the invisible work of planning"
+    explain: "la carga mental = the mental load of organising a household or team."
+
+  - id: es-psychologie-b2-01.e6
+    type: word_bank
+    prompt: "Build: “I'm glad she is doing better”"
+    tokens: ["Me", "alegra", "que", "esté", "mejor", "está"]
+    answer: ["Me", "alegra", "que", "esté", "mejor"]
+
+  - id: es-psychologie-b2-01.e7
+    type: translate
+    prompt: "Translate: “burnout”"
+    answer: "el desgaste profesional"
+    accept: ["desgaste profesional", "el burnout"]
+
+  - id: es-psychologie-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/resiliencia-es.mp3
+    answer: "resiliencia"
+    prompt: "Type the word you hear."
+
+  - id: es-psychologie-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["el psicólogo", "psychologist"]
+      - ["la emoción", "emotion"]
+      - ["la percepción", "perception"]
+      - ["el afrontamiento", "coping"]

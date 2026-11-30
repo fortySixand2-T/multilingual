@@ -1,0 +1,23 @@
+id: es-speak-b1-a-problema
+level: b1
+section: A
+title: "Avisar al casero de un problema"
+prompt: |
+  La calefacción de tu piso no funciona desde hace una semana. Llamas al
+  propietario para avisarle del problema y conseguir que lo arreglen.
+points:
+  - "describir el problema con precisión"
+  - "desde cuándo ha empeorado la situación"
+  - "quejarse sin ser agresivo"
+  - "conseguir una fecha para la reparación"
+openers:
+  - es: "¿Sí? ¡Ah, buenos días! ¿Tiene algún problema en el piso?"
+    en: "Yes? Ah, good morning! Is there a problem in the flat?"
+  - es: "Buenos días, soy el señor García. Le escucho, ¿qué es lo que no va bien?"
+    en: "Good morning, this is Mr García. I'm listening, what's wrong?"
+  - es: "¿Diga? ¡Buenos días! Tengo un poco de prisa, pero cuénteme, ¿qué pasa?"
+    en: "Hello? Good morning! I'm in a bit of a hurry, but tell me, what's going on?"
+  - es: "Sí, soy yo, el propietario. No le oigo muy bien, pero le escucho."
+    en: "Yes, it's me, the landlord. I can't hear you very well, but I'm listening."
+  - es: "¡Buenas tardes! ¿Otro problema? Cuénteme."
+    en: "Good evening! Another problem? Tell me about it."

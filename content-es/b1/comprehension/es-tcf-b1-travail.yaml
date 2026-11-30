@@ -1,0 +1,77 @@
+id: es-tcf-b1-travail
+level: b1
+skill: reading
+exam: tcf
+topic: trabajo
+vocab: [es_oferta_de_empleo, es_candidatura, es_entrevista, es_experiencia, es_formacion, es_contratacion, es_periodo_de_prueba, es_contrato, es_sueldo, es_propina, es_horario_flexible, es_horas_extra, es_supervisor, es_companero, es_sindicato, es_convenio_colectivo, es_reconversion, es_vacaciones, es_proyecto]
+title: "Textos breves · El mundo laboral"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Documento 1 — Oferta de empleo
+
+  Restaurante del centro busca camarero o camarera a tiempo parcial, por las noches
+  y los fines de semana. Se valora experiencia, pero no es imprescindible: ofrecemos
+  formación. Sueldo por hora más propinas. Envíe su candidatura con un currículum
+  antes del 30 de abril; las entrevistas serán la semana siguiente.
+
+  Documento 2 — Mensaje de un supervisor
+
+  Hola a todo el equipo. Novedad: horario flexible. A partir del lunes, cada uno
+  podrá elegir su horario entre las 7:00 y las 19:00, siempre que esté presente de
+  10:00 a 15:00. Las horas extra tendrán que aprobarse conmigo de antemano. Por
+  favor, anotad vuestro horario en el calendario compartido.
+
+  Documento 3 — Página informativa de un sindicato
+
+  ¿Le acaban de contratar? Tras la contratación, el periodo de prueba suele durar
+  entre dos y seis meses. Durante ese tiempo, la empresa puede terminar su contrato
+  con más facilidad, pero usted mantiene los mismos derechos que sus compañeros:
+  sueldo, vacaciones y protección en caso de accidente. Si tiene dudas, consulte su
+  convenio colectivo o escríbanos.
+
+  Documento 4 — Fragmento de un artículo
+
+  Después de diez años en el comercio, Karima decidió cambiar de profesión. Hace un
+  curso de informática por las tardes y mantiene su empleo durante el día. Este tipo
+  de reconversión ya no es raro: muchos trabajadores buscan un empleo con más
+  sentido. Pero los especialistas recuerdan que hay que preparar bien el proyecto:
+  hablar con profesionales del sector, calcular el presupuesto y prever una etapa más
+  difícil.
+questions:
+  - id: es-tcf-b1-travail.q1
+    prompt: "Documento 1: ¿qué ofrece el restaurante a los candidatos sin experiencia?"
+    options:
+      - "Una formación"
+      - "Un puesto a jornada completa"
+      - "Un sueldo más alto"
+      - "Horarios solo por la mañana"
+    answer: "Una formación"
+    explain: "« Se valora experiencia, pero no es imprescindible: ofrecemos formación »."
+  - id: es-tcf-b1-travail.q2
+    prompt: "Documento 2: ¿qué regla deben respetar los empleados?"
+    options:
+      - "Estar en el trabajo entre las 10:00 y las 15:00"
+      - "Empezar todos a las 7:00"
+      - "Hacer horas extra cada semana"
+      - "Irse antes de las 15:00"
+    answer: "Estar en el trabajo entre las 10:00 y las 15:00"
+    explain: "« siempre que esté presente de 10:00 a 15:00 »."
+  - id: es-tcf-b1-travail.q3
+    prompt: "Documento 3: durante el periodo de prueba, un nuevo empleado…"
+    options:
+      - "tiene los mismos derechos que sus compañeros"
+      - "no recibe sueldo"
+      - "no puede coger vacaciones"
+      - "puede ser despedido sin ninguna protección"
+    answer: "tiene los mismos derechos que sus compañeros"
+    explain: "« usted mantiene los mismos derechos que sus compañeros: sueldo, vacaciones y protección en caso de accidente »."
+  - id: es-tcf-b1-travail.q4
+    prompt: "Documento 4: ¿qué aconsejan los especialistas a quienes quieren cambiar de profesión?"
+    options:
+      - "Preparar bien su proyecto"
+      - "Dejar su empleo enseguida"
+      - "Elegir la informática"
+      - "No hablar de su proyecto"
+    answer: "Preparar bien su proyecto"
+    explain: "« los especialistas recuerdan que hay que preparar bien el proyecto »."

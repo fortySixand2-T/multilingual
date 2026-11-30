@@ -1,0 +1,45 @@
+id: es-listen-b1-un-voisin-courageux
+level: b1
+skill: listening
+title: "Un vecino valiente"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-un-voisin-courageux.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Anoche se declaró un incendio en un edificio de la calle Mayor. Muchos vecinos
+  iban a ponerse a cenar y no tuvieron tiempo de terminar. Karim, un vecino de
+  veinticinco años, notó el humo y decidió actuar: fue a golpear todas las puertas
+  para avisar a los vecinos. Una señora mayor empezó por negarse a salir sin su
+  gato. Karim tuvo que tirarle suavemente del brazo hasta la escalera, y ella acabó
+  por aceptar seguirlo. «Nunca me había latido el corazón tan rápido», cuenta. Desde
+  la calle, los primeros testigos divisaron las llamas en el tercer piso. Gracias a
+  Karim, nadie resultó herido. Los bomberos recuerdan que nunca hay que optar por
+  quedarse en un edificio en llamas: es arriesgarse a respirar un humo tóxico, y a
+  veces bastan dos minutos.
+questions:
+  - id: es-listen-b1-un-voisin-courageux.q1
+    prompt: "¿Cómo avisó Karim a los vecinos?"
+    options:
+      - "Fue a golpear todas las puertas"
+      - "Llamó por teléfono a cada vecino"
+      - "Activó la alarma del edificio"
+    answer: "Fue a golpear todas las puertas"
+    explain: "« fue a golpear todas las puertas para avisar a los vecinos »."
+  - id: es-listen-b1-un-voisin-courageux.q2
+    prompt: "¿Por qué la señora mayor no quería salir?"
+    options:
+      - "No quería irse sin su gato"
+      - "No había oído llegar a los bomberos"
+      - "Quería terminar de cenar antes de salir"
+    answer: "No quería irse sin su gato"
+    explain: "« Una señora mayor empezó por negarse a salir sin su gato »."
+  - id: es-listen-b1-un-voisin-courageux.q3
+    prompt: "¿Qué recuerdan los bomberos?"
+    options:
+      - "Nunca hay que quedarse en un edificio en llamas"
+      - "Siempre hay que salvar primero a los animales"
+      - "Hay que abrir las ventanas para que salga el humo"
+    answer: "Nunca hay que quedarse en un edificio en llamas"
+    explain: "« nunca hay que optar por quedarse en un edificio en llamas »."

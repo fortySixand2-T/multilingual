@@ -1,0 +1,54 @@
+id: es-connecteurs-b1-01
+title: "However, therefore"
+grammar_point: "unir ideas: sin embargo / no obstante (contraste), por lo tanto / de este modo (consecuencia)"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [es_de_este_modo, es_sin_embargo, es_no_obstante, es_por_lo_tanto, es_tanto, es_tanto_como]
+pass_threshold: 8.0
+exercises:
+  - id: es-connecteurs-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["de este modo", "in this way"]
+      - ["sin embargo", "however"]
+      - ["no obstante", "nevertheless"]
+
+  - id: es-connecteurs-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["por lo tanto", "so"]
+      - ["tanto", "so much"]
+      - ["tanto como", "as much as"]
+
+  - id: es-connecteurs-b1-01.e3
+    type: mcq
+    prompt: "“Estudió mucho; ___, suspendió el examen.” (however)"
+    options: ["sin embargo", "por lo tanto", "de este modo"]
+    answer: "sin embargo"
+    explain: "sin embargo = however (contrast); por lo tanto = therefore (consequence)."
+
+  - id: es-connecteurs-b1-01.e4
+    type: mcq
+    prompt: "“No tengo dinero; ___, no voy de vacaciones.” (therefore)"
+    options: ["por lo tanto", "no obstante", "sin embargo"]
+    answer: "por lo tanto"
+    explain: "por lo tanto = therefore; no obstante = nevertheless (formal contrast)."
+
+  - id: es-connecteurs-b1-01.e5
+    type: mcq
+    prompt: "“Trabajo ___ como tú.” (as much)"
+    options: ["tanto", "tan", "tanta"]
+    answer: "tanto"
+    explain: "tanto como = as much as; tan + adjective + como: tan alto como."
+
+  - id: es-connecteurs-b1-01.e6
+    type: word_bank
+    prompt: "Build: “There are so many people in the city!”"
+    tokens: ["¡Hay", "tanta", "gente", "en", "la", "ciudad!", "tanto"]
+    answer: ["¡Hay", "tanta", "gente", "en", "la", "ciudad!"]
+
+  - id: es-connecteurs-b1-01.e7
+    type: translate
+    prompt: "Translate: “nevertheless”"
+    answer: "no obstante"
+    accept: ["sin embargo"]

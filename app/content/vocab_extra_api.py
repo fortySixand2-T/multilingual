@@ -23,7 +23,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.router import AIRouter
 from app.api.auth import get_current_user
-from app.api.deps import get_ai_router
+from app.api.deps import get_ai_router, require_lexicon
 from app.config.settings import Settings, get_settings
 from app.content.forms import generate_examples, generate_forms, merge_examples, tidy_forms
 from app.content.vocab_extra import get_extra, get_or_create_extra, resolve_card_meta
@@ -68,7 +68,7 @@ async def read_extra(
     }
 
 
-@router.post("/forms")
+@router.post("/forms", dependencies=[Depends(require_lexicon)])
 async def card_forms(
     body: CardBody,
     session: AsyncSession = Depends(get_session),

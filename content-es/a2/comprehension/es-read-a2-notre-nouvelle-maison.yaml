@@ -1,0 +1,39 @@
+id: es-read-a2-notre-nouvelle-maison
+level: a2
+skill: reading
+title: "Nuestra casa nueva"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Hemos comprado una casa. Antes vivíamos en un piso y pagábamos mucho alquiler. La
+  puerta es roja y el tejado es gris. En la primera planta hay dos dormitorios, con una
+  cama en cada dormitorio. El cuarto de baño está al lado, al final del pasillo. Abajo,
+  el salón es grande: hay un sofá delante de la ventana. Las paredes son blancas. La
+  cocina da al jardín. Tenemos que comprar otros muebles y colocar las cajas: ahora es difícil
+  moverse por la casa. La escalera es vieja. Ayer
+  perdí la llave: ¡la busqué con la mano en el bolso durante diez minutos!
+questions:
+  - id: es-read-a2-notre-nouvelle-maison.q1
+    prompt: "¿Qué hay en la primera planta?"
+    options:
+      - "Dos dormitorios y el cuarto de baño"
+      - "El salón y la cocina"
+      - "Un sofá y una ventana"
+    answer: "Dos dormitorios y el cuarto de baño"
+    explain: "« En la primera planta hay dos dormitorios… El cuarto de baño está al lado »."
+  - id: es-read-a2-notre-nouvelle-maison.q2
+    prompt: "¿Dónde está el sofá?"
+    options:
+      - "Delante de la ventana"
+      - "En el dormitorio"
+      - "Al lado de la escalera"
+    answer: "Delante de la ventana"
+    explain: "« hay un sofá delante de la ventana »."
+  - id: es-read-a2-notre-nouvelle-maison.q3
+    prompt: "¿Qué perdió la persona ayer?"
+    options:
+      - "La llave"
+      - "El bolso"
+      - "Un mueble"
+    answer: "La llave"
+    explain: "« Ayer perdí la llave »."

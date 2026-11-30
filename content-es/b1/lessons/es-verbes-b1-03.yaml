@@ -1,0 +1,74 @@
+id: es-verbes-b1-03
+title: "Describing change"
+grammar_point: "describir una evolución: aumentar, disminuir, alcanzar"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [es_aumentar, es_disminuir, es_mejorar, es_empeorar, es_evolucionar, es_transformar, es_sustituir, es_reducir, es_desarrollar, es_mantener, es_alcanzar, es_superar, es_durar, es_faltar, es_prever, es_recomendar, es_reconocer, es_preferir, es_resolver, es_obtener]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbes-b1-03.e1
+    type: match_pairs
+    pairs:
+      - ["aumentar", "to increase"]
+      - ["disminuir", "to decrease"]
+      - ["mejorar", "to improve"]
+      - ["empeorar", "to get worse"]
+      - ["evolucionar", "to evolve"]
+
+  - id: es-verbes-b1-03.e2
+    type: match_pairs
+    pairs:
+      - ["transformar", "to transform"]
+      - ["sustituir", "to replace"]
+      - ["reducir", "to reduce"]
+      - ["desarrollar", "to develop"]
+      - ["mantener", "to maintain"]
+
+  - id: es-verbes-b1-03.e3
+    type: match_pairs
+    pairs:
+      - ["alcanzar", "to reach"]
+      - ["superar", "to exceed"]
+      - ["durar", "to last"]
+      - ["faltar", "to be missing"]
+      - ["prever", "to foresee"]
+
+  - id: es-verbes-b1-03.e4
+    type: match_pairs
+    pairs:
+      - ["recomendar", "to recommend"]
+      - ["reconocer", "to acknowledge"]
+      - ["preferir", "to prefer"]
+      - ["resolver", "to solve"]
+      - ["obtener", "to obtain"]
+
+  - id: es-verbes-b1-03.e5
+    type: mcq
+    prompt: "“El paro ha ___ un 2 %.” (fallen)"
+    options: ["disminuido", "aumentado", "durado"]
+    answer: "disminuido"
+    explain: "disminuir = to decrease; aumentar = to increase."
+
+  - id: es-verbes-b1-03.e6
+    type: mcq
+    prompt: "“Las ventas han ___ el objetivo.” (exceeded)"
+    options: ["superado", "mantenido", "faltado"]
+    answer: "superado"
+    explain: "superar = to exceed; mantener = to maintain."
+
+  - id: es-verbes-b1-03.e7
+    type: word_bank
+    prompt: "Build: “The situation is getting worse.”"
+    tokens: ["La", "situación", "empeora", "mejora"]
+    answer: ["La", "situación", "empeora"]
+
+  - id: es-verbes-b1-03.e8
+    type: translate
+    prompt: "Translate: “to reach”"
+    answer: "alcanzar"
+
+  - id: es-verbes-b1-03.e9
+    type: listen_type
+    audio_ref: b1/audio/reducir-es.mp3
+    answer: "reducir"
+    prompt: "Type the word you hear."

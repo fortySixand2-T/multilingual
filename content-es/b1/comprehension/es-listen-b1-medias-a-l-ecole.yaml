@@ -1,0 +1,57 @@
+id: es-listen-b1-medias-a-l-ecole
+level: b1
+skill: listening
+title: "¿Hay que enseñar los medios en la escuela?"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-medias-a-l-ecole.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Nuestro programa recibe hoy al profesor Marcos Aubry, de la facultad de Ciencias
+  de la Educación. Profesor, ¿hay que enseñar los medios en la escuela? Se ha vuelto
+  incluso urgente. La desinformación no se combate con la censura, sino con la
+  enseñanza. Una buena pedagogía no da respuestas: enseña a formular una hipótesis
+  y a comprobarla. ¿En concreto? Tomamos un reportaje de la prensa o de una cadena
+  de televisión, buscamos la fuente y anotamos lo que falta. Separamos la
+  información del rumor y de la publicidad. Los alumnos entienden rápido que una
+  red social busca audiencia, no exactitud. La prensa también, a veces, aunque un
+  buen periodista intenta separar la actualidad de su opinión. Cada semana
+  organizamos un debate: ¿qué influencia tiene el periódico que leen sus padres?
+  ¿Y el error? Forma parte del trabajo. Un alumno que tiene una duda ya ha avanzado.
+  Nuestra sugerencia a los padres: hablen de una consecuencia en lugar de prohibir.
+  La alternativa es la pantalla a escondidas. ¿Su balance? Positivo. El objetivo no
+  es formar expertos. La ambición es más sencilla: que sepan cuándo no saben.
+questions:
+  - id: es-listen-b1-medias-a-l-ecole.q1
+    prompt: "¿Cómo se combate la desinformación, según el profesor?"
+    options:
+      - "Con la enseñanza, no con la censura"
+      - "Con la censura de las redes sociales"
+      - "Prohibiendo las pantallas en la escuela"
+    answer: "Con la enseñanza, no con la censura"
+    explain: "« La desinformación no se combate con la censura, sino con la enseñanza »."
+  - id: es-listen-b1-medias-a-l-ecole.q2
+    prompt: "¿Qué enseña una buena pedagogía, según él?"
+    options:
+      - "A formular una hipótesis y a comprobarla"
+      - "A memorizar las respuestas correctas"
+      - "A evitar cualquier duda"
+    answer: "A formular una hipótesis y a comprobarla"
+    explain: "« enseña a formular una hipótesis y a comprobarla »."
+  - id: es-listen-b1-medias-a-l-ecole.q3
+    prompt: "¿Qué entienden rápido los alumnos sobre una red social?"
+    options:
+      - "Que busca audiencia, no exactitud"
+      - "Que comprueba cada reportaje"
+      - "Que sustituye a la prensa"
+    answer: "Que busca audiencia, no exactitud"
+    explain: "« una red social busca audiencia, no exactitud »."
+  - id: es-listen-b1-medias-a-l-ecole.q4
+    prompt: "¿Qué sugerencia hace a los padres?"
+    options:
+      - "Hablar de una consecuencia en lugar de prohibir"
+      - "Prohibir la pantalla por completo"
+      - "Dejar que los hijos decidan solos"
+    answer: "Hablar de una consecuencia en lugar de prohibir"
+    explain: "« hablen de una consecuencia en lugar de prohibir. La alternativa es la pantalla a escondidas »."

@@ -1,0 +1,45 @@
+id: es-ville-b2-03
+title: "The metropolis — gradual progression"
+grammar_point: "la progresión paralela: a medida que"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_metropoli, es_dispersion_urbana, es_regeneracion_urbana, es_carril_bici, es_congestion, es_zona_verde]
+pass_threshold: 8.0
+exercises:
+  - id: es-ville-b2-03.e1
+    type: mcq
+    prompt: "“___ que la metrópoli crece, la congestión aumenta.” (As the metropolis grows…)"
+    options: ["A medida", "Cuanto", "A pesar"]
+    answer: "A medida"
+    explain: "a medida que = as (two things progress together); with a future meaning it takes the subjunctive: a medida que crezca."
+
+  - id: es-ville-b2-03.e2
+    type: translate
+    prompt: "Translate: “congestion”"
+    answer: "la congestión"
+    accept: ["congestión"]
+
+  - id: es-ville-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/via-publica-es.mp3
+    answer: "vía pública"
+    prompt: "Type the word you hear."
+
+  - id: es-ville-b2-03.e4
+    type: word_bank
+    prompt: "Build: “The city is building a new bike lane.”"
+    tokens: ["La", "ciudad", "construye", "un", "nuevo", "carril", "bici", "acera"]
+    answer: ["La", "ciudad", "construye", "un", "nuevo", "carril", "bici"]
+
+  - id: es-ville-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["la metrópoli", "metropolis"]
+      - ["la regeneración urbana", "urban regeneration"]
+      - ["la zona verde", "green space"]
+
+  - id: es-ville-b2-03.e6
+    type: translate
+    prompt: "Translate: “urban sprawl”"
+    answer: "la dispersión urbana"
+    accept: ["dispersión urbana"]

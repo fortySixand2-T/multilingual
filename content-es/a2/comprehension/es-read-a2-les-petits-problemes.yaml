@@ -1,0 +1,38 @@
+id: es-read-a2-les-petits-problemes
+level: a2
+skill: reading
+title: "Los pequeños problemas del invierno"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  En invierno, mucha gente tiene la gripe. Empiezas a toser y a estornudar. Un jarabe
+  ayuda un poco, o una pastilla. Si tienes mucho calor, usa un termómetro. Mi hermana
+  tiene a menudo migraña. Mi hermano acaba de caerse: se ha hecho daño en el tobillo y
+  en la muñeca, y un dedo del pie le empieza a sangrar un poco. Le ponemos una tirita.
+  En el centro de salud, la enfermera le pone una inyección. Después no hay que vomitar:
+  hay que descansar.
+questions:
+  - id: es-read-a2-les-petits-problemes.q1
+    prompt: "¿Qué pasa cuando tienes la gripe?"
+    options:
+      - "Empiezas a toser y a estornudar"
+      - "Te pones una tirita"
+      - "Vas al hospital"
+    answer: "Empiezas a toser y a estornudar"
+    explain: "« Empiezas a toser y a estornudar. »"
+  - id: es-read-a2-les-petits-problemes.q2
+    prompt: "¿Dónde se ha hecho daño el hermano?"
+    options:
+      - "En el tobillo y en la muñeca"
+      - "En la espalda y en el brazo"
+      - "En la garganta"
+    answer: "En el tobillo y en la muñeca"
+    explain: "« se ha hecho daño en el tobillo y en la muñeca »."
+  - id: es-read-a2-les-petits-problemes.q3
+    prompt: "¿Qué le pone la enfermera en el centro de salud?"
+    options:
+      - "Una inyección"
+      - "Un jarabe"
+      - "Un termómetro"
+    answer: "Una inyección"
+    explain: "« la enfermera le pone una inyección »."

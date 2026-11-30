@@ -1,0 +1,29 @@
+id: es-listen-a2-recipe
+level: a2
+skill: listening
+title: "Una receta en la radio"
+time_limit_seconds: 100
+audio_ref: a2/audio/es-listen-a2-recipe.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Hoy os explico una sopa fácil. Primero, cortad dos zanahorias y una patata.
+  Añadid agua y un poco de sal. Dejad hervir veinte minutos. Al final, mezclad
+  bien. ¡Ya está!
+questions:
+  - id: es-listen-a2-recipe.q1
+    prompt: "¿Qué verduras hay que cortar?"
+    options: ["Zanahorias y una patata", "Tomates", "Cebollas"]
+    answer: "Zanahorias y una patata"
+    explain: "« cortad dos zanahorias y una patata »."
+  - id: es-listen-a2-recipe.q2
+    prompt: "¿Cuánto tiempo tiene que hervir?"
+    options: ["Veinte minutos", "Diez minutos", "Una hora"]
+    answer: "Veinte minutos"
+    explain: "« Dejad hervir veinte minutos. »"
+  - id: es-listen-a2-recipe.q3
+    prompt: "¿Qué hay que hacer al final?"
+    options: ["Mezclar", "Añadir queso", "Servir frío"]
+    answer: "Mezclar"
+    explain: "« Al final, mezclad bien. »"

@@ -1,0 +1,63 @@
+id: es-ideas-b1-02
+title: "Wants and needs"
+grammar_point: "tener ganas de, estar de acuerdo, prestar atención, tener la culpa"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_necesidad, es_ganas, es_placer, es_suerte, es_acuerdo, es_causa, es_atencion, es_promesa, es_ilusion, es_mirada, es_culpa]
+pass_threshold: 8.0
+exercises:
+  - id: es-ideas-b1-02.e1
+    type: match_pairs
+    pairs:
+      - ["la necesidad", "need"]
+      - ["las ganas", "wish"]
+      - ["el placer", "pleasure"]
+      - ["la suerte", "luck"]
+
+  - id: es-ideas-b1-02.e2
+    type: match_pairs
+    pairs:
+      - ["el acuerdo", "agreement"]
+      - ["la causa", "cause"]
+      - ["la atención", "attention"]
+      - ["la promesa", "promise"]
+
+  - id: es-ideas-b1-02.e3
+    type: match_pairs
+    pairs:
+      - ["la ilusión", "hope"]
+      - ["la mirada", "look"]
+      - ["la culpa", "fault"]
+
+  - id: es-ideas-b1-02.e4
+    type: mcq
+    prompt: "“Tengo ___ de ir a la playa.” (I feel like)"
+    options: ["ganas", "necesidad", "suerte"]
+    answer: "ganas"
+    explain: "tener ganas de + infinitive = to feel like."
+
+  - id: es-ideas-b1-02.e5
+    type: mcq
+    prompt: "“No estoy de ___ contigo.” (I don't agree)"
+    options: ["acuerdo", "causa", "culpa"]
+    answer: "acuerdo"
+    explain: "estar de acuerdo = to agree."
+
+  - id: es-ideas-b1-02.e6
+    type: mcq
+    prompt: "“¡Presta ___ en clase!”"
+    options: ["atención", "mirada", "promesa"]
+    answer: "atención"
+    explain: "prestar atención = to pay attention."
+
+  - id: es-ideas-b1-02.e7
+    type: word_bank
+    prompt: "Build: “It's not my fault.”"
+    tokens: ["No", "es", "mi", "culpa", "suerte"]
+    answer: ["No", "es", "mi", "culpa"]
+
+  - id: es-ideas-b1-02.e8
+    type: translate
+    prompt: "Translate: “the pleasure”"
+    answer: "el placer"
+    accept: ["placer"]

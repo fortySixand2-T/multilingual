@@ -1,0 +1,80 @@
+id: es-read-b2-globalization
+level: b2
+skill: reading
+title: "La globalización: ganadores y perdedores"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  La globalización ha transformado profundamente nuestras economías. En pocas
+  décadas, los intercambios de mercancías, capitales e información se han
+  multiplicado a una velocidad inédita. Para sus defensores, ha permitido sacar de la
+  pobreza a millones de personas, sobre todo en Asia, y abaratar numerosos productos;
+  el libre comercio y la inversión extranjera habrían impulsado el crecimiento del
+  PIB mundial como nunca antes. Para sus detractores, ha beneficiado sobre todo a las
+  grandes multinacionales, al tiempo que debilitaba a los trabajadores de los países
+  ricos. La deslocalización de las fábricas hacia regiones con mano de obra barata ha
+  suprimido, en efecto, numerosos empleos industriales, y ha extendido la precariedad
+  allí donde la industria era el sustento. Al mismo tiempo, la libre competencia
+  internacional ha empujado a algunas empresas a innovar, pero ha condenado a otras.
+  La realidad es, pues, más matizada que un simple enfrentamiento entre partidarios y
+  detractores. Porque si la globalización ha creado riqueza, esta rara vez se ha
+  repartido de forma equitativa. Las desigualdades, lejos de desaparecer, se han
+  agravado a veces dentro de los propios países.
+  España lo ha vivido en carne propia. El empuje de la exportación sostuvo la
+  reactivación tras la recesión de 2008, cuando estalló la burbuja inmobiliaria
+  alimentada por la especulación y el endeudamiento de familias y empresas. Llegaron
+  después la austeridad, los recortes para contener el déficit y un descenso de la
+  producción industrial, mientras crecía una deuda pública que todavía pesa; el
+  superávit comercial de algunos años no bastó para compensarlo. Más tarde, la
+  pandemia reveló la fragilidad del abastecimiento: depender de la importación de
+  mascarillas o de chips puede salir caro. En esa coyuntura, el alza de la inflación
+  obligó al Banco Central Europeo a subir el tipo oficial, y muchos hogares lo
+  notaron en su hipoteca. El modelo económico importa tanto como el beneficio que
+  promete.
+  Ante estas tensiones, algunos reclaman una vuelta al proteccionismo, con un arancel
+  aquí y una ayuda estatal allá, mientras otros prefieren abogar por una
+  globalización mejor regulada, capaz de impedir que un monopolio imponga su ley y de
+  anteponer el interés general al lucro y a la rentabilidad a corto plazo. Una cosa
+  parece clara: dar marcha atrás resulta hoy imposible. El reto ya no es estar a
+  favor o en contra, sino decidir qué reglas deben enmarcarla.
+questions:
+  - id: es-read-b2-globalization.q1
+    prompt: "¿Cuál es la idea principal del texto?"
+    options:
+      - "La globalización tiene efectos contrastados, positivos y negativos"
+      - "La globalización solo ha traído beneficios"
+      - "La globalización debe suprimirse sin más"
+    answer: "La globalización tiene efectos contrastados, positivos y negativos"
+    explain: "El texto presenta ganadores y perdedores: « La realidad es, pues, más matizada »."
+  - id: es-read-b2-globalization.q2
+    prompt: "¿Qué argumento esgrimen los defensores de la globalización?"
+    options:
+      - "Ha sacado de la pobreza a millones de personas"
+      - "Ha suprimido todas las desigualdades"
+      - "Ha debilitado a las grandes multinacionales"
+    answer: "Ha sacado de la pobreza a millones de personas"
+    explain: "« ha permitido sacar de la pobreza a millones de personas, sobre todo en Asia »."
+  - id: es-read-b2-globalization.q3
+    prompt: "¿Qué consecuencia ha tenido la deslocalización en los países ricos?"
+    options:
+      - "La supresión de numerosos empleos industriales"
+      - "Una fuerte subida de los salarios industriales"
+      - "El fin de toda competencia"
+    answer: "La supresión de numerosos empleos industriales"
+    explain: "« La deslocalización de las fábricas hacia regiones con mano de obra barata ha suprimido, en efecto, numerosos empleos industriales »."
+  - id: es-read-b2-globalization.q4
+    prompt: "¿Qué dice el texto de la riqueza creada?"
+    options:
+      - "Rara vez se ha repartido de forma equitativa"
+      - "Se ha repartido por igual en todas partes"
+      - "Nunca ha existido realmente"
+    answer: "Rara vez se ha repartido de forma equitativa"
+    explain: "« si la globalización ha creado riqueza, esta rara vez se ha repartido de forma equitativa »."
+  - id: es-read-b2-globalization.q5
+    prompt: "¿Qué conclusión propone el autor?"
+    options:
+      - "El debate trata ahora de las reglas que hay que imponer, no del a favor o en contra"
+      - "Hay que dar marcha atrás y pararlo todo"
+      - "La globalización debe seguir sin ninguna regla"
+    answer: "El debate trata ahora de las reglas que hay que imponer, no del a favor o en contra"
+    explain: "« El reto ya no es estar a favor o en contra, sino decidir qué reglas deben enmarcarla »."

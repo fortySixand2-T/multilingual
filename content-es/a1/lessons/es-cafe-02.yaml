@@ -1,0 +1,40 @@
+id: es-cafe-02
+title: "More drinks"
+grammar_point: "« un / una » with drinks"
+grammar_category: "Articles & determiners"
+est_minutes: 5
+new_vocab: [es_te, es_leche, es_azucar, es_zumo]
+pass_threshold: 8.0
+exercises:
+  - id: es-cafe-02.e1
+    type: mcq
+    prompt: "“___ leche” — which article?"
+    options: [un, una]
+    answer: una
+    explain: "leche is feminine: una leche, la leche."
+
+  - id: es-cafe-02.e2
+    type: translate
+    prompt: "Translate: “a tea”"
+    answer: "un té"
+    accept: ["un te", "té"]
+
+  - id: es-cafe-02.e3
+    type: listen_type
+    audio_ref: a1/audio/zumo-es.mp3
+    answer: zumo
+    prompt: "Type the word you hear."
+
+  - id: es-cafe-02.e4
+    type: word_bank
+    prompt: "Build: “A coffee with milk, please.”"
+    tokens: [Un, café, con, leche, por, favor, azúcar]
+    answer: [Un, café, con, leche, por, favor]
+
+  - id: es-cafe-02.e5
+    type: match_pairs
+    pairs:
+      - ["té", tea]
+      - [leche, milk]
+      - ["azúcar", sugar]
+      - [zumo, juice]

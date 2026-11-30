@@ -1,0 +1,81 @@
+id: es-read-b2-labour-shortage
+level: b2
+skill: reading
+title: "¿Da la vuelta la falta de mano de obra a la relación de fuerzas?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Durante décadas, el empleador elegía. La escasez de mano de obra ha dado la vuelta
+  a la ecuación, al menos en algunos sectores: en España, con una tasa de paro
+  todavía alta, la hostelería, la construcción y el transporte no encuentran a quién
+  contratar. La paradoja es solo aparente.
+  Los síntomas se parecen en todas partes. Una falta de personal crónica impone una
+  sobrecarga de trabajo a quienes se quedan; el absentismo se dispara, la rotación de
+  personal se acelera, y cada salida cuesta más que el aumento que se había negado.
+  El rendimiento acaba bajando justo cuando se exige más. La medicina del trabajo
+  registra más bajas y más de un accidente laboral evitable, y la penosidad de
+  ciertos puestos hace el resto.
+  Las direcciones responden a menudo con una gratificación. Es el reflejo más
+  sencillo, y rara vez el más eficaz. Las encuestas lo muestran: la retención de
+  talento depende ante todo del clima laboral y del reconocimiento cotidiano, dos
+  cosas que ningún presupuesto produce por sí solo. Una gestión que solo sabe
+  conceder un día libre más no retendrá a nadie mucho tiempo, y menos aún si tolera
+  el acoso laboral, el techo de cristal o una igualdad salarial que nunca llega.
+  Existen otras palancas. La conciliación laboral pesa mucho en la elección de un
+  puesto, sobre todo entre los jóvenes cuadros, igual que la flexibilidad horaria o
+  la posibilidad de pedir una excedencia para cuidar de un hijo. La polivalencia, a
+  menudo presentada como una exigencia, puede convertirse también en una baza cuando
+  va acompañada de una cualificación realmente reconocida. En cuanto a la movilidad
+  laboral, ya no asusta: cambiar de empresa ya no se ve como un fracaso. La captación
+  de talento se juega ahí, más que en el sueldo de entrada.
+  La reforma laboral de 2021 ha reducido la temporalidad, pero no ha acabado con la
+  precarización de ciertos oficios ni con la uberización del reparto, donde cada
+  subcontratista negocia por su cuenta. El sindicalismo, que algunos daban por
+  muerto, recupera terreno: una huelga en un almacén logístico o un conflicto laboral
+  en una residencia de mayores se resuelve hoy en la mesa de la negociación colectiva
+  más a menudo de lo que se cree. Hasta el emprendimiento, presentado como
+  alternativa al empleo asalariado, choca con la misma escasez.
+  Queda el argumento de la competitividad, que se blande en cuanto una reivindicación
+  se vuelve concreta. No es ilegítimo. Pero una organización que pierde a una cuarta
+  parte de su plantilla cada año no es competitiva en ninguna parte.
+questions:
+  - id: es-read-b2-labour-shortage.q1
+    prompt: "¿Qué síntomas asocia el texto a la falta de personal?"
+    options:
+      - "Sobrecarga de trabajo, absentismo al alza y rotación de personal acelerada"
+      - "Una bajada inmediata de los sueldos"
+      - "Una reducción voluntaria de la jornada por parte de los empleados"
+    answer: "Sobrecarga de trabajo, absentismo al alza y rotación de personal acelerada"
+    explain: "« impone una sobrecarga de trabajo a quienes se quedan… el absentismo se dispara, la rotación de personal se acelera »."
+  - id: es-read-b2-labour-shortage.q2
+    prompt: "¿Qué opina el autor de recurrir a una gratificación?"
+    options:
+      - "Es el reflejo más sencillo, y rara vez el más eficaz"
+      - "Es la única solución que funciona de forma duradera"
+      - "Es una práctica que ahora está prohibida"
+    answer: "Es el reflejo más sencillo, y rara vez el más eficaz"
+    explain: "« Es el reflejo más sencillo, y rara vez el más eficaz »."
+  - id: es-read-b2-labour-shortage.q3
+    prompt: "Según las encuestas citadas, ¿de qué depende ante todo la retención de talento?"
+    options:
+      - "Del clima laboral y del reconocimiento cotidiano"
+      - "Del presupuesto dedicado a las gratificaciones"
+      - "De la duración de las vacaciones concedidas"
+    answer: "Del clima laboral y del reconocimiento cotidiano"
+    explain: "« la retención de talento depende ante todo del clima laboral y del reconocimiento cotidiano »."
+  - id: es-read-b2-labour-shortage.q4
+    prompt: "¿En qué condiciones se convierte la polivalencia en una baza?"
+    options:
+      - "Cuando va acompañada de una cualificación realmente reconocida"
+      - "Cuando sustituye a toda movilidad laboral"
+      - "Cuando se impone sin contrapartida"
+    answer: "Cuando va acompañada de una cualificación realmente reconocida"
+    explain: "« puede convertirse también en una baza cuando va acompañada de una cualificación realmente reconocida »."
+  - id: es-read-b2-labour-shortage.q5
+    prompt: "¿Qué admite el autor sobre la competitividad?"
+    options:
+      - "Admite el argumento, pero recuerda que una organización que pierde a una cuarta parte de su plantilla no es competitiva en ninguna parte"
+      - "Lo rechaza por completo como ilegítimo"
+      - "Considera que la competitividad prima sobre cualquier reivindicación"
+    answer: "Admite el argumento, pero recuerda que una organización que pierde a una cuarta parte de su plantilla no es competitiva en ninguna parte"
+    explain: "« No es ilegítimo. Pero una organización que pierde a una cuarta parte de su plantilla cada año no es competitiva en ninguna parte »."

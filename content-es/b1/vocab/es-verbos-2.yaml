@@ -1,0 +1,125 @@
+- id: es_resultar
+  es: resultar
+  ipa: resulˈtaɾ
+  en: "to turn out (resulta que = it turns out that)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_valer
+  es: valer
+  ipa: baˈleɾ
+  en: "to be worth (vale la pena = it's worth it; más vale = it's better to)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_bastar
+  es: bastar
+  ipa: basˈtaɾ
+  en: "to be enough (basta con = it's enough to)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_tratarse_de
+  es: tratarse de
+  ipa: tɾaˈtaɾse de
+  en: "to be about (se trata de = it's about)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_existir
+  es: existir
+  ipa: eksisˈtiɾ
+  en: to exist
+  pos: verb
+  tags: [verbs]
+
+- id: es_ignorar
+  es: ignorar
+  ipa: ignoˈɾaɾ
+  en: to not know; to ignore
+  pos: verb
+  tags: [verbs]
+
+- id: es_impedir
+  es: impedir
+  ipa: impeˈdiɾ
+  en: to prevent
+  pos: verb
+  tags: [verbs]
+
+- id: es_parecerse_a
+  es: parecerse a
+  ipa: paɾeˈθeɾse a
+  en: to look like
+  pos: verb
+  tags: [verbs]
+
+- id: es_desaparecer
+  es: desaparecer
+  ipa: desapaɾeˈθeɾ
+  en: to disappear
+  pos: verb
+  tags: [verbs]
+
+- id: es_descubrir
+  es: descubrir
+  ipa: deskuˈbɾiɾ
+  en: to discover
+  pos: verb
+  tags: [verbs]
+
+- id: es_divisar
+  es: divisar
+  ipa: dibiˈsaɾ
+  en: "to make out, to catch sight of"
+  pos: verb
+  tags: [verbs]
+
+- id: es_volver_a_ver
+  es: volver a ver
+  ipa: bolˈbeɾ a beɾ
+  en: to see again
+  pos: verb
+  tags: [verbs]
+
+- id: es_entregar
+  es: entregar
+  ipa: entɾeˈgaɾ
+  en: "to hand in, to deliver"
+  pos: verb
+  tags: [verbs]
+
+- id: es_salvar
+  es: salvar
+  ipa: salˈbaɾ
+  en: "to save, to rescue"
+  pos: verb
+  tags: [verbs]
+
+- id: es_rezar
+  es: rezar
+  ipa: reˈθaɾ
+  en: to pray
+  pos: verb
+  tags: [verbs]
+
+- id: es_disparar
+  es: disparar
+  ipa: dispaˈɾaɾ
+  en: "to shoot, to fire"
+  pos: verb
+  tags: [verbs]
+
+- id: es_golpear
+  es: golpear
+  ipa: golpeˈaɾ
+  en: "to hit, to knock"
+  pos: verb
+  tags: [verbs]
+
+- id: es_vencer
+  es: vencer
+  ipa: benˈθeɾ
+  en: "to beat, to defeat"
+  pos: verb
+  tags: [verbs]

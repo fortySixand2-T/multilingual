@@ -1,0 +1,43 @@
+# The Spanish (DELE) instance, run beside the French stack on the same box. It is a
+# standalone file, not an override: layered compose files append `ports`, so an
+# override would also claim the French port 9000.
+#
+# Run it from a separate clone (its own ./data, so its own tef.db) after the French
+# stack is up — it borrows that stack's Ollama (an 8 GB GPU can't hold two 7B
+# models) by joining its network, and runs Whisper on the CPU to leave the GPU's
+# memory to the French app:
+#
+#   git clone <repo> ~/projects/multilingual-es && cd ~/projects/multilingual-es
+#   git checkout feat/spanish-parallel && cp ../multilingual/.env .env
+#   docker compose -f docker-compose.es.yml up -d --build
+#   # expose: sudo tailscale funnel --bg --https=8443 9001
+name: multilingual-es
+
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      - LANGUAGE=es
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - STORAGE_BACKEND=local
+      - DATABASE_URL=sqlite+aiosqlite:///./data/tef.db
+      - STT_BACKEND=faster-whisper
+      - TTS_BACKEND=piper
+      - WHISPER_MODEL=small
+      - PIPER_VOICE=/app/voices/es_ES-davefx-medium.onnx
+    volumes: ["./data:/app/data"]
+    networks: [french]
+    restart: unless-stopped
+    ports: ["127.0.0.1:${ES_PORT:-9001}:9000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:9000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+networks:
+  # The French stack's default network (project "multilingual"), where `ollama` lives.
+  french:
+    external: true
+    name: ${FRENCH_NETWORK:-multilingual_default}

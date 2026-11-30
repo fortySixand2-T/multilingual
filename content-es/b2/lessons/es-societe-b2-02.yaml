@@ -1,0 +1,39 @@
+id: es-societe-b2-02
+title: "Protest & the passive voice"
+grammar_point: "la voz pasiva (ser + participio + por) y el estado resultante (estar + participio)"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_militante, es_manifestacion, es_opinion_publica, es_medios_de_comunicacion, es_creador_de_contenido, es_tolerancia]
+pass_threshold: 8.0
+exercises:
+  - id: es-societe-b2-02.e1
+    type: mcq
+    prompt: "“La manifestación ___ organizada por los militantes.” (…was organised by the activists.)"
+    options: ["fue", "estuvo", "ha"]
+    answer: "fue"
+    explain: "ser + participio = the action (fue organizada por…); estar + participio = the resulting state."
+
+  - id: es-societe-b2-02.e2
+    type: translate
+    prompt: "Translate: “public opinion”"
+    answer: "la opinión pública"
+    accept: ["opinión pública"]
+
+  - id: es-societe-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/militante-es.mp3
+    answer: "militante"
+    prompt: "Type the word you hear."
+
+  - id: es-societe-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The law was passed by the citizens.”"
+    tokens: ["La", "ley", "fue", "votada", "por", "los", "ciudadanos", "estuvo"]
+    answer: ["La", "ley", "fue", "votada", "por", "los", "ciudadanos"]
+
+  - id: es-societe-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["los medios de comunicación", "the media"]
+      - ["el creador de contenido", "content creator"]
+      - ["la tolerancia", "tolerance"]

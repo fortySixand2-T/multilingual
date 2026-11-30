@@ -1,0 +1,47 @@
+id: es-read-a2-mon-endroit-prefere
+level: a2
+skill: reading
+title: "Mi lugar preferido"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Mi lugar preferido es un lago pequeño al fondo de un camino, al final de una carretera
+  de campo. Por la mañana, la luz sobre el agua es preciosa: es una imagen que guardo en
+  la cabeza. Allí no hay ruido, solo el silencio y la voz de los pájaros. Nado un poco:
+  es bueno para el cuerpo y para la cabeza. Mi amigo Marcos dice que el mar es mejor. Yo
+  no estoy seguro: para mí no es igual, ¡y el lago es mejor para la cabeza! El mar es otra
+  cosa. Entonces tengo una idea: el próximo verano, llevo a Marcos al lago. Le voy a hacer
+  una foto al lado del agua para ponerla en la pared de mi habitación. ¡Estoy loco por este lugar!
+questions:
+  - id: es-read-a2-mon-endroit-prefere.q1
+    prompt: "¿Dónde está el lago?"
+    options:
+      - "Al fondo de un camino, al final de una carretera de campo"
+      - "En el centro de la ciudad"
+      - "Al lado del mar"
+    answer: "Al fondo de un camino, al final de una carretera de campo"
+    explain: "« un lago pequeño al fondo de un camino, al final de una carretera de campo »."
+  - id: es-read-a2-mon-endroit-prefere.q2
+    prompt: "¿Qué se oye en el lago?"
+    options:
+      - "La voz de los pájaros"
+      - "El ruido de los coches"
+      - "La voz de Marcos"
+    answer: "La voz de los pájaros"
+    explain: "« Allí no hay ruido, solo el silencio y la voz de los pájaros. »"
+  - id: es-read-a2-mon-endroit-prefere.q3
+    prompt: "¿Qué piensa Marcos?"
+    options:
+      - "Que el mar es mejor"
+      - "Que el lago está demasiado lejos"
+      - "Que nadar no es bueno para el cuerpo"
+    answer: "Que el mar es mejor"
+    explain: "« Mi amigo Marcos dice que el mar es mejor. »"
+  - id: es-read-a2-mon-endroit-prefere.q4
+    prompt: "¿Qué idea tiene la persona?"
+    options:
+      - "Llevar a Marcos al lago el próximo verano"
+      - "Ir al mar con Marcos"
+      - "Hacer fotos del lago"
+    answer: "Llevar a Marcos al lago el próximo verano"
+    explain: "« el próximo verano, llevo a Marcos al lago »."

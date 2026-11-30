@@ -1,0 +1,39 @@
+id: es-ville-a2-01
+title: "Around town"
+grammar_point: "places in town with ir a / al: voy al mercado, voy a Correos"
+grammar_category: "Articles & determiners"
+est_minutes: 5
+new_vocab: [es_correos, es_ayuntamiento, es_mercado, es_colegio, es_parque]
+pass_threshold: 8.0
+exercises:
+  - id: es-ville-a2-01.e1
+    type: mcq
+    prompt: "“Los niños van al ___.” (children go to school)"
+    options: ["colegio", "Correos", "parque"]
+    answer: "colegio"
+    explain: "el colegio (el cole) = school. a + el = al: van al colegio."
+
+  - id: es-ville-a2-01.e2
+    type: translate
+    prompt: "Translate: “the market”"
+    answer: "el mercado"
+    accept: ["mercado"]
+
+  - id: es-ville-a2-01.e3
+    type: listen_type
+    audio_ref: a2/audio/parque-es.mp3
+    answer: "parque"
+    prompt: "Type the place you hear."
+
+  - id: es-ville-a2-01.e4
+    type: word_bank
+    prompt: "Build: “to the post office” (in Spain)"
+    tokens: ["a", "Correos", "ayuntamiento"]
+    answer: ["a", "Correos"]
+
+  - id: es-ville-a2-01.e5
+    type: match_pairs
+    pairs:
+      - ["el ayuntamiento", "town hall"]
+      - ["el parque", "park"]
+      - ["el colegio", "school"]

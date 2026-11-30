@@ -94,6 +94,9 @@ def test_framing_differs_by_section_and_includes_prompt_and_points():
     assert "Section A" in a and "Réserver une table" in a and "le jour" in a
     assert "Section B" in b and "l'avion" in b and "coût" in b
     assert a != b
+    # Section A: the examiner plays the role and answers (a 7B model given "prompt them
+    # for the next question" coached instead of answering — QA round 066).
+    assert "answer each question they ask directly, in role" in a
 
 
 def test_every_authored_topic_has_opener_variants():

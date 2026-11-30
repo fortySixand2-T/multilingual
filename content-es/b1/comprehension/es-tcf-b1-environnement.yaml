@@ -1,0 +1,75 @@
+id: es-tcf-b1-environnement
+level: b1
+skill: reading
+exam: tcf
+topic: medio ambiente
+vocab: [es_ayuntamiento, es_reciclaje, es_residuo, es_mueble, es_ciudadano, es_guante, es_termostato, es_calefaccion, es_factura, es_aislamiento, es_ventana, es_huella_de_carbono, es_clima, es_desperdicio, es_aplicacion, es_energia, es_reducir]
+title: "Textos breves · Medio ambiente y barrio"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Documento 1 — Aviso del ayuntamiento
+
+  Nuevo calendario de recogida: a partir del 1 de mayo, el reciclaje se recogerá el
+  jueves y el resto de residuos, el lunes. Los cubos deben sacarse la víspera a
+  partir de las 20:00. Los objetos grandes (muebles, colchones) ya no se recogen en
+  la calle: llévelos al punto limpio.
+
+  Documento 2 — Mensaje de una asociación
+
+  ¡El sábado que viene, ven a limpiar el parque con nosotros! Quedamos a las 10:00
+  delante de la biblioteca. Nosotros ponemos los guantes y las bolsas. El año pasado,
+  unos cincuenta ciudadanos recogieron más de 200 kilos de residuos. A mediodía
+  habrá una comida para los participantes.
+
+  Documento 3 — Consejo en una web de energía
+
+  En invierno, bajar el termostato solo un grado permite ahorrar alrededor de un 7 %
+  en la factura de la calefacción. Cierre las cortinas por la noche y revise el
+  aislamiento de las ventanas: son gestos sencillos que también reducen su huella de
+  carbono y protegen el clima.
+
+  Documento 4 — Fragmento de un artículo
+
+  El desperdicio de alimentos representa casi un tercio de la comida producida en el
+  mundo. En varias ciudades, unas aplicaciones permiten ahora a los comercios vender
+  a bajo precio los productos que no se van a vender por la noche. Estas iniciativas
+  son útiles, dicen los expertos, pero no sustituyen un cambio de nuestros hábitos:
+  comprar menos, y mejor.
+questions:
+  - id: es-tcf-b1-environnement.q1
+    prompt: "Documento 1: ¿qué hay que hacer con un colchón viejo?"
+    options:
+      - "Llevarlo al punto limpio"
+      - "Sacarlo el lunes con los residuos"
+      - "Ponerlo en el cubo del reciclaje"
+      - "Dejarlo delante del ayuntamiento"
+    answer: "Llevarlo al punto limpio"
+    explain: "« Los objetos grandes (muebles, colchones) ya no se recogen en la calle: llévelos al punto limpio »."
+  - id: es-tcf-b1-environnement.q2
+    prompt: "Documento 2: ¿qué da la asociación a los voluntarios?"
+    options:
+      - "Guantes, bolsas y una comida"
+      - "Libros de la biblioteca"
+      - "Un sueldo por el día"
+      - "El transporte hasta el parque"
+    answer: "Guantes, bolsas y una comida"
+    explain: "« Nosotros ponemos los guantes y las bolsas » y « A mediodía habrá una comida para los participantes »."
+  - id: es-tcf-b1-environnement.q3
+    prompt: "Documento 3: ¿qué efecto tiene bajar el termostato un grado?"
+    options:
+      - "Se paga menos por la calefacción"
+      - "Las ventanas quedan mejor aisladas"
+      - "La casa está más caliente por la noche"
+      - "Se consume más electricidad"
+    answer: "Se paga menos por la calefacción"
+    explain: "« permite ahorrar alrededor de un 7 % en la factura de la calefacción »."
+  - id: es-tcf-b1-environnement.q4
+    prompt: "Documento 4: ¿qué opinan los expertos de las aplicaciones contra el desperdicio?"
+    options:
+      - "Son útiles, pero no bastan"
+      - "Resuelven el problema del desperdicio"
+      - "Hacen subir los precios"
+      - "No sirven para los comercios"
+    answer: "Son útiles, pero no bastan"
+    explain: "« Estas iniciativas son útiles, dicen los expertos, pero no sustituyen un cambio de nuestros hábitos »."

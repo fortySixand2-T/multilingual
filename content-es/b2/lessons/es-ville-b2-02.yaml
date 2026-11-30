@@ -1,0 +1,46 @@
+id: es-ville-b2-02
+title: "Mobility & proportion"
+grammar_point: "la proporción: cuanto más … más, cuanto menos … menos"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [es_peaton, es_infraestructura, es_gentrificacion, es_vivienda_de_proteccion_oficial, es_transporte_publico, es_via_publica]
+pass_threshold: 8.0
+exercises:
+  - id: es-ville-b2-02.e1
+    type: mcq
+    prompt: "“___ más se extiende la ciudad, más largos son los trayectos.” (The more the city spreads…)"
+    options: ["Cuanto", "Tanto", "Mientras"]
+    answer: "Cuanto"
+    explain: "cuanto más … más = the more … the more (cuanta / cuantos agree before a noun)."
+
+  - id: es-ville-b2-02.e2
+    type: translate
+    prompt: "Translate: “a pedestrian”"
+    answer: "el peatón"
+    accept: ["peatón", "un peatón"]
+
+  - id: es-ville-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/infraestructura-es.mp3
+    answer: "infraestructura"
+    prompt: "Type the word you hear."
+
+  - id: es-ville-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The more we build, the fewer green spaces there are.”"
+    tokens: ["Cuanto", "más", "construimos", "menos", "zonas", "verdes", "hay", "tanto"]
+    answer: ["Cuanto", "más", "construimos", "menos", "zonas", "verdes", "hay"]
+
+  - id: es-ville-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la gentrificación", "gentrification"]
+      - ["la vía pública", "public roads"]
+      - ["la vivienda de protección oficial", "social housing"]
+
+  - id: es-ville-b2-02.e6
+    type: mcq
+    prompt: "“Cuanto más frecuente es el transporte público, menos ___ está la vía pública.”"
+    options: ["saturada", "saturado", "saturar"]
+    answer: "saturada"
+    explain: "The adjective agrees with la vía pública: saturada."

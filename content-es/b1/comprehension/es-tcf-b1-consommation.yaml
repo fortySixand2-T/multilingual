@@ -1,0 +1,75 @@
+id: es-tcf-b1-consommation
+level: b1
+skill: reading
+exam: tcf
+topic: consumo
+vocab: [es_compra, es_reembolso, es_plazo, es_descubierto, es_comisiones_bancarias, es_saldo, es_cargo, es_transferencia, es_linea_de_credito, es_reclamacion, es_poder_adquisitivo, es_consumidor, es_ahorro, es_presupuesto, es_credito, es_deuda, es_comparar, es_tienda, es_descuento, es_precio]
+title: "Textos breves · Consumir y pagar"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Documento 1 — Cartel en una tienda
+
+  Grandes rebajas de fin de temporada: descuento del 30 % en todos los abrigos y del
+  50 % en las botas. Los artículos rebajados no se devuelven ni se cambian. Guarde
+  su tique: para las demás compras, el reembolso es posible en un plazo de treinta
+  días.
+
+  Documento 2 — Mensaje del banco
+
+  Estimada clienta: su cuenta presenta un descubierto de 85 €. Se aplicarán unas
+  comisiones bancarias de 5 € al día mientras el saldo siga en negativo. Para evitar
+  estos cargos, haga una transferencia o un ingreso antes del viernes. También puede
+  solicitar una línea de crédito a su gestor.
+
+  Documento 3 — Correo de un servicio de atención al cliente
+
+  Buenos días: hemos recibido su reclamación sobre la aspiradora que pidió el 3 de
+  febrero. Sentimos mucho que llegara dañada. Un repartidor pasará a recogerla gratis
+  el martes, y le enviaremos un aparato nuevo en cuanto llegue a nuestro almacén. No
+  tiene que pagar nada.
+
+  Documento 4 — Fragmento de un artículo
+
+  Con la subida de los precios, el poder adquisitivo de los hogares disminuye. Para
+  ahorrar, cada vez más consumidores comparan precios en internet, compran de
+  segunda mano o hacen su presupuesto cada mes. Las asociaciones de consumidores
+  advierten, sin embargo, contra el crédito fácil: pagar a plazos parece práctico,
+  pero puede llevar rápidamente a una deuda difícil de devolver.
+questions:
+  - id: es-tcf-b1-consommation.q1
+    prompt: "Documento 1: ¿qué se puede hacer con unas botas rebajadas?"
+    options:
+      - "Nada: no se pueden devolver ni cambiar"
+      - "Cambiarlas en un plazo de treinta días"
+      - "Recuperar el dinero con el tique"
+      - "Devolverlas a cambio de un abrigo"
+    answer: "Nada: no se pueden devolver ni cambiar"
+    explain: "« Los artículos rebajados no se devuelven ni se cambian »."
+  - id: es-tcf-b1-consommation.q2
+    prompt: "Documento 2: ¿por qué escribe el banco a esta clienta?"
+    options:
+      - "Su cuenta está en descubierto"
+      - "Ha recibido una transferencia"
+      - "Le han aceptado una línea de crédito"
+      - "Ha cambiado su gestor"
+    answer: "Su cuenta está en descubierto"
+    explain: "« su cuenta presenta un descubierto de 85 € »."
+  - id: es-tcf-b1-consommation.q3
+    prompt: "Documento 3: ¿qué va a hacer la empresa?"
+    options:
+      - "Sustituir la aspiradora sin coste"
+      - "Devolver el dinero en efectivo"
+      - "Reparar el aparato en casa del cliente"
+      - "Pedir al cliente que pague el envío"
+    answer: "Sustituir la aspiradora sin coste"
+    explain: "« le enviaremos un aparato nuevo » y « No tiene que pagar nada »."
+  - id: es-tcf-b1-consommation.q4
+    prompt: "Documento 4: ¿contra qué advierten las asociaciones?"
+    options:
+      - "El crédito fácil"
+      - "Las compras de segunda mano"
+      - "La comparación de precios en internet"
+      - "El presupuesto mensual"
+    answer: "El crédito fácil"
+    explain: "« Las asociaciones de consumidores advierten, sin embargo, contra el crédito fácil »."

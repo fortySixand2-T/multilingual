@@ -1,0 +1,145 @@
+- id: es_formacion
+  es: la formación
+  ipa: la foɾmaˈθjon
+  en: "training, education"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_titulacion
+  es: la titulación
+  ipa: la titulaˈθjon
+  en: "degree, qualification (course of study)"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_asignatura
+  es: la asignatura
+  ipa: la asignaˈtuɾa
+  en: "school subject (Latin America: la materia)"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_aprendizaje
+  es: el aprendizaje
+  ipa: el apɾendiˈθaxe
+  en: learning
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_competencia
+  es: la competencia
+  ipa: la kompeˈtenθja
+  en: "competence, skill (also: competition)"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_examen
+  es: el examen
+  ipa: el ekˈsamen
+  en: exam
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_subvencion
+  es: la subvención
+  ipa: la subbenˈθjon
+  en: "grant, subsidy"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_facultad
+  es: la facultad
+  ipa: la fakulˈtad
+  en: "faculty (university)"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_tesis
+  es: la tesis
+  ipa: la ˈtesis
+  en: "thesis, dissertation"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_investigacion
+  es: la investigación
+  ipa: la inbestigaˈθjon
+  en: research
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_ensenanza
+  es: la enseñanza
+  ipa: la enseˈɲanθa
+  en: teaching
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_educador
+  es: el educador
+  ipa: el edukaˈdoɾ
+  en: educator
+  gender: mf
+  fem: la educadora
+  fem_ipa: la edukaˈdoɾa
+  pos: noun
+  tags: [education]
+
+- id: es_inscripcion
+  es: la inscripción
+  ipa: la inskɾipˈθjon
+  en: "enrolment, registration"
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_nivel
+  es: el nivel
+  ipa: el niˈbel
+  en: level
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_autonomia
+  es: la autonomía
+  ipa: la awtonoˈmia
+  en: autonomy
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_pedagogia
+  es: la pedagogía
+  ipa: la pedagoˈxia
+  en: pedagogy
+  gender: f
+  pos: noun
+  tags: [education]
+
+- id: es_conocimiento
+  es: el conocimiento
+  ipa: el konoθiˈmjento
+  en: "knowledge, know-how"
+  gender: m
+  pos: noun
+  tags: [education]
+
+- id: es_estudios
+  es: los estudios
+  ipa: los esˈtudjos
+  en: studies
+  gender: m
+  pos: noun
+  tags: [education]

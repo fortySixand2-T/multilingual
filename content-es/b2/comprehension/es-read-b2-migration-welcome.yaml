@@ -1,0 +1,74 @@
+id: es-read-b2-migration-welcome
+level: b2
+skill: reading
+title: "Acoger: entre los principios y la realidad"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Ningún país escapa hoy al flujo migratorio, y España, frontera sur de Europa, menos
+  que ninguno. Los motivos de la partida varían —el exilio forzoso, la expatriación
+  elegida, la petición de asilo— pero el desarraigo, en cambio, se parece en todas
+  partes.
+  Las cifras alimentan el debate público, sobre todo cada vez que un cayuco llega a
+  Canarias. Unos reclaman un cupo estricto, ligado a la contratación en origen;
+  otros, una regularización amplia de quienes ya viven en la clandestinidad, como
+  pedía la iniciativa legislativa popular que reunió más de medio millón de firmas.
+  Los primeros temen un éxodo incontrolado; los segundos recuerdan que un apátrida
+  privado de estatus no desaparece, solo se vuelve invisible. La repatriación,
+  presentada a menudo como una solución sencilla, choca con la realidad de los países
+  de origen.
+  Una vez decidida la acogida, todo empieza. La ley de extranjería exige años de
+  arraigo antes de conceder un permiso, y mientras tanto muchos trabajan sin
+  contrato. Para quien no llega de América Latina, la inmersión lingüística condiciona
+  el acceso al empleo mucho más que los títulos. La residencia de larga duración, por
+  su parte, cambia la relación con el tiempo: se deja de vivir en suspenso. Las
+  comunidades de la diáspora desempeñan entonces un papel de amortiguador que el
+  Estado subestima en gran medida.
+  Queda la palabra que incomoda. ¿Hay que aspirar a la asimilación o conformarse con
+  una aculturación progresiva? Los partidarios de la coexistencia rechazan esa
+  elección y hablan de un camino de doble sentido. Todos coinciden al menos en un
+  punto: la xenofobia prospera allí donde la hospitalidad nunca se organiza. En
+  cuanto a la fuga de cerebros, recuerda que el país de partida también paga el
+  precio del movimiento: España lo sabe bien desde que miles de jóvenes titulados
+  emigraron tras la crisis de 2008.
+questions:
+  - id: es-read-b2-migration-welcome.q1
+    prompt: "Según el texto, ¿qué se parece en todas partes?"
+    options:
+      - "El desarraigo, sean cuales sean los motivos de la partida"
+      - "La duración de los trámites administrativos"
+      - "El número de solicitudes de asilo presentadas"
+    answer: "El desarraigo, sean cuales sean los motivos de la partida"
+    explain: "« Los motivos de la partida varían… pero el desarraigo, en cambio, se parece en todas partes »."
+  - id: es-read-b2-migration-welcome.q2
+    prompt: "¿Qué responden los partidarios de la regularización a quienes reclaman un cupo estricto?"
+    options:
+      - "Que un apátrida privado de estatus no desaparece, se vuelve invisible"
+      - "Que el éxodo es un fenómeno imaginario"
+      - "Que la repatriación resuelve todos los casos"
+    answer: "Que un apátrida privado de estatus no desaparece, se vuelve invisible"
+    explain: "« un apátrida privado de estatus no desaparece, solo se vuelve invisible »."
+  - id: es-read-b2-migration-welcome.q3
+    prompt: "Según el texto, ¿qué condiciona más el acceso al empleo de quien no llega de América Latina?"
+    options:
+      - "La inmersión lingüística, mucho más que los títulos"
+      - "La residencia de larga duración, por sí sola"
+      - "La pertenencia a una diáspora"
+    answer: "La inmersión lingüística, mucho más que los títulos"
+    explain: "« Para quien no llega de América Latina, la inmersión lingüística condiciona el acceso al empleo mucho más que los títulos »."
+  - id: es-read-b2-migration-welcome.q4
+    prompt: "¿Qué plantean los partidarios de la coexistencia?"
+    options:
+      - "Rechazar la elección entre asimilación y aculturación, en favor de un camino de doble sentido"
+      - "Imponer una asimilación rápida"
+      - "Suspender toda acogida durante diez años"
+    answer: "Rechazar la elección entre asimilación y aculturación, en favor de un camino de doble sentido"
+    explain: "« Los partidarios de la coexistencia rechazan esa elección y hablan de un camino de doble sentido »."
+  - id: es-read-b2-migration-welcome.q5
+    prompt: "¿Qué recuerda la fuga de cerebros?"
+    options:
+      - "Que el país de partida también paga el precio del movimiento"
+      - "Que la hospitalidad cuesta demasiado"
+      - "Que la xenofobia retrocede por sí sola"
+    answer: "Que el país de partida también paga el precio del movimiento"
+    explain: "« recuerda que el país de partida también paga el precio del movimiento »."

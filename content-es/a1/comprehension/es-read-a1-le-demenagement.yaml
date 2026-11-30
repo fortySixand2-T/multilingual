@@ -1,0 +1,37 @@
+id: es-read-a1-le-demenagement
+level: a1
+skill: reading
+title: "La mudanza"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Es mi último día en este piso. El próximo está más alto: en la quinta planta. Mis
+  cajas están llenas: una es ligera y la otra es muy pesada. Hay otro problema: el
+  suelo está sucio y tengo que limpiar. Mi amigo está ocupado hoy, así que estoy solo. ¿Es posible
+  hacerlo todo en un día? ¿Verdadero o falso? Es falso: hacen falta dos días. Es
+  importante empezar pronto. ¡Mañana a las ocho ya estoy listo!
+questions:
+  - id: es-read-a1-le-demenagement.q1
+    prompt: "¿En qué planta está el próximo piso?"
+    options:
+      - "En la quinta"
+      - "En la primera"
+      - "En la segunda"
+    answer: "En la quinta"
+    explain: "« El próximo está más alto: en la quinta planta. »"
+  - id: es-read-a1-le-demenagement.q2
+    prompt: "¿Por qué está sola la persona?"
+    options:
+      - "Su amigo está ocupado hoy"
+      - "Su amigo está enfermo"
+      - "Prefiere estar sola"
+    answer: "Su amigo está ocupado hoy"
+    explain: "« Mi amigo está ocupado hoy, así que estoy solo. »"
+  - id: es-read-a1-le-demenagement.q3
+    prompt: "¿Cuántos días hacen falta para hacerlo todo?"
+    options:
+      - "Dos días"
+      - "Un día"
+      - "Tres días"
+    answer: "Dos días"
+    explain: "« hacen falta dos días »."

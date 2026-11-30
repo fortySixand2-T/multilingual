@@ -1,0 +1,161 @@
+- id: es_deontologia
+  es: la deontología
+  ipa: la deontoloˈxia
+  en: professional ethics
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_linea_editorial
+  es: la línea editorial
+  ipa: la ˈlinea editoˈɾjal
+  en: editorial stance
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_redaccion
+  es: la redacción
+  ipa: la redakˈθjon
+  en: "newsroom, editorial team"
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_portada
+  es: la portada
+  ipa: la poɾˈtada
+  en: front page
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_editorial
+  es: el editorial
+  ipa: el editoˈɾjal
+  en: editorial
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_columna
+  es: la columna
+  ipa: la koˈlumna
+  en: "column (in a newspaper)"
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_periodismo_de_investigacion
+  es: el periodismo de investigación
+  ipa: el peɾjoˈdismo de inbestigaˈθjon
+  en: investigative journalism
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_verificacion_de_datos
+  es: la verificación de datos
+  ipa: la beɾifikaˈθjon de ˈdatos
+  en: fact-checking
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_sensacionalismo
+  es: el sensacionalismo
+  ipa: el sensaθjonaˈlismo
+  en: sensationalism
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_tratamiento_informativo
+  es: el tratamiento informativo
+  ipa: el tɾataˈmjento infoɾmaˈtibo
+  en: "news coverage, framing"
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_cobertura_mediatica
+  es: la cobertura mediática
+  ipa: la kobeɾˈtuɾa meˈdjatika
+  en: media coverage
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_pluralismo
+  es: el pluralismo
+  ipa: el pluɾaˈlismo
+  en: pluralism
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_independencia
+  es: la independencia
+  ipa: la indepenˈdenθja
+  en: independence
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_suscriptor
+  es: el suscriptor
+  ipa: el suskɾipˈtoɾ
+  en: subscriber
+  gender: mf
+  fem: la suscriptora
+  fem_ipa: la suskɾipˈtoɾa
+  pos: noun
+  tags: [media]
+
+- id: es_audiencia_televisiva
+  es: la audiencia televisiva
+  ipa: la awˈdjenθja telebiˈsiba
+  en: "TV ratings, viewing figures"
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_viralidad
+  es: la viralidad
+  ipa: la biɾaliˈdad
+  en: virality
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_polarizacion
+  es: la polarización
+  ipa: la polaɾiθaˈθjon
+  en: "polarization, divide"
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_burbuja_informativa
+  es: la burbuja informativa
+  ipa: la buɾˈbuxa infoɾmaˈtiba
+  en: filter bubble
+  gender: f
+  pos: noun
+  tags: [media]
+
+- id: es_contraste_de_fuentes
+  es: el contraste de fuentes
+  ipa: el konˈtɾaste de ˈfwentes
+  en: "cross-checking (of sources)"
+  gender: m
+  pos: noun
+  tags: [media]
+
+- id: es_credibilidad
+  es: la credibilidad
+  ipa: la kɾedibiliˈdad
+  en: credibility
+  gender: f
+  pos: noun
+  tags: [media]

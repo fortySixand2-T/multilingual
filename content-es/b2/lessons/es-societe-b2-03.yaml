@@ -1,0 +1,39 @@
+id: es-societe-b2-03
+title: "Solidarity & argumentation"
+grammar_point: "los conectores argumentativos y el énfasis: es … lo que / quien"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_discriminacion, es_ayuda_mutua, es_brecha_social, es_movilizacion, es_reivindicacion, es_testimonio]
+pass_threshold: 8.0
+exercises:
+  - id: es-societe-b2-03.e1
+    type: mcq
+    prompt: "“El paro aumenta; ___, las desigualdades se agravan.” (…consequently, inequalities widen.)"
+    options: ["por consiguiente", "aunque", "para que"]
+    answer: "por consiguiente"
+    explain: "por consiguiente / por lo tanto introduce a consequence."
+
+  - id: es-societe-b2-03.e2
+    type: translate
+    prompt: "Translate: “social divide”"
+    answer: "la brecha social"
+    accept: ["brecha social"]
+
+  - id: es-societe-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/movilizacion-es.mp3
+    answer: "movilización"
+    prompt: "Type the word you hear."
+
+  - id: es-societe-b2-03.e4
+    type: word_bank
+    prompt: "Build: “It is mutual aid that changes society. (emphasis)”"
+    tokens: ["Es", "la", "ayuda", "mutua", "lo", "que", "cambia", "la", "sociedad", "quien"]
+    answer: ["Es", "la", "ayuda", "mutua", "lo", "que", "cambia", "la", "sociedad"]
+
+  - id: es-societe-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["la reivindicación", "demand"]
+      - ["la discriminación", "discrimination"]
+      - ["el testimonio", "testimony"]

@@ -185,6 +185,8 @@ export type PathView = {
   units: Unit[];
   passed_lessons: string[];
   waived_lessons: string[];
+  // Lesson id -> title, for packs whose ids aren't readable ("es-greetings-01"); empty for French.
+  lesson_titles?: Record<string, string>;
 };
 export type Exercise = Record<string, any> & { id: string; type: string };
 export type Lesson = {
@@ -340,9 +342,10 @@ export type ExamSection = {
   writing_task_ids?: string[];
   speaking_prompts?: string[];
 };
-// "tef": one cross-level TEF Canada exam scored in CLB bands; "delf": a per-level
-// DELF diploma mock scored /25 per section.
-export type ExamFormat = "tef" | "delf";
+// "tef": one cross-level TEF Canada exam scored in CLB bands; a diploma ("delf",
+// "dele"): a per-level mock scored /25 per section, pass/fail by the diploma's rule.
+export type DiplomaFormat = "delf" | "dele";
+export type ExamFormat = "tef" | DiplomaFormat; // diploma copy: ./diplomas.ts
 export type ExamBlueprint = {
   id: string;
   level: string;
@@ -358,21 +361,21 @@ export type ClbReport = {
   target_met: boolean;
   note: string;
 };
-export type DelfReport = {
-  format: "delf";
+export type DiplomaReport = {
+  format: DiplomaFormat;
   per_skill: Record<string, number>;
   total: number;
   max: number;
   passed: boolean;
   note: string;
 };
-export type ExamReport = ClbReport | DelfReport;
+export type ExamReport = ClbReport | DiplomaReport;
 export type ExamSectionResult = {
   skill: ExamSection["skill"];
   correct?: number;
   total?: number;
   clb_estimate?: number;
-  score?: number; // DELF writing/speaking, points /25
+  score?: number; // diploma writing/speaking, points /25
 };
 export type ExamAttemptSummary = {
   attempt_id: number;
@@ -441,7 +444,24 @@ export type GrammarItem = {
   grammar_category: string; // grammatical family; "" if the lesson predates categories
 };
 
+// The server's language pack (GET /health); see language.tsx.
+export type Language = {
+  code: string;
+  name: string; // English name, for UI copy: "French"
+  locale: string; // BCP-47: "fr-CA"
+  ui: { brand: string; brand_mark: string; lookup_example: string; type_here: string; translate_here: string; answer_here: string;
+    exam: string; // "TEF" / "DELE"
+    scale: string; // "CLB" / "Band"
+    estimate: string; // "CLB estimate"
+    goal_label: string; // fixed writing target ("" = none: show the result's CEFR level)
+    topic_sets: string; // "TCF" / "Short-text": the short-document topic reading sets
+  };
+  has_lexicon?: boolean;
+  lexicon_credit?: { what: string; name: string; url: string }; // its source beside Wiktionary
+};
+
 export const api = {
+  health: () => req<{ language?: Language }>("/health"),
   signup: (b: { email: string; password: string; invite_code: string; display_name: string }) =>
     req<TokenResponse>("/auth/signup", { method: "POST", body: JSON.stringify(b) }),
   login: (b: { email: string; password: string }) =>

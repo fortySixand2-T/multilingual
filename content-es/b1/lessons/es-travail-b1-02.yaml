@@ -1,0 +1,39 @@
+id: es-travail-b1-02
+title: "At the office"
+grammar_point: "responsabilidades y formas de trabajar: trabajar desde casa"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_ascenso, es_responsabilidad, es_teletrabajo, es_productividad]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-b1-02.e1
+    type: mcq
+    prompt: "“Con el ___ trabajo desde casa.” (remote work)"
+    options: ["teletrabajo", "ascenso", "sindicato"]
+    answer: "teletrabajo"
+    explain: "el teletrabajo = remote work; el ascenso = promotion."
+
+  - id: es-travail-b1-02.e2
+    type: translate
+    prompt: "Translate: “productivity”"
+    answer: "la productividad"
+    accept: ["productividad"]
+
+  - id: es-travail-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/ascenso-es.mp3
+    answer: "ascenso"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-b1-02.e4
+    type: word_bank
+    prompt: "Build: “I have a lot of responsibility.”"
+    tokens: ["Tengo", "mucha", "responsabilidad", "mucho"]
+    answer: ["Tengo", "mucha", "responsabilidad"]
+
+  - id: es-travail-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["el ascenso", "promotion"]
+      - ["la responsabilidad", "responsibility"]
+      - ["el teletrabajo", "remote work"]

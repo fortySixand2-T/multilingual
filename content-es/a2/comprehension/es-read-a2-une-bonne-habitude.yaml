@@ -1,0 +1,42 @@
+id: es-read-a2-une-bonne-habitude
+level: a2
+skill: reading
+title: "Una buena costumbre"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Para empezar bien el día, hay que levantarse temprano. No hay que acostarse tarde, y
+  no hay que despertarse a mediodía. Cuando suena el despertador, hay que ducharse o
+  lavarse, y luego cepillarse los dientes. Después, vestirse rápido y darse prisa para
+  llegar al autobús a tiempo. Mi hermano odia las mañanas: prefiere dormir y, por la
+  tarde, echarse la siesta. Le molesta el ruido y a menudo está aburrido y preocupado.
+  Yo estoy orgulloso de mi nueva costumbre: tomo un buen desayuno y estoy contento. En
+  casa, la comida es a las dos y la cena a las nueve. ¡Mi hermana está celosa! Tiene
+  miedo de llegar tarde. Cuando está sorprendida, le gusta reír; cuando está triste,
+  empieza a llorar; cuando está enfadada, no habla. Pero esta mañana está feliz y no
+  deja de sonreír. Mi madre suele pensar que es una buena idea.
+questions:
+  - id: es-read-a2-une-bonne-habitude.q1
+    prompt: "¿Qué hay que hacer para empezar bien el día?"
+    options:
+      - "Levantarse temprano"
+      - "Acostarse tarde"
+      - "Despertarse a mediodía"
+    answer: "Levantarse temprano"
+    explain: "« Para empezar bien el día, hay que levantarse temprano. »"
+  - id: es-read-a2-une-bonne-habitude.q2
+    prompt: "¿Qué prefiere el hermano?"
+    options:
+      - "Dormir"
+      - "Ducharse temprano"
+      - "Coger el autobús"
+    answer: "Dormir"
+    explain: "« Mi hermano odia las mañanas: prefiere dormir »."
+  - id: es-read-a2-une-bonne-habitude.q3
+    prompt: "¿De qué tiene miedo la hermana?"
+    options:
+      - "De llegar tarde"
+      - "De levantarse temprano"
+      - "Del autobús"
+    answer: "De llegar tarde"
+    explain: "« Tiene miedo de llegar tarde. »"

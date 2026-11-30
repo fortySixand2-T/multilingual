@@ -1,0 +1,51 @@
+id: es-listen-b1-citizenship-info
+level: b1
+skill: listening
+title: "Obtener la nacionalidad"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-citizenship-info.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Están escuchando la información para los recién llegados. Antes de empezar,
+  conviene informarse bien: muchos llegan con un visado y una residencia temporal,
+  por ejemplo como trabajador cualificado, y la inmigración tiene sus propias reglas. Para obtener la
+  nacionalidad española, primero hay que residir en el país durante varios años con
+  un estatus regular: un permiso de residencia y, en muchos casos, un permiso de
+  trabajo. Su tarjeta de residencia debe estar en vigor, así que piense en la
+  renovación antes del vencimiento. Si usted llegó como solicitante de asilo y hoy es
+  refugiado, el plazo es más corto. Después, tendrá que rellenar un formulario de
+  solicitud y demostrar su integración, por ejemplo su conocimiento de la lengua y de
+  la sociedad española. Otro requisito es no tener antecedentes penales. Necesitará
+  también el certificado de empadronamiento del ayuntamiento y tendrá que pagar unas
+  tasas. El tiempo de tramitación puede ser largo, y contra una denegación siempre
+  cabe un recurso. Un centro de acogida para inmigrantes puede acompañarle en todos
+  sus trámites con la administración. La naturalización termina con una ceremonia
+  oficial en la que usted jura la Constitución y obtiene la nacionalidad. Con la
+  ciudadanía llegan nuevos derechos, como votar en todas las elecciones.
+questions:
+  - id: es-listen-b1-citizenship-info.q1
+    prompt: "¿Qué hay que hacer primero para obtener la nacionalidad?"
+    options:
+      - "Residir en el país varios años"
+      - "Comprar una vivienda"
+      - "Pagar un impuesto especial"
+    answer: "Residir en el país varios años"
+    explain: "« primero hay que residir en el país durante varios años con un estatus regular »."
+  - id: es-listen-b1-citizenship-info.q2
+    prompt: "¿Qué hay que demostrar?"
+    options:
+      - "Su integración, por ejemplo el conocimiento de la lengua"
+      - "Unos ingresos altos"
+      - "Un título universitario"
+    answer: "Su integración, por ejemplo el conocimiento de la lengua"
+    explain: "« demostrar su integración, por ejemplo su conocimiento de la lengua »."
+  - id: es-listen-b1-citizenship-info.q3
+    prompt: "¿Cómo termina la naturalización?"
+    options:
+      - "Con una ceremonia oficial"
+      - "Con una entrevista de trabajo"
+      - "Con un simple correo electrónico"
+    answer: "Con una ceremonia oficial"
+    explain: "« La naturalización termina con una ceremonia oficial »."

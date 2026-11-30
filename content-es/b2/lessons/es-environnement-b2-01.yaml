@@ -1,0 +1,39 @@
+id: es-environnement-b2-01
+title: "The ecological transition & the gerund"
+grammar_point: "el gerundio de modo (consumiendo menos, protegemos…)"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_transicion_energetica, es_cambio_climatico, es_efecto_invernadero, es_renovable, es_sostenibilidad, es_deforestacion]
+pass_threshold: 8.0
+exercises:
+  - id: es-environnement-b2-01.e1
+    type: mcq
+    prompt: "“___ el transporte público, reducimos el efecto invernadero.” (By taking public transport…)"
+    options: ["Usando", "Usado", "Para usar"]
+    answer: "Usando"
+    explain: "The gerund (usando) says how something is done: by using. Spanish needs no preposition before it."
+
+  - id: es-environnement-b2-01.e2
+    type: translate
+    prompt: "Translate: “climate change”"
+    answer: "el cambio climático"
+    accept: ["cambio climático"]
+
+  - id: es-environnement-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/renovable-es.mp3
+    answer: "renovable"
+    prompt: "Type the word you hear."
+
+  - id: es-environnement-b2-01.e4
+    type: word_bank
+    prompt: "Build: “We protect the planet by consuming less.”"
+    tokens: ["Protegemos", "el", "planeta", "consumiendo", "menos", "consumir"]
+    answer: ["Protegemos", "el", "planeta", "consumiendo", "menos"]
+
+  - id: es-environnement-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["la transición energética", "energy transition"]
+      - ["la sostenibilidad", "sustainability"]
+      - ["la deforestación", "deforestation"]

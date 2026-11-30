@@ -1,0 +1,23 @@
+id: es-speak-a1-b-cine
+level: a1
+section: B
+title: "Convencer a un amigo de ir al cine"
+prompt: |
+  Tu amigo prefiere quedarse en casa esta noche. Convéncelo de ir al cine
+  contigo. Da por lo menos dos razones sencillas.
+points:
+  - "la película y la hora"
+  - "el precio de la entrada"
+  - "salir en vez de quedarse solo"
+  - "cómo ir"
+openers:
+  - fr: "¡Hola! Esta noche quiero quedarme en casa. Estoy cansado. ¿Por qué quieres ir al cine?"
+    en: "Hi! Tonight I want to stay home. I'm tired. Why do you want to go to the cinema?"
+  - fr: "¿El cine esta noche? No, prefiero ver la tele en casa. ¿Por qué salir?"
+    en: "The cinema tonight? No, I'd rather watch TV at home. Why go out?"
+  - fr: "¡Hola! ¿Quieres ir al cine? Pero es caro, y hace frío en la calle. ¿Por qué es una buena idea?"
+    en: "Hi! You want to go to the cinema? But it's expensive, and it's cold outside. Why is it a good idea?"
+  - fr: "¡Ay, no, esta noche no! Hay una buena película en la tele. ¿Por qué quieres salir?"
+    en: "Oh no, not tonight! There's a good film on TV. Why do you want to go out?"
+  - fr: "¿El cine? Bah, no tengo ganas. ¡Dame una buena razón!"
+    en: "The cinema? Meh, I don't feel like it. Give me a good reason!"

@@ -1,0 +1,157 @@
+- id: es_albergue
+  es: el albergue
+  ipa: el alˈbeɾge
+  en: hostel
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_casa_rural
+  es: la casa rural
+  ipa: la ˈkasa ruˈɾal
+  en: "country guest house, B&B (Spain)"
+  gender: f
+  pos: noun
+  tags: [tourism]
+
+- id: es_crucero
+  es: el crucero
+  ipa: el kɾuˈθeɾo
+  en: cruise
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_visita_guiada
+  es: la visita guiada
+  ipa: la biˈsita ˈgjada
+  en: guided tour
+  gender: f
+  pos: noun
+  tags: [tourism]
+
+- id: es_escala
+  es: la escala
+  ipa: la esˈkala
+  en: "stopover, layover"
+  gender: f
+  pos: noun
+  tags: [tourism]
+
+- id: es_desfase_horario
+  es: el desfase horario
+  ipa: el desˈfase oˈɾaɾjo
+  en: jet lag
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_equipaje
+  es: el equipaje
+  ipa: el ekiˈpaxe
+  en: luggage
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_embarque
+  es: el embarque
+  ipa: el emˈbaɾke
+  en: boarding
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_escapada
+  es: la escapada
+  ipa: la eskaˈpada
+  en: "getaway, short break"
+  gender: f
+  pos: noun
+  tags: [tourism]
+
+- id: es_cambio_de_aires
+  es: el cambio de aires
+  ipa: el ˈkambjo de ˈajɾes
+  en: change of scenery
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_alojamiento
+  es: el alojamiento
+  ipa: el aloxaˈmjento
+  en: accommodation
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_alquiler_de_coches
+  es: el alquiler de coches
+  ipa: el alkiˈleɾ de ˈkotʃes
+  en: "car hire (Latin America: la renta de autos)"
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_seguro_de_viaje
+  es: el seguro de viaje
+  ipa: el seˈguɾo de ˈbjaxe
+  en: travel insurance
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_oficina_de_turismo
+  es: la oficina de turismo
+  ipa: la ofiˈθina de tuˈɾismo
+  en: tourist office
+  gender: f
+  pos: noun
+  tags: [tourism]
+
+- id: es_atraccion
+  es: la atracción
+  ipa: la atɾakˈθjon
+  en: attraction
+  gender: f
+  pos: noun
+  tags: [tourism]
+
+- id: es_mirador
+  es: el mirador
+  ipa: el miɾaˈdoɾ
+  en: "lookout, viewpoint"
+  gender: m
+  pos: noun
+  tags: [tourism]
+
+- id: es_temporada_alta
+  es: la temporada alta
+  ipa: la tempoˈɾada ˈalta
+  en: high season
+  gender: f
+  pos: noun
+  tags: [tourism]
+
+- id: es_fuera_de_temporada
+  es: fuera de temporada
+  ipa: ˈfweɾa de tempoˈɾada
+  en: off-season
+  pos: phrase
+  tags: [tourism]
+
+- id: es_cancelacion
+  es: la cancelación
+  ipa: la kanθelaˈθjon
+  en: cancellation
+  gender: f
+  pos: noun
+  tags: [tourism]
+
+- id: es_alojarse
+  es: alojarse
+  ipa: aloˈxaɾse
+  en: "to stay (at a hotel, a hostel)"
+  pos: verb
+  tags: [tourism]

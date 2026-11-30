@@ -1,0 +1,37 @@
+id: es-read-a2-faire-sa-valise
+level: a2
+skill: reading
+title: "Hacer la maleta"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Para el viaje, meto una camisa, unos pantalones y una chaqueta en la maleta. Mi
+  mujer lleva un vestido y una falda. En invierno hay que llevar jersey, bufanda y
+  guantes, y también un abrigo y un sombrero. En verano bastan unos pantalones cortos y
+  unos calcetines finos. Para la boda, mi hermano se pone una corbata y un cinturón
+  negro, con zapatos del mismo color. ¡Cuánta ropa!
+questions:
+  - id: es-read-a2-faire-sa-valise.q1
+    prompt: "¿Qué mete la persona en la maleta?"
+    options:
+      - "Una camisa, unos pantalones y una chaqueta"
+      - "Un vestido y una falda"
+      - "Unos pantalones cortos y unos calcetines"
+    answer: "Una camisa, unos pantalones y una chaqueta"
+    explain: "« meto una camisa, unos pantalones y una chaqueta en la maleta »."
+  - id: es-read-a2-faire-sa-valise.q2
+    prompt: "¿Qué hay que llevar en invierno?"
+    options:
+      - "Jersey, bufanda y guantes"
+      - "Pantalones cortos y calcetines finos"
+      - "Una corbata"
+    answer: "Jersey, bufanda y guantes"
+    explain: "« En invierno hay que llevar jersey, bufanda y guantes »."
+  - id: es-read-a2-faire-sa-valise.q3
+    prompt: "¿Qué se pone el hermano para la boda?"
+    options:
+      - "Una corbata y un cinturón negro"
+      - "Un sombrero"
+      - "Una chaqueta"
+    answer: "Una corbata y un cinturón negro"
+    explain: "« mi hermano se pone una corbata y un cinturón negro »."

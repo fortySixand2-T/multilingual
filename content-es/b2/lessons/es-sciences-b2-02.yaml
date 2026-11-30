@@ -1,0 +1,39 @@
+id: es-sciences-b2-02
+title: "Privacy & concession"
+grammar_point: "la concesión: aunque + subjuntivo"
+grammar_category: "Subjunctive"
+est_minutes: 7
+new_vocab: [es_ciberseguridad, es_privacidad, es_etica, es_automatizacion, es_software, es_usuario]
+pass_threshold: 8.0
+exercises:
+  - id: es-sciences-b2-02.e1
+    type: mcq
+    prompt: "“Aunque este software ___ práctico, recoge demasiados datos.” (Even if this software is handy…)"
+    options: ["sea", "es", "era"]
+    answer: "sea"
+    explain: "aunque + subjuntivo grants a point for the sake of argument: aunque sea práctico."
+
+  - id: es-sciences-b2-02.e2
+    type: translate
+    prompt: "Translate: “privacy”"
+    answer: "la privacidad"
+    accept: ["privacidad"]
+
+  - id: es-sciences-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/software-es.mp3
+    answer: "software"
+    prompt: "Type the word you hear."
+
+  - id: es-sciences-b2-02.e4
+    type: word_bank
+    prompt: "Build: “Even though the user is careful, cybersecurity remains fragile.”"
+    tokens: ["Aunque", "el", "usuario", "sea", "prudente", "la", "ciberseguridad", "sigue", "siendo", "frágil", "es"]
+    answer: ["Aunque", "el", "usuario", "sea", "prudente", "la", "ciberseguridad", "sigue", "siendo", "frágil"]
+
+  - id: es-sciences-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la ética", "ethics"]
+      - ["la automatización", "automation"]
+      - ["el usuario", "user"]

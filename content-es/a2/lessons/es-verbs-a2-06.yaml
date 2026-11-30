@@ -1,0 +1,49 @@
+id: es-verbs-a2-06
+title: "Take, bring, let go"
+grammar_point: "stem changes in the present: recuerdo (o→ue), aprieto (e→ie), suelto (o→ue) — but recordamos, apretamos"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_acompanar, es_recoger, es_recordar, es_quitar, es_avanzar, es_soltar, es_apretar, es_resbalar]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbs-a2-06.e1
+    type: match_pairs
+    pairs:
+      - ["acompañar", "to go with, to take (someone)"]
+      - ["recoger", "to pick up (someone)"]
+      - ["recordar", "to remember"]
+      - ["quitar", "to take off, to remove"]
+
+  - id: es-verbs-a2-06.e2
+    type: match_pairs
+    pairs:
+      - ["avanzar", "to move forward"]
+      - ["soltar", "to let go of"]
+      - ["apretar", "to squeeze, to press"]
+      - ["resbalar", "to slip"]
+
+  - id: es-verbs-a2-06.e3
+    type: mcq
+    prompt: "“No ___ su nombre.” (I don't remember)"
+    options: ["recuerdo", "recordo", "recuerda"]
+    answer: "recuerdo"
+    explain: "recordar changes o→ue when stressed: recuerdo, recuerdas — but nosotros recordamos."
+
+  - id: es-verbs-a2-06.e4
+    type: mcq
+    prompt: "“Siempre ___ el botón dos veces.” (I press)"
+    options: ["aprieto", "apreto", "aprietamos"]
+    answer: "aprieto"
+    explain: "apretar changes e→ie: aprieto, aprietas — but apretamos."
+
+  - id: es-verbs-a2-06.e5
+    type: word_bank
+    prompt: "Build: “Take off your shoes.” (to a friend)"
+    tokens: ["Quítate", "los", "zapatos", "Suelta"]
+    answer: ["Quítate", "los", "zapatos"]
+
+  - id: es-verbs-a2-06.e6
+    type: translate
+    prompt: "Translate: “we shake hands”"
+    answer: "nos damos la mano"
+    accept: ["Nos damos la mano", "nos estrechamos la mano", "Nos estrechamos la mano", "nos damos las manos"]

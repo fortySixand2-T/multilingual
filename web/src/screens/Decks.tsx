@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api, VocabCard } from "../api";
+import { useLanguage } from "../language";
 
 // Vocabulary across every level: verb decks first (regular / irregular per level,
 // each card with its present tense), TCF topic decks (words picked from each TCF
 // reading set), then themed decks (by tag, without the verbs), with an "All words"
 // deck per level for one big study session.
 export default function Decks() {
+  const { ui } = useLanguage();
   const [cards, setCards] = useState<VocabCard[] | null>(null);
   const [error, setError] = useState("");
 
@@ -50,6 +52,8 @@ export default function Decks() {
         Flip through a theme to memorize — {cards.length} words across {levels.length} levels.
       </p>
 
+      {/* No verb data (a pack without a lexicon) means empty decks: hide the section. */}
+      {cards.some((c) => c.verb_group) && (
       <section style={{ marginTop: 20 }}>
         <h3 style={{ margin: "0 0 4px" }}>Verbs</h3>
         <p className="muted" style={{ marginTop: 0, fontSize: 14 }}>
@@ -73,12 +77,13 @@ export default function Decks() {
           </div>
         ))}
       </section>
+      )}
 
       {tcfDecks.length > 0 && (
         <section style={{ marginTop: 20 }}>
-          <h3 style={{ margin: "0 0 4px" }}>TCF topics</h3>
+          <h3 style={{ margin: "0 0 4px" }}>{ui.topic_sets} topics</h3>
           <p className="muted" style={{ marginTop: 0, fontSize: 14 }}>
-            The key words of each TCF reading set — learn them before or after you read.
+            The key words of each {ui.topic_sets} reading set — learn them before or after you read.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
             {tcfDecks.map(([key, count]) => {

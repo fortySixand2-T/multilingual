@@ -1,0 +1,60 @@
+id: es-listen-b2-culture-radio
+level: b2
+skill: listening
+title: "Crónica: ¿debe ser gratuita la cultura?"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-culture-radio.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Buenas tardes y bienvenidos a nuestra crónica cultural. Hoy, una pregunta que da
+  mucho que hablar: ¿debería ser totalmente gratuito el acceso a la cultura? Los
+  partidarios de la gratuidad tienen un argumento de peso: los museos, los
+  espectáculos y la literatura forman parte de nuestro patrimonio común, y nadie
+  debería quedarse fuera por falta de dinero. Varios museos ya abren gratis sus
+  últimas horas del día, y el Bono Cultural Joven ha llevado a muchos chavales de
+  dieciocho años a su primer festival o a su primera representación de teatro. La
+  afluencia ha aumentado claramente, sobre todo entre los jóvenes. Pero sus
+  detractores recuerdan que la cultura tiene un coste. Sin taquilla, alguien tiene
+  que pagar a los artistas, la conservación de las obras y el mantenimiento de los
+  espacios. La gratuidad total dependería entonces de los impuestos o del mecenazgo
+  privado, lo que no está exento de riesgos para la independencia de la creación.
+  Y, frente al consumismo y al individualismo, un museo sigue siendo uno de los
+  pocos espacios comunes que nos quedan.
+  Una solución intermedia convence cada vez más: gratuidad para algunos públicos,
+  tarifas reducidas para otros. En el fondo, quizá la verdadera cuestión no sea el
+  precio, sino cómo despertar en cada uno las ganas de cruzar la puerta de un museo.
+questions:
+  - id: es-listen-b2-culture-radio.q1
+    prompt: "¿Cuál es el tema de la crónica?"
+    options:
+      - "¿Debe ser gratuito el acceso a la cultura?"
+      - "Cómo pintar un cuadro uno mismo"
+      - "La historia de los grandes festivales"
+    answer: "¿Debe ser gratuito el acceso a la cultura?"
+    explain: "« ¿debería ser totalmente gratuito el acceso a la cultura? »."
+  - id: es-listen-b2-culture-radio.q2
+    prompt: "¿Qué argumento dan los partidarios de la gratuidad?"
+    options:
+      - "La cultura es un patrimonio común del que nadie debería quedar excluido"
+      - "La cultura no le cuesta nada a nadie"
+      - "Hay demasiados museos"
+    answer: "La cultura es un patrimonio común del que nadie debería quedar excluido"
+    explain: "« forman parte de nuestro patrimonio común, y nadie debería quedarse fuera por falta de dinero »."
+  - id: es-listen-b2-culture-radio.q3
+    prompt: "¿Qué recuerdan los detractores de la gratuidad total?"
+    options:
+      - "La cultura tiene un coste: artistas, conservación, mantenimiento"
+      - "La gratuidad gusta a todo el mundo"
+      - "Los jóvenes nunca van al museo"
+    answer: "La cultura tiene un coste: artistas, conservación, mantenimiento"
+    explain: "« la cultura tiene un coste… alguien tiene que pagar a los artistas, la conservación de las obras y el mantenimiento de los espacios »."
+  - id: es-listen-b2-culture-radio.q4
+    prompt: "¿Cuál es la idea final de la crónica?"
+    options:
+      - "Lo esencial es despertar en cada uno las ganas de ir al museo"
+      - "Hay que cerrar todos los museos de pago"
+      - "La gratuidad total es la única solución aceptable"
+    answer: "Lo esencial es despertar en cada uno las ganas de ir al museo"
+    explain: "« quizá la verdadera cuestión no sea el precio, sino cómo despertar en cada uno las ganas de cruzar la puerta de un museo »."

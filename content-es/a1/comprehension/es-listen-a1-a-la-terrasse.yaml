@@ -1,0 +1,38 @@
+id: es-listen-a1-a-la-terrasse
+level: a1
+skill: listening
+title: "En la terraza"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-a1-a-la-terrasse.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  ¡Hola! ¿Podemos sentarnos en la terraza? Sí, claro. Para mí, una taza de café con
+  leche. Y para mí, un chocolate caliente. Y para el pequeño, una limonada con hielo. ¿Hoy no
+  quieren cerveza? No, gracias. La cuenta, por favor. Aquí tiene la propina.
+questions:
+  - id: es-listen-a1-a-la-terrasse.q1
+    prompt: "¿Dónde quieren sentarse?"
+    options:
+      - "En la terraza"
+      - "Cerca de la puerta"
+      - "En la barra"
+    answer: "En la terraza"
+    explain: "« ¿Podemos sentarnos en la terraza? »"
+  - id: es-listen-a1-a-la-terrasse.q2
+    prompt: "¿Qué toma el pequeño?"
+    options:
+      - "Una limonada"
+      - "Un chocolate caliente"
+      - "Un café con leche"
+    answer: "Una limonada"
+    explain: "« Y para el pequeño, una limonada con hielo. »"
+  - id: es-listen-a1-a-la-terrasse.q3
+    prompt: "¿Qué deja la persona al final?"
+    options:
+      - "La propina"
+      - "Una taza"
+      - "Una cerveza"
+    answer: "La propina"
+    explain: "« Aquí tiene la propina. »"

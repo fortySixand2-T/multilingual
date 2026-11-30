@@ -232,3 +232,25 @@ def test_extra_is_scoped_per_user():
         "forms": None,
         "examples": [],
     }
+
+
+# --- Spanish forms: the Spanish prompt, none of the French tidy rules ----------
+
+
+class _SystemRouter(ProfileRouter):
+    def run(self, profile, *, system, messages, **kw):
+        self.system = system
+        return super().run(profile, system=system, messages=messages, **kw)
+
+
+def test_spanish_forms_use_the_spanish_prompt_and_keep_its_articles(spanish):
+    from app.content.forms import generate_forms
+
+    rows = [
+        {"label": "singular", "fr": "el agua"},
+        {"label": "plural", "fr": "las aguas"},
+    ]
+    router = _SystemRouter({"vocab_forms": {"forms": rows}})
+    forms, _ = _run(generate_forms(router, "el agua", "noun", "f"))
+    assert forms == rows  # no French elision or article fixes
+    assert "el agua" in router.system and "French" not in router.system

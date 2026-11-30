@@ -1,0 +1,28 @@
+id: es-listen-time
+level: a1
+skill: listening
+title: "Quedamos"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-time.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  ¡Hola! ¿Nos vemos mañana? Vale. Podemos quedar a las diez y media en el café
+  cerca de la estación. Trae tu libro, por favor. ¡Hasta mañana!
+questions:
+  - id: es-listen-time.q1
+    prompt: "¿Cuándo se ven?"
+    options: [Mañana, Hoy, "El lunes"]
+    answer: Mañana
+    explain: "« ¿Nos vemos mañana? »"
+  - id: es-listen-time.q2
+    prompt: "¿A qué hora?"
+    options: ["A las diez y media", "A las diez", "A las dos"]
+    answer: "A las diez y media"
+    explain: "« a las diez y media »."
+  - id: es-listen-time.q3
+    prompt: "¿Qué tiene que traer?"
+    options: ["Su libro", "Un café", "Dinero"]
+    answer: "Su libro"
+    explain: "« Trae tu libro, por favor. »"

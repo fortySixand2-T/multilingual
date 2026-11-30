@@ -1,0 +1,27 @@
+id: es-read-a2-jobad
+level: a2
+skill: reading
+title: "Oferta de empleo: dependiente"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Nuestra tienda de ropa busca dependiente o dependienta a media jornada.
+  Trabajará de martes a sábado, de 13 h a 19 h. Se valora una primera experiencia
+  en ventas. Le tiene que gustar el trato con los clientes.
+  Sueldo: 14 € la hora. Envíe su currículum por correo electrónico antes del 30 de junio.
+questions:
+  - id: es-read-a2-jobad.q1
+    prompt: "¿Qué días hay que trabajar?"
+    options: ["De martes a sábado", "De lunes a viernes", "Solo el fin de semana"]
+    answer: "De martes a sábado"
+    explain: "« de martes a sábado, de 13 h a 19 h »."
+  - id: es-read-a2-jobad.q2
+    prompt: "¿Cuál es el sueldo?"
+    options: ["14 € la hora", "30 € la hora", "13 € al día"]
+    answer: "14 € la hora"
+    explain: "« Sueldo: 14 € la hora »."
+  - id: es-read-a2-jobad.q3
+    prompt: "¿Cómo hay que solicitar el empleo?"
+    options: ["Enviar el currículum por correo electrónico", "Llamar por teléfono", "Pasar por la tienda"]
+    answer: "Enviar el currículum por correo electrónico"
+    explain: "« Envíe su currículum por correo electrónico antes del 30 de junio. »"

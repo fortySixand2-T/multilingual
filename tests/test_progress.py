@@ -233,3 +233,19 @@ def test_vocab_known_rejects_phantom_card_key():
     assert ok.status_code == 200 and ok.json()["known"] is True
     ghost = client.post("/content/vocab/known", json={"card_key": "ghost", "known": True})
     assert ghost.status_code == 404
+
+
+def test_path_titles_lessons_only_for_prefixed_id_packs(monkeypatch):
+    """QA 1250: Spanish ids ("es-greetings-01") aren't labels, so the path carries
+    titles; French (unprefixed ids) is unchanged."""
+    from app.config.settings import get_settings
+
+    assert client.get("/content/path", params={"level": "a1"}).json()["lesson_titles"] == {}
+    monkeypatch.setenv("LANGUAGE", "es")
+    get_settings.cache_clear()
+    try:
+        titles = client.get("/content/path", params={"level": "a1"}).json()["lesson_titles"]
+    finally:
+        monkeypatch.delenv("LANGUAGE")
+        get_settings.cache_clear()
+    assert titles["greetings-01"] and titles["greetings-01"] != "greetings-01"

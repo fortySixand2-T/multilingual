@@ -1,0 +1,71 @@
+id: es-ideas-b1-03
+title: "Small nouns, big expressions"
+grammar_point: "expresiones fijas: de todas maneras, por fin, de golpe, tener buena pinta"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [es_manera, es_modo, es_genero, es_parte, es_resto, es_rato, es_punto, es_fin, es_caso, es_pinta, es_golpe, es_tipo, es_ronda, es_regreso, es_asunto]
+pass_threshold: 8.0
+exercises:
+  - id: es-ideas-b1-03.e1
+    type: match_pairs
+    pairs:
+      - ["la manera", "way (manner)"]
+      - ["el modo", "way (mode)"]
+      - ["el género", "kind"]
+      - ["la parte", "part"]
+
+  - id: es-ideas-b1-03.e2
+    type: match_pairs
+    pairs:
+      - ["el resto", "rest"]
+      - ["el rato", "a while"]
+      - ["el punto", "point"]
+      - ["el fin", "end"]
+
+  - id: es-ideas-b1-03.e3
+    type: match_pairs
+    pairs:
+      - ["el caso", "case"]
+      - ["la pinta", "look"]
+      - ["el golpe", "blow"]
+      - ["el tipo", "type"]
+
+  - id: es-ideas-b1-03.e4
+    type: match_pairs
+    pairs:
+      - ["la ronda", "round"]
+      - ["el regreso", "return"]
+      - ["el asunto", "matter"]
+
+  - id: es-ideas-b1-03.e5
+    type: mcq
+    prompt: "“No sé si vendrá; de todas ___, empezamos a las ocho.” (anyway)"
+    options: ["maneras", "partes", "rondas"]
+    answer: "maneras"
+    explain: "de todas maneras = anyway."
+
+  - id: es-ideas-b1-03.e6
+    type: mcq
+    prompt: "“La paella tiene buena ___.” (looks good)"
+    options: ["pinta", "ronda", "parte"]
+    answer: "pinta"
+    explain: "tener buena pinta = to look good (Spain)."
+
+  - id: es-ideas-b1-03.e7
+    type: mcq
+    prompt: "“¡Por ___ has llegado!” (at last)"
+    options: ["fin", "caso", "punto"]
+    answer: "fin"
+    explain: "por fin = at last; en ese caso = in that case; en punto = on the dot."
+
+  - id: es-ideas-b1-03.e8
+    type: word_bank
+    prompt: "Build: “Suddenly the light went out.”"
+    tokens: ["De", "golpe", "se", "fue", "la", "luz", "rato"]
+    answer: ["De", "golpe", "se", "fue", "la", "luz"]
+
+  - id: es-ideas-b1-03.e9
+    type: translate
+    prompt: "Translate: “in a while”"
+    answer: "dentro de un rato"
+    accept: ["en un rato"]

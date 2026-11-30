@@ -1,0 +1,66 @@
+id: es-health-b1-02
+title: "Emergency care & recovery"
+grammar_point: "adjetivos de gravedad: leve, grave, agudo"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [es_uci, es_triaje, es_camilla, es_paramedico, es_extraccion_de_sangre, es_vacunacion, es_agudo, es_leve, es_grave, es_contagioso, es_inmunidad, es_dosis, es_fisioterapia, es_rehabilitacion, es_convalecencia, es_curar, es_cuidar]
+pass_threshold: 8.0
+exercises:
+  - id: es-health-b1-02.e1
+    type: match_pairs
+    pairs:
+      - ["la UCI", "intensive care unit"]
+      - ["el triaje", "triage"]
+      - ["la camilla", "stretcher"]
+      - ["el paramédico", "paramedic"]
+      - ["la extracción de sangre", "blood test"]
+
+  - id: es-health-b1-02.e2
+    type: match_pairs
+    pairs:
+      - ["la vacunación", "vaccination"]
+      - ["la inmunidad", "immunity"]
+      - ["la dosis", "dose"]
+      - ["la fisioterapia", "physiotherapy"]
+      - ["la rehabilitación", "rehabilitation"]
+
+  - id: es-health-b1-02.e3
+    type: match_pairs
+    pairs:
+      - ["la convalecencia", "convalescence"]
+      - ["curar", "to heal"]
+      - ["cuidar", "to look after"]
+      - ["agudo", "acute"]
+      - ["contagioso", "contagious"]
+
+  - id: es-health-b1-02.e4
+    type: mcq
+    prompt: "“No es nada: es una herida ___.” (mild)"
+    options: ["leve", "grave", "aguda"]
+    answer: "leve"
+    explain: "leve = mild; grave = serious; agudo = acute."
+
+  - id: es-health-b1-02.e5
+    type: mcq
+    prompt: "“La gripe es muy ___: quédate en casa.” (contagious)"
+    options: ["contagiosa", "leve", "curada"]
+    answer: "contagiosa"
+    explain: "contagioso agrees with la gripe: contagiosa."
+
+  - id: es-health-b1-02.e6
+    type: word_bank
+    prompt: "Build: “The illness is serious but it can be cured.”"
+    tokens: ["La", "enfermedad", "es", "grave", "pero", "se", "puede", "curar", "leve"]
+    answer: ["La", "enfermedad", "es", "grave", "pero", "se", "puede", "curar"]
+
+  - id: es-health-b1-02.e7
+    type: translate
+    prompt: "Translate: “the dose”"
+    answer: "la dosis"
+    accept: ["dosis"]
+
+  - id: es-health-b1-02.e8
+    type: listen_type
+    audio_ref: b1/audio/camilla-es.mp3
+    answer: "camilla"
+    prompt: "Type the word you hear."

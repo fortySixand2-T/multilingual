@@ -1,0 +1,53 @@
+id: es-time-words-02
+title: "Telling a story in order"
+grammar_point: "sequencing: primero, luego, después, al final"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [es_a_veces, es_ya, es_todavia, es_pronto, es_mucho_tiempo, es_primero, es_despues, es_al_final, es_luego]
+pass_threshold: 8.0
+exercises:
+  - id: es-time-words-02.e1
+    type: match_pairs
+    pairs:
+      - [a veces, sometimes]
+      - [ya, already]
+      - ["todavía", still]
+
+  - id: es-time-words-02.e2
+    type: match_pairs
+    pairs:
+      - [pronto, soon]
+      - [mucho tiempo, a long time]
+      - [primero, first]
+
+  - id: es-time-words-02.e3
+    type: match_pairs
+    pairs:
+      - ["después", afterwards]
+      - [al final, finally]
+      - [luego, then]
+
+  - id: es-time-words-02.e4
+    type: word_bank
+    prompt: "Put the story in order: first, then, finally"
+    tokens: [primero, luego, al final]
+    answer: [primero, luego, al final]
+
+  - id: es-time-words-02.e5
+    type: mcq
+    prompt: "“¿___ estás aquí?” (Are you here already?)"
+    options: [Ya, Pronto, Todavía]
+    answer: "Ya"
+    explain: "ya = already: ¿ya estás aquí? todavía = still: todavía estoy aquí."
+
+  - id: es-time-words-02.e6
+    type: translate
+    prompt: "Translate: “see you soon”"
+    answer: "hasta pronto"
+    accept: ["Hasta pronto", "¡Hasta pronto!"]
+
+  - id: es-time-words-02.e7
+    type: listen_type
+    prompt: "Type the words you hear."
+    audio_ref: a1/audio/mucho-tiempo-es.mp3
+    answer: "mucho tiempo"

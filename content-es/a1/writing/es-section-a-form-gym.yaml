@@ -1,0 +1,15 @@
+id: es-write-a1-form-gym
+level: a1
+section: A
+title: "Formulario: tarjeta del gimnasio"
+min_words: 20
+max_words: 60
+prompt: |
+  DELE A1, Tarea 1. Quieres hacerte socio o socia de un gimnasio de tu ciudad.
+  Completa la ficha con frases cortas:
+  - Nombre y edad:
+  - ¿Qué deporte haces? ¿Usas la piscina?
+  - Días y horas en que vas a ir al gimnasio:
+  - ¿Tienes algún problema de salud? ¿Vas al médico a menudo?
+  - ¿Qué quieres mejorar?
+target_vocab: [es_nombre, es_edad, es_gimnasio, es_piscina, es_medico]

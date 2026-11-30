@@ -1,0 +1,36 @@
+id: es-read-a1-chez-le-medecin
+level: a1
+skill: reading
+title: "En el médico"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  El médico mira mi cara. «Abra la boca», dice. Mira mis dientes. También mira mis
+  ojos, mi nariz y mi oreja izquierda. Escucha mi corazón. Me duelen el hombro y la
+  rodilla. También tengo un pequeño problema en un dedo y en el cuello. El médico
+  dice que mi piel está sana. ¡Mi pelo también!
+questions:
+  - id: es-read-a1-chez-le-medecin.q1
+    prompt: "¿Qué escucha el médico?"
+    options:
+      - "El corazón"
+      - "Los dientes"
+      - "La piel"
+    answer: "El corazón"
+    explain: "« Escucha mi corazón. »"
+  - id: es-read-a1-chez-le-medecin.q2
+    prompt: "¿Dónde le duele a la persona?"
+    options:
+      - "En el hombro y la rodilla"
+      - "En la nariz y la boca"
+      - "En los ojos"
+    answer: "En el hombro y la rodilla"
+    explain: "« Me duelen el hombro y la rodilla. »"
+  - id: es-read-a1-chez-le-medecin.q3
+    prompt: "¿Qué dice el médico de la piel?"
+    options:
+      - "Que está sana"
+      - "Que tiene un problema"
+      - "No la mira"
+    answer: "Que está sana"
+    explain: "« El médico dice que mi piel está sana. »"

@@ -1,0 +1,279 @@
+- id: es_ser
+  es: ser
+  ipa: seɾ
+  en: to be (who or what something is)
+  pos: verb
+  tags: [verbs]
+
+- id: es_tener
+  es: tener
+  ipa: teˈneɾ
+  en: to have
+  pos: verb
+  tags: [verbs]
+
+- id: es_ir
+  es: ir
+  ipa: iɾ
+  en: to go
+  pos: verb
+  tags: [verbs]
+
+- id: es_hacer
+  es: hacer
+  ipa: aˈθeɾ
+  en: "to do, to make"
+  pos: verb
+  tags: [verbs]
+
+- id: es_hablar
+  es: hablar
+  ipa: aˈblaɾ
+  en: to speak
+  pos: verb
+  tags: [verbs]
+
+- id: es_comer
+  es: comer
+  ipa: koˈmeɾ
+  en: to eat
+  pos: verb
+  tags: [verbs]
+
+- id: es_beber
+  es: beber
+  ipa: beˈbeɾ
+  en: to drink
+  pos: verb
+  tags: [verbs]
+
+- id: es_venir
+  es: venir
+  ipa: beˈniɾ
+  en: to come
+  pos: verb
+  tags: [verbs]
+
+- id: es_tomar
+  es: tomar
+  ipa: toˈmaɾ
+  en: "to take; to have (food, drink)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_ver
+  es: ver
+  ipa: beɾ
+  en: to see
+  pos: verb
+  tags: [verbs]
+
+- id: es_decir
+  es: decir
+  ipa: deˈθiɾ
+  en: to say
+  pos: verb
+  tags: [verbs]
+
+- id: es_querer
+  es: querer
+  ipa: keˈɾeɾ
+  en: to want; to love
+  pos: verb
+  tags: [verbs]
+
+- id: es_deber
+  es: deber
+  ipa: deˈbeɾ
+  en: "to have to, must"
+  pos: verb
+  tags: [verbs]
+
+- id: es_poner
+  es: poner
+  ipa: poˈneɾ
+  en: to put
+  pos: verb
+  tags: [verbs]
+
+- id: es_abrir
+  es: abrir
+  ipa: aˈbɾiɾ
+  en: to open
+  pos: verb
+  tags: [verbs]
+
+- id: es_cerrar
+  es: cerrar
+  ipa: θeˈraɾ
+  en: to close
+  pos: verb
+  tags: [verbs]
+
+- id: es_escuchar
+  es: escuchar
+  ipa: eskuˈtʃaɾ
+  en: to listen
+  pos: verb
+  tags: [verbs]
+
+- id: es_mirar
+  es: mirar
+  ipa: miˈɾaɾ
+  en: "to look at, to watch"
+  pos: verb
+  tags: [verbs]
+
+- id: es_leer
+  es: leer
+  ipa: leˈeɾ
+  en: to read
+  pos: verb
+  tags: [verbs]
+
+- id: es_escribir
+  es: escribir
+  ipa: eskɾiˈbiɾ
+  en: to write
+  pos: verb
+  tags: [verbs]
+
+- id: es_dar
+  es: dar
+  ipa: daɾ
+  en: to give
+  pos: verb
+  tags: [verbs]
+
+- id: es_encontrar
+  es: encontrar
+  ipa: enkonˈtɾaɾ
+  en: to find
+  pos: verb
+  tags: [verbs]
+
+- id: es_buscar
+  es: buscar
+  ipa: busˈkaɾ
+  en: to look for
+  pos: verb
+  tags: [verbs]
+
+- id: es_quedarse
+  es: quedarse
+  ipa: keˈdaɾse
+  en: to stay
+  pos: verb
+  tags: [verbs]
+
+- id: es_pasar
+  es: pasar
+  ipa: paˈsaɾ
+  en: "to pass, to spend (time)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_llegar
+  es: llegar
+  ipa: ʝeˈgaɾ
+  en: to arrive
+  pos: verb
+  tags: [verbs]
+
+- id: es_entrar
+  es: entrar
+  ipa: enˈtɾaɾ
+  en: to go in
+  pos: verb
+  tags: [verbs]
+
+- id: es_salir
+  es: salir
+  ipa: saˈliɾ
+  en: "to go out, to leave"
+  pos: verb
+  tags: [verbs]
+
+- id: es_caminar
+  es: caminar
+  ipa: kamiˈnaɾ
+  en: "to walk (Spain also: andar)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_correr
+  es: correr
+  ipa: koˈreɾ
+  en: to run
+  pos: verb
+  tags: [verbs]
+
+- id: es_aprender
+  es: aprender
+  ipa: apɾenˈdeɾ
+  en: to learn
+  pos: verb
+  tags: [verbs]
+
+- id: es_entender
+  es: entender
+  ipa: entenˈdeɾ
+  en: to understand
+  pos: verb
+  tags: [verbs]
+
+- id: es_conocer
+  es: conocer
+  ipa: konoˈθeɾ
+  en: "to know (a person, a place)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_creer
+  es: creer
+  ipa: kɾeˈeɾ
+  en: to believe
+  pos: verb
+  tags: [verbs]
+
+- id: es_sentir
+  es: sentir
+  ipa: senˈtiɾ
+  en: to feel
+  pos: verb
+  tags: [verbs]
+
+- id: es_estar
+  es: estar
+  ipa: esˈtaɾ
+  en: "to be (where something is, how someone is)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_esperar
+  es: esperar
+  ipa: espeˈɾaɾ
+  en: to wait; to hope
+  pos: verb
+  tags: [verbs]
+
+- id: es_empezar
+  es: empezar
+  ipa: empeˈθaɾ
+  en: to start
+  pos: verb
+  tags: [verbs]
+
+- id: es_terminar
+  es: terminar
+  ipa: teɾmiˈnaɾ
+  en: to finish
+  pos: verb
+  tags: [verbs]
+
+- id: es_elegir
+  es: elegir
+  ipa: eleˈxiɾ
+  en: to choose
+  pos: verb
+  tags: [verbs]

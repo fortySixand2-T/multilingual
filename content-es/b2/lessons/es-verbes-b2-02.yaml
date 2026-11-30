@@ -1,0 +1,74 @@
+id: es-verbes-b2-02
+title: "Verbs that take the subjunctive"
+grammar_point: "los verbos que rigen subjuntivo (voluntad, duda, emoción) y la concordancia (temía que fuera)"
+grammar_category: "Subjunctive"
+est_minutes: 9
+new_vocab: [es_exigir, es_inquietar, es_dudar, es_temer, es_lamentar, es_admitir, es_concebir, es_plantearse, es_deplorar, es_juzgar, es_sostener, es_negar, es_cuestionar, es_respaldar, es_reprochar, es_alegrarse_de, es_suponer, es_mas_vale, es_importar, es_extranar]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbes-b2-02.e1
+    type: match_pairs
+    pairs:
+      - ["exigir", "to demand"]
+      - ["inquietar", "to worry"]
+      - ["dudar", "to doubt"]
+      - ["temer", "to fear"]
+      - ["lamentar", "to regret"]
+
+  - id: es-verbes-b2-02.e2
+    type: match_pairs
+    pairs:
+      - ["admitir", "to admit"]
+      - ["concebir", "to conceive"]
+      - ["plantearse", "to consider"]
+      - ["deplorar", "to deplore"]
+      - ["juzgar", "to judge"]
+
+  - id: es-verbes-b2-02.e3
+    type: match_pairs
+    pairs:
+      - ["sostener", "to maintain"]
+      - ["negar", "to deny"]
+      - ["cuestionar", "to question"]
+      - ["respaldar", "to back"]
+      - ["reprochar", "to reproach"]
+
+  - id: es-verbes-b2-02.e4
+    type: match_pairs
+    pairs:
+      - ["alegrarse de", "to be glad"]
+      - ["suponer", "to suppose"]
+      - ["más vale", "it's better"]
+      - ["importar", "to matter"]
+      - ["extrañar", "to surprise"]
+
+  - id: es-verbes-b2-02.e5
+    type: mcq
+    prompt: "“Dudo que ___ el plazo.”"
+    options: ["respete", "respetará", "respetaba"]
+    answer: "respete"
+    explain: "dudar que + presente de subjuntivo: respete. In the past: dudaba que respetara."
+
+  - id: es-verbes-b2-02.e6
+    type: mcq
+    prompt: "“Más vale que ___ prudentes.”"
+    options: ["seamos", "somos", "seremos"]
+    answer: "seamos"
+    explain: "más vale que (= it's better that) + subjuntivo."
+
+  - id: es-verbes-b2-02.e7
+    type: word_bank
+    prompt: "Build: “I fear that the decision may be challenged.”"
+    tokens: ["Temo", "que", "la", "decisión", "sea", "cuestionada", "es"]
+    answer: ["Temo", "que", "la", "decisión", "sea", "cuestionada"]
+
+  - id: es-verbes-b2-02.e8
+    type: translate
+    prompt: "Translate: “to deny”"
+    answer: "negar"
+
+  - id: es-verbes-b2-02.e9
+    type: listen_type
+    audio_ref: b2/audio/temer-es.mp3
+    answer: "temer"
+    prompt: "Type the word you hear."

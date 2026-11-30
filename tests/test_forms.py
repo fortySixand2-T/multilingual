@@ -292,3 +292,34 @@ def test_merge_caps_at_max_history():
     merged = F.merge_examples(history, [{"fr": "NEW", "en": ""}])
     assert len(merged) == F.MAX_EXAMPLE_HISTORY
     assert merged[0]["fr"] == "NEW"  # newest kept, oldest dropped
+
+
+# --- Spanish: labels, compound tenses, reflexive pronoun (QA 1260) -----------
+
+
+def test_spanish_forms_get_readable_labels_and_drop_compound_tenses(spanish):
+    got = F.tidy_forms(
+        [
+            {"label": "presente", "fr": "yo tengo"},
+            {"label": "pretérito_indefinido", "fr": "yo he tenido"},
+            {"label": "futuro", "fr": "yo tendré"},
+        ],
+        "tener",
+        "verb",
+    )
+    assert got == [
+        {"label": "presente", "fr": "yo tengo"},
+        {"label": "futuro", "fr": "yo tendré"},
+    ]
+    assert F.tidy_forms([{"label": "pretérito_indefinido", "fr": "yo fui"}], "ir", "verb") == [
+        {"label": "pretérito indefinido", "fr": "yo fui"}
+    ]
+
+
+def test_spanish_pronominal_verb_keeps_its_reflexive_pronoun(spanish):
+    got = F.tidy_forms(
+        [{"label": "futuro", "fr": "yo levantaré"}, {"label": "presente", "fr": "yo me levanto"}],
+        "levantarse",
+        "verb",
+    )
+    assert [f["fr"] for f in got] == ["yo me levantaré", "yo me levanto"]

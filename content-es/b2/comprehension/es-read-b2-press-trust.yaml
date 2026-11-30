@@ -1,0 +1,68 @@
+id: es-read-b2-press-trust
+level: b2
+skill: reading
+title: "¿De quién fiarse todavía?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Un titular impactante, un reenvío y, después, un desmentido que nadie leerá. Nada
+  convence de volver atrás. La viralidad tiene sus reglas, y no son las del
+  periodismo.
+  En una redacción, la verificación de datos no tiene nada de espectacular. Consiste
+  en multiplicar los testimonios, en practicar el contraste de fuentes, en aceptar
+  publicar más tarde que un competidor. Un trabajo de periodismo de investigación
+  serio cuesta caro y se vende mal; el sensacionalismo, en cambio, llena la portada
+  sin esfuerzo. La audiencia televisiva rara vez premia la prudencia.
+  Enseguida llega la cuestión de la financiación. Un periódico que depende de unos
+  pocos anunciantes —o de la publicidad institucional de un gobierno autonómico—
+  defiende con dificultad su independencia; un medio sostenido por sus suscriptores
+  debe, por su parte, evitar decirles solo lo que quieren oír. Una línea editorial se
+  asume y no se esconde: más vale un editorial firmado que un tratamiento informativo
+  sesgado que no dice su nombre. Una columna de opinión no es una información, y la
+  deontología consiste ante todo en no confundir ambas.
+  Queda el lector. Encerrado en su burbuja informativa, acaba tomando la polarización
+  por la realidad. El pluralismo no se decreta desde una sala de redacción: supone
+  que alguien, enfrente, acepte todavía leer lo que le incomoda. Una cobertura
+  mediática puede adolecer de muchos defectos; su credibilidad se mide ahí, y en
+  ningún otro sitio.
+questions:
+  - id: es-read-b2-press-trust.q1
+    prompt: "Según el texto, ¿en qué consiste la verificación de datos?"
+    options:
+      - "Multiplicar los testimonios, practicar el contraste de fuentes, aceptar publicar más tarde"
+      - "Publicar antes que la competencia para ganar puntos"
+      - "Encargar el artículo a un columnista de opinión"
+    answer: "Multiplicar los testimonios, practicar el contraste de fuentes, aceptar publicar más tarde"
+    explain: "« Consiste en multiplicar los testimonios, en practicar el contraste de fuentes, en aceptar publicar más tarde que un competidor »."
+  - id: es-read-b2-press-trust.q2
+    prompt: "¿Qué ventaja tiene el sensacionalismo sobre la investigación?"
+    options:
+      - "Llena la portada sin esfuerzo, mientras que una investigación cuesta caro y se vende mal"
+      - "Exige un contraste de fuentes más riguroso"
+      - "Hace bajar sistemáticamente la audiencia"
+    answer: "Llena la portada sin esfuerzo, mientras que una investigación cuesta caro y se vende mal"
+    explain: "« Un trabajo de periodismo de investigación serio cuesta caro y se vende mal; el sensacionalismo, en cambio, llena la portada sin esfuerzo »."
+  - id: es-read-b2-press-trust.q3
+    prompt: "¿Qué teme el texto para un medio sostenido por sus suscriptores?"
+    options:
+      - "Decirles solo lo que quieren oír"
+      - "Perder toda línea editorial"
+      - "Depender por completo de unos pocos anunciantes"
+    answer: "Decirles solo lo que quieren oír"
+    explain: "« debe, por su parte, evitar decirles solo lo que quieren oír »."
+  - id: es-read-b2-press-trust.q4
+    prompt: "Según el texto, ¿en qué consiste ante todo la deontología?"
+    options:
+      - "En no confundir una columna de opinión con una información"
+      - "En rechazar cualquier editorial firmado"
+      - "En publicar solo lo que se vuelve viral"
+    answer: "En no confundir una columna de opinión con una información"
+    explain: "« Una columna de opinión no es una información, y la deontología consiste ante todo en no confundir ambas »."
+  - id: es-read-b2-press-trust.q5
+    prompt: "Según la conclusión, ¿qué supone el pluralismo?"
+    options:
+      - "Que el lector acepte todavía leer lo que le incomoda"
+      - "Que una sala de redacción lo decrete"
+      - "Que cada burbuja informativa tenga su propio periódico"
+    answer: "Que el lector acepte todavía leer lo que le incomoda"
+    explain: "« supone que alguien, enfrente, acepte todavía leer lo que le incomoda »."

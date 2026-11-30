@@ -1,0 +1,11 @@
+id: es-write-a2-weekend
+level: a2
+section: A
+title: "Contar tu fin de semana"
+min_words: 60
+max_words: 120
+prompt: |
+  Un amigo te pregunta qué tal tu fin de semana. Contéstale con un mensaje:
+  cuenta lo que hiciste (usa el pretérito indefinido), con quién, y di si te
+  gustó.
+target_vocab: [es_deporte, es_pelicula, es_paseo, es_descansar, es_comida]

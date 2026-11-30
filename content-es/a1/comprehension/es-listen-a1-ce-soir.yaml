@@ -1,0 +1,38 @@
+id: es-listen-a1-ce-soir
+level: a1
+skill: listening
+title: "¿Qué hacemos esta noche?"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-a1-ce-soir.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  ¿Qué quieres hacer esta noche? Quiero salir. ¿Y tú? Prefiero quedarme en casa.
+  Tengo que terminar mi trabajo. ¿Podemos caminar un poco después? Vale. Voy a
+  ponerme el abrigo. ¿Quieres beber algo antes? Sí, voy a tener sed.
+questions:
+  - id: es-listen-a1-ce-soir.q1
+    prompt: "¿Qué prefiere la segunda persona?"
+    options:
+      - "Quedarse en casa"
+      - "Salir"
+      - "Caminar ahora mismo"
+    answer: "Quedarse en casa"
+    explain: "« Prefiero quedarme en casa. »"
+  - id: es-listen-a1-ce-soir.q2
+    prompt: "¿Por qué no quiere salir ahora?"
+    options:
+      - "Tiene que terminar su trabajo"
+      - "Tiene frío"
+      - "No tiene abrigo"
+    answer: "Tiene que terminar su trabajo"
+    explain: "« Tengo que terminar mi trabajo. »"
+  - id: es-listen-a1-ce-soir.q3
+    prompt: "¿Qué se va a poner?"
+    options:
+      - "El abrigo"
+      - "Los zapatos"
+      - "El sombrero"
+    answer: "El abrigo"
+    explain: "« Voy a ponerme el abrigo. »"

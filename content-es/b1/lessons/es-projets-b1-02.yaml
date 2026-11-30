@@ -1,0 +1,39 @@
+id: es-projets-b1-02
+title: "Ambitions & challenges"
+grammar_point: "cuando + subjuntivo para el futuro: cuando termine…"
+grammar_category: "Subjunctive"
+est_minutes: 6
+new_vocab: [es_ambicion, es_exito, es_fracaso, es_reto]
+pass_threshold: 8.0
+exercises:
+  - id: es-projets-b1-02.e1
+    type: mcq
+    prompt: "“Cuando ___ la carrera, buscaré un reto nuevo.” (I finish)"
+    options: ["termine", "termino", "terminaré"]
+    answer: "termine"
+    explain: "cuando + subjuntivo for a future moment: cuando termine. el reto = challenge."
+
+  - id: es-projets-b1-02.e2
+    type: translate
+    prompt: "Translate: “success”"
+    answer: "el éxito"
+    accept: ["éxito"]
+
+  - id: es-projets-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/fracaso-es.mp3
+    answer: "fracaso"
+    prompt: "Type the word you hear."
+
+  - id: es-projets-b1-02.e4
+    type: word_bank
+    prompt: "Build: “When you have ambition, you will go far.”"
+    tokens: ["Cuando", "tengas", "ambición", "llegarás", "lejos", "tienes"]
+    answer: ["Cuando", "tengas", "ambición", "llegarás", "lejos"]
+
+  - id: es-projets-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["la ambición", "ambition"]
+      - ["el éxito", "success"]
+      - ["el reto", "challenge"]

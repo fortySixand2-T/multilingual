@@ -1,0 +1,259 @@
+- id: es_sociedad
+  es: la sociedad
+  ipa: la soθjeˈdad
+  en: "society; company (una sociedad anónima = a public limited company)"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_sector
+  es: el sector
+  ipa: el sekˈtoɾ
+  en: sector
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_beneficio
+  es: el beneficio
+  ipa: el beneˈfiθjo
+  en: "profit (los beneficios = profits)"
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_alza
+  es: el alza
+  ipa: el ˈalθa
+  en: "rise, increase (al alza = rising)"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_descenso
+  es: el descenso
+  ipa: el desˈθenso
+  en: "fall, decrease"
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_venta
+  es: la venta
+  ipa: la ˈbenta
+  en: "sale (las ventas = sales)"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_cifra
+  es: la cifra
+  ipa: la ˈθifɾa
+  en: "figure, number"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_tasa
+  es: la tasa
+  ipa: la ˈtasa
+  en: "rate (la tasa de paro = the unemployment rate)"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_valor
+  es: el valor
+  ipa: el baˈloɾ
+  en: value
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_informe
+  es: el informe
+  ipa: el inˈfoɾme
+  en: report
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_produccion
+  es: la producción
+  ipa: la pɾodukˈθjon
+  en: production
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_grupo
+  es: el grupo
+  ipa: el ˈgɾupo
+  en: "group (un grupo empresarial = a business group)"
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_cuota
+  es: la cuota
+  ipa: la ˈkwota
+  en: "share, portion (la cuota de mercado = market share)"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_pais
+  es: el país
+  ipa: el paˈis
+  en: country
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_mundo
+  es: el mundo
+  ipa: el ˈmundo
+  en: world
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_situacion
+  es: la situación
+  ipa: la sitwaˈθjon
+  en: situation
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_cuestion
+  es: la cuestión
+  ipa: la kwesˈtjon
+  en: "question, issue, matter"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_ejemplo
+  es: el ejemplo
+  ipa: el eˈxemplo
+  en: example
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_efecto
+  es: el efecto
+  ipa: el eˈfekto
+  en: effect
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_supuesto
+  es: el supuesto
+  ipa: el suˈpwesto
+  en: "case, assumption (en el supuesto de que = in the event that)"
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_termino
+  es: el término
+  ipa: el ˈteɾmino
+  en: "term (a word; a time limit)"
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_inicio
+  es: el inicio
+  ipa: el iˈniθjo
+  en: "beginning, start"
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_razon
+  es: la razón
+  ipa: la raˈθon
+  en: reason
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_cantidad
+  es: la cantidad
+  ipa: la kantiˈdad
+  en: "quantity, number, amount"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_desenlace
+  es: el desenlace
+  ipa: el desenˈlaθe
+  en: "outcome, ending"
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_accion
+  es: la acción
+  ipa: la akˈθjon
+  en: "action; share (in a company)"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_calidad
+  es: la calidad
+  ipa: la kaliˈdad
+  en: quality
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_coyuntura
+  es: la coyuntura
+  ipa: la koʝunˈtuɾa
+  en: "juncture, (economic) climate, circumstances"
+  gender: f
+  pos: noun
+  tags: [news]
+
+- id: es_servicio
+  es: el servicio
+  ipa: el seɾˈbiθjo
+  en: service
+  gender: m
+  pos: noun
+  tags: [news]
+
+- id: es_economico
+  es: económico
+  ipa: ekoˈnomiko
+  en: economic
+  pos: adjective
+  tags: [news]
+
+- id: es_politico
+  es: político
+  ipa: poˈlitiko
+  en: political
+  pos: adjective
+  tags: [news]
+
+- id: es_en_particular
+  es: en particular
+  ipa: en paɾtikuˈlaɾ
+  en: "in particular, notably"
+  pos: adverb
+  tags: [news]
+
+- id: es_aun_asi
+  es: aun así
+  ipa: awn aˈsi
+  en: "even so, nevertheless"
+  pos: adverb
+  tags: [news]

@@ -1,0 +1,159 @@
+- id: es_colonizacion
+  es: la colonización
+  ipa: la koloniθaˈθjon
+  en: colonization
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_descolonizacion
+  es: la descolonización
+  ipa: la deskoloniθaˈθjon
+  en: decolonization
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_revolucion
+  es: la revolución
+  ipa: la reboluˈθjon
+  en: revolution
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_conquista
+  es: la conquista
+  ipa: la konˈkista
+  en: conquest
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_tratado
+  es: el tratado
+  ipa: el tɾaˈtado
+  en: treaty
+  gender: m
+  pos: noun
+  tags: [history]
+
+- id: es_referendum
+  es: el referéndum
+  ipa: el refeˈɾendum
+  en: referendum
+  gender: m
+  pos: noun
+  tags: [history]
+
+- id: es_monarquia
+  es: la monarquía
+  ipa: la monaɾˈkia
+  en: monarchy
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_republica
+  es: la república
+  ipa: la reˈpublika
+  en: republic
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_imperio
+  es: el imperio
+  ipa: el imˈpeɾjo
+  en: empire
+  gender: m
+  pos: noun
+  tags: [history]
+
+- id: es_siglo
+  es: el siglo
+  ipa: el ˈsiglo
+  en: century
+  gender: m
+  pos: noun
+  tags: [history]
+
+- id: es_epoca
+  es: la época
+  ipa: la ˈepoka
+  en: era
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_vestigio
+  es: el vestigio
+  ipa: el besˈtixjo
+  en: "remains, relic"
+  gender: m
+  pos: noun
+  tags: [history]
+
+- id: es_hemeroteca
+  es: la hemeroteca
+  ipa: la emeɾoˈteka
+  en: "newspaper archive, periodicals library"
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_conmemoracion
+  es: la conmemoración
+  ipa: la konmemoɾaˈθjon
+  en: commemoration
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_memoria_colectiva
+  es: la memoria colectiva
+  ipa: la meˈmoɾja kolekˈtiba
+  en: collective memory
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_antepasado
+  es: el antepasado
+  ipa: el antepaˈsado
+  en: ancestor
+  gender: m
+  pos: noun
+  tags: [history]
+
+- id: es_cronologia
+  es: la cronología
+  ipa: la kɾonoloˈxia
+  en: timeline
+  gender: f
+  pos: noun
+  tags: [history]
+
+- id: es_relato_nacional
+  es: el relato nacional
+  ipa: el reˈlato naθjoˈnal
+  en: national narrative
+  gender: m
+  pos: noun
+  tags: [history]
+
+- id: es_revisionismo
+  es: el revisionismo
+  ipa: el rebisjoˈnismo
+  en: revisionism
+  gender: m
+  pos: noun
+  tags: [history]
+
+- id: es_indigena
+  es: el indígena
+  ipa: el inˈdixena
+  en: "Indigenous person (los pueblos indígenas = Indigenous peoples)"
+  gender: m
+  pos: noun
+  tags: [history]

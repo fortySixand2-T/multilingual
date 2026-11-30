@@ -24,6 +24,7 @@ from app.comprehension.tables import ComprehensionSetRow
 from app.content import conjugation
 from app.content.tables import ContentLesson, ContentUnit, ContentVocab, KnownVocab
 from app.db.session import get_session
+from app.lang import current_pack
 from app.progress.service import completed_lesson_ids, lesson_states
 from app.srs.models import ReviewCard
 from app.storage.interface import ObjectStorage
@@ -120,8 +121,16 @@ async def get_path(
     status_by_unit = compute_unit_status(units, completed)
     # Per-lesson marks: ⭐ passed vs review-flagged waived (escape hatch).
     passed, waived = await lesson_states(session, user.id)
+    titles: dict[str, str] = {}
+    if current_pack().id_prefix:  # prefixed ids ("es-greetings-01") aren't readable labels
+        lesson_ids = [lid for u in units for lid in u.lessons]
+        rows = await session.execute(
+            select(ContentLesson.id, ContentLesson.title).where(ContentLesson.id.in_(lesson_ids))
+        )
+        titles = dict(rows.all())
     return {
         "level": level,
+        "lesson_titles": titles,
         "passed_lessons": sorted(passed),
         "waived_lessons": sorted(waived),
         "units": [

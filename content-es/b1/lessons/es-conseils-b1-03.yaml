@@ -1,0 +1,53 @@
+id: es-conseils-b1-03
+title: "Pros & cons — review"
+grammar_point: "repaso: ventajas e inconvenientes"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_ventaja, es_inconveniente, es_hipotesis, es_error, es_recomendacion, es_alternativa, es_precaucion, es_duda, es_termino_medio, es_balance]
+pass_threshold: 8.0
+exercises:
+  - id: es-conseils-b1-03.e1
+    type: mcq
+    prompt: "“La gran ___ de vivir en el centro es que todo está cerca.” (advantage)"
+    options: ["ventaja", "duda", "hipótesis"]
+    answer: "ventaja"
+    explain: "la ventaja = advantage; el inconveniente = drawback."
+
+  - id: es-conseils-b1-03.e2
+    type: translate
+    prompt: "Translate: “a compromise (middle ground)”"
+    answer: "el término medio"
+    accept: ["término medio", "un término medio"]
+
+  - id: es-conseils-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/error-es.mp3
+    answer: "error"
+    prompt: "Type the word you hear."
+
+  - id: es-conseils-b1-03.e4
+    type: word_bank
+    prompt: "Build: “I have a doubt about the alternative.”"
+    tokens: ["Tengo", "una", "duda", "sobre", "la", "alternativa", "error"]
+    answer: ["Tengo", "una", "duda", "sobre", "la", "alternativa"]
+
+  - id: es-conseils-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["la ventaja", "advantage"]
+      - ["el inconveniente", "drawback"]
+      - ["la hipótesis", "hypothesis"]
+
+  - id: es-conseils-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["la recomendación", "recommendation"]
+      - ["la precaución", "precaution"]
+      - ["el balance", "assessment"]
+
+  - id: es-conseils-b1-03.e7
+    type: mcq
+    prompt: "“Tomamos todas las ___ antes del viaje.” (precautions)"
+    options: ["precauciones", "recomendaciones", "ventajas"]
+    answer: "precauciones"
+    explain: "la precaución → las precauciones; hacer balance = to take stock."

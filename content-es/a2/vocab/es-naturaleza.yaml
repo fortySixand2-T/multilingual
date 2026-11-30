@@ -1,0 +1,159 @@
+- id: es_montana
+  es: la montaña
+  ipa: la monˈtaɲa
+  en: mountain
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_rio
+  es: el río
+  ipa: el ˈrio
+  en: river
+  gender: m
+  pos: noun
+  tags: [nature]
+
+- id: es_lago
+  es: el lago
+  ipa: el ˈlago
+  en: lake
+  gender: m
+  pos: noun
+  tags: [nature]
+
+- id: es_mar
+  es: el mar
+  ipa: el maɾ
+  en: sea
+  gender: m
+  pos: noun
+  tags: [nature]
+
+- id: es_bosque
+  es: el bosque
+  ipa: el ˈboske
+  en: "forest, woods"
+  gender: m
+  pos: noun
+  tags: [nature]
+
+- id: es_arbol
+  es: el árbol
+  ipa: el ˈaɾbol
+  en: tree
+  gender: m
+  pos: noun
+  tags: [nature]
+
+- id: es_flor
+  es: la flor
+  ipa: la floɾ
+  en: flower
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_hierba
+  es: la hierba
+  ipa: la ˈjeɾba
+  en: grass
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_rama
+  es: la rama
+  ipa: la ˈrama
+  en: branch
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_isla
+  es: la isla
+  ipa: la ˈisla
+  en: island
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_colina
+  es: la colina
+  ipa: la koˈlina
+  en: hill
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_prado
+  es: el prado
+  ipa: el ˈpɾado
+  en: "meadow, field"
+  gender: m
+  pos: noun
+  tags: [nature]
+
+- id: es_arena
+  es: la arena
+  ipa: la aˈɾena
+  en: sand
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_piedra
+  es: la piedra
+  ipa: la ˈpjedɾa
+  en: stone
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_estrella
+  es: la estrella
+  ipa: la esˈtɾeʝa
+  en: star
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_luna
+  es: la luna
+  ipa: la ˈluna
+  en: moon
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_sendero
+  es: el sendero
+  ipa: el senˈdeɾo
+  en: "trail, path"
+  gender: m
+  pos: noun
+  tags: [nature]
+
+- id: es_excursion
+  es: la excursión
+  ipa: la ekskuɾˈsjon
+  en: "hike, trip"
+  gender: f
+  pos: noun
+  tags: [nature]
+
+- id: es_campo
+  es: el campo
+  ipa: el ˈkampo
+  en: countryside; field
+  gender: m
+  pos: noun
+  tags: [nature]
+
+- id: es_valle
+  es: el valle
+  ipa: el ˈbaʝe
+  en: valley
+  gender: m
+  pos: noun
+  tags: [nature]

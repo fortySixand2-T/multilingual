@@ -1,0 +1,159 @@
+- id: es_ansiedad
+  es: la ansiedad
+  ipa: la ansjeˈdad
+  en: anxiety
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_depresion
+  es: la depresión
+  ipa: la depɾeˈsjon
+  en: depression
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_desgaste_profesional
+  es: el desgaste profesional
+  ipa: el desˈgaste pɾofesjoˈnal
+  en: burnout
+  gender: m
+  pos: noun
+  tags: [psychology]
+
+- id: es_resiliencia
+  es: la resiliencia
+  ipa: la resiˈljenθja
+  en: resilience
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_autoestima
+  es: la autoestima
+  ipa: la awtoesˈtima
+  en: self-esteem
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_empatia
+  es: la empatía
+  ipa: la empaˈtia
+  en: empathy
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_terapia
+  es: la terapia
+  ipa: la teˈɾapja
+  en: therapy
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_psicologo
+  es: el psicólogo
+  ipa: el psiˈkologo
+  en: "psychologist (la psicóloga = female psychologist)"
+  gender: m
+  pos: noun
+  tags: [psychology]
+
+- id: es_trastorno
+  es: el trastorno
+  ipa: el tɾasˈtoɾno
+  en: disorder
+  gender: m
+  pos: noun
+  tags: [psychology]
+
+- id: es_fobia
+  es: la fobia
+  ipa: la ˈfobja
+  en: phobia
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_negacion
+  es: la negación
+  ipa: la negaˈθjon
+  en: denial
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_emocion
+  es: la emoción
+  ipa: la emoˈθjon
+  en: emotion
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_comportamiento
+  es: el comportamiento
+  ipa: el kompoɾtaˈmjento
+  en: behaviour
+  gender: m
+  pos: noun
+  tags: [psychology]
+
+- id: es_percepcion
+  es: la percepción
+  ipa: la peɾθepˈθjon
+  en: perception
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_conciencia
+  es: la conciencia
+  ipa: la konˈθjenθja
+  en: "awareness, conscience"
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_inconsciente
+  es: el inconsciente
+  ipa: el inkonsˈθjente
+  en: the unconscious
+  gender: m
+  pos: noun
+  tags: [psychology]
+
+- id: es_trauma
+  es: el trauma
+  ipa: el ˈtɾawma
+  en: trauma
+  gender: m
+  pos: noun
+  tags: [psychology]
+
+- id: es_carga_mental
+  es: la carga mental
+  ipa: la ˈkaɾga menˈtal
+  en: mental load
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_atencion_plena
+  es: la atención plena
+  ipa: la atenˈθjon ˈplena
+  en: mindfulness
+  gender: f
+  pos: noun
+  tags: [psychology]
+
+- id: es_afrontamiento
+  es: el afrontamiento
+  ipa: el afɾontaˈmjento
+  en: coping
+  gender: m
+  pos: noun
+  tags: [psychology]

@@ -1,0 +1,244 @@
+- id: es_grande
+  es: grande
+  ipa: ˈgɾande
+  en: "big, large"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_pequeno
+  es: pequeño
+  ipa: peˈkeɲo
+  en: small
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_nuevo
+  es: nuevo
+  ipa: ˈnwebo
+  en: new
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_viejo
+  es: viejo
+  ipa: ˈbjexo
+  en: old
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_joven
+  es: joven
+  ipa: ˈxoben
+  en: young
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_guapo
+  es: guapo
+  ipa: ˈgwapo
+  en: "good-looking, handsome"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_bonito
+  es: bonito
+  ipa: boˈnito
+  en: "pretty, nice"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_bueno
+  es: bueno
+  ipa: ˈbweno
+  en: good
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_malo
+  es: malo
+  ipa: ˈmalo
+  en: bad
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_facil
+  es: fácil
+  ipa: ˈfaθil
+  en: easy
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_dificil
+  es: difícil
+  ipa: diˈfiθil
+  en: difficult
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_largo
+  es: largo
+  ipa: ˈlaɾgo
+  en: "long (not \"large\"!)"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_corto
+  es: corto
+  ipa: ˈkoɾto
+  en: short (in length)
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_fuerte
+  es: fuerte
+  ipa: ˈfweɾte
+  en: strong
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_debil
+  es: débil
+  ipa: ˈdebil
+  en: weak
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_rapido
+  es: rápido
+  ipa: ˈrapido
+  en: fast
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_lento
+  es: lento
+  ipa: ˈlento
+  en: slow
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_limpio
+  es: limpio
+  ipa: ˈlimpjo
+  en: clean
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_sucio
+  es: sucio
+  ipa: ˈsuθjo
+  en: dirty
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_lleno
+  es: lleno
+  ipa: ˈʝeno
+  en: full
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_importante
+  es: importante
+  ipa: impoɾˈtante
+  en: important
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_posible
+  es: posible
+  ipa: poˈsible
+  en: possible
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_verdadero
+  es: verdadero
+  ipa: beɾdaˈdeɾo
+  en: "true, real"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_falso
+  es: falso
+  ipa: ˈfalso
+  en: "false, fake"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_solo
+  es: solo
+  ipa: ˈsolo
+  en: alone
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_otro
+  es: otro
+  ipa: ˈotɾo
+  en: "other, another"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_barato
+  es: barato
+  ipa: baˈɾato
+  en: cheap
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_ultimo
+  es: último
+  ipa: ˈultimo
+  en: last
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_proximo
+  es: próximo
+  ipa: ˈpɾoksimo
+  en: next
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_libre
+  es: libre
+  ipa: ˈlibɾe
+  en: "free, available"
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_ocupado
+  es: ocupado
+  ipa: okuˈpado
+  en: busy
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_listo
+  es: listo
+  ipa: ˈlisto
+  en: ready (estar listo); clever (ser listo)
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_ligero
+  es: ligero
+  ipa: liˈxeɾo
+  en: light (not heavy)
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_pesado
+  es: pesado
+  ipa: peˈsado
+  en: heavy
+  pos: adjective
+  tags: [adjectives]
+
+- id: es_alto
+  es: alto
+  ipa: ˈalto
+  en: "tall, high"
+  pos: adjective
+  tags: [adjectives]

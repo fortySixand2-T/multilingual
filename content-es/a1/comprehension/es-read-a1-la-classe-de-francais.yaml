@@ -1,0 +1,39 @@
+id: es-read-a1-la-classe-de-francais
+level: a1
+skill: reading
+title: "La clase de español"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  En mi clase hay alumnos de muchos países. Amina llega de Marruecos y Sofía, de
+  Argentina. Andrés nació en Colombia. Rosa viene de Perú y Marta, de Chile. Ana es
+  de Cuba y Tom, de Canadá. Paulo llega de Brasil y Diego, de México. Wei viene de
+  China, Yuki de Japón y Priya de la India. Hans es alemán: llega de Alemania. Emma
+  viene de Inglaterra y Luc, de Bélgica. Anna es de Suiza y Marco, de Italia. Yo
+  vengo de Francia, y ahora todos vivimos en España. Dos alumnos llegan de Estados
+  Unidos la próxima semana.
+questions:
+  - id: es-read-a1-la-classe-de-francais.q1
+    prompt: "¿De dónde viene Rosa?"
+    options:
+      - "De Perú"
+      - "De Chile"
+      - "De Marruecos"
+    answer: "De Perú"
+    explain: "« Rosa viene de Perú »."
+  - id: es-read-a1-la-classe-de-francais.q2
+    prompt: "¿Dónde viven ahora todos los alumnos?"
+    options:
+      - "En España"
+      - "En Francia"
+      - "En Bélgica"
+    answer: "En España"
+    explain: "« ahora todos vivimos en España »."
+  - id: es-read-a1-la-classe-de-francais.q3
+    prompt: "¿Quién llega la próxima semana?"
+    options:
+      - "Dos alumnos de Estados Unidos"
+      - "Un alumno de Japón"
+      - "Una alumna de la India"
+    answer: "Dos alumnos de Estados Unidos"
+    explain: "« Dos alumnos llegan de Estados Unidos la próxima semana. »"

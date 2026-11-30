@@ -1,0 +1,28 @@
+id: es-read-sms
+level: a1
+skill: reading
+title: "Mensajes entre amigos"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  Lea: ¡Hola! ¿Estás libre esta noche?
+  Tomás: Sí, después de las 18 h. ¿Por qué?
+  Lea: Vamos al cine con Marta. ¿Vienes?
+  Tomás: ¡Vale! ¿Dónde quedamos?
+  Lea: Delante del cine a las 20 h.
+questions:
+  - id: es-read-sms.q1
+    prompt: "¿Adónde van?"
+    options: ["Al cine", "Al restaurante", "A la estación"]
+    answer: "Al cine"
+    explain: "« Vamos al cine con Marta. »"
+  - id: es-read-sms.q2
+    prompt: "¿A qué hora quedan?"
+    options: ["20 h", "18 h", "After Marta"]
+    answer: "20 h"
+    explain: "« Delante del cine a las 20 h. »"
+  - id: es-read-sms.q3
+    prompt: "¿Quién va también?"
+    options: [Marta, Lea, Nadie]
+    answer: Marta
+    explain: "« Vamos al cine con Marta. »"

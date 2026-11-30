@@ -1,0 +1,36 @@
+id: es-read-a1-la-meteo-de-la-semaine
+level: a1
+skill: reading
+title: "El tiempo de la semana"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  El lunes hace buen tiempo: el cielo está azul y no hay ninguna nube. La temperatura
+  sube a veinte grados. El martes hay niebla por la mañana. El miércoles hace mal
+  tiempo: ¡lleven paraguas! El jueves por la noche hay tormenta. El aire está muy
+  húmedo. Es normal: en esta estación, el tiempo cambia rápido.
+questions:
+  - id: es-read-a1-la-meteo-de-la-semaine.q1
+    prompt: "¿Qué tiempo hace el lunes?"
+    options:
+      - "Hace buen tiempo, sin nubes"
+      - "Hay niebla"
+      - "Hay tormenta"
+    answer: "Hace buen tiempo, sin nubes"
+    explain: "« hace buen tiempo: el cielo está azul y no hay ninguna nube »."
+  - id: es-read-a1-la-meteo-de-la-semaine.q2
+    prompt: "¿Qué hay que llevar el miércoles?"
+    options:
+      - "Un paraguas"
+      - "Un sombrero"
+      - "Un abrigo"
+    answer: "Un paraguas"
+    explain: "« El miércoles hace mal tiempo: ¡lleven paraguas! »"
+  - id: es-read-a1-la-meteo-de-la-semaine.q3
+    prompt: "¿Cuál es la temperatura el lunes?"
+    options:
+      - "Veinte grados"
+      - "Diez grados"
+      - "Treinta grados"
+    answer: "Veinte grados"
+    explain: "« La temperatura sube a veinte grados. »"

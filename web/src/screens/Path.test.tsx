@@ -39,6 +39,23 @@ const me = (over: Partial<Record<string, unknown>> = {}) => ({
   ...over,
 });
 
+describe("Path lesson titles (QA 1250)", () => {
+  it("shows the lesson title when the path carries one, else the prettified id", async () => {
+    vi.mocked(api.path).mockResolvedValue({
+      ...pathView,
+      units: [{ ...pathView.units[0], lessons: ["es-greetings-01", "l2"] }],
+      lesson_titles: { "es-greetings-01": "Saying hello" },
+    } as never);
+    render(
+      <MemoryRouter>
+        <Path />
+      </MemoryRouter>,
+    );
+    expect(await screen.findByText("Saying hello")).toBeInTheDocument();
+    expect(screen.getByText("L2")).toBeInTheDocument();
+  });
+});
+
 describe("Path home hub (qa-490)", () => {
   it("shows a visible 'Practice & tools' heading above the tool grid", async () => {
     render(

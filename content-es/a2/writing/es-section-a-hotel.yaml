@@ -1,0 +1,11 @@
+id: es-write-a2-hotel
+level: a2
+section: A
+title: "Escribir a un hotel"
+min_words: 60
+max_words: 120
+prompt: |
+  Quieres reservar una habitación de hotel para tus vacaciones. Escribe un correo
+  electrónico al hotel: indica las fechas y el número de personas, y haz dos
+  preguntas (por ejemplo, sobre el desayuno, el aparcamiento o el precio).
+target_vocab: [es_hotel, es_reservar, es_vacaciones, es_habitacion, es_estancia]

@@ -1,0 +1,46 @@
+id: es-environnement-b2-02
+title: "Pollution & the present participle"
+grammar_point: "el gerundio de causa (siendo conscientes…) frente a la oración de relativo (las fábricas que emiten…)"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_pesticida, es_sobreconsumo, es_sobriedad, es_extincion, es_contaminador, es_activismo]
+pass_threshold: 8.0
+exercises:
+  - id: es-environnement-b2-02.e1
+    type: mcq
+    prompt: "“Las fábricas ___ demasiado CO2 deberán cambiar.” (…factories emitting too much CO2…)"
+    options: ["que emiten", "emitiendo", "emitidas"]
+    answer: "que emiten"
+    explain: "Spanish does not use the gerund as an adjective (*las fábricas emitiendo): use a relative clause, que emiten."
+
+  - id: es-environnement-b2-02.e2
+    type: translate
+    prompt: "Translate: “overconsumption”"
+    answer: "el sobreconsumo"
+    accept: ["sobreconsumo", "el consumo excesivo"]
+
+  - id: es-environnement-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/pesticida-es.mp3
+    answer: "pesticida"
+    prompt: "Type the word you hear."
+
+  - id: es-environnement-b2-02.e4
+    type: word_bank
+    prompt: "Build: “Being aware of the danger, they act.”"
+    tokens: ["Siendo", "conscientes", "del", "peligro", "actúan", "estando"]
+    answer: ["Siendo", "conscientes", "del", "peligro", "actúan"]
+
+  - id: es-environnement-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la extinción", "extinction"]
+      - ["el contaminador", "polluter"]
+      - ["el activismo", "activism"]
+
+  - id: es-environnement-b2-02.e6
+    type: mcq
+    prompt: "“Los hogares ___ la sobriedad energética reducen su factura.” (Households practising…)"
+    options: ["que practican", "practicando", "practicados"]
+    answer: "que practican"
+    explain: "Again a relative clause, not a gerund, describes the noun: los hogares que practican…"

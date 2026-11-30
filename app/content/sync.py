@@ -20,8 +20,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.content.loader import load_content
 from app.content.models import ContentBundle
 from app.content.tables import ContentLesson, ContentUnit, ContentVocab
+from app.lang import current_pack
 
-DEFAULT_CONTENT_ROOT = "content"
+DEFAULT_CONTENT_ROOT = current_pack().content_dir
 
 
 async def sync_bundle(session: AsyncSession, bundle: ContentBundle) -> None:

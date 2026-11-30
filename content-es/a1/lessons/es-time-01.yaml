@@ -1,0 +1,33 @@
+id: es-time-01
+title: "Days and time"
+grammar_point: "days of the week (no capital in Spanish)"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [es_lunes, es_martes, es_hoy, es_manana, es_hora]
+pass_threshold: 8.0
+exercises:
+  - id: es-time-01.e1
+    type: mcq
+    prompt: "“el lunes” = ?"
+    options: [Monday, Tuesday, Sunday]
+    answer: Monday
+    explain: "Days take no capital in Spanish: el lunes, el martes."
+
+  - id: es-time-01.e2
+    type: translate
+    prompt: "Translate: “today”"
+    answer: hoy
+
+  - id: es-time-01.e3
+    type: match_pairs
+    pairs:
+      - [lunes, Monday]
+      - [martes, Tuesday]
+      - ["mañana", tomorrow]
+
+  - id: es-time-01.e4
+    type: mcq
+    prompt: "“¿Qué hora es?” asks for…"
+    options: ["the time", "the day", "the date"]
+    answer: "the time"
+    explain: "la hora = the hour, the time."

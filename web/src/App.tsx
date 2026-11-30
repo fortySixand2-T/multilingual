@@ -1,5 +1,6 @@
 import { NavLink, Navigate, Route, Routes } from "react-router-dom";
 import { useAuth } from "./auth";
+import { useLanguage } from "./language";
 import { LevelProvider, LevelSwitcher } from "./level";
 import { SpeedProvider, SlowSpeedControl } from "./speed";
 import Login from "./screens/Login";
@@ -25,6 +26,7 @@ import Credits from "./Credits";
 
 export default function App() {
   const { authed, logout } = useAuth();
+  const { ui } = useLanguage();
 
   if (!authed) return <Login />;
 
@@ -34,7 +36,7 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <span className="brand-mark">🍁</span> TEF Prep
+          <span className="brand-mark">{ui.brand_mark}</span> {ui.brand}
         </div>
         <nav className="nav">
           <NavLink to="/" end>Learn</NavLink>

@@ -1,0 +1,39 @@
+id: es-corps-03
+title: "Body & review"
+grammar_point: "consolidating body vocabulary"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_rodilla, es_corazon, es_piel]
+pass_threshold: 8.0
+exercises:
+  - id: es-corps-03.e1
+    type: mcq
+    prompt: "“el corazón” = ?"
+    options: ["the heart", "the knee", "the skin"]
+    answer: "the heart"
+    explain: "el corazón = heart."
+
+  - id: es-corps-03.e2
+    type: translate
+    prompt: "Translate: “the skin”"
+    answer: "la piel"
+    accept: [piel]
+
+  - id: es-corps-03.e3
+    type: listen_type
+    audio_ref: a1/audio/rodilla-es.mp3
+    answer: rodilla
+    prompt: "Type the word you hear."
+
+  - id: es-corps-03.e4
+    type: word_bank
+    prompt: "Build: “My knee hurts.”"
+    tokens: [Me, duele, la, rodilla, el]
+    answer: [Me, duele, la, rodilla]
+
+  - id: es-corps-03.e5
+    type: match_pairs
+    pairs:
+      - ["la rodilla", knee]
+      - ["el corazón", heart]
+      - ["la piel", skin]

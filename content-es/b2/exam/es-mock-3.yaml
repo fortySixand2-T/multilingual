@@ -1,0 +1,19 @@
+id: es-b2-mock-3
+level: b2
+title: "Práctica de nivel — B2 (democracia, ciudad y trabajo)"
+# Timing approximates the real exam structure (scaled for practice).
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b2-democracy]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b2-work-future]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b2-city-letter, es-write-b2-work-essay]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "En su opinión, ¿cómo se puede devolver a los ciudadanos las ganas de participar en la vida democrática? Desarrolle un punto de vista argumentado."
+      - "¿Cree que la flexibilidad en el trabajo es sobre todo una oportunidad o una amenaza? Justifique su postura con ejemplos."

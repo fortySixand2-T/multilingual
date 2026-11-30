@@ -159,3 +159,24 @@ def test_accentless_typing_offers_the_other_words():
     assert "péché" in [a["fr"] for a in dictionary.alternatives("peche", "pêche")]
     assert dictionary.alternatives("pêche", "pêche") == []  # typed accents are a choice
     assert dictionary.alternatives("maison", "maison") == []
+
+
+# --- Spanish (es_gloss.tsv.gz, built by scripts/build_lexicon_es.py) -----------
+
+
+def test_spanish_words_get_their_meaning_and_gender(spanish):
+    assert dictionary.entry("casa") == {"fr": "casa", "en": "house", "pos": "noun", "gender": "f"}
+    assert dictionary.entry("agua")["gender"] == "f"  # el agua is feminine
+    assert dictionary.entry("comer")["en"].startswith("to eat")
+    assert dictionary.entry("chien") is None  # never the French table
+
+
+def test_spanish_two_meaning_words_get_both(spanish):
+    assert dictionary.entry("banco")["en"] == "bank (financial institution), bench"
+    assert dictionary.entry("muñeca")["en"] == "doll, wrist"
+
+
+def test_spanish_typed_article_picks_the_gendered_meaning(spanish):
+    assert dictionary.has_genders("capital")
+    assert dictionary.entry("capital", pos="noun", gender="f")["en"] == "capital (city)"
+    assert dictionary.entry("capital", pos="noun", gender="m")["en"] == "capital"

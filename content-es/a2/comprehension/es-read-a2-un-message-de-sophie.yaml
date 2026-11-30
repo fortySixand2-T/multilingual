@@ -1,0 +1,47 @@
+id: es-read-a2-un-message-de-sophie
+level: a2
+skill: reading
+title: "Un mensaje de Sofía"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  ¡Hola, Pablo! Voy a volver de Sevilla el sábado a mediodía. ¿Podemos quedar en la
+  estación? Luego vamos a preparar la fiesta de Julia en mi casa. Habrá que empujar la
+  mesa y buscar sillas: todo el mundo tiene que poder sentarse. Voy a esconder el regalo
+  en mi habitación. ¿Puedes traer unos vasos? Para venir a mi casa, hay que seguir la
+  calle grande; si ves el banco, has ido demasiado lejos y tienes que dar la vuelta en el
+  semáforo. ¡Vas a saludar a mis nuevos compañeros! El domingo por la noche tengo que
+  coger otra vez el tren para Sevilla y regresar al trabajo. ¡Hasta el sábado! Sofía
+questions:
+  - id: es-read-a2-un-message-de-sophie.q1
+    prompt: "¿Dónde tiene que encontrarse Pablo con Sofía?"
+    options:
+      - "En la estación"
+      - "En el banco"
+      - "En casa de Julia"
+    answer: "En la estación"
+    explain: "« ¿Podemos quedar en la estación? »"
+  - id: es-read-a2-un-message-de-sophie.q2
+    prompt: "¿Por qué hay que buscar sillas?"
+    options:
+      - "Para que todo el mundo pueda sentarse"
+      - "Para esconder el regalo"
+      - "Para venderlas"
+    answer: "Para que todo el mundo pueda sentarse"
+    explain: "« Habrá que empujar la mesa y buscar sillas: todo el mundo tiene que poder sentarse. »"
+  - id: es-read-a2-un-message-de-sophie.q3
+    prompt: "¿Qué hay que hacer si se ve el banco?"
+    options:
+      - "Dar la vuelta en el semáforo"
+      - "Ir a la estación"
+      - "Coger el tren"
+    answer: "Dar la vuelta en el semáforo"
+    explain: "« si ves el banco, has ido demasiado lejos y tienes que dar la vuelta en el semáforo »."
+  - id: es-read-a2-un-message-de-sophie.q4
+    prompt: "¿Cuándo se va Sofía a Sevilla?"
+    options:
+      - "El domingo por la noche"
+      - "El sábado a mediodía"
+      - "El lunes por la mañana"
+    answer: "El domingo por la noche"
+    explain: "« El domingo por la noche tengo que coger otra vez el tren para Sevilla »."

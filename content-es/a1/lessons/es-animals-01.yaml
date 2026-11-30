@@ -1,0 +1,66 @@
+id: es-animals-01
+title: "Animals"
+grammar_point: "definite article el / la with animals"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_perro, es_gato, es_pajaro, es_caballo, es_vaca, es_cerdo, es_oveja, es_gallina, es_pato, es_conejo, es_oso, es_lobo, es_zorro, es_ardilla, es_abeja, es_mariposa, es_animal, es_granja, es_gatito, es_cachorro]
+pass_threshold: 8.0
+exercises:
+  - id: es-animals-01.e1
+    type: match_pairs
+    pairs:
+      - [perro, dog]
+      - [gato, cat]
+      - ["pájaro", bird]
+      - [caballo, horse]
+      - [vaca, cow]
+
+  - id: es-animals-01.e2
+    type: match_pairs
+    pairs:
+      - [conejo, rabbit]
+      - [oso, bear]
+      - [lobo, wolf]
+      - [zorro, fox]
+      - [ardilla, squirrel]
+
+  - id: es-animals-01.e3
+    type: match_pairs
+    pairs:
+      - [cerdo, pig]
+      - [gallina, hen]
+      - [abeja, bee]
+      - [mariposa, butterfly]
+      - [granja, farm]
+
+  - id: es-animals-01.e4
+    type: mcq
+    prompt: "¿Qué animal da leche?"
+    options: ["la vaca", "el perro", "el pato"]
+    answer: "la vaca"
+    explain: "la vaca = the cow — vaca is feminine, so la vaca."
+
+  - id: es-animals-01.e5
+    type: translate
+    prompt: "Translate: “a duck”"
+    answer: "un pato"
+    accept: [pato]
+
+  - id: es-animals-01.e6
+    type: word_bank
+    prompt: "Build: “the kitten”"
+    tokens: [el, gatito, cachorro]
+    answer: [el, gatito]
+
+  - id: es-animals-01.e7
+    type: listen_type
+    audio_ref: a1/audio/oveja-es.mp3
+    answer: oveja
+    prompt: "Type the animal you hear."
+
+  - id: es-animals-01.e8
+    type: mcq
+    prompt: "“un cachorro” is a baby…"
+    options: [dog, cat, horse]
+    answer: dog
+    explain: "un cachorro = a puppy; un gatito = a kitten."

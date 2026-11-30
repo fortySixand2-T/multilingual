@@ -1,0 +1,69 @@
+id: es-actualite-b2-05
+title: "Reading the news II"
+grammar_point: "conectores del discurso: en particular, aun así, debido a"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_en_particular, es_aun_asi, es_efecto, es_supuesto, es_situacion, es_cuestion, es_razon, es_informe, es_ejemplo, es_coyuntura, es_inicio, es_desenlace, es_mundo, es_pais, es_economico, es_sociedad, es_politico]
+pass_threshold: 8.0
+exercises:
+  - id: es-actualite-b2-05.e1
+    type: match_pairs
+    pairs:
+      - ["en particular", "in particular"]
+      - ["aun así", "even so"]
+      - ["debido a", "because of, due to"]
+      - ["con respecto a", "compared with"]
+      - ["por ejemplo", "for example"]
+
+  - id: es-actualite-b2-05.e2
+    type: match_pairs
+    pairs:
+      - ["el efecto", "effect"]
+      - ["el supuesto", "case"]
+      - ["la situación", "situation"]
+      - ["la cuestión", "question"]
+      - ["el informe", "report"]
+
+  - id: es-actualite-b2-05.e3
+    type: match_pairs
+    pairs:
+      - ["el inicio", "beginning"]
+      - ["el desenlace", "outcome"]
+      - ["la coyuntura", "juncture"]
+      - ["el mundo", "world"]
+      - ["el país", "country"]
+      - ["la sociedad", "society"]
+      - ["político", "political"]
+      - ["económico", "economic"]
+
+  - id: es-actualite-b2-05.e4
+    type: mcq
+    prompt: "“El informe es claro; ___, quedan cuestiones abiertas.”"
+    options: ["aun así", "en particular", "en efecto"]
+    answer: "aun así"
+    explain: "aun así = even so (contrast); en particular = notably; en efecto = indeed."
+
+  - id: es-actualite-b2-05.e5
+    type: mcq
+    prompt: "“debido a” introduces…"
+    options: ["a cause", "a contrast", "an example"]
+    answer: "a cause"
+    explain: "debido a + noun gives the reason (la razón): debido a la crisis = because of the crisis."
+
+  - id: es-actualite-b2-05.e6
+    type: word_bank
+    prompt: "Build: “several sectors, in particular health”"
+    tokens: ["varios", "sectores,", "en", "particular", "la", "sanidad", "aun"]
+    answer: ["varios", "sectores,", "en", "particular", "la", "sanidad"]
+
+  - id: es-actualite-b2-05.e7
+    type: translate
+    prompt: "Translate: “even so”"
+    answer: "aun así"
+    accept: ["no obstante", "sin embargo"]
+
+  - id: es-actualite-b2-05.e8
+    type: listen_type
+    audio_ref: b2/audio/en-particular-es.mp3
+    answer: "en particular"
+    prompt: "Type the word you hear."

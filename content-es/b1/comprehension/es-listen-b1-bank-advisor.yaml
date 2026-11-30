@@ -1,0 +1,51 @@
+id: es-listen-b1-bank-advisor
+level: b1
+skill: listening
+title: "Una cita en el banco"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-bank-advisor.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Buenos días, gracias por venir hoy al banco. Según su extracto, sus ingresos son
+  regulares, pero sus gastos aumentan un poco cada mes. A final de mes su saldo es
+  muy bajo, y cada cargo de la tarjeta se nota. Le aconsejo abrir una cuenta de
+  ahorro para evitar el descubierto y las comisiones bancarias. Puede hacer una
+  transferencia automática de cien euros cada mes a esa cuenta. Si quiere comprar
+  un coche, un pequeño préstamo bancario es posible, con un reembolso en tres años.
+  El tipo de interés es del cinco por ciento, y el importe mensual sería de unos
+  doscientos euros. Su historial crediticio es bueno. También existe la línea de
+  crédito, pero no se la recomiendo: el interés es más alto. Para más adelante, un
+  fondo de inversión es una opción, aunque toda inversión tiene su riesgo. Hay empresas que acaban en quiebra, y
+  ningún corredor de bolsa puede impedirlo. Con prudencia, también una herencia puede
+  crecer. Y si viaja fuera de la zona euro, compre la divisa aquí y no guarde la
+  calderilla en un cajón. Y no
+  olvide la declaración de la renta: Hacienda permite una deducción fiscal por
+  algunos ahorros. Haga un presupuesto, piénselo bien y llámeme antes de tomar su
+  decisión.
+questions:
+  - id: es-listen-b1-bank-advisor.q1
+    prompt: "¿Qué muestra el extracto del cliente?"
+    options:
+      - "Sus gastos aumentan cada mes"
+      - "Sus ingresos bajan cada mes"
+      - "Ya no tiene dinero"
+    answer: "Sus gastos aumentan cada mes"
+    explain: "« sus gastos aumentan un poco cada mes »."
+  - id: es-listen-b1-bank-advisor.q2
+    prompt: "¿Qué aconseja el asesor para evitar el descubierto?"
+    options:
+      - "Abrir una cuenta de ahorro"
+      - "Cerrar su cuenta"
+      - "Gastar más dinero"
+    answer: "Abrir una cuenta de ahorro"
+    explain: "« Le aconsejo abrir una cuenta de ahorro para evitar el descubierto »."
+  - id: es-listen-b1-bank-advisor.q3
+    prompt: "¿En cuánto tiempo se haría el reembolso?"
+    options:
+      - "En tres años"
+      - "En seis meses"
+      - "En diez años"
+    answer: "En tres años"
+    explain: "« con un reembolso en tres años »."

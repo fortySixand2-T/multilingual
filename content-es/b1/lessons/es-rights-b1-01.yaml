@@ -1,0 +1,71 @@
+id: es-rights-b1-01
+title: "Contracts & your rights"
+grammar_point: "la obligación formal: deber, tener que, estar obligado a"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_obligacion, es_recurso, es_multa, es_infraccion, es_litigio, es_mediacion, es_arbitraje, es_clausula, es_rescision, es_preaviso, es_justificante, es_certificado, es_notario, es_poder_notarial, es_consentimiento, es_confidencialidad, es_reclamacion, es_plazo, es_notificar, es_presentar_una_queja]
+pass_threshold: 8.0
+exercises:
+  - id: es-rights-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["la obligación", "obligation"]
+      - ["el recurso", "appeal"]
+      - ["la multa", "fine"]
+      - ["la infracción", "offence"]
+      - ["el litigio", "legal dispute"]
+
+  - id: es-rights-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["la mediación", "mediation"]
+      - ["el arbitraje", "arbitration"]
+      - ["la cláusula", "clause"]
+      - ["la rescisión", "termination"]
+      - ["el preaviso", "notice"]
+
+  - id: es-rights-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["el justificante", "proof"]
+      - ["el notario", "notary"]
+      - ["el poder notarial", "power of attorney"]
+      - ["el consentimiento", "consent"]
+      - ["la reclamación", "claim"]
+
+  - id: es-rights-b1-01.e4
+    type: mcq
+    prompt: "“El inquilino está ___ a dar un preaviso de un mes.”"
+    options: ["obligado", "obligación", "obliga"]
+    answer: "obligado"
+    explain: "estar obligado a + infinitive = to be required to. el preaviso = notice."
+
+  - id: es-rights-b1-01.e5
+    type: mcq
+    prompt: "“Tiene que pagar la multa en un ___ de quince días.” (time limit)"
+    options: ["plazo", "recurso", "litigio"]
+    answer: "plazo"
+    explain: "el plazo = deadline, time limit; tener que = to have to."
+
+  - id: es-rights-b1-01.e6
+    type: word_bank
+    prompt: "Build: “I want to file a complaint.”"
+    tokens: ["Quiero", "presentar", "una", "queja", "notificar"]
+    answer: ["Quiero", "presentar", "una", "queja"]
+
+  - id: es-rights-b1-01.e7
+    type: translate
+    prompt: "Translate: “confidentiality”"
+    answer: "la confidencialidad"
+    accept: ["confidencialidad"]
+
+  - id: es-rights-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/notificar-es.mp3
+    answer: "notificar"
+    prompt: "Type the word you hear."
+
+  - id: es-rights-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["el certificado", "certificate"]

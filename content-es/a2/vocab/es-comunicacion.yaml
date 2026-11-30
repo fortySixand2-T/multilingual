@@ -1,0 +1,151 @@
+- id: es_llamada
+  es: la llamada
+  ipa: la ʝaˈmada
+  en: (phone) call
+  gender: f
+  pos: noun
+  tags: [communication]
+
+- id: es_mensaje
+  es: el mensaje
+  ipa: el menˈsaxe
+  en: message
+  gender: m
+  pos: noun
+  tags: [communication]
+
+- id: es_mensaje_de_texto
+  es: el mensaje de texto
+  ipa: el menˈsaxe de ˈteksto
+  en: "text message (also: el SMS)"
+  gender: m
+  pos: noun
+  tags: [communication]
+
+- id: es_buzon_de_voz
+  es: el buzón de voz
+  ipa: el buˈθon de boθ
+  en: voicemail
+  gender: m
+  pos: noun
+  tags: [communication]
+
+- id: es_comunicar
+  es: comunicar
+  ipa: komuniˈkaɾ
+  en: to be engaged (está comunicando = the line is busy); to communicate
+  pos: verb
+  tags: [communication]
+
+- id: es_contestar
+  es: contestar
+  ipa: kontesˈtaɾ
+  en: "to answer (also: responder)"
+  pos: verb
+  tags: [communication]
+
+- id: es_devolver_la_llamada
+  es: devolver la llamada
+  ipa: debolˈbeɾ la ʝaˈmada
+  en: to call back
+  pos: verb
+  tags: [communication]
+
+- id: es_colgar
+  es: colgar
+  ipa: kolˈgaɾ
+  en: to hang up
+  pos: verb
+  tags: [communication]
+
+- id: es_numero
+  es: el número
+  ipa: el ˈnumeɾo
+  en: number
+  gender: m
+  pos: noun
+  tags: [communication]
+
+- id: es_carta
+  es: la carta
+  ipa: la ˈkaɾta
+  en: letter (also the menu in a restaurant)
+  gender: f
+  pos: noun
+  tags: [communication]
+
+- id: es_sobre
+  es: el sobre
+  ipa: el ˈsobɾe
+  en: envelope
+  gender: m
+  pos: noun
+  tags: [communication]
+
+- id: es_sello
+  es: el sello
+  ipa: el ˈseʝo
+  en: "stamp (Latin America: la estampilla)"
+  gender: m
+  pos: noun
+  tags: [communication]
+
+- id: es_paquete
+  es: el paquete
+  ipa: el paˈkete
+  en: "parcel, package"
+  gender: m
+  pos: noun
+  tags: [communication]
+
+- id: es_direccion
+  es: la dirección
+  ipa: la diɾekˈθjon
+  en: address
+  gender: f
+  pos: noun
+  tags: [communication]
+
+- id: es_firma
+  es: la firma
+  ipa: la ˈfiɾma
+  en: signature
+  gender: f
+  pos: noun
+  tags: [communication]
+
+- id: es_conversacion
+  es: la conversación
+  ipa: la konbeɾsaˈθjon
+  en: conversation
+  gender: f
+  pos: noun
+  tags: [communication]
+
+- id: es_charlar
+  es: charlar
+  ipa: tʃaɾˈlaɾ
+  en: to chat
+  pos: verb
+  tags: [communication]
+
+- id: es_explicar
+  es: explicar
+  ipa: ekspliˈkaɾ
+  en: to explain
+  pos: verb
+  tags: [communication]
+
+- id: es_preguntar
+  es: preguntar
+  ipa: pɾegunˈtaɾ
+  en: to ask (a question)
+  pos: verb
+  tags: [communication]
+
+- id: es_agradecer
+  es: agradecer
+  ipa: agɾadeˈθeɾ
+  en: to thank
+  pos: verb
+  tags: [communication]

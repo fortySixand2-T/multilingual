@@ -5,11 +5,15 @@ from functools import lru_cache
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app.lang import get_pack
+
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     app_version: str = "0.1.0"
+    # Which language pack this deployment serves (app/lang): "fr" | "es".
+    language: str = "fr"
 
     anthropic_api_key: str = ""
     # Cheaper hosted LLMs reached through LiteLLM. Set a key to enable, then
@@ -59,11 +63,11 @@ class Settings(BaseSettings):
     # a little accuracy for speed on CPU. A failed CUDA start falls back to CPU.
     whisper_device: str = "cpu"  # cpu | cuda
     whisper_compute_type: str = "int8"  # int8 | float16 | int8_float16 | float32
-    piper_voice: str = ""  # path to a Piper .onnx voice model
-    # Voice for isolated words (My-deck lookups/cards). upmc reads sentences well but
-    # garbles single words (Whisper recognized 5/24 test words vs 18/24 for siwis), so
-    # words get their own voice; falls back to piper_voice when the file isn't there.
-    piper_word_voice: str = "/app/voices/fr_FR-siwis-medium.onnx"
+    # Path to a Piper .onnx voice model; "" = the language pack's sentence voice.
+    piper_voice: str = ""
+    # Voice for isolated words (My-deck lookups/cards); "" = the pack's word voice.
+    # Falls back to piper_voice when the file isn't there.
+    piper_word_voice: str = ""
     # Cap the examiner reply length: replies are 2–4 sentences, so a tight cap
     # cuts generation time (esp. local Ollama) without truncating real answers.
     examiner_max_tokens: int = 220
@@ -88,7 +92,8 @@ class Settings(BaseSettings):
 
     @property
     def word_voice(self) -> str:
-        return self.piper_word_voice if os.path.isfile(self.piper_word_voice) else self.piper_voice
+        word = self.piper_word_voice or get_pack(self.language).piper_word_voice
+        return word if os.path.isfile(word) else self.piper_voice
 
 
 @lru_cache

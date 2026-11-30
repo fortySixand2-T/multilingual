@@ -1,0 +1,75 @@
+id: es-verbes-b2-03
+title: "The verbs of argument"
+grammar_point: "los verbos de la argumentación: subrayar, matizar, concluir"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [es_poner_en_marcha, es_subrayar, es_constatar, es_demostrar, es_ilustrar, es_matizar, es_resumir, es_exponer, es_revelarse, es_derivarse_de, es_conllevar, es_suscitar, es_acentuar, es_atenuar, es_poner_en_tela_de_juicio, es_poner_de_manifiesto, es_posicionarse, es_zanjar, es_conciliar, es_abogar_por]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbes-b2-03.e1
+    type: match_pairs
+    pairs:
+      - ["poner en marcha", "to implement"]
+      - ["subrayar", "to underline"]
+      - ["constatar", "to note"]
+      - ["demostrar", "to demonstrate"]
+      - ["ilustrar", "to illustrate"]
+
+  - id: es-verbes-b2-03.e2
+    type: match_pairs
+    pairs:
+      - ["matizar", "to qualify"]
+      - ["resumir", "to summarise"]
+      - ["exponer", "to set out"]
+      - ["revelarse", "to prove to be"]
+      - ["derivarse de", "to stem from"]
+
+  - id: es-verbes-b2-03.e3
+    type: match_pairs
+    pairs:
+      - ["conllevar", "to entail"]
+      - ["suscitar", "to arouse"]
+      - ["acentuar", "to accentuate"]
+      - ["atenuar", "to mitigate"]
+      - ["poner en tela de juicio", "to call into question"]
+
+  - id: es-verbes-b2-03.e4
+    type: match_pairs
+    pairs:
+      - ["poner de manifiesto", "to highlight"]
+      - ["posicionarse", "to take a stand"]
+      - ["zanjar", "to settle"]
+      - ["conciliar", "to reconcile"]
+      - ["abogar por", "to advocate"]
+
+  - id: es-verbes-b2-03.e5
+    type: mcq
+    prompt: "“Esta medida ___ nuevas desigualdades.”"
+    options: ["conlleva", "conllevando", "conllevar"]
+    answer: "conlleva"
+    explain: "conllevar (= to entail) conjugates like llevar: conlleva."
+
+  - id: es-verbes-b2-03.e6
+    type: mcq
+    prompt: "“Conviene ___ esta conclusión: la situación varía según las regiones.”"
+    options: ["matizar", "zanjar", "resumir"]
+    answer: "matizar"
+    explain: "matizar = to qualify, add nuance; zanjar = to settle a debate."
+
+  - id: es-verbes-b2-03.e7
+    type: word_bank
+    prompt: "Build: “The report highlights a worrying trend.”"
+    tokens: ["El", "informe", "pone", "de", "manifiesto", "una", "tendencia", "preocupante", "ponga"]
+    answer: ["El", "informe", "pone", "de", "manifiesto", "una", "tendencia", "preocupante"]
+
+  - id: es-verbes-b2-03.e8
+    type: translate
+    prompt: "Translate: “to implement”"
+    answer: "poner en marcha"
+    accept: ["implementar", "aplicar"]
+
+  - id: es-verbes-b2-03.e9
+    type: listen_type
+    audio_ref: b2/audio/subrayar-es.mp3
+    answer: "subrayar"
+    prompt: "Type the word you hear."

@@ -1,0 +1,66 @@
+id: es-listen-b2-tech-ethics-debate
+level: b2
+skill: listening
+title: "¿Hay que regular la inteligencia artificial?"
+time_limit_seconds: 180
+audio_ref: b2/audio/es-listen-b2-tech-ethics-debate.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Buenas tardes a todas y a todos. Nuestra pregunta de hoy: ¿hay que regular más la
+  inteligencia artificial? Camila, usted es investigadora en ética. Para mí, es
+  evidente. Estos sistemas toman decisiones que afectan a nuestras vidas, pero su
+  funcionamiento sigue siendo a menudo opaco, incluso para quienes los diseñan. Un
+  algoritmo de aprendizaje automático puede reproducir un sesgo sin que nadie lo
+  vea, y la explotación de datos personales amenaza la privacidad de cada usuario.
+  Cada dispositivo conectado deja un rastro digital, y la anonimización rara vez
+  tiene la fiabilidad que se promete. Con el auge de la vigilancia, la cautela es
+  obligada. Y la brecha digital deja fuera a quien no sabe defenderse. Sin reglas
+  claras, dejamos que empresas privadas decidan solas lo que es
+  aceptable. No se trata de frenar el despliegue, sino de exigir transparencia.
+  Tomás, usted dirige una empresa emergente. Entiendo la preocupación, pero cuidado
+  con bloquearlo todo. Demasiadas reglas demasiado pronto, y la innovación se irá a
+  otra parte, a países menos exigentes. Ya nos cuesta cerrar cada ronda de
+  financiación. Publicamos casi todo como software libre y no vivimos de ninguna
+  patente; si cada prototipo tiene que pasar meses de auditoría, nunca llegaremos al
+  mercado. Exigir ciberseguridad e interoperabilidad, por supuesto; frenar cada
+  experimentación, no. Nadie quiere poner en tela de juicio la ética, pero tampoco
+  el hallazgo que nace en un laboratorio pequeño. El verdadero riesgo es perder nuestra soberanía digital y aumentar
+  nuestra dependencia de la computación en la nube extranjera. Entonces, ¿está
+  usted en contra de toda regulación? No, digo simplemente que hacen falta reglas
+  inteligentes, construidas con los investigadores y las empresas, no contra ellos.
+  En eso, al menos, Camila y yo estamos de acuerdo.
+questions:
+  - id: es-listen-b2-tech-ethics-debate.q1
+    prompt: "Según Camila, ¿por qué hay que regular la inteligencia artificial?"
+    options:
+      - "Su funcionamiento es opaco y, sin embargo, afecta a nuestras vidas"
+      - "No sirve para nada útil"
+      - "Cuesta demasiado dinero"
+    answer: "Su funcionamiento es opaco y, sin embargo, afecta a nuestras vidas"
+    explain: "Camila: « su funcionamiento sigue siendo a menudo opaco… afectan a nuestras vidas »."
+  - id: es-listen-b2-tech-ethics-debate.q2
+    prompt: "¿Cuál es el principal temor de Tomás?"
+    options:
+      - "Que demasiadas reglas empujen la innovación a otros países"
+      - "Que la inteligencia artificial se vuelva gratuita"
+      - "Que los investigadores desaparezcan"
+    answer: "Que demasiadas reglas empujen la innovación a otros países"
+    explain: "Tomás: « Demasiadas reglas demasiado pronto, y la innovación se irá a otra parte »."
+  - id: es-listen-b2-tech-ethics-debate.q3
+    prompt: "¿Se opone Tomás a toda regulación?"
+    options:
+      - "No, quiere reglas inteligentes construidas entre todos"
+      - "Sí, rechaza cualquier forma de regla"
+      - "No da su opinión"
+    answer: "No, quiere reglas inteligentes construidas entre todos"
+    explain: "« hacen falta reglas inteligentes, construidas con los investigadores y las empresas »."
+  - id: es-listen-b2-tech-ethics-debate.q4
+    prompt: "¿En qué coinciden finalmente los dos invitados?"
+    options:
+      - "En la necesidad de reglas elaboradas en común"
+      - "En la inutilidad de cualquier regla"
+      - "En detener por completo la investigación"
+    answer: "En la necesidad de reglas elaboradas en común"
+    explain: "« En eso, al menos, Camila y yo estamos de acuerdo »."

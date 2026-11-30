@@ -27,4 +27,17 @@ describe("Vocabulary decks", () => {
     expect(tile).toHaveAttribute("href", `/vocab/b1/tcf/${encodeURIComponent("santé")}`);
     expect(tile).toHaveTextContent("2 cards");
   });
+
+  it("hides the Verbs section when no card has a verb group (no dead decks)", async () => {
+    vi.mocked(api.vocab).mockResolvedValue({
+      cards: [{ id: "perro", fr: "el perro", en: "dog", level: "a1", tags: ["animals"] }],
+    } as never);
+    render(
+      <MemoryRouter>
+        <Decks />
+      </MemoryRouter>,
+    );
+    expect(await screen.findByText("Vocabulary")).toBeInTheDocument();
+    expect(screen.queryByText("Verbs")).toBeNull();
+  });
 });

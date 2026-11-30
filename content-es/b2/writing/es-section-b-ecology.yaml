@@ -1,0 +1,13 @@
+id: es-write-b2-ecology
+level: b2
+section: B
+title: "¿Gestos individuales o leyes?"
+min_words: 250
+max_words: 350
+prompt: |
+  «Frente al cambio climático, los cambios de comportamiento individuales son
+  insignificantes: solo unas leyes estrictas pueden tener efecto.» Comenta esta
+  afirmación en un texto argumentativo y estructurado: presenta argumentos a
+  favor y en contra, ilústralos con ejemplos precisos y da tu postura personal
+  en la conclusión. Cuida los conectores lógicos.
+target_vocab: [es_cambio_climatico, es_efecto_invernadero, es_transicion_energetica, es_sostenibilidad]

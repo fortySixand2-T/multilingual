@@ -1,0 +1,46 @@
+id: es-sante-b2-01
+title: "Public health & relative pronouns"
+grammar_point: "los relativos con preposición: en la que, al que, a la cual"
+grammar_category: "Pronouns"
+est_minutes: 8
+new_vocab: [es_epidemia, es_vacuna, es_sistema_sanitario, es_obesidad, es_esperanza_de_vida, es_cribado]
+pass_threshold: 8.0
+exercises:
+  - id: es-sante-b2-01.e1
+    type: mcq
+    prompt: "“Es una vacuna en ___ confían millones de personas.” (…in which millions trust.)"
+    options: ["la que", "que", "cuya"]
+    answer: "la que"
+    explain: "confiar en → en la que / en la cual: the preposition goes before the relative, and the article agrees."
+
+  - id: es-sante-b2-01.e2
+    type: translate
+    prompt: "Translate: “life expectancy”"
+    answer: "la esperanza de vida"
+    accept: ["esperanza de vida"]
+
+  - id: es-sante-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/vacuna-es.mp3
+    answer: "vacuna"
+    prompt: "Type the word you hear."
+
+  - id: es-sante-b2-01.e4
+    type: word_bank
+    prompt: "Build: “the reform (that) everyone is talking about”"
+    tokens: ["la", "reforma", "de", "la", "que", "habla", "todo", "el", "mundo", "cuya"]
+    answer: ["la", "reforma", "de", "la", "que", "habla", "todo", "el", "mundo"]
+
+  - id: es-sante-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["la epidemia", "epidemic"]
+      - ["el cribado", "screening"]
+      - ["la obesidad", "obesity"]
+
+  - id: es-sante-b2-01.e6
+    type: mcq
+    prompt: "“El sistema sanitario ___ todos tienen acceso es un logro.” (…to which everyone has access…)"
+    options: ["al que", "a la que", "del que"]
+    answer: "al que"
+    explain: "tener acceso a + el sistema (masculine) → al que / al cual."

@@ -1,0 +1,28 @@
+id: es-listen-family
+level: a1
+skill: listening
+title: "Mi familia"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-family.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  En mi familia somos cuatro. Tengo un hermano y una hermana.
+  Mi padre es cocinero y mi madre es profesora. Vivimos cerca del mar.
+questions:
+  - id: es-listen-family.q1
+    prompt: "¿Cuántos son en la familia?"
+    options: [Cuatro, Tres, Cinco]
+    answer: Cuatro
+    explain: "« somos cuatro »."
+  - id: es-listen-family.q2
+    prompt: "¿Cuál es la profesión del padre?"
+    options: [Cocinero, Profesor, Camarero]
+    answer: Cocinero
+    explain: "« Mi padre es cocinero »."
+  - id: es-listen-family.q3
+    prompt: "¿Dónde viven?"
+    options: ["Cerca del mar", "En la ciudad", "En la montaña"]
+    answer: "Cerca del mar"
+    explain: "« Vivimos cerca del mar. »"

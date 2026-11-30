@@ -1,0 +1,58 @@
+id: es-read-b1-work-life-balance
+level: b1
+skill: reading
+title: "Encontrar el equilibrio entre trabajo y vida personal"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Las formas de trabajar no dejan de evolucionar. Hoy en día, muchos trabajadores buscan un mejor equilibrio entre su trabajo y su
+  vida personal. Con el teletrabajo, a veces es difícil separar las horas de oficina
+  del tiempo libre. Algunos empiezan a contestar correos electrónicos muy temprano
+  por la mañana y terminan tarde por la noche, sin cobrar las horas extra. Desde
+  2018, la ley española reconoce el derecho a la desconexión digital, pero no
+  siempre se respeta. Los especialistas aconsejan fijar horarios claros y hacer
+  pausas de verdad durante el día. Pasar tiempo con la familia, hacer deporte o ver
+  a los amigos ayuda a reducir el estrés, a evitar el agotamiento y a mantener la
+  buena salud. Una buena alimentación, un poco de ejercicio y algunos momentos de
+  relajación devuelven la energía y la vitalidad; no es tanto una cuestión de fuerza
+  de voluntad como de prevención. El reposo y la higiene del sueño también cuentan
+  para mantener la forma física. Muchas empresas han entendido que unos empleados
+  descansados suelen estar más motivados y ser más productivos, y que la
+  productividad no se mide en horas, sino en objetivos cumplidos. Por eso ofrecen un horario flexible o
+  la posibilidad de trabajar desde casa algunos días por semana, y facilitan el
+  permiso parental. Sin embargo, este equilibrio depende también de cada persona y
+  de sus responsabilidades. Aprender a decir que no y a organizar mejor el tiempo
+  sigue siendo esencial. En el fondo, vivir bien no es solo trabajar bien.
+questions:
+  - id: es-read-b1-work-life-balance.q1
+    prompt: "¿Qué problema plantea a veces el teletrabajo?"
+    options:
+      - "Es difícil separar el trabajo del tiempo libre"
+      - "Obliga a cambiar de ciudad"
+      - "Elimina el sueldo"
+    answer: "Es difícil separar el trabajo del tiempo libre"
+    explain: "« a veces es difícil separar las horas de oficina del tiempo libre »."
+  - id: es-read-b1-work-life-balance.q2
+    prompt: "¿Qué aconsejan los especialistas?"
+    options:
+      - "Fijar horarios claros y hacer pausas de verdad"
+      - "Trabajar todos los fines de semana"
+      - "Contestar los correos por la noche"
+    answer: "Fijar horarios claros y hacer pausas de verdad"
+    explain: "« aconsejan fijar horarios claros y hacer pausas de verdad »."
+  - id: es-read-b1-work-life-balance.q3
+    prompt: "¿Por qué algunas empresas ofrecen horarios flexibles?"
+    options:
+      - "Porque unos empleados descansados están más motivados y son más productivos"
+      - "Para pagar menos impuestos"
+      - "Para contratar a menos personas"
+    answer: "Porque unos empleados descansados están más motivados y son más productivos"
+    explain: "« unos empleados descansados suelen estar más motivados y ser más productivos »."
+  - id: es-read-b1-work-life-balance.q4
+    prompt: "¿Cuál es la idea principal del texto?"
+    options:
+      - "Vivir bien no se limita a trabajar bien"
+      - "El trabajo es más importante que todo"
+      - "Hay que prohibir el teletrabajo"
+    answer: "Vivir bien no se limita a trabajar bien"
+    explain: "« En el fondo, vivir bien no es solo trabajar bien »."

@@ -1,0 +1,39 @@
+id: es-conseils-b1-02
+title: "Weighing the risks"
+grammar_point: "el condicional para consecuencias hipotéticas: ¿qué harías?"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_eleccion, es_consecuencia, es_riesgo, es_prudencia]
+pass_threshold: 8.0
+exercises:
+  - id: es-conseils-b1-02.e1
+    type: mcq
+    prompt: "“Sin prudencia, ___ un riesgo enorme.” (you would run)"
+    options: ["correrías", "corres", "correrás"]
+    answer: "correrías"
+    explain: "Condicional: correr un riesgo = to take a risk → correrías."
+
+  - id: es-conseils-b1-02.e2
+    type: translate
+    prompt: "Translate: “the consequence”"
+    answer: "la consecuencia"
+    accept: ["consecuencia"]
+
+  - id: es-conseils-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/eleccion-es.mp3
+    answer: "elección"
+    prompt: "Type the word you hear."
+
+  - id: es-conseils-b1-02.e4
+    type: word_bank
+    prompt: "Build: “Which choice would you make?”"
+    tokens: ["¿Qué", "elección", "harías?", "haces"]
+    answer: ["¿Qué", "elección", "harías?"]
+
+  - id: es-conseils-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["la elección", "choice"]
+      - ["el riesgo", "risk"]
+      - ["la prudencia", "caution"]

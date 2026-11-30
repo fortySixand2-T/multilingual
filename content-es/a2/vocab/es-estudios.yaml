@@ -1,0 +1,157 @@
+- id: es_curso
+  es: el curso
+  ipa: el ˈkuɾso
+  en: course; school year
+  gender: m
+  pos: noun
+  tags: [studies]
+
+- id: es_nota
+  es: la nota
+  ipa: la ˈnota
+  en: "mark, grade"
+  gender: f
+  pos: noun
+  tags: [studies]
+
+- id: es_boletin_de_notas
+  es: el boletín de notas
+  ipa: el boleˈtin de ˈnotas
+  en: school report
+  gender: m
+  pos: noun
+  tags: [studies]
+
+- id: es_semestre
+  es: el semestre
+  ipa: el seˈmestɾe
+  en: semester (in Spain usually el cuatrimestre)
+  gender: m
+  pos: noun
+  tags: [studies]
+
+- id: es_vuelta_al_cole
+  es: la vuelta al cole
+  ipa: la ˈbwelta al ˈkole
+  en: back to school (September)
+  gender: f
+  pos: noun
+  tags: [studies]
+
+- id: es_comedor
+  es: el comedor
+  ipa: el komeˈdoɾ
+  en: school canteen; dining room
+  gender: m
+  pos: noun
+  tags: [studies]
+
+- id: es_uniforme
+  es: el uniforme
+  ipa: el uniˈfoɾme
+  en: uniform
+  gender: m
+  pos: noun
+  tags: [studies]
+
+- id: es_beca
+  es: la beca
+  ipa: la ˈbeka
+  en: "scholarship, grant"
+  gender: f
+  pos: noun
+  tags: [studies]
+
+- id: es_memorizar
+  es: memorizar
+  ipa: memoɾiˈθaɾ
+  en: to memorise
+  pos: verb
+  tags: [studies]
+
+- id: es_repasar
+  es: repasar
+  ipa: repaˈsaɾ
+  en: "to revise, to go over"
+  pos: verb
+  tags: [studies]
+
+- id: es_repetir_curso
+  es: repetir curso
+  ipa: repeˈtiɾ ˈkuɾso
+  en: to repeat a year
+  pos: phrase
+  tags: [studies]
+
+- id: es_aprobar
+  es: aprobar
+  ipa: apɾoˈbaɾ
+  en: to pass (an exam)
+  pos: verb
+  tags: [studies]
+
+- id: es_suspender
+  es: suspender
+  ipa: suspenˈdeɾ
+  en: "to fail (an exam) (Latin America: reprobar)"
+  pos: verb
+  tags: [studies]
+
+- id: es_matricularse
+  es: matricularse
+  ipa: matɾikuˈlaɾse
+  en: to enrol
+  pos: verb
+  tags: [studies]
+
+- id: es_presentacion
+  es: la presentación
+  ipa: la pɾesentaˈθjon
+  en: presentation
+  gender: f
+  pos: noun
+  tags: [studies]
+
+- id: es_companero_de_clase
+  es: el compañero de clase
+  ipa: el kompaˈɲeɾo de ˈklase
+  en: classmate
+  gender: mf
+  fem: la compañera de clase
+  fem_ipa: la kompaˈɲeɾa de ˈklase
+  pos: noun
+  tags: [studies]
+
+- id: es_conferencia
+  es: la conferencia
+  ipa: la konfeˈɾenθja
+  en: "lecture, talk"
+  gender: f
+  pos: noun
+  tags: [studies]
+
+- id: es_laboratorio
+  es: el laboratorio
+  ipa: el laboɾaˈtoɾjo
+  en: lab
+  gender: m
+  pos: noun
+  tags: [studies]
+
+- id: es_tutor
+  es: el tutor
+  ipa: el tuˈtoɾ
+  en: tutor; form teacher
+  gender: mf
+  fem: la tutora
+  fem_ipa: la tuˈtoɾa
+  pos: noun
+  tags: [studies]
+
+- id: es_taquilla
+  es: la taquilla
+  ipa: la taˈkiʝa
+  en: "locker (Latin America: el casillero)"
+  gender: f
+  pos: noun
+  tags: [studies]

@@ -1,0 +1,66 @@
+id: es-celebrations-a2-01
+title: "Celebrations"
+grammar_point: "wishing people well: ¡Feliz cumpleaños!, ¡Feliz Navidad!, te deseo…"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_fiesta, es_cumpleanos, es_regalo, es_invitacion, es_navidad, es_semana_santa, es_ano_nuevo, es_san_valentin, es_dia_de_reyes, es_nochevieja, es_boda, es_bautizo, es_fuegos_artificiales, es_decoracion, es_vela, es_desear, es_celebrar, es_invitar, es_desfile, es_disfraz]
+pass_threshold: 8.0
+exercises:
+  - id: es-celebrations-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["la fiesta", "party"]
+      - ["el cumpleaños", "birthday"]
+      - ["el regalo", "gift"]
+      - ["la invitación", "invitation"]
+      - ["la boda", "wedding"]
+
+  - id: es-celebrations-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["la Navidad", "Christmas"]
+      - ["la Semana Santa", "Easter (Holy Week)"]
+      - ["el Año Nuevo", "New Year's Day"]
+      - ["la Nochevieja", "New Year's Eve"]
+      - ["San Valentín", "Valentine's Day"]
+
+  - id: es-celebrations-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["la vela", "candle"]
+      - ["la decoración", "decoration"]
+      - ["el desfile", "parade"]
+      - ["el disfraz", "fancy-dress costume"]
+      - ["los fuegos artificiales", "fireworks"]
+
+  - id: es-celebrations-a2-01.e4
+    type: mcq
+    prompt: "In Spain, children get presents from the Three Kings on 6 January:"
+    options: ["el Día de Reyes", "la Nochevieja", "la Semana Santa"]
+    answer: "el Día de Reyes"
+    explain: "el Día de Reyes (6 January) is when the Reyes Magos bring presents; the night before there is a cabalgata (parade)."
+
+  - id: es-celebrations-a2-01.e5
+    type: mcq
+    prompt: "“¡Te ___ un feliz cumpleaños!”"
+    options: ["deseo", "celebro", "invito"]
+    answer: "deseo"
+    explain: "desear = to wish; celebrar = to celebrate; invitar = to invite."
+
+  - id: es-celebrations-a2-01.e6
+    type: word_bank
+    prompt: "Build: “I invite you to my party.”"
+    tokens: ["Te", "invito", "a", "mi", "fiesta", "regalo"]
+    answer: ["Te", "invito", "a", "mi", "fiesta"]
+
+  - id: es-celebrations-a2-01.e7
+    type: translate
+    prompt: "Translate: “a gift”"
+    answer: "un regalo"
+    accept: ["regalo"]
+
+  - id: es-celebrations-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/bautizo-es.mp3
+    answer: "bautizo"
+    prompt: "Type the word you hear."

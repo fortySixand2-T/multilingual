@@ -1,0 +1,38 @@
+id: es-read-a2-a-velo-en-hiver
+level: a2
+skill: reading
+title: "En bicicleta en invierno"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Mi hijo Hugo va al colegio en bicicleta. Estos son mis consejos. Para cruzar la calle
+  grande, bájate de la bici y camina. Nunca hay que soltar el manillar con las dos manos.
+  En invierno, el carril bici puede ser peligroso: es fácil resbalar en el hielo. No hay
+  que acercarse a la carretera cuando pasa un camión. Hay que avanzar despacio y apretar
+  bien los frenos antes de girar. En el colegio, puedes quitarte el casco y guardarlo en
+  la mochila.
+questions:
+  - id: es-read-a2-a-velo-en-hiver.q1
+    prompt: "¿Qué tiene que hacer Hugo para cruzar la calle grande?"
+    options:
+      - "Bajarse de la bici y caminar"
+      - "Ir más rápido"
+      - "Quitarse el casco"
+    answer: "Bajarse de la bici y caminar"
+    explain: "« Para cruzar la calle grande, bájate de la bici y camina. »"
+  - id: es-read-a2-a-velo-en-hiver.q2
+    prompt: "¿Por qué el carril bici es peligroso en invierno?"
+    options:
+      - "Es fácil resbalar en el hielo"
+      - "Hay muchos camiones"
+      - "Está cerrado"
+    answer: "Es fácil resbalar en el hielo"
+    explain: "« En invierno, el carril bici puede ser peligroso: es fácil resbalar en el hielo. »"
+  - id: es-read-a2-a-velo-en-hiver.q3
+    prompt: "¿Dónde puede Hugo quitarse el casco?"
+    options:
+      - "En el colegio"
+      - "En la calle"
+      - "En el carril bici"
+    answer: "En el colegio"
+    explain: "« En el colegio, puedes quitarte el casco y guardarlo en la mochila. »"

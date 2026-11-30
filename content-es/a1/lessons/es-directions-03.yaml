@@ -1,0 +1,61 @@
+id: es-directions-03
+title: "Directions — review"
+grammar_point: "giving directions"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [es_cerca, es_esquina, es_semaforo, es_puente, es_plaza, es_cruce, es_norte, es_sur]
+pass_threshold: 8.0
+exercises:
+  - id: es-directions-03.e1
+    type: mcq
+    prompt: "“Está cerca.” = ?"
+    options: ["It's near.", "It's far.", "It's here."]
+    answer: "It's near."
+    explain: "cerca = near; cerca de la plaza = near the square."
+
+  - id: es-directions-03.e2
+    type: translate
+    prompt: "Translate: “the square”"
+    answer: "la plaza"
+    accept: [plaza]
+
+  - id: es-directions-03.e3
+    type: word_bank
+    prompt: "Build: “Turn right at the traffic light.”"
+    tokens: [Gire, a, la, derecha, en, el, "semáforo", izquierda]
+    answer: [Gire, a, la, derecha, en, el, "semáforo"]
+
+  - id: es-directions-03.e4
+    type: mcq
+    prompt: "The bank is “en la esquina”. Where is it?"
+    options: ["on the corner", "on the bridge", "in the north"]
+    answer: "on the corner"
+    explain: "la esquina = the street corner."
+
+  - id: es-directions-03.e5
+    type: match_pairs
+    pairs:
+      - ["el puente", bridge]
+      - ["la plaza", square]
+      - ["el cruce", crossroads]
+
+  - id: es-directions-03.e6
+    type: match_pairs
+    pairs:
+      - ["el norte", north]
+      - ["el sur", south]
+      - ["la esquina", corner]
+
+  - id: es-directions-03.e7
+    type: match_pairs
+    pairs:
+      - ["el semáforo", "traffic light"]
+      - [cerca, near]
+      - [lejos, far]
+
+  - id: es-directions-03.e8
+    type: mcq
+    prompt: "Which word is the opposite of “lejos”?"
+    options: [cerca, "aquí", "allí"]
+    answer: cerca
+    explain: "cerca de = near; lejos de = far from."

@@ -1,0 +1,163 @@
+- id: es_cuaderno
+  es: el cuaderno
+  ipa: el kwaˈdeɾno
+  en: notebook
+  gender: m
+  pos: noun
+  tags: [school]
+
+- id: es_boligrafo
+  es: el bolígrafo
+  ipa: el boˈligɾafo
+  en: "pen (Spain also: el boli)"
+  gender: m
+  pos: noun
+  tags: [school]
+
+- id: es_lapiz
+  es: el lápiz
+  ipa: el ˈlapiθ
+  en: pencil
+  gender: m
+  pos: noun
+  tags: [school]
+
+- id: es_goma
+  es: la goma
+  ipa: la ˈgoma
+  en: eraser (la goma de borrar)
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_regla
+  es: la regla
+  ipa: la ˈregla
+  en: ruler
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_estuche
+  es: el estuche
+  ipa: el esˈtutʃe
+  en: pencil case
+  gender: m
+  pos: noun
+  tags: [school]
+
+- id: es_mochila
+  es: la mochila
+  ipa: la moˈtʃila
+  en: backpack
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_hoja
+  es: la hoja
+  ipa: la ˈoxa
+  en: sheet (of paper); leaf
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_papel
+  es: el papel
+  ipa: el paˈpel
+  en: paper
+  gender: m
+  pos: noun
+  tags: [school]
+
+- id: es_pizarra
+  es: la pizarra
+  ipa: la piˈθara
+  en: "board (Latin America: el pizarrón)"
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_clase
+  es: la clase
+  ipa: la ˈklase
+  en: "class, classroom"
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_profesor
+  es: el profesor
+  ipa: el pɾofeˈsoɾ
+  en: teacher
+  gender: mf
+  fem: la profesora
+  fem_ipa: la pɾofeˈsoɾa
+  pos: noun
+  tags: [school]
+
+- id: es_alumno
+  es: el alumno
+  ipa: el aˈlumno
+  en: "pupil, student"
+  gender: mf
+  fem: la alumna
+  fem_ipa: la aˈlumna
+  pos: noun
+  tags: [school]
+
+- id: es_deberes
+  es: los deberes
+  ipa: los deˈbeɾes
+  en: "homework (Latin America: la tarea)"
+  gender: m
+  pos: noun
+  tags: [school]
+
+- id: es_leccion
+  es: la lección
+  ipa: la lekˈθjon
+  en: lesson
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_palabra
+  es: la palabra
+  ipa: la paˈlabɾa
+  en: word
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_diccionario
+  es: el diccionario
+  ipa: el dikθjoˈnaɾjo
+  en: dictionary
+  gender: m
+  pos: noun
+  tags: [school]
+
+- id: es_tijeras
+  es: las tijeras
+  ipa: las tiˈxeɾas
+  en: scissors
+  gender: f
+  pos: noun
+  tags: [school]
+
+- id: es_pegamento
+  es: el pegamento
+  ipa: el pegaˈmento
+  en: glue
+  gender: m
+  pos: noun
+  tags: [school]
+
+- id: es_recreo
+  es: el recreo
+  ipa: el reˈkɾeo
+  en: "recess, break"
+  gender: m
+  pos: noun
+  tags: [school]

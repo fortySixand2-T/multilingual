@@ -1,0 +1,10 @@
+id: es-write-a-shopping
+level: a1
+section: A
+title: "Una lista para la compra"
+min_words: 40
+max_words: 100
+prompt: |
+  Hoy no puedes ir a la tienda. Deja un mensaje a tu compañero de piso: pídele
+  que compre tres o cuatro cosas, di cuánto dinero le dejas, y dale las gracias.
+target_vocab: [es_tienda, es_comprar, es_pan, es_queso, es_precio, es_dinero]

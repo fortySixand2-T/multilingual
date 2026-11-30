@@ -1,0 +1,44 @@
+id: es-listen-b1-student-orientation
+level: b1
+skill: listening
+title: "La reunión de inicio de curso"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-student-orientation.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Buenos días a todos y bienvenidos a esta reunión de inicio de curso. Este año, la
+  inscripción en las clases se hará totalmente en línea, antes del quince de
+  septiembre. Cada estudiante deberá elegir sus asignaturas según su nivel y su
+  titulación. También fomentamos la autonomía: la biblioteca seguirá abierta por la
+  noche para sus trabajos de investigación, y quien prepare su tesis tendrá una sala
+  reservada. Si necesitan una subvención, pregunten en la secretaría de la facultad.
+  Por último, los profesores están disponibles cada semana para responder a sus
+  preguntas. Recuerden que el aprendizaje no termina en el examen: lo que cuenta son
+  el conocimiento y las competencias que se llevan de sus estudios.
+questions:
+  - id: es-listen-b1-student-orientation.q1
+    prompt: "¿Cómo se hará la inscripción este año?"
+    options:
+      - "Totalmente en línea"
+      - "Por correo"
+      - "En la secretaría"
+    answer: "Totalmente en línea"
+    explain: "« la inscripción en las clases se hará totalmente en línea »."
+  - id: es-listen-b1-student-orientation.q2
+    prompt: "¿Según qué elige el estudiante sus asignaturas?"
+    options:
+      - "Según su nivel y su titulación"
+      - "Según sus amigos"
+      - "Según el precio de las clases"
+    answer: "Según su nivel y su titulación"
+    explain: "« elegir sus asignaturas según su nivel y su titulación »."
+  - id: es-listen-b1-student-orientation.q3
+    prompt: "¿Por qué la biblioteca sigue abierta por la noche?"
+    options:
+      - "Para los trabajos de investigación"
+      - "Para las comidas de los estudiantes"
+      - "Para las actividades deportivas"
+    answer: "Para los trabajos de investigación"
+    explain: "« la biblioteca seguirá abierta por la noche para sus trabajos de investigación »."

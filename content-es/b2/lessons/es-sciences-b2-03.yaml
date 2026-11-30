@@ -1,0 +1,39 @@
+id: es-sciences-b2-03
+title: "Discovery & the past subjunctive"
+grammar_point: "el pretérito perfecto de subjuntivo (haya + participio)"
+grammar_category: "Subjunctive"
+est_minutes: 7
+new_vocab: [es_hallazgo, es_experimentacion, es_fiabilidad, es_dependencia, es_robotica, es_vigilancia]
+pass_threshold: 8.0
+exercises:
+  - id: es-sciences-b2-03.e1
+    type: mcq
+    prompt: "“Me sorprende que este hallazgo se ___ tan rápido.” (I'm surprised this discovery happened so fast.)"
+    options: ["haya producido", "ha producido", "producirá"]
+    answer: "haya producido"
+    explain: "A past action after a verb of emotion → pretérito perfecto de subjuntivo: se haya producido."
+
+  - id: es-sciences-b2-03.e2
+    type: translate
+    prompt: "Translate: “reliability”"
+    answer: "la fiabilidad"
+    accept: ["fiabilidad"]
+
+  - id: es-sciences-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/vigilancia-es.mp3
+    answer: "vigilancia"
+    prompt: "Type the word you hear."
+
+  - id: es-sciences-b2-03.e4
+    type: word_bank
+    prompt: "Build: “I doubt that the experiment has succeeded.”"
+    tokens: ["Dudo", "que", "la", "experimentación", "haya", "tenido", "éxito", "ha"]
+    answer: ["Dudo", "que", "la", "experimentación", "haya", "tenido", "éxito"]
+
+  - id: es-sciences-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["la dependencia", "dependence"]
+      - ["la robótica", "robotics"]
+      - ["la vigilancia", "surveillance"]

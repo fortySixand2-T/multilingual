@@ -1,0 +1,39 @@
+id: es-sciences-b2-01
+title: "Artificial intelligence & doubt"
+grammar_point: "el subjuntivo tras la opinión negada y la duda: no creo que, dudo que"
+grammar_category: "Subjunctive"
+est_minutes: 7
+new_vocab: [es_inteligencia_artificial, es_digital, es_dato, es_algoritmo, es_innovacion, es_dispositivo_conectado]
+pass_threshold: 8.0
+exercises:
+  - id: es-sciences-b2-01.e1
+    type: mcq
+    prompt: "“Dudo que esta tecnología ___ realmente fiable.”"
+    options: ["sea", "es", "será"]
+    answer: "sea"
+    explain: "dudar que and no creer que take the subjunctive; creo que takes the indicative."
+
+  - id: es-sciences-b2-01.e2
+    type: translate
+    prompt: "Translate: “artificial intelligence”"
+    answer: "la inteligencia artificial"
+    accept: ["inteligencia artificial"]
+
+  - id: es-sciences-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/innovacion-es.mp3
+    answer: "innovación"
+    prompt: "Type the word you hear."
+
+  - id: es-sciences-b2-01.e4
+    type: word_bank
+    prompt: "Build: “I don't think that this algorithm is neutral.”"
+    tokens: ["No", "creo", "que", "este", "algoritmo", "sea", "neutral", "es"]
+    answer: ["No", "creo", "que", "este", "algoritmo", "sea", "neutral"]
+
+  - id: es-sciences-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["el dato", ""]
+      - ["digital", "digital"]
+      - ["el dispositivo conectado", "connected device"]

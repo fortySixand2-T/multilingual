@@ -1,0 +1,39 @@
+id: es-culture-b2-01
+title: "Heritage & nominalization"
+grammar_point: "la nominalización (convertir un verbo en sustantivo)"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_patrimonio, es_obra_de_arte, es_artista, es_espectaculo, es_exposicion, es_creacion]
+pass_threshold: 8.0
+exercises:
+  - id: es-culture-b2-01.e1
+    type: mcq
+    prompt: "“La ___ de este patrimonio cuesta mucho dinero.” (The preservation of this heritage…)"
+    options: ["conservación", "conservar", "conservado"]
+    answer: "conservación"
+    explain: "conservar → la conservación: the noun lets the verb's idea be the subject of the sentence."
+
+  - id: es-culture-b2-01.e2
+    type: translate
+    prompt: "Translate: “heritage (cultural patrimony)”"
+    answer: "el patrimonio"
+    accept: ["patrimonio"]
+
+  - id: es-culture-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/artista-es.mp3
+    answer: "artista"
+    prompt: "Type the word you hear."
+
+  - id: es-culture-b2-01.e4
+    type: word_bank
+    prompt: "Build: “The creation of the work of art took ten years.”"
+    tokens: ["La", "creación", "de", "la", "obra", "de", "arte", "llevó", "diez", "años", "crear"]
+    answer: ["La", "creación", "de", "la", "obra", "de", "arte", "llevó", "diez", "años"]
+
+  - id: es-culture-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["el espectáculo", "show"]
+      - ["la exposición", "exhibition"]
+      - ["el artista", "artist"]

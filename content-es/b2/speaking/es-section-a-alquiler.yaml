@@ -1,0 +1,24 @@
+id: es-speak-b2-a-alquiler
+level: b2
+section: A
+title: "Negociar las condiciones de un contrato de alquiler"
+prompt: |
+  Estás negociando la renovación de tu contrato de alquiler. Llamas a la
+  administración de fincas para hablar de las condiciones y obtener compromisos
+  concretos.
+points:
+  - "qué le corresponde al propietario y qué al inquilino"
+  - "las obras que hay que llevar a cabo"
+  - "la actualización del alquiler y lo que la justifica"
+  - "los plazos que hay que tener en cuenta"
+openers:
+  - es: "Administración de fincas López, buenos días. ¿Llama usted por la renovación de su contrato de alquiler?"
+    en: "López property management, good morning. Are you calling about renewing your lease?"
+  - es: "Buenos días, departamento de alquileres, le escucho. Su contrato vence pronto, ¿verdad?"
+    en: "Good morning, lettings department, I'm listening. Your lease is ending soon, is that right?"
+  - es: "Buenos días. Le aviso de que los alquileres del barrio han subido mucho este año. ¿De qué quería hablar?"
+    en: "Good morning. I should warn you, rents in the area have gone up a lot this year. What did you want to discuss?"
+  - es: "Departamento de alquileres, dígame. Usted es inquilino del edificio de la calle Alcalá, ¿no es así?"
+    en: "Lettings department, go ahead. You're a tenant in the building on calle Alcalá, is that right?"
+  - es: "Buenas tardes. He recibido su mensaje sobre el contrato. ¿Qué condiciones desea tratar?"
+    en: "Good evening. I got your message about the lease. Which terms would you like to discuss?"

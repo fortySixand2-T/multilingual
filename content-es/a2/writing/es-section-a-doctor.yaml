@@ -1,0 +1,11 @@
+id: es-write-a2-doctor
+level: a2
+section: A
+title: "Pedir cita con el médico"
+min_words: 60
+max_words: 120
+prompt: |
+  No te encuentras bien. Escribe un correo electrónico al centro de salud: pide
+  una cita, describe tus síntomas, di desde cuándo estás enfermo e indica cuándo
+  estás disponible esta semana.
+target_vocab: [es_centro_de_salud, es_cita, es_enfermo, es_fiebre, es_receta_medica]

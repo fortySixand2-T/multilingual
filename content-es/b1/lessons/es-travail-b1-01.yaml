@@ -1,0 +1,39 @@
+id: es-travail-b1-01
+title: "Applying for a job"
+grammar_point: "el presente para hablar de la búsqueda de empleo"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_candidatura, es_reclutador, es_contratacion, es_objetivo]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-b1-01.e1
+    type: mcq
+    prompt: "“El reclutador ___ mi candidatura.” (reads)"
+    options: ["lee", "leo", "leen"]
+    answer: "lee"
+    explain: "Presente: él lee. el reclutador = recruiter; la candidatura = job application."
+
+  - id: es-travail-b1-01.e2
+    type: translate
+    prompt: "Translate: “the goal”"
+    answer: "el objetivo"
+    accept: ["objetivo"]
+
+  - id: es-travail-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/contratacion-es.mp3
+    answer: "contratación"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-b1-01.e4
+    type: word_bank
+    prompt: "Build: “I'm sending my application today.”"
+    tokens: ["Envío", "mi", "candidatura", "hoy", "envía"]
+    answer: ["Envío", "mi", "candidatura", "hoy"]
+
+  - id: es-travail-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["la candidatura", "job application"]
+      - ["el reclutador", "recruiter"]
+      - ["la contratación", "hiring"]

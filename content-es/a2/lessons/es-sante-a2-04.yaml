@@ -1,0 +1,70 @@
+id: es-sante-a2-04
+title: "Symptoms & the pharmacy"
+grammar_point: "me duele la garganta / me duelen los pulmones — doler agrees with what hurts"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_garganta, es_estomago, es_pulmon, es_tobillo, es_muneca, es_dedo_del_pie, es_gripe, es_migrana, es_vomitar, es_toser, es_estornudar, es_sangrar, es_tirita, es_jarabe, es_pastilla, es_inyeccion, es_termometro]
+pass_threshold: 8.0
+exercises:
+  - id: es-sante-a2-04.e1
+    type: match_pairs
+    pairs:
+      - ["la garganta", "throat"]
+      - ["el estómago", "stomach"]
+      - ["el pulmón", "lung"]
+      - ["el tobillo", "ankle"]
+      - ["la muñeca", "wrist"]
+
+  - id: es-sante-a2-04.e2
+    type: match_pairs
+    pairs:
+      - ["toser", "to cough"]
+      - ["estornudar", "to sneeze"]
+      - ["vomitar", "to vomit"]
+      - ["sangrar", "to bleed"]
+      - ["la gripe", "flu"]
+
+  - id: es-sante-a2-04.e3
+    type: match_pairs
+    pairs:
+      - ["la tirita", "plaster / Band-Aid"]
+      - ["el jarabe", "cough syrup"]
+      - ["la pastilla", "tablet"]
+      - ["la inyección", "injection"]
+      - ["el termómetro", "thermometer"]
+
+  - id: es-sante-a2-04.e4
+    type: mcq
+    prompt: "“Me ___ los tobillos.” (my ankles hurt)"
+    options: ["duelen", "duele", "dolen"]
+    answer: "duelen"
+    explain: "doler agrees with what hurts: me duele la garganta (one thing), me duelen los tobillos (plural). The stem changes o→ue."
+
+  - id: es-sante-a2-04.e5
+    type: mcq
+    prompt: "You have a very bad headache. You have “una ___”."
+    options: ["migraña", "gripe", "inyección"]
+    answer: "migraña"
+    explain: "una migraña = a migraine."
+
+  - id: es-sante-a2-04.e6
+    type: word_bank
+    prompt: "Build: “I have a sore throat.”"
+    tokens: ["Me", "duele", "la", "garganta", "duelen"]
+    answer: ["Me", "duele", "la", "garganta"]
+
+  - id: es-sante-a2-04.e7
+    type: translate
+    prompt: "Translate: “to cough”"
+    answer: "toser"
+
+  - id: es-sante-a2-04.e8
+    type: listen_type
+    audio_ref: a2/audio/termometro-es.mp3
+    answer: "termómetro"
+    prompt: "Type the word you hear."
+
+  - id: es-sante-a2-04.e9
+    type: match_pairs
+    pairs:
+      - ["el dedo del pie", "toe"]

@@ -1,0 +1,274 @@
+- id: es_consulta
+  es: la consulta
+  ipa: la konˈsulta
+  en: "consultation; doctor's surgery"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_diagnostico
+  es: el diagnóstico
+  ipa: el djagˈnostiko
+  en: diagnosis
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_tratamiento
+  es: el tratamiento
+  ipa: el tɾataˈmjento
+  en: treatment
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_cirugia
+  es: la cirugía
+  ipa: la θiɾuˈxia
+  en: surgery
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_analisis
+  es: el análisis
+  ipa: el aˈnalisis
+  en: "test, analysis"
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_radiografia
+  es: la radiografía
+  ipa: la radjogɾaˈfia
+  en: X-ray
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_especialista
+  es: el especialista
+  ipa: el espeθjaˈlista
+  en: "specialist (el/la especialista)"
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_medico_de_cabecera
+  es: el médico de cabecera
+  ipa: el ˈmediko de kabeˈθeɾa
+  en: "family doctor, GP (Latin America: el médico general)"
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_seguro_medico
+  es: el seguro médico
+  ipa: el seˈguɾo ˈmediko
+  en: health insurance
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_seguimiento
+  es: el seguimiento
+  ipa: el segiˈmjento
+  en: follow-up
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_recuperacion
+  es: la recuperación
+  ipa: la rekupeɾaˈθjon
+  en: recovery
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_dolor
+  es: el dolor
+  ipa: el doˈloɾ
+  en: pain
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_alergia
+  es: la alergia
+  ipa: la aˈleɾxja
+  en: allergy
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_antibiotico
+  es: el antibiótico
+  ipa: el antiˈbjotiko
+  en: antibiotic
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_efectos_secundarios
+  es: los efectos secundarios
+  ipa: los eˈfektos sekunˈdaɾjos
+  en: side effects
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_hospitalizacion
+  es: la hospitalización
+  ipa: la ospitaliθaˈθjon
+  en: hospital stay
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_convalecencia
+  es: la convalecencia
+  ipa: la konbaleˈθenθja
+  en: convalescence
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_curar
+  es: curar
+  ipa: kuˈɾaɾ
+  en: "to heal, to cure"
+  pos: verb
+  tags: [health]
+
+- id: es_cuidar
+  es: cuidar
+  ipa: kwiˈdaɾ
+  en: "to look after, to care for"
+  pos: verb
+  tags: [health]
+
+- id: es_ir_al_medico
+  es: ir al médico
+  ipa: iɾ al ˈmediko
+  en: to see a doctor
+  pos: verb
+  tags: [health]
+
+- id: es_tarjeta_sanitaria
+  es: la tarjeta sanitaria
+  ipa: la taɾˈxeta saniˈtaɾja
+  en: "health card (Spain; Latin America: el carnet del seguro)"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_uci
+  es: la UCI
+  ipa: la ˈuθi
+  en: "intensive care unit, ICU (unidad de cuidados intensivos)"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_triaje
+  es: el triaje
+  ipa: el ˈtɾjaxe
+  en: triage
+  gender: m
+  pos: noun
+  tags: [health]
+
+- id: es_camilla
+  es: la camilla
+  ipa: la kaˈmiʝa
+  en: "stretcher, gurney"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_paramedico
+  es: el paramédico
+  ipa: el paɾaˈmediko
+  en: paramedic
+  gender: mf
+  fem: la paramédica
+  fem_ipa: la paɾaˈmedika
+  pos: noun
+  tags: [health]
+
+- id: es_extraccion_de_sangre
+  es: la extracción de sangre
+  ipa: la ekstɾakˈθjon de ˈsangɾe
+  en: "blood test, blood draw"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_vacunacion
+  es: la vacunación
+  ipa: la bakunaˈθjon
+  en: vaccination
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_agudo
+  es: agudo
+  ipa: aˈgudo
+  en: acute
+  pos: adjective
+  tags: [health]
+
+- id: es_leve
+  es: leve
+  ipa: ˈlebe
+  en: mild
+  pos: adjective
+  tags: [health]
+
+- id: es_grave
+  es: grave
+  ipa: ˈgɾabe
+  en: serious
+  pos: adjective
+  tags: [health]
+
+- id: es_contagioso
+  es: contagioso
+  ipa: kontaˈxjoso
+  en: contagious
+  pos: adjective
+  tags: [health]
+
+- id: es_inmunidad
+  es: la inmunidad
+  ipa: la inmuniˈdad
+  en: immunity
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_dosis
+  es: la dosis
+  ipa: la ˈdosis
+  en: "dose, dosage"
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_fisioterapia
+  es: la fisioterapia
+  ipa: la fisjoteˈɾapja
+  en: physiotherapy
+  gender: f
+  pos: noun
+  tags: [health]
+
+- id: es_rehabilitacion
+  es: la rehabilitación
+  ipa: la reabilitaˈθjon
+  en: rehabilitation
+  gender: f
+  pos: noun
+  tags: [health]

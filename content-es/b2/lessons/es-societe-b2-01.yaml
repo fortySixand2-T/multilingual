@@ -1,0 +1,39 @@
+id: es-societe-b2-01
+title: "Media & reported speech"
+grammar_point: "el estilo indirecto y la concordancia de tiempos (dijo que había…)"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_implicacion, es_manipulacion, es_diversidad, es_polemica, es_libertad_de_expresion, es_civismo]
+pass_threshold: 8.0
+exercises:
+  - id: es-societe-b2-01.e1
+    type: mcq
+    prompt: "“El periodista dijo que ___ comprobado la información.” (…that he had checked the information.)"
+    options: ["había", "ha", "habría"]
+    answer: "había"
+    explain: "After a past reporting verb, ha comprobado shifts back to había comprobado."
+
+  - id: es-societe-b2-01.e2
+    type: translate
+    prompt: "Translate: “freedom of expression”"
+    answer: "la libertad de expresión"
+    accept: ["libertad de expresión"]
+
+  - id: es-societe-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/implicacion-es.mp3
+    answer: "implicación"
+    prompt: "Type the word you hear."
+
+  - id: es-societe-b2-01.e4
+    type: word_bank
+    prompt: "Build: “She says that diversity is a strength.”"
+    tokens: ["Dice", "que", "la", "diversidad", "es", "una", "fuerza", "sea"]
+    answer: ["Dice", "que", "la", "diversidad", "es", "una", "fuerza"]
+
+  - id: es-societe-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["la polémica", "controversy"]
+      - ["el civismo", "civic-mindedness"]
+      - ["la manipulación", "manipulation"]

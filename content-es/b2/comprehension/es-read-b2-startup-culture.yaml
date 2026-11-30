@@ -1,0 +1,70 @@
+id: es-read-b2-startup-culture
+level: b2
+skill: reading
+title: "Crecer deprisa, ¿a qué precio?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Cada semana, una empresa emergente anuncia una nueva ronda de financiación. Los
+  accionistas aplauden, la estrategia se resume en una palabra —crecer— y la cuota de
+  mercado se convierte en la única brújula. Unos meses más tarde, esa misma sociedad
+  anuncia a veces una reestructuración. La expansión no es en sí misma un defecto;
+  el problema es la velocidad a la que se exige.
+  El crecimiento a marchas forzadas tiene una mecánica conocida. Se abren filiales
+  en varios países, se alarga la cadena de suministro, se contrata antes de vender.
+  Este ritmo agota la tesorería mucho antes de lo previsto. Mientras el margen siga
+  siendo escaso, cada nuevo cliente cuesta dinero en lugar de aportarlo, y el
+  beneficio se aplaza año tras año. El pasivo crece más deprisa que el activo, y
+  nadie parece preocuparse mientras los inversores sigan pagando.
+  La gobernanza sufre también. Una joven empresa que duplica su plantilla en un año
+  no suele tener ni una auditoría seria ni un verdadero cumplimiento normativo. La
+  subcontratación permite ir deprisa, pero diluye la responsabilidad: cuando algo
+  falla, nadie sabe ya quién debía comprobarlo.
+  Algunos directivos subrayan que una fusión o una adquisición bien llevada puede
+  salvar un proyecto prometedor; integrarse en un gran grupo no siempre es una
+  derrota. La ley de startups de 2022 quiso, por su parte, facilitar la creación de
+  empresas y atraer talento. Otros prefieren abogar por un posicionamiento más
+  modesto, centrado en un nicho rentable. Ninguna de estas vías garantiza un buen
+  desenlace, pero todas recuerdan una evidencia: la velocidad nunca sustituye a la
+  disciplina.
+questions:
+  - id: es-read-b2-startup-culture.q1
+    prompt: "¿Qué paradoja señala el texto al principio?"
+    options:
+      - "Una empresa celebrada por su financiación anuncia a veces poco después una reestructuración"
+      - "Los accionistas se niegan a invertir en las empresas emergentes"
+      - "Las empresas emergentes nunca buscan cuota de mercado"
+    answer: "Una empresa celebrada por su financiación anuncia a veces poco después una reestructuración"
+    explain: "« esa misma sociedad anuncia a veces una reestructuración »."
+  - id: es-read-b2-startup-culture.q2
+    prompt: "¿Por qué el crecimiento a marchas forzadas pone en peligro la empresa?"
+    options:
+      - "Agota la tesorería y cada nuevo cliente cuesta dinero mientras el margen sea escaso"
+      - "Reduce demasiado deprisa el número de filiales"
+      - "Obliga a vender antes de contratar"
+    answer: "Agota la tesorería y cada nuevo cliente cuesta dinero mientras el margen sea escaso"
+    explain: "« agota la tesorería… Mientras el margen siga siendo escaso, cada nuevo cliente cuesta dinero »."
+  - id: es-read-b2-startup-culture.q3
+    prompt: "¿Qué suele faltarle a una joven empresa que duplica su plantilla?"
+    options:
+      - "Una auditoría seria y un verdadero cumplimiento normativo"
+      - "Accionistas dispuestos a invertir"
+      - "Una cadena de suministro"
+    answer: "Una auditoría seria y un verdadero cumplimiento normativo"
+    explain: "« no suele tener ni una auditoría seria ni un verdadero cumplimiento normativo »."
+  - id: es-read-b2-startup-culture.q4
+    prompt: "¿Qué deplora el autor de la subcontratación?"
+    options:
+      - "Diluye la responsabilidad"
+      - "Ralentiza demasiado el crecimiento"
+      - "Cuesta más caro que contratar"
+    answer: "Diluye la responsabilidad"
+    explain: "« La subcontratación permite ir deprisa, pero diluye la responsabilidad »."
+  - id: es-read-b2-startup-culture.q5
+    prompt: "¿Qué evidencia recuerdan todas las vías citadas?"
+    options:
+      - "La velocidad nunca sustituye a la disciplina"
+      - "Hay que renunciar a cualquier crecimiento"
+      - "Una fusión siempre es una derrota"
+    answer: "La velocidad nunca sustituye a la disciplina"
+    explain: "« la velocidad nunca sustituye a la disciplina »."

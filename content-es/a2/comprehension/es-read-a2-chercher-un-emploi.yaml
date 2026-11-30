@@ -1,0 +1,39 @@
+id: es-read-a2-chercher-un-emploi
+level: a2
+skill: reading
+title: "Buscar trabajo"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Marcos quiere buscar trabajo. Tiene un título en informática y una buena habilidad
+  con el inglés. Después de seis meses en el paro, decide solicitar un puesto y envía
+  su currículum a una empresa grande. Lo llaman para una entrevista. El jefe lo recibe
+  en su oficina. Después de la reunión, le propone un contrato: primero, unas prácticas
+  de tres meses. Marcos va a ganar menos al principio, pero es un buen comienzo para su
+  carrera. Acepta el empleo. El empresario dice que le gusta contratar a gente joven,
+  aunque tenga poca experiencia.
+questions:
+  - id: es-read-a2-chercher-un-emploi.q1
+    prompt: "¿Cuánto tiempo ha estado Marcos en el paro?"
+    options:
+      - "Seis meses"
+      - "Tres meses"
+      - "Un año"
+    answer: "Seis meses"
+    explain: "« Después de seis meses en el paro »."
+  - id: es-read-a2-chercher-un-emploi.q2
+    prompt: "¿Qué le propone el jefe después de la reunión?"
+    options:
+      - "Un contrato, primero con unas prácticas de tres meses"
+      - "Una segunda entrevista"
+      - "Un empleo en el extranjero"
+    answer: "Un contrato, primero con unas prácticas de tres meses"
+    explain: "« le propone un contrato: primero, unas prácticas de tres meses »."
+  - id: es-read-a2-chercher-un-emploi.q3
+    prompt: "¿Por qué acepta Marcos?"
+    options:
+      - "Es un buen comienzo para su carrera"
+      - "Va a ganar mucho dinero"
+      - "La oficina está cerca de su casa"
+    answer: "Es un buen comienzo para su carrera"
+    explain: "« es un buen comienzo para su carrera »."

@@ -1,0 +1,47 @@
+id: es-education-b1-03
+title: "Research and learning (review)"
+grammar_point: "repaso: el mundo de los estudios"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_tesis, es_investigacion, es_ensenanza, es_educador, es_inscripcion, es_nivel, es_autonomia, es_pedagogia, es_conocimiento, es_estudios]
+pass_threshold: 8.0
+exercises:
+  - id: es-education-b1-03.e1
+    type: mcq
+    prompt: "“La ___ de mi tesis trata del clima.” (research)"
+    options: ["investigación", "inscripción", "pedagogía"]
+    answer: "investigación"
+    explain: "la investigación = research; la tesis = thesis; la inscripción = enrolment."
+
+  - id: es-education-b1-03.e2
+    type: translate
+    prompt: "Translate: “knowledge”"
+    answer: "el conocimiento"
+    accept: ["conocimiento"]
+
+  - id: es-education-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/ensenanza-es.mp3
+    answer: "enseñanza"
+    prompt: "Type the word you hear."
+
+  - id: es-education-b1-03.e4
+    type: word_bank
+    prompt: "Build: “My studies give me autonomy.”"
+    tokens: ["Mis", "estudios", "me", "dan", "autonomía", "nivel"]
+    answer: ["Mis", "estudios", "me", "dan", "autonomía"]
+
+  - id: es-education-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["el educador", "educator"]
+      - ["el nivel", "level"]
+      - ["la pedagogía", "pedagogy"]
+      - ["la inscripción", "enrolment"]
+
+  - id: es-education-b1-03.e6
+    type: mcq
+    prompt: "“Mi ___ de español es intermedio.” (level)"
+    options: ["nivel", "saber", "educador"]
+    answer: "nivel"
+    explain: "el nivel = level; el saber = knowledge, know-how."

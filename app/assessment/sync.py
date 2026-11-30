@@ -11,8 +11,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.assessment.loader import load_tasks
 from app.assessment.tables import WritingTaskRow
+from app.lang import current_pack
 
-DEFAULT_CONTENT_ROOT = "content"
+DEFAULT_CONTENT_ROOT = current_pack().content_dir
 
 
 async def sync_tasks(session: AsyncSession, content_root: str | Path, level: str) -> int:

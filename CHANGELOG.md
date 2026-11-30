@@ -830,3 +830,278 @@
 - [2026-11-20] Modified: web/src/screens/Decks.tsx — theme deck tiles no longer count verbs (they have their own Verbs decks); the old per-level "verbs" tiles disappear
 - [2026-11-20] Modified: web/src/screens/Deck.tsx — a theme deck leaves out verbs; "All words" keeps every word
 - [2026-11-20] Modified: web/src/screens/Deck.test.tsx — theme deck without verbs; All words with them
+- [2026-11-28] Created: docs/spanish-parallel-plan.md — Plan for a Spanish twin of the French app on the same skeleton
+- [2026-11-28] Created: app/lang/__init__.py — Language packs (fr default, es); `LANGUAGE` setting picks one
+- [2026-11-28] Modified: app/config/settings.py — Added `language` setting (default fr)
+- [2026-11-28] Modified: app/content/models.py — Vocab word field accepts `es:` as well as `fr:`
+- [2026-11-28] Modified: app/{content,comprehension,assessment,exam}/sync.py, app/speech/topics.py — Default content root comes from the language pack
+- [2026-11-28] Modified: scripts/check_content.py — Pack-aware (tree, articles, floors); enforces Spanish id prefixes
+- [2026-11-28] Modified: scripts/gen_audio.py — Pack-aware tree, word field and macOS voices
+- [2026-11-28] Created: scripts/check_parity.py, tests/test_parity.py — French/Spanish similarity gates (layout, schema, drift) + parity table
+- [2026-11-28] Created: content-es/README.md — Spanish content tree scaffold
+- [2026-11-28] Modified: app/lang/__init__.py — Added `locale` (BCP-47) and `ui` (target-language placeholders) fields to LanguagePack for fr and es
+- [2026-11-28] Modified: app/api/health.py — /health reports the active language pack (code, name, locale, ui)
+- [2026-11-28] Created: tests/test_health.py — /health language payload for the fr and es packs
+- [2026-11-28] Created: web/src/language.tsx — LanguageProvider/useLanguage: language pack from /health, French default
+- [2026-11-28] Created: web/src/language.test.tsx — Spanish payload switches labels/locale; French unchanged
+- [2026-11-28] Modified: web/src/api.ts — Language type and api.health()
+- [2026-11-28] Modified: web/src/main.tsx — Wrapped the app in LanguageProvider
+- [2026-11-28] Modified: web/src/screens/{MyDeck,Speaking,Lesson,WritingTask}.tsx — Language name and target-language placeholders from the pack
+- [2026-11-28] Created: app/tutor/prompts/es/{a1,a2,b1,b2}_drill.md — Spanish drill tutor prompts (DELE/SIELE)
+- [2026-11-28] Created: app/speech/prompts/es/{examiner,conversation}.md — Spanish speaking examiner and conversation-partner prompts
+- [2026-11-28] Created: app/assessment/prompts/es/writing_grader.md — Spanish writing grader (same JSON schema and reference keys)
+- [2026-11-28] Created: app/ai/prompts/es/pairwise_judge.md — Spanish pairwise judge prompt
+- [2026-11-28] Created: content-es/a1/speaking/*.yaml — 11 Spanish A1 speaking topics (5 conversation, 3 A, 3 B)
+- [2026-11-28] Created: content-es/a1/writing/*.yaml, calibration/samples.yaml — 8 Spanish A1 writing tasks + grader calibration samples
+- [2026-11-28] Modified: tests/test_parity.py — Spanish prompts keep the French placeholders, JSON keys and reference keys
+- [2026-11-28] Modified: app/lang/__init__.py — Pack fields for Piper voices, prompt dir, canned openers, speaking sections, lexicon dir; levels/cross_level_exams; prompt_path/read_prompt/lexicon_path helpers
+- [2026-11-28] Created: app/lang/__main__.py — `python -m app.lang levels|exams` for deploy scripts
+- [2026-11-28] Modified: app/config/settings.py, app/speech/factory.py — Piper sentence/word voices default to the pack's
+- [2026-11-28] Modified: app/ai/adapters/faster_whisper_adapter.py — Warm-up decodes in the pack's language
+- [2026-11-28] Modified: app/speech/{examiner,api,topics,vocab_review}.py — Prompts via read_prompt; openers, framing, STT/TTS lang and LLM-facing language name from the pack; TopicOpener accepts `es:`
+- [2026-11-28] Modified: app/tutor/orchestrator.py, app/assessment/grader.py, app/ai/judge.py — Prompts resolved per pack
+- [2026-11-28] Modified: app/content/{lexicon,conjugation,dictionary,enrich,forms,lookup}.py — Lexicon tables from the pack's path (absent for Spanish → features off); TTS lang from the pack
+- [2026-11-28] Modified: app/api/deps.py, app/content/{personal_api,vocab_extra_api}.py — require_lexicon: lexicon routes 404 when the pack has none
+- [2026-11-28] Modified: scripts/check_parity.py, tests/test_parity.py — Gate: every French prompt has an es/ sibling
+- [2026-11-28] Created: tests/test_lang_backend.py — LANGUAGE=es prompts, STT/TTS lang, voices, openers, framing, degraded lexicon
+- [2026-11-28] Modified: scripts/docker-entrypoint.sh, start.sh — Levels and cross-level exams from the pack
+- [2026-11-28] Modified: Dockerfile — Copies content-es/ into the image
+- [2026-11-28] Created: scripts/build_vocab_ipa_es.py — Rule-based Castilian IPA transcriber; --write fills ipa/fem_ipa in content-es vocab
+- [2026-11-28] Created: tests/test_build_vocab_ipa_es.py — Spanish IPA rules (stress, glides, r/ɾ, θ, ʝ, exceptions, YAML quoting)
+- [2026-11-28] Created: content-es/a1/vocab/*.yaml — 23 Spanish A1 vocab files (461 cards) mirroring the French files and tags, with IPA
+- [2026-11-28] Created: content-es/a1/lessons/*.yaml — 52 Spanish A1 lessons (es-<frid>) mirroring the French structure
+- [2026-11-28] Created: content-es/a1/path.yaml — 24 units (es-a1.u1–u24) with the French titles, icons and unlock chain
+- [2026-11-28] Created: content-es/a1/audio/*.mp3 — 522 TTS clips (Mónica): vocab plus listen_type clips
+- [2026-11-28] Deleted: content-es/a1/speaking/es-section-{a,b}-placeholder.yaml — Superseded by the real A1 speaking topics
+- [2026-11-28] Modified: content-es/a1/writing/es-section-b-{seasons,city-country}.yaml — target_vocab mirrors French (saison → es_estacion, gare → es_estacion_de_tren)
+- [2026-11-28] Created: content-es/a1/comprehension/*.yaml — 46 Spanish A1 comprehension sets (28 reading, 18 listening) mirroring the French library, ids `es-<french id>`
+- [2026-11-28] Created: content-es/a1/audio/es-listen*.mp3, es-greet-es.mp3 — Mónica TTS audio for the 18 Spanish A1 listening sets
+- [2026-11-28] Modified: scripts/check_content.py — Spanish A1 comprehension coverage floor 100
+- [2026-11-28] Modified: app/exam/clb.py — Diploma pass-rule table (DELF, DELE); diploma_points/diploma_report replace delf_points/delf_report
+- [2026-11-28] Modified: app/exam/models.py — `dele` exam format; DELE A1 pass rule documented
+- [2026-11-28] Modified: app/exam/api.py — DELF special cases generalized to every diploma format (scoring, report, readiness filter)
+- [2026-11-28] Modified: app/exam/loader.py — Per-level diploma error names the format
+- [2026-11-28] Modified: tests/test_exam.py — DELE scoring (pass, boundary 60, group-rule fail), DELE HTTP flow, Spanish mock structure test
+- [2026-11-28] Created: web/src/diplomas.ts, web/src/diplomas.test.ts — Per-diploma UI copy (DELF, DELE) and helpers, with tests
+- [2026-11-28] Modified: web/src/api.ts — DiplomaFormat ("delf" | "dele"), DiplomaReport type
+- [2026-11-28] Modified: web/src/screens/Exam.tsx, Exam.test.tsx — Diploma copy comes from the format; one mock group per diploma; DELE screen test
+- [2026-11-28] Created: content-es/a1/exam/es-dele-{1,2,3}.yaml — DELE A1 mocks (real DELE section order and timings, 4 speaking tareas)
+- [2026-11-28] Created: content-es/a1/exam/es-mock-{1,2,3}.yaml — Spanish A1 level practice mocks
+- [2026-11-28] Created: docker-compose.es.yml — Standalone Spanish (LANGUAGE=es) stack: own project/DB/port 9001, shares the French stack's Ollama, Whisper on CPU
+- [2026-11-28] Modified: Dockerfile — Fetches the Spanish Piper voice (es_ES-davefx-medium)
+- [2026-11-28] Modified: .github/workflows/ci.yml — clean-deploy boots the image as French and Spanish and smoke-tests both
+- [2026-11-28] Modified: docs/hosting.md — Spanish instance section
+- [2026-11-28] Created: content-es/a2/vocab/*.yaml — Spanish A2 vocab, 518 cards in 25 files mirroring French A2, with IPA
+- [2026-11-28] Created: content-es/a2/lessons/*.yaml — 59 Spanish A2 lessons mirroring French exercise sequences, Spanish-specific grammar
+- [2026-11-28] Created: content-es/a2/path.yaml — Spanish A2 path, 35 units es-a2.u1..u35 with the French unlock chain
+- [2026-11-28] Created: content-es/a2/audio/*.mp3 — 566 TTS clips (Mónica) for A2 vocab and listen_type exercises
+- [2026-11-28] Created: content-es/a2/speaking/*.yaml — 6 Spanish A2 speaking topics (3 section A, 3 section B)
+- [2026-11-28] Created: content-es/a2/writing/*.yaml — 8 Spanish A2 writing tasks (4 section A, 4 section B)
+- [2026-11-28] Modified: content-es/a2/writing/es-section-a-doctor.yaml — target_vocab uses A2 cards (es_centro_de_salud, es_receta_medica) instead of A1 es_medico / cooking es_receta
+- [2026-11-28] Created: content-es/a2/comprehension/ (45 es-*.yaml sets) — Spanish A2 comprehension mirroring French: 10 reading, 10 listening, 6 listen-a2, 19 read-a2; 100% A2 vocab coverage
+- [2026-11-28] Created: content-es/a2/audio/es-listen-a2-*.mp3 (16 files) — Spanish A2 listening audio (Mónica) generated with gen_audio.py
+- [2026-11-28] Modified: scripts/check_content.py — added "a2": 100 to the es MIN_COMPREHENSION_COVERAGE floor
+- [2026-11-28] Created: content-es/a2/exam/es-mock-{1,2,3}.yaml — Spanish A2 level practice mocks mirroring the French A2 mocks
+- [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test parametrized over a1 and a2
+- [2026-11-28] Created: content-es/b1/vocab/*.yaml — Spanish B1 vocab bank, 552 cards in 23 decks mirroring French B1, with IPA
+- [2026-11-28] Created: content-es/b1/lessons/es-*.yaml — 52 Spanish B1 lessons mirroring French B1 shape, grammar rewritten for Spanish
+- [2026-11-28] Created: content-es/b1/path.yaml — Spanish B1 path, 31 units es-b1.u1–u31 with French order/titles/icons/unlock chain
+- [2026-11-28] Created: content-es/b1/audio/*.mp3 — 613 Spanish B1 TTS clips (Mónica) for vocab and listen_type exercises
+- [2026-11-28] Created: content-es/b1/speaking/es-section-*.yaml (6) — Spanish B1 speaking topics (3 Section A, 3 Section B debates)
+- [2026-11-28] Created: content-es/b1/writing/es-section-*.yaml (8) — Spanish B1 writing tasks (4 Section A, 4 Section B essays), targets in the B1 bank
+- [2026-11-28] Created: content-es/b1/comprehension/es-read-b1-*.yaml — 30 Spanish B1 reading sets mirroring French read-b1-* (Spain-adapted; covers all 552 B1 bank words)
+- [2026-11-28] Created: content-es/b1/comprehension/es-listen-b1-*.yaml (19) — Spanish B1 listening sets mirroring French, set in Spain
+- [2026-11-28] Created: content-es/b1/comprehension/es-tcf-b1-*.yaml (6) — Spanish B1 single-paper reading sets with topic vocab decks (exam: tcf kept as the structural tag)
+- [2026-11-28] Created: content-es/b1/audio/es-listen-b1-*.mp3 (19) — Spanish B1 listening audio (Mónica)
+- [2026-11-28] Created: content-es/b1/exam/es-mock-{1..5}.yaml — Spanish B1 level practice mocks mirroring French B1
+- [2026-11-28] Modified: scripts/check_content.py — Spanish B1 comprehension coverage floor 100
+- [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test also covers b1
+- [2026-11-28] Created: content-es/b2/vocab/*.yaml (20 files) — Spanish B2 vocab, 535 cards with IPA, mirroring French B2 decks (incl. the 32 B2 writing target ids)
+- [2026-11-28] Created: content-es/b2/lessons/*.yaml (49 files) — Spanish B2 lessons mirroring French B2 shapes, grammar rewritten for Spanish
+- [2026-11-28] Created: content-es/b2/path.yaml — Spanish B2 path, 28 units mirroring French unlock chain
+- [2026-11-28] Created: content-es/b2/audio/*.mp3 (596 files) — Spanish B2 vocab and listen_type audio (Mónica)
+- [2026-11-28] Created: content-es/b2/speaking/es-section-*.yaml (6) — Spanish B2 speaking topics (3 Section A, 3 Section B)
+- [2026-11-28] Created: content-es/b2/writing/es-section-*.yaml (8) — Spanish B2 writing tasks, targets in the B2 bank
+- [2026-11-28] Modified: scripts/build_vocab_ipa_es.py — IPA exceptions for PIB (spelled out) and the loanword software
+- [2026-11-28] Modified: content-es/b2/vocab/{economie,sciences,technologie}.yaml — regenerated IPA for PIB and software
+- [2026-11-28] Created: content-es/b2/comprehension/es-listen-b2-*.yaml (15) — Spanish B2 listening sets mirroring French listen-b2 (Spain settings)
+- [2026-11-28] Created: content-es/b2/audio/es-listen-b2-*.mp3 (15) — Spanish B2 listening audio (Mónica)
+- [2026-11-28] Created: content-es/b2/comprehension/es-read-b2-*.yaml (20) — Spanish B2 reading sets mirroring French read-b2 (Spain-adapted: SNS, ZBE, ley de extranjería, IMV…; all 535 B2 bank words)
+- [2026-11-28] Created: content-es/b2/exam/es-mock-{1..4}.yaml — Spanish B2 level practice mocks mirroring French B2
+- [2026-11-28] Modified: scripts/check_content.py — Spanish B2 comprehension coverage floor 100
+- [2026-11-28] Modified: tests/test_exam.py — Spanish mock mirror test also covers b2
+- [2026-11-28] Modified: scripts/check_content.py — id-prefix gate now covers comprehension sets, speaking topics, writing tasks and exam blueprints (all DB keys)
+- [2026-11-28] Modified: web/src/screens/Lesson.tsx — typed-answer check treats Spanish ¿ ¡ as optional
+- [2026-11-28] Modified: web/src/screens/Lesson.test.tsx — test for optional ¿ ¡
+- [2026-11-29] Modified: app/lang/__init__.py — packs carry `brand` / `brand_mark` UI strings (TEF Prep 🍁 / DELE Prep 🇪🇸)
+- [2026-11-29] Modified: web/src/{App.tsx,screens/Login.tsx,language.tsx,api.ts} — header, login and page title read the brand from the language pack
+- [2026-11-29] Modified: tests/test_parity.py — every pack must label the same ui strings
+- [2026-11-29] Modified: Dockerfile — strip multi-codepoint phonemes from Piper voice configs (es_ES-davefx crashed piper 2023.11) and smoke-synthesize every voice at build time
+- [2026-11-29] Created: qa/rounds/066-plan.md — Spanish (DELE) instance QA round plan
+- [2026-11-29] Modified: qa/issues/1193-1196,1210-1216,1230-1235,1250-1257 — Added Triage blocks and set status (round 066)
+- [2026-11-29] Modified: app/lang/__init__.py — review_articles, readiness_counts_diplomas fields; ui keys exam/scale/estimate/goal_label (qa 1194, 1252, 1253, 1254)
+- [2026-11-29] Modified: app/speech/vocab_review.py — strip the pack's articles; neutral extraction example (qa 1194, 1196)
+- [2026-11-29] Modified: app/speech/api.py — vocab-review docstring no longer says French (qa 1196)
+- [2026-11-29] Modified: app/speech/prompts/es/examiner.md — Tarea A answers in role, one register (qa 1195)
+- [2026-11-29] Modified: app/assessment/prompts/es/writing_grader.md — wrong-language rule; no B2-target claim (qa 1193, 1253)
+- [2026-11-29] Modified: app/content/personal.py — slugify keeps ñ distinct (qa 1230)
+- [2026-11-29] Modified: app/content/api.py — /content/path returns lesson_titles for prefixed-id packs (qa 1250)
+- [2026-11-29] Modified: app/api/health.py — language.has_lexicon (qa 1251)
+- [2026-11-29] Modified: app/exam/clb.py — pack-aware exam note, band_from_points (qa 1252, 1254)
+- [2026-11-29] Modified: app/exam/api.py — readiness counts diploma attempts for packs that opt in (qa 1254)
+- [2026-11-29] Modified: scripts/check_content.py — flag match_pairs rows sharing right-hand text (qa 1215)
+- [2026-11-29] Modified: content-es/b1/lessons/es-environnement-b1-02.yaml, es-ideas-b1-03.yaml — distinct glosses (qa 1215)
+- [2026-11-29] Modified: content-es/b2/vocab/*.yaml — English tag names (qa 1255)
+- [2026-11-29] Modified: tests/test_lang_backend.py, test_personal_vocab.py, test_progress.py, test_exam.py, test_content_invariants.py — tests for qa 1193-1196, 1215, 1230, 1250, 1252, 1254
+- [2026-11-29] Modified: web/src/screens/Lesson.tsx — closing . ? ! optional in typed answers (qa 1213)
+- [2026-11-29] Modified: web/src/screens/Path.tsx, api.ts — show lesson titles (qa 1250)
+- [2026-11-29] Modified: web/src/Credits.tsx, language.tsx — Lexique credit only with a lexicon (qa 1251)
+- [2026-11-29] Modified: web/src/screens/{Exam,Readiness,Writing,WritingTask,GroupBoard}.tsx — scale/exam wording from the language pack; CEFR level on Spanish writing result (qa 1252, 1253)
+- [2026-11-29] Modified: web/src/screens/Decks.tsx — hide empty Verbs section (qa 1255)
+- [2026-11-29] Modified: web/src/screens/Exam.tsx — wider record inputs (qa 1256)
+- [2026-11-29] Modified: web/src/**/*.test.tsx — tests for qa 1213, 1250, 1251, 1255
+- [2026-11-29] Modified: qa/issues/1193,1194,1195,1196,1213,1215,1230,1250-1256 — status done with Fix lines
+- [2026-11-29] Modified: qa/rounds/066-plan.md — appended round outcomes
+- [2026-11-29] Modified: app/speech/topics.py — Section A framing: stay in role and answer with concrete details (live 7B kept coaching instead; QA 066 / 1195 follow-up)
+- [2026-11-29] Modified: tests/test_speaking_topics.py — Section A framing asserts the answer-in-role rule
+- [2026-11-29] Modified: app/api/auth.py — signup rejects malformed emails ("x" became an account in QA 066); login stays lenient
+- [2026-11-29] Modified: tests/test_auth.py — malformed-email signup test
+- [2026-11-29] Modified: app/content/personal_api.py — personal card pos/gender are closed sets (QA 1235)
+- [2026-11-29] Modified: tests/test_personal_vocab.py — unknown pos/gender rejected
+- [2026-11-29] Modified: qa/issues/1234-*.md, qa/issues/1235-*.md — resolutions
+- [2026-11-29] Created: content-es/a1/writing/es-section-a-form-{course,trip,gym}.yaml — DELE A1 escritas Tarea 1 (fill in a form) tasks
+- [2026-11-29] Modified: content-es/a1/exam/es-dele-{1,2,3}.yaml — writing section is Tarea 1 formulario + Tarea 2 texto breve, as in the real DELE A1
+- [2026-11-29] Modified: tests/test_exam.py — DELE mocks have two writing tasks
+- [2026-11-29] Modified: app/lang/__init__.py, web/src/{api.ts,language.tsx} — `topic_sets` ui label ("TCF" / "Short-text") for the exam: tcf reading sets
+- [2026-11-29] Modified: web/src/screens/{Comprehension,Decks,Deck}.tsx — topic-set group, deck heading and deck title read the pack label instead of "TCF"
+- [2026-11-29] Modified: web/src/screens/Comprehension.test.tsx — the Spanish pack's label shows, no "TCF"
+- [2026-11-29] Modified: content-es/b*/comprehension (6 TCF-twin sets) — titles "TCF · …" → "Textos breves · …"
+- [2026-11-29] Modified: scripts/build_gloss_table.py — collect/write split out with language hooks (skip, form-of, infinitives) so Spanish reuses them; French output unchanged
+- [2026-11-29] Modified: scripts/build_conj_table.py — conjugation() takes a frequency callback and skip tags so Spanish reuses it; French output unchanged
+- [2026-11-29] Created: scripts/build_lexicon_es.py — builds the four Spanish lexicon tables from kaikki.org Spanish + wordfreq
+- [2026-11-29] Created: app/content/data/es_gloss.tsv.gz — English meanings of common Spanish words (Wiktionary)
+- [2026-11-29] Created: app/content/data/es_conj.tsv.gz — present tense of common Spanish verbs (Wiktionary)
+- [2026-11-29] Created: app/content/data/es_forms.tsv.gz — Spanish spelling -> usual pos, frequency, singular, form note
+- [2026-11-29] Created: app/content/data/es_gender.tsv — Spanish noun gender (Wiktionary)
+- [2026-11-29] Modified: app/lang/__init__.py — Lexis dataclass (articles, gender suffixes, persons, pronominal, elision, regular verbs, credit) with French defaults; Spanish pack gets its lexis and lexicon_dir
+- [2026-11-29] Modified: app/content/conjugation.py — present/group driven by the pack's lexis (Spanish -se verbs, no elision, impersonal llover)
+- [2026-11-29] Modified: app/content/lexicon.py — fold keeps the pack's letters (ñ); œ respell and kept-as-typed words come from the pack
+- [2026-11-29] Modified: app/content/enrich.py — articles, gender suffixes and the feminine el from the pack; prompt in prompts/enrich.md sent as "<language> word:"; gender_table() per pack
+- [2026-11-29] Modified: app/content/forms.py — prompt in prompts/forms.md; French tidy rules only where the pack asks for them
+- [2026-11-29] Modified: app/content/personal_api.py — the pack's gender table and plural articles
+- [2026-11-29] Modified: app/content/lookup.py — accent fallback uses lexicon.fold so año keeps its ñ
+- [2026-11-29] Modified: app/api/health.py — language reports its lexicon credit
+- [2026-11-29] Created: app/content/prompts/enrich.md — French enrich prompt moved out of the code, unchanged
+- [2026-11-29] Created: app/content/prompts/forms.md — French forms prompt moved out of the code, unchanged
+- [2026-11-29] Created: app/content/prompts/es/enrich.md — Spanish enrich prompt
+- [2026-11-29] Created: app/content/prompts/es/forms.md — Spanish forms prompt
+- [2026-11-29] Modified: scripts/build_lexicon_es.py — always keep the course's verbs in es_conj; hand-corrected everyday glosses
+- [2026-11-29] Modified: app/content/data/es_conj.tsv.gz — rebuilt with the course's rare verbs (sazonar, deplorar, adolecer)
+- [2026-11-29] Modified: app/content/data/es_gloss.tsv.gz — rebuilt with hand-corrected everyday glosses
+- [2026-11-29] Modified: app/content/data/NOTICE.md — Spanish Wiktionary tables and the wordfreq citation and licences
+- [2026-11-29] Modified: README.md — credits name wordfreq for Spanish
+- [2026-11-29] Modified: web/src/api.ts — Language.lexicon_credit
+- [2026-11-29] Modified: web/src/language.tsx — French fallback credits Lexique
+- [2026-11-29] Modified: web/src/Credits.tsx — footer credits the pack's frequency source (wordfreq for Spanish, QA 1251)
+- [2026-11-29] Modified: web/src/Credits.test.tsx — Spanish footer credits wordfreq, not Lexique
+- [2026-11-29] Created: tests/conftest.py — shared spanish fixture
+- [2026-11-29] Modified: tests/test_lang_backend.py — Spanish reads its own lexicon; a pack without one degrades
+- [2026-11-29] Modified: tests/test_conjugation.py — Spanish present, pronominal, group and course-verb tests
+- [2026-11-29] Modified: tests/test_dictionary.py — Spanish meanings, two-meaning words and gendered entries
+- [2026-11-29] Modified: tests/test_enrich.py — Spanish articles, el agua, suffixes, respell, singular, Spanish prompt; French prompt unchanged
+- [2026-11-29] Modified: tests/test_personal_vocab.py — Spanish preview and from-word
+- [2026-11-29] Modified: tests/test_vocab_extra.py — Spanish forms prompt without French tidy rules
+- [2026-11-29] Modified: CHANGELOG.md — merged slice11-es-lexicon (Spanish My deck lexicon) into feat/spanish-parallel
+- [2026-11-29] Modified: tests/test_speech_integration.py — speech checks run per language (fr + es) from a LANGS table; graded A1/A2 verbatim-recall check; Spanish roundtrip with ñ/¿
+- [2026-11-29] Created: qa/fixtures/speech/{hello-es,hello-es-mexico,broken-es,accent-question-es,graded-a1..b2-es}.wav — Spanish STT fixtures (macOS say, 16 kHz mono)
+- [2026-11-29] Modified: qa/fixtures/speech/README.md — Spanish fixtures table + observed transcripts
+- [2026-11-29] Created: scripts/run_speech_integration.sh — runs the speech integration tests on the box in a throwaway container (not yet run: needs permission)
+- [2026-11-29] Created: bench/voices/{README.md,compare_voices.py,word_voices.py,words.txt,sentences-report.json,word-misses.json} — Spanish Piper voice comparison + licence-checked human-speech sources
+- [2026-11-29] Verified: scripts/run_speech_integration.sh — ran on the box (throwaway container of multilingual-es-app): 15 passed, 1 skipped (fr + es, real Piper + Whisper)
+- [2026-11-30] Created: qa/rounds/067-plan.md — QA round 067 plan (Spanish regression)
+- [2026-11-30] Modified: app/lang/__init__.py, Dockerfile, tests/test_lang_backend.py — Spanish isolated-word voice is es_ES-sharvard-medium (bench: 59/80 words heard vs davefx 52/80); image fetches it
+- [2026-11-30] Created: qa/issues/1280-writing-wrong-language-still-scored-after-1193-fix.md — Round 066 fix for 1193 does not hold: French and English essays still graded as normal Spanish writing
+- [2026-11-30] Created: qa/issues/1281-readiness-band-7-on-target-after-minimal-a1-dele-pass.md — Readiness says "On target" and a "Band 7 goal" after a bare-minimum A1 DELE pass; Band scale never explained
+- [2026-11-30] Created: qa/issues/1282-typed-answer-norm-nfd-and-space-before-period.md — Typed answer check rejects decomposed accents (NFD) and a space before the final period
+- [2026-11-30] Created: qa/issues/1283-path-two-lessons-titled-places-in-town.md — Path lists two different A1 lessons with the identical title "Places in town"
+- [2026-11-30] Created: qa/issues/1284-personal-card-cuando-cuandotilde-still-collide.md — Adding "cuándo" after "cuando" silently returns the old card and drops the new meaning
+- [2026-11-30] Created: qa/issues/1285-a1-level-practice-mocks-require-150-word-essay.md — A1 level-practice mocks end with a 150-250 word argumentative essay (Section B) for a beginner
+- [2026-11-30] Created: qa/issues/1300-my-deck-forms-show-raw-tense-keys-and-only-first-person.md — QA 067 issue 1300
+- [2026-11-30] Created: qa/issues/1301-my-deck-accepts-french-word-maison-as-spanish.md — QA 067 issue 1301
+- [2026-11-30] Created: qa/issues/1302-reload-on-deck-page-returns-raw-json-404.md — QA 067 issue 1302
+- [2026-11-30] Created: qa/issues/1303-mock-points-field-over-25-disables-record-silently.md — QA 067 issue 1303
+- [2026-11-30] Created: qa/issues/1304-writing-task-shows-section-a-badge-and-tef-page-title.md — QA 067 issue 1304
+- [2026-11-30] Created: qa/issues/1305-short-text-label-capitalisation-inconsistent.md — QA 067 issue 1305
+- [2026-11-30] Created: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — QA 067 issue: lookup accepts French words
+- [2026-11-30] Created: qa/issues/1259-personal-card-gender-accepted-on-non-nouns.md — QA 067 issue: gender on verbs
+- [2026-11-30] Created: qa/issues/1260-vocab-forms-verb-tenses-wrong-and-unvalidated.md — QA 067 issue: forms wrong tenses
+- [2026-11-30] Created: qa/issues/1261-lookup-verb-forms-not-lemmatised.md — QA 067 issue: lookup inflected verbs
+- [2026-11-30] Created: qa/issues/1262-lookup-markup-accepted-and-misleading-no-letters-error.md — QA 067 issue: lookup markup
+- [2026-11-30] Modified: qa/issues/1258-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1259-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1260-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1261-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1262-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1280-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1281-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1282-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1283-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1284-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1285-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1300-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1301-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1302-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1303-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1304-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1305-*.md — Triage block and status (round 067)
+- [2026-11-30] Modified: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1260-vocab-forms-verb-tenses-wrong-and-unvalidated.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1280-writing-wrong-language-still-scored-after-1193-fix.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1281-readiness-band-7-on-target-after-minimal-a1-dele-pass.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1301-my-deck-accepts-french-word-maison-as-spanish.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1302-reload-on-deck-page-returns-raw-json-404.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1259-personal-card-gender-accepted-on-non-nouns.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1261-lookup-verb-forms-not-lemmatised.md — critic ruling (deferred)
+- [2026-11-30] Modified: qa/issues/1262-lookup-markup-accepted-and-misleading-no-letters-error.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1282-typed-answer-norm-nfd-and-space-before-period.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1283-path-two-lessons-titled-places-in-town.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1284-personal-card-cuando-cuandotilde-still-collide.md — critic ruling (deferred)
+- [2026-11-30] Modified: qa/issues/1285-a1-level-practice-mocks-require-150-word-essay.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1300-my-deck-forms-show-raw-tense-keys-and-only-first-person.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1303-mock-points-field-over-25-disables-record-silently.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1304-writing-task-shows-section-a-badge-and-tef-page-title.md — critic ruling (validated)
+- [2026-11-30] Modified: qa/issues/1305-short-text-label-capitalisation-inconsistent.md — critic ruling (deferred)
+- [2026-11-30] Modified: app/lang/__init__.py — Lexis.require_known_word flag (Spanish on): QA 1258
+- [2026-11-30] Modified: app/content/enrich.py — Refuse a model-glossed word the lexicon lacks (QA 1258/1301)
+- [2026-11-30] Modified: app/content/prompts/es/enrich.md — Non-Spanish words return an empty entry (QA 1258)
+- [2026-11-30] Modified: tests/test_enrich.py — Spanish unknown-word and French-unchanged tests (QA 1258)
+- [2026-11-30] Modified: app/content/personal_api.py — Headword must be letters only (QA 1262); gender only on a noun (QA 1259)
+- [2026-11-30] Modified: tests/test_personal_vocab.py — Markup/digit headword and gender-on-verb tests (QA 1262, 1259)
+- [2026-11-30] Modified: app/content/forms.py — Spanish forms: readable labels, no compound tenses, keep reflexive pronoun (QA 1260)
+- [2026-11-30] Modified: tests/test_forms.py — Spanish forms tidy tests (QA 1260)
+- [2026-11-30] Modified: app/content/lexicon.py — known_share: how much of a text the lexicon knows (QA 1280)
+- [2026-11-30] Modified: app/assessment/grader.py — Deterministic wrong-language guard: band 1, no model call (QA 1280)
+- [2026-11-30] Modified: tests/test_assessment.py — French/English submissions are band 1; typos still graded (QA 1280)
+- [2026-11-30] Modified: app/main.py — SPA fallback for /vocab/<level>/verbs|tcf/<x> (QA 1302); shell title is the pack brand (QA 1304)
+- [2026-11-30] Modified: tests/test_spa_serving.py — Deep-link deck routes and Spanish shell title tests (QA 1302, 1304)
+- [2026-11-30] Modified: content-es/a1/lessons/es-directions-02.yaml — Retitle to 'Where is it?' (QA 1283)
+- [2026-11-30] Modified: content-es/a1/exam/es-mock-1.yaml — A1 practice mock: short second writing task, 25 min (QA 1285)
+- [2026-11-30] Modified: content-es/a1/exam/es-mock-2.yaml — A1 practice mock: short second writing task, 25 min (QA 1285)
+- [2026-11-30] Modified: content-es/a1/exam/es-mock-3.yaml — A1 practice mock: short second writing task, 25 min (QA 1285)
+- [2026-11-30] Modified: tests/test_content_invariants.py — Unique Spanish lesson titles; short A1 mock writing (QA 1283, 1285)
+- [2026-11-30] Modified: web/src/screens/Lesson.tsx — norm: NFC and trim after punctuation strip (QA 1282)
+- [2026-11-30] Modified: web/src/screens/Lesson.test.tsx — norm test (QA 1282)
+- [2026-11-30] Modified: web/src/screens/Exam.tsx — Hint why Record is disabled (QA 1303)
+- [2026-11-30] Modified: web/src/screens/Exam.test.tsx — Out-of-range points hint test (QA 1303)
+- [2026-11-30] Modified: web/src/screens/Readiness.tsx — DELE wording: explain Band, no on-target verdict (QA 1281)
+- [2026-11-30] Created:: web/src/screens/Readiness.test.tsx — Readiness French vs DELE copy tests (QA 1281)
+- [2026-11-30] Modified: web/src/screens/WritingTask.tsx — No TEF Section pill in the DELE app (QA 1304)
+- [2026-11-30] Modified: web/src/screens/Writing.tsx — Plain short/argumentative group labels in the DELE app (QA 1304)
+- [2026-11-30] Modified: web/src/screens/WordDetail.tsx — Wider forms label column (QA 1300)
+- [2026-11-30] Modified: qa/issues/ — round 067 fixed issues set to done with Fix lines
+- [2026-11-30] Modified: qa/rounds/067-plan.md — appended round 067 Outcomes
+- [2026-11-30] Modified: app/assessment/grader.py, tests/test_assessment.py — Spanish wrong-language cutoff 0.4 → 0.5: a French email scoring 0.41 still reached the grader (QA 1280 follow-up)
+- [2026-11-30] Created: qa/issues/{1261,1284,1305}-*.md, Modified: qa/rounds/067-plan.md — round 067 deferred issues and outcomes
+- [2026-11-30] Modified: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — post-deploy check: maison/house still pass the lexicon guard (frequent in Spanish text); stricter rule rejected (would refuse 107 course words)
+- [2026-11-30] Created: tests/test_language_separation.py — each language keeps its own deck set: no shared content ids or audio files between packs, prefixed packs' ids all carry their prefix
+- [2026-11-30] Renamed: content-es/*/vocab/*.yaml (91 files) — Spanish deck files get es- prefixed Spanish names (animals.yaml → es-animales.yaml); Modified: tests/test_language_separation.py — deck file names may not be shared between packs and carry the pack prefix

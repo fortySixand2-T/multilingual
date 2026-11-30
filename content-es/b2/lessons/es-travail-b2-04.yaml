@@ -1,0 +1,73 @@
+id: es-travail-b2-04
+title: "Labour relations"
+grammar_point: "la consecuencia: así que / de modo que + indicativo"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_falta_de_personal, es_sobrecarga_de_trabajo, es_conciliacion_laboral, es_igualdad_salarial, es_techo_de_cristal, es_precarizacion, es_uberizacion, es_subcontratista, es_polivalencia, es_retencion_de_talento, es_rotacion_de_personal, es_clima_laboral, es_medicina_del_trabajo, es_accidente_laboral, es_conflicto_laboral, es_negociacion_colectiva, es_huelga]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["la falta de personal", "understaffing"]
+      - ["la sobrecarga de trabajo", "work overload"]
+      - ["la rotación de personal", "staff turnover"]
+      - ["la retención de talento", "staff retention"]
+      - ["el clima laboral", "workplace atmosphere"]
+
+  - id: es-travail-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["la igualdad salarial", "equal pay"]
+      - ["el techo de cristal", "glass ceiling"]
+      - ["la precarización", "growing job insecurity"]
+      - ["la uberización", "gig-economy shift"]
+      - ["la polivalencia", "versatility"]
+
+  - id: es-travail-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["la negociación colectiva", "collective bargaining"]
+      - ["la huelga", "strike"]
+      - ["el conflicto laboral", "labour dispute"]
+      - ["el accidente laboral", "workplace accident"]
+      - ["la medicina del trabajo", "occupational health"]
+
+  - id: es-travail-b2-04.e4
+    type: mcq
+    prompt: "“la conciliación laboral” means…"
+    options: ["work-life balance", "a labour tribunal", "a union contract"]
+    answer: "work-life balance"
+    explain: "la conciliación laboral (y familiar) = balancing work and family life."
+
+  - id: es-travail-b2-04.e5
+    type: mcq
+    prompt: "“El equipo tiene falta de personal, ___ los plazos se alargan.”"
+    options: ["así que", "aunque", "con tal de que"]
+    answer: "así que"
+    explain: "así que / de modo que + indicativo states an actual consequence."
+
+  - id: es-travail-b2-04.e6
+    type: word_bank
+    prompt: "Build: “the employees went on strike”"
+    tokens: ["Los", "empleados", "se", "declararon", "en", "huelga", "declaren"]
+    answer: ["Los", "empleados", "se", "declararon", "en", "huelga"]
+
+  - id: es-travail-b2-04.e7
+    type: translate
+    prompt: "Translate: “the glass ceiling”"
+    answer: "el techo de cristal"
+    accept: ["techo de cristal"]
+
+  - id: es-travail-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/uberizacion-es.mp3
+    answer: "uberización"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["el subcontratista", "subcontractor"]
+      - ["la falta de personal", "understaffing"]
+      - ["la sobrecarga de trabajo", "work overload"]

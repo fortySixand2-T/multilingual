@@ -1,0 +1,157 @@
+- id: es_obligacion
+  es: la obligación
+  ipa: la obligaˈθjon
+  en: obligation
+  gender: f
+  pos: noun
+  tags: [rights]
+
+- id: es_recurso
+  es: el recurso
+  ipa: el reˈkuɾso
+  en: "appeal (legal recourse)"
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_multa
+  es: la multa
+  ipa: la ˈmulta
+  en: "fine, ticket"
+  gender: f
+  pos: noun
+  tags: [rights]
+
+- id: es_infraccion
+  es: la infracción
+  ipa: la infɾakˈθjon
+  en: "offence, violation"
+  gender: f
+  pos: noun
+  tags: [rights]
+
+- id: es_litigio
+  es: el litigio
+  ipa: el liˈtixjo
+  en: legal dispute
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_mediacion
+  es: la mediación
+  ipa: la medjaˈθjon
+  en: mediation
+  gender: f
+  pos: noun
+  tags: [rights]
+
+- id: es_arbitraje
+  es: el arbitraje
+  ipa: el aɾbiˈtɾaxe
+  en: arbitration
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_clausula
+  es: la cláusula
+  ipa: la ˈklawsula
+  en: clause
+  gender: f
+  pos: noun
+  tags: [rights]
+
+- id: es_rescision
+  es: la rescisión
+  ipa: la resθiˈsjon
+  en: "termination (of a contract)"
+  gender: f
+  pos: noun
+  tags: [rights]
+
+- id: es_preaviso
+  es: el preaviso
+  ipa: el pɾeaˈbiso
+  en: "notice (period)"
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_justificante
+  es: el justificante
+  ipa: el xustifiˈkante
+  en: "proof, certificate (Latin America: el comprobante)"
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_certificado
+  es: el certificado
+  ipa: el θeɾtifiˈkado
+  en: certificate
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_notario
+  es: el notario
+  ipa: el noˈtaɾjo
+  en: "notary (la notaria)"
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_poder_notarial
+  es: el poder notarial
+  ipa: el poˈdeɾ notaˈɾjal
+  en: power of attorney
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_consentimiento
+  es: el consentimiento
+  ipa: el konsentiˈmjento
+  en: consent
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_confidencialidad
+  es: la confidencialidad
+  ipa: la konfidenθjaliˈdad
+  en: confidentiality
+  gender: f
+  pos: noun
+  tags: [rights]
+
+- id: es_reclamacion
+  es: la reclamación
+  ipa: la reklamaˈθjon
+  en: "claim, formal complaint"
+  gender: f
+  pos: noun
+  tags: [rights]
+
+- id: es_plazo
+  es: el plazo
+  ipa: el ˈplaθo
+  en: "deadline, time limit"
+  gender: m
+  pos: noun
+  tags: [rights]
+
+- id: es_notificar
+  es: notificar
+  ipa: notifiˈkaɾ
+  en: "to notify, to report"
+  pos: verb
+  tags: [rights]
+
+- id: es_presentar_una_queja
+  es: presentar una queja
+  ipa: pɾesenˈtaɾ ˈuna ˈkexa
+  en: to file a complaint
+  pos: phrase
+  tags: [rights]

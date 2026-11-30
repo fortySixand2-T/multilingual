@@ -1,0 +1,39 @@
+id: es-economie-b2-03
+title: "Debt, regret & reproach"
+grammar_point: "el reproche y el arrepentimiento: debería haber / tendría que haber + participio"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [es_endeudamiento, es_rentabilidad, es_mano_de_obra, es_exportacion, es_importacion, es_lucro]
+pass_threshold: 8.0
+exercises:
+  - id: es-economie-b2-03.e1
+    type: mcq
+    prompt: "“El Estado ___ apoyado a la mano de obra local.” (…should have supported the local workforce.)"
+    options: ["debería haber", "ha debido", "deberá"]
+    answer: "debería haber"
+    explain: "debería haber / tendría que haber + participio = should have (a reproach about the past)."
+
+  - id: es-economie-b2-03.e2
+    type: translate
+    prompt: "Translate: “profit (gain)”"
+    answer: "el lucro"
+    accept: ["lucro"]
+
+  - id: es-economie-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/exportacion-es.mp3
+    answer: "exportación"
+    prompt: "Type the word you hear."
+
+  - id: es-economie-b2-03.e4
+    type: word_bank
+    prompt: "Build: “We should have reduced our debt.”"
+    tokens: ["Tendríamos", "que", "haber", "reducido", "nuestro", "endeudamiento", "tenemos"]
+    answer: ["Tendríamos", "que", "haber", "reducido", "nuestro", "endeudamiento"]
+
+  - id: es-economie-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["la rentabilidad", "profitability"]
+      - ["la importación", "import"]
+      - ["la mano de obra", "workforce"]

@@ -1,0 +1,39 @@
+id: es-read-a2-un-voyage-a-quebec
+level: a2
+skill: reading
+title: "Un viaje a Andorra"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Para las vacaciones preparamos un itinerario. Cruzamos la frontera de Andorra y
+  paramos en la aduana. Nuestra estancia dura una semana. Un guía nos va a mostrar el
+  casco antiguo y la iglesia. No vamos a volar: vamos en coche. Compro un pequeño recuerdo
+  para mi madre; quiero recordar este viaje.
+  En nuestro barrio, todo está cerca: Correos, la biblioteca, el ayuntamiento, el
+  mercado y la panadería. La comisaría está al lado del colegio, y el quiosco, enfrente
+  del parque. También hay un museo pequeño en el centro.
+questions:
+  - id: es-read-a2-un-voyage-a-quebec.q1
+    prompt: "¿Cuánto dura la estancia?"
+    options:
+      - "Una semana"
+      - "Dos días"
+      - "Un mes"
+    answer: "Una semana"
+    explain: "« Nuestra estancia dura una semana. »"
+  - id: es-read-a2-un-voyage-a-quebec.q2
+    prompt: "¿Qué va a mostrar el guía?"
+    options:
+      - "El casco antiguo y la iglesia"
+      - "La aduana"
+      - "La biblioteca"
+    answer: "El casco antiguo y la iglesia"
+    explain: "« Un guía nos va a mostrar el casco antiguo y la iglesia. »"
+  - id: es-read-a2-un-voyage-a-quebec.q3
+    prompt: "¿Qué está al lado del colegio?"
+    options:
+      - "La comisaría"
+      - "Correos"
+      - "La panadería"
+    answer: "La comisaría"
+    explain: "« La comisaría está al lado del colegio »."

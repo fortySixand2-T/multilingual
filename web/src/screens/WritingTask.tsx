@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api, WritingFeedback, WritingGrade, WritingTaskSummary } from "../api";
+import { useLanguage } from "../language";
 
 function clbColor(clb: number): string {
   if (clb >= 7) return "var(--green)";
@@ -15,6 +16,7 @@ export default function WritingTask() {
   const [grade, setGrade] = useState<WritingGrade | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const { ui } = useLanguage();
 
   useEffect(() => {
     api.writingTask(id).then(setTask).catch((e) => setError(e.message));
@@ -51,7 +53,7 @@ export default function WritingTask() {
     <div>
       <div className="btn-row" style={{ justifyContent: "space-between", alignItems: "center" }}>
         <h2 style={{ margin: 0 }}>{task.title}</h2>
-        <span className="pill">Section {task.section}</span>
+        {ui.goal_label && <span className="pill">Section {task.section}</span>}
       </div>
 
       <div className="card" style={{ whiteSpace: "pre-wrap", marginTop: 12 }}>{task.prompt}</div>
@@ -70,7 +72,7 @@ export default function WritingTask() {
         style={{ marginTop: 14, minHeight: 200, resize: "vertical", fontFamily: "inherit" }}
         value={text}
         onChange={(e) => setText(e.target.value)}
-        placeholder="Écrivez votre réponse ici…"
+        placeholder={ui.answer_here}
       />
 
       <div className="btn-row" style={{ justifyContent: "space-between", marginTop: 8 }}>
@@ -93,6 +95,9 @@ export default function WritingTask() {
   );
 }
 
+// The 1-12 band, read as the CEFR level it is aligned to (see the grader prompt).
+const CEFR = ["A1", "A1", "A1", "A2", "B1", "B1", "B2", "B2", "C1", "C1", "C2", "C2"];
+
 function Feedback({
   task,
   grade,
@@ -104,13 +109,16 @@ function Feedback({
   feedback: WritingFeedback;
   onEdit: () => void;
 }) {
+  const { ui } = useLanguage();
   const clb = feedback.clb_estimate;
   return (
     <div>
       <div className="card center stack">
         <div style={{ fontSize: 14 }} className="muted">Estimated level</div>
-        <div style={{ fontSize: 44, fontWeight: 800, color: clbColor(clb) }}>CLB {clb}</div>
-        <div className="muted">{clb >= 7 ? "≈ B2 — target reached 🎯" : "target: CLB 7 (≈ B2)"}</div>
+        <div style={{ fontSize: 44, fontWeight: 800, color: clbColor(clb) }}>{ui.scale} {clb}</div>
+        <div className="muted">
+          {!ui.goal_label ? `≈ ${CEFR[clb - 1]}` : clb >= 7 ? "≈ B2 — target reached 🎯" : ui.goal_label}
+        </div>
         <div className="btn-row center" style={{ justifyContent: "center" }}>
           <span className="pill">{grade.word_count} words</span>
           {grade.meets_min_words === false && <span className="pill" style={{ color: "var(--coral)" }}>below min length</span>}

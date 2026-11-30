@@ -1,0 +1,281 @@
+- id: es_emprendimiento
+  es: el emprendimiento
+  ipa: el empɾendiˈmjento
+  en: entrepreneurship
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_gestion
+  es: la gestión
+  ipa: la xesˈtjon
+  en: management
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_captacion_de_talento
+  es: la captación de talento
+  ipa: la kaptaˈθjon de taˈlento
+  en: "talent acquisition, recruitment"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_cualificacion
+  es: la cualificación
+  ipa: la kwalifikaˈθjon
+  en: "qualification (Latin America: la calificación)"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_penosidad
+  es: la penosidad
+  ipa: la penosiˈdad
+  en: "hardship (of a job)"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_acoso_laboral
+  es: el acoso laboral
+  ipa: el aˈkoso laboˈɾal
+  en: workplace harassment
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_reconocimiento
+  es: el reconocimiento
+  ipa: el rekonoθiˈmjento
+  en: recognition
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_flexibilidad
+  es: la flexibilidad
+  ipa: la fleksibiliˈdad
+  en: flexibility
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_competitividad
+  es: la competitividad
+  ipa: la kompetitibiˈdad
+  en: competitiveness
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_gratificacion
+  es: la gratificación
+  ipa: la gɾatifikaˈθjon
+  en: bonus
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_excedencia
+  es: la excedencia
+  ipa: la eksθeˈdenθja
+  en: "leave of absence (from a job)"
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_escasez
+  es: la escasez
+  ipa: la eskaˈseθ
+  en: shortage
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_recualificacion
+  es: la recualificación
+  ipa: la rekwalifikaˈθjon
+  en: reskilling
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_absentismo
+  es: el absentismo
+  ipa: el absenˈtismo
+  en: "absenteeism (Latin America: el ausentismo)"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_rendimiento
+  es: el rendimiento
+  ipa: el rendiˈmjento
+  en: "output, performance, yield"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_directivo
+  es: el directivo
+  ipa: el diɾekˈtibo
+  en: executive
+  gender: mf
+  fem: la directiva
+  fem_ipa: la diɾekˈtiba
+  pos: noun
+  tags: [work]
+
+- id: es_movilidad_laboral
+  es: la movilidad laboral
+  ipa: la mobiliˈdad laboˈɾal
+  en: job mobility
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_sindicalismo
+  es: el sindicalismo
+  ipa: el sindikaˈlismo
+  en: trade unionism
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_falta_de_personal
+  es: la falta de personal
+  ipa: la ˈfalta de peɾsoˈnal
+  en: understaffing
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_sobrecarga_de_trabajo
+  es: la sobrecarga de trabajo
+  ipa: la sobɾeˈkaɾga de tɾaˈbaxo
+  en: work overload
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_conciliacion_laboral
+  es: la conciliación laboral
+  ipa: la konθiljaˈθjon laboˈɾal
+  en: work-life balance
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_igualdad_salarial
+  es: la igualdad salarial
+  ipa: la igwalˈdad salaˈɾjal
+  en: equal pay
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_techo_de_cristal
+  es: el techo de cristal
+  ipa: el ˈtetʃo de kɾisˈtal
+  en: "glass ceiling (Latin America: el techo de vidrio)"
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_precarizacion
+  es: la precarización
+  ipa: la pɾekaɾiθaˈθjon
+  en: growing job insecurity
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_uberizacion
+  es: la uberización
+  ipa: la ubeɾiθaˈθjon
+  en: gig-economy shift
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_subcontratista
+  es: el subcontratista
+  ipa: el subkontɾaˈtista
+  en: subcontractor
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_polivalencia
+  es: la polivalencia
+  ipa: la polibaˈlenθja
+  en: versatility
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_retencion_de_talento
+  es: la retención de talento
+  ipa: la retenˈθjon de taˈlento
+  en: staff retention
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_rotacion_de_personal
+  es: la rotación de personal
+  ipa: la rotaˈθjon de peɾsoˈnal
+  en: staff turnover
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_clima_laboral
+  es: el clima laboral
+  ipa: el ˈklima laboˈɾal
+  en: workplace atmosphere
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_medicina_del_trabajo
+  es: la medicina del trabajo
+  ipa: la mediˈθina del tɾaˈbaxo
+  en: occupational health
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_accidente_laboral
+  es: el accidente laboral
+  ipa: el akθiˈdente laboˈɾal
+  en: workplace accident
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_conflicto_laboral
+  es: el conflicto laboral
+  ipa: el konˈflikto laboˈɾal
+  en: labour dispute
+  gender: m
+  pos: noun
+  tags: [work]
+
+- id: es_negociacion_colectiva
+  es: la negociación colectiva
+  ipa: la negoθjaˈθjon kolekˈtiba
+  en: collective bargaining
+  gender: f
+  pos: noun
+  tags: [work]
+
+- id: es_huelga
+  es: la huelga
+  ipa: la ˈwelga
+  en: strike
+  gender: f
+  pos: noun
+  tags: [work]

@@ -1,0 +1,142 @@
+- id: es_proyecto
+  es: el proyecto
+  ipa: el pɾoˈʝekto
+  en: "project, plan"
+  gender: m
+  pos: noun
+  tags: [future]
+
+- id: es_futuro
+  es: el futuro
+  ipa: el fuˈtuɾo
+  en: future
+  gender: m
+  pos: noun
+  tags: [future]
+
+- id: es_meta
+  es: la meta
+  ipa: la ˈmeta
+  en: goal
+  gender: f
+  pos: noun
+  tags: [future]
+
+- id: es_ambicion
+  es: la ambición
+  ipa: la ambiˈθjon
+  en: ambition
+  gender: f
+  pos: noun
+  tags: [future]
+
+- id: es_exito
+  es: el éxito
+  ipa: el ˈeksito
+  en: success
+  gender: m
+  pos: noun
+  tags: [future]
+
+- id: es_fracaso
+  es: el fracaso
+  ipa: el fɾaˈkaso
+  en: failure
+  gender: m
+  pos: noun
+  tags: [future]
+
+- id: es_reto
+  es: el reto
+  ipa: el ˈreto
+  en: "challenge (Latin America: el desafío)"
+  gender: m
+  pos: noun
+  tags: [future]
+
+- id: es_etapa
+  es: la etapa
+  ipa: la eˈtapa
+  en: "stage, step"
+  gender: f
+  pos: noun
+  tags: [future]
+
+- id: es_decision
+  es: la decisión
+  ipa: la deθiˈsjon
+  en: decision
+  gender: f
+  pos: noun
+  tags: [future]
+
+- id: es_giro
+  es: el giro
+  ipa: el ˈxiɾo
+  en: "turn, change of direction (dar un giro = to change course)"
+  gender: m
+  pos: noun
+  tags: [future]
+
+- id: es_oportunidad
+  es: la oportunidad
+  ipa: la opoɾtuniˈdad
+  en: opportunity
+  gender: f
+  pos: noun
+  tags: [future]
+
+- id: es_lograr
+  es: lograr
+  ipa: loˈgɾaɾ
+  en: "to achieve, to manage to"
+  pos: verb
+  tags: [future]
+
+- id: es_planificacion
+  es: la planificación
+  ipa: la planifikaˈθjon
+  en: planning
+  gender: f
+  pos: noun
+  tags: [plans]
+
+- id: es_motivacion
+  es: la motivación
+  ipa: la motibaˈθjon
+  en: motivation
+  gender: f
+  pos: noun
+  tags: [plans]
+
+- id: es_constancia
+  es: la constancia
+  ipa: la konsˈtanθja
+  en: "perseverance, steadiness"
+  gender: f
+  pos: noun
+  tags: [plans]
+
+- id: es_obstaculo
+  es: el obstáculo
+  ipa: el obsˈtakulo
+  en: obstacle
+  gender: m
+  pos: noun
+  tags: [plans]
+
+- id: es_progreso
+  es: el progreso
+  ipa: el pɾoˈgɾeso
+  en: progress
+  gender: m
+  pos: noun
+  tags: [plans]
+
+- id: es_prioridad
+  es: la prioridad
+  ipa: la pɾjoɾiˈdad
+  en: priority
+  gender: f
+  pos: noun
+  tags: [plans]

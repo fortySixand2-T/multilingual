@@ -1,0 +1,39 @@
+id: es-alimentation-b2-01
+title: "Farming & condition"
+grammar_point: "la condición: siempre que / con tal de que + subjuntivo"
+grammar_category: "Subjunctive"
+est_minutes: 7
+new_vocab: [es_agricultura, es_agricultor, es_ganaderia, es_cosecha, es_fertilizante, es_ecologico]
+pass_threshold: 8.0
+exercises:
+  - id: es-alimentation-b2-01.e1
+    type: mcq
+    prompt: "“Podemos alimentar al planeta siempre que la agricultura ___ más sostenible.” (…provided that agriculture becomes more sustainable.)"
+    options: ["sea", "es", "será"]
+    answer: "sea"
+    explain: "siempre que (= provided that) + subjuntivo: siempre que sea. With the indicative, siempre que means whenever."
+
+  - id: es-alimentation-b2-01.e2
+    type: translate
+    prompt: "Translate: “a farmer”"
+    answer: "el agricultor"
+    accept: ["agricultor", "un agricultor", "la agricultora"]
+
+  - id: es-alimentation-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/agricultura-es.mp3
+    answer: "agricultura"
+    prompt: "Type the word you hear."
+
+  - id: es-alimentation-b2-01.e4
+    type: word_bank
+    prompt: "Build: “I'll buy organic provided that it stays affordable.”"
+    tokens: ["Compraré", "ecológico", "con", "tal", "de", "que", "siga", "siendo", "asequible", "sigue"]
+    answer: ["Compraré", "ecológico", "con", "tal", "de", "que", "siga", "siendo", "asequible"]
+
+  - id: es-alimentation-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["la ganadería", "livestock farming"]
+      - ["la cosecha", "harvest"]
+      - ["el fertilizante", "fertilizer"]

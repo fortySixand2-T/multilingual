@@ -1,0 +1,11 @@
+id: es-write-b-opinion
+level: a1
+section: B
+title: "Dar tu opinión"
+min_words: 150
+max_words: 250
+prompt: |
+  Algunas personas piensan que es importante aprender una segunda lengua.
+  ¿Estás de acuerdo? Da tu opinión y justifícala con ejemplos concretos de tu
+  experiencia.
+target_vocab: [es_semana, es_dia, es_hora]

@@ -11,6 +11,7 @@ import io
 import logging
 
 from app.ai.interfaces import Transcript
+from app.lang import current_pack
 
 log = logging.getLogger(__name__)
 
@@ -40,9 +41,10 @@ class FasterWhisperAdapter:
     def _warm_up(self) -> None:
         import numpy as np
 
-        # vad_filter off, or the silence is stripped and nothing is actually decoded
+        # vad_filter off, or the silence is stripped and nothing is actually decoded;
+        # decoded in the pack's language, the one every learner turn will use
         segments, _ = self._model.transcribe(
-            np.zeros(16000, dtype=np.float32), language="fr", vad_filter=False
+            np.zeros(16000, dtype=np.float32), language=current_pack().code, vad_filter=False
         )
         list(segments)
 

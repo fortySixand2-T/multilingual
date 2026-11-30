@@ -1,0 +1,41 @@
+- id: es_de_este_modo
+  es: de este modo
+  ipa: de ˈeste ˈmodo
+  en: "in this way, thus"
+  pos: adverb
+  tags: [connectors]
+
+- id: es_sin_embargo
+  es: sin embargo
+  ipa: sin emˈbaɾgo
+  en: "however, and yet"
+  pos: adverb
+  tags: [connectors]
+
+- id: es_no_obstante
+  es: no obstante
+  ipa: no obsˈtante
+  en: "nevertheless, however (formal)"
+  pos: adverb
+  tags: [connectors]
+
+- id: es_por_lo_tanto
+  es: por lo tanto
+  ipa: poɾ lo ˈtanto
+  en: "so, therefore"
+  pos: adverb
+  tags: [connectors]
+
+- id: es_tanto
+  es: tanto
+  ipa: ˈtanto
+  en: "so much, so many (tanto/a/os/as + noun)"
+  pos: adverb
+  tags: [connectors]
+
+- id: es_tanto_como
+  es: tanto como
+  ipa: ˈtanto ˈkomo
+  en: "as much as (tanto … como = as … as)"
+  pos: adverb
+  tags: [connectors]

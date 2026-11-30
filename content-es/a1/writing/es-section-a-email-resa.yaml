@@ -1,0 +1,11 @@
+id: es-write-a-email-resa
+level: a1
+section: A
+title: "Reservar una mesa"
+min_words: 40
+max_words: 100
+prompt: |
+  Quieres reservar una mesa en un restaurante para el sábado por la noche.
+  Escribe un correo corto al restaurante: indica el día, la hora y el número de
+  personas, y haz una pregunta (por ejemplo, sobre el menú o el precio).
+target_vocab: [es_reserva, es_mesa, es_menu, es_sabado, es_noche, es_precio]

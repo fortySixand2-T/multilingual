@@ -47,7 +47,15 @@ def test_spa_route_colliding_with_api_prefix_serves_shell(tmp_path):
     # refresh of one of these must still serve the app shell, not a bogus API
     # 404 — regression guard for QA issue 740.
     client = TestClient(create_app(web_dist=_fake_dist(tmp_path)))
-    for path in ("/vocab", "/vocab/b1/food", "/comprehension", "/comprehension/set-1", "/exam"):
+    for path in (
+        "/vocab",
+        "/vocab/b1/food",
+        "/vocab/a1/verbs/irregular",
+        "/vocab/b1/tcf/consumo",
+        "/comprehension",
+        "/comprehension/set-1",
+        "/exam",
+    ):
         res = client.get(path)
         assert res.status_code == 200, path
         assert res.headers["content-type"].startswith("text/html")
@@ -76,3 +84,11 @@ def test_hashed_assets_are_immutable(tmp_path):
     res = client.get("/assets/app.js")
     assert res.status_code == 200
     assert res.headers.get("cache-control") == "public, max-age=31536000, immutable"
+
+
+def test_shell_title_is_the_deployments_brand_from_first_paint(tmp_path, spanish):
+    # QA 1304: the built index.html says "TEF Prep"; a Spanish tab must not.
+    (tmp_path / "assets").mkdir()
+    (tmp_path / "index.html").write_text("<!doctype html><title>TEF Prep</title>")
+    res = TestClient(create_app(web_dist=tmp_path)).get("/path")
+    assert "<title>DELE Prep</title>" in res.text

@@ -1,0 +1,55 @@
+id: es-listen-b1-vos-droits-au-travail
+level: b1
+skill: listening
+title: "Sus derechos en el trabajo"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-vos-droits-au-travail.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Sus derechos en el trabajo, con el asesor Lucas Fernández. Lucas, me ofrecen un
+  traslado. ¿Debo aceptar? Revise primero su convenio colectivo: dice lo que le
+  pueden imponer y lo que no. Mire también su antigüedad, porque rara vez le sigue
+  tal cual. ¿Y si me niego? Una negativa no es una dimisión. Cuidado: dimitir le
+  deja sin subsidio de desempleo del SEPE, mientras que un despido, no. Es la
+  diferencia que la gente descubre demasiado tarde. Lea también cada cláusula del
+  contrato y respete siempre el preaviso. ¿Qué negociar, entonces? No solo la
+  remuneración. Los beneficios sociales, el horario flexible y el permiso parental a
+  veces valen más. ¿Y las horas extra? Se pagan o se compensan con descanso;
+  compruebe cuál de las dos se aplica en su empresa. Un puesto evoluciona, y una
+  empresa no puede prometer mantenerlo sin cambiar nada. Una empresa que habla sin
+  parar de productividad pero olvida sus cotizaciones merece una pregunta directa.
+  Hágala por escrito. Si no hay respuesta, el sindicato puede proponer una
+  mediación y, como último recurso, presentar una queja ante la Inspección de
+  Trabajo o una reclamación en el juzgado.
+questions:
+  - id: es-listen-b1-vos-droits-au-travail.q1
+    prompt: "¿Qué hay que revisar primero antes de aceptar un traslado?"
+    options:
+      - "El convenio colectivo, que dice lo que se puede imponer"
+      - "El importe de las horas extra"
+      - "La fecha del próximo permiso parental"
+    answer: "El convenio colectivo, que dice lo que se puede imponer"
+    explain: "« Revise primero su convenio colectivo: dice lo que le pueden imponer y lo que no »."
+  - id: es-listen-b1-vos-droits-au-travail.q2
+    prompt: "¿Qué diferencia subraya Lucas entre dimisión y despido?"
+    options:
+      - "Dimitir deja sin subsidio de desempleo, un despido no"
+      - "Los dos dan derecho al subsidio de desempleo"
+      - "Un despido hace perder toda la antigüedad"
+    answer: "Dimitir deja sin subsidio de desempleo, un despido no"
+    explain: "« dimitir le deja sin subsidio de desempleo del SEPE, mientras que un despido, no »."
+  - id: es-listen-b1-vos-droits-au-travail.q3
+    prompt: "¿Qué aconseja negociar, además de la remuneración?"
+    options:
+      - "Los beneficios sociales, el horario flexible y el permiso parental"
+      - "Solo la antigüedad"
+      - "Solo la duración del traslado"
+    answer: "Los beneficios sociales, el horario flexible y el permiso parental"
+    explain: "« Los beneficios sociales, el horario flexible y el permiso parental a veces valen más »."
+  - id: es-listen-b1-vos-droits-au-travail.q4
+    prompt: "¿Cómo hay que hacer la pregunta a una empresa que olvida sus cotizaciones?"
+    options: ["Por escrito", "Solo por teléfono", "A través de un compañero"]
+    answer: "Por escrito"
+    explain: "« merece una pregunta directa. Hágala por escrito »."

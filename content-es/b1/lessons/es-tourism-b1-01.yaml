@@ -1,0 +1,78 @@
+id: es-tourism-b1-01
+title: "Travel & accommodation"
+grammar_point: "ir a + infinitivo: voy a alojarme…"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [es_albergue, es_casa_rural, es_crucero, es_visita_guiada, es_escala, es_desfase_horario, es_equipaje, es_embarque, es_escapada, es_cambio_de_aires, es_alojamiento, es_alquiler_de_coches, es_seguro_de_viaje, es_oficina_de_turismo, es_atraccion, es_mirador, es_temporada_alta, es_fuera_de_temporada, es_cancelacion, es_alojarse]
+pass_threshold: 8.0
+exercises:
+  - id: es-tourism-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["el albergue", "hostel"]
+      - ["la casa rural", "country guest house"]
+      - ["el crucero", "cruise"]
+      - ["la visita guiada", "guided tour"]
+      - ["la escala", "stopover"]
+
+  - id: es-tourism-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["el desfase horario", "jet lag"]
+      - ["el equipaje", "luggage"]
+      - ["el embarque", "boarding"]
+      - ["la escapada", "getaway"]
+      - ["el cambio de aires", "change of scenery"]
+
+  - id: es-tourism-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["el alojamiento", "accommodation"]
+      - ["el alquiler de coches", "car hire"]
+      - ["el seguro de viaje", "travel insurance"]
+      - ["la oficina de turismo", "tourist office"]
+      - ["la atracción", "attraction"]
+
+  - id: es-tourism-b1-01.e4
+    type: mcq
+    prompt: "“Este verano ___ a alojarme en un albergue.”"
+    options: ["voy", "iré", "vaya"]
+    answer: "voy"
+    explain: "ir a + infinitive = the near future: voy a alojarme. alojarse = to stay."
+
+  - id: es-tourism-b1-01.e5
+    type: mcq
+    prompt: "“Viajamos fuera de ___: es más barato.”"
+    options: ["temporada", "mirador", "cancelación"]
+    answer: "temporada"
+    explain: "fuera de temporada = off-season; la temporada alta = high season."
+
+  - id: es-tourism-b1-01.e6
+    type: word_bank
+    prompt: "Build: “We are going to see the viewpoint.”"
+    tokens: ["Vamos", "a", "ver", "el", "mirador", "iremos"]
+    answer: ["Vamos", "a", "ver", "el", "mirador"]
+
+  - id: es-tourism-b1-01.e7
+    type: translate
+    prompt: "Translate: “the cancellation”"
+    answer: "la cancelación"
+    accept: ["cancelación"]
+
+  - id: es-tourism-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/equipaje-es.mp3
+    answer: "equipaje"
+    prompt: "Type the word you hear."
+
+  - id: es-tourism-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["alojarse", "to stay"]
+
+  - id: es-tourism-b1-01.e10
+    type: match_pairs
+    pairs:
+      - ["el mirador", "lookout"]
+      - ["la temporada alta", "high season"]
+      - ["la cancelación", "cancellation"]

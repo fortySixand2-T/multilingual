@@ -1,0 +1,23 @@
+id: es-speak-b1-a-formacion
+level: b1
+section: A
+title: "Inscribirse en un curso de formación"
+prompt: |
+  Quieres inscribirte en un curso de formación profesional. Llamas al centro
+  para obtener la información necesaria antes de decidirte.
+points:
+  - "la inscripción: los plazos y los requisitos"
+  - "el contenido y la duración"
+  - "cómo ponerse en contacto con un orientador"
+  - "qué título o certificado se obtiene"
+openers:
+  - es: "Buenos días, centro de formación profesional, dígame. ¿En qué puedo ayudarle?"
+    en: "Good morning, vocational training centre, go ahead. How can I help you?"
+  - es: "¡Buenos días! ¿Llama por nuestros cursos? Estoy a su disposición para responder a sus preguntas."
+    en: "Good morning! Are you calling about our courses? I'm happy to answer your questions."
+  - es: "Centro de formación, buenos días. ¿Qué le gustaría saber?"
+    en: "Training centre, good morning. What would you like to know?"
+  - es: "Sí, buenos días. ¿Quiere información sobre alguno de nuestros cursos? Le escucho."
+    en: "Yes, good morning. Would you like information about one of our courses? I'm listening."
+  - es: "Buenos días, secretaría de inscripciones. ¿Está usted trabajando o en paro? Eso puede cambiar bastante las cosas."
+    en: "Good morning, admissions office. Are you employed or unemployed? That can change things quite a lot."

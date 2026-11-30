@@ -1,0 +1,37 @@
+id: es-read-a1-couleurs-de-la-ville
+level: a1
+skill: reading
+title: "Los colores de la ciudad"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  En la plaza, las casas son amarillas y rosas. El puente es gris. En el semáforo
+  rojo, los coches esperan. Una señora lleva un abrigo marrón y un bolso morado. Un
+  niño tiene un balón blanco y una niña come una naranja. Los árboles son verdes y
+  una moto negra pasa por la calle. El cielo es azul claro por la mañana y azul
+  oscuro por la noche.
+questions:
+  - id: es-read-a1-couleurs-de-la-ville.q1
+    prompt: "¿De qué color son las casas de la plaza?"
+    options:
+      - "Amarillas y rosas"
+      - "Grises"
+      - "Marrones y moradas"
+    answer: "Amarillas y rosas"
+    explain: "« En la plaza, las casas son amarillas y rosas. »"
+  - id: es-read-a1-couleurs-de-la-ville.q2
+    prompt: "¿Qué lleva la señora?"
+    options:
+      - "Un abrigo marrón y un bolso morado"
+      - "Un balón blanco"
+      - "Un vestido rosa"
+    answer: "Un abrigo marrón y un bolso morado"
+    explain: "« Una señora lleva un abrigo marrón y un bolso morado. »"
+  - id: es-read-a1-couleurs-de-la-ville.q3
+    prompt: "¿Cómo es el cielo por la noche?"
+    options:
+      - "Azul oscuro"
+      - "Azul claro"
+      - "Gris"
+    answer: "Azul oscuro"
+    explain: "« El cielo es azul claro por la mañana y azul oscuro por la noche. »"

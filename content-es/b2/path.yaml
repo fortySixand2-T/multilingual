@@ -1,0 +1,170 @@
+level: b2
+title: "B2 — Upper Intermediate"
+units:
+  - id: es-b2.u1
+    title: "Science, technology & the digital world"
+    icon: cpu
+    lessons: [es-sciences-b2-01, es-sciences-b2-02, es-sciences-b2-03]
+    unlock: { type: none }
+
+  - id: es-b2.u2
+    title: "Economy & globalization"
+    icon: chart
+    lessons: [es-economie-b2-01, es-economie-b2-02, es-economie-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u1] }
+
+  - id: es-b2.u3
+    title: "Society, media & citizenship"
+    icon: people
+    lessons: [es-societe-b2-01, es-societe-b2-02, es-societe-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u2] }
+
+  - id: es-b2.u4
+    title: "Environment & the ecological transition"
+    icon: leaf
+    lessons: [es-environnement-b2-01, es-environnement-b2-02, es-environnement-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u3] }
+
+  - id: es-b2.u5
+    title: "Health & society"
+    icon: health
+    lessons: [es-sante-b2-01, es-sante-b2-02, es-sante-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u4] }
+
+  - id: es-b2.u6
+    title: "Culture, arts & heritage"
+    icon: palette
+    lessons: [es-culture-b2-01, es-culture-b2-02, es-culture-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u5] }
+
+  - id: es-b2.u7
+    title: "Justice, rights & political life"
+    icon: scale
+    lessons: [es-politique-b2-01, es-politique-b2-02, es-politique-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u6] }
+
+  - id: es-b2.u8
+    title: "City, mobility & urban life"
+    icon: city
+    lessons: [es-ville-b2-01, es-ville-b2-02, es-ville-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u7] }
+
+  - id: es-b2.u9
+    title: "Work & employment"
+    icon: briefcase
+    lessons: [es-travail-b2-01, es-travail-b2-02, es-travail-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u8] }
+
+  - id: es-b2.u10
+    title: "Food, farming & responsible consumption"
+    icon: harvest
+    lessons: [es-alimentation-b2-01, es-alimentation-b2-02, es-alimentation-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u9] }
+
+  - id: es-b2.u11
+    title: "Reading the news"
+    icon: news
+    lessons: [es-actualite-b2-04, es-actualite-b2-05]
+    unlock: { type: all_of, requires: [es-b2.u10] }
+
+  - id: es-b2.u12
+    title: "The courts"
+    icon: scale
+    lessons: [es-justice-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u11] }
+
+  - id: es-b2.u13
+    title: "Data & digital society"
+    icon: cpu
+    lessons: [es-technologie-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u12] }
+
+  - id: es-b2.u14
+    title: "Education debates"
+    icon: book
+    lessons: [es-education-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u13] }
+
+  - id: es-b2.u15
+    title: "Media & credibility"
+    icon: news
+    lessons: [es-medias-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u14] }
+
+  - id: es-b2.u16
+    title: "Migration & belonging"
+    icon: globe
+    lessons: [es-migration-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u15] }
+
+  - id: es-b2.u17
+    title: "Companies & finance"
+    icon: chart
+    lessons: [es-entreprise-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u16] }
+
+  - id: es-b2.u18
+    title: "Mind & wellbeing"
+    icon: bulb
+    lessons: [es-psychologie-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u17] }
+
+  - id: es-b2.u19
+    title: "History & memory"
+    icon: harvest
+    lessons: [es-histoire-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u18] }
+
+  - id: es-b2.u20
+    title: "Labour relations"
+    icon: briefcase
+    lessons: [es-travail-b2-04]
+    unlock: { type: all_of, requires: [es-b2.u19] }
+
+  - id: es-b2.u21
+    title: "Public health"
+    icon: health
+    lessons: [es-sante-b2-04]
+    unlock: { type: all_of, requires: [es-b2.u20] }
+
+  - id: es-b2.u22
+    title: "Inclusion & exclusion"
+    icon: people
+    lessons: [es-societe-b2-04]
+    unlock: { type: all_of, requires: [es-b2.u21] }
+
+  - id: es-b2.u23
+    title: "Climate & energy"
+    icon: leaf
+    lessons: [es-environnement-b2-04]
+    unlock: { type: all_of, requires: [es-b2.u22] }
+
+  - id: es-b2.u24
+    title: "The economy & the state"
+    icon: chart
+    lessons: [es-economie-b2-04]
+    unlock: { type: all_of, requires: [es-b2.u23] }
+
+  - id: es-b2.u25
+    title: "Elections & institutions"
+    icon: target
+    lessons: [es-politique-b2-04]
+    unlock: { type: all_of, requires: [es-b2.u24] }
+
+  - id: es-b2.u26
+    title: "Verbs & prepositions"
+    icon: bolt
+    lessons: [es-verbes-b2-01]
+    unlock: { type: all_of, requires: [es-b2.u25] }
+
+  - id: es-b2.u27
+    title: "Doubt, will & emotion"
+    icon: bulb
+    lessons: [es-verbes-b2-02]
+    unlock: { type: all_of, requires: [es-b2.u26] }
+
+  - id: es-b2.u28
+    title: "Building an argument"
+    icon: scale
+    lessons: [es-verbes-b2-03]
+    unlock: { type: all_of, requires: [es-b2.u27] }

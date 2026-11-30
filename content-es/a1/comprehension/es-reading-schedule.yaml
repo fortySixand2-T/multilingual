@@ -1,0 +1,28 @@
+id: es-read-schedule
+level: a1
+skill: reading
+title: "Los horarios de tren"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  Madrid (Atocha) → Barcelona
+  Tren 1: salida 8:00, llegada 11:10.
+  Tren 2: salida 10:30, llegada 13:45.
+  Tren 3: salida 14:00, llegada 17:15.
+  Los billetes se venden en la taquilla y por internet.
+questions:
+  - id: es-read-schedule.q1
+    prompt: "¿A qué hora sale el primer tren?"
+    options: ["8:00", "10:30", "14:00"]
+    answer: "8:00"
+    explain: "« Tren 1: salida 8:00 »."
+  - id: es-read-schedule.q2
+    prompt: "¿Cuándo llega el tren de las 10:30?"
+    options: ["13:45", "11:10", "17:15"]
+    answer: "13:45"
+    explain: "« Tren 2: … llegada 13:45 »."
+  - id: es-read-schedule.q3
+    prompt: "¿Dónde se pueden comprar los billetes?"
+    options: ["En la taquilla y por internet", "Solo por internet", "En el tren"]
+    answer: "En la taquilla y por internet"
+    explain: "« en la taquilla y por internet »."

@@ -1,0 +1,54 @@
+id: es-listen-b1-remote-work-debate
+level: b1
+skill: listening
+title: "Debate: ¿lo ha cambiado todo el teletrabajo?"
+time_limit_seconds: 150
+audio_ref: b1/audio/es-listen-b1-remote-work-debate.mp3
+accent: es
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Bueno, Sofía, ¿diría usted que el teletrabajo ha mejorado la vida de los
+  trabajadores? En parte, sí. La gente pierde menos tiempo en el transporte y, con
+  un horario flexible, puede organizar mejor sus días. En muchos equipos, la
+  productividad incluso ha aumentado. Pero cuidado, no todo el mundo tiene una
+  vivienda adaptada para trabajar con tranquilidad. Marcos, usted no parece
+  convencido. Digamos que veo sobre todo los límites. En casa, ya no se separa el
+  trabajo de la vida privada, y algunos acaban trabajando más. Por no hablar de que
+  se pierde el contacto con los compañeros, y de que la jerarquía a veces controla
+  más que antes. Entonces, para usted, ¿habría que volver a la oficina? No, no del
+  todo. Creo que un modelo mixto, unos días en casa y otros en la oficina, sería el
+  mejor término medio. En eso, Sofía y yo por fin estamos de acuerdo.
+questions:
+  - id: es-listen-b1-remote-work-debate.q1
+    prompt: "Según Sofía, ¿cuál es una ventaja del teletrabajo?"
+    options:
+      - "Se pierde menos tiempo en el transporte"
+      - "Siempre se gana más dinero"
+      - "Ya nunca se trabaja por la noche"
+    answer: "Se pierde menos tiempo en el transporte"
+    explain: "Sofía: « La gente pierde menos tiempo en el transporte »."
+  - id: es-listen-b1-remote-work-debate.q2
+    prompt: "¿Qué límite subraya Marcos sobre todo?"
+    options:
+      - "Ya no se separa el trabajo de la vida privada"
+      - "El transporte cuesta demasiado"
+      - "Las viviendas se han vuelto demasiado grandes"
+    answer: "Ya no se separa el trabajo de la vida privada"
+    explain: "Marcos: « En casa, ya no se separa el trabajo de la vida privada »."
+  - id: es-listen-b1-remote-work-debate.q3
+    prompt: "¿Qué propone Marcos al final?"
+    options:
+      - "Un modelo mixto, entre la casa y la oficina"
+      - "Una vuelta completa a la oficina"
+      - "El fin definitivo del teletrabajo"
+    answer: "Un modelo mixto, entre la casa y la oficina"
+    explain: "« un modelo mixto … sería el mejor término medio »."
+  - id: es-listen-b1-remote-work-debate.q4
+    prompt: "¿Cómo termina el intercambio entre Sofía y Marcos?"
+    options:
+      - "Acaban estando de acuerdo sobre el modelo mixto"
+      - "Discuten y dejan el debate"
+      - "Sofía cambia por completo de opinión"
+    answer: "Acaban estando de acuerdo sobre el modelo mixto"
+    explain: "« En eso, Sofía y yo por fin estamos de acuerdo »."

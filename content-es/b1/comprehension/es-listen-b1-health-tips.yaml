@@ -1,0 +1,34 @@
+id: es-listen-b1-health-tips
+level: b1
+skill: listening
+title: "Consejos de bienestar"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-health-tips.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Para estar en forma, es necesario que encuentre un buen equilibrio. Primero, es
+  importante que duerma lo suficiente: el sueño reduce el estrés. Después, intente
+  hacer un poco de deporte cada semana; incluso un paseo da energía. Por último,
+  tómese verdaderos momentos de relajación. Con un poco de fuerza de voluntad, estos
+  pequeños hábitos mejorarán su bienestar.
+questions:
+  - id: es-listen-b1-health-tips.q1
+    prompt: "¿Qué reduce el sueño, según el mensaje?"
+    options: ["El estrés", "La energía", "La forma"]
+    answer: "El estrés"
+    explain: "« el sueño reduce el estrés »."
+  - id: es-listen-b1-health-tips.q2
+    prompt: "¿Qué da energía?"
+    options:
+      - "Un paseo"
+      - "Un café"
+      - "La televisión"
+    answer: "Un paseo"
+    explain: "« incluso un paseo da energía »."
+  - id: es-listen-b1-health-tips.q3
+    prompt: "¿Qué se necesita para cambiar los hábitos?"
+    options: ["Un poco de fuerza de voluntad", "Mucho dinero", "Un médico"]
+    answer: "Un poco de fuerza de voluntad"
+    explain: "« Con un poco de fuerza de voluntad, estos pequeños hábitos mejorarán su bienestar »."

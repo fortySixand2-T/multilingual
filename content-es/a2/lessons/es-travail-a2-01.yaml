@@ -1,0 +1,27 @@
+id: es-travail-a2-01
+title: "At work"
+grammar_point: "talking about your job: trabajo en una oficina, trabajo de camarero"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_trabajo, es_oficina, es_companero, es_reunion, es_empleo]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-a2-01.e1
+    type: mcq
+    prompt: "“Trabajo en una ___ en el centro.” (office)"
+    options: ["oficina", "playa", "cocina"]
+    answer: "oficina"
+    explain: "la oficina = the office. trabajar en + place; el trabajo = work, the job."
+
+  - id: es-travail-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["el compañero de trabajo", "colleague"]
+      - ["el jefe", "boss"]
+      - ["la reunión", "meeting"]
+
+  - id: es-travail-a2-01.e3
+    type: translate
+    prompt: "Translate: “a job”"
+    answer: "un empleo"
+    accept: ["empleo", "un trabajo", "trabajo"]

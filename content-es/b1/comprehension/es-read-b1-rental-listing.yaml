@@ -1,0 +1,38 @@
+id: es-read-b1-rental-listing
+level: b1
+skill: reading
+title: "Un anuncio de alquiler"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Se alquila: bonito piso de dos dormitorios en un edificio tranquilo, cerca del
+  centro. La superficie es de sesenta y cinco metros cuadrados, con la calefacción
+  incluida en los gastos de comunidad. El alquiler es de novecientos euros al mes;
+  se pide una fianza de un mes en el momento de firmar el contrato. El piso está
+  libre desde el 1 de junio, ideal para un inquilino solo o para un piso compartido.
+  Para visitarlo, contacta con la inmobiliaria del barrio.
+questions:
+  - id: es-read-b1-rental-listing.q1
+    prompt: "¿Qué está incluido en los gastos de comunidad?"
+    options:
+      - "La calefacción"
+      - "La luz"
+      - "El acceso a internet"
+    answer: "La calefacción"
+    explain: "« la calefacción incluida en los gastos de comunidad »."
+  - id: es-read-b1-rental-listing.q2
+    prompt: "¿Qué se pide al firmar el contrato?"
+    options:
+      - "Una fianza de un mes"
+      - "Dos meses de alquiler por adelantado"
+      - "Un seguro de hogar"
+    answer: "Una fianza de un mes"
+    explain: "« se pide una fianza de un mes en el momento de firmar el contrato »."
+  - id: es-read-b1-rental-listing.q3
+    prompt: "¿Para quién es adecuado el piso?"
+    options:
+      - "Para un inquilino solo o un piso compartido"
+      - "Para una familia numerosa"
+      - "Para una empresa"
+    answer: "Para un inquilino solo o un piso compartido"
+    explain: "« ideal para un inquilino solo o para un piso compartido »."

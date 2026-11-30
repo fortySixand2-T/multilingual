@@ -1,0 +1,27 @@
+id: es-read-jobad
+level: a1
+skill: reading
+title: "Un anuncio: oferta de empleo"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  OFERTA DE EMPLEO
+  La cafetería «El Rincón» busca camarero o camarera.
+  Trabajo el fin de semana, de 9 h a 15 h. No es necesaria experiencia.
+  Contacte con la señora Ruiz en el 914 56 78 90 o pase por la cafetería.
+questions:
+  - id: es-read-jobad.q1
+    prompt: "¿Qué puesto se ofrece?"
+    options: ["Camarero / camarera", "Cocinero", "Dependiente"]
+    answer: "Camarero / camarera"
+    explain: "« busca camarero o camarera »."
+  - id: es-read-jobad.q2
+    prompt: "¿Cuándo hay que trabajar?"
+    options: ["El fin de semana", "Los lunes", "Por la noche"]
+    answer: "El fin de semana"
+    explain: "« Trabajo el fin de semana, de 9 h a 15 h. »"
+  - id: es-read-jobad.q3
+    prompt: "¿Hace falta experiencia?"
+    options: ["No, no es necesaria", "Sí, es obligatoria", "Cinco años"]
+    answer: "No, no es necesaria"
+    explain: "« No es necesaria experiencia. »"

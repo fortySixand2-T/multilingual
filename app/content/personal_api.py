@@ -16,20 +16,20 @@ from __future__ import annotations
 
 import unicodedata
 from datetime import date
-from typing import Annotated
+from typing import Annotated, Literal
 
 import anyio
 from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
-from pydantic import AfterValidator, BaseModel, Field
+from pydantic import AfterValidator, BaseModel, Field, model_validator
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.router import AIRouter
 from app.api.auth import get_current_user
-from app.api.deps import get_ai_router, get_storage
+from app.api.deps import get_ai_router, get_storage, require_lexicon
 from app.config.settings import Settings, get_settings
 from app.content import dictionary, lexicon
 from app.content.api import card_audio_key
-from app.content.enrich import GenderTable, strip_leading_article
+from app.content.enrich import _POS_VALUES, gender_table, strip_leading_article
 from app.content.lookup import (
     cached_lookup,
     fold_slug,
@@ -49,6 +49,7 @@ from app.content.personal import (
 )
 from app.content.tables import UserVocab, VocabLookup
 from app.db.session import get_session
+from app.lang import current_pack
 from app.speech.vocab_review import find_content_match
 from app.srs.service import seed_cards
 from app.storage.interface import ObjectStorage
@@ -57,15 +58,22 @@ from app.users.models import User
 
 router = APIRouter(prefix="/vocab/personal", tags=["personal-vocab"])
 
-# The gender table is process-wide and read-only — load once, not per request.
-_GENDER_TABLE = GenderTable.load()
-
 
 def _nfkc(word: str) -> str:
     return unicodedata.normalize("NFKC", word)  # ligature glyphs (ﬁn) are letters (QA 1178)
 
 
-Word = Annotated[str, Field(min_length=1, max_length=80), AfterValidator(_nfkc)]
+def _plain_word(word: str) -> str:
+    """Letters, spaces, hyphen, apostrophe and period only (QA 1262): markup or digits
+    would become the shared headword and its audio."""
+    if not all(c.isalpha() or c in " -'\u2019." for c in word):
+        raise ValueError("enter a single word or short phrase: letters only, no markup or digits")
+    return word
+
+
+Word = Annotated[
+    str, Field(min_length=1, max_length=80), AfterValidator(_nfkc), AfterValidator(_plain_word)
+]
 
 
 class PreviewBody(BaseModel):
@@ -75,10 +83,18 @@ class PreviewBody(BaseModel):
 class AddBody(BaseModel):
     fr: str = Field(min_length=1, max_length=128)
     en: str = Field(min_length=1, max_length=255)
-    gender: str = Field(default="", max_length=2)
-    pos: str = Field(default="", max_length=16)
+    # Closed sets (QA 1235: "zzz"/"q" were stored and rendered as badges): the parts of
+    # speech lookup and authored cards produce, and the content model's genders.
+    gender: Literal["", "m", "f", "mf"] = ""
+    pos: Literal["", *sorted(_POS_VALUES | {"numeral", "interjection"})] = ""
     ipa: str = Field(default="", max_length=64)  # accepted, ignored: IPA comes from Piper
     source: str = Field(default="manual", max_length=32)
+
+    @model_validator(mode="after")
+    def _gender_is_for_nouns(self) -> AddBody:
+        if self.gender and self.pos not in ("", "noun"):  # QA 1259: correr is no masculine
+            raise ValueError("gender only applies to a noun")
+        return self
 
 
 async def _lookup(
@@ -114,7 +130,7 @@ async def _lookup(
         storage,
         word,
         voice=settings.word_voice,
-        table=_GENDER_TABLE,
+        table=gender_table(),
     )
     if llm is not None:
         await add_usage(
@@ -128,11 +144,11 @@ async def _lookup(
 
 def _singular(word: str) -> str:
     """A plural noun as the word a card is for: livres -> livre, les enfants -> enfant
-    (QA 1164), so it finds the course card or shares the singular's lookup. Les / des
-    say nothing about gender, so they go too."""
+    (QA 1164), so it finds the course card or shares the singular's lookup. A plural
+    article (les / des) goes too: the singular's gender comes from the table."""
     head, _, last = word.strip().rpartition(" ")
     one = lexicon.singular(last)
-    if one == last or head.lower() not in ("", "les", "des"):
+    if one == last or head.lower() not in ("", *current_pack().lexis.plural_articles):
         return word
     return one
 
@@ -145,7 +161,7 @@ def _not_found(word: str) -> HTTPException:
     )
 
 
-@router.post("/preview")
+@router.post("/preview", dependencies=[Depends(require_lexicon)])
 async def preview(
     body: PreviewBody,
     request: Request,
@@ -155,7 +171,7 @@ async def preview(
     storage: ObjectStorage = Depends(get_storage),
     settings: Settings = Depends(get_settings),
 ) -> dict:
-    """Look a French word up (meaning, gender, IPA, pronunciation) for the learner to
+    """Look a word up (meaning, gender, IPA, pronunciation) for the learner to
     review before adding. A word already in the course vocab is returned from the content
     bank as `in_course` (no model call, nothing to add — it's in their reviews already)."""
     word = _singular(body.word)
@@ -237,7 +253,7 @@ class FromWordBody(BaseModel):
     source: str = Field(default="speaking", max_length=32)
 
 
-@router.post("/from-word")
+@router.post("/from-word", dependencies=[Depends(require_lexicon)])
 async def add_from_word(
     body: FromWordBody,
     request: Request,

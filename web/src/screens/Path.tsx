@@ -91,7 +91,7 @@ export default function Path() {
               >
                 <span className={`node-dot ${isWaived ? "waived" : u.status}`}>{dot}</span>
                 <span className="grow">
-                  <div className="node-title">{prettyLesson(lessonId)}</div>
+                  <div className="node-title">{path.lesson_titles?.[lessonId] ?? prettyLesson(lessonId)}</div>
                   <div className="node-sub">{sub}</div>
                 </span>
               </button>

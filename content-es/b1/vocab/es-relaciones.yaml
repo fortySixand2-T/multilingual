@@ -1,0 +1,159 @@
+- id: es_pareja
+  es: la pareja
+  ipa: la paˈɾexa
+  en: couple; partner
+  gender: f
+  pos: noun
+  tags: [relationships]
+
+- id: es_amistad
+  es: la amistad
+  ipa: la amisˈtad
+  en: friendship
+  gender: f
+  pos: noun
+  tags: [relationships]
+
+- id: es_confianza
+  es: la confianza
+  ipa: la konˈfjanθa
+  en: trust
+  gender: f
+  pos: noun
+  tags: [relationships]
+
+- id: es_discusion
+  es: la discusión
+  ipa: la diskuˈsjon
+  en: argument
+  gender: f
+  pos: noun
+  tags: [relationships]
+
+- id: es_ruptura
+  es: la ruptura
+  ipa: la rupˈtuɾa
+  en: break-up
+  gender: f
+  pos: noun
+  tags: [relationships]
+
+- id: es_reconciliacion
+  es: la reconciliación
+  ipa: la rekonθiljaˈθjon
+  en: reconciliation
+  gender: f
+  pos: noun
+  tags: [relationships]
+
+- id: es_divorcio
+  es: el divorcio
+  ipa: el diˈboɾθjo
+  en: divorce
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_compromiso
+  es: el compromiso
+  ipa: el kompɾoˈmiso
+  en: "engagement (to marry)"
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_soltero
+  es: soltero
+  ipa: solˈteɾo
+  en: single
+  pos: adjective
+  tags: [relationships]
+
+- id: es_conyuge
+  es: el cónyuge
+  ipa: el ˈkonʝuxe
+  en: "spouse (el/la cónyuge)"
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_familia_politica
+  es: la familia política
+  ipa: la faˈmilja poˈlitika
+  en: in-laws
+  gender: f
+  pos: noun
+  tags: [relationships]
+
+- id: es_entendimiento
+  es: el entendimiento
+  ipa: el entendiˈmjento
+  en: understanding
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_respeto
+  es: el respeto
+  ipa: el resˈpeto
+  en: respect
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_celos
+  es: los celos
+  ipa: los ˈθelos
+  en: jealousy
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_apoyo
+  es: el apoyo
+  ipa: el aˈpoʝo
+  en: support
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_complicidad
+  es: la complicidad
+  ipa: la kompliθiˈdad
+  en: "closeness, rapport"
+  gender: f
+  pos: noun
+  tags: [relationships]
+
+- id: es_malentendido
+  es: el malentendido
+  ipa: el malentenˈdido
+  en: misunderstanding
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_discutir
+  es: discutir
+  ipa: diskuˈtiɾ
+  en: "to argue (Latin America also: pelear)"
+  pos: verb
+  tags: [relationships]
+
+- id: es_encuentro
+  es: el encuentro
+  ipa: el enˈkwentɾo
+  en: "meeting, encounter"
+  gender: m
+  pos: noun
+  tags: [relationships]
+
+- id: es_vecino
+  es: el vecino
+  ipa: el beˈθino
+  en: neighbour
+  gender: mf
+  fem: la vecina
+  fem_ipa: la beˈθina
+  pos: noun
+  tags: [relationships]

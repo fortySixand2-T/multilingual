@@ -1,0 +1,419 @@
+- id: es_contar_con
+  es: contar con
+  ipa: konˈtaɾ kon
+  en: "to count on, to expect"
+  pos: verb
+  tags: [verbs]
+
+- id: es_tener_en_cuenta
+  es: tener en cuenta
+  ipa: teˈneɾ en ˈkwenta
+  en: to take into account
+  pos: verb
+  tags: [verbs]
+
+- id: es_hacer_frente_a
+  es: hacer frente a
+  ipa: aˈθeɾ ˈfɾente a
+  en: "to face, to cope with"
+  pos: verb
+  tags: [verbs]
+
+- id: es_renunciar_a
+  es: renunciar a
+  ipa: renunˈθjaɾ a
+  en: "to give up, to renounce"
+  pos: verb
+  tags: [verbs]
+
+- id: es_contribuir_a
+  es: contribuir a
+  ipa: kontɾiˈbwiɾ a
+  en: to contribute to
+  pos: verb
+  tags: [verbs]
+
+- id: es_desembocar_en
+  es: desembocar en
+  ipa: desemboˈkaɾ en
+  en: "to lead to, to result in"
+  pos: verb
+  tags: [verbs]
+
+- id: es_velar_por
+  es: velar por
+  ipa: beˈlaɾ poɾ
+  en: "to ensure, to watch over"
+  pos: verb
+  tags: [verbs]
+
+- id: es_recurrir_a
+  es: recurrir a
+  ipa: rekuˈriɾ a
+  en: to resort to
+  pos: verb
+  tags: [verbs]
+
+- id: es_toparse_con
+  es: toparse con
+  ipa: toˈpaɾse kon
+  en: "to come up against, to run into"
+  pos: verb
+  tags: [verbs]
+
+- id: es_aspirar_a
+  es: aspirar a
+  ipa: aspiˈɾaɾ a
+  en: to aspire to
+  pos: verb
+  tags: [verbs]
+
+- id: es_beneficiarse_de
+  es: beneficiarse de
+  ipa: benefiˈθjaɾse de
+  en: to benefit from
+  pos: verb
+  tags: [verbs]
+
+- id: es_prescindir_de
+  es: prescindir de
+  ipa: pɾesθinˈdiɾ de
+  en: to do without
+  pos: verb
+  tags: [verbs]
+
+- id: es_dar_fe_de
+  es: dar fe de
+  ipa: daɾ fe de
+  en: "to bear witness to, to vouch for"
+  pos: verb
+  tags: [verbs]
+
+- id: es_depender_de
+  es: depender de
+  ipa: depenˈdeɾ de
+  en: "to depend on, to fall under"
+  pos: verb
+  tags: [verbs]
+
+- id: es_adolecer_de
+  es: adolecer de
+  ipa: adoleˈθeɾ de
+  en: "to suffer from (a flaw), to be lacking in"
+  pos: verb
+  tags: [verbs]
+
+- id: es_sospechar_de
+  es: sospechar de
+  ipa: sospeˈtʃaɾ de
+  en: "to suspect (someone)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_inspirarse_en
+  es: inspirarse en
+  ipa: inspiˈɾaɾse en
+  en: to draw inspiration from
+  pos: verb
+  tags: [verbs]
+
+- id: es_privar_de
+  es: privar de
+  ipa: pɾiˈbaɾ de
+  en: to deprive of
+  pos: verb
+  tags: [verbs]
+
+- id: es_convencer_de
+  es: convencer de
+  ipa: konbenˈθeɾ de
+  en: to convince of
+  pos: verb
+  tags: [verbs]
+
+- id: es_hacerse_cargo_de
+  es: hacerse cargo de
+  ipa: aˈθeɾse ˈkaɾgo de
+  en: "to take charge of, to take responsibility for"
+  pos: verb
+  tags: [verbs]
+
+- id: es_extranar
+  es: extrañar
+  ipa: ekstɾaˈɲaɾ
+  en: "to surprise (me extraña que… = I'm surprised that…)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_exigir
+  es: exigir
+  ipa: eksiˈxiɾ
+  en: to demand
+  pos: verb
+  tags: [verbs]
+
+- id: es_inquietar
+  es: inquietar
+  ipa: inkjeˈtaɾ
+  en: "to worry (me inquieta que… = it worries me that…)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_dudar
+  es: dudar
+  ipa: duˈdaɾ
+  en: to doubt
+  pos: verb
+  tags: [verbs]
+
+- id: es_temer
+  es: temer
+  ipa: teˈmeɾ
+  en: to fear
+  pos: verb
+  tags: [verbs]
+
+- id: es_lamentar
+  es: lamentar
+  ipa: lamenˈtaɾ
+  en: "to regret, to be sorry"
+  pos: verb
+  tags: [verbs]
+
+- id: es_admitir
+  es: admitir
+  ipa: admiˈtiɾ
+  en: to admit
+  pos: verb
+  tags: [verbs]
+
+- id: es_concebir
+  es: concebir
+  ipa: konθeˈbiɾ
+  en: "to conceive, to imagine"
+  pos: verb
+  tags: [verbs]
+
+- id: es_plantearse
+  es: plantearse
+  ipa: planteˈaɾse
+  en: "to consider, to contemplate"
+  pos: verb
+  tags: [verbs]
+
+- id: es_deplorar
+  es: deplorar
+  ipa: deploˈɾaɾ
+  en: to deplore
+  pos: verb
+  tags: [verbs]
+
+- id: es_juzgar
+  es: juzgar
+  ipa: xuθˈgaɾ
+  en: "to judge, to deem"
+  pos: verb
+  tags: [verbs]
+
+- id: es_sostener
+  es: sostener
+  ipa: sosteˈneɾ
+  en: "to maintain, to argue"
+  pos: verb
+  tags: [verbs]
+
+- id: es_negar
+  es: negar
+  ipa: neˈgaɾ
+  en: to deny
+  pos: verb
+  tags: [verbs]
+
+- id: es_cuestionar
+  es: cuestionar
+  ipa: kwestjoˈnaɾ
+  en: "to question, to challenge"
+  pos: verb
+  tags: [verbs]
+
+- id: es_respaldar
+  es: respaldar
+  ipa: respalˈdaɾ
+  en: "to back, to endorse"
+  pos: verb
+  tags: [verbs]
+
+- id: es_reprochar
+  es: reprochar
+  ipa: repɾoˈtʃaɾ
+  en: "to reproach, to hold against"
+  pos: verb
+  tags: [verbs]
+
+- id: es_alegrarse_de
+  es: alegrarse de
+  ipa: aleˈgɾaɾse de
+  en: "to be glad (about)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_suponer
+  es: suponer
+  ipa: supoˈneɾ
+  en: to suppose
+  pos: verb
+  tags: [verbs]
+
+- id: es_mas_vale
+  es: más vale
+  ipa: mas ˈbale
+  en: "it's better (más vale que… = it's better that…)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_importar
+  es: importar
+  ipa: impoɾˈtaɾ
+  en: "to matter (importa que… = it matters that…)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_poner_en_marcha
+  es: poner en marcha
+  ipa: poˈneɾ en ˈmaɾtʃa
+  en: "to implement, to launch"
+  pos: verb
+  tags: [verbs]
+
+- id: es_subrayar
+  es: subrayar
+  ipa: subɾaˈʝaɾ
+  en: "to underline, to stress"
+  pos: verb
+  tags: [verbs]
+
+- id: es_constatar
+  es: constatar
+  ipa: konstaˈtaɾ
+  en: "to note, to observe"
+  pos: verb
+  tags: [verbs]
+
+- id: es_demostrar
+  es: demostrar
+  ipa: demosˈtɾaɾ
+  en: to demonstrate
+  pos: verb
+  tags: [verbs]
+
+- id: es_ilustrar
+  es: ilustrar
+  ipa: ilusˈtɾaɾ
+  en: to illustrate
+  pos: verb
+  tags: [verbs]
+
+- id: es_matizar
+  es: matizar
+  ipa: matiˈθaɾ
+  en: "to qualify, to nuance"
+  pos: verb
+  tags: [verbs]
+
+- id: es_resumir
+  es: resumir
+  ipa: resuˈmiɾ
+  en: to summarise
+  pos: verb
+  tags: [verbs]
+
+- id: es_exponer
+  es: exponer
+  ipa: ekspoˈneɾ
+  en: "to set out, to present"
+  pos: verb
+  tags: [verbs]
+
+- id: es_revelarse
+  es: revelarse
+  ipa: rebeˈlaɾse
+  en: "to prove to be, to turn out"
+  pos: verb
+  tags: [verbs]
+
+- id: es_derivarse_de
+  es: derivarse de
+  ipa: deɾiˈbaɾse de
+  en: "to stem from, to follow from"
+  pos: verb
+  tags: [verbs]
+
+- id: es_conllevar
+  es: conllevar
+  ipa: konʝeˈbaɾ
+  en: "to entail, to bring about"
+  pos: verb
+  tags: [verbs]
+
+- id: es_suscitar
+  es: suscitar
+  ipa: susθiˈtaɾ
+  en: "to arouse, to generate"
+  pos: verb
+  tags: [verbs]
+
+- id: es_acentuar
+  es: acentuar
+  ipa: aθenˈtwaɾ
+  en: "to accentuate, to sharpen"
+  pos: verb
+  tags: [verbs]
+
+- id: es_atenuar
+  es: atenuar
+  ipa: ateˈnwaɾ
+  en: "to mitigate, to soften"
+  pos: verb
+  tags: [verbs]
+
+- id: es_poner_en_tela_de_juicio
+  es: poner en tela de juicio
+  ipa: poˈneɾ en ˈtela de ˈxwiθjo
+  en: to call into question
+  pos: verb
+  tags: [verbs]
+
+- id: es_poner_de_manifiesto
+  es: poner de manifiesto
+  ipa: poˈneɾ de maniˈfjesto
+  en: "to highlight, to make evident"
+  pos: verb
+  tags: [verbs]
+
+- id: es_posicionarse
+  es: posicionarse
+  ipa: posiθjoˈnaɾse
+  en: to take a stand
+  pos: verb
+  tags: [verbs]
+
+- id: es_zanjar
+  es: zanjar
+  ipa: θanˈxaɾ
+  en: "to settle, to resolve"
+  pos: verb
+  tags: [verbs]
+
+- id: es_conciliar
+  es: conciliar
+  ipa: konθiˈljaɾ
+  en: "to reconcile, to balance"
+  pos: verb
+  tags: [verbs]
+
+- id: es_abogar_por
+  es: abogar por
+  ipa: aboˈgaɾ poɾ
+  en: "to advocate, to argue for"
+  pos: verb
+  tags: [verbs]

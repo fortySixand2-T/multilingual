@@ -1,0 +1,39 @@
+id: es-listen-a1-au-musee
+level: a1
+skill: listening
+title: "En el museo"
+time_limit_seconds: 90
+audio_ref: a1/audio/es-listen-a1-au-musee.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  ¿Quieres ver la exposición? ¡Sí! Quiero ver las fotos. ¿Puedes decir a Marta que
+  venga? Va a dar su entrada a su hermano. ¿Conoces a este pintor? No. ¡No puedo
+  conocer a todo el mundo! Dame tu bolso, lo dejo ahí. Aquí se puede sentir la
+  historia, ¿verdad? ¡Empiezo a creer que aquí te gusta todo!
+questions:
+  - id: es-listen-a1-au-musee.q1
+    prompt: "¿Qué quiere ver la persona?"
+    options:
+      - "Las fotos"
+      - "El bolso"
+      - "La entrada"
+    answer: "Las fotos"
+    explain: "« Quiero ver las fotos. »"
+  - id: es-listen-a1-au-musee.q2
+    prompt: "¿A quién va a dar Marta su entrada?"
+    options:
+      - "A su hermano"
+      - "Al pintor"
+      - "A nadie"
+    answer: "A su hermano"
+    explain: "« Va a dar su entrada a su hermano. »"
+  - id: es-listen-a1-au-musee.q3
+    prompt: "¿Conoce al pintor?"
+    options:
+      - "No, no lo conoce"
+      - "Sí, muy bien"
+      - "Es su hermano"
+    answer: "No, no lo conoce"
+    explain: "« ¿Conoces a este pintor? No. »"

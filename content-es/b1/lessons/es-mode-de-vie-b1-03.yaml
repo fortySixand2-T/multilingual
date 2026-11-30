@@ -1,0 +1,53 @@
+id: es-mode-de-vie-b1-03
+title: "Staying in shape — review"
+grammar_point: "repaso: la vida sana"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_esfuerzo, es_fuerza_de_voluntad, es_forma_fisica, es_prevencion, es_realizacion_personal, es_ejercicio, es_agotamiento, es_higiene, es_vitalidad, es_sedentarismo]
+pass_threshold: 8.0
+exercises:
+  - id: es-mode-de-vie-b1-03.e1
+    type: mcq
+    prompt: "“Para estar en forma hace falta ___.” (willpower)"
+    options: ["fuerza de voluntad", "sedentarismo", "agotamiento"]
+    answer: "fuerza de voluntad"
+    explain: "la fuerza de voluntad = willpower; la forma física = fitness."
+
+  - id: es-mode-de-vie-b1-03.e2
+    type: translate
+    prompt: "Translate: “exercise”"
+    answer: "el ejercicio"
+    accept: ["ejercicio"]
+
+  - id: es-mode-de-vie-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/esfuerzo-es.mp3
+    answer: "esfuerzo"
+    prompt: "Type the word you hear."
+
+  - id: es-mode-de-vie-b1-03.e4
+    type: word_bank
+    prompt: "Build: “Overwork affects vitality.”"
+    tokens: ["El", "agotamiento", "afecta", "a", "la", "vitalidad", "energía"]
+    answer: ["El", "agotamiento", "afecta", "a", "la", "vitalidad"]
+
+  - id: es-mode-de-vie-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["la forma física", "fitness"]
+      - ["la prevención", "prevention"]
+      - ["la realización personal", "fulfilment"]
+
+  - id: es-mode-de-vie-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["la higiene", "hygiene"]
+      - ["el sedentarismo", "sedentary lifestyle"]
+      - ["el agotamiento", "exhaustion"]
+
+  - id: es-mode-de-vie-b1-03.e7
+    type: mcq
+    prompt: "“El ___ es malo para la salud: hay que moverse.” (sedentary lifestyle)"
+    options: ["sedentarismo", "ejercicio", "esfuerzo"]
+    answer: "sedentarismo"
+    explain: "el sedentarismo = a sedentary lifestyle."

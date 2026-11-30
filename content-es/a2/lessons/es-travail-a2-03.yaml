@@ -1,0 +1,56 @@
+id: es-travail-a2-03
+title: "At work — review"
+grammar_point: "talking about work: hacer una entrevista, firmar un contrato, estar en paro"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_entrevista, es_contrato, es_experiencia, es_habilidad, es_carrera, es_titulo, es_practicas, es_paro]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-a2-03.e1
+    type: mcq
+    prompt: "“ganar” means…"
+    options: ["to earn", "to lose", "to work"]
+    answer: "to earn"
+    explain: "ganar = to earn / to win: ganar un sueldo, ganar un partido."
+
+  - id: es-travail-a2-03.e2
+    type: translate
+    prompt: "Translate: “the office”"
+    answer: "la oficina"
+    accept: ["oficina"]
+
+  - id: es-travail-a2-03.e3
+    type: word_bank
+    prompt: "Build: “I have a meeting.”"
+    tokens: ["Tengo", "una", "reunión", "oficina"]
+    answer: ["Tengo", "una", "reunión"]
+
+  - id: es-travail-a2-03.e4
+    type: match_pairs
+    pairs:
+      - ["el compañero de trabajo", "colleague"]
+      - ["la reunión", "meeting"]
+      - ["el empleo", "job"]
+
+  - id: es-travail-a2-03.e5
+    type: mcq
+    prompt: "¿Dónde trabaja usted? En una ___."
+    options: ["oficina", "playa", "piscina"]
+    answer: "oficina"
+    explain: "la oficina = the office."
+
+  - id: es-travail-a2-03.e6
+    type: match_pairs
+    pairs:
+      - ["la experiencia", "experience"]
+      - ["la habilidad", "skill"]
+      - ["la carrera", "career"]
+      - ["el título", "qualification / degree"]
+      - ["el paro", "unemployment"]
+
+  - id: es-travail-a2-03.e7
+    type: mcq
+    prompt: "“Después de la ___, firmé un contrato.”"
+    options: ["entrevista", "escalera", "nómina"]
+    answer: "entrevista"
+    explain: "una entrevista = a job interview; un contrato = a contract; las prácticas = an internship (always plural)."

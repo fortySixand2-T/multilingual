@@ -1,0 +1,46 @@
+id: es-alimentation-b2-02
+title: "Local food & restriction"
+grammar_point: "la restricción: a menos que / a no ser que + subjuntivo; salvo si + indicativo"
+grammar_category: "Subjunctive"
+est_minutes: 8
+new_vocab: [es_circuito_corto, es_desperdicio_alimentario, es_comida_basura, es_soberania_alimentaria, es_denominacion_de_origen, es_cadena_productiva]
+pass_threshold: 8.0
+exercises:
+  - id: es-alimentation-b2-02.e1
+    type: mcq
+    prompt: "“Los precios subirán, a menos que el Estado ___.” (…unless the state acts.)"
+    options: ["actúe", "actúa", "actuará"]
+    answer: "actúe"
+    explain: "a menos que (= unless) always takes the subjunctive: actúe."
+
+  - id: es-alimentation-b2-02.e2
+    type: translate
+    prompt: "Translate: “food waste”"
+    answer: "el desperdicio alimentario"
+    accept: ["desperdicio alimentario"]
+
+  - id: es-alimentation-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/denominacion-de-origen-es.mp3
+    answer: "denominación de origen"
+    prompt: "Type the word you hear."
+
+  - id: es-alimentation-b2-02.e4
+    type: word_bank
+    prompt: "Build: “We'll eat local produce, unless it's too expensive.”"
+    tokens: ["Comeremos", "productos", "de", "circuito", "corto", "salvo", "si", "son", "demasiado", "caros", "sean"]
+    answer: ["Comeremos", "productos", "de", "circuito", "corto", "salvo", "si", "son", "demasiado", "caros"]
+
+  - id: es-alimentation-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la comida basura", "junk food"]
+      - ["el circuito corto", "short supply chain"]
+      - ["la cadena productiva", "production chain"]
+
+  - id: es-alimentation-b2-02.e6
+    type: mcq
+    prompt: "“La región seguirá dependiendo del exterior, a no ser que su soberanía alimentaria ___.” (…unless its food sovereignty grows.)"
+    options: ["progrese", "progresa", "progresará"]
+    answer: "progrese"
+    explain: "a no ser que = a menos que = unless: both take the subjunctive. salvo si takes the indicative."

@@ -1,0 +1,39 @@
+id: es-shopping-02
+title: "Paying and prices"
+grammar_point: "« ¿cuánto cuesta? »"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_dinero, es_rebajas, es_talla, es_caja, es_euro]
+pass_threshold: 8.0
+exercises:
+  - id: es-shopping-02.e1
+    type: mcq
+    prompt: "In January, shops in Spain have “las rebajas”. That means…"
+    options: [sales, "opening hours", receipts]
+    answer: sales
+    explain: "las rebajas = the sales."
+
+  - id: es-shopping-02.e2
+    type: translate
+    prompt: "Translate: “the money”"
+    answer: "el dinero"
+    accept: [dinero]
+
+  - id: es-shopping-02.e3
+    type: listen_type
+    audio_ref: a1/audio/euro-es.mp3
+    answer: euro
+    prompt: "Type the word you hear."
+
+  - id: es-shopping-02.e4
+    type: word_bank
+    prompt: "Build: “Where is the checkout?”"
+    tokens: ["¿Dónde", "está", la, "caja?", talla]
+    answer: ["¿Dónde", "está", la, "caja?"]
+
+  - id: es-shopping-02.e5
+    type: match_pairs
+    pairs:
+      - ["la talla", "size (clothes)"]
+      - ["la caja", checkout]
+      - ["el euro", euro]

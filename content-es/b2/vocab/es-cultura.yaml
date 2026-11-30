@@ -1,0 +1,143 @@
+- id: es_patrimonio
+  es: el patrimonio
+  ipa: el patɾiˈmonjo
+  en: heritage
+  gender: m
+  pos: noun
+  tags: [culture]
+
+- id: es_obra_de_arte
+  es: la obra de arte
+  ipa: la ˈobɾa de ˈaɾte
+  en: work of art
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_artista
+  es: el artista
+  ipa: el aɾˈtista
+  en: "artist (la artista = female artist)"
+  gender: m
+  pos: noun
+  tags: [culture]
+
+- id: es_espectaculo
+  es: el espectáculo
+  ipa: el espekˈtakulo
+  en: "show, performance"
+  gender: m
+  pos: noun
+  tags: [culture]
+
+- id: es_exposicion
+  es: la exposición
+  ipa: la eksposiˈθjon
+  en: exhibition
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_creacion
+  es: la creación
+  ipa: la kɾeaˈθjon
+  en: creation
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_tradicion
+  es: la tradición
+  ipa: la tɾadiˈθjon
+  en: tradition
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_identidad_cultural
+  es: la identidad cultural
+  ipa: la identiˈdad kultuˈɾal
+  en: cultural identity
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_legado
+  es: el legado
+  ipa: el leˈgado
+  en: "legacy, heritage"
+  gender: m
+  pos: noun
+  tags: [culture]
+
+- id: es_obra_maestra
+  es: la obra maestra
+  ipa: la ˈobɾa maˈestɾa
+  en: masterpiece
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_escultura
+  es: la escultura
+  ipa: la eskulˈtuɾa
+  en: sculpture
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_literatura
+  es: la literatura
+  ipa: la liteɾaˈtuɾa
+  en: literature
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_pintura
+  es: la pintura
+  ipa: la pinˈtuɾa
+  en: painting
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_festival
+  es: el festival
+  ipa: el festiˈbal
+  en: festival
+  gender: m
+  pos: noun
+  tags: [culture]
+
+- id: es_representacion
+  es: la representación
+  ipa: la repɾesentaˈθjon
+  en: "performance, representation"
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_mecenazgo
+  es: el mecenazgo
+  ipa: el meθeˈnaθgo
+  en: "patronage, sponsorship (of the arts)"
+  gender: m
+  pos: noun
+  tags: [culture]
+
+- id: es_conservacion
+  es: la conservación
+  ipa: la konseɾbaˈθjon
+  en: "conservation, preservation"
+  gender: f
+  pos: noun
+  tags: [culture]
+
+- id: es_difusion
+  es: la difusión
+  ipa: la difuˈsjon
+  en: "dissemination, broadcasting"
+  gender: f
+  pos: noun
+  tags: [culture]

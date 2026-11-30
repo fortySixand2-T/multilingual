@@ -88,6 +88,7 @@ describe("Exam", () => {
     const points = screen.getByPlaceholderText("points");
     await user.type(points, "26");
     expect(speakingRecord).toBeDisabled();
+    expect(screen.getByText("Enter points from 0 to 25.")).toBeInTheDocument();
     await user.clear(points);
     await user.type(points, "4");
     await user.click(speakingRecord);
@@ -97,5 +98,56 @@ describe("Exam", () => {
     expect(await screen.findByText("24 / 50")).toBeInTheDocument();
     expect(screen.getByText(/Not yet/)).toBeInTheDocument();
     expect(screen.getByText("speaking: 4/25")).toBeInTheDocument();
+  });
+
+  it("words a DELE mock from its format: group title, finish button and the two-group rule", async () => {
+    const user = userEvent.setup();
+    // the Spanish app: no cross-level TEF exam, DELE + practice per level
+    vi.mocked(api.examBlueprints).mockImplementation(async (level) => ({
+      blueprints:
+        level === "tef"
+          ? []
+          : [
+              { id: "es-dele-a1-1", title: "DELE A1 — examen 1", sections: 4, format: "dele" },
+              { id: "es-mock-1", title: "Práctica de nivel — A1", sections: 4, format: "tef" },
+            ],
+    }));
+    vi.mocked(api.examStart).mockResolvedValue({
+      attempt_id: 8,
+      blueprint: { ...delfBlueprint, id: "es-dele-a1-1", title: "DELE A1 — examen 1", format: "dele" as const },
+    });
+    vi.mocked(api.examSection).mockResolvedValue({ skill: "x", clb: null, score: 1, recorded: [] });
+    vi.mocked(api.examFinish).mockResolvedValue({
+      attempt_id: 8,
+      xp: 25,
+      streak: 1,
+      report: {
+        format: "dele",
+        per_skill: { reading: 20, speaking: 9 },
+        total: 29,
+        max: 50,
+        passed: false,
+        note: "Estimate only — not an official DELE result.",
+      },
+    });
+
+    const { container } = render(<Exam />);
+    await screen.findByText("DELE A1 — examen 1");
+    expect(groupTitles(container)).toEqual(["DELE A1", "Level practice"]);
+    expect(screen.getByText(/each prueba \/25 · pass with 60\/100/)).toBeInTheDocument();
+    expect(screen.queryByText(/TEF Canada|DELF/)).not.toBeInTheDocument();
+
+    await user.click(screen.getByText("DELE A1 — examen 1"));
+    expect(screen.getByText(/at least 30\/50 in reading \+ writing/)).toBeInTheDocument();
+    await user.type(screen.getByPlaceholderText("correct"), "8");
+    await user.type(screen.getByPlaceholderText("total"), "10");
+    const [readingRecord, speakingRecord] = screen.getAllByRole("button", { name: "Record" });
+    await user.click(readingRecord);
+    await user.type(screen.getByPlaceholderText("points"), "9");
+    await user.click(speakingRecord);
+
+    await user.click(screen.getByRole("button", { name: "Finish & see DELE result" }));
+    expect(await screen.findByText("29 / 50")).toBeInTheDocument();
+    expect(screen.getByText(/Not yet — a pass needs 30\/50 in reading \+ writing/)).toBeInTheDocument();
   });
 });

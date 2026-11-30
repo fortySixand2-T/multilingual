@@ -1,0 +1,23 @@
+id: es-speak-a2-b-barrio
+level: a2
+section: B
+title: "Convencer a un amigo de mudarse cerca de ti"
+prompt: |
+  Un amigo busca piso. Convéncelo de venir a vivir a tu barrio y no a otro
+  sitio.
+points:
+  - "el transporte y las tiendas"
+  - "el alquiler en el barrio"
+  - "la tranquilidad o el ambiente"
+  - "ser vecinos"
+openers:
+  - es: "¡Hola! Busco un piso nuevo, pero no sé en qué barrio. ¿Tienes alguna idea?"
+    en: "Hi! I'm looking for a new flat, but I don't know which neighbourhood. Any ideas?"
+  - es: "¡Hola! ¿Tu barrio? No sé, prefiero vivir cerca del trabajo. ¿Por qué cerca de ti?"
+    en: "Hi! Your neighbourhood? I don't know, I'd rather live near work. Why near you?"
+  - es: "¡Hola! Tengo que mudarme el mes que viene. ¿Crees que tu barrio es bueno para mí?"
+    en: "Hi! I have to move next month. Do you think your neighbourhood would suit me?"
+  - es: "¿Tu barrio? Está un poco lejos del centro, ¿no? ¿Por qué te gusta?"
+    en: "Your neighbourhood? It's a bit far from the centre, isn't it? Why do you like it?"
+  - es: "¡Ey! Dudo entre dos barrios. ¿Me ayudas a elegir?"
+    en: "Hey! I'm hesitating between two neighbourhoods. Can you help me choose?"

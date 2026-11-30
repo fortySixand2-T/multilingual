@@ -1,0 +1,13 @@
+id: es-write-b2-open-letter
+level: b2
+section: A
+title: "Carta al periódico"
+min_words: 120
+max_words: 200
+prompt: |
+  Un gran diario publica un reportaje sobre el lugar de la inteligencia
+  artificial en el trabajo. Reacciona con una carta dirigida a la redacción:
+  expón tu punto de vista con matices, apóyalo en un ejemplo concreto y propón
+  una medida para acompañar a los trabajadores ante estos cambios. Adopta un
+  tono sereno y estructurado.
+target_vocab: [es_innovacion, es_automatizacion, es_etica, es_digital]

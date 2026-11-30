@@ -1,0 +1,31 @@
+id: es-numbers-01
+title: "Numbers 1–10"
+grammar_point: "cardinal numbers"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_uno, es_dos, es_tres, es_cuatro, es_cinco]
+pass_threshold: 8.0
+exercises:
+  - id: es-numbers-01.e1
+    type: mcq
+    prompt: "“tres” = ?"
+    options: [two, three, four]
+    answer: three
+    explain: "tres = three."
+
+  - id: es-numbers-01.e2
+    type: listen_type
+    audio_ref: a1/audio/cinco-es.mp3
+    answer: cinco
+    prompt: "Type the number you hear."
+
+  - id: es-numbers-01.e3
+    type: word_bank
+    prompt: "Order: one, two, three."
+    tokens: [uno, dos, tres, cuatro]
+    answer: [uno, dos, tres]
+
+  - id: es-numbers-01.e4
+    type: translate
+    prompt: "Translate: “four”"
+    answer: cuatro

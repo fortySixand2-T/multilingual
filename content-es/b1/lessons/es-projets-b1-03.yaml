@@ -1,0 +1,48 @@
+id: es-projets-b1-03
+title: "Making decisions — review"
+grammar_point: "repaso: decidir y planificar"
+grammar_category: "Expressions & communication"
+est_minutes: 7
+new_vocab: [es_etapa, es_decision, es_giro, es_oportunidad, es_planificacion, es_motivacion, es_constancia, es_obstaculo, es_progreso, es_prioridad]
+pass_threshold: 8.0
+exercises:
+  - id: es-projets-b1-03.e1
+    type: mcq
+    prompt: "“Es una gran ___: ¡no la pierdas!” (opportunity)"
+    options: ["oportunidad", "prioridad", "etapa"]
+    answer: "oportunidad"
+    explain: "la oportunidad = opportunity; la etapa = stage."
+
+  - id: es-projets-b1-03.e2
+    type: translate
+    prompt: "Translate: “the decision”"
+    answer: "la decisión"
+    accept: ["decisión"]
+
+  - id: es-projets-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/obstaculo-es.mp3
+    answer: "obstáculo"
+    prompt: "Type the word you hear."
+
+  - id: es-projets-b1-03.e4
+    type: word_bank
+    prompt: "Build: “My life took a turn.”"
+    tokens: ["Mi", "vida", "dio", "un", "giro", "cambio"]
+    answer: ["Mi", "vida", "dio", "un", "giro"]
+
+  - id: es-projets-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["la etapa", "stage"]
+      - ["la planificación", "planning"]
+      - ["la motivación", "motivation"]
+      - ["la constancia", "perseverance"]
+      - ["el progreso", "progress"]
+
+  - id: es-projets-b1-03.e6
+    type: mcq
+    prompt: "“Mi ___ ahora es encontrar trabajo.” (priority)"
+    options: ["prioridad", "constancia", "motivación"]
+    answer: "prioridad"
+    explain: "la prioridad = priority; la constancia = perseverance."

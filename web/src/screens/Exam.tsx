@@ -8,11 +8,14 @@ import {
   ExamSection,
   ExamSectionResult,
 } from "../api";
+import { DIPLOMA_FORMATS, DIPLOMAS, diplomaOfId, isDiploma, isDiplomaReport } from "../diplomas";
+import { useLanguage } from "../language";
 import { useLevel } from "../level";
 
 export default function Exam() {
   const { level } = useLevel();
-  // The TEF Canada mock is one exam for every level; DELF + level practice are per level.
+  const { ui } = useLanguage();
+  // The TEF Canada mock is one exam for every level; diplomas + level practice are per level.
   const [tefMocks, setTefMocks] = useState<ExamBlueprintSummary[]>([]);
   const [blueprints, setBlueprints] = useState<ExamBlueprintSummary[]>([]);
   const [history, setHistory] = useState<ExamAttemptSummary[]>([]);
@@ -94,22 +97,23 @@ export default function Exam() {
 
   if (attempt) {
     const allRecorded = attempt.blueprint.sections.every((s) => recorded[s.skill]);
-    const delf = attempt.blueprint.format === "delf";
+    const format = attempt.blueprint.format;
+    const diploma = isDiploma(format) ? DIPLOMAS[format] : undefined;
     return (
       <div>
         <h1>{attempt.blueprint.title}</h1>
         <p className="muted" style={{ marginTop: -10 }}>
           Practice each section (opens in a new tab), then record your result.{" "}
-          {delf
-            ? "Each épreuve is marked /25 — you pass with 50/100 and at least 5/25 in every section."
-            : "Finish for your CLB estimate."}
+          {diploma
+            ? `Each ${diploma.section} is marked /25 — you pass with ${diploma.rule}.`
+            : `Finish for your ${ui.estimate}.`}
         </p>
         <div className="stack">
           {attempt.blueprint.sections.map((s) => (
             <SectionRow
               key={s.skill}
               section={s}
-              delf={delf}
+              diploma={!!diploma}
               recorded={!!recorded[s.skill]}
               onRecord={async (body) => {
                 await api.examSection(attempt.id, body);
@@ -121,9 +125,9 @@ export default function Exam() {
         <button className="btn wide" style={{ marginTop: 16 }} disabled={!allRecorded} onClick={finish}>
           {!allRecorded
             ? "Record every section to finish"
-            : delf
-              ? "Finish & see DELF result"
-              : "Finish & see CLB report"}
+            : diploma
+              ? `Finish & see ${diploma.name} result`
+              : `Finish & see ${ui.scale} report`}
         </button>
         {error && <div className="feedback no" style={{ marginTop: 12 }}>{error}</div>}
       </div>
@@ -132,11 +136,17 @@ export default function Exam() {
 
   const inProgress = history.filter((a) => a.status === "in_progress");
   const scored = history.filter((a) => a.clb_report);
+  // The diplomas this level offers (DELF for French, DELE for Spanish), in a fixed order.
+  const diplomas = DIPLOMA_FORMATS.filter((f) => blueprints.some((b) => b.format === f));
+  const offered = [
+    ...(tefMocks.length ? ["the TEF Canada exam"] : []),
+    ...diplomas.map((f) => `a ${DIPLOMAS[f].name} diploma at your level`),
+  ];
   return (
     <div>
       <h1>Mock exam</h1>
       <p className="muted" style={{ marginTop: -10 }}>
-        Timed four-section mocks: the TEF Canada exam, or a DELF diploma at your level.
+        Timed four-section mocks{offered.length ? `: ${offered.join(", or ")}.` : "."}
       </p>
 
       <MockList
@@ -146,18 +156,21 @@ export default function Exam() {
         mocks={tefMocks}
         onStart={start}
       />
-      <MockList
-        icon="🎓"
-        title={`DELF ${level.toUpperCase()}`}
-        sub="Diploma format · each épreuve /25 · pass with 50/100"
-        mocks={blueprints.filter((b) => b.format === "delf")}
-        onStart={start}
-      />
+      {diplomas.map((f) => (
+        <MockList
+          key={f}
+          icon="🎓"
+          title={`${DIPLOMAS[f].name} ${level.toUpperCase()}`}
+          sub={`Diploma format · each ${DIPLOMAS[f].section} /25 · pass with ${DIPLOMAS[f].passTotal}`}
+          mocks={blueprints.filter((b) => b.format === f)}
+          onStart={start}
+        />
+      ))}
       <MockList
         icon="📝"
         title="Level practice"
-        sub={`TEF-style sections using ${level.toUpperCase()} material · CLB estimate`}
-        mocks={blueprints.filter((b) => b.format !== "delf")}
+        sub={`${ui.exam}-style sections using ${level.toUpperCase()} material · ${ui.estimate}`}
+        mocks={blueprints.filter((b) => !isDiploma(b.format))}
         onStart={start}
       />
       {tefMocks.length + blueprints.length === 0 && <div className="card muted">No mocks available yet.</div>}
@@ -198,7 +211,8 @@ export default function Exam() {
 function examLabel(a: ExamAttemptSummary) {
   if (a.level === "tef") return "TEF Canada";
   const lvl = a.level.toUpperCase();
-  return a.blueprint_id.startsWith("delf-") ? `DELF ${lvl}` : lvl;
+  const diploma = diplomaOfId(a.blueprint_id);
+  return diploma ? `${DIPLOMAS[diploma].name} ${lvl}` : lvl;
 }
 
 function MockList({
@@ -232,7 +246,7 @@ function MockList({
   );
 }
 
-// One practice link per document / task: a TEF or DELF comprehension test is several
+// One practice link per document / task: a TEF or diploma comprehension test is several
 // short documents, not a single set.
 function practiceLinks(s: ExamSection): { href: string; label: string }[] {
   if (s.skill === "speaking") return [{ href: "/speaking", label: "Practice speaking" }];
@@ -247,15 +261,16 @@ function practiceLinks(s: ExamSection): { href: string; label: string }[] {
 
 function SectionRow({
   section,
-  delf,
+  diploma,
   recorded,
   onRecord,
 }: {
   section: ExamSection;
-  delf: boolean;
+  diploma: boolean;
   recorded: boolean;
   onRecord: (body: ExamSectionResult) => Promise<void>;
 }) {
+  const { ui } = useLanguage();
   const isComprehension = section.skill === "reading" || section.skill === "listening";
   const [correct, setCorrect] = useState("");
   const [total, setTotal] = useState("");
@@ -268,12 +283,16 @@ function SectionRow({
     onRecord(
       isComprehension
         ? { skill: section.skill, correct: Number(correct), total: Number(total) }
-        : delf
+        : diploma
           ? { skill: section.skill, score: Number(score) }
           : { skill: section.skill, clb_estimate: Number(clb) }
     );
 
-  const canRecord = isComprehension ? correct !== "" && Number(total) > 0 : !delf || scoreValid;
+  const canRecord = isComprehension ? correct !== "" && Number(total) > 0 : !diploma || scoreValid;
+  // Say why Record is grey once something is typed (QA 1303).
+  const hint = isComprehension
+    ? correct !== "" && total !== "" && Number(total) <= 0 ? "Total must be above 0." : ""
+    : diploma && score.trim() !== "" && !scoreValid ? "Enter points from 0 to 25." : "";
 
   return (
     <div className="card">
@@ -295,17 +314,17 @@ function SectionRow({
         <div className="btn-row" style={{ marginTop: 12, alignItems: "center" }}>
           {isComprehension ? (
             <>
-              <input className="text-input" style={{ width: 80 }} placeholder="correct" value={correct} onChange={(e) => setCorrect(e.target.value)} />
+              <input className="text-input" style={{ width: 96 }} placeholder="correct" value={correct} onChange={(e) => setCorrect(e.target.value)} />
               <span className="muted">/</span>
-              <input className="text-input" style={{ width: 80 }} placeholder="total" value={total} onChange={(e) => setTotal(e.target.value)} />
+              <input className="text-input" style={{ width: 96 }} placeholder="total" value={total} onChange={(e) => setTotal(e.target.value)} />
             </>
-          ) : delf ? (
+          ) : diploma ? (
             <>
-              <input className="text-input" style={{ width: 80 }} placeholder="points" inputMode="decimal" value={score} onChange={(e) => setScore(e.target.value)} />
+              <input className="text-input" style={{ width: 96 }} placeholder="points" inputMode="decimal" value={score} onChange={(e) => setScore(e.target.value)} />
               <span className="muted">/ 25</span>
             </>
           ) : (
-            <label className="muted">CLB&nbsp;
+            <label className="muted">{ui.scale}&nbsp;
               <select className="text-input" style={{ width: "auto", display: "inline-block" }} value={clb} onChange={(e) => setClb(e.target.value)}>
                 {Array.from({ length: 12 }, (_, i) => i + 1).map((n) => <option key={n} value={n}>{n}</option>)}
               </select>
@@ -314,33 +333,35 @@ function SectionRow({
           <button className="btn" disabled={!canRecord} onClick={record}>Record</button>
         </div>
       )}
+      {!recorded && hint && <div className="muted" style={{ marginTop: 6 }}>{hint}</div>}
     </div>
   );
 }
 
 function ReportCard({ report, compact = false }: { report: ExamReport; compact?: boolean }) {
-  const delf = report.format === "delf";
-  const good = delf ? report.passed : report.target_met;
-  const headline = delf ? `${report.total} / ${report.max}` : `CLB ${report.overall ?? "—"}`;
+  const { ui } = useLanguage();
+  const diploma = isDiplomaReport(report);
+  const good = diploma ? report.passed : report.target_met;
+  const headline = diploma ? `${report.total} / ${report.max}` : `${ui.scale} ${report.overall ?? "—"}`;
   return (
     <div className={compact ? "" : "card stack center"}>
       {!compact && (
         <div style={{ fontSize: 40, fontWeight: 800, color: good ? "var(--green)" : "var(--gold)" }}>{headline}</div>
       )}
-      {!compact && delf && (
+      {!compact && diploma && (
         <div className="muted">
-          {report.passed ? "Pass" : "Not yet — a pass needs 50/100 and at least 5/25 in every épreuve"}
+          {report.passed ? "Pass" : `Not yet — ${DIPLOMAS[report.format].fail}`}
         </div>
       )}
       <div className="btn-row" style={{ justifyContent: compact ? "flex-start" : "center", flexWrap: "wrap", marginTop: 6 }}>
         {Object.entries(report.per_skill).map(([skill, v]) => (
           <span key={skill} className="pill" style={{ textTransform: "capitalize" }}>
-            {skill}: {delf ? `${v}/25` : `CLB ${v}`}
+            {skill}: {diploma ? `${v}/25` : `${ui.scale} ${v}`}
           </span>
         ))}
         {compact && (
           <span className="pill" style={{ fontWeight: 800 }}>
-            {delf ? `${headline} · ${report.passed ? "pass" : "not yet"}` : `overall ${report.overall ?? "—"}`}
+            {diploma ? `${headline} · ${report.passed ? "pass" : "not yet"}` : `overall ${report.overall ?? "—"}`}
           </span>
         )}
       </div>

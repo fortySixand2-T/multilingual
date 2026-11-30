@@ -6,6 +6,7 @@ Closes AC0.9. The JWT/password primitives live in `app/users/auth.py` (framework
 
 from __future__ import annotations
 
+import re
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, status
@@ -27,10 +28,23 @@ _bearer = HTTPBearer(auto_error=False)
 # Normalize once so signup and login key on the same value — otherwise `Bob@x.com` and
 # `bob@x.com` become two accounts and login can't find a differently-cased signup (qa-101).
 NormalizedEmail = Annotated[str, AfterValidator(lambda v: v.strip().lower())]
+# Signup also checks the shape (one @, a dotted domain, no spaces): "x" was accepted and
+# became an unreachable account (qa round 066). Login stays lenient so no existing
+# account is locked out.
+_EMAIL = re.compile(r"[^@\s]+@[^@\s]+\.[^@\s.]+")
+
+
+def _email_shape(v: str) -> str:
+    if len(v) > 254 or not _EMAIL.fullmatch(v):
+        raise ValueError("enter a valid email address")
+    return v
+
+
+SignupEmail = Annotated[NormalizedEmail, AfterValidator(_email_shape)]
 
 
 class SignupRequest(BaseModel):
-    email: NormalizedEmail
+    email: SignupEmail
     password: str = Field(min_length=8)
     invite_code: str
     # required, non-blank, and capped: a blank name falls back to email on the shared

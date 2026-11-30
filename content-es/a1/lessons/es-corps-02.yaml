@@ -1,0 +1,39 @@
+id: es-corps-02
+title: "Head & hands"
+grammar_point: "« me duele » + body part"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_oreja, es_diente, es_cuello, es_hombro, es_dedo]
+pass_threshold: 8.0
+exercises:
+  - id: es-corps-02.e1
+    type: mcq
+    prompt: "“Me duele el diente.” = ?"
+    options: ["My tooth hurts.", "My neck hurts.", "My finger hurts."]
+    answer: "My tooth hurts."
+    explain: "me duele + body part = my … hurts. Spanish uses el, not mi."
+
+  - id: es-corps-02.e2
+    type: translate
+    prompt: "Translate: “the neck”"
+    answer: "el cuello"
+    accept: [cuello]
+
+  - id: es-corps-02.e3
+    type: listen_type
+    audio_ref: a1/audio/oreja-es.mp3
+    answer: oreja
+    prompt: "Type the word you hear."
+
+  - id: es-corps-02.e4
+    type: word_bank
+    prompt: "Build: “My shoulder hurts.”"
+    tokens: [Me, duele, el, hombro, dedo]
+    answer: [Me, duele, el, hombro]
+
+  - id: es-corps-02.e5
+    type: match_pairs
+    pairs:
+      - ["la oreja", ear]
+      - ["el dedo", finger]
+      - ["el diente", tooth]

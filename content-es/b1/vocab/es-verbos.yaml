@@ -1,0 +1,419 @@
+- id: es_comenzar_a
+  es: comenzar a
+  ipa: komenˈθaɾ a
+  en: "to begin to (+ infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_ponerse_a
+  es: ponerse a
+  ipa: poˈneɾse a
+  en: "to start, to take up (+ infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_dudar_en
+  es: dudar en
+  ipa: duˈdaɾ en
+  en: to hesitate to
+  pos: verb
+  tags: [verbs]
+
+- id: es_tratar_de
+  es: tratar de
+  ipa: tɾaˈtaɾ de
+  en: "to try to, to seek to (+ infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_aprender_a
+  es: aprender a
+  ipa: apɾenˈdeɾ a
+  en: "to learn to (+ infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_conseguir
+  es: conseguir
+  ipa: konseˈgiɾ
+  en: "to manage to, to succeed in (+ infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_continuar
+  es: continuar
+  ipa: kontiˈnwaɾ
+  en: "to carry on (continuar + gerund)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_ayudar_a
+  es: ayudar a
+  ipa: aʝuˈdaɾ a
+  en: "to help to (+ infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_intentar
+  es: intentar
+  ipa: intenˈtaɾ
+  en: "to try to (+ infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_decidir
+  es: decidir
+  ipa: deθiˈdiɾ
+  en: to decide to
+  pos: verb
+  tags: [verbs]
+
+- id: es_aceptar
+  es: aceptar
+  ipa: aθepˈtaɾ
+  en: to agree to
+  pos: verb
+  tags: [verbs]
+
+- id: es_negarse_a
+  es: negarse a
+  ipa: neˈgaɾse a
+  en: to refuse to
+  pos: verb
+  tags: [verbs]
+
+- id: es_olvidarse_de
+  es: olvidarse de
+  ipa: olbiˈdaɾse de
+  en: to forget to
+  pos: verb
+  tags: [verbs]
+
+- id: es_evitar
+  es: evitar
+  ipa: ebiˈtaɾ
+  en: to avoid
+  pos: verb
+  tags: [verbs]
+
+- id: es_optar_por
+  es: optar por
+  ipa: opˈtaɾ poɾ
+  en: to choose to
+  pos: verb
+  tags: [verbs]
+
+- id: es_permitir
+  es: permitir
+  ipa: peɾmiˈtiɾ
+  en: to allow to
+  pos: verb
+  tags: [verbs]
+
+- id: es_prometer
+  es: prometer
+  ipa: pɾomeˈteɾ
+  en: to promise to
+  pos: verb
+  tags: [verbs]
+
+- id: es_proponer
+  es: proponer
+  ipa: pɾopoˈneɾ
+  en: "to propose, to suggest"
+  pos: verb
+  tags: [verbs]
+
+- id: es_arriesgarse_a
+  es: arriesgarse a
+  ipa: arjesˈgaɾse a
+  en: "to risk (+ infinitive)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_acabar_de
+  es: acabar de
+  ipa: akaˈbaɾ de
+  en: "to have just (+ infinitive); to finish"
+  pos: verb
+  tags: [verbs]
+
+- id: es_inscribirse
+  es: inscribirse
+  ipa: inskɾiˈbiɾse
+  en: "to register, to sign up"
+  pos: verb
+  tags: [verbs]
+
+- id: es_informarse
+  es: informarse
+  ipa: infoɾˈmaɾse
+  en: "to find out, to enquire"
+  pos: verb
+  tags: [verbs]
+
+- id: es_quejarse
+  es: quejarse
+  ipa: keˈxaɾse
+  en: to complain
+  pos: verb
+  tags: [verbs]
+
+- id: es_apanarse
+  es: apañarse
+  ipa: apaˈɲaɾse
+  en: "to manage, to cope (Spain; Latin America: arreglárselas)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_encargarse_de
+  es: encargarse de
+  ipa: enkaɾˈgaɾse de
+  en: to take care of
+  pos: verb
+  tags: [verbs]
+
+- id: es_darse_cuenta
+  es: darse cuenta
+  ipa: ˈdaɾse ˈkwenta
+  en: to realise
+  pos: verb
+  tags: [verbs]
+
+- id: es_acostumbrarse_a
+  es: acostumbrarse a
+  ipa: akostumˈbɾaɾse a
+  en: to get used to
+  pos: verb
+  tags: [verbs]
+
+- id: es_acordarse_de
+  es: acordarse de
+  ipa: akoɾˈdaɾse de
+  en: to remember
+  pos: verb
+  tags: [verbs]
+
+- id: es_desconfiar_de
+  es: desconfiar de
+  ipa: deskonˈfjaɾ de
+  en: "to be wary of, to distrust"
+  pos: verb
+  tags: [verbs]
+
+- id: es_disculparse
+  es: disculparse
+  ipa: diskulˈpaɾse
+  en: to apologise
+  pos: verb
+  tags: [verbs]
+
+- id: es_mudarse
+  es: mudarse
+  ipa: muˈdaɾse
+  en: to move house
+  pos: verb
+  tags: [verbs]
+
+- id: es_arreglar
+  es: arreglar
+  ipa: areˈglaɾ
+  en: "to sort out, to fix"
+  pos: verb
+  tags: [verbs]
+
+- id: es_rellenar
+  es: rellenar
+  ipa: reʝeˈnaɾ
+  en: "to fill in (a form) (Latin America: llenar)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_localizar
+  es: localizar
+  ipa: lokaliˈθaɾ
+  en: "to reach, to get hold of (someone)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_alquilar
+  es: alquilar
+  ipa: alkiˈlaɾ
+  en: "to rent (Latin America also: rentar)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_aumentar
+  es: aumentar
+  ipa: awmenˈtaɾ
+  en: to increase
+  pos: verb
+  tags: [verbs]
+
+- id: es_disminuir
+  es: disminuir
+  ipa: dismiˈnwiɾ
+  en: to decrease
+  pos: verb
+  tags: [verbs]
+
+- id: es_mejorar
+  es: mejorar
+  ipa: mexoˈɾaɾ
+  en: to improve
+  pos: verb
+  tags: [verbs]
+
+- id: es_empeorar
+  es: empeorar
+  ipa: empeoˈɾaɾ
+  en: to get worse
+  pos: verb
+  tags: [verbs]
+
+- id: es_evolucionar
+  es: evolucionar
+  ipa: eboluθjoˈnaɾ
+  en: "to evolve, to change"
+  pos: verb
+  tags: [verbs]
+
+- id: es_transformar
+  es: transformar
+  ipa: tɾansfoɾˈmaɾ
+  en: to transform
+  pos: verb
+  tags: [verbs]
+
+- id: es_sustituir
+  es: sustituir
+  ipa: sustiˈtwiɾ
+  en: to replace
+  pos: verb
+  tags: [verbs]
+
+- id: es_reducir
+  es: reducir
+  ipa: reduˈθiɾ
+  en: to reduce
+  pos: verb
+  tags: [verbs]
+
+- id: es_desarrollar
+  es: desarrollar
+  ipa: desaroˈʝaɾ
+  en: to develop
+  pos: verb
+  tags: [verbs]
+
+- id: es_mantener
+  es: mantener
+  ipa: manteˈneɾ
+  en: to maintain
+  pos: verb
+  tags: [verbs]
+
+- id: es_alcanzar
+  es: alcanzar
+  ipa: alkanˈθaɾ
+  en: to reach
+  pos: verb
+  tags: [verbs]
+
+- id: es_superar
+  es: superar
+  ipa: supeˈɾaɾ
+  en: "to exceed, to overcome"
+  pos: verb
+  tags: [verbs]
+
+- id: es_durar
+  es: durar
+  ipa: duˈɾaɾ
+  en: to last
+  pos: verb
+  tags: [verbs]
+
+- id: es_faltar
+  es: faltar
+  ipa: falˈtaɾ
+  en: "to be missing, to lack"
+  pos: verb
+  tags: [verbs]
+
+- id: es_prever
+  es: prever
+  ipa: pɾeˈbeɾ
+  en: "to foresee, to plan"
+  pos: verb
+  tags: [verbs]
+
+- id: es_relatar
+  es: relatar
+  ipa: relaˈtaɾ
+  en: "to recount, to report"
+  pos: verb
+  tags: [verbs]
+
+- id: es_describir
+  es: describir
+  ipa: deskɾiˈbiɾ
+  en: to describe
+  pos: verb
+  tags: [verbs]
+
+- id: es_comparar
+  es: comparar
+  ipa: kompaˈɾaɾ
+  en: to compare
+  pos: verb
+  tags: [verbs]
+
+- id: es_fijarse_en
+  es: fijarse en
+  ipa: fiˈxaɾse en
+  en: to notice
+  pos: verb
+  tags: [verbs]
+
+- id: es_aconsejar
+  es: aconsejar
+  ipa: akonseˈxaɾ
+  en: to advise
+  pos: verb
+  tags: [verbs]
+
+- id: es_recomendar
+  es: recomendar
+  ipa: rekomenˈdaɾ
+  en: to recommend
+  pos: verb
+  tags: [verbs]
+
+- id: es_reconocer
+  es: reconocer
+  ipa: rekonoˈθeɾ
+  en: "to acknowledge, to recognise"
+  pos: verb
+  tags: [verbs]
+
+- id: es_preferir
+  es: preferir
+  ipa: pɾefeˈɾiɾ
+  en: to prefer
+  pos: verb
+  tags: [verbs]
+
+- id: es_resolver
+  es: resolver
+  ipa: resolˈbeɾ
+  en: to solve
+  pos: verb
+  tags: [verbs]
+
+- id: es_obtener
+  es: obtener
+  ipa: obteˈneɾ
+  en: to obtain
+  pos: verb
+  tags: [verbs]

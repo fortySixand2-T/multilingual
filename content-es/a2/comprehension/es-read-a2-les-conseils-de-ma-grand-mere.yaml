@@ -1,0 +1,49 @@
+id: es-read-a2-les-conseils-de-ma-grand-mere
+level: a2
+skill: reading
+title: "Los consejos de mi abuela"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Mi abuela tiene muchos consejos. «Antes de irse de casa, hay que cerrar las ventanas.
+  No hay que tirar el pan. Para vivir muchos años, come verduras y camina un poco cada
+  día. No hay que dejar a los niños tocar las plantas del jardín: las plantas pueden
+  morir. Para convertirse en médico, hay que trabajar mucho. Cuando vas a recibir un
+  regalo, da las gracias. ¡Y qué bonito es regalar flores!» También le gusta imaginar
+  el futuro de sus nietos. Sus consejos pueden parecer un poco anticuados, pero me
+  encanta oír sus historias. Las sabe contar muy bien. Ahora quiere retomar sus clases
+  de piano. Dice que nunca hay que abandonar lo que te gusta y que la vida puede
+  cambiar en un día.
+questions:
+  - id: es-read-a2-les-conseils-de-ma-grand-mere.q1
+    prompt: "¿Qué hay que hacer antes de irse de casa?"
+    options:
+      - "Cerrar las ventanas"
+      - "Tirar el pan"
+      - "Regalar flores"
+    answer: "Cerrar las ventanas"
+    explain: "« Antes de irse de casa, hay que cerrar las ventanas. »"
+  - id: es-read-a2-les-conseils-de-ma-grand-mere.q2
+    prompt: "¿Por qué los niños no deben tocar las plantas?"
+    options:
+      - "Las plantas pueden morir"
+      - "Son peligrosas"
+      - "Están a la venta"
+    answer: "Las plantas pueden morir"
+    explain: "« las plantas pueden morir »."
+  - id: es-read-a2-les-conseils-de-ma-grand-mere.q3
+    prompt: "Según la abuela, ¿qué hace falta para convertirse en médico?"
+    options:
+      - "Trabajar mucho"
+      - "Comer verduras"
+      - "Recibir regalos"
+    answer: "Trabajar mucho"
+    explain: "« Para convertirse en médico, hay que trabajar mucho. »"
+  - id: es-read-a2-les-conseils-de-ma-grand-mere.q4
+    prompt: "¿Qué le encanta a la persona?"
+    options:
+      - "Oír las historias de su abuela"
+      - "Imaginar el futuro"
+      - "Trabajar en el jardín"
+    answer: "Oír las historias de su abuela"
+    explain: "« me encanta oír sus historias »."

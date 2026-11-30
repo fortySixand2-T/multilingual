@@ -1,0 +1,46 @@
+id: es-ville-b2-01
+title: "Urban planning & intensity"
+grammar_point: "la intensidad ligada a una causa: tanto más … cuanto que"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [es_urbanismo, es_movilidad, es_atasco, es_periferia, es_acondicionamiento, es_densidad]
+pass_threshold: 8.0
+exercises:
+  - id: es-ville-b2-01.e1
+    type: mcq
+    prompt: "“Los atascos son ___ más frecuentes cuanto más densa es la ciudad.” (…all the more frequent as…)"
+    options: ["tanto", "tan", "mucho"]
+    answer: "tanto"
+    explain: "tanto más … cuanto (más / que) = all the more … as."
+
+  - id: es-ville-b2-01.e2
+    type: translate
+    prompt: "Translate: “urban planning”"
+    answer: "el urbanismo"
+    accept: ["urbanismo"]
+
+  - id: es-ville-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/atasco-es.mp3
+    answer: "atasco"
+    prompt: "Type the word you hear."
+
+  - id: es-ville-b2-01.e4
+    type: word_bank
+    prompt: "Build: “This district is all the more sought-after as it attracts families.”"
+    tokens: ["Este", "barrio", "es", "tanto", "más", "buscado", "cuanto", "que", "atrae", "a", "las", "familias", "tan"]
+    answer: ["Este", "barrio", "es", "tanto", "más", "buscado", "cuanto", "que", "atrae", "a", "las", "familias"]
+
+  - id: es-ville-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["la movilidad", "mobility"]
+      - ["la periferia", "outskirts"]
+      - ["la densidad", "density"]
+
+  - id: es-ville-b2-01.e6
+    type: mcq
+    prompt: "“El acondicionamiento del barrio es tanto más urgente ___ que la población crece.”"
+    options: ["cuanto", "cuando", "como"]
+    answer: "cuanto"
+    explain: "tanto más urgente cuanto que = all the more urgent as."

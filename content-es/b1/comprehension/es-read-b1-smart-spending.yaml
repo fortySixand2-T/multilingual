@@ -1,0 +1,55 @@
+id: es-read-b1-smart-spending
+level: b1
+skill: reading
+title: "Consumir sin arruinarse"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Ante la subida de los precios, muchos consumidores buscan maneras de gestionar
+  mejor su dinero. La primera regla consiste en distinguir los gastos realmente
+  necesarios de los que no lo son. Antes de una compra importante, se aconseja
+  comparar los precios en varias tiendas o en internet. Aprovechar las ofertas y las
+  rebajas también permite ahorrar bastante, y conviene guardar el ticket por si hace
+  falta pedir un reembolso. Algunas personas prefieren pagar en efectivo para
+  controlar mejor su presupuesto y evitar el descubierto; al final del día, la
+  calderilla va a una hucha. Otras usan una aplicación que registra cada cargo en la
+  tarjeta, compara el importe con sus ingresos y envía una alerta cuando se alcanza
+  el límite. Pero cuidado con el crédito: pedir dinero prestado para comprar en el
+  momento puede salir caro por los intereses, y un pago aplazado
+  puede resultar mucho más caro de lo previsto. Apartar un poco de dinero cada mes,
+  aunque sea una pequeña cantidad, sigue siendo la mejor manera de preparar el
+  futuro. Con un poco de organización, es posible proteger el poder adquisitivo sin
+  privarse de todo.
+questions:
+  - id: es-read-b1-smart-spending.q1
+    prompt: "¿Cuál es la primera regla para gestionar mejor el dinero?"
+    options:
+      - "Distinguir los gastos necesarios de los demás"
+      - "No volver a comprar nada nunca"
+      - "Pedir más préstamos"
+    answer: "Distinguir los gastos necesarios de los demás"
+    explain: "« distinguir los gastos realmente necesarios de los que no lo son »."
+  - id: es-read-b1-smart-spending.q2
+    prompt: "¿Por qué algunas personas pagan en efectivo?"
+    options:
+      - "Para controlar mejor su presupuesto y evitar el descubierto"
+      - "Para ganar puntos de fidelidad"
+      - "Porque las tarjetas están prohibidas"
+    answer: "Para controlar mejor su presupuesto y evitar el descubierto"
+    explain: "« pagar en efectivo para controlar mejor su presupuesto y evitar el descubierto »."
+  - id: es-read-b1-smart-spending.q3
+    prompt: "¿Cuál es el riesgo del crédito?"
+    options:
+      - "Puede salir caro por los intereses"
+      - "Hace bajar los precios"
+      - "Elimina los recibos"
+    answer: "Puede salir caro por los intereses"
+    explain: "« pedir dinero prestado para comprar en el momento puede salir caro por los intereses »."
+  - id: es-read-b1-smart-spending.q4
+    prompt: "Según el texto, ¿cuál es la mejor manera de preparar el futuro?"
+    options:
+      - "Apartar un poco de dinero cada mes"
+      - "Gastar todos los ingresos"
+      - "Cerrar la cuenta bancaria"
+    answer: "Apartar un poco de dinero cada mes"
+    explain: "« Apartar un poco de dinero cada mes … sigue siendo la mejor manera de preparar el futuro »."

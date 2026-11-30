@@ -1,0 +1,72 @@
+id: es-societe-b2-04
+title: "Inclusion & exclusion"
+grammar_point: "la nominalización: incluir → la inclusión, marginar → la marginación"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [es_cohesion_social, es_convivencia, es_inclusion, es_exclusion, es_marginacion, es_sinhogarismo, es_banco_de_alimentos, es_voluntariado, es_entidad_social, es_red_de_proteccion_social, es_asistencia_social, es_vivienda_asequible, es_brecha_generacional, es_individualismo, es_consumismo, es_estigmatizacion, es_prejuicio]
+pass_threshold: 8.0
+exercises:
+  - id: es-societe-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["la cohesión social", "social cohesion"]
+      - ["la convivencia", "living together"]
+      - ["la inclusión", "inclusion"]
+      - ["la exclusión", "exclusion"]
+      - ["la marginación", "marginalization"]
+
+  - id: es-societe-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["el sinhogarismo", "homelessness"]
+      - ["el banco de alimentos", "food bank"]
+      - ["el voluntariado", "volunteering"]
+      - ["la entidad social", "community organization"]
+      - ["la red de protección social", "social safety net"]
+
+  - id: es-societe-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["la asistencia social", "welfare"]
+      - ["la vivienda asequible", "affordable housing"]
+      - ["la brecha generacional", "generation gap"]
+      - ["la estigmatización", "stigmatization"]
+      - ["el prejuicio", "prejudice"]
+
+  - id: es-societe-b2-04.e4
+    type: mcq
+    prompt: "In Spain, the social problem of homelessness is called…"
+    options: ["el sinhogarismo", "la exclusión", "el voluntariado"]
+    answer: "el sinhogarismo"
+    explain: "el sinhogarismo = homelessness; una persona sin hogar = a homeless person."
+
+  - id: es-societe-b2-04.e5
+    type: mcq
+    prompt: "The noun formed from “marginar” is…"
+    options: ["la marginación", "el marginal", "el margen"]
+    answer: "la marginación"
+    explain: "-ar verbs often give -ación nouns: marginar → la marginación, estigmatizar → la estigmatización."
+
+  - id: es-societe-b2-04.e6
+    type: word_bank
+    prompt: "Build: “the social safety net protects the most vulnerable”"
+    tokens: ["La", "red", "de", "protección", "social", "protege", "a", "los", "más", "vulnerables", "protegen"]
+    answer: ["La", "red", "de", "protección", "social", "protege", "a", "los", "más", "vulnerables"]
+
+  - id: es-societe-b2-04.e7
+    type: translate
+    prompt: "Translate: “affordable housing”"
+    answer: "la vivienda asequible"
+    accept: ["vivienda asequible"]
+
+  - id: es-societe-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/sinhogarismo-es.mp3
+    answer: "sinhogarismo"
+    prompt: "Type the word you hear."
+
+  - id: es-societe-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["el individualismo", "individualism"]
+      - ["el consumismo", "consumerism"]

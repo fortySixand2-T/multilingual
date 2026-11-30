@@ -11,8 +11,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.exam.loader import load_blueprints
 from app.exam.tables import ExamBlueprintRow
+from app.lang import current_pack
 
-DEFAULT_CONTENT_ROOT = "content"
+DEFAULT_CONTENT_ROOT = current_pack().content_dir
 
 
 async def sync_blueprints(session: AsyncSession, content_root: str | Path, level: str) -> int:

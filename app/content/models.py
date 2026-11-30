@@ -16,7 +16,7 @@ The loader upserts by id; never reuse or rename a published id.
 
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import AliasChoices, BaseModel, ConfigDict, Field, model_validator
 
 _Strict = ConfigDict(extra="forbid")
 
@@ -140,7 +140,9 @@ class Lesson(BaseModel):
 class Vocab(BaseModel):
     model_config = _Strict
     id: str  # this IS the FSRS card key
-    fr: str
+    # The word itself. YAML spells the key for the pack (`fr:` / `es:`); code reads
+    # `.fr` either way and dumps it as `fr`, so every consumer is unchanged.
+    fr: str = Field(validation_alias=AliasChoices("fr", "es"))
     en: str
     audio: str = ""
     pos: str = ""

@@ -1,0 +1,144 @@
+- id: es_inteligencia_artificial
+  es: la inteligencia artificial
+  ipa: la inteliˈxenθja aɾtifiˈθjal
+  en: artificial intelligence
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_digital
+  es: digital
+  ipa: dixiˈtal
+  en: digital
+  pos: adjective
+  tags: [science]
+
+- id: es_dato
+  es: el dato
+  ipa: el ˈdato
+  en: "(piece of) data (los datos = data)"
+  gender: m
+  pos: noun
+  tags: [science]
+
+- id: es_algoritmo
+  es: el algoritmo
+  ipa: el algoˈɾitmo
+  en: algorithm
+  gender: m
+  pos: noun
+  tags: [science]
+
+- id: es_innovacion
+  es: la innovación
+  ipa: la innobaˈθjon
+  en: innovation
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_dispositivo_conectado
+  es: el dispositivo conectado
+  ipa: el disposiˈtibo konekˈtado
+  en: connected device
+  gender: m
+  pos: noun
+  tags: [science]
+
+- id: es_ciberseguridad
+  es: la ciberseguridad
+  ipa: la θibeɾseguɾiˈdad
+  en: cybersecurity
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_privacidad
+  es: la privacidad
+  ipa: la pɾibaθiˈdad
+  en: privacy
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_etica
+  es: la ética
+  ipa: la ˈetika
+  en: ethics
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_automatizacion
+  es: la automatización
+  ipa: la awtomatiθaˈθjon
+  en: automation
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_software
+  es: el software
+  ipa: el ˈsoftweɾ
+  en: software
+  gender: m
+  pos: noun
+  tags: [science]
+
+- id: es_usuario
+  es: el usuario
+  ipa: el uˈswaɾjo
+  en: user
+  gender: mf
+  fem: la usuaria
+  fem_ipa: la uˈswaɾja
+  pos: noun
+  tags: [science]
+
+- id: es_hallazgo
+  es: el hallazgo
+  ipa: el aˈʝaθgo
+  en: "discovery, finding"
+  gender: m
+  pos: noun
+  tags: [science]
+
+- id: es_experimentacion
+  es: la experimentación
+  ipa: la ekspeɾimentaˈθjon
+  en: experimentation
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_fiabilidad
+  es: la fiabilidad
+  ipa: la fjabiliˈdad
+  en: "reliability (Latin America: la confiabilidad)"
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_dependencia
+  es: la dependencia
+  ipa: la depenˈdenθja
+  en: "dependence, reliance"
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_robotica
+  es: la robótica
+  ipa: la roˈbotika
+  en: robotics
+  gender: f
+  pos: noun
+  tags: [science]
+
+- id: es_vigilancia
+  es: la vigilancia
+  ipa: la bixiˈlanθja
+  en: "surveillance, monitoring"
+  gender: f
+  pos: noun
+  tags: [science]

@@ -1,0 +1,58 @@
+id: es-read-b1-continuing-education
+level: b1
+skill: reading
+title: "Volver a estudiar de adulto"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Cada vez más adultos deciden retomar los estudios, a veces muchos años después de
+  dejar el instituto. Algunos quieren cambiar de profesión, otros desean conseguir
+  un ascenso o simplemente adquirir nuevos conocimientos. Hoy hay muchos cursos de
+  formación disponibles por la tarde o en línea, lo que permite seguir trabajando al
+  mismo tiempo. En España, la UNED ofrece titulaciones completas a distancia, y el
+  SEPE organiza cursos gratuitos para mejorar las competencias de los trabajadores.
+  Esta organización exige, sin embargo, mucha autonomía y una buena gestión del
+  tiempo. Las clases en línea ofrecen una gran libertad, pero hay que saber mantener
+  la motivación sin la presencia de un profesor. Por suerte, la mayoría de los
+  centros de enseñanza proponen una pedagogía pensada para adultos, un educador de
+  referencia, un acompañamiento personalizado y foros de ayuda
+  mutua donde se resuelven dudas sobre cada asignatura. Algunos adultos pueden
+  recibir también una subvención o una beca para pagar la inscripción. Retomar los
+  estudios no siempre es fácil, sobre todo cuando se tiene familia y un empleo, y
+  los exámenes asustan al principio. Pero la mayoría de las personas encuestadas
+  afirma que el esfuerzo merece la pena: para ellas, el aprendizaje a lo largo de
+  toda la vida se ha convertido en una verdadera fuente de confianza, sea cual sea
+  su nivel de partida.
+questions:
+  - id: es-read-b1-continuing-education.q1
+    prompt: "¿Por qué algunos adultos retoman los estudios?"
+    options:
+      - "Para cambiar de profesión o conseguir un ascenso"
+      - "Para viajar al extranjero"
+      - "Para dejar de trabajar"
+    answer: "Para cambiar de profesión o conseguir un ascenso"
+    explain: "« Algunos quieren cambiar de profesión, otros desean conseguir un ascenso »."
+  - id: es-read-b1-continuing-education.q2
+    prompt: "¿Qué ventaja tienen los cursos por la tarde o en línea?"
+    options:
+      - "Permiten seguir trabajando al mismo tiempo"
+      - "Siempre son gratuitos"
+      - "Eliminan los exámenes"
+    answer: "Permiten seguir trabajando al mismo tiempo"
+    explain: "« disponibles por la tarde o en línea, lo que permite seguir trabajando al mismo tiempo »."
+  - id: es-read-b1-continuing-education.q3
+    prompt: "¿Qué exige el aprendizaje en línea?"
+    options:
+      - "Mucha autonomía y una buena gestión del tiempo"
+      - "La presencia diaria de un profesor"
+      - "Un título conseguido de antemano"
+    answer: "Mucha autonomía y una buena gestión del tiempo"
+    explain: "« Esta organización exige, sin embargo, mucha autonomía y una buena gestión del tiempo »."
+  - id: es-read-b1-continuing-education.q4
+    prompt: "¿Qué piensa la mayoría de las personas encuestadas?"
+    options:
+      - "Que el esfuerzo merece la pena"
+      - "Que es una pérdida de tiempo"
+      - "Que es demasiado caro para todo el mundo"
+    answer: "Que el esfuerzo merece la pena"
+    explain: "« la mayoría de las personas encuestadas afirma que el esfuerzo merece la pena »."

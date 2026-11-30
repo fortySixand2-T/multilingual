@@ -1,0 +1,12 @@
+id: es-write-b1-remote-request
+level: b1
+section: A
+title: "Solicitud de teletrabajo"
+min_words: 80
+max_words: 150
+prompt: |
+  Te gustaría trabajar más desde casa. Escribe un correo electrónico a tu
+  responsable: explica tu solicitud, da dos argumentos (por ejemplo, sobre la
+  productividad o el equilibrio entre la vida laboral y la personal) y propón
+  una organización concreta para tus días de teletrabajo.
+target_vocab: [es_teletrabajo, es_productividad, es_responsabilidad, es_equilibrio]

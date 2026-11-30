@@ -1,0 +1,69 @@
+- id: es_desde
+  es: desde
+  ipa: ˈdesde
+  en: "since; from (desde hace = for, with time)"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_entonces
+  es: entonces
+  ipa: enˈtonθes
+  en: "so, then"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_asi
+  es: así
+  ipa: aˈsi
+  en: "like this, like that, so"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_incluso
+  es: incluso
+  ipa: inˈkluso
+  en: even
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_tan
+  es: tan
+  ipa: tan
+  en: so (tan cansado = so tired)
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_menos
+  es: menos
+  ipa: ˈmenos
+  en: "less, fewer"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_mas_bien
+  es: más bien
+  ipa: mas bjen
+  en: rather
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_alrededor
+  es: alrededor
+  ipa: alredeˈdoɾ
+  en: around (alrededor de = around)
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_en_otro_sitio
+  es: en otro sitio
+  ipa: en ˈotɾo ˈsitjo
+  en: "elsewhere (Latin America: en otro lugar)"
+  pos: adverb
+  tags: [adverbs]
+
+- id: es_de_pie
+  es: de pie
+  ipa: de pje
+  en: "standing (Latin America: parado)"
+  pos: adverb
+  tags: [adverbs]

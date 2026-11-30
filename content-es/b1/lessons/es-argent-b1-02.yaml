@@ -1,0 +1,39 @@
+id: es-argent-b1-02
+title: "Bills and taxes"
+grammar_point: "la cantidad: demasiado, bastante, suficiente"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [es_deuda, es_extracto, es_hacienda, es_ingresos]
+pass_threshold: 8.0
+exercises:
+  - id: es-argent-b1-02.e1
+    type: mcq
+    prompt: "“Tengo ___ deudas: no puedo pagarlas todas.” (too many)"
+    options: ["demasiadas", "bastante", "poco"]
+    answer: "demasiadas"
+    explain: "demasiado agrees with the noun: demasiadas deudas (feminine plural)."
+
+  - id: es-argent-b1-02.e2
+    type: translate
+    prompt: "Translate: “income”"
+    answer: "los ingresos"
+    accept: ["ingresos"]
+
+  - id: es-argent-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/extracto-es.mp3
+    answer: "extracto"
+    prompt: "Type the word you hear."
+
+  - id: es-argent-b1-02.e4
+    type: word_bank
+    prompt: "Build: “I don't earn enough to pay the taxman (Hacienda).”"
+    tokens: ["No", "gano", "suficiente", "para", "pagar", "a", "Hacienda", "demasiado"]
+    answer: ["No", "gano", "suficiente", "para", "pagar", "a", "Hacienda"]
+
+  - id: es-argent-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["la deuda", "debt"]
+      - ["el extracto", "bank statement"]
+      - ["la Hacienda", "the tax office"]

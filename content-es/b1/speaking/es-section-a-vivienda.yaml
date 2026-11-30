@@ -1,0 +1,23 @@
+id: es-speak-b1-a-vivienda
+level: b1
+section: A
+title: "Llamar a una inmobiliaria"
+prompt: |
+  Has visto un anuncio de un piso. Llamas por teléfono a la inmobiliaria para
+  informarte antes de visitarlo y consigues toda la información útil.
+points:
+  - "informarse sobre el alquiler y los gastos"
+  - "los documentos que hay que presentar"
+  - "cómo pagar la fianza"
+  - "concertar una fecha de visita"
+openers:
+  - es: "Inmobiliaria San Miguel, ¡buenos días! ¿Llama por uno de nuestros anuncios?"
+    en: "San Miguel estate agency, good morning! Are you calling about one of our listings?"
+  - es: "Buenos días, inmobiliaria, dígame. ¿Qué piso le interesa?"
+    en: "Good morning, estate agency, go ahead. Which flat are you interested in?"
+  - es: "¿Diga? ¡Buenos días! ¿Ha visto uno de nuestros anuncios? Puedo darle todos los detalles."
+    en: "Hello? Good morning! Did you see one of our listings? I can give you all the details."
+  - es: "Sí, ¿dígame? Ah, ¿es por el piso del centro? ¡Tiene muchísimo éxito!"
+    en: "Yes, hello? Ah, is it about the flat in the town centre? It's very popular!"
+  - es: "Buenas tardes, inmobiliaria. ¿Qué quiere saber sobre esta vivienda?"
+    en: "Good evening, estate agency. What would you like to know about this property?"

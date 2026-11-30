@@ -1,0 +1,162 @@
+- id: es_futbol
+  es: el fútbol
+  ipa: el ˈfutbol
+  en: "football, soccer"
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_ciclismo
+  es: el ciclismo
+  ipa: el θiˈklismo
+  en: cycling
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_baloncesto
+  es: el baloncesto
+  ipa: el balonˈθesto
+  en: "basketball (Latin America: el básquetbol)"
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_tenis
+  es: el tenis
+  ipa: el ˈtenis
+  en: tennis
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_natacion
+  es: la natación
+  ipa: la nataˈθjon
+  en: swimming
+  gender: f
+  pos: noun
+  tags: [sports]
+
+- id: es_atletismo
+  es: el atletismo
+  ipa: el atleˈtismo
+  en: "athletics, track and field"
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_esqui
+  es: el esquí
+  ipa: el esˈki
+  en: skiing
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_patin
+  es: el patín
+  ipa: el paˈtin
+  en: skate
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_pista_de_hielo
+  es: la pista de hielo
+  ipa: la ˈpista de ˈjelo
+  en: ice rink
+  gender: f
+  pos: noun
+  tags: [sports]
+
+- id: es_partido
+  es: el partido
+  ipa: el paɾˈtido
+  en: "match, game"
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_entrenamiento
+  es: el entrenamiento
+  ipa: el entɾenaˈmjento
+  en: training
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_entrenador
+  es: el entrenador
+  ipa: el entɾenaˈdoɾ
+  en: coach
+  gender: mf
+  fem: la entrenadora
+  fem_ipa: la entɾenaˈdoɾa
+  pos: noun
+  tags: [sports]
+
+- id: es_jugador
+  es: el jugador
+  ipa: el xugaˈdoɾ
+  en: player
+  gender: mf
+  fem: la jugadora
+  fem_ipa: la xugaˈdoɾa
+  pos: noun
+  tags: [sports]
+
+- id: es_balon
+  es: el balón
+  ipa: el baˈlon
+  en: "ball (football, basketball)"
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_raqueta
+  es: la raqueta
+  ipa: la raˈketa
+  en: racket
+  gender: f
+  pos: noun
+  tags: [sports]
+
+- id: es_marcar
+  es: marcar
+  ipa: maɾˈkaɾ
+  en: to score (marcar un gol)
+  pos: verb
+  tags: [sports]
+
+- id: es_calentamiento
+  es: el calentamiento
+  ipa: el kalentaˈmjento
+  en: warm-up
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_gimnasia
+  es: la gimnasia
+  ipa: la ximˈnasja
+  en: gymnastics
+  gender: f
+  pos: noun
+  tags: [sports]
+
+- id: es_maraton
+  es: el maratón
+  ipa: el maɾaˈton
+  en: marathon
+  gender: m
+  pos: noun
+  tags: [sports]
+
+- id: es_cancha
+  es: la cancha
+  ipa: la ˈkantʃa
+  en: "court, pitch"
+  gender: f
+  pos: noun
+  tags: [sports]

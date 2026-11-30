@@ -1,0 +1,18 @@
+id: es-b1-mock-5
+level: b1
+title: "Práctica de nivel — B1 (dinero e inmigración)"
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-b1-household-budget]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-b1-citizenship-info]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [es-write-b1-bank-error, es-write-b1-immigration]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "¿Cómo organiza su presupuesto cada día? Dé ejemplos de sus gastos y de sus ahorros."
+      - "En su opinión, ¿qué ayuda más a una persona a integrarse en un país nuevo? Justifique su respuesta."

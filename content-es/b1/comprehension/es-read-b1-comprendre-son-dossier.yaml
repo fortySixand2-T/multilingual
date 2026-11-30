@@ -1,0 +1,61 @@
+id: es-read-b1-comprendre-son-dossier
+level: b1
+skill: reading
+title: "Entender tu expediente de extranjería"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Un expediente de extranjería rara vez se pierde. Se retrasa, casi siempre por la
+  misma razón: falta un documento.
+  Empecemos por las palabras. Los requisitos dicen si tienes derecho a presentar la
+  solicitud; la admisión a trámite dice si tu expediente está completo y se va a
+  estudiar. Una solicitud admitida a trámite puede acabar en denegación más tarde;
+  una solicitud no admitida ni siquiera se lee.
+  Las vías son muchas. Un trabajador cualificado puede pedir un permiso de trabajo
+  vinculado a una oferta concreta. La reagrupación familiar sigue otras reglas, y a
+  veces la empresa o un familiar hace de fiador o de patrocinio económico. Un
+  solicitante de asilo o un refugiado depende de un proceso muy distinto, más largo
+  y más controlado.
+  Luego vienen los trámites. Te citarán en la comisaría para la biometría y las
+  huellas dactilares. Te pedirán el certificado de antecedentes penales de tu país.
+  Si estudiaste en el extranjero, pide pronto la homologación de títulos o la
+  convalidación de tus estudios ante el Ministerio: tarda meses.
+  Vigila, por último, las fechas. Un permiso de residencia o una residencia temporal
+  tiene un vencimiento; la renovación se pide en los sesenta días anteriores. Se
+  admite hasta noventa días después, pero con multa. Las tasas no se devuelven en
+  caso de denegación. Y el tiempo de tramitación que se anuncia es una media, no una
+  promesa. La tarjeta de residencia de larga duración llega al final de este camino,
+  y la nacionalidad, mucho más tarde.
+questions:
+  - id: es-read-b1-comprendre-son-dossier.q1
+    prompt: "¿Qué diferencia hace el texto entre los requisitos y la admisión a trámite?"
+    options:
+      - "Los requisitos dicen si tienes derecho a presentar la solicitud; la admisión a trámite, si el expediente está completo"
+      - "Las dos expresiones quieren decir lo mismo"
+      - "La admisión a trámite solo afecta a los refugiados"
+    answer: "Los requisitos dicen si tienes derecho a presentar la solicitud; la admisión a trámite, si el expediente está completo"
+    explain: "« Los requisitos dicen si tienes derecho a presentar la solicitud; la admisión a trámite dice si tu expediente está completo »."
+  - id: es-read-b1-comprendre-son-dossier.q2
+    prompt: "¿Por qué hay que pedir pronto la homologación de títulos?"
+    options:
+      - "Porque tarda meses"
+      - "Porque es gratis el primer año"
+      - "Porque lo exige la biometría"
+    answer: "Porque tarda meses"
+    explain: "« pide pronto la homologación de títulos o la convalidación de tus estudios ante el Ministerio: tarda meses »."
+  - id: es-read-b1-comprendre-son-dossier.q3
+    prompt: "¿Cuándo hay que pedir la renovación de un permiso de residencia?"
+    options:
+      - "En los sesenta días anteriores al vencimiento"
+      - "Solo cuando ya ha vencido"
+      - "En el momento de presentar el primer expediente"
+    answer: "En los sesenta días anteriores al vencimiento"
+    explain: "« la renovación se pide en los sesenta días anteriores. Se admite hasta noventa días después, pero con multa »."
+  - id: es-read-b1-comprendre-son-dossier.q4
+    prompt: "¿Qué dice el texto del tiempo de tramitación que se anuncia?"
+    options:
+      - "Es una media, no una promesa"
+      - "Lo garantiza la ley"
+      - "Solo se aplica a la reagrupación familiar"
+    answer: "Es una media, no una promesa"
+    explain: "« el tiempo de tramitación que se anuncia es una media, no una promesa »."

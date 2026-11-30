@@ -1,0 +1,46 @@
+id: es-greetings-02
+title: "Casual greetings"
+grammar_point: "informal register"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [es_si, es_no, es_buenas, es_que_tal, es_encantado]
+pass_threshold: 8.0
+exercises:
+  - id: es-greetings-02.e1
+    type: mcq
+    prompt: "“¿Qué tal?” = ?"
+    options: ["How's it going?", "Goodbye", "Thank you"]
+    answer: "How's it going?"
+    explain: "‘¿Qué tal?’ is the everyday way to ask how someone is."
+
+  - id: es-greetings-02.e2
+    type: translate
+    prompt: "Translate: “yes”"
+    answer: "sí"
+    accept: [si]
+
+  - id: es-greetings-02.e3
+    type: listen_type
+    audio_ref: a1/audio/encantado-es.mp3
+    answer: encantado
+    prompt: "Type the word you hear."
+
+  - id: es-greetings-02.e4
+    type: word_bank
+    prompt: "Build: “Hey! How's it going?”"
+    tokens: ["¡Buenas!", "¿Qué", "tal?", "Adiós"]
+    answer: ["¡Buenas!", "¿Qué", "tal?"]
+
+  - id: es-greetings-02.e5
+    type: mcq
+    prompt: "A man meeting Ana for the first time says: “___, Ana.” (Pleased to meet you.)"
+    options: [Encantado, Encantada, Adiós]
+    answer: Encantado
+    explain: "A man says ‘encantado’; a woman says ‘encantada’."
+
+  - id: es-greetings-02.e6
+    type: match_pairs
+    pairs:
+      - ["sí", "yes"]
+      - ["no", "no"]
+      - [buenas, "hey (casual)"]

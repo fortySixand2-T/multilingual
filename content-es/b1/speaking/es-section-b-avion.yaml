@@ -1,0 +1,23 @@
+id: es-speak-b1-b-avion
+level: b1
+section: B
+title: "Los viajes en avión"
+prompt: |
+  «¿Hay que limitar los viajes en avión para proteger el medio ambiente?»
+  Da tu opinión y defiéndela con argumentos y ejemplos.
+points:
+  - "el impacto en el medio ambiente"
+  - "el coste y las alternativas (tren, videoconferencia)"
+  - "la libertad de viajar"
+  - "los empleos del sector"
+openers:
+  - es: "¡Buenos días! Un debate de actualidad: ¿hay que limitar los viajes en avión para proteger el medio ambiente? ¿Cuál es su postura?"
+    en: "Good morning! A topical debate: should we limit air travel to protect the environment? What's your position?"
+  - es: "¡Buenos días! Algunos quieren subir los impuestos sobre los billetes de avión para proteger el planeta. ¿Le parece una buena idea?"
+    en: "Good morning! Some people want to tax plane tickets more to protect the planet. Do you think it's a good idea?"
+  - es: "¡Buenos días! Coger un avión se ha vuelto muy fácil y barato. En su opinión, ¿es un problema para el medio ambiente?"
+    en: "Good morning! Flying has become very easy and cheap. In your view, is that a problem for the environment?"
+  - es: "Yo cojo el avión tres veces al año y no veo dónde está el problema. ¿Cree usted que me equivoco?"
+    en: "I fly three times a year, and I don't see the problem. Do you think I'm wrong?"
+  - es: "¡Buenas tardes! Los vuelos a diez euros, ¿le parecen estupendos o peligrosos para el planeta?"
+    en: "Good evening! Ten-euro flights: do you find that wonderful or dangerous for the planet?"

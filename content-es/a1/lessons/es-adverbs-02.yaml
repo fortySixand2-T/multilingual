@@ -1,0 +1,56 @@
+id: es-adverbs-02
+title: "Why, how, how much"
+grammar_point: "question words: por qué, cómo, cuánto"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [es_quizas, es_juntos, es_ahi, es_en_todas_partes, es_fuera, es_por_que, es_como, es_cuanto, es_sobre_todo, es_solamente, es_casi]
+pass_threshold: 8.0
+exercises:
+  - id: es-adverbs-02.e1
+    type: match_pairs
+    pairs:
+      - ["quizás", maybe]
+      - [juntos, together]
+      - ["ahí", there]
+      - [en todas partes, everywhere]
+
+  - id: es-adverbs-02.e2
+    type: match_pairs
+    pairs:
+      - [fuera, outside]
+      - ["por qué", why]
+      - ["cómo", how]
+      - ["cuánto", "how much; how many"]
+
+  - id: es-adverbs-02.e3
+    type: match_pairs
+    pairs:
+      - [sobre todo, especially]
+      - [solamente, only]
+      - [casi, almost]
+
+  - id: es-adverbs-02.e4
+    type: mcq
+    prompt: "“¿___ cuesta?” (How much is it?)"
+    options: ["Cuánto", "Cómo", "Por qué"]
+    answer: "Cuánto"
+    explain: "cuánto asks about a quantity or price: ¿cuánto cuesta?"
+
+  - id: es-adverbs-02.e5
+    type: mcq
+    prompt: "“¿___ te llamas?”"
+    options: ["Cómo", "Cuánto", "Por qué"]
+    answer: "Cómo"
+    explain: "cómo = how: ¿cómo te llamas? Question words carry an accent."
+
+  - id: es-adverbs-02.e6
+    type: word_bank
+    prompt: "Build: “Why are you outside?”"
+    tokens: ["¿Por", "qué", "estás", "fuera?", porque]
+    answer: ["¿Por", "qué", "estás", "fuera?"]
+
+  - id: es-adverbs-02.e7
+    type: translate
+    prompt: "Translate: “we eat together”"
+    answer: "comemos juntos"
+    accept: ["Comemos juntos", "nosotros comemos juntos"]

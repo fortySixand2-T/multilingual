@@ -1,0 +1,39 @@
+id: es-projets-b1-01
+title: "Talking about the future"
+grammar_point: "el futuro simple: lograré, el futuro será…"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [es_proyecto, es_futuro, es_meta, es_lograr]
+pass_threshold: 8.0
+exercises:
+  - id: es-projets-b1-01.e1
+    type: mcq
+    prompt: "“El año que viene ___ mi meta.” (I will achieve)"
+    options: ["lograré", "logro", "lograba"]
+    answer: "lograré"
+    explain: "Futuro: infinitive + é: lograré. lograr = to achieve."
+
+  - id: es-projets-b1-01.e2
+    type: translate
+    prompt: "Translate: “the future”"
+    answer: "el futuro"
+    accept: ["futuro"]
+
+  - id: es-projets-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/meta-es.mp3
+    answer: "meta"
+    prompt: "Type the word you hear."
+
+  - id: es-projets-b1-01.e4
+    type: word_bank
+    prompt: "Build: “My project will be ready in May.”"
+    tokens: ["Mi", "proyecto", "estará", "listo", "en", "mayo", "está"]
+    answer: ["Mi", "proyecto", "estará", "listo", "en", "mayo"]
+
+  - id: es-projets-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["el proyecto", "project"]
+      - ["la meta", "goal"]
+      - ["lograr", "to achieve"]

@@ -38,6 +38,8 @@ RUN curl -fsSL -o /tmp/piper.tar.gz \
 # Piper has no Canadian (fr_CA) voice; upmc is a clearer fr_FR voice than siwis
 # (default speaker 0 = "jessica"). See VOICES.md — all French voices are fr_FR.
 # siwis is fetched too, for isolated words (My deck): upmc garbles single words.
+# es_ES-davefx is the Spanish pack's voice (LANGUAGE=es, docker-compose.es.yml);
+# es_ES-sharvard (~76 MB) is its isolated-word voice, as siwis is for French.
 RUN mkdir -p /app/voices \
     && curl -fsSL -o /app/voices/fr_FR-upmc-medium.onnx \
       https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx \
@@ -46,7 +48,25 @@ RUN mkdir -p /app/voices \
     && curl -fsSL -o /app/voices/fr_FR-siwis-medium.onnx \
       https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx \
     && curl -fsSL -o /app/voices/fr_FR-siwis-medium.onnx.json \
-      https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json \
+    && curl -fsSL -o /app/voices/es_ES-davefx-medium.onnx \
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx \
+    && curl -fsSL -o /app/voices/es_ES-davefx-medium.onnx.json \
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json \
+    && curl -fsSL -o /app/voices/es_ES-sharvard-medium.onnx \
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx \
+    && curl -fsSL -o /app/voices/es_ES-sharvard-medium.onnx.json \
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx.json
+
+# Newer voices (es_ES-davefx) list English diphthongs ("aɪ", "oʊ"…) as multi-codepoint
+# phonemes, which this 2023 piper binary refuses to load (SIGABRT). espeak never emits
+# them for these languages, so drop them from the id map; the model is untouched.
+# Then synthesize one line per voice so an unloadable voice fails the build, not a
+# learner's first Speaking turn.
+RUN python -c 'import json, pathlib; \
+[p.write_text(json.dumps({**d, "phoneme_id_map": {k: v for k, v in d["phoneme_id_map"].items() if len(k) == 1}})) \
+ for p in pathlib.Path("/app/voices").glob("*.onnx.json") for d in [json.loads(p.read_text())]]'
+RUN for m in /app/voices/*.onnx; do echo "Bonjour, hola." | piper --model "$m" --output_file /dev/null || exit 1; done
 
 WORKDIR /app
 # Dependency layer (cached until the lock changes). --no-install-project: install
@@ -67,9 +87,10 @@ ENV LD_LIBRARY_PATH=/app/.venv/lib/python3.12/site-packages/nvidia/cublas/lib:/a
 # (no runtime download). Doubles as a build-time smoke test of the CPU int8 stack.
 RUN /app/.venv/bin/python -c "from faster_whisper import WhisperModel; WhisperModel('small', device='cpu', compute_type='int8')"
 
-# App source + authored content + migrations, then the built SPA.
+# App source + authored content (every language pack's tree) + migrations, then the built SPA.
 COPY app ./app
 COPY content ./content
+COPY content-es ./content-es
 COPY migrations ./migrations
 COPY alembic.ini start.sh ./
 COPY scripts ./scripts

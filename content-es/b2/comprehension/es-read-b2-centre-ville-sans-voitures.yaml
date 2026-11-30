@@ -1,0 +1,62 @@
+id: es-read-b2-centre-ville-sans-voitures
+level: b2
+skill: reading
+title: "Tribuna: un centro sin coches"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Hace un año, mi ciudad decidió cerrar su centro a los coches tres días por semana,
+  dentro de la zona de bajas emisiones (ZBE) que la ley obliga a crear a los
+  municipios de más de cincuenta mil habitantes. Debo admitirlo: al principio estaba
+  en contra. Como muchos comerciantes, pensaba que nadie podría prescindir de su coche
+  para hacer la compra. Nadie podía imaginar la magnitud del cambio que iba a venir.
+
+  Reconozco que llegué a sospechar de las primeras cifras del ayuntamiento. Hoy, sin
+  embargo, hay motivos para alegrarse de los resultados: los datos independientes
+  parecen dar fe del éxito del proyecto, porque la afluencia a los comercios ha
+  aumentado un quince por ciento, y los niños, muchos de los cuales sufrían asma,
+  respiran mejor. El atasco de cada mañana y la congestión de las horas punta han
+  desaparecido, y el peatón ha recuperado la vía pública. El ayuntamiento prometió
+  hacerse cargo del reparto de las compras pesadas, y las familias pueden recurrir a
+  un servicio de coche compartido para los trayectos largos.
+
+  Aun así, no todo está resuelto. No se puede privar de transporte a las personas
+  mayores o con discapacidad, y para algunos trayectos, más vale a veces conservar el
+  coche. Importa que el ayuntamiento escuche también a quienes viven lejos del centro,
+  y que el carril bici y el autobús lleguen hasta sus barrios.
+
+  A pesar de estas reservas, he decidido posicionarme públicamente a favor del
+  proyecto. El reto ahora es convencer de su utilidad a quienes viven en la periferia.
+questions:
+  - id: es-read-b2-centre-ville-sans-voitures.q1
+    prompt: "¿Qué pensaba el autor al principio?"
+    options:
+      - "Que nadie podría prescindir de su coche para hacer la compra"
+      - "Que los alquileres del centro subirían por culpa del proyecto"
+      - "Que los niños sufrirían todavía más de asma"
+    answer: "Que nadie podría prescindir de su coche para hacer la compra"
+    explain: "« pensaba que nadie podría prescindir de su coche para hacer la compra »."
+  - id: es-read-b2-centre-ville-sans-voitures.q2
+    prompt: "¿Qué resultado positivo constata el autor un año después?"
+    options:
+      - "Un aumento de la afluencia a los comercios"
+      - "Una prohibición de los coches los siete días de la semana"
+      - "Una bajada de los alquileres en el centro"
+    answer: "Un aumento de la afluencia a los comercios"
+    explain: "« la afluencia a los comercios ha aumentado un quince por ciento »."
+  - id: es-read-b2-centre-ville-sans-voitures.q3
+    prompt: "Según el autor, ¿a quién no se puede privar de transporte?"
+    options:
+      - "A las personas mayores o con discapacidad"
+      - "A los comerciantes del centro"
+      - "A las familias con niños pequeños"
+    answer: "A las personas mayores o con discapacidad"
+    explain: "« No se puede privar de transporte a las personas mayores o con discapacidad »."
+  - id: es-read-b2-centre-ville-sans-voitures.q4
+    prompt: "¿Cuál es ahora el reto, según el autor?"
+    options:
+      - "Convencer a los vecinos de la periferia de la utilidad del proyecto"
+      - "Prohibir los coches todos los días en toda la ciudad"
+      - "Cerrar el servicio de coche compartido y el reparto a domicilio"
+    answer: "Convencer a los vecinos de la periferia de la utilidad del proyecto"
+    explain: "« El reto ahora es convencer de su utilidad a quienes viven en la periferia »."

@@ -1,0 +1,39 @@
+id: es-travail-b2-02
+title: "Recognition at work & intended results"
+grammar_point: "el resultado buscado: de modo que / de manera que + subjuntivo"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [es_reconocimiento, es_flexibilidad, es_competitividad, es_gratificacion, es_excedencia, es_escasez]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-b2-02.e1
+    type: mcq
+    prompt: "“Hay que reconocer el trabajo de ___ que los empleados sigan motivados.” (…so that employees stay motivated.)"
+    options: ["modo", "bien", "tanto"]
+    answer: "modo"
+    explain: "de modo que / de manera que + subjuntivo = so that (an intended result)."
+
+  - id: es-travail-b2-02.e2
+    type: translate
+    prompt: "Translate: “a bonus”"
+    answer: "la gratificación"
+    accept: ["gratificación", "una gratificación"]
+
+  - id: es-travail-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/reconocimiento-es.mp3
+    answer: "reconocimiento"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The firm offers leaves of absence so that absenteeism falls.”"
+    tokens: ["La", "empresa", "ofrece", "excedencias", "de", "manera", "que", "baje", "el", "absentismo", "baja"]
+    answer: ["La", "empresa", "ofrece", "excedencias", "de", "manera", "que", "baje", "el", "absentismo"]
+
+  - id: es-travail-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["la flexibilidad", "flexibility"]
+      - ["la competitividad", "competitiveness"]
+      - ["la escasez", "shortage"]

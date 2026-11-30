@@ -1,0 +1,13 @@
+id: es-write-b2-misinformation
+level: b2
+section: B
+title: "Redes sociales e información"
+min_words: 250
+max_words: 350
+prompt: |
+  «Las redes sociales hacen más mal que bien a la información de los
+  ciudadanos.» En un texto argumentativo y estructurado, comenta esta
+  afirmación: presenta argumentos a favor y en contra, ilústralos con ejemplos
+  precisos y da tu postura personal en la conclusión. Cuida los conectores
+  lógicos y la progresión de tu razonamiento.
+target_vocab: [es_manipulacion, es_opinion_publica, es_libertad_de_expresion, es_medios_de_comunicacion]

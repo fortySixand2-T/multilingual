@@ -1,0 +1,46 @@
+id: es-travail-b2-01
+title: "The workplace & purpose"
+grammar_point: "la finalidad: para que / a fin de que + subjuntivo"
+grammar_category: "Subjunctive"
+est_minutes: 8
+new_vocab: [es_emprendimiento, es_gestion, es_captacion_de_talento, es_cualificacion, es_penosidad, es_acoso_laboral]
+pass_threshold: 8.0
+exercises:
+  - id: es-travail-b2-01.e1
+    type: mcq
+    prompt: "“La empresa forma a sus directivos ___ sean más eficaces.” (…so that they are more effective.)"
+    options: ["para que", "para", "a fin de"]
+    answer: "para que"
+    explain: "A different subject after the purpose → para que / a fin de que + subjuntivo. Same subject → para + infinitive."
+
+  - id: es-travail-b2-01.e2
+    type: translate
+    prompt: "Translate: “talent acquisition”"
+    answer: "la captación de talento"
+    accept: ["captación de talento"]
+
+  - id: es-travail-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/gestion-es.mp3
+    answer: "gestión"
+    prompt: "Type the word you hear."
+
+  - id: es-travail-b2-01.e4
+    type: word_bank
+    prompt: "Build: “I explain so that everyone understands.”"
+    tokens: ["Explico", "para", "que", "todos", "entiendan", "entienden"]
+    answer: ["Explico", "para", "que", "todos", "entiendan"]
+
+  - id: es-travail-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["el emprendimiento", "entrepreneurship"]
+      - ["la cualificación", "qualification"]
+      - ["el acoso laboral", "workplace harassment"]
+
+  - id: es-travail-b2-01.e6
+    type: mcq
+    prompt: "“La empresa reorganiza los puestos ___ disminuya la penosidad del trabajo.”"
+    options: ["para que", "porque", "a pesar de"]
+    answer: "para que"
+    explain: "para que + subjuntivo (disminuya) expresses the aim."

@@ -1,0 +1,23 @@
+id: es-speak-b2-a-reconversion
+level: b2
+section: A
+title: "Informarse sobre una reconversión profesional"
+prompt: |
+  Estás pensando en una reconversión profesional. Llamas a una orientadora
+  laboral para obtener la información que necesitas antes de comprometerte.
+points:
+  - "las ayudas y programas a los que puedes acogerte"
+  - "lo que cubre la financiación"
+  - "los plazos que hay que prever"
+  - "de qué depende que se acepte la solicitud"
+openers:
+  - es: "Buenos días, soy orientadora laboral. Está pensando en cambiar de profesión, ¿verdad? Le escucho."
+    en: "Good morning, I'm a career adviser. You're considering a career change, is that right? I'm listening."
+  - es: "¡Buenos días! Gracias por su llamada. ¿Qué preguntas tiene sobre su proyecto de reconversión?"
+    en: "Good morning! Thank you for calling. What questions do you have about your career-change plans?"
+  - es: "Buenos días. Cambiar de profesión es una decisión importante. ¿Por dónde quiere empezar?"
+    en: "Good morning. Changing careers is a big decision. Where would you like to start?"
+  - es: "Orientación laboral, buenos días. ¿Me llama para hacer balance de su proyecto?"
+    en: "Career guidance, good morning. Are you calling to take stock of your plans?"
+  - es: "¡Buenas tardes! Mucha gente duda antes de cambiar de rumbo. ¿Qué le trae por aquí?"
+    en: "Good evening! Many people hesitate before changing paths. What brings you here?"

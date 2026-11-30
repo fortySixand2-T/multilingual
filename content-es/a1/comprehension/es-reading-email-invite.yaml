@@ -1,0 +1,32 @@
+id: es-read-email-invite
+level: a1
+skill: reading
+title: "Una invitación por correo electrónico"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  De: Lucas
+  Para: Sofía
+  Asunto: Cena el sábado
+
+  ¡Hola, Sofía!
+  Organizo una cena en mi casa el sábado a las 21 h. ¿Quieres venir? Trae un postre
+  si puedes. Contéstame antes del viernes.
+  Hasta pronto,
+  Lucas
+questions:
+  - id: es-read-email-invite.q1
+    prompt: "¿Qué día es la cena?"
+    options: [Viernes, Sábado, Domingo]
+    answer: Sábado
+    explain: "« una cena en mi casa el sábado a las 21 h »."
+  - id: es-read-email-invite.q2
+    prompt: "¿Qué pide Lucas a Sofía?"
+    options: ["Un postre", "Una bebida", "Nada"]
+    answer: "Un postre"
+    explain: "« Trae un postre si puedes. »"
+  - id: es-read-email-invite.q3
+    prompt: "¿Antes de qué día hay que contestar?"
+    options: [Jueves, Viernes, Sábado]
+    answer: Viernes
+    explain: "« Contéstame antes del viernes. »"

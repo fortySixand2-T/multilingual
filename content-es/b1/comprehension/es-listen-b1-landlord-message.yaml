@@ -1,0 +1,44 @@
+id: es-listen-b1-landlord-message
+level: b1
+skill: listening
+title: "Un mensaje del propietario"
+time_limit_seconds: 120
+audio_ref: b1/audio/es-listen-b1-landlord-message.mp3
+accent: es
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Buenos días, soy el señor Martínez, su propietario. Le llamo por su solicitud de
+  mudanza. El piso quedará libre a final de mes, así que podrá entrar a vivir el
+  día uno. Firmaremos el contrato de alquiler en la inmobiliaria. Acuérdese de
+  preparar la fianza y el primer alquiler antes de recibir las llaves. La
+  calefacción y el agua están incluidas en los gastos de comunidad, pero la
+  electricidad va a su nombre. El piso tiene sesenta metros de superficie, con
+  mobiliario nuevo y un trastero en el sótano. Si tiene algún problema de
+  fontanería, hable con el portero del edificio. No dude en llamarme si tiene
+  preguntas.
+questions:
+  - id: es-listen-b1-landlord-message.q1
+    prompt: "¿Cuándo podrá entrar a vivir el inquilino?"
+    options:
+      - "El día uno del mes"
+      - "A final de año"
+      - "Inmediatamente"
+    answer: "El día uno del mes"
+    explain: "« podrá entrar a vivir el día uno »."
+  - id: es-listen-b1-landlord-message.q2
+    prompt: "¿Qué hay que preparar antes de recibir las llaves?"
+    options:
+      - "La fianza y el primer alquiler"
+      - "Una carta de recomendación"
+      - "Un fiador"
+    answer: "La fianza y el primer alquiler"
+    explain: "« preparar la fianza y el primer alquiler antes de recibir las llaves »."
+  - id: es-listen-b1-landlord-message.q3
+    prompt: "¿Qué va a nombre del inquilino?"
+    options:
+      - "La electricidad"
+      - "La calefacción"
+      - "El agua"
+    answer: "La electricidad"
+    explain: "« la electricidad va a su nombre »."

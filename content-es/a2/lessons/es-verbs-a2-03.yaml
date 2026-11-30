@@ -1,0 +1,60 @@
+id: es-verbs-a2-03
+title: "Thinking and deciding"
+grammar_point: "hay que + infinitive; me gusta + singular, me gustan + plural"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [es_hay_que, es_parecer, es_gustar, es_imaginar, es_contar, es_oir, es_vivir, es_cambiar, es_preparar]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbs-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["hay que", "you have to, one must"]
+      - ["parecer", "to seem"]
+      - ["gustar", "to please (me gusta)"]
+
+  - id: es-verbs-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["imaginar", "to imagine"]
+      - ["contar", "to count; to tell"]
+      - ["oír", "to hear"]
+
+  - id: es-verbs-a2-03.e3
+    type: match_pairs
+    pairs:
+      - ["vivir", "to live"]
+      - ["cambiar", "to change"]
+      - ["preparar", "to prepare"]
+
+  - id: es-verbs-a2-03.e4
+    type: mcq
+    prompt: "“___ salir ahora.” (We have to leave now)"
+    options: ["Hay que", "Hace que", "Hay"]
+    answer: "Hay que"
+    explain: "hay que + infinitive = one has to, it's necessary to. It never changes: hay que salir, había que salir."
+
+  - id: es-verbs-a2-03.e5
+    type: mcq
+    prompt: "“Esta película me ___ mucho.”"
+    options: ["gusta", "gustan", "gusto"]
+    answer: "gusta"
+    explain: "gustar agrees with the thing you like: me gusta la película, me gustan las películas."
+
+  - id: es-verbs-a2-03.e6
+    type: word_bank
+    prompt: "Build: “It seems easy.”"
+    tokens: ["Parece", "fácil", "parecer"]
+    answer: ["Parece", "fácil"]
+
+  - id: es-verbs-a2-03.e7
+    type: translate
+    prompt: "Translate: “I live in Madrid” (use vivir)"
+    answer: "vivo en Madrid"
+    accept: ["Vivo en Madrid", "vivo en madrid", "yo vivo en Madrid"]
+
+  - id: es-verbs-a2-03.e8
+    type: listen_type
+    audio_ref: a2/audio/imaginar-es.mp3
+    answer: "imaginar"
+    prompt: "Type the verb you hear."

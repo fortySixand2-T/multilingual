@@ -1,0 +1,37 @@
+id: es-read-b1-environment-blog
+level: b1
+skill: reading
+title: "Mis gestos por el planeta"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Desde hace un año intento reducir mi impacto en el medio ambiente y mi huella de
+  carbono. Primero empecé por el reciclaje: separo los residuos en el contenedor
+  amarillo, el azul y el verde, porque quiero disminuir lo que tiro. Después reduje
+  mi consumo de agua y de luz. También
+  evito el desperdicio de comida: cocino solo lo que voy a comer. Claro, un solo
+  ciudadano no puede cambiarlo todo, ni frenar el calentamiento global, pero si cada
+  uno hace un pequeño esfuerzo, el efecto será mayor. La solidaridad entre vecinos
+  ayuda mucho: ahora compartimos un coche para ir a trabajar. Los recursos naturales
+  del planeta no son infinitos, y la biodiversidad lo demuestra: cada especie que
+  desaparece es una advertencia. Creo en el desarrollo sostenible y en una
+  transición ecológica justa, porque el clima no espera.
+questions:
+  - id: es-read-b1-environment-blog.q1
+    prompt: "¿Por qué empezó el autor?"
+    options: ["Por el reciclaje", "Por el coche compartido", "Por la jardinería"]
+    answer: "Por el reciclaje"
+    explain: "« Primero empecé por el reciclaje »."
+  - id: es-read-b1-environment-blog.q2
+    prompt: "¿Cómo evita el autor el desperdicio de comida?"
+    options:
+      - "Cocina solo lo que va a comer"
+      - "Come en restaurantes"
+      - "Compra más comida"
+    answer: "Cocina solo lo que va a comer"
+    explain: "« cocino solo lo que voy a comer »."
+  - id: es-read-b1-environment-blog.q3
+    prompt: "¿Qué comparten ahora los vecinos?"
+    options: ["Un coche", "Un huerto", "Un piso"]
+    answer: "Un coche"
+    explain: "« ahora compartimos un coche para ir a trabajar »."

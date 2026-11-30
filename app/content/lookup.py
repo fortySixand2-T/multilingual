@@ -26,6 +26,7 @@ from app.content.ipa import normalize_ipa
 from app.content.lexicon import respell
 from app.content.personal import clamp_slug, normalize_lemma, slugify
 from app.content.tables import UserVocab, VocabLookup
+from app.lang import current_pack
 from app.storage.interface import ObjectStorage
 
 log = logging.getLogger(__name__)
@@ -76,7 +77,8 @@ def lookup_slug(word: str) -> str:
     key can be another's."""
     slug = fold_slug(word)
     typed = normalize_lemma(word).lower()
-    if accent_count(typed) and is_word(typed) and is_word(lexicon.fold(typed)):
+    bare = lexicon.fold(typed)  # año keeps its ñ: its slug is already its own
+    if accent_count(typed) and bare != typed and is_word(typed) and is_word(bare):
         slug = f"{slug}_{typed.encode().hex()}"
     return clamp_slug(slug + _noun_key(word), 64)
 
@@ -177,7 +179,7 @@ def voice_with_ipa(tts, text: str, voice: str) -> tuple[bytes, str]:
     if hasattr(tts, "synthesize_ipa"):
         wav, ipa = tts.synthesize_ipa(text=text, voice=voice)
         return wav, normalize_ipa(ipa, text)
-    return tts.synthesize(text=text, voice=voice, lang="fr"), ""
+    return tts.synthesize(text=text, voice=voice, lang=current_pack().code), ""
 
 
 async def heal_ipa(session: AsyncSession, tts, row: VocabLookup | UserVocab, voice: str) -> None:

@@ -1,0 +1,19 @@
+id: es-mock-2
+level: a1
+title: "Práctica de nivel — A1 (2)"
+# Second blueprint, composed of the newer everyday-life sets.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [es-read-email-invite]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [es-listen-announcement]
+  - skill: writing
+    time_limit_seconds: 1500
+    writing_task_ids: [es-write-a-email-resa, es-write-a1-form-trip]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Usted reserva una mesa en un restaurante. Haga la conversación con el camarero."
+      - "Describa un día normal: la mañana, la tarde y la noche."

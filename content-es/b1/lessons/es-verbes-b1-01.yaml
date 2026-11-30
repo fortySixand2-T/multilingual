@@ -1,0 +1,75 @@
+id: es-verbes-b1-01
+title: "Verbs + infinitive"
+grammar_point: "verbo + preposición + infinitivo: ponerse a, tratar de, dudar en, optar por"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [es_comenzar_a, es_ponerse_a, es_dudar_en, es_tratar_de, es_aprender_a, es_conseguir, es_continuar, es_ayudar_a, es_intentar, es_decidir, es_aceptar, es_negarse_a, es_olvidarse_de, es_evitar, es_optar_por, es_permitir, es_prometer, es_proponer, es_arriesgarse_a, es_acabar_de]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbes-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["comenzar a", "to begin to"]
+      - ["ponerse a", "to start"]
+      - ["dudar en", "to hesitate to"]
+      - ["tratar de", "to try to"]
+      - ["aprender a", "to learn to"]
+
+  - id: es-verbes-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["conseguir", "to manage to"]
+      - ["continuar", "to carry on"]
+      - ["ayudar a", "to help to"]
+      - ["intentar", "to try to"]
+      - ["decidir", "to decide to"]
+
+  - id: es-verbes-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["aceptar", "to agree to"]
+      - ["negarse a", "to refuse to"]
+      - ["olvidarse de", "to forget to"]
+      - ["evitar", "to avoid"]
+      - ["optar por", "to choose to"]
+
+  - id: es-verbes-b1-01.e4
+    type: match_pairs
+    pairs:
+      - ["permitir", "to allow to"]
+      - ["prometer", "to promise to"]
+      - ["proponer", "to propose"]
+      - ["arriesgarse a", "to risk"]
+      - ["acabar de", "to have just"]
+
+  - id: es-verbes-b1-01.e5
+    type: mcq
+    prompt: "“Me olvidé ___ cerrar la puerta.”"
+    options: ["de", "a", "en"]
+    answer: "de"
+    explain: "olvidarse de + infinitive = to forget to."
+
+  - id: es-verbes-b1-01.e6
+    type: mcq
+    prompt: "“No dudes ___ llamarme.”"
+    options: ["en", "de", "a"]
+    answer: "en"
+    explain: "dudar en + infinitive = to hesitate to."
+
+  - id: es-verbes-b1-01.e7
+    type: word_bank
+    prompt: "Build: “I learnt to swim last year.”"
+    tokens: ["Aprendí", "a", "nadar", "el", "año", "pasado", "de"]
+    answer: ["Aprendí", "a", "nadar", "el", "año", "pasado"]
+
+  - id: es-verbes-b1-01.e8
+    type: translate
+    prompt: "Translate: “to refuse to”"
+    answer: "negarse a"
+    accept: ["negarse"]
+
+  - id: es-verbes-b1-01.e9
+    type: listen_type
+    audio_ref: b1/audio/conseguir-es.mp3
+    answer: "conseguir"
+    prompt: "Type the word you hear."

@@ -1,0 +1,56 @@
+id: es-verbs-a2-02
+title: "Giving and taking"
+grammar_point: "indirect object pronouns: le regalo flores, les envío un mensaje"
+grammar_category: "Pronouns"
+est_minutes: 7
+new_vocab: [es_devolver, es_enviar, es_regalar, es_traer, es_recibir, es_mostrar, es_colocar, es_dejar, es_guardar, es_tirar, es_vender]
+pass_threshold: 8.0
+exercises:
+  - id: es-verbs-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["devolver", "to give back"]
+      - ["enviar", "to send"]
+      - ["regalar", "to give (as a gift)"]
+      - ["traer", "to bring"]
+
+  - id: es-verbs-a2-02.e2
+    type: match_pairs
+    pairs:
+      - ["recibir", "to receive"]
+      - ["mostrar", "to show"]
+      - ["colocar", "to place, to put"]
+      - ["dejar", "to leave; to let"]
+
+  - id: es-verbs-a2-02.e3
+    type: match_pairs
+    pairs:
+      - ["guardar", "to keep; to put away"]
+      - ["tirar", "to throw (away)"]
+      - ["vender", "to sell"]
+
+  - id: es-verbs-a2-02.e4
+    type: mcq
+    prompt: "“Regalo flores a mi madre.” → “___ regalo flores.”"
+    options: ["Le", "La", "Les"]
+    answer: "Le"
+    explain: "regalar algo a una persona → le (to her / to him). la would be the flowers' object pronoun only for a feminine singular thing."
+
+  - id: es-verbs-a2-02.e5
+    type: mcq
+    prompt: "“¿Envías un mensaje a tus padres?” → “¿___ envías un mensaje?”"
+    options: ["Les", "Los", "Le"]
+    answer: "Les"
+    explain: "enviar algo a varias personas → les."
+
+  - id: es-verbs-a2-02.e6
+    type: word_bank
+    prompt: "Build: “I give him back his book.”"
+    tokens: ["Le", "devuelvo", "su", "libro", "lo"]
+    answer: ["Le", "devuelvo", "su", "libro"]
+
+  - id: es-verbs-a2-02.e7
+    type: translate
+    prompt: "Translate: “keep the change” (formal)"
+    answer: "quédese con el cambio"
+    accept: ["Quédese con el cambio", "quédese el cambio", "Quédese el cambio", "puede quedarse con el cambio", "Puede quedarse con el cambio", "quedese con el cambio"]

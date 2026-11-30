@@ -1,0 +1,63 @@
+id: es-read-b1-regler-un-desaccord
+level: b1
+skill: reading
+title: "Resolver un desacuerdo sin ir al juzgado"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Un desacuerdo rara vez acaba delante de un juez. La mayoría se resuelven antes,
+  siempre que se conozcan algunas palabras.
+  Empieza por releer el contrato. Cada cláusula cuenta, sobre todo las que tratan de
+  la rescisión y del preaviso. Un contrato firmado crea una obligación para las dos
+  partes: no puedes irte de un día para otro porque ya no estás satisfecho.
+  Quejarse de palabra no resuelve nada. Si el problema continúa, presenta una
+  reclamación por escrito; en una tienda, pide la hoja de reclamaciones. Guarda una
+  copia y apunta la fecha: el plazo de respuesta empieza en ese momento. Puede que te
+  pidan un justificante o un certificado; entrégalo rápido. Si la empresa
+  reconoce el error, lo normal es disculparse y prometer una solución: pide que lo
+  haga por escrito. Si no responde, puedes presentar una queja ante la oficina de consumo de tu ayuntamiento.
+  Luego vienen los recursos. La mediación cuesta poco y se hace en unas semanas: una
+  persona neutral ayuda a las dos partes a entenderse. El arbitraje va más lejos,
+  porque la decisión es obligatoria. El juzgado, en cambio, sigue siendo lento y
+  caro.
+  Algunas precauciones. No des nunca un poder notarial a alguien que no conoces.
+  Consulta a un notario antes de firmar un documento importante. Tu consentimiento
+  tiene que ser libre, y la confidencialidad de tus datos, respetada.
+  Por último, si eres víctima de un fraude, hay que notificarlo y a veces denunciarlo
+  a la policía. En la carretera pasa lo mismo: ir en moto sin casco, superar el
+  límite de velocidad o saltarse una señal de tráfico tiene consecuencias. Una multa por una infracción de tráfico también se recurre, pero
+  dentro del plazo previsto, nunca después. Un litigio mal seguido está perdido de
+  antemano.
+questions:
+  - id: es-read-b1-regler-un-desaccord.q1
+    prompt: "¿Qué cláusulas aconseja el texto releer primero?"
+    options:
+      - "Las que tratan de la rescisión y del preaviso"
+      - "Solo las que tratan del precio"
+      - "Las que tratan de la confidencialidad"
+    answer: "Las que tratan de la rescisión y del preaviso"
+    explain: "« Cada cláusula cuenta, sobre todo las que tratan de la rescisión y del preaviso »."
+  - id: es-read-b1-regler-un-desaccord.q2
+    prompt: "¿Por qué hay que apuntar la fecha de una reclamación por escrito?"
+    options:
+      - "Porque el plazo de respuesta empieza en ese momento"
+      - "Porque una reclamación caduca al cabo de un día"
+      - "Porque lo exige el notario"
+    answer: "Porque el plazo de respuesta empieza en ese momento"
+    explain: "« apunta la fecha: el plazo de respuesta empieza en ese momento »."
+  - id: es-read-b1-regler-un-desaccord.q3
+    prompt: "¿Qué diferencia hace el texto entre la mediación y el arbitraje?"
+    options:
+      - "La mediación ayuda a las partes a entenderse; en el arbitraje, la decisión es obligatoria"
+      - "El arbitraje es gratuito y la mediación es de pago"
+      - "La mediación siempre se hace en el juzgado"
+    answer: "La mediación ayuda a las partes a entenderse; en el arbitraje, la decisión es obligatoria"
+    explain: "« una persona neutral ayuda a las dos partes a entenderse. El arbitraje va más lejos, porque la decisión es obligatoria »."
+  - id: es-read-b1-regler-un-desaccord.q4
+    prompt: "¿Qué dice el texto sobre recurrir una multa?"
+    options:
+      - "Se recurre dentro del plazo previsto, nunca después"
+      - "No se puede recurrir nunca"
+      - "Se puede recurrir en cualquier momento"
+    answer: "Se recurre dentro del plazo previsto, nunca después"
+    explain: "« Una multa por una infracción de tráfico también se recurre, pero dentro del plazo previsto, nunca después »."

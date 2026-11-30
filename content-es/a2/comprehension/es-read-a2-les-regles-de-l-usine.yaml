@@ -1,0 +1,38 @@
+id: es-read-a2-les-regles-de-l-usine
+level: a2
+skill: reading
+title: "Las normas de la fábrica"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  En nuestra fábrica, cada empleado recibe un horario. Mi turno empieza a las siete y
+  trabajo a jornada completa; mi compañero Luis trabaja a media jornada. El encargado
+  explica las tareas del día. Tenemos un descanso de treinta minutos. El empresario da
+  una herramienta a cada persona y habla a menudo de la seguridad laboral. La nómina
+  llega cada mes; el sueldo está por encima del salario mínimo. Si estoy enfermo, me
+  cojo la baja médica. La fábrica va a contratar a diez personas en mayo.
+questions:
+  - id: es-read-a2-les-regles-de-l-usine.q1
+    prompt: "¿Quién explica las tareas del día?"
+    options:
+      - "El encargado"
+      - "El empresario"
+      - "Otro empleado"
+    answer: "El encargado"
+    explain: "« El encargado explica las tareas del día. »"
+  - id: es-read-a2-les-regles-de-l-usine.q2
+    prompt: "¿Qué dice el texto sobre la nómina?"
+    options:
+      - "Llega cada mes y el sueldo está por encima del salario mínimo"
+      - "Llega cada semana"
+      - "El sueldo es igual al salario mínimo"
+    answer: "Llega cada mes y el sueldo está por encima del salario mínimo"
+    explain: "« La nómina llega cada mes; el sueldo está por encima del salario mínimo. »"
+  - id: es-read-a2-les-regles-de-l-usine.q3
+    prompt: "¿Qué va a hacer la fábrica en mayo?"
+    options:
+      - "Contratar a diez personas"
+      - "Cerrar dos semanas"
+      - "Cambiar los horarios"
+    answer: "Contratar a diez personas"
+    explain: "« La fábrica va a contratar a diez personas en mayo. »"

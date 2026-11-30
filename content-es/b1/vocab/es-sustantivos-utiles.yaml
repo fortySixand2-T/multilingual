@@ -1,0 +1,119 @@
+- id: es_manera
+  es: la manera
+  ipa: la maˈneɾa
+  en: "way, manner (de todas maneras = anyway)"
+  gender: f
+  pos: noun
+  tags: [expressions]
+
+- id: es_modo
+  es: el modo
+  ipa: el ˈmodo
+  en: "way, mode (de modo que = so that)"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_genero
+  es: el género
+  ipa: el ˈxeneɾo
+  en: "kind, genre; gender"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_parte
+  es: la parte
+  ipa: la ˈpaɾte
+  en: "part (por mi parte = for my part)"
+  gender: f
+  pos: noun
+  tags: [expressions]
+
+- id: es_resto
+  es: el resto
+  ipa: el ˈresto
+  en: "rest, remainder"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_rato
+  es: el rato
+  ipa: el ˈrato
+  en: "a while (dentro de un rato = in a bit)"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_punto
+  es: el punto
+  ipa: el ˈpunto
+  en: "point; full stop (en punto = on the dot)"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_fin
+  es: el fin
+  ipa: el fin
+  en: "end, purpose (por fin = at last)"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_caso
+  es: el caso
+  ipa: el ˈkaso
+  en: "case (en ese caso = in that case)"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_pinta
+  es: la pinta
+  ipa: la ˈpinta
+  en: "look, appearance (tener buena pinta = to look good, Spain)"
+  gender: f
+  pos: noun
+  tags: [expressions]
+
+- id: es_golpe
+  es: el golpe
+  ipa: el ˈgolpe
+  en: "blow, knock (de golpe = suddenly)"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_tipo
+  es: el tipo
+  ipa: el ˈtipo
+  en: "type; guy (informal)"
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_ronda
+  es: la ronda
+  ipa: la ˈronda
+  en: "round (pagar una ronda = to buy a round)"
+  gender: f
+  pos: noun
+  tags: [expressions]
+
+- id: es_regreso
+  es: el regreso
+  ipa: el reˈgɾeso
+  en: return
+  gender: m
+  pos: noun
+  tags: [expressions]
+
+- id: es_asunto
+  es: el asunto
+  ipa: el aˈsunto
+  en: "matter, business (no es asunto tuyo = it's none of your business)"
+  gender: m
+  pos: noun
+  tags: [expressions]

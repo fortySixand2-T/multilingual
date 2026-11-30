@@ -69,8 +69,9 @@ router.run("writing_feedback", system=..., messages=[Msg("user", "...")])
 
 ## Credits
 
-Word meanings in My deck are adapted from English Wiktionary, and word gender and
-frequency from Lexique 383; both are CC BY-SA 4.0. See
+Word meanings in My deck are adapted from English Wiktionary. French word gender and
+frequency come from Lexique 383, and Spanish word frequency from wordfreq (Robyn Speer,
+2022, https://doi.org/10.5281/zenodo.7199437). All are CC BY-SA 4.0. See
 [`app/content/data/NOTICE.md`](app/content/data/NOTICE.md) for the attribution and
 the changes made.
 

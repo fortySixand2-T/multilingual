@@ -1,0 +1,27 @@
+id: es-read-a2-review
+level: a2
+skill: reading
+title: "Una opinión sobre un restaurante"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Cenamos en el restaurante «Casa María» el sábado por la noche. El servicio fue
+  rápido y el camarero fue muy amable. Los platos estaban deliciosos, sobre todo
+  el pescado. El único problema fue el ruido: había mucha gente.
+  Los precios son razonables. Volveremos con mucho gusto.
+questions:
+  - id: es-read-a2-review.q1
+    prompt: "¿Qué es lo que más les gustó a los clientes?"
+    options: ["El pescado", "El postre", "La música"]
+    answer: "El pescado"
+    explain: "« Los platos estaban deliciosos, sobre todo el pescado »."
+  - id: es-read-a2-review.q2
+    prompt: "¿Cuál fue el único problema?"
+    options: ["El ruido", "El servicio lento", "Los precios altos"]
+    answer: "El ruido"
+    explain: "« El único problema fue el ruido »."
+  - id: es-read-a2-review.q3
+    prompt: "¿Qué opinan de los precios?"
+    options: ["Son razonables", "Son demasiado caros", "No lo dicen"]
+    answer: "Son razonables"
+    explain: "« Los precios son razonables. »"

@@ -1,0 +1,40 @@
+id: es-read-a2-les-fetes-de-l-annee
+level: a2
+skill: reading
+title: "Las fiestas del año"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  En España nos gusta celebrar muchas fiestas. En diciembre está la Navidad, y el 31 es
+  Nochevieja. El primero de enero es Año Nuevo, y el 6 de enero, el Día de Reyes: los
+  niños reciben sus regalos. En febrero está San Valentín, y en primavera llega la
+  Semana Santa. En carnaval, los niños llevan un disfraz. En verano, en las fiestas del
+  pueblo, hay un gran desfile y fuegos artificiales por la noche. Para el cumpleaños de
+  mi hija, envío una invitación a sus amigos. Voy a invitar a veinte personas. Ponemos
+  decoración y una vela en la tarta, y todos le queremos desear un feliz cumpleaños. El
+  mes que viene es la boda de mi hermano y el bautizo de mi sobrino.
+questions:
+  - id: es-read-a2-les-fetes-de-l-annee.q1
+    prompt: "¿Qué llevan los niños en carnaval?"
+    options:
+      - "Un disfraz"
+      - "Una decoración"
+      - "Un uniforme"
+    answer: "Un disfraz"
+    explain: "« En carnaval, los niños llevan un disfraz. »"
+  - id: es-read-a2-les-fetes-de-l-annee.q2
+    prompt: "¿Cuántas personas va a invitar al cumpleaños?"
+    options:
+      - "Veinte"
+      - "Diez"
+      - "Treinta"
+    answer: "Veinte"
+    explain: "« Voy a invitar a veinte personas. »"
+  - id: es-read-a2-les-fetes-de-l-annee.q3
+    prompt: "¿Qué hay el mes que viene?"
+    options:
+      - "Una boda y un bautizo"
+      - "Un desfile y fuegos artificiales"
+      - "La Semana Santa"
+    answer: "Una boda y un bautizo"
+    explain: "« El mes que viene es la boda de mi hermano y el bautizo de mi sobrino. »"

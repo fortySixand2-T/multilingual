@@ -1,0 +1,72 @@
+id: es-places-01
+title: "Places in town"
+grammar_point: "ir a: al / a la"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [es_cine, es_teatro, es_piscina, es_estadio, es_zoo, es_libreria, es_carniceria, es_pasteleria, es_peluqueria, es_guarderia, es_universidad, es_supermercado, es_centro_comercial, es_gasolinera, es_clinica, es_camping, es_gimnasio, es_fruteria, es_lavanderia, es_parque_infantil]
+pass_threshold: 8.0
+exercises:
+  - id: es-places-01.e1
+    type: match_pairs
+    pairs:
+      - [cine, cinema]
+      - [piscina, "swimming pool"]
+      - [estadio, stadium]
+      - ["librería", bookshop]
+      - [supermercado, supermarket]
+
+  - id: es-places-01.e2
+    type: match_pairs
+    pairs:
+      - ["carnicería", "butcher's shop"]
+      - ["pastelería", "pastry shop"]
+      - ["guardería", daycare]
+      - [universidad, university]
+      - ["clínica", clinic]
+
+  - id: es-places-01.e3
+    type: match_pairs
+    pairs:
+      - [gimnasio, gym]
+      - ["lavandería", laundromat]
+      - [camping, campsite]
+      - [teatro, theatre]
+      - [zoo, zoo]
+
+  - id: es-places-01.e4
+    type: mcq
+    prompt: "In Spain, you buy apples and oranges at…"
+    options: ["la frutería", "la carnicería", "la librería"]
+    answer: "la frutería"
+    explain: "Shops in -ería: frutería (fruit), carnicería (meat), pastelería (cakes)."
+
+  - id: es-places-01.e5
+    type: mcq
+    prompt: "“Voy ___ piscina.”"
+    options: ["a la", al, "a el"]
+    answer: "a la"
+    explain: "a + la = a la; a + el always contracts to al: voy al cine."
+
+  - id: es-places-01.e6
+    type: word_bank
+    prompt: "Build: “I'm going to the cinema”"
+    tokens: [Voy, al, cine, a, la]
+    answer: [Voy, al, cine]
+
+  - id: es-places-01.e7
+    type: listen_type
+    audio_ref: a1/audio/peluqueria-es.mp3
+    answer: "peluquería"
+    prompt: "Type the place you hear."
+
+  - id: es-places-01.e8
+    type: translate
+    prompt: "Translate: “the gas station”"
+    answer: "la gasolinera"
+    accept: [gasolinera]
+
+  - id: es-places-01.e9
+    type: match_pairs
+    pairs:
+      - ["centro comercial", "shopping mall"]
+      - ["parque infantil", playground]

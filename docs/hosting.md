@@ -92,6 +92,28 @@ HandleLidSwitchExternalPower=ignore
 ```
 then `sudo systemctl restart systemd-logind`. (Or keep it on a desk on AC power.)
 
+## Spanish instance (beside the French stack)
+
+The same image serves the Spanish (DELE) app with `LANGUAGE=es`. `docker-compose.es.yml`
+runs it as its own compose project (`multilingual-es`) from a **separate clone**, so it
+has its own `./data/tef.db` and never touches the French stack's data or containers:
+
+```bash
+git clone <repo> ~/projects/multilingual-es && cd ~/projects/multilingual-es
+git checkout feat/spanish-parallel
+cp ../multilingual/.env .env              # same secrets / invite codes; separate DB
+docker compose -f docker-compose.es.yml up -d --build
+curl -s localhost:9001/health             # "language": {"code": "es", …}
+sudo tailscale funnel --bg --https=8443 9001   # optional: expose on :8443
+```
+
+- **Ollama is shared.** The 8 GB GPU can't hold two 7B models, so the Spanish app joins
+  the French stack's network (`multilingual_default`; override with `FRENCH_NETWORK`)
+  and calls its `ollama`. Bring the French stack up first.
+- **Whisper runs on the CPU** here, leaving GPU memory to the French app.
+- Port `9001` on loopback (override with `ES_PORT`). Redeploy with `git pull` in that
+  clone, then the same `up -d --build`.
+
 ## Redeploys
 ```bash
 git pull

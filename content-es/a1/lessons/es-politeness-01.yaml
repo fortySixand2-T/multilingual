@@ -1,0 +1,32 @@
+id: es-politeness-01
+title: "Please and thank you"
+grammar_point: "politeness formulas"
+grammar_category: "Expressions & communication"
+est_minutes: 4
+new_vocab: [es_gracias, es_por_favor, es_perdon, es_adios]
+pass_threshold: 8.0
+exercises:
+  - id: es-politeness-01.e1
+    type: mcq
+    prompt: "How do you say “thank you”?"
+    options: [gracias, "perdón", hola]
+    answer: gracias
+    explain: "‘gracias’ = thank you; ‘muchas gracias’ = thank you very much."
+
+  - id: es-politeness-01.e2
+    type: translate
+    prompt: "Translate: “please”"
+    answer: "por favor"
+
+  - id: es-politeness-01.e3
+    type: word_bank
+    prompt: "Build: “Goodbye, madam.”"
+    tokens: ["Adiós", señora, Hola, señor]
+    answer: ["Adiós", señora]
+
+  - id: es-politeness-01.e4
+    type: match_pairs
+    pairs:
+      - [gracias, "thank you"]
+      - ["perdón", "sorry / excuse me"]
+      - ["adiós", goodbye]

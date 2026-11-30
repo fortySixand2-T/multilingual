@@ -217,6 +217,18 @@ def test_add_rejects_degenerate_words_no_blank_card():
     assert not any(d["card_key"] == "uv:" for d in due)
 
 
+def test_add_rejects_unknown_pos_and_gender():
+    # QA 1235: free-text pos/gender ("zzz", "q") were stored and rendered as badges.
+    client, _ = _client(uid=16)
+    for extra in ({"pos": "zzz"}, {"gender": "q"}):
+        r = client.post("/vocab/personal", json={"fr": "maison", "en": "house", **extra})
+        assert r.status_code == 422, extra
+    ok = client.post(
+        "/vocab/personal", json={"fr": "maison", "en": "house", "pos": "noun", "gender": "f"}
+    )
+    assert ok.status_code == 200, ok.text
+
+
 def test_card_key_never_exceeds_column_limit():
     # QA round 049 #611: a long fr (API caps it at 128) must not mint a card_key past the
     # user_vocab.card_key String(64) column, or a length-enforcing DB (Postgres) 500s.
@@ -927,3 +939,81 @@ def test_a_typed_article_of_the_other_gender_skips_the_course_card():
     other = preview("la mémoire")
     assert "in_course" not in other and other["enrichment"]["en"] == "memory"
     assert other["enrichment"]["fr"] == "mémoire"  # the headword, stored under a noun key
+
+
+def test_enye_is_its_own_letter_in_the_card_key():
+    """QA 1230: año and ano are different words; other accents still fold."""
+    assert P.personal_key("año") == "uv:anho"
+    assert P.personal_key("ano") == "uv:ano"
+    assert P.personal_key("Peña") != P.personal_key("pena")
+    assert P.personal_key("café") == "uv:cafe"
+    assert P.personal_key("ñ") == P.personal_key("ñ")  # decomposed ñ too
+
+
+# --- Spanish (LANGUAGE=es: its dictionary, articles and gender table) ----------
+
+_ENTRIES, _SPELLINGS = dictionary._entries, dictionary._spellings
+
+
+@pytest.fixture
+def es_dictionary(spanish, monkeypatch):
+    """The Spanish pack with its real dictionary, not the model-only stub."""
+    monkeypatch.setattr(dictionary, "_entries", _ENTRIES)
+    monkeypatch.setattr(dictionary, "_spellings", _SPELLINGS)
+    return spanish
+
+
+def _es_preview(word: str) -> dict:
+    router = FakeRouter({})
+    client, _ = _client(uid=60, router=router)
+    r = client.post("/vocab/personal/preview", json={"word": word})
+    assert r.status_code == 200, r.text
+    assert router.calls == []  # the dictionary answers, no model call
+    return r.json()["enrichment"]
+
+
+def test_spanish_preview_answers_from_the_spanish_dictionary(es_dictionary):
+    enr = _es_preview("la casa")
+    assert (enr["fr"], enr["en"], enr["gender"]) == ("casa", "house", "f")
+    assert _es_preview("el agua")["gender"] == "f"  # the feminine el
+    assert _es_preview("casas")["fr"] == "casa"
+    assert _es_preview("arbol")["fr"] == "árbol"
+
+
+def test_spanish_from_word_adds_a_verb(es_dictionary):
+    client, _ = _client(uid=61, router=FakeRouter({}))
+    r = client.post("/vocab/personal/from-word", json={"word": "barrer"})
+    assert r.status_code == 200, r.text
+    card = r.json()["card"]
+    assert (card["card_key"], card["pos"]) == ("uv:barrer", "verb")
+    assert card["en"] == "to sweep"
+
+
+def test_preview_rejects_markup_and_digits_as_a_headword():
+    # QA 1262: "<b>casa</b>!!" was kept as the shared headword; digits/markup are no word.
+    client, _ = _client(uid=71, router=FakeRouter({"en": "thing", "pos": "noun"}))
+    for bad in ["<b>chat</b>!!", "<script>alert(1)</script>", "123abc"]:
+        r = client.post("/vocab/personal/preview", json={"word": bad})
+        assert r.status_code == 422, bad
+        assert "letters only" in json.dumps(r.json()), bad
+    ok = client.post("/vocab/personal/preview", json={"word": "peut-être"})
+    assert ok.status_code == 200, ok.text
+
+
+def test_add_rejects_a_gender_on_a_non_noun():
+    # QA 1259: "correr" (verb) was stored as masculine.
+    client, _ = _client(uid=72)
+    for pos in ("verb", "adjective", "adverb", "interjection"):
+        r = client.post(
+            "/vocab/personal", json={"fr": "courir", "en": "to run", "pos": pos, "gender": "m"}
+        )
+        assert r.status_code == 422, pos
+    assert (
+        client.post("/vocab/personal", json={"fr": "courir", "en": "x", "pos": "verb"}).status_code
+        == 200
+    )
+    # an unset pos (manual add) keeps its gender
+    assert (
+        client.post("/vocab/personal", json={"fr": "chat", "en": "cat", "gender": "m"}).status_code
+        == 200
+    )

@@ -1,0 +1,160 @@
+- id: es_gritar
+  es: gritar
+  ipa: gɾiˈtaɾ
+  en: to shout
+  pos: verb
+  tags: [verbs]
+
+- id: es_saltar
+  es: saltar
+  ipa: salˈtaɾ
+  en: to jump
+  pos: verb
+  tags: [verbs]
+
+- id: es_romper
+  es: romper
+  ipa: romˈpeɾ
+  en: "to break (participle: roto)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_cruzar
+  es: cruzar
+  ipa: kɾuˈθaɾ
+  en: to cross
+  pos: verb
+  tags: [verbs]
+
+- id: es_besar
+  es: besar
+  ipa: beˈsaɾ
+  en: to kiss (abrazar = to hug)
+  pos: verb
+  tags: [verbs]
+
+- id: es_sonar
+  es: soñar
+  ipa: soˈɲaɾ
+  en: to dream (soñar con = to dream of)
+  pos: verb
+  tags: [verbs]
+
+- id: es_repetir
+  es: repetir
+  ipa: repeˈtiɾ
+  en: to repeat
+  pos: verb
+  tags: [verbs]
+
+- id: es_presentar
+  es: presentar
+  ipa: pɾesenˈtaɾ
+  en: to introduce; to present
+  pos: verb
+  tags: [verbs]
+
+- id: es_volar
+  es: volar
+  ipa: boˈlaɾ
+  en: to fly
+  pos: verb
+  tags: [verbs]
+
+- id: es_acompanar
+  es: acompañar
+  ipa: akompaˈɲaɾ
+  en: "to go with, to take (someone somewhere)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_recoger
+  es: recoger
+  ipa: rekoˈxeɾ
+  en: "to pick up (someone, something)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_recordar
+  es: recordar
+  ipa: rekoɾˈdaɾ
+  en: to remember; to remind
+  pos: verb
+  tags: [verbs]
+
+- id: es_quitar
+  es: quitar
+  ipa: kiˈtaɾ
+  en: "to take off, to remove (quitarse el abrigo)"
+  pos: verb
+  tags: [verbs]
+
+- id: es_avanzar
+  es: avanzar
+  ipa: abanˈθaɾ
+  en: to move forward
+  pos: verb
+  tags: [verbs]
+
+- id: es_soltar
+  es: soltar
+  ipa: solˈtaɾ
+  en: to let go of
+  pos: verb
+  tags: [verbs]
+
+- id: es_apretar
+  es: apretar
+  ipa: apɾeˈtaɾ
+  en: "to squeeze, to press"
+  pos: verb
+  tags: [verbs]
+
+- id: es_resbalar
+  es: resbalar
+  ipa: resbaˈlaɾ
+  en: to slip
+  pos: verb
+  tags: [verbs]
+
+- id: es_divertirse
+  es: divertirse
+  ipa: dibeɾˈtiɾse
+  en: to have fun
+  pos: verb
+  tags: [verbs]
+
+- id: es_preocuparse
+  es: preocuparse
+  ipa: pɾeokuˈpaɾse
+  en: to worry
+  pos: verb
+  tags: [verbs]
+
+- id: es_casarse
+  es: casarse
+  ipa: kaˈsaɾse
+  en: to get married (casarse con = to marry)
+  pos: verb
+  tags: [verbs]
+
+- id: es_callarse
+  es: callarse
+  ipa: kaˈʝaɾse
+  en: "to be quiet, to shut up"
+  pos: verb
+  tags: [verbs]
+
+- id: es_interesarse_por
+  es: interesarse por
+  ipa: inteɾeˈsaɾse poɾ
+  en: to be interested in
+  pos: verb
+  tags: [verbs]
+
+- id: es_acercarse_a
+  es: acercarse a
+  ipa: aθeɾˈkaɾse a
+  en: to come closer to
+  pos: verb
+  tags: [verbs]
