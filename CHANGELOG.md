@@ -1095,3 +1095,5 @@
 - [2026-11-30] Modified: web/src/screens/Exam.test.tsx — Out-of-range points hint test (QA 1303)
 - [2026-11-30] Modified: web/src/screens/Readiness.tsx — DELE wording: explain Band, no on-target verdict (QA 1281)
 - [2026-11-30] Created:: web/src/screens/Readiness.test.tsx — Readiness French vs DELE copy tests (QA 1281)
+- [2026-11-30] Modified: web/src/screens/WritingTask.tsx — No TEF Section pill in the DELE app (QA 1304)
+- [2026-11-30] Modified: web/src/screens/Writing.tsx — Plain short/argumentative group labels in the DELE app (QA 1304)

@@ -9,6 +9,9 @@ const SECTION_LABEL: Record<string, string> = {
   B: "Section B · argumentative",
 };
 
+// Spanish has no TEF "Section A/B": its tasks are just short or argumentative (QA 1304).
+const PLAIN_LABEL: Record<string, string> = { A: "Short response", B: "Argumentative" };
+
 export default function Writing() {
   const nav = useNavigate();
   const { level } = useLevel();
@@ -39,7 +42,7 @@ export default function Writing() {
           <div className="unit" key={section}>
             <div className="unit-head">
               <div className="unit-icon">✍️</div>
-              <div className="unit-title">{SECTION_LABEL[section]}</div>
+              <div className="unit-title">{(ui.goal_label ? SECTION_LABEL : PLAIN_LABEL)[section]}</div>
             </div>
             {items.map((t) => (
               <button key={t.id} className="lesson-node" onClick={() => nav(`/writing/${t.id}`)}>

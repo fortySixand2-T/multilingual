@@ -53,7 +53,7 @@ export default function WritingTask() {
     <div>
       <div className="btn-row" style={{ justifyContent: "space-between", alignItems: "center" }}>
         <h2 style={{ margin: 0 }}>{task.title}</h2>
-        <span className="pill">Section {task.section}</span>
+        {ui.goal_label && <span className="pill">Section {task.section}</span>}
       </div>
 
       <div className="card" style={{ whiteSpace: "pre-wrap", marginTop: 12 }}>{task.prompt}</div>
