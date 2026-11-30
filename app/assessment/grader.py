@@ -19,13 +19,19 @@ import anyio
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.interfaces import Msg
-from app.assessment.models import WritingFeedback
-from app.lang import read_prompt
+from app.assessment.models import CriterionScore, WritingFeedback
+from app.content import lexicon
+from app.lang import current_pack, read_prompt
 from app.usage.service import add_usage, tokens_used_today
 
 _PROMPT = Path(__file__).parent / "prompts" / "writing_grader.md"
 _PROFILE = "writing_feedback"
 _FEATURE = "writing_feedback"
+
+# Below this share of lexicon words a submission is another language (QA 1280): Spanish
+# with typos stays near 0.6, French or English text near 0.3. Too short to tell: graded.
+_MIN_KNOWN_SHARE = 0.4
+_MIN_WORDS_TO_TELL = 5
 
 OVER_BUDGET_MESSAGE = "You've reached today's writing-feedback limit. Try again tomorrow."
 
@@ -92,6 +98,20 @@ def parse_feedback(text: str) -> WritingFeedback:
     fb = WritingFeedback.model_validate(data)
     fb.corrections = [c for c in fb.corrections if _is_genuine(c)]
     return fb
+
+
+def _wrong_language_feedback() -> WritingFeedback:
+    """Band 1 and zero scores, as the grader prompt asks for text in the wrong language."""
+    name = current_pack().name
+    return WritingFeedback(
+        clb_estimate=1,
+        criteria=[
+            CriterionScore(name=n, score=0)
+            for n in ("task_fulfillment", "coherence", "vocabulary", "grammar")
+        ],
+        corrections=[],
+        overall=f"This response is not in {name}. Rewrite it in {name} to get feedback.",
+    )
 
 
 class WritingGrader:
@@ -164,6 +184,21 @@ class WritingGrader:
         used = await tokens_used_today(session, user_id, _FEATURE, today)
         if used >= daily_budget:
             return GradeResult(True, None, "", "", used, daily_budget, word_count)
+
+        if (
+            current_pack().lexis.require_known_word
+            and word_count >= _MIN_WORDS_TO_TELL
+            and lexicon.known_share(submission) < _MIN_KNOWN_SHARE
+        ):  # decided by the lexicon, not the model, which ignores the prompt rule
+            return GradeResult(
+                False,
+                _wrong_language_feedback(),
+                "rules",
+                "language-check",
+                used,
+                daily_budget,
+                word_count,
+            )
 
         feedback, result = await anyio.to_thread.run_sync(
             functools.partial(

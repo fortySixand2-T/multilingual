@@ -21,6 +21,7 @@ from pathlib import Path
 
 from app.lang import current_pack
 
+_WORDS = re.compile(r"[^\W\d_]+")
 _TOKENS = re.compile(r"([\s'’-]+)")
 _LIGATURES = str.maketrans({"œ": "oe", "æ": "ae"})
 # French writes œ before u and il (bœuf, cœur, vœu, œil); Lexique spells it out.
@@ -116,6 +117,13 @@ def frequency(word: str) -> float:
 def known(word: str) -> bool:
     """True for a spelling Lexique has (or one it lacks but French writes: du, des)."""
     return frequency(word) > 0 or word.lower() in current_pack().lexis.keep_as_typed
+
+
+def known_share(text: str) -> float:
+    """The share of `text`'s words the lexicon has: ~0.9 for text in the language, ~0.3
+    for another language's (a few cognates and names), so it tells which one it is."""
+    words = _WORDS.findall(text)
+    return sum(known(w) for w in words) / len(words) if words else 0.0
 
 
 def form_note(word: str) -> str:

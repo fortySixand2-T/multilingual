@@ -1079,3 +1079,6 @@
 - [2026-11-30] Modified: tests/test_personal_vocab.py — Markup/digit headword and gender-on-verb tests (QA 1262, 1259)
 - [2026-11-30] Modified: app/content/forms.py — Spanish forms: readable labels, no compound tenses, keep reflexive pronoun (QA 1260)
 - [2026-11-30] Modified: tests/test_forms.py — Spanish forms tidy tests (QA 1260)
+- [2026-11-30] Modified: app/content/lexicon.py — known_share: how much of a text the lexicon knows (QA 1280)
+- [2026-11-30] Modified: app/assessment/grader.py — Deterministic wrong-language guard: band 1, no model call (QA 1280)
+- [2026-11-30] Modified: tests/test_assessment.py — French/English submissions are band 1; typos still graded (QA 1280)

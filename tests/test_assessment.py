@@ -383,3 +383,34 @@ def test_grader_prompt_unchanged_without_target_words():
     )
     assert with_empty[0].content == with_none[0].content
     assert "Target vocabulary" not in with_empty[0].content
+
+
+# --- Spanish: another language is band 1 without asking the model (QA 1280) -----
+
+
+def _grade_es(router, text):
+    async def go():
+        async with _Session() as s:
+            return await WritingGrader(router).grade(
+                s, 1, task_prompt="p", section="A", submission=text, daily_budget=100000
+            )
+
+    return _run(go())
+
+
+def test_spanish_writing_in_french_or_english_is_band_one_and_never_graded(spanish):
+    french = "Bonjour, je voudrais réserver une table pour samedi soir à vingt heures. Merci."
+    english = "Hello, I would like to book a table for Saturday evening at eight o'clock. Thanks."
+    for text in (french, english):
+        router = GoodRouter()
+        fb = _grade_es(router, text).feedback
+        assert router.calls == [] and fb.clb_estimate == 1
+        assert all(c.score == 0 for c in fb.criteria) and "not in Spanish" in fb.overall
+
+
+def test_spanish_writing_with_typos_is_still_graded(spanish):
+    router = GoodRouter()
+    res = _grade_es(
+        router, "Hola me yamo ana bivo en madrid tengo beinte años me gusta lear libros"
+    )
+    assert len(router.calls) == 1 and res.feedback.clb_estimate == 7
