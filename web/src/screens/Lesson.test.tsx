@@ -2,7 +2,7 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
-import Lesson from "./Lesson";
+import Lesson, { norm } from "./Lesson";
 import { api } from "../api";
 
 // Mock the API module: Lesson uses `api.lesson` / `api.submitResult`; AudioButton
@@ -117,5 +117,12 @@ describe("Lesson — typed answers and feedback", () => {
     await user.click(await screen.findByRole("button", { name: "une" }));
     await user.click(screen.getByRole("button", { name: "Check" }));
     expect(screen.getByText("garçon is masculine.")).toBeInTheDocument();
+  });
+});
+
+describe("norm (typed-answer comparison)", () => {
+  it("forgives a space before the final period and decomposed accents (QA 1282)", () => {
+    expect(norm("Hace frío .")).toBe(norm("Hace frío."));
+    expect(norm("Cómo se llama usted")).toBe(norm("¿Cómo se llama usted?"));
   });
 });

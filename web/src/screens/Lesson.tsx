@@ -8,14 +8,16 @@ import { useLanguage } from "../language";
 // Case, spacing and the French space before ? ! : ; are not part of a right answer.
 // Spanish opening marks (¿ ¡) are optional when typing: learners often lack them on the keyboard,
 // and so is the closing . ? ! (QA 1213).
-const norm = (s: string) =>
+// Accents compare composed (NFC), so a decomposed é from an IME or a pasted PDF matches (QA 1282).
+export const norm = (s: string) =>
   s
+    .normalize("NFC")
     .replace(/[¿¡]/g, "")
     .trim()
     .toLowerCase()
     .replace(/\s+/g, " ")
     .replace(/ (?=[?!:;])/g, "")
-    .replace(/[.?!]+$/, "");
+    .replace(/\s*[.?!]+$/, "");
 
 /** The expected answer as text, for exercises where the learner types or builds it. */
 const answerText = (ex: Exercise) =>

@@ -1089,3 +1089,5 @@
 - [2026-11-30] Modified: content-es/a1/exam/es-mock-2.yaml — A1 practice mock: short second writing task, 25 min (QA 1285)
 - [2026-11-30] Modified: content-es/a1/exam/es-mock-3.yaml — A1 practice mock: short second writing task, 25 min (QA 1285)
 - [2026-11-30] Modified: tests/test_content_invariants.py — Unique Spanish lesson titles; short A1 mock writing (QA 1283, 1285)
+- [2026-11-30] Modified: web/src/screens/Lesson.tsx — norm: NFC and trim after punctuation strip (QA 1282)
+- [2026-11-30] Modified: web/src/screens/Lesson.test.tsx — norm test (QA 1282)
