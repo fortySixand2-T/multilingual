@@ -109,7 +109,7 @@ export default function WordDetail({
             <div className="stack" style={{ gap: 3 }}>
               {forms.map((f) => (
                 <div key={f.label} style={{ display: "flex", gap: 8, alignItems: "baseline" }}>
-                  <span className="muted" style={{ minWidth: 96, fontSize: 12 }}>{f.label}</span>
+                  <span className="muted" style={{ minWidth: 130, fontSize: 12 }}>{f.label}</span>
                   <span style={{ fontWeight: 700 }}>{f.fr}</span>
                 </div>
               ))}

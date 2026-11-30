@@ -1097,3 +1097,4 @@
 - [2026-11-30] Created:: web/src/screens/Readiness.test.tsx — Readiness French vs DELE copy tests (QA 1281)
 - [2026-11-30] Modified: web/src/screens/WritingTask.tsx — No TEF Section pill in the DELE app (QA 1304)
 - [2026-11-30] Modified: web/src/screens/Writing.tsx — Plain short/argumentative group labels in the DELE app (QA 1304)
+- [2026-11-30] Modified: web/src/screens/WordDetail.tsx — Wider forms label column (QA 1300)
