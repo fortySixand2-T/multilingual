@@ -969,3 +969,10 @@
 - [2026-11-29] Modified: app/content/personal_api.py — personal card pos/gender are closed sets (QA 1235)
 - [2026-11-29] Modified: tests/test_personal_vocab.py — unknown pos/gender rejected
 - [2026-11-29] Modified: qa/issues/1234-*.md, qa/issues/1235-*.md — resolutions
+- [2026-11-29] Modified: scripts/build_gloss_table.py — collect/write split out with language hooks (skip, form-of, infinitives) so Spanish reuses them; French output unchanged
+- [2026-11-29] Modified: scripts/build_conj_table.py — conjugation() takes a frequency callback and skip tags so Spanish reuses it; French output unchanged
+- [2026-11-29] Created: scripts/build_lexicon_es.py — builds the four Spanish lexicon tables from kaikki.org Spanish + wordfreq
+- [2026-11-29] Created: app/content/data/es_gloss.tsv.gz — English meanings of common Spanish words (Wiktionary)
+- [2026-11-29] Created: app/content/data/es_conj.tsv.gz — present tense of common Spanish verbs (Wiktionary)
+- [2026-11-29] Created: app/content/data/es_forms.tsv.gz — Spanish spelling -> usual pos, frequency, singular, form note
+- [2026-11-29] Created: app/content/data/es_gender.tsv — Spanish noun gender (Wiktionary)
