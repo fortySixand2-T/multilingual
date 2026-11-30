@@ -10,8 +10,8 @@ sections:
     time_limit_seconds: 2400
     comprehension_set_ids: [es-listen-shopping]
   - skill: writing
-    time_limit_seconds: 3600
-    writing_task_ids: [es-write-a-shopping, es-write-b-seasons]
+    time_limit_seconds: 1500
+    writing_task_ids: [es-write-a-shopping, es-write-a1-form-gym]
   - skill: speaking
     time_limit_seconds: 900
     speaking_prompts:

@@ -1084,3 +1084,8 @@
 - [2026-11-30] Modified: tests/test_assessment.py — French/English submissions are band 1; typos still graded (QA 1280)
 - [2026-11-30] Modified: app/main.py — SPA fallback for /vocab/<level>/verbs|tcf/<x> (QA 1302); shell title is the pack brand (QA 1304)
 - [2026-11-30] Modified: tests/test_spa_serving.py — Deep-link deck routes and Spanish shell title tests (QA 1302, 1304)
+- [2026-11-30] Modified: content-es/a1/lessons/es-directions-02.yaml — Retitle to 'Where is it?' (QA 1283)
+- [2026-11-30] Modified: content-es/a1/exam/es-mock-1.yaml — A1 practice mock: short second writing task, 25 min (QA 1285)
+- [2026-11-30] Modified: content-es/a1/exam/es-mock-2.yaml — A1 practice mock: short second writing task, 25 min (QA 1285)
+- [2026-11-30] Modified: content-es/a1/exam/es-mock-3.yaml — A1 practice mock: short second writing task, 25 min (QA 1285)
+- [2026-11-30] Modified: tests/test_content_invariants.py — Unique Spanish lesson titles; short A1 mock writing (QA 1283, 1285)

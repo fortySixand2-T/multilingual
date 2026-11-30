@@ -48,3 +48,32 @@ def test_match_pairs_with_a_duplicated_right_hand_text_is_flagged():
     problems: list[str] = []
     check_content.check_exercise_shapes("b1", bundle, problems.append)
     assert len(problems) == 1 and "'waste'" in problems[0]
+
+
+ES_ROOT = CONTENT_ROOT.parent / "content-es"
+
+
+def _yaml(path):
+    import yaml
+
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def test_spanish_lesson_titles_are_unique_per_level():
+    """QA 1283: two A1 lessons were both "Places in town" in the Path."""
+    for level in sorted(p.name for p in ES_ROOT.iterdir() if (p / "lessons").is_dir()):
+        titles = [_yaml(f)["title"] for f in sorted((ES_ROOT / level / "lessons").glob("*.yaml"))]
+        dupes = sorted({t for t in titles if titles.count(t) > 1})
+        assert not dupes, f"{level}: {dupes}"
+
+
+def test_a1_practice_mocks_ask_only_short_writing_tasks():
+    """QA 1285: an A1 learner can't write the 150-250 word Section B essay."""
+    tasks = {}
+    for f in (ES_ROOT / "a1" / "writing").glob("*.yaml"):
+        d = _yaml(f)
+        tasks[d["id"]] = d
+    for f in sorted((ES_ROOT / "a1" / "exam").glob("es-mock-*.yaml")):
+        for section in _yaml(f)["sections"]:
+            for task_id in section.get("writing_task_ids", []):
+                assert tasks[task_id]["max_words"] <= 100, f"{f.name}: {task_id}"
