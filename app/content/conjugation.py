@@ -1,10 +1,11 @@
-"""Present-tense conjugation of ~3,700 common French verbs, from Wiktionary
-(`data/fr_conj.tsv.gz`, built by scripts/build_conj_table.py and checked against
-Lexique), for the verb decks: each card shows its verb with every subject pronoun.
+"""Present-tense conjugation of the pack's common verbs, from Wiktionary
+(`data/<code>_conj.tsv.gz`, built by scripts/build_conj_table.py and
+scripts/build_lexicon_es.py), for the verb decks: each card shows its verb with every
+subject pronoun. The grammar (persons, reflexives, elision) is the pack's `lexis`.
 
-A card's word may be more than a bare infinitive: pronominal (se lever, s'asseoir) or
-a phrase (faire face à, se rendre compte); its head verb is conjugated and the rest
-kept. Wiktionary is CC BY-SA 4.0.
+A card's word may be more than a bare infinitive: pronominal (se lever, s'asseoir,
+levantarse) or a phrase (faire face à, se rendre compte, darse cuenta); its head verb
+is conjugated and the rest kept. Wiktionary is CC BY-SA 4.0.
 """
 
 from __future__ import annotations
@@ -14,12 +15,6 @@ import gzip
 from pathlib import Path
 
 from app.lang import current_pack
-
-PERSONS = ("je", "tu", "il / elle / on", "nous", "vous", "ils / elles")
-_REFLEXIVE = ("me", "te", "se", "nous", "vous", "se")
-_VOWELS = tuple("aeiouyâàéèêëîïôûùœh")
-IMPERSONAL = {"falloir", "valoir mieux", "pleuvoir", "neiger"}
-_H_ASPIRÉ = {"haïr", "hurler", "heurter", "hausser", "hacher", "harceler", "hâter", "hanter"}
 
 
 def _table() -> dict[str, tuple[str, ...]]:
@@ -37,51 +32,55 @@ def _load(path: Path | None) -> dict[str, tuple[str, ...]]:
 
 
 def _parse(word: str) -> tuple[bool, str, str]:
-    """(pronominal, head infinitive, the rest): "se rendre compte" -> (True, "rendre", "compte")."""
+    """(pronominal, head infinitive, the rest): "se rendre compte" -> (True, "rendre",
+    "compte"), "darse cuenta" -> (True, "dar", "cuenta")."""
+    lexis = current_pack().lexis
     w = word.strip().lower()
-    pronominal = w.startswith(("se ", "s'"))
-    w = w[3:] if w.startswith("se ") else w[2:] if pronominal else w
-    head, _, rest = w.partition(" ")
-    return pronominal, head, rest
+    prefix = next((p for p in lexis.pronominal_prefixes if w.startswith(p)), "")
+    head, _, rest = w[len(prefix) :].partition(" ")
+    suffix = lexis.pronominal_suffix
+    if suffix and head.endswith("r" + suffix):
+        return True, head[: -len(suffix)], rest
+    return bool(prefix), head, rest
 
 
 def _elides(word: str, verb: str) -> bool:
     """True before a vowel or a mute h: j'achète, m'assieds, but je hais."""
-    return word.startswith(_VOWELS) and not (word.startswith("h") and verb in _H_ASPIRÉ)
+    lexis = current_pack().lexis
+    return word.startswith(tuple(lexis.elides_before)) and not (
+        word.startswith("h") and verb in lexis.h_aspire
+    )
 
 
 def present(word: str) -> list[tuple[str, str]] | None:
     """[(subject, verb), …] for each person the verb has: ("je", "vais"), ("j'", "achète"),
     ("il / elle / on", "se lève"); None for a word with no table. Impersonal verbs
-    (falloir, valoir mieux) have il only."""
+    (falloir, valoir mieux) have one form only."""
+    lexis = current_pack().lexis
     pronominal, head, rest = _parse(word)
     forms = _table().get(head)
     if not forms:
         return None
-    if word.strip().lower() in IMPERSONAL:
-        return [("il", f"{forms[2]} {rest}".strip())]
+    if word.strip().lower() in lexis.impersonal:
+        return [(lexis.impersonal_subject, f"{forms[2]} {rest}".strip())]
     out = []
-    for person, reflexive, form in zip(PERSONS, _REFLEXIVE, forms, strict=True):
+    for person, reflexive, form in zip(lexis.persons, lexis.reflexives, forms, strict=True):
         if not form:
             continue
         if pronominal:
             elided = reflexive in ("me", "te", "se") and _elides(form, head)
             form = f"{reflexive[0]}'{form}" if elided else f"{reflexive} {form}"
-        elif person == "je" and _elides(form, head):
-            person = "j'"
+        elif person == lexis.persons[0] and _elides(form, head):
+            person = person[0] + "'"
         out.append((person, f"{form} {rest}".strip()))
     return out
 
 
 def group(word: str) -> str:
-    """ "regular" for the -er verbs (all but aller; spelling changes such as j'achète
-    included) and the -ir verbs that take -issons (finir), "irregular" for the rest,
-    "" for a word with no table."""
+    """ "regular" or "irregular" by the pack's rule (French: the -er verbs bar aller and
+    the -issons -ir verbs; Spanish: stem + regular endings), "" for a word with no table."""
     _, head, _ = _parse(word)
     forms = _table().get(head)
     if not forms:
         return ""
-    if head.endswith("er") and head != "aller":
-        return "regular"
-    regular_ir = head.endswith("ir") and forms[3] == head[:-2] + "issons"
-    return "regular" if regular_ir else "irregular"
+    return "regular" if current_pack().lexis.regular(head, forms) else "irregular"

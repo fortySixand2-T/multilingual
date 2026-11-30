@@ -1,8 +1,9 @@
 # Third-party data
 
-The tables in this directory are derived from two openly licensed sources. Both are
-**CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/); the derived tables
-below are shared under the same licence.
+The tables in this directory are derived from three openly licensed sources: English
+Wiktionary, Lexique 3 (French) and wordfreq (Spanish). Their data is all **CC BY-SA
+4.0** (https://creativecommons.org/licenses/by-sa/4.0/), and the derived tables below
+are shared under the same licence.
 
 ## fr_gloss.tsv.gz: English Wiktionary
 
@@ -33,4 +34,32 @@ Ferrand). **Changes made:** reduced to one line per spelling, with a few gender 
 corrected by hand. Rebuild with `scripts/build_forms_table.py` and
 `scripts/build_gender_table.py`.
 
-The app credits both sources in its footer.
+## es_gloss.tsv.gz, es_conj.tsv.gz, es_gender.tsv: English Wiktionary
+
+Short English meanings of common Spanish words, the present tense of Spanish verbs and
+Spanish noun gender, from the English Wiktionary through the kaikki.org Spanish extract
+(https://kaikki.org/dictionary/Spanish/). Wiktionary contributors hold the copyright of
+the text (CC BY-SA 4.0). **Changes made:** as for French, but with wordfreq in place of
+Lexique for frequency. Only current, standard (not regional or voseo) senses of words
+seen at least once per million are kept, shortened to at most three translations of at
+most three words. Verbs are reduced to their six present-indicative forms, and the
+course's own verbs are always kept. A few high-frequency rows and genders are corrected
+by hand. Rebuild with `scripts/build_lexicon_es.py`.
+
+## es_forms.tsv.gz: English Wiktionary and wordfreq
+
+Each Spanish spelling's usual part of speech, frequency, singular and adjective form
+note. Part of speech, the plural -> singular link and the note come from the Wiktionary
+entries above. Frequency (Zipf z, stored as 10**(z-3) per million) comes from wordfreq:
+
+> Robyn Speer. (2022). rspeer/wordfreq: v3.0. Zenodo.
+> https://doi.org/10.5281/zenodo.7199437
+
+wordfreq's data is CC BY-SA 4.0 and its code is Apache-2.0
+(https://github.com/rspeer/wordfreq). It is built from Google Books Ngrams, the Leeds
+Internet Corpus, Wikipedia, ParaCrawl, OPUS OpenSubtitles 2018 and SUBTLEX (Brysbaert
+et al.). wordfreq is used only at build time; the app does not ship it. **Changes
+made:** reduced to one line per spelling. Rebuild with `scripts/build_lexicon_es.py`.
+
+The app credits each language's sources in its footer: Wiktionary and Lexique for French,
+and Wiktionary and wordfreq for Spanish.

@@ -25,6 +25,7 @@ import json
 import re
 import sys
 from collections import defaultdict
+from collections.abc import Callable
 from pathlib import Path
 
 from wordfreq import zipf_frequency
@@ -95,11 +96,15 @@ SKIP_TAGS = {
     "figuratively",
     "literary",
     "reflexive",  # se plaindre "to complain" is its own headword, not plaindre's meaning
-    # regional senses (file "traffic jam" is Belgian)
+}
+# regional senses (file "traffic jam" is Belgian)
+SKIP_TAGS_REGIONAL = (
     *"Louisiana Quebec Canada Canadian Montreal Ontario Newfoundland New-England Belgium".split(),
     *"Switzerland Fribourg Luxembourg Africa Rwanda Morocco Congo Antilles Vietnam".split(),
     *"Lyon Alsace Lorraine Normandy Picardy Savoie".split(),
-}
+)
+SKIP_TAGS |= set(SKIP_TAGS_REGIONAL)
+INFINITIVES = ("er", "ir", "re")  # a verb glossed "to …" ends so
 MAX_WORDS = 3  # per translation: longer is a definition ("good as opposed to evil")
 MAX_SENSES = 2
 MAX_PER_SENSE = 2
@@ -189,11 +194,13 @@ def _sentence(gloss: str) -> bool:
     return gloss.endswith(".") or any(p[:1].islower() for p in _SPLIT.split(gloss)[1:])
 
 
-def _normal(piece: str, word: str, pos: str, sentence: bool) -> str:
+def _normal(
+    piece: str, word: str, pos: str, sentence: bool, infinitives: tuple[str, ...] = INFINITIVES
+) -> str:
     """One house style: lower case unless a name ("German", "Thursday"), "to" on verbs."""
     if sentence and piece[1:2].islower():  # "Faith.", "Chaste, modest": sentence case
         piece = piece[0].lower() + piece[1:]
-    infinitive = word.endswith(("er", "ir", "re"))  # not voilà, soit, issu
+    infinitive = word.endswith(infinitives)  # not voilà, soit, issu
     if pos == "verb" and infinitive and not re.match(r"(?:to|can|may|must|will)\b", piece):
         piece = "to " + piece
     return piece
@@ -234,31 +241,70 @@ def _lexique_freq() -> dict[tuple[str, str], float]:
     return freq
 
 
-def main(src: Path) -> None:
+def common_words(forms: Path, min_freq: float = MIN_FREQ) -> set[str]:
+    """The spellings a forms table (`<lang>_forms.tsv.gz`) counts at least `min_freq` per
+    million words."""
     common = set()
-    with gzip.open(DATA / "fr_forms.tsv.gz", "rt", encoding="utf-8") as f:
+    with gzip.open(forms, "rt", encoding="utf-8") as f:
         for line in f:
             form, _, freq, *_ = line.rstrip("\n").split("\t")
-            if float(freq) >= MIN_FREQ:
+            if float(freq) >= min_freq:
                 common.add(form)
-    # (word, pos) -> [(gender, senses)] per Wiktionary entry
-    found: dict[tuple[str, str], list[tuple[str, list]]] = {}
+    return common
+
+
+def collect(
+    src: Path,
+    lang: str,
+    common: set[str],
+    *,
+    skip: Callable[[set[str]], bool] = lambda tags: bool(tags & SKIP_TAGS),
+    infinitives: tuple[str, ...] = INFINITIVES,
+    form_of: Callable[[dict], str | None] = lambda sense: None,
+) -> dict[tuple[str, str], list[tuple[str, dict]]]:
+    """(word, pos) -> [(gender, {place: translations})] per Wiktionary entry of a
+    `common` word in language `lang`, without the senses whose tags `skip` says to.
+    `form_of` may rescue a form-of sense that still says what the word means (Spanish
+    "female equivalent of amigo, friend" -> "friend")."""
+    found: dict[tuple[str, str], list[tuple[str, dict]]] = {}
     with gzip.open(src, "rt", encoding="utf-8") as f:
         for line in f:
             d = json.loads(line)
             word, pos = d.get("word", ""), POS.get(d.get("pos", ""))
-            if not pos or d.get("lang_code") != "fr" or word not in common:
+            if not pos or d.get("lang_code") != lang or word not in common:
                 continue
             senses, tags = {}, set()
             for s in d.get("senses", []):
                 stags = set(s.get("tags", []))
                 tags |= stags
-                if s.get("glosses") and not stags & SKIP_TAGS and "form_of" not in s:
-                    i, text = len(senses), _header_child(s["glosses"])  # i: place among usable
+                if not s.get("glosses") or skip(stags - {"form-of"}):
+                    continue
+                if "form-of" in stags or "form_of" in s:
+                    text = form_of(s)
+                else:
+                    text = _header_child(s["glosses"])
+                if text is not None:
+                    i = len(senses)  # i: place among usable
                     found_t = translations(text, describing=i == 0)
-                    senses[i] = [_normal(t, word, pos, _sentence(text)) for t in found_t]
+                    senses[i] = [
+                        _normal(t, word, pos, _sentence(text), infinitives) for t in found_t
+                    ]
             if any(senses.values()):
                 found.setdefault((word, pos), []).append((_gender(tags), senses))
+    return found
+
+
+def write(
+    found: dict[tuple[str, str], list[tuple[str, dict]]],
+    out: Path,
+    *,
+    overrides: dict[tuple[str, str], tuple[str, str]],
+    adjective_first: set[str] = frozenset(),
+    freq: dict[tuple[str, str], float] | None = None,
+) -> None:
+    """The gloss table from `collect`'s entries: a word's parts of speech in Wiktionary's
+    order, or most frequent first by `freq`, then its noun:m / noun:f rows."""
+    freq = freq or {}
     rows, by_gender = {}, {}
     for (word, pos), entries in found.items():
         if text := gloss([senses for _, senses in entries], word):
@@ -269,23 +315,27 @@ def main(src: Path) -> None:
             for g in "mf":
                 if text := gloss([senses for eg, senses in entries if eg == g], word):
                     by_gender[word, f"noun:{g}"] = (g, text)
-    rows |= OVERRIDES
-    freq = _lexique_freq()
+    rows |= overrides
     first = {word: i for i, word in enumerate(dict.fromkeys(w for w, _ in rows))}
     ordered = sorted(
         rows,
         key=lambda k: (
             first[k[0]],
-            not (k[0] in ADJECTIVE_FIRST and k[1] == "adjective"),
-            -freq[k],
+            not (k[0] in adjective_first and k[1] == "adjective"),
+            -freq.get(k, 0),
         ),
     )
     rows |= by_gender  # after each word's plain rows, which stay its default reading
     ordered += sorted(by_gender, key=lambda k: first.get(k[0], len(first)))
     lines = [f"{w}\t{p}\t{rows[w, p][0]}\t{rows[w, p][1]}\n" for w, p in ordered]
-    with gzip.open(OUT, "wt", encoding="utf-8", compresslevel=9) as f:
+    with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as f:
         f.writelines(lines)
-    print(f"{len(lines)} entries, {len(first)} words -> {OUT}", file=sys.stderr)
+    print(f"{len(lines)} entries, {len(first)} words -> {out}", file=sys.stderr)
+
+
+def main(src: Path) -> None:
+    found = collect(src, "fr", common_words(DATA / "fr_forms.tsv.gz"))
+    write(found, OUT, overrides=OVERRIDES, adjective_first=ADJECTIVE_FIRST, freq=_lexique_freq())
 
 
 if __name__ == "__main__":

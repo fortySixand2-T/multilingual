@@ -24,6 +24,7 @@ export const FRENCH: Language = {
     topic_sets: "TCF",
   },
   has_lexicon: true,
+  lexicon_credit: { what: "word gender and frequency", name: "Lexique 3", url: "http://www.lexique.org" },
 };
 
 const Ctx = createContext<Language>(FRENCH);

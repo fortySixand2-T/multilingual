@@ -1,11 +1,13 @@
 """LANGUAGE=es swaps the backend's language-specific values for the Spanish pack's:
-prompts, STT/TTS language, voices, openers, exam framing, and (no Spanish lexicon yet)
-word lookup degrades to off. French is the default and stays as it was."""
+prompts, STT/TTS language, voices, openers, exam framing, and the lexicon behind word
+lookup (Spanish tables, never the French ones). French is the default and stays as it
+was."""
 
 from __future__ import annotations
 
 import asyncio
 import sys
+from dataclasses import replace
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -15,7 +17,7 @@ from fastapi import HTTPException
 from app.ai.interfaces import LLMResult, Transcript, Usage
 from app.api.deps import require_lexicon
 from app.assessment.grader import WritingGrader
-from app.config.settings import Settings, get_settings
+from app.config.settings import Settings
 from app.content import conjugation, dictionary, lexicon
 from app.content.enrich import GenderTable
 from app.lang import PACKS, current_pack, read_prompt
@@ -26,15 +28,6 @@ from app.speech.topics import SpeakingTopic, TopicOpener, framing
 from app.tutor.orchestrator import Tutor
 
 APP = Path(__file__).resolve().parents[1] / "app"
-
-
-@pytest.fixture
-def spanish(monkeypatch):
-    monkeypatch.setenv("LANGUAGE", "es")
-    get_settings.cache_clear()
-    yield PACKS["es"]
-    monkeypatch.delenv("LANGUAGE")
-    get_settings.cache_clear()
 
 
 def _text(p: Path) -> str:
@@ -133,7 +126,16 @@ def test_french_word_voice_default_is_unchanged():
     assert PACKS["fr"].piper_word_voice == "/app/voices/fr_FR-siwis-medium.onnx"
 
 
-def test_spanish_has_no_lexicon_so_lookup_degrades(spanish):
+def test_spanish_reads_its_own_lexicon_never_the_french_one(spanish):
+    assert dictionary.entry("chien") is None and not lexicon.known("chien")
+    assert dictionary.entry("perro")["en"] == "dog" and lexicon.known("perro")
+    assert conjugation.present("manger") is None and conjugation.present("comer")
+    assert GenderTable.load().get("casa") == "f" and GenderTable.load().get("chien") == ""
+    require_lexicon()  # no raise: lookup is on
+
+
+def test_a_pack_without_a_lexicon_degrades_lookup(monkeypatch):
+    monkeypatch.setitem(PACKS, "fr", replace(PACKS["fr"], lexicon_dir=None))
     assert dictionary.entry("chien") is None and not lexicon.known("chien")
     assert conjugation.present("manger") is None
     assert len(GenderTable.load()) == 0

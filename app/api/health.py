@@ -25,5 +25,6 @@ def health(request: Request) -> dict:
             "locale": pack.locale,
             "ui": pack.ui,
             "has_lexicon": pack.has_lexicon,
+            "lexicon_credit": dict(zip(("what", "name", "url"), pack.lexis.credit, strict=True)),
         },
     }

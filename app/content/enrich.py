@@ -33,50 +33,16 @@ import anyio
 
 from app.ai.interfaces import LLMResult, Msg
 from app.content import dictionary, lexicon
-from app.lang import current_pack
+from app.lang import current_pack, read_prompt
 
 _PROFILE = "vocab_enrich"
-
-# Articles we strip off the front so the table/rules see a bare lemma. Mirrors
-# import_anki.strip_article but returns no gender — gender is resolved separately here.
-_ARTICLES = ("de la ", "de l'", "l'", "d'", "le ", "la ", "les ", "un ", "une ", "des ")
-_GENDERED = {"m": ("le ", "un "), "f": ("la ", "une ", "de la ")}
-
-# --- deterministic gender by word ending --------------------------------------
-# Only endings reliable enough to beat a local model's guess. Ordered longest-first
-# so the most specific ending wins (‑ation before ‑tion is redundant, but ‑ité before
-# ‑té matters). Exceptions below carve out the well-known counter-examples.
-_FEM_SUFFIXES = (
-    "tion",
-    "sion",
-    "aison",
-    "ité",
-    "té",
-    "ette",
-    "ance",
-    "ence",
-    "ude",
-    "esse",
-)
-_MASC_SUFFIXES = (
-    "ment",
-    "isme",
-    "eau",
-    "phone",
-    "scope",
-    "age",
-    "oir",
-)
-# The classic feminine `-age` / `-eau` nouns that break the masculine rule.
-_AGE_FEM = {"cage", "image", "nage", "page", "plage", "rage"}
-_EAU_FEM = {"eau", "peau"}
 
 
 def strip_leading_article(word: str) -> str:
     """Bare lemma: drop a leading article if the model returned e.g. 'le vélo'."""
     w = word.strip().replace("\u2019", "'").replace("\u2018", "'")  # phone keyboards (QA 1020)
     low = w.lower()
-    for art in _ARTICLES:
+    for art in current_pack().lexis.lemma_articles:
         if low.startswith(art):
             return w[len(art) :].strip()
     return w
@@ -85,18 +51,9 @@ def strip_leading_article(word: str) -> str:
 def suffix_gender(word: str) -> str:
     """'m' / 'f' from a high-confidence noun ending, else '' (no signal)."""
     w = word.strip().lower()
-    if not w:
-        return ""
-    if w.endswith("age"):
-        return "f" if w in _AGE_FEM else "m"
-    if w.endswith("eau"):
-        return "f" if w in _EAU_FEM else "m"
-    for suf in _FEM_SUFFIXES:
-        if w.endswith(suf):
-            return "f"
-    for suf in _MASC_SUFFIXES:
-        if w.endswith(suf):
-            return "m"
+    for ending, gender, exceptions in current_pack().lexis.gender_suffixes:
+        if w.endswith(ending):  # the exceptions take the other gender (la plage)
+            return {"m": "f", "f": "m"}[gender] if w in exceptions else gender
     return ""
 
 
@@ -132,6 +89,16 @@ class GenderTable:
         return len(self._by_word)
 
 
+def gender_table() -> GenderTable:
+    """The current pack's gender table, read once per process."""
+    return _gender_table(current_pack().lexicon_path("gender.tsv"))
+
+
+@functools.cache
+def _gender_table(path: Path | None) -> GenderTable:
+    return GenderTable.load(path)
+
+
 def resolve_gender(
     word: str,
     pos: str,
@@ -158,25 +125,7 @@ def resolve_gender(
 
 # --- the LLM proposal ---------------------------------------------------------
 
-_ENRICH_SYSTEM = (
-    "You are a French-English lexicographer. For the given French word, return a "
-    "concise dictionary entry as STRICT JSON only, no prose:\n"
-    '{"fr": "...", "en": ["..."], "pos": "noun|verb|adjective|adverb|preposition|'
-    'conjunction|pronoun|phrase", '
-    '"gender": "m|f|mf|"}\n'
-    "Rules: `fr` is the word exactly as given but with its correct French accents and "
-    "spelling (eleve -> élève, cacahuetes -> cacahuètes); never a different word or form. "
-    "`en` lists what the exact form given means in English, most common sense first: "
-    'one sense, or two when French commonly uses both (avocat -> ["lawyer", '
-    '"avocado"]; livre -> ["book", "pound"]). Each is one to three words, no article, '
-    'no notes, never a definition (baleine -> ["whale"], not large sea mammal). A plural '
-    'noun with a meaning of its own gets that meaning (lunettes -> ["glasses"]; affaires '
-    '-> ["belongings", "business"]). Leave out any sense you are unsure of. `pos` is the '
-    "part of speech. `gender` is the grammatical gender for NOUNS only (m, f, or mf when both "
-    'a masculine and feminine form exist like ami/amie); use "" for anything that is '
-    "not a noun. If unsure of gender, "
-    'use "".'
-)
+_PROMPT = Path(__file__).parent / "prompts" / "enrich.md"
 
 _POS_VALUES = {
     "noun",
@@ -274,10 +223,11 @@ async def propose(router, word: str, *, max_tokens: int = 128) -> tuple[dict, LL
     lemma = strip_leading_article(word)
     if not lemma:
         return {}, None
-    messages = [Msg("user", f"French word: {lemma}")]
+    messages = [Msg("user", f"{current_pack().name} word: {lemma}")]
+    system = read_prompt(_PROMPT).rstrip("\n")
     result = await anyio.to_thread.run_sync(
         functools.partial(
-            router.run, _PROFILE, system=_ENRICH_SYSTEM, messages=messages, max_tokens=max_tokens
+            router.run, _PROFILE, system=system, messages=messages, max_tokens=max_tokens
         )
     )
     return _parse_enrichment(result.text), result
@@ -285,9 +235,14 @@ async def propose(router, word: str, *, max_tokens: int = 128) -> tuple[dict, LL
 
 def article_gender(word: str) -> str:
     """ "m" or "f" when `word` is typed with an article that says which (le / un tour),
-    else "" (l', les, no article)."""
+    else "" (l', les, no article, or Spanish "el" before a stressed a: el agua is f)."""
+    lexis = current_pack().lexis
     low = word.strip().lower()
-    return next((g for g, arts in _GENDERED.items() if low.startswith(arts)), "")
+    g, art = next(
+        ((g, a) for g, arts in lexis.gendered_articles for a in arts if low.startswith(a)),
+        ("", ""),
+    )
+    return "" if g == "m" and low[len(art) :].startswith(lexis.neutral_masculine_before) else g
 
 
 def gloss(fr: str, pos: str, en: str) -> str:

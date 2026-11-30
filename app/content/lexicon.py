@@ -1,5 +1,6 @@
-"""French word forms from Lexique383 (`data/fr_forms.tsv.gz`, built by
-scripts/build_forms_table.py): each spelling's usual part of speech and frequency.
+"""Word forms (`data/<code>_forms.tsv.gz`: French from Lexique383, built by
+scripts/build_forms_table.py; Spanish from Wiktionary and wordfreq, built by
+scripts/build_lexicon_es.py): each spelling's usual part of speech and frequency.
 
 The lookup uses it to correct the local model where it is reliably wrong:
   - `respell` puts accents where French puts them (coté -> côté, chausseé -> chaussée)
@@ -35,14 +36,19 @@ _FUNCTION_WORDS = {"preposition", "conjunction"}
 # A plural stays a plural (vacances, lunettes, cheveux) unless its singular is at least
 # this common relative to it: French mostly means the plural word itself.
 _PLURAL_WORD = 4
-# Correct words Lexique lacks, so respell would take them for a misspelling of dû / dès.
-_KEEP_AS_TYPED = {"du", "des"}
 
 
 def fold(word: str) -> str:
-    """Accent-free, ligature-free spelling: the key accent variants share."""
-    s = unicodedata.normalize("NFD", word.lower().translate(_LIGATURES))
-    return "".join(c for c in s if unicodedata.category(c) != "Mn")
+    """Accent-free, ligature-free spelling: the key accent variants share. Letters the
+    pack keeps stay (Spanish ñ: año and ano are two words)."""
+    keep = current_pack().lexis.fold_keeps
+    word = unicodedata.normalize("NFC", word.lower().translate(_LIGATURES))
+    return "".join(c if c in keep else _strip(c) for c in word)
+
+
+@functools.cache
+def _strip(c: str) -> str:
+    return "".join(m for m in unicodedata.normalize("NFD", c) if unicodedata.category(m) != "Mn")
 
 
 def _forms() -> tuple[dict[str, tuple[str, float, str, str]], dict[str, str]]:
@@ -69,7 +75,7 @@ def _load(path: Path | None) -> tuple[dict[str, tuple[str, float, str, str]], di
 def _respell_word(word: str) -> str:
     forms, best = _forms()
     low = word.lower()
-    if low in _KEEP_AS_TYPED:
+    if low in current_pack().lexis.keep_as_typed:
         return word
     top = best.get(fold(low))
     if not top or top == low.translate(_LIGATURES):  # Lexique spells cœur "coeur"
@@ -88,6 +94,8 @@ def respell(text: str) -> str:
     text = "".join(
         part if i % 2 else _respell_word(part) for i, part in enumerate(_TOKENS.split(text))
     )
+    if not current_pack().lexis.oe_ligature:
+        return text
     return _OE.sub(lambda m: "Œ" if m.group(1) == "O" else "œ", text)
 
 
@@ -107,7 +115,7 @@ def frequency(word: str) -> float:
 
 def known(word: str) -> bool:
     """True for a spelling Lexique has (or one it lacks but French writes: du, des)."""
-    return frequency(word) > 0 or word.lower() in _KEEP_AS_TYPED
+    return frequency(word) > 0 or word.lower() in current_pack().lexis.keep_as_typed
 
 
 def form_note(word: str) -> str:
