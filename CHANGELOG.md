@@ -1091,3 +1091,5 @@
 - [2026-11-30] Modified: tests/test_content_invariants.py — Unique Spanish lesson titles; short A1 mock writing (QA 1283, 1285)
 - [2026-11-30] Modified: web/src/screens/Lesson.tsx — norm: NFC and trim after punctuation strip (QA 1282)
 - [2026-11-30] Modified: web/src/screens/Lesson.test.tsx — norm test (QA 1282)
+- [2026-11-30] Modified: web/src/screens/Exam.tsx — Hint why Record is disabled (QA 1303)
+- [2026-11-30] Modified: web/src/screens/Exam.test.tsx — Out-of-range points hint test (QA 1303)

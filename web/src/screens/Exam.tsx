@@ -289,6 +289,10 @@ function SectionRow({
     );
 
   const canRecord = isComprehension ? correct !== "" && Number(total) > 0 : !diploma || scoreValid;
+  // Say why Record is grey once something is typed (QA 1303).
+  const hint = isComprehension
+    ? correct !== "" && total !== "" && Number(total) <= 0 ? "Total must be above 0." : ""
+    : diploma && score.trim() !== "" && !scoreValid ? "Enter points from 0 to 25." : "";
 
   return (
     <div className="card">
@@ -329,6 +333,7 @@ function SectionRow({
           <button className="btn" disabled={!canRecord} onClick={record}>Record</button>
         </div>
       )}
+      {!recorded && hint && <div className="muted" style={{ marginTop: 6 }}>{hint}</div>}
     </div>
   );
 }

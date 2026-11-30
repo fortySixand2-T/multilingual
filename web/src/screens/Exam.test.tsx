@@ -88,6 +88,7 @@ describe("Exam", () => {
     const points = screen.getByPlaceholderText("points");
     await user.type(points, "26");
     expect(speakingRecord).toBeDisabled();
+    expect(screen.getByText("Enter points from 0 to 25.")).toBeInTheDocument();
     await user.clear(points);
     await user.type(points, "4");
     await user.click(speakingRecord);
