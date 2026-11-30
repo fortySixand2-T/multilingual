@@ -1017,3 +1017,4 @@
 - [2026-11-29] Modified: qa/fixtures/speech/README.md — Spanish fixtures table + observed transcripts
 - [2026-11-29] Created: scripts/run_speech_integration.sh — runs the speech integration tests on the box in a throwaway container (not yet run: needs permission)
 - [2026-11-29] Created: bench/voices/{README.md,compare_voices.py,word_voices.py,words.txt,sentences-report.json,word-misses.json} — Spanish Piper voice comparison + licence-checked human-speech sources
+- [2026-11-29] Verified: scripts/run_speech_integration.sh — ran on the box (throwaway container of multilingual-es-app): 15 passed, 1 skipped (fr + es, real Piper + Whisper)
