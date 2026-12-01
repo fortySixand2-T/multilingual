@@ -1,0 +1,41 @@
+id: de-read-b1-rental-listing
+level: b1
+skill: reading
+title: "Eine Wohnungsanzeige"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Helle 2-Zimmer-Wohnung, 54 m² Wohnfläche, im 3. Stock eines ruhigen
+  Mehrfamilienhauses in einem grünen Vorort von Leipzig. Kaltmiete 520 €,
+  Nebenkosten 140 € (inklusive Heizung, ohne Strom). Bei Unterschrift des
+  Mietvertrags ist eine Kaution von zwei Kaltmieten fällig. Kleiner Abstellraum im
+  Keller, Dachboden zum Wäschetrocknen, neue Einrichtung in der Küche. Eine
+  Klimaanlage gibt es nicht. Freundliche
+  Nachbarschaft, S-Bahn in fünf Minuten. Ideal für eine Person allein oder eine
+  kleine Wohngemeinschaft. Ohne Makler: Bitte schreiben Sie direkt an die
+  Hausverwaltung.
+questions:
+  - id: de-read-b1-rental-listing.q1
+    prompt: "Was ist in den Nebenkosten enthalten?"
+    options:
+      - "Der Strom"
+      - "Die Heizung"
+      - "Die Küche"
+    answer: "Die Heizung"
+    explain: "« Nebenkosten 140 € (inklusive Heizung, ohne Strom) »."
+  - id: de-read-b1-rental-listing.q2
+    prompt: "Was muss man bei der Unterschrift des Mietvertrags bezahlen?"
+    options:
+      - "Eine Kaution von zwei Kaltmieten"
+      - "Eine Provision für den Makler"
+      - "Die Miete für ein ganzes Jahr"
+    answer: "Eine Kaution von zwei Kaltmieten"
+    explain: "« Bei Unterschrift des Mietvertrags ist eine Kaution von zwei Kaltmieten fällig »."
+  - id: de-read-b1-rental-listing.q3
+    prompt: "Für wen ist die Wohnung gedacht?"
+    options:
+      - "Für eine große Familie"
+      - "Für eine Firma"
+      - "Für eine Person allein oder eine kleine Wohngemeinschaft"
+    answer: "Für eine Person allein oder eine kleine Wohngemeinschaft"
+    explain: "« Ideal für eine Person allein oder eine kleine Wohngemeinschaft »."

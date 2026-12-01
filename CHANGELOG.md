@@ -1187,3 +1187,5 @@
 - [2026-11-30] Modified: content-de/b2/writing/{health-letter,ecology,work} — target_vocab ids that collide with B1 swapped (rettungsdienst, erneuerbare_energien, ressourcenschonung, wertschaetzung)
 - [2026-11-30] Created: content-de/b1/comprehension/de-listen-b1-*.yaml (19 files) — German B1 listening sets mirroring the 19 French B1 listening sets, re-set in Germany; cover every card of the finanzen, rechte, mobilitaet, technologie, beziehungen, medien, zukunft, lebensstil, ratschlaege and verben-b1-2 decks
 - [2026-11-30] Created: content-de/b1/audio/de-listen-b1-*.mp3 (19 files) — TTS audio (voice Anna) for the German B1 listening sets
+- [2026-11-30] Created: content-de/b1/comprehension/de-read-b1-*.yaml (30 files) — German B1 reading sets mirroring the French B1 reading sets, set in Germany; cover every card of 13 B1 decks
+- [2026-11-30] Created: content-de/b1/comprehension/de-topic-b1-*.yaml (6 files) — German B1 short-text topic sets (4 options, topic + vocab deck from the text)

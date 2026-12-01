@@ -1,0 +1,63 @@
+id: de-read-b1-avant-de-signer-un-logement
+level: b1
+skill: reading
+title: "Bevor Sie sich für eine Wohnung entscheiden"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Bei der Besichtigung sieht eine Wohnung oft schöner aus, als sie wirklich ist.
+  Nehmen Sie sich Zeit und achten Sie auf ein paar wichtige Punkte.
+
+  Zuerst die Feuchtigkeit. Ein bisschen Schimmel im Bad kann man meistens selbst
+  entfernen, wenn man regelmäßig lüftet. Ein Wasserschaden ist etwas anderes: Wenn
+  ein Rohr in der Wand undicht ist, kommt das Problem immer wieder. Fragen Sie den
+  Vermieter direkt danach und schauen Sie sich die Ecken hinter den Möbeln an.
+
+  Wer eine Eigentumswohnung kaufen will, sollte die Protokolle der
+  Eigentümerversammlung lesen. Dort steht, ob eine teure Renovierung geplant ist,
+  zum Beispiel eine neue Dämmung für das ganze Haus. Die Eigentümer können so eine
+  Renovierung auch nach Ihrem Einzug beschließen, und dann zahlen Sie mit –
+  zusätzlich zu Ihrer Hypothek. Die Hausverwaltung schickt Ihnen die Unterlagen,
+  wenn Sie danach fragen.
+
+  Als Mieter sollten Sie das Übergabeprotokoll beim Einzug ernst nehmen. Notieren
+  Sie jeden Fleck und jeden Kratzer und machen Sie Fotos. Beim Auszug entscheidet
+  dieses Dokument, ob Sie Ihre Kaution zurückbekommen.
+
+  Und wenn es später Streit gibt? Bei Mängeln haben Sie oft ein Recht auf
+  Mietminderung; ein Mieterverein kann Sie dazu beraten. Eine Zwangsräumung darf
+  der Vermieter übrigens nie selbst durchführen: Sie ist nur nach einem Urteil des
+  Gerichts möglich.
+questions:
+  - id: de-read-b1-avant-de-signer-un-logement.q1
+    prompt: "Welchen Unterschied macht der Text zwischen Schimmel und einem Wasserschaden?"
+    options:
+      - "Ein Wasserschaden ist harmlos, Schimmel dagegen gefährlich."
+      - "Schimmel kann man oft selbst entfernen, ein Wasserschaden kommt immer wieder."
+      - "Beides muss immer der Mieter bezahlen."
+    answer: "Schimmel kann man oft selbst entfernen, ein Wasserschaden kommt immer wieder."
+    explain: "« Ein bisschen Schimmel im Bad kann man meistens selbst entfernen » … « kommt das Problem immer wieder »."
+  - id: de-read-b1-avant-de-signer-un-logement.q2
+    prompt: "Welches Risiko nennt der Text beim Kauf einer Eigentumswohnung?"
+    options:
+      - "Die Bank kann die Hypothek jederzeit kündigen."
+      - "Die Hausverwaltung kann die Wohnung an jemand anderen verkaufen."
+      - "Die Eigentümer können nach Ihrem Einzug eine teure Renovierung beschließen."
+    answer: "Die Eigentümer können nach Ihrem Einzug eine teure Renovierung beschließen."
+    explain: "« Die Eigentümer können so eine Renovierung auch nach Ihrem Einzug beschließen, und dann zahlen Sie mit »."
+  - id: de-read-b1-avant-de-signer-un-logement.q3
+    prompt: "Warum sollte man das Übergabeprotokoll ernst nehmen?"
+    options:
+      - "Es entscheidet beim Auszug, ob man die Kaution zurückbekommt."
+      - "Ohne Protokoll darf man nicht einziehen."
+      - "Der Mieterverein verlangt es für jede Beratung."
+    answer: "Es entscheidet beim Auszug, ob man die Kaution zurückbekommt."
+    explain: "« Beim Auszug entscheidet dieses Dokument, ob Sie Ihre Kaution zurückbekommen »."
+  - id: de-read-b1-avant-de-signer-un-logement.q4
+    prompt: "Was sagt der Text über eine Zwangsräumung?"
+    options:
+      - "Der Vermieter kann sie allein entscheiden, wenn die Miete fehlt."
+      - "Der Mieterverein organisiert sie."
+      - "Sie ist nur nach einem Urteil des Gerichts möglich."
+    answer: "Sie ist nur nach einem Urteil des Gerichts möglich."
+    explain: "« Sie ist nur nach einem Urteil des Gerichts möglich »."
