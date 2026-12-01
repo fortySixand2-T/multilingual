@@ -24,6 +24,11 @@ describe("VocabWord gender display", () => {
     expect(screen.getByText("(fe)")).toBeInTheDocument();
   });
 
+  it("marks a German neuter noun with (n)", () => {
+    render(<VocabWord card={{ ...base, fr: "das Haus", gender: "n" }} />);
+    expect(screen.getByText("(n)")).toBeInTheDocument();
+  });
+
   it("shows both forms + both pronunciations for a dual-gender word", () => {
     render(
       <VocabWord

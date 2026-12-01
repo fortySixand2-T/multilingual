@@ -423,7 +423,7 @@ export type VocabCard = {
   audio?: string;
   pos?: string;
   tags?: string[];
-  gender?: "" | "m" | "f" | "mf"; // "" = not gendered
+  gender?: "" | "m" | "f" | "n" | "mf"; // "" = not gendered; "n" = neuter (German)
   fem?: string; // feminine spelling, present for gender "mf"
   fem_audio?: string; // feminine pronunciation key, present for gender "mf"
   ipa?: string; // checked IPA for `fr` (scripts/build_vocab_ipa.py)

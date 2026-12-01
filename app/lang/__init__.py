@@ -68,6 +68,8 @@ class Lexis:
         ("m", ("le ", "un ")),
         ("f", ("la ", "une ", "de la ")),
     )
+    # The noun genders this language has ("mf" — both forms — is allowed on top).
+    genders: tuple[str, ...] = ("m", "f")
     # A masculine article before these says nothing: Spanish "el agua" is feminine.
     neutral_masculine_before: tuple[str, ...] = ()
     # Articles of a plural noun, dropped when its singular becomes the card (les livres).
@@ -181,6 +183,11 @@ class LanguagePack:
     @property
     def default_say_voice(self) -> str:
         return self.say_voices[self.default_accent]
+
+    @property
+    def noun_genders(self) -> tuple[str, ...]:
+        """The gender values a noun may carry here: the language's genders plus "mf"."""
+        return (*self.lexis.genders, "mf")
 
     @property
     def has_lexicon(self) -> bool:
@@ -346,6 +353,76 @@ PACKS: dict[str, LanguagePack] = {
             require_known_word=True,
             credit=("word frequency", "wordfreq", "https://github.com/rspeer/wordfreq"),
         ),
+    ),
+    "de": LanguagePack(
+        code="de",
+        name="German",
+        locale="de-DE",  # Standard German (Germany)
+        content_dir="content-de",
+        articles=("der ", "die ", "das ", "ein ", "eine "),
+        review_articles=(
+            "der ",
+            "die ",
+            "das ",
+            "den ",
+            "dem ",
+            "des ",
+            "ein ",
+            "eine ",
+            "einen ",
+            "einem ",
+            "einer ",
+            "eines ",
+        ),
+        say_voices={"de": "Anna"},
+        default_accent="de",
+        id_prefix="de",
+        # No exam family is chosen yet: the copy names none (the mocks are level
+        # practice mocks), so a Goethe / telc / ÖSD format can be added later.
+        ui={
+            "brand": "Deutsch Prep",
+            "brand_mark": "🇩🇪",
+            "lookup_example": "e.g. Feierabend",
+            "type_here": "hier schreiben…",
+            "translate_here": "übersetzen…",
+            "answer_here": "Schreiben Sie Ihre Antwort hier…",
+            "exam": "German exam",
+            "scale": "Band",
+            "estimate": "level estimate",
+            "goal_label": "",
+            "topic_sets": "Short-text",
+        },
+        piper_voice="/app/voices/de_DE-thorsten-medium.onnx",
+        piper_word_voice="/app/voices/de_DE-thorsten-medium.onnx",
+        prompt_dir="de",
+        canned_openers={
+            "conversation": (
+                "Hallo! Schön, dass wir heute miteinander sprechen. Worüber möchten Sie reden?"
+            ),
+            "examiner": (
+                "Guten Tag! Wir unterhalten uns jetzt ein bisschen auf Deutsch. "
+                "Können Sie sich zuerst kurz vorstellen?"
+            ),
+        },
+        canned_openers_en={
+            "conversation": (
+                "Hello! I'm glad we're talking today. What would you like to talk about?"
+            ),
+            "examiner": (
+                "Good day! We're going to have a little conversation in German. "
+                "Could you briefly introduce yourself first?"
+            ),
+        },
+        speaking_sections={
+            "A": "Mündlicher Ausdruck — Teil A: Informationen erfragen",
+            "B": "Mündlicher Ausdruck — Teil B: eine Meinung vertreten",
+        },
+        # No German lexicon tables yet (wave 1, slice B): lookup and word extras are off.
+        lexicon_dir=None,
+        readiness_counts_diplomas=True,
+        # The German Lexis (cases, separable verbs, gender endings) is slice A's job;
+        # until then only the genders differ from the defaults.
+        lexis=Lexis(genders=("m", "f", "n")),
     ),
 }
 

@@ -13,6 +13,7 @@ from app.main import create_app
     [
         ("fr", {"code": "fr", "name": "French", "locale": "fr-CA"}),
         ("es", {"code": "es", "name": "Spanish", "locale": "es-ES"}),
+        ("de", {"code": "de", "name": "German", "locale": "de-DE"}),
     ],
 )
 def test_health_reports_the_active_language_pack(monkeypatch, code, expected):

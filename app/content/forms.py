@@ -270,7 +270,7 @@ async def generate_forms(
     if not lemma or pos not in _INFLECTING_POS:
         return [], None
     prompt = f"Headword: {lemma}\nPart of speech: {pos}"
-    if pos == "noun" and gender in ("m", "f", "mf"):
+    if pos == "noun" and gender in current_pack().noun_genders:
         prompt += f"\nGender: {gender}"
     result = await anyio.to_thread.run_sync(
         functools.partial(

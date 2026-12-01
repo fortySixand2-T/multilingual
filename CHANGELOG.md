@@ -1105,3 +1105,12 @@
 - [2026-11-30] Modified: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — post-deploy check: maison/house still pass the lexicon guard (frequent in Spanish text); stricter rule rejected (would refuse 107 course words)
 - [2026-11-30] Created: tests/test_language_separation.py — each language keeps its own deck set: no shared content ids or audio files between packs, prefixed packs' ids all carry their prefix
 - [2026-11-30] Renamed: content-es/*/vocab/*.yaml (91 files) — Spanish deck files get es- prefixed Spanish names (animals.yaml → es-animales.yaml); Modified: tests/test_language_separation.py — deck file names may not be shared between packs and carry the pack prefix
+- [2026-11-30] Created: docs/german-parallel-plan.md — German parallel system plan (Standard German, exam family left open, waves 0–4)
+- [2026-11-30] Created: content-de/README.md — German content tree scaffold and its rules
+- [2026-11-30] Modified: app/lang/__init__.py — `de` pack (Deutsch Prep, de_ ids, no exam family named); Lexis.genders + LanguagePack.noun_genders
+- [2026-11-30] Modified: app/content/models.py, app/speech/topics.py — word field accepts every pack code (`de:`); gender may be `n`
+- [2026-11-30] Modified: app/content/{personal_api,enrich,forms}.py — gender checks use the pack's noun_genders
+- [2026-11-30] Modified: scripts/check_parity.py, scripts/check_content.py — gate every non-French pack with a level; German coverage/conjugation tables
+- [2026-11-30] Modified: tests/test_parity.py, tests/test_health.py — parity tests parametrised over twin packs; German health + neuter tests
+- [2026-11-30] Modified: web/src/{api.ts,VocabWord.tsx,VocabWord.test.tsx,screens/MyDeck.tsx} — (n) neuter badge
+- [2026-11-30] Modified: app/config/settings.py — language comment lists de

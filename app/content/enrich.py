@@ -77,7 +77,7 @@ class GenderTable:
                     continue
                 word, _, gender = line.partition("\t")
                 gender = gender.strip()
-                if word and gender in ("m", "f", "mf"):
+                if word and gender in current_pack().noun_genders:
                     by_word[word.strip().lower()] = gender
         return cls(by_word)
 
@@ -118,7 +118,9 @@ def resolve_gender(
         return "", ""
     if g := suffix_gender(word):
         return g, "suffix"
-    if pos == "noun" and llm_gender in ("m", "f", "mf"):  # a guess on "à" is not (QA 893)
+    if (
+        pos == "noun" and llm_gender in current_pack().noun_genders
+    ):  # a guess on "à" is not (QA 893)
         return llm_gender, guess_source
     return "", ""
 
@@ -173,7 +175,7 @@ def _parse_enrichment(text: str) -> dict:
         "fr": fr.strip() if isinstance(fr, str) else "",
         "en": en.strip() if isinstance(en, str) else "",
         "pos": _pos(pos) if isinstance(pos, str) else "",
-        "gender": gender if gender in ("m", "f", "mf") else "",
+        "gender": gender if gender in current_pack().noun_genders else "",
     }
 
 
