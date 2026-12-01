@@ -1,0 +1,62 @@
+id: de-ideas-b1-01
+title: "Big ideas"
+grammar_point: "the definite article with abstract nouns: die Liebe, der Frieden, der Tod"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_wahrheit, de_frieden, de_krieg, de_liebe, de_geist, de_seele, de_staat, de_ordnung, de_sinn, de_kraft, de_tod]
+pass_threshold: 8.0
+exercises:
+  - id: de-ideas-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Ordnung", "order, tidiness"]
+      - ["die Kraft", "strength, force"]
+      - ["die Wahrheit", "truth"]
+      - ["der Frieden", "peace"]
+
+  - id: de-ideas-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Krieg", "war"]
+      - ["die Liebe", "love"]
+      - ["der Geist", "mind, spirit"]
+      - ["die Seele", "soul"]
+
+  - id: de-ideas-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["der Staat", "state (country)"]
+      - ["der Sinn", "sense, meaning"]
+      - ["der Tod", "death"]
+
+  - id: de-ideas-b1-01.e4
+    type: mcq
+    prompt: "“___ Liebe ist stärker als der Tod.”"
+    options: ["Die", "Der", "Das"]
+    answer: "Die"
+    explain: "Abstract nouns usually take the definite article in German: die Liebe, der Frieden."
+
+  - id: de-ideas-b1-01.e5
+    type: mcq
+    prompt: "“Das ergibt keinen ___.”"
+    options: ["Sinn", "Geist", "Staat"]
+    answer: "Sinn"
+    explain: "Das ergibt keinen Sinn = that makes no sense."
+
+  - id: de-ideas-b1-01.e6
+    type: word_bank
+    prompt: "Build: “Everyone wishes for peace.”"
+    tokens: ["Alle", "wünschen", "sich", "Frieden", "den", "Krieg"]
+    answer: ["Alle", "wünschen", "sich", "Frieden"]
+
+  - id: de-ideas-b1-01.e7
+    type: translate
+    prompt: "Translate: “Tell the truth!” (formal)"
+    answer: "Sagen Sie die Wahrheit!"
+    accept: ["Sag die Wahrheit!"]
+
+  - id: de-ideas-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/seele-de.mp3
+    answer: "Seele"
+    prompt: "Type the word you hear."

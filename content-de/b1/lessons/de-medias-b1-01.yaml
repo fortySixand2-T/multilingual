@@ -1,0 +1,39 @@
+id: de-medias-b1-01
+title: "Following the news"
+grammar_point: "relative clauses: der Journalist, der …; die Zeitung, die ich lese"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [de_schlagzeile, de_zeitung, de_journalist, de_information]
+pass_threshold: 8.0
+exercises:
+  - id: de-medias-b1-01.e1
+    type: mcq
+    prompt: "“Das ist die Zeitung, ___ ich jeden Morgen lese.”"
+    options: ["die", "der", "das"]
+    answer: "die"
+    explain: "die Zeitung is feminine and the object of lese: feminine accusative relative pronoun = die."
+
+  - id: de-medias-b1-01.e2
+    type: translate
+    prompt: "Translate: “the journalist who writes the article” (a man)"
+    answer: "der Journalist, der den Artikel schreibt"
+    accept: ["der Journalist der den Artikel schreibt"]
+
+  - id: de-medias-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/information-de.mp3
+    answer: "Information"
+    prompt: "Type the word you hear."
+
+  - id: de-medias-b1-01.e4
+    type: word_bank
+    prompt: "Build: “the headline that everyone reads”"
+    tokens: ["die", "Schlagzeile,", "die", "alle", "lesen", "der", "liest"]
+    answer: ["die", "Schlagzeile,", "die", "alle", "lesen"]
+
+  - id: de-medias-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Schlagzeile", "headline"]
+      - ["die Zeitung", "newspaper"]
+      - ["der Journalist", "journalist"]

@@ -1,0 +1,66 @@
+id: de-health-b1-02
+title: "Emergency care & recovery"
+grammar_point: "adjective endings after ein / eine: eine ansteckende Krankheit, ein akuter Schmerz"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [de_notaufnahme, de_ersteinschaetzung, de_trage, de_notfallsanitaeter, de_blutabnahme, de_impfung, de_akut, de_gutartig, de_schwerwiegend, de_ansteckend, de_immunsystem, de_dosierung, de_physiotherapie, de_rehabilitation, de_erholung, de_heilen, de_pflegen]
+pass_threshold: 8.0
+exercises:
+  - id: de-health-b1-02.e1
+    type: match_pairs
+    pairs:
+      - ["die Ersteinschätzung", "triage"]
+      - ["die Trage", "stretcher"]
+      - ["der Notfallsanitäter", "paramedic"]
+      - ["die Blutabnahme", "blood test (taking blood)"]
+      - ["das Immunsystem", "immune system"]
+
+  - id: de-health-b1-02.e2
+    type: match_pairs
+    pairs:
+      - ["die Dosierung", "dosage"]
+      - ["die Physiotherapie", "physiotherapy"]
+      - ["die Rehabilitation", "rehabilitation"]
+      - ["die Erholung", "recuperation, convalescence"]
+      - ["heilen", "to heal, to cure"]
+
+  - id: de-health-b1-02.e3
+    type: match_pairs
+    pairs:
+      - ["pflegen", "to care for, to nurse"]
+      - ["die Notaufnahme", "emergency room, A&E"]
+      - ["die Impfung", "vaccination"]
+      - ["akut", "acute"]
+      - ["gutartig", "benign"]
+
+  - id: de-health-b1-02.e4
+    type: mcq
+    prompt: "“Er hat eine ___ Infektion.”"
+    options: ["ansteckende", "ansteckender", "ansteckendes"]
+    answer: "ansteckende"
+    explain: "eine + feminine noun (die Infektion) → -e: eine ansteckende Infektion."
+
+  - id: de-health-b1-02.e5
+    type: mcq
+    prompt: "“Der Tumor ist zum Glück ___.”"
+    options: ["gutartig", "ansteckend", "akut"]
+    answer: "gutartig"
+    explain: "gutartig = benign."
+
+  - id: de-health-b1-02.e6
+    type: word_bank
+    prompt: "Build: “That is a serious illness.”"
+    tokens: ["Das", "ist", "eine", "schwerwiegende", "Krankheit", "schwerwiegender", "ein"]
+    answer: ["Das", "ist", "eine", "schwerwiegende", "Krankheit"]
+
+  - id: de-health-b1-02.e7
+    type: translate
+    prompt: "Translate: “We have to go to the emergency room.”"
+    answer: "Wir müssen in die Notaufnahme."
+    accept: ["Wir müssen in die Notaufnahme gehen.", "Wir müssen zur Notaufnahme."]
+
+  - id: de-health-b1-02.e8
+    type: listen_type
+    audio_ref: b1/audio/impfung-de.mp3
+    answer: "Impfung"
+    prompt: "Type the word you hear."

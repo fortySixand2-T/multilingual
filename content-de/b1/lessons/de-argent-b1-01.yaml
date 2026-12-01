@@ -1,0 +1,39 @@
+id: de-argent-b1-01
+title: "Managing a budget"
+grammar_point: "comparatives: günstiger als, teurer als, genauso … wie"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [de_budget, de_ausgabe, de_ersparnisse, de_kredit]
+pass_threshold: 8.0
+exercises:
+  - id: de-argent-b1-01.e1
+    type: mcq
+    prompt: "“Die Miete ist meine größte ___.”"
+    options: ["Ausgabe", "Ersparnisse", "Kredit"]
+    answer: "Ausgabe"
+    explain: "die Ausgabe = an expense (ausgeben = to spend)."
+
+  - id: de-argent-b1-01.e2
+    type: translate
+    prompt: "Translate: “This loan is cheaper than the other one.”"
+    answer: "Dieser Kredit ist günstiger als der andere."
+    accept: ["Dieser Kredit ist billiger als der andere."]
+
+  - id: de-argent-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/ersparnisse-de.mp3
+    answer: "Ersparnisse"
+    prompt: "Type the word you hear."
+
+  - id: de-argent-b1-01.e4
+    type: word_bank
+    prompt: "Build: “Our budget is smaller than last year.”"
+    tokens: ["Unser", "Budget", "ist", "kleiner", "als", "letztes", "Jahr", "wie", "kleinste"]
+    answer: ["Unser", "Budget", "ist", "kleiner", "als", "letztes", "Jahr"]
+
+  - id: de-argent-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["das Budget", "budget"]
+      - ["die Ausgabe", "expense"]
+      - ["die Ersparnisse", "savings (plural only)"]

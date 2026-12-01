@@ -1,0 +1,38 @@
+id: de-education-b1-02
+title: "Exams and university"
+grammar_point: "relative pronouns: der, die, das, dessen"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [de_wissen, de_pruefung, de_studiengebuehren, de_fakultaet]
+pass_threshold: 8.0
+exercises:
+  - id: de-education-b1-02.e1
+    type: mcq
+    prompt: "“Die Prüfung, ___ ich morgen schreibe, ist schwer.”"
+    options: ["die", "der", "deren"]
+    answer: "die"
+    explain: "die Prüfung (f) is the object of schreibe → relative pronoun die."
+
+  - id: de-education-b1-02.e2
+    type: translate
+    prompt: "Translate: “Knowledge is power.”"
+    answer: "Wissen ist Macht."
+
+  - id: de-education-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/fakultat-de.mp3
+    answer: "Fakultät"
+    prompt: "Type the word you hear."
+
+  - id: de-education-b1-02.e4
+    type: word_bank
+    prompt: "Build: “In Germany there are hardly any tuition fees.”"
+    tokens: ["In", "Deutschland", "gibt", "es", "kaum", "Studiengebühren", "Studium", "ist"]
+    answer: ["In", "Deutschland", "gibt", "es", "kaum", "Studiengebühren"]
+
+  - id: de-education-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["das Wissen", "knowledge"]
+      - ["die Prüfung", "exam"]
+      - ["die Studiengebühren", "tuition fees (plural only)"]

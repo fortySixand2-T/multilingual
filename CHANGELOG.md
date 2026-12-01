@@ -1163,3 +1163,5 @@
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 48 hand-checked IPA entries (A2 loans, garbled Wiktionary rows); CHECKED now wins over Wiktionary
 - [2026-11-30] Modified: content-de/a1/vocab/{de-familie,de-verben,de-wegbeschreibung,de-zahlen}.yaml — fixed garbled IPA (Cousin, nehmen, sagen, Süden, vierzehn)
 - [2026-11-30] Created: content-de/b1/vocab/*.yaml (23 decks) — German B1 vocabulary, 552 cards mirroring the French B1 decks
+- [2026-11-30] Created: content-de/b1/lessons/*.yaml (52 files) — German B1 lessons mirroring French B1 exercise mix and new-word counts
+- [2026-11-30] Created: content-de/b1/path.yaml — 31 units de-b1.u1–u31 mirroring the French B1 path

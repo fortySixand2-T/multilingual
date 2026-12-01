@@ -1,0 +1,53 @@
+id: de-medias-b1-03
+title: "Social media & opinions — review"
+grammar_point: "review: media and opinion"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_soziales_netzwerk, de_geruecht, de_debatte, de_einfluss, de_presse, de_reportage, de_zensur, de_falschmeldung, de_einschaltquote, de_quelle]
+pass_threshold: 8.0
+exercises:
+  - id: de-medias-b1-03.e1
+    type: mcq
+    prompt: "“Das ist nur ein ___ — es gibt keine Beweise.”"
+    options: ["Gerücht", "Quelle", "Reportage"]
+    answer: "Gerücht"
+    explain: "das Gerücht = the rumour."
+
+  - id: de-medias-b1-03.e2
+    type: translate
+    prompt: "Translate: “on a social network”"
+    answer: "in einem sozialen Netzwerk"
+    accept: ["auf einem sozialen Netzwerk"]
+
+  - id: de-medias-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/einfluss-de.mp3
+    answer: "Einfluss"
+    prompt: "Type the word you hear."
+
+  - id: de-medias-b1-03.e4
+    type: word_bank
+    prompt: "Build: “Always check the source.”"
+    tokens: ["Prüfen", "Sie", "immer", "die", "Quelle", "Prüfst", "Quellen"]
+    answer: ["Prüfen", "Sie", "immer", "die", "Quelle"]
+
+  - id: de-medias-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["das soziale Netzwerk", "social network"]
+      - ["die Presse", "the press"]
+      - ["die Falschmeldung", "fake news, false report"]
+
+  - id: de-medias-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["das Gerücht", "rumour"]
+      - ["die Debatte", "debate"]
+      - ["der Einfluss", "influence"]
+
+  - id: de-medias-b1-03.e7
+    type: mcq
+    prompt: "“Die Sendung hatte eine hohe ___: fünf Millionen Zuschauer.”"
+    options: ["Einschaltquote", "Zensur", "Debatte"]
+    answer: "Einschaltquote"
+    explain: "die Einschaltquote = the ratings, the share of viewers."

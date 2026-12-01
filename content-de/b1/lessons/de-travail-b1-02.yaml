@@ -1,0 +1,39 @@
+id: de-travail-b1-02
+title: "At the office"
+grammar_point: "Verantwortung tragen für; nouns in -ung and -tät are feminine"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_befoerderung, de_verantwortung, de_homeoffice, de_produktivitaet]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-b1-02.e1
+    type: mcq
+    prompt: "“Sie trägt die ___ für das ganze Team.”"
+    options: ["Verantwortung", "Beförderung", "Produktivität"]
+    answer: "Verantwortung"
+    explain: "die Verantwortung tragen für = to be responsible for."
+
+  - id: de-travail-b1-02.e2
+    type: translate
+    prompt: "Translate: “I work from home on Fridays.”"
+    answer: "Ich arbeite freitags im Homeoffice."
+    accept: ["Freitags arbeite ich im Homeoffice.", "Ich arbeite am Freitag im Homeoffice."]
+
+  - id: de-travail-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/beforderung-de.mp3
+    answer: "Beförderung"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-b1-02.e4
+    type: word_bank
+    prompt: "Build: “Productivity is rising.”"
+    tokens: ["Die", "Produktivität", "steigt", "Der", "Produktion"]
+    answer: ["Die", "Produktivität", "steigt"]
+
+  - id: de-travail-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Beförderung", "promotion"]
+      - ["die Verantwortung", "responsibility"]
+      - ["das Homeoffice", "working from home"]

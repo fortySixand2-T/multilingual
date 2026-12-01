@@ -1,0 +1,77 @@
+id: de-tourism-b1-01
+title: "Travel & accommodation"
+grammar_point: "Plusquamperfekt with nachdem: Nachdem wir angekommen waren, …"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_jugendherberge, de_ferienwohnung, de_kreuzfahrt, de_ausflug, de_zwischenstopp, de_zeitverschiebung, de_gepaeck, de_boarding, de_kurztrip, de_tapetenwechsel, de_uebernachtung, de_mietwagen, de_reiseversicherung, de_touristeninformation, de_sehenswuerdigkeit, de_aussichtspunkt, de_hochsaison, de_nebensaison, de_stornierung, de_sich_aufhalten]
+pass_threshold: 8.0
+exercises:
+  - id: de-tourism-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Jugendherberge", "youth hostel"]
+      - ["die Kreuzfahrt", "cruise"]
+      - ["der Ausflug", "excursion, day trip"]
+      - ["der Zwischenstopp", "stopover"]
+      - ["die Zeitverschiebung", "time difference, jet lag"]
+
+  - id: de-tourism-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["das Boarding", "boarding"]
+      - ["der Kurztrip", "short break, getaway"]
+      - ["die Übernachtung", "overnight stay"]
+      - ["der Mietwagen", "rental car"]
+      - ["die Reiseversicherung", "travel insurance"]
+
+  - id: de-tourism-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Touristeninformation", "tourist office"]
+      - ["der Aussichtspunkt", "viewpoint, lookout"]
+      - ["sich aufhalten", "to stay (somewhere)"]
+      - ["die Ferienwohnung", "holiday flat"]
+      - ["das Gepäck", "luggage"]
+
+  - id: de-tourism-b1-01.e4
+    type: mcq
+    prompt: "“Nachdem wir das Gepäck abgeholt ___, nahmen wir ein Taxi.”"
+    options: ["hatten", "haben", "waren"]
+    answer: "hatten"
+    explain: "Plusquamperfekt (hatte/war + Partizip II) for the earlier of two past events."
+
+  - id: de-tourism-b1-01.e5
+    type: mcq
+    prompt: "“In der ___ ist alles teurer.”"
+    options: ["Hochsaison", "Nebensaison", "Stornierung"]
+    answer: "Hochsaison"
+    explain: "die Hochsaison = high season; die Nebensaison = off season."
+
+  - id: de-tourism-b1-01.e6
+    type: word_bank
+    prompt: "Build: “I needed a change of scene.”"
+    tokens: ["Ich", "brauchte", "einen", "Tapetenwechsel", "eine", "brauche"]
+    answer: ["Ich", "brauchte", "einen", "Tapetenwechsel"]
+
+  - id: de-tourism-b1-01.e7
+    type: translate
+    prompt: "Translate: “We had rented a holiday flat.”"
+    answer: "Wir hatten eine Ferienwohnung gemietet."
+
+  - id: de-tourism-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/sehenswurdigkeit-de.mp3
+    answer: "Sehenswürdigkeit"
+    prompt: "Type the word you hear."
+
+  - id: de-tourism-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["der Tapetenwechsel", "change of scene"]
+
+  - id: de-tourism-b1-01.e10
+    type: match_pairs
+    pairs:
+      - ["die Sehenswürdigkeit", "sight, attraction"]
+      - ["die Hochsaison", "high season"]
+      - ["die Nebensaison", "off season"]

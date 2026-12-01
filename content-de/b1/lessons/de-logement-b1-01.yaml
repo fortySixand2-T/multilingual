@@ -1,0 +1,39 @@
+id: de-logement-b1-01
+title: "Renting a place"
+grammar_point: "da-compounds: warten auf → darauf, zahlen für → dafür"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [de_unterkunft, de_kaution, de_mieter, de_vermieter]
+pass_threshold: 8.0
+exercises:
+  - id: de-logement-b1-01.e1
+    type: mcq
+    prompt: "“Die Kaution? Ich habe zwei Wochen ___ gewartet.” (I waited two weeks for it.)"
+    options: ["darauf", "dafür", "davon"]
+    answer: "darauf"
+    explain: "warten auf → darauf: da(r) + preposition stands in for a thing."
+
+  - id: de-logement-b1-01.e2
+    type: translate
+    prompt: "Translate: “The landlady is friendly.”"
+    answer: "Die Vermieterin ist freundlich."
+    accept: ["Die Vermieterin ist nett."]
+
+  - id: de-logement-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/unterkunft-de.mp3
+    answer: "Unterkunft"
+    prompt: "Type the word you hear."
+
+  - id: de-logement-b1-01.e4
+    type: word_bank
+    prompt: "Build: “The tenant pays the rent.”"
+    tokens: ["Der", "Mieter", "zahlt", "die", "Miete", "Den", "Mieten"]
+    answer: ["Der", "Mieter", "zahlt", "die", "Miete"]
+
+  - id: de-logement-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Unterkunft", "housing, accommodation"]
+      - ["die Kaution", "deposit"]
+      - ["der Mieter", "tenant"]

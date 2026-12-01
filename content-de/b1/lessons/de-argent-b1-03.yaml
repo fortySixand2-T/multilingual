@@ -1,0 +1,46 @@
+id: de-argent-b1-03
+title: "Spending and saving (review)"
+grammar_point: "review: money and shopping"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_einkauf, de_preisnachlass, de_rueckerstattung, de_barzahlung, de_kaufkraft, de_verbraucher, de_lastschrift, de_bankueberweisung, de_dispokredit, de_darlehen]
+pass_threshold: 8.0
+exercises:
+  - id: de-argent-b1-03.e1
+    type: mcq
+    prompt: "“Die Ware war kaputt — ich bekomme eine ___.”"
+    options: ["Rückerstattung", "Lastschrift", "Kaufkraft"]
+    answer: "Rückerstattung"
+    explain: "die Rückerstattung = a refund."
+
+  - id: de-argent-b1-03.e2
+    type: translate
+    prompt: "Translate: “I'll pay by bank transfer.”"
+    answer: "Ich bezahle per Banküberweisung."
+    accept: ["Ich zahle per Banküberweisung.", "Ich bezahle mit Banküberweisung."]
+
+  - id: de-argent-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/preisnachlass-de.mp3
+    answer: "Preisnachlass"
+    prompt: "Type the word you hear."
+
+  - id: de-argent-b1-03.e4
+    type: word_bank
+    prompt: "Build: “The rent is paid by direct debit.”"
+    tokens: ["Die", "Miete", "wird", "per", "Lastschrift", "bezahlt", "ist", "Lastschriften"]
+    answer: ["Die", "Miete", "wird", "per", "Lastschrift", "bezahlt"]
+
+  - id: de-argent-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Barzahlung", "cash payment"]
+      - ["das Darlehen", "loan (from a bank)"]
+      - ["der Einkauf", "purchase, shopping"]
+
+  - id: de-argent-b1-03.e6
+    type: mcq
+    prompt: "“Mein Konto ist im Minus. Ich nutze meinen ___.”"
+    options: ["Dispokredit", "Einkauf", "Verbraucher"]
+    answer: "Dispokredit"
+    explain: "der Dispokredit = the overdraft on a current account."

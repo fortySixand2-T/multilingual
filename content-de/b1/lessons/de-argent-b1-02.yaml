@@ -1,0 +1,39 @@
+id: de-argent-b1-02
+title: "Bills and taxes"
+grammar_point: "quantity: zu viel, genug, zu wenig"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [de_verschuldung, de_abrechnung, de_einkommensteuer, de_einkommen]
+pass_threshold: 8.0
+exercises:
+  - id: de-argent-b1-02.e1
+    type: mcq
+    prompt: "“Mit diesem Einkommen habe ich ___ Geld für den Urlaub.”"
+    options: ["genug", "zu", "viele"]
+    answer: "genug"
+    explain: "genug = enough; it comes before the noun: genug Geld."
+
+  - id: de-argent-b1-02.e2
+    type: translate
+    prompt: "Translate: “The statement came today.”"
+    answer: "Die Abrechnung ist heute gekommen."
+    accept: ["Die Abrechnung kam heute."]
+
+  - id: de-argent-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/verschuldung-de.mp3
+    answer: "Verschuldung"
+    prompt: "Type the word you hear."
+
+  - id: de-argent-b1-02.e4
+    type: word_bank
+    prompt: "Build: “I pay too much income tax.”"
+    tokens: ["Ich", "zahle", "zu", "viel", "Einkommensteuer", "viele", "genug"]
+    answer: ["Ich", "zahle", "zu", "viel", "Einkommensteuer"]
+
+  - id: de-argent-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Verschuldung", "indebtedness, debt"]
+      - ["die Abrechnung", "bill, statement"]
+      - ["die Einkommensteuer", "income tax"]

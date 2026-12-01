@@ -1,0 +1,47 @@
+id: de-projets-b1-03
+title: "Making decisions — review"
+grammar_point: "review: decisions and plans"
+grammar_category: "Expressions & communication"
+est_minutes: 7
+new_vocab: [de_schritt, de_entscheidung, de_veraenderung, de_gelegenheit, de_planung, de_motivation, de_ausdauer, de_hindernis, de_fortschritt, de_prioritaet]
+pass_threshold: 8.0
+exercises:
+  - id: de-projets-b1-03.e1
+    type: mcq
+    prompt: "“Ich muss eine wichtige ___ treffen.”"
+    options: ["Entscheidung", "Gelegenheit", "Ausdauer"]
+    answer: "Entscheidung"
+    explain: "eine Entscheidung treffen = to make a decision."
+
+  - id: de-projets-b1-03.e2
+    type: translate
+    prompt: "Translate: “step by step”"
+    answer: "Schritt für Schritt"
+
+  - id: de-projets-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/gelegenheit-de.mp3
+    answer: "Gelegenheit"
+    prompt: "Type the word you hear."
+
+  - id: de-projets-b1-03.e4
+    type: word_bank
+    prompt: "Build: “We are making progress.”"
+    tokens: ["Wir", "machen", "Fortschritte", "Fortschritt", "tun"]
+    answer: ["Wir", "machen", "Fortschritte"]
+
+  - id: de-projets-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Veränderung", "change"]
+      - ["die Motivation", "motivation"]
+      - ["das Hindernis", "obstacle"]
+      - ["der Schritt", "step"]
+      - ["die Entscheidung", "decision"]
+
+  - id: de-projets-b1-03.e6
+    type: mcq
+    prompt: "“Für einen Marathon braucht man viel ___.”"
+    options: ["Ausdauer", "Planung", "Priorität"]
+    answer: "Ausdauer"
+    explain: "die Ausdauer = stamina, perseverance."
