@@ -1184,3 +1184,4 @@
 - [2026-11-30] Created: content-de/b1/audio/*.mp3 (624 files) — TTS of the 552 B1 cards, 24 feminine forms and 48 listen_type answers
 - [2026-11-30] Modified: content-de/b1/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 65 hand-checked B1 IPA entries (loans, prefix stress, -in feminines, garbled Wiktionary rows)
+- [2026-11-30] Modified: content-de/b2/writing/{health-letter,ecology,work} — target_vocab ids that collide with B1 swapped (rettungsdienst, erneuerbare_energien, ressourcenschonung, wertschaetzung)

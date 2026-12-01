@@ -10,4 +10,4 @@ prompt: |
   Problem genau, erklären Sie seine Folgen für die Patienten und schlagen Sie
   mindestens eine konkrete Lösung vor. Schreiben Sie formell und begründen Sie
   Ihre Vorschläge.
-target_vocab: [de_notaufnahme, de_pflegekraft, de_gesundheitssystem, de_frueherkennung]
+target_vocab: [de_rettungsdienst, de_pflegekraft, de_gesundheitssystem, de_frueherkennung]

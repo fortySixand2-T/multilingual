@@ -11,4 +11,4 @@ prompt: |
   Sie Argumente dafür und dagegen, veranschaulichen Sie sie mit konkreten
   Beispielen (etwa der Energiewende) und formulieren Sie am Schluss Ihre eigene
   Meinung. Achten Sie auf passende Konnektoren.
-target_vocab: [de_klimawandel, de_co2_fussabdruck, de_energiewende, de_nachhaltigkeit]
+target_vocab: [de_klimawandel, de_co2_fussabdruck, de_erneuerbare_energien, de_ressourcenschonung]
