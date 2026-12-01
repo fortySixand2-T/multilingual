@@ -1,0 +1,19 @@
+id: de-b1-mock-2
+level: b1
+title: "Übungsprüfung — B1 (Umwelt & Medien)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-b1-environment-blog]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-b1-radio-news]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-b1-remote-request, de-write-b1-environment]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Was tun Sie im Alltag für die Umwelt? Erklären Sie, ob das etwas bringt."
+      - "Informieren die Medien heute die Öffentlichkeit gut? Sagen Sie Ihre Meinung und nennen Sie Beispiele."

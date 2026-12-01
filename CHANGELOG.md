@@ -1189,3 +1189,5 @@
 - [2026-11-30] Created: content-de/b1/audio/de-listen-b1-*.mp3 (19 files) — TTS audio (voice Anna) for the German B1 listening sets
 - [2026-11-30] Created: content-de/b1/comprehension/de-read-b1-*.yaml (30 files) — German B1 reading sets mirroring the French B1 reading sets, set in Germany; cover every card of 13 B1 decks
 - [2026-11-30] Created: content-de/b1/comprehension/de-topic-b1-*.yaml (6 files) — German B1 short-text topic sets (4 options, topic + vocab deck from the text)
+- [2026-11-30] Created: content-de/b1/exam/de-mock-{1..5}.yaml — B1 level practice mocks mirroring French B1 (default format, no exam family)
+- [2026-11-30] Modified: scripts/check_content.py — German B1 comprehension coverage floor 100%

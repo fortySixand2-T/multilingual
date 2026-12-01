@@ -1,0 +1,19 @@
+id: de-b1-mock-1
+level: b1
+title: "Übungsprüfung — B1 (Arbeit)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-b1-job-offer]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-b1-job-voicemail]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-b1-cover-letter, de-write-b1-social-media]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Stellen Sie eine Stelle vor, die Sie gern hätten: Welche Aufgaben gehören dazu, und warum interessiert Sie diese Stelle?"
+      - "Arbeitet man Ihrer Meinung nach besser in einem großen oder in einem kleinen Unternehmen? Begründen Sie Ihre Meinung."
