@@ -1,0 +1,62 @@
+id: de-listen-b2-tech-ethics-debate
+level: b2
+skill: listening
+title: "Muss man künstliche Intelligenz regulieren?"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-tech-ethics-debate.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Guten Tag, meine Damen und Herren. Unsere Frage heute: Muss künstliche Intelligenz
+  stärker reguliert werden? Frau Schulz, Sie forschen zur Ethik der Technik. Für mich
+  ist das selbstverständlich. Das maschinelle Lernen trifft heute Entscheidungen, die
+  unser Leben berühren, aber seine Funktionsweise bleibt oft undurchsichtig, selbst
+  für die Entwickler. Jede Verzerrung in den Daten wird so zur Regel. Ohne klare
+  Vorgaben zu Transparenz, Anonymisierung und Verschlüsselung überlassen wir privaten
+  Firmen allein die Entscheidung, was akzeptabel ist. Bei der Inhaltsmoderation sehen
+  wir das schon heute. Und Privatsphäre ist eine Grundfreiheit. Herr Becker, Sie
+  leiten ein Start-up. Ich verstehe die Sorge, aber Vorsicht, dass wir nicht alles
+  blockieren. Zu viele Regeln zu früh, und die Innovation wandert ab, in Länder, die
+  weniger genau hinsehen. Wir erleben gerade einen Boom; jeder Prototyp und jedes
+  Patent, das hier entsteht, zählt. Das eigentliche Risiko ist, dass wir die
+  digitale Souveränität verlieren. Wer beim Cloud-Computing und bei der Datenauswertung von
+  wenigen ausländischen Anbietern abhängt, hat bald nichts mehr zu entscheiden. Sie
+  sind also gegen jede Regulierung? Nein. Ich sage nur: Wir brauchen kluge Regeln, die
+  gemeinsam mit Forschung und Unternehmen entstehen, nicht gegen sie. Zum Beispiel
+  Interoperabilität und Open-Source-Software als Standard, Regeln gegen geplante
+  Obsoleszenz und eine schrittweise Einführung. Darin sind Frau Schulz und ich uns
+  zumindest einig. Ein wenig Wachsamkeit schadet nie.
+questions:
+  - id: de-listen-b2-tech-ethics-debate.q1
+    prompt: "Warum muss man künstliche Intelligenz laut Frau Schulz regulieren?"
+    options:
+      - "Weil sie Entscheidungen über unser Leben trifft und undurchsichtig bleibt"
+      - "Weil sie zu teuer für kleine Firmen ist"
+      - "Weil die Forschung zu langsam vorankommt"
+    answer: "Weil sie Entscheidungen über unser Leben trifft und undurchsichtig bleibt"
+    explain: "« Das maschinelle Lernen trifft heute Entscheidungen, die unser Leben berühren, aber seine Funktionsweise bleibt oft undurchsichtig »."
+  - id: de-listen-b2-tech-ethics-debate.q2
+    prompt: "Was ist die größte Sorge von Herrn Becker?"
+    options:
+      - "Dass es zu wenige Patente gibt"
+      - "Dass Start-ups keine Prototypen bauen dürfen"
+      - "Der Verlust unserer digitalen Souveränität"
+    answer: "Der Verlust unserer digitalen Souveränität"
+    explain: "« Das eigentliche Risiko ist, dass wir die digitale Souveränität verlieren »."
+  - id: de-listen-b2-tech-ethics-debate.q3
+    prompt: "Ist Herr Becker gegen jede Regulierung?"
+    options:
+      - "Ja, Regeln bremsen nur die Innovation"
+      - "Nein, er will kluge Regeln, die mit Forschung und Unternehmen entstehen"
+      - "Nein, er will die Regeln allein dem Staat überlassen"
+    answer: "Nein, er will kluge Regeln, die mit Forschung und Unternehmen entstehen"
+    explain: "« Wir brauchen kluge Regeln, die gemeinsam mit Forschung und Unternehmen entstehen, nicht gegen sie »."
+  - id: de-listen-b2-tech-ethics-debate.q4
+    prompt: "Welche Beispiele für kluge Regeln nennt Herr Becker?"
+    options:
+      - "Ein Verbot des Cloud-Computings"
+      - "Höhere Steuern für ausländische Anbieter"
+      - "Interoperabilität und Open-Source-Software als Standard"
+    answer: "Interoperabilität und Open-Source-Software als Standard"
+    explain: "« Zum Beispiel Interoperabilität und Open-Source-Software als Standard »."

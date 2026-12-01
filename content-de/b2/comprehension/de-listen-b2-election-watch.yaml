@@ -1,0 +1,61 @@
+id: de-listen-b2-election-watch
+level: b2
+skill: listening
+title: "Worauf man im Wahlkampf achten sollte"
+time_limit_seconds: 240
+audio_ref: b2/audio/de-listen-b2-election-watch.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Politische Analyse mit der Politologin Claudia Neumann. Frau Neumann, der Wahlkampf
+  vor der Bundestagswahl beginnt. Worauf sollte man achten? Am wenigsten auf die
+  bundesweite Meinungsumfrage. Entscheidend ist die Zweitstimme. Seit der Reform des
+  Wahlrechts kann ein Kandidat seinen Wahlkreis gewinnen und trotzdem nicht in den
+  Bundestag einziehen. Das ist eine bewusste Entscheidung, kein Unfall. Ist eine
+  Regierung ohne eigene Mehrheit wahrscheinlich? Sehr. Und das ist keine Katastrophe:
+  Es zwingt zu einer Koalition, also zum Verhandeln. Auch eine Minderheit kann so
+  mitreden, und die Opposition bleibt sichtbar. Ein Mandat, das man mit fünfundzwanzig
+  Prozent der Stimmen erhält, verdient etwas Bescheidenheit. Die großen Themen? Der
+  Föderalismus kommt wieder, wie bei jeder Wahl: was ein Bundesland regelt und was
+  Berlin danach vorgibt. Auch der Säkularismus, etwa beim Kopftuch im Staatsdienst.
+  Man wird erleben, wie der Bundeskanzler verspricht, die Abgeordneten seiner Partei
+  ohne Zögern zustimmen und ein Minister drei Tage später korrigiert. Jede Abstimmung
+  wird zur Frage der Macht, und eine Stimmenthaltung gilt schon als Rebellion. Und der
+  Populismus? Er gedeiht, wenn niemand mehr an die Demokratie glaubt. Die Grenze zum
+  Extremismus ist schmal, und man überschreitet sie langsam. Die Gleichheit vor dem
+  Gesetz steht in der Verfassung, aber die Verfassung schützt nur die, die sie lesen.
+  Das Verfassungsgericht und die Justiz können nicht jede Lücke schließen.
+questions:
+  - id: de-listen-b2-election-watch.q1
+    prompt: "Worauf sollte man laut Frau Neumann eher achten als auf die bundesweite Umfrage?"
+    options:
+      - "Auf die Zweitstimme, denn ein Wahlkreissieger zieht nicht unbedingt in den Bundestag ein"
+      - "Auf die Kosten des Wahlkampfs"
+      - "Auf die Zahl der Fernsehdebatten"
+    answer: "Auf die Zweitstimme, denn ein Wahlkreissieger zieht nicht unbedingt in den Bundestag ein"
+    explain: "« Entscheidend ist die Zweitstimme. Seit der Reform des Wahlrechts kann ein Kandidat seinen Wahlkreis gewinnen und trotzdem nicht in den Bundestag einziehen »."
+  - id: de-listen-b2-election-watch.q2
+    prompt: "Wie beurteilt sie eine Regierung ohne eigene Mehrheit?"
+    options:
+      - "Als das schlimmste denkbare Ergebnis"
+      - "Als keine Katastrophe, weil sie zu einer Koalition und zum Verhandeln zwingt"
+      - "Als Grund für eine neue Wahl"
+    answer: "Als keine Katastrophe, weil sie zu einer Koalition und zum Verhandeln zwingt"
+    explain: "« das ist keine Katastrophe: Es zwingt zu einer Koalition, also zum Verhandeln »."
+  - id: de-listen-b2-election-watch.q3
+    prompt: "Welche großen Themen kündigt sie an?"
+    options:
+      - "Nur die Reform des Wahlrechts"
+      - "Die Verfassung und sonst nichts"
+      - "Den Föderalismus und den Säkularismus"
+    answer: "Den Föderalismus und den Säkularismus"
+    explain: "« Der Föderalismus kommt wieder, wie bei jeder Wahl … Auch der Säkularismus »."
+  - id: de-listen-b2-election-watch.q4
+    prompt: "Wann gedeiht der Populismus laut Frau Neumann?"
+    options:
+      - "Wenn eine Koalition zu lange regiert"
+      - "Wenn niemand mehr an die Demokratie glaubt"
+      - "Wenn es zu viele Umfragen gibt"
+    answer: "Wenn niemand mehr an die Demokratie glaubt"
+    explain: "« Er gedeiht, wenn niemand mehr an die Demokratie glaubt »."

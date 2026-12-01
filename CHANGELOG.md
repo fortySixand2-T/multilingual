@@ -1198,3 +1198,5 @@
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 143 hand-checked B2 IPA entries (Latin/French stress, loans, -in feminines, mis-split compounds, garbled Wiktionary rows)
 - [2026-11-30] Created: content-de/b2/audio/*.mp3 (604 files) — TTS of the 535 B2 cards, their feminine forms and the listen_type answers
 - [2026-11-30] Modified: content-de/b2/writing/{food-letter,food} — prompts now name their target words (Fastfood, Direktvermarktung; Tierhaltung, Selbstversorgung, Ernährungssouveränität)
+- [2026-12-01] Created: content-de/b2/comprehension/de-listen-b2-*.yaml (15 files) — German B2 listening sets mirroring the French 15 one-for-one, re-set in Germany; scripts cover every card of the kultur, journalismus, landwirtschaft, gesundheitspolitik, digitale-welt, arbeitswelt, politik and wirtschaftsnachrichten decks
+- [2026-12-01] Created: content-de/b2/audio/de-listen-b2-*.mp3 (15 files) — TTS (Anna) of the B2 listening scripts

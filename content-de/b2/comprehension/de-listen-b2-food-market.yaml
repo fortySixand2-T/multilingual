@@ -1,0 +1,55 @@
+id: de-listen-b2-food-market
+level: b2
+skill: listening
+title: "Auf dem Wochenmarkt: Besuch bei einem Erzeuger"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-food-market.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Wir sind heute Morgen auf dem Wochenmarkt in Leipzig und treffen Julian, Gemüsebauer
+  aus dem Umland. Julian, Sie setzen auf Direktvermarktung. Was ändert das für Sie?
+  Enorm viel. Wenn ich direkt verkaufe, lege ich einen fairen Preis fest und halte den
+  Kontakt zu denen, die mein Gemüse essen. Ohne Zwischenhändler verdient der Landwirt
+  besser, und der Kunde zahlt oft weniger. Sind Ihre Produkte ökologisch? Ja, aber ich
+  spreche lieber von gesundem Menschenverstand. Ich verwende sehr wenig Dünger und kaum
+  Pflanzenschutzmittel, sofern das Wetter es erlaubt. Die Landwirtschaft hat sich stark
+  verändert, aber das eigentliche Problem ist heute die Lebensmittelverschwendung: Wir
+  werfen immer noch viel zu viel weg. Ein Rat an unsere Hörerinnen und Hörer? Kaufen
+  Sie saisonal, und kochen Sie ruhig auch das Gemüse, das ein paar Macken hat. Jeder
+  Erzeuger hier wird es Ihnen bestätigen: Was zählt, ist nicht das Aussehen, sondern
+  der Geschmack und der Respekt vor der Arbeit.
+questions:
+  - id: de-listen-b2-food-market.q1
+    prompt: "Was ändert die Direktvermarktung für Julian?"
+    options:
+      - "Er muss mehr Zwischenhändler bezahlen"
+      - "Er legt einen fairen Preis fest und hält Kontakt zu seinen Kunden"
+      - "Er verkauft nur noch an Supermärkte"
+    answer: "Er legt einen fairen Preis fest und hält Kontakt zu seinen Kunden"
+    explain: "« lege ich einen fairen Preis fest und halte den Kontakt zu denen, die mein Gemüse essen »."
+  - id: de-listen-b2-food-market.q2
+    prompt: "Welchen Vorteil hat der Verkauf ohne Zwischenhändler laut Julian?"
+    options:
+      - "Der Landwirt verdient besser, und der Kunde zahlt oft weniger"
+      - "Das Gemüse sieht schöner aus"
+      - "Man braucht keinen Dünger mehr"
+    answer: "Der Landwirt verdient besser, und der Kunde zahlt oft weniger"
+    explain: "« Ohne Zwischenhändler verdient der Landwirt besser, und der Kunde zahlt oft weniger »."
+  - id: de-listen-b2-food-market.q3
+    prompt: "Was ist für Julian heute das eigentliche Problem?"
+    options:
+      - "Das schlechte Wetter"
+      - "Die Preise auf dem Wochenmarkt"
+      - "Die Lebensmittelverschwendung"
+    answer: "Die Lebensmittelverschwendung"
+    explain: "« das eigentliche Problem ist heute die Lebensmittelverschwendung »."
+  - id: de-listen-b2-food-market.q4
+    prompt: "Welchen Rat gibt er am Ende?"
+    options:
+      - "Nur perfektes Gemüse zu kaufen"
+      - "Saisonal zu kaufen und auch Gemüse mit Macken zu kochen"
+      - "Nur ökologische Produkte zu kaufen"
+    answer: "Saisonal zu kaufen und auch Gemüse mit Macken zu kochen"
+    explain: "« Kaufen Sie saisonal, und kochen Sie ruhig auch das Gemüse, das ein paar Macken hat »."
