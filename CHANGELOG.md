@@ -1114,3 +1114,14 @@
 - [2026-11-30] Modified: tests/test_parity.py, tests/test_health.py — parity tests parametrised over twin packs; German health + neuter tests
 - [2026-11-30] Modified: web/src/{api.ts,VocabWord.tsx,VocabWord.test.tsx,screens/MyDeck.tsx} — (n) neuter badge
 - [2026-11-30] Modified: app/config/settings.py — language comment lists de
+- [2026-11-30] Modified: app/lang/__init__.py — German Lexis (case articles, three-gender article/suffix rules, umlaut-keeping fold, persons, sich, weak-verb rule, separable prefixes, verb-second); new Lexis fields verb_second, separable_prefixes; gender_suffixes exceptions now map word -> real gender; new pack field typed_spellings
+- [2026-11-30] Modified: app/content/enrich.py — suffix_gender returns an exception's own gender (no two-gender flip)
+- [2026-11-30] Modified: app/content/conjugation.py — verb-second order (ich freue mich, ich habe Angst), separable verbs (ich stehe auf) judged by their base verb; phrase rest keeps its case
+- [2026-11-30] Modified: app/content/forms.py — Spanish -se rule skipped when the pack has no pronominal suffix; separable particle moved last (ich aufstehe -> ich stehe auf)
+- [2026-11-30] Modified: app/api/health.py, web/src/api.ts, web/src/screens/Lesson.tsx — typed answers spell out the pack's typed_spellings (German Strasse = Straße, schon != schön)
+- [2026-11-30] Modified: Dockerfile — de_DE-thorsten-medium voice (in the unloadable-voice check), content-de copied
+- [2026-11-30] Created: docker-compose.de.yml — German instance (project multilingual-de, port 9002, French Ollama network, CPU Whisper)
+- [2026-11-30] Modified: .github/workflows/ci.yml — boot + smoke de:9002; id assertion generalised to each pack's prefix
+- [2026-11-30] Modified: bench/voices/{compare_voices,word_voices}.py, bench/voices/README.md — BENCH_LANG selects the language; German voice results
+- [2026-11-30] Created: bench/voices/words-de.txt — 80 German words for the isolated-word voice bench
+- [2026-11-30] Modified: tests/{conftest,test_lang_backend,test_health}.py, web/src/screens/Lesson.test.tsx — German fixture and cases (articles, suffix gender, weak/strong/separable verbs, forms, folding, voices, typed spellings)

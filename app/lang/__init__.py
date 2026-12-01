@@ -12,8 +12,8 @@ fails the build on a language-code comparison outside this package.
 from __future__ import annotations
 
 import functools
-from collections.abc import Callable
-from dataclasses import dataclass
+from collections.abc import Callable, Mapping
+from dataclasses import dataclass, field
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -41,8 +41,48 @@ def _spanish_regular(head: str, forms: tuple[str, ...]) -> bool:
     return bool(endings) and forms == tuple(head[:-2] + e for e in endings)
 
 
-def _endings(gender: str, *endings: str) -> tuple[tuple[str, str, frozenset[str]], ...]:
-    return tuple((e, gender, frozenset()) for e in endings)
+_VOWELS = "aeiouäöüy"
+
+
+def _german_stem_takes_e(stem: str) -> bool:
+    """arbeit-est, red-et, atm-et, rechn-et: a stem in -t / -d, or in -m / -n after a
+    consonant other than l, r, m, n or a lengthening h (lern-t, kämm-t, wohn-t)."""
+    if stem.endswith(("t", "d")):
+        return True
+    if len(stem) < 3 or stem[-1] not in "mn":
+        return False
+    before = stem[-2]
+    return before not in _VOWELS + "lrmn" and not (before == "h" and stem[-3] in _VOWELS)
+
+
+def _german_regular(head: str, forms: tuple[str, ...]) -> bool:
+    """Weak verbs: the stem plus e, st, t, en, t, en (mache, machst), with an e before
+    st / t after a -t- / -d- stem (arbeitest, arbeitet), a bare t after s / ß / z / x
+    (tanzt, heißt), and -eln / -ern verbs on their n-less stem (wanderst, lächle). A
+    vowel change (fährst, siehst) or a stem change (habe, hast) is irregular. A person
+    the verb lacks ("" — es regnet has only er / sie / es) is not judged."""
+    if head.endswith(("eln", "ern")):
+        stem = head[:-1]  # wander, lächel
+        ich = {stem + "e", stem[:-2] + stem[-1] + "e"}  # wandere / lächle
+        du, er = stem + "st", stem + "t"
+    elif head.endswith("en"):
+        stem = head[:-2]
+        e = "e" if _german_stem_takes_e(stem) else ""
+        ich, er = {stem + "e"}, stem + e + "t"
+        du = stem + ("t" if stem.endswith(("s", "ß", "z", "x")) else e + "st")
+    else:
+        return False
+    want = (ich, {du}, {er}, {head}, {er}, {head})
+    return all(f in w for f, w in zip(forms, want, strict=True) if f)
+
+
+def _endings(gender: str, *endings: str) -> tuple[tuple[str, str, Mapping[str, str]], ...]:
+    return tuple((e, gender, {}) for e in endings)
+
+
+def _but(gender: str, *words: str) -> dict[str, str]:
+    """Exceptions to an ending's gender: each of `words` has `gender` instead."""
+    return dict.fromkeys(words, gender)
 
 
 @dataclass(frozen=True)
@@ -75,10 +115,10 @@ class Lexis:
     # Articles of a plural noun, dropped when its singular becomes the card (les livres).
     plural_articles: tuple[str, ...] = ("les", "des")
     # Noun endings reliable enough to beat a model's gender guess, first match wins:
-    # (ending, gender, the exceptions that take the other gender).
-    gender_suffixes: tuple[tuple[str, str, frozenset[str]], ...] = (
-        ("age", "m", frozenset({"cage", "image", "nage", "page", "plage", "rage"})),
-        ("eau", "m", frozenset({"eau", "peau"})),
+    # (ending, gender, the exceptions: word -> its real gender).
+    gender_suffixes: tuple[tuple[str, str, Mapping[str, str]], ...] = (
+        ("age", "m", _but("f", "cage", "image", "nage", "page", "plage", "rage")),
+        ("eau", "m", _but("f", "eau", "peau")),
         *_endings("f", "tion", "sion", "aison", "ité", "té", "ette", "ance", "ence", "ude", "esse"),
         *_endings("m", "ment", "isme", "phone", "scope", "oir"),
     )
@@ -94,6 +134,15 @@ class Lexis:
     # A pronominal verb's prefix (se lever) or its infinitive's suffix (levantarse).
     pronominal_prefixes: tuple[str, ...] = ("se ", "s'")
     pronominal_suffix: str = ""
+    # Verb-second order: a verb phrase ends in its infinitive (Angst haben), and the
+    # conjugated verb comes straight after the subject, before the reflexive, the rest
+    # of the phrase and a separable particle (ich ziehe mich an, ich habe Angst).
+    verb_second: bool = False
+    # Separable verb particles, longest first: aufstehen is stehen with "auf", sent to
+    # the end of the clause (ich stehe auf) and judged regular or not by stehen. Split
+    # only when the verb table has the base verb, or conjugates the whole verb with
+    # the particle already last; antworten is no an- verb.
+    separable_prefixes: tuple[str, ...] = ()
     # je / me / te / se elide before these (j'achète), but not before the h aspiré of
     # these verbs (je hais).
     elides_before: str = "aeiouyâàéèêëîïôûùœh"
@@ -156,6 +205,10 @@ class LanguagePack:
     # Finished diploma mocks (points per skill) count toward the Readiness card too.
     # False keeps the French behavior: diploma points aren't CLB bands, so they don't.
     readiness_counts_diplomas: bool = False
+    # Letters a typed answer may spell out, with their spelling (German ä as "ae" on a
+    # keyboard without it): both sides are compared spelled out, so Strasse = Straße,
+    # but schon is still no schön. Empty: letters compare as typed.
+    typed_spellings: dict[str, str] = field(default_factory=dict)
     lexis: Lexis = Lexis()
 
     @property
@@ -420,9 +473,73 @@ PACKS: dict[str, LanguagePack] = {
         # No German lexicon tables yet (wave 1, slice B): lookup and word extras are off.
         lexicon_dir=None,
         readiness_counts_diplomas=True,
-        # The German Lexis (cases, separable verbs, gender endings) is slice A's job;
-        # until then only the genders differ from the defaults.
-        lexis=Lexis(genders=("m", "f", "n")),
+        typed_spellings={"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"},
+        lexis=Lexis(
+            # Every case: a card may be typed as "den Tisch" or "einem Kind".
+            lemma_articles=(
+                "der ",
+                "die ",
+                "das ",
+                "den ",
+                "dem ",
+                "des ",
+                "einem ",
+                "einen ",
+                "einer ",
+                "eines ",
+                "eine ",
+                "ein ",
+            ),
+            # The articles a card is typed with that say its gender. "ein", "dem" and
+            # "des" are m or n, and "der" is also a feminine dative: those say nothing.
+            gendered_articles=(
+                ("m", ("der ", "einen ")),
+                ("f", ("die ", "eine ")),
+                ("n", ("das ",)),
+            ),
+            genders=("m", "f", "n"),
+            plural_articles=("die",),
+            gender_suffixes=(
+                # Masculine nouns (and their compounds) the endings below would misread.
+                *_endings("m", "sprung", "schwung", "aum", "kuchen", "knochen"),
+                *_endings("f", "ung", "heit", "keit", "schaft", "tät"),
+                (
+                    "ion",
+                    "f",
+                    {**_but("m", "spion", "skorpion", "champion"), **_but("n", "stadion")},
+                ),
+                (
+                    "ik",
+                    "f",
+                    {**_but("m", "katholik", "atlantik", "pazifik"), **_but("n", "mosaik")},
+                ),
+                *_endings("n", "chen", "lein"),
+                ("um", "n", _but("m", "konsum", "irrtum", "reichtum", "rum")),
+                ("ment", "n", _but("m", "moment", "zement", "konsument")),
+                *_endings("m", "ismus"),
+                ("ling", "m", _but("n", "bowling", "recycling", "styling")),
+            ),
+            # ä ö ü ß are letters of their own: schon is no "schön".
+            fold_keeps="äöüß",
+            oe_ligature=False,
+            keep_as_typed=frozenset(),
+            persons=("ich", "du", "er / sie / es", "wir", "ihr", "sie / Sie"),
+            reflexives=("mich", "dich", "sich", "uns", "euch", "sich"),
+            pronominal_prefixes=("sich ",),
+            verb_second=True,
+            separable_prefixes=(
+                *("zusammen", "herein", "heraus", "hinein", "hinaus", "vorbei", "weiter"),
+                *("zurück", "herum", "kennen", "statt", "fest", "fern", "frei", "heim"),
+                *("hoch", "fort", "nach", "teil", "auf", "aus", "bei", "ein", "her"),
+                *("hin", "los", "mit", "vor", "weg", "ab", "an", "zu"),
+            ),
+            elides_before="",
+            h_aspire=frozenset(),
+            impersonal=frozenset({"regnen", "schneien"}),
+            impersonal_subject="es",
+            regular=_german_regular,
+            tidy_forms=False,
+        ),
     ),
 }
 

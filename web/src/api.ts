@@ -458,6 +458,7 @@ export type Language = {
   };
   has_lexicon?: boolean;
   lexicon_credit?: { what: string; name: string; url: string }; // its source beside Wiktionary
+  typed_spellings?: Record<string, string>; // letters a typed answer may spell out: { ä: "ae" }
 };
 
 export const api = {
