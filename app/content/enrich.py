@@ -49,11 +49,12 @@ def strip_leading_article(word: str) -> str:
 
 
 def suffix_gender(word: str) -> str:
-    """'m' / 'f' from a high-confidence noun ending, else '' (no signal)."""
+    """The gender a high-confidence noun ending says ('m', 'f', German 'n'), else ''
+    (no signal)."""
     w = word.strip().lower()
     for ending, gender, exceptions in current_pack().lexis.gender_suffixes:
-        if w.endswith(ending):  # the exceptions take the other gender (la plage)
-            return {"m": "f", "f": "m"}[gender] if w in exceptions else gender
+        if w.endswith(ending):  # an exception has its own gender (la plage)
+            return exceptions.get(w, gender)
     return ""
 
 

@@ -26,5 +26,6 @@ def health(request: Request) -> dict:
             "ui": pack.ui,
             "has_lexicon": pack.has_lexicon,
             "lexicon_credit": dict(zip(("what", "name", "url"), pack.lexis.credit, strict=True)),
+            "typed_spellings": pack.typed_spellings,
         },
     }

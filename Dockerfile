@@ -40,6 +40,8 @@ RUN curl -fsSL -o /tmp/piper.tar.gz \
 # siwis is fetched too, for isolated words (My deck): upmc garbles single words.
 # es_ES-davefx is the Spanish pack's voice (LANGUAGE=es, docker-compose.es.yml);
 # es_ES-sharvard (~76 MB) is its isolated-word voice, as siwis is for French.
+# de_DE-thorsten (~63 MB) is the German pack's voice (LANGUAGE=de, docker-compose.de.yml),
+# for sentences and words alike (bench/voices/README.md).
 RUN mkdir -p /app/voices \
     && curl -fsSL -o /app/voices/fr_FR-upmc-medium.onnx \
       https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx \
@@ -56,7 +58,11 @@ RUN mkdir -p /app/voices \
     && curl -fsSL -o /app/voices/es_ES-sharvard-medium.onnx \
       https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx \
     && curl -fsSL -o /app/voices/es_ES-sharvard-medium.onnx.json \
-      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx.json
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx.json \
+    && curl -fsSL -o /app/voices/de_DE-thorsten-medium.onnx \
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx \
+    && curl -fsSL -o /app/voices/de_DE-thorsten-medium.onnx.json \
+      https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx.json
 
 # Newer voices (es_ES-davefx) list English diphthongs ("aɪ", "oʊ"…) as multi-codepoint
 # phonemes, which this 2023 piper binary refuses to load (SIGABRT). espeak never emits
@@ -66,7 +72,7 @@ RUN mkdir -p /app/voices \
 RUN python -c 'import json, pathlib; \
 [p.write_text(json.dumps({**d, "phoneme_id_map": {k: v for k, v in d["phoneme_id_map"].items() if len(k) == 1}})) \
  for p in pathlib.Path("/app/voices").glob("*.onnx.json") for d in [json.loads(p.read_text())]]'
-RUN for m in /app/voices/*.onnx; do echo "Bonjour, hola." | piper --model "$m" --output_file /dev/null || exit 1; done
+RUN for m in /app/voices/*.onnx; do echo "Bonjour, hola, guten Tag." | piper --model "$m" --output_file /dev/null || exit 1; done
 
 WORKDIR /app
 # Dependency layer (cached until the lock changes). --no-install-project: install
@@ -91,6 +97,7 @@ RUN /app/.venv/bin/python -c "from faster_whisper import WhisperModel; WhisperMo
 COPY app ./app
 COPY content ./content
 COPY content-es ./content-es
+COPY content-de ./content-de
 COPY migrations ./migrations
 COPY alembic.ini start.sh ./
 COPY scripts ./scripts
