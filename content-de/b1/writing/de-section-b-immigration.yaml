@@ -1,0 +1,13 @@
+id: de-write-b1-immigration
+level: b1
+section: B
+title: "Gut ankommen in einem neuen Land"
+min_words: 180
+max_words: 300
+prompt: |
+  Um sich in einem neuen Land gut zu integrieren, muss man nach Meinung mancher
+  Menschen vor allem die Sprache lernen, zum Beispiel in einem Integrationskurs.
+  Andere sagen, man sollte vor allem schnell eine Arbeit finden. Was meinen Sie?
+  Schreiben Sie einen argumentierenden Text darüber, was einem Einwanderer am
+  meisten hilft, und begründen Sie Ihre Meinung mit konkreten Beispielen.
+target_vocab: [de_integration, de_einwanderer, de_aufnahme, de_behoerdengang, de_aufenthaltsstatus]

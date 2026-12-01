@@ -1,0 +1,12 @@
+id: de-write-b1-education
+level: b1
+section: B
+title: "Studium oder Ausbildung?"
+min_words: 180
+max_words: 300
+prompt: |
+  Nach der Schule entscheiden sich manche für ein langes Studium an der
+  Universität, andere für eine Ausbildung in einem Betrieb. Was ist Ihrer Meinung
+  nach der bessere Weg zum beruflichen Erfolg? Sagen Sie Ihre Meinung in einem
+  argumentierenden Text und begründen Sie sie mit konkreten Beispielen.
+target_vocab: [de_ausbildung, de_studium, de_studiengang, de_lernprozess, de_wissen]

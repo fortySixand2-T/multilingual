@@ -1,0 +1,24 @@
+id: de-speak-b1-a-problem
+level: b1
+section: A
+title: "Dem Vermieter ein Problem melden"
+prompt: |
+  Die Heizung in Ihrer Wohnung funktioniert seit einer Woche nicht mehr. Rufen Sie
+  Ihren Vermieter an, melden Sie das Problem und sorgen Sie dafür, dass die
+  Heizung repariert wird.
+points:
+  - "das Problem genau beschreiben"
+  - "seit wann die Situation schlimmer geworden ist"
+  - "sich beschweren, ohne unhöflich zu werden"
+  - "einen Termin für die Reparatur bekommen"
+openers:
+  - de: "Ja, hallo? Ah, guten Tag! Gibt es ein Problem in der Wohnung?"
+    en: "Yes, hello? Ah, good day! Is there a problem in the flat?"
+  - de: "Guten Tag, hier spricht Wagner. Ich höre, was ist denn los?"
+    en: "Good day, Wagner speaking. I'm listening, what's the matter?"
+  - de: "Hallo, guten Tag! Ich habe es ein bisschen eilig, aber erzählen Sie, was ist passiert?"
+    en: "Hello, good day! I'm in a bit of a hurry, but tell me, what's happened?"
+  - de: "Ja, ich bin's, der Vermieter. Ich verstehe Sie nicht so gut, aber sprechen Sie ruhig."
+    en: "Yes, it's me, the landlord. I can't hear you very well, but go ahead."
+  - de: "Guten Abend! Schon wieder ein Problem? Erzählen Sie mal."
+    en: "Good evening! Another problem? Tell me about it."

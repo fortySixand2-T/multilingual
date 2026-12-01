@@ -1,0 +1,24 @@
+id: de-speak-b1-a-weiterbildung
+level: b1
+section: A
+title: "Sich für eine Weiterbildung anmelden"
+prompt: |
+  Sie möchten sich für eine berufliche Weiterbildung anmelden. Rufen Sie beim
+  Bildungsträger an und holen Sie alle nötigen Informationen ein, bevor Sie sich
+  entscheiden.
+points:
+  - "die Anmeldung: Fristen und Voraussetzungen"
+  - "der Inhalt und die Dauer"
+  - "wie man einen Berater erreicht"
+  - "welchen Abschluss oder welches Zertifikat man bekommt"
+openers:
+  - de: "Guten Tag, Bildungszentrum für berufliche Weiterbildung, Sie sprechen mit Frau Krüger. Wie kann ich Ihnen helfen?"
+    en: "Good day, centre for vocational further training, you're speaking with Ms Krüger. How can I help you?"
+  - de: "Guten Tag! Sie rufen wegen unserer Weiterbildungen an? Ich beantworte gern Ihre Fragen."
+    en: "Good day! Are you calling about our further training courses? I'm happy to answer your questions."
+  - de: "Bildungsträger, guten Tag. Was möchten Sie wissen?"
+    en: "Training provider, good day. What would you like to know?"
+  - de: "Ja, guten Tag! Sie möchten Informationen zu einem unserer Kurse? Fragen Sie ruhig."
+    en: "Yes, good day! Would you like information about one of our courses? Go ahead and ask."
+  - de: "Guten Tag, Anmeldung. Sind Sie berufstätig oder arbeitssuchend? Das macht bei der Förderung einen großen Unterschied."
+    en: "Good day, registration. Are you employed or looking for work? It makes a big difference for funding."
