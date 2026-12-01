@@ -470,8 +470,9 @@ PACKS: dict[str, LanguagePack] = {
             "A": "Mündlicher Ausdruck — Teil A: Informationen erfragen",
             "B": "Mündlicher Ausdruck — Teil B: eine Meinung vertreten",
         },
-        # No German lexicon tables yet (wave 1, slice B): lookup and word extras are off.
-        lexicon_dir=None,
+        # Wiktionary + wordfreq tables built by scripts/build_lexicon_de.py: lowercase
+        # keys (lookup lowercases), so der Hund is found as "hund".
+        lexicon_dir="app/content/data",
         readiness_counts_diplomas=True,
         typed_spellings={"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"},
         lexis=Lexis(
@@ -539,6 +540,9 @@ PACKS: dict[str, LanguagePack] = {
             impersonal_subject="es",
             regular=_german_regular,
             tidy_forms=False,
+            # Wiktionary's German entries are many; only a word it has is a word.
+            require_known_word=True,
+            credit=("word frequency", "wordfreq", "https://github.com/rspeer/wordfreq"),
         ),
     ),
 }

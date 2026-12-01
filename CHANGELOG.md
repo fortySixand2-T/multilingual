@@ -1131,3 +1131,10 @@
 - [2026-11-30] Modified: bench/voices/{compare_voices,word_voices}.py, bench/voices/README.md — BENCH_LANG selects the language; German voice results
 - [2026-11-30] Created: bench/voices/words-de.txt — 80 German words for the isolated-word voice bench
 - [2026-11-30] Modified: tests/{conftest,test_lang_backend,test_health}.py, web/src/screens/Lesson.test.tsx — German fixture and cases (articles, suffix gender, weak/strong/separable verbs, forms, folding, voices, typed spellings)
+- [2026-11-30] Created: scripts/build_lexicon_de.py — builds the German lexicon tables (gloss, forms, conj, gender, ipa) from the kaikki German extract + wordfreq
+- [2026-11-30] Created: app/content/data/de_{gloss,forms,conj,ipa}.tsv.gz, app/content/data/de_gender.tsv — German lexicon tables (m/f/n genders, separable verbs, sich rows, lowercase keys)
+- [2026-11-30] Created: scripts/build_vocab_ipa_de.py — fills ipa/fem_ipa on content-de vocab cards: Wiktionary, then compounds, then spelling rules
+- [2026-11-30] Created: tests/fixtures/content-de/a1/vocab/de-fixture.yaml — 50 common A1 words for the German IPA builder
+- [2026-11-30] Created: tests/test_build_vocab_ipa_de.py, tests/test_lexicon_de.py — German IPA builder and lexicon tests (neuter gender, separable verb, unknown word refused)
+- [2026-11-30] Modified: app/lang/__init__.py — de pack reads its lexicon tables; Lexis require_known_word + wordfreq credit
+- [2026-11-30] Modified: app/content/data/NOTICE.md — German tables' sources and changes

@@ -1,7 +1,7 @@
 # Third-party data
 
 The tables in this directory are derived from three openly licensed sources: English
-Wiktionary, Lexique 3 (French) and wordfreq (Spanish). Their data is all **CC BY-SA
+Wiktionary, Lexique 3 (French) and wordfreq (Spanish and German). Their data is all **CC BY-SA
 4.0** (https://creativecommons.org/licenses/by-sa/4.0/), and the derived tables below
 are shared under the same licence.
 
@@ -61,5 +61,27 @@ Internet Corpus, Wikipedia, ParaCrawl, OPUS OpenSubtitles 2018 and SUBTLEX (Brys
 et al.). wordfreq is used only at build time; the app does not ship it. **Changes
 made:** reduced to one line per spelling. Rebuild with `scripts/build_lexicon_es.py`.
 
+## de_gloss.tsv.gz, de_conj.tsv.gz, de_gender.tsv, de_ipa.tsv.gz: English Wiktionary
+
+Short English meanings of common German words, the present tense of German verbs,
+German noun gender (m, f, n) and the IPA of German words, from the English Wiktionary
+through the kaikki.org German extract (https://kaikki.org/dictionary/German/).
+Wiktionary contributors hold the copyright of the text (CC BY-SA 4.0). **Changes
+made:** as for Spanish. Only current, Standard German (not Austrian, Swiss or regional)
+senses of words seen at least once per million are kept, shortened to at most three
+translations of at most three words, with a "sich" row for a verb's reflexive sense.
+Keys are lowercase, since lookup lowercases (der Hund is "hund"). Verbs are reduced to
+their six present-indicative forms, a separable verb's particle kept ("stehe auf").
+de_ipa keeps one Standard German transcription per spelling, made broad (no slashes,
+diacritics or secondary stress), and keeps the case, since Weg and weg differ. A few
+high-frequency rows are corrected by hand. Rebuild with `scripts/build_lexicon_de.py`.
+
+## de_forms.tsv.gz: English Wiktionary and wordfreq
+
+Each German spelling's usual part of speech, frequency and singular, as for Spanish:
+part of speech and the plural -> singular link from the Wiktionary entries above, and
+frequency from wordfreq (cited above). **Changes made:** reduced to one lowercase line
+per spelling. Rebuild with `scripts/build_lexicon_de.py`.
+
 The app credits each language's sources in its footer: Wiktionary and Lexique for French,
-and Wiktionary and wordfreq for Spanish.
+and Wiktionary and wordfreq for Spanish and German.
