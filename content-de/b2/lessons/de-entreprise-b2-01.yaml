@@ -1,0 +1,72 @@
+id: de-entreprise-b2-01
+title: "Companies & finance"
+grammar_point: "cause and consequence verbs: führen zu, ermöglichen, bewirken"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_aktionaer, de_unternehmensfuehrung, de_strategie, de_fusion, de_uebernahme, de_tochtergesellschaft, de_outsourcing, de_lieferkette, de_gewinnspanne, de_liquiditaet, de_finanzierungsrunde, de_start_up, de_vermoegenswert, de_verbindlichkeit, de_wirtschaftspruefung, de_compliance, de_umstrukturierung, de_expansion, de_marktanteil, de_positionierung]
+pass_threshold: 8.0
+exercises:
+  - id: de-entreprise-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Aktionär", "shareholder"]
+      - ["die Unternehmensführung", "(corporate) governance, management"]
+      - ["die Strategie", "strategy"]
+      - ["das Outsourcing", "outsourcing"]
+      - ["die Gewinnspanne", "(profit) margin"]
+
+  - id: de-entreprise-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Liquidität", "cash flow, liquidity"]
+      - ["der Vermögenswert", "asset"]
+      - ["die Verbindlichkeit", "liability"]
+      - ["die Wirtschaftsprüfung", "audit"]
+      - ["die Compliance", "compliance"]
+
+  - id: de-entreprise-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Positionierung", "positioning"]
+      - ["die Fusion", "merger"]
+      - ["die Übernahme", "takeover, acquisition"]
+      - ["die Tochtergesellschaft", "subsidiary"]
+      - ["die Lieferkette", "supply chain"]
+
+  - id: de-entreprise-b2-01.e4
+    type: mcq
+    prompt: "“Die Fusion hat ___ Umstrukturierung geführt.”"
+    options: ["zu einer", "an eine", "für eine"]
+    answer: "zu einer"
+    explain: "führen zu + Dativ = lead to: zu einer Umstrukturierung."
+
+  - id: de-entreprise-b2-01.e5
+    type: mcq
+    prompt: "“Die Finanzierungsrunde ___ dem Start-up die Expansion.” (… makes the expansion possible.)"
+    options: ["ermöglicht", "führt", "bewirkt zu"]
+    answer: "ermöglicht"
+    explain: "ermöglichen + Dativ (who) + Akkusativ (what) = make possible."
+
+  - id: de-entreprise-b2-01.e6
+    type: word_bank
+    prompt: "Build: “The takeover has increased the market share.”"
+    tokens: ["Die", "Übernahme", "hat", "den", "Marktanteil", "erhöht", "der", "erhöhen"]
+    answer: ["Die", "Übernahme", "hat", "den", "Marktanteil", "erhöht"]
+
+  - id: de-entreprise-b2-01.e7
+    type: translate
+    prompt: "Translate: “a subsidiary in France”"
+    answer: "eine Tochtergesellschaft in Frankreich"
+
+  - id: de-entreprise-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/lieferkette-de.mp3
+    answer: "Lieferkette"
+    prompt: "Type the word you hear."
+
+  - id: de-entreprise-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["die Finanzierungsrunde", "funding round"]
+      - ["das Start-up", "start-up"]
+      - ["die Umstrukturierung", "restructuring"]

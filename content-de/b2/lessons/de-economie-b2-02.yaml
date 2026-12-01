@@ -1,0 +1,39 @@
+id: de-economie-b2-02
+title: "Investment & the unreal past"
+grammar_point: "Konjunktiv II (past): Wenn … gewesen wäre, hätten wir …"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [de_investition, de_reichtum, de_armut, de_weltkonzern, de_standortverlagerung, de_inflation]
+pass_threshold: 8.0
+exercises:
+  - id: de-economie-b2-02.e1
+    type: mcq
+    prompt: "“Wenn die Inflation niedriger gewesen ___, hätten wir mehr gespart.”"
+    options: ["wäre", "hätte", "war"]
+    answer: "wäre"
+    explain: "An unreal past condition: wäre / hätte + Partizip II: wenn sie niedriger gewesen wäre, hätten wir …"
+
+  - id: de-economie-b2-02.e2
+    type: translate
+    prompt: "Translate: “Without the investment, poverty would have grown.”"
+    answer: "Ohne die Investition wäre die Armut gewachsen."
+    accept: ["Ohne die Investition wäre die Armut gestiegen."]
+
+  - id: de-economie-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/reichtum-de.mp3
+    answer: "Reichtum"
+    prompt: "Type the word you hear."
+
+  - id: de-economie-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The multinational would have stayed in Germany.”"
+    tokens: ["Der", "Weltkonzern", "wäre", "in", "Deutschland", "geblieben", "hätte", "bleiben"]
+    answer: ["Der", "Weltkonzern", "wäre", "in", "Deutschland", "geblieben"]
+
+  - id: de-economie-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Standortverlagerung", "offshoring, relocation"]
+      - ["die Investition", "investment"]
+      - ["der Reichtum", "wealth"]

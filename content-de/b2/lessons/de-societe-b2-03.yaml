@@ -1,0 +1,39 @@
+id: de-societe-b2-03
+title: "Solidarity & argumentation"
+grammar_point: "two-part connectors: nicht nur … sondern auch, zum einen … zum anderen"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [de_diskriminierung, de_nachbarschaftshilfe, de_soziale_spaltung, de_mobilisierung, de_forderung, de_erfahrungsbericht]
+pass_threshold: 8.0
+exercises:
+  - id: de-societe-b2-03.e1
+    type: mcq
+    prompt: "“Die Bewegung kämpft nicht nur gegen Diskriminierung, ___ auch für Gleichheit.”"
+    options: ["sondern", "aber", "doch"]
+    answer: "sondern"
+    explain: "nicht nur …, sondern auch … = not only …, but also …"
+
+  - id: de-societe-b2-03.e2
+    type: translate
+    prompt: "Translate: “On the one hand there is mutual aid, on the other hand the social divide is growing.”"
+    answer: "Zum einen gibt es Nachbarschaftshilfe, zum anderen wächst die soziale Spaltung."
+    accept: ["Einerseits gibt es Nachbarschaftshilfe, andererseits wächst die soziale Spaltung."]
+
+  - id: de-societe-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/forderung-de.mp3
+    answer: "Forderung"
+    prompt: "Type the word you hear."
+
+  - id: de-societe-b2-03.e4
+    type: word_bank
+    prompt: "Build: “Her first-hand account led to a mobilisation.”"
+    tokens: ["Ihr", "Erfahrungsbericht", "führte", "zu", "einer", "Mobilisierung", "führt", "eine"]
+    answer: ["Ihr", "Erfahrungsbericht", "führte", "zu", "einer", "Mobilisierung"]
+
+  - id: de-societe-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Diskriminierung", "discrimination"]
+      - ["die Nachbarschaftshilfe", "mutual aid (between neighbours)"]
+      - ["die soziale Spaltung", "social divide"]

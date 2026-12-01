@@ -1,0 +1,72 @@
+id: de-economie-b2-04
+title: "The economy & the state"
+grammar_point: "comparing trends: gegenüber dem Vorjahr, erhöhen auf / um, höher als"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [de_rezession, de_aufschwung, de_sparpolitik, de_defizit, de_ueberschuss, de_staatsverschuldung, de_bruttoinlandsprodukt, de_versorgung, de_spekulation, de_immobilienblase, de_leitzins, de_zentralbank, de_subvention, de_protektionismus, de_freihandel, de_strafzoll, de_monopol]
+pass_threshold: 8.0
+exercises:
+  - id: de-economie-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["der Aufschwung", "(economic) upturn, recovery"]
+      - ["die Sparpolitik", "austerity"]
+      - ["der Überschuss", "surplus"]
+      - ["die Staatsverschuldung", "public debt"]
+      - ["die Versorgung", "supply"]
+
+  - id: de-economie-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["die Spekulation", "speculation"]
+      - ["die Immobilienblase", "housing bubble"]
+      - ["die Subvention", "subsidy"]
+      - ["der Strafzoll", "(punitive) tariff"]
+      - ["das Monopol", "monopoly"]
+
+  - id: de-economie-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Rezession", "recession"]
+      - ["das Defizit", "deficit"]
+      - ["das Bruttoinlandsprodukt", "GDP"]
+      - ["der Leitzins", "key interest rate"]
+      - ["die Zentralbank", "central bank"]
+
+  - id: de-economie-b2-04.e4
+    type: mcq
+    prompt: "“Das Bruttoinlandsprodukt ist ___ Vorjahr um 2 % gestiegen.”"
+    options: ["gegenüber dem", "auf das", "um das"]
+    answer: "gegenüber dem"
+    explain: "gegenüber dem Vorjahr / im Vergleich zum Vorjahr = compared with the previous year."
+
+  - id: de-economie-b2-04.e5
+    type: mcq
+    prompt: "“Die Zentralbank hat den Leitzins ___ 4 % erhöht.” (… raised the key rate to 4 %.)"
+    options: ["auf", "um", "bei"]
+    answer: "auf"
+    explain: "erhöhen auf = raise to (the new level); erhöhen um = raise by (the difference)."
+
+  - id: de-economie-b2-04.e6
+    type: word_bank
+    prompt: "Build: “The deficit is higher than last year.”"
+    tokens: ["Das", "Defizit", "ist", "höher", "als", "im", "Vorjahr", "wie", "hoch"]
+    answer: ["Das", "Defizit", "ist", "höher", "als", "im", "Vorjahr"]
+
+  - id: de-economie-b2-04.e7
+    type: translate
+    prompt: "Translate: “Free trade is better than protectionism.”"
+    answer: "Freihandel ist besser als Protektionismus."
+    accept: ["Der Freihandel ist besser als der Protektionismus."]
+
+  - id: de-economie-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/rezession-de.mp3
+    answer: "Rezession"
+    prompt: "Type the word you hear."
+
+  - id: de-economie-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["der Protektionismus", "protectionism"]
+      - ["der Freihandel", "free trade"]

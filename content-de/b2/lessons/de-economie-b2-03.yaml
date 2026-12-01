@@ -1,0 +1,39 @@
+id: de-economie-b2-03
+title: "Debt, regret & reproach"
+grammar_point: "regret and reproach: hätte … sollen / müssen (double infinitive)"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [de_ueberschuldung, de_rentabilitaet, de_arbeitskraefte, de_export, de_import, de_profit]
+pass_threshold: 8.0
+exercises:
+  - id: de-economie-b2-03.e1
+    type: mcq
+    prompt: "“Die Regierung ___ die Überschuldung früher bekämpfen sollen.”"
+    options: ["hätte", "würde", "wäre"]
+    answer: "hätte"
+    explain: "A reproach about the past: hätte + infinitive + sollen (two infinitives at the end)."
+
+  - id: de-economie-b2-03.e2
+    type: translate
+    prompt: "Translate: “We should have hired more workers.”"
+    answer: "Wir hätten mehr Arbeitskräfte einstellen sollen."
+    accept: ["Wir hätten mehr Arbeitskräfte einstellen müssen."]
+
+  - id: de-economie-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/profit-de.mp3
+    answer: "Profit"
+    prompt: "Type the word you hear."
+
+  - id: de-economie-b2-03.e4
+    type: word_bank
+    prompt: "Build: “The company should have checked its profitability.”"
+    tokens: ["Die", "Firma", "hätte", "ihre", "Rentabilität", "prüfen", "sollen", "würde", "müssen"]
+    answer: ["Die", "Firma", "hätte", "ihre", "Rentabilität", "prüfen", "sollen"]
+
+  - id: de-economie-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["der Export", "export"]
+      - ["der Import", "import"]
+      - ["die Überschuldung", "over-indebtedness"]

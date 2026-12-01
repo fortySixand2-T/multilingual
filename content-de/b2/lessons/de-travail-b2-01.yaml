@@ -1,0 +1,46 @@
+id: de-travail-b2-01
+title: "The workplace & purpose"
+grammar_point: "purpose: damit (a different subject), verb at the end"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_unternehmertum, de_management, de_personalgewinnung, de_qualifikation, de_koerperliche_belastung, de_belaestigung]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-b2-01.e1
+    type: mcq
+    prompt: "“Die Firma investiert in Weiterbildung, ___ die Mitarbeiter eine bessere Qualifikation haben.”"
+    options: ["damit", "um", "sodass"]
+    answer: "damit"
+    explain: "damit = so that; it states a purpose with its own subject and sends the verb to the end."
+
+  - id: de-travail-b2-01.e2
+    type: translate
+    prompt: "Translate: “The management acts so that the harassment stops.”"
+    answer: "Das Management handelt, damit die Belästigung aufhört."
+    accept: ["Das Management handelt, damit die Belästigung endet."]
+
+  - id: de-travail-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/unternehmertum-de.mp3
+    answer: "Unternehmertum"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-b2-01.e4
+    type: word_bank
+    prompt: "Build: “Machines help so that the physical strain goes down.”"
+    tokens: ["Maschinen", "helfen,", "damit", "die", "körperliche", "Belastung", "sinkt", "um", "sinken"]
+    answer: ["Maschinen", "helfen,", "damit", "die", "körperliche", "Belastung", "sinkt"]
+
+  - id: de-travail-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["das Unternehmertum", "entrepreneurship"]
+      - ["das Management", "management"]
+      - ["die Personalgewinnung", "recruitment"]
+
+  - id: de-travail-b2-01.e6
+    type: mcq
+    prompt: "“Die ___ wird schwieriger: Es gibt zu wenige Bewerber.” (recruitment)"
+    options: ["Personalgewinnung", "Qualifikation", "Belästigung"]
+    answer: "Personalgewinnung"
+    explain: "die Personalgewinnung = recruitment (finding new staff)."

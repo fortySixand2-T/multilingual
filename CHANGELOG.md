@@ -1191,3 +1191,9 @@
 - [2026-11-30] Created: content-de/b1/comprehension/de-topic-b1-*.yaml (6 files) — German B1 short-text topic sets (4 options, topic + vocab deck from the text)
 - [2026-11-30] Created: content-de/b1/exam/de-mock-{1..5}.yaml — B1 level practice mocks mirroring French B1 (default format, no exam family)
 - [2026-11-30] Modified: scripts/check_content.py — German B1 comprehension coverage floor 100%
+- [2026-11-30] Created: content-de/b2/vocab/*.yaml (20 decks) — German B2 bank, 535 cards mirroring the French B2 decks
+- [2026-11-30] Created: content-de/b2/lessons/*.yaml (49 lessons) — de-<French id> lessons with the French exercise-type order, new-word counts and match_pairs sizes
+- [2026-11-30] Created: content-de/b2/path.yaml — 28 units de-b2.u1–u28 mirroring the French B2 path
+- [2026-11-30] Modified: content-de/b2/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 143 hand-checked B2 IPA entries (Latin/French stress, loans, -in feminines, mis-split compounds, garbled Wiktionary rows)
+- [2026-11-30] Created: content-de/b2/audio/*.mp3 (604 files) — TTS of the 535 B2 cards, their feminine forms and the listen_type answers

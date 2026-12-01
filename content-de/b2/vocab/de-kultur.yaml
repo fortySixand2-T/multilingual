@@ -1,0 +1,144 @@
+- id: de_kulturerbe
+  de: "das Kulturerbe"
+  ipa: das kʊlˈtuːɐɛʁbə
+  en: "cultural heritage"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_werk
+  de: "das Werk"
+  ipa: das vɛʁk
+  en: "work (of art)"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_kulturschaffende
+  de: "der Kulturschaffende"
+  ipa: deːɐ kʊlˈtuːɐʃafəndə
+  en: "artist, creative"
+  gender: mf
+  fem: "die Kulturschaffende"
+  fem_ipa: diː kʊlˈtuːɐʃafəndə
+  pos: noun
+  tags: ["culture"]
+
+- id: de_auffuehrung
+  de: "die Aufführung"
+  ipa: diː ˈaʊffyːʁʊŋ
+  en: "show, performance"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_vernissage
+  de: "die Vernissage"
+  ipa: diː vɛʁniˈsaːʒə
+  en: "exhibition opening"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_schoepfung
+  de: "die Schöpfung"
+  ipa: diː ˈʃœpfʊŋ
+  en: "creation"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_brauchtum
+  de: "das Brauchtum"
+  ipa: das ˈbʁaʊxtuːm
+  en: "customs, tradition"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_kulturelle_identitaet
+  de: "die kulturelle Identität"
+  ipa: diː kʊltuˈʁɛlə idɛntiˈtɛːt
+  en: "cultural identity"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_vermaechtnis
+  de: "das Vermächtnis"
+  ipa: das fɛɐˈmɛçtnɪs
+  en: "legacy"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_meisterwerk
+  de: "das Meisterwerk"
+  ipa: das ˈmaɪstɐvɛʁk
+  en: "masterpiece"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_skulptur
+  de: "die Skulptur"
+  ipa: diː skʊlpˈtuːɐ
+  en: "sculpture"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_belletristik
+  de: "die Belletristik"
+  ipa: diː bɛleˈtʁɪstɪk
+  en: "fiction, literature"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_malerei
+  de: "die Malerei"
+  ipa: diː maːləˈʁaɪ
+  en: "painting"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_festspiele
+  de: "die Festspiele"
+  ipa: diː ˈfɛstʃpiːlə
+  en: "festival (plural only)"
+  pos: noun
+  tags: ["culture"]
+
+- id: de_inszenierung
+  de: "die Inszenierung"
+  ipa: diː ɪnstseˈniːʁʊŋ
+  en: "staging, production"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_maezenatentum
+  de: "das Mäzenatentum"
+  ipa: das mɛtseˈnaːtəntuːm
+  en: "patronage"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_denkmalpflege
+  de: "die Denkmalpflege"
+  ipa: diː ˈdɛŋkmaːlpfleːgə
+  en: "preservation of monuments"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_verbreitung
+  de: "die Verbreitung"
+  ipa: diː fɛɐˈbʁaɪtʊŋ
+  en: "dissemination, spread"
+  gender: f
+  pos: noun
+  tags: ["culture"]

@@ -1,0 +1,39 @@
+id: de-politique-b2-03
+title: "Power — strong concession"
+grammar_point: "strong concession: selbst wenn / auch wenn + Konjunktiv II"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [de_reform, de_macht, de_regierung, de_verfassung, de_stimmenthaltung, de_souveraenitaet]
+pass_threshold: 8.0
+exercises:
+  - id: de-politique-b2-03.e1
+    type: mcq
+    prompt: "“Selbst wenn die Regierung alle Macht ___, müsste sie die Verfassung respektieren.”"
+    options: ["hätte", "hat", "habe"]
+    answer: "hätte"
+    explain: "selbst wenn + Konjunktiv II = even if (hypothetical): selbst wenn sie alle Macht hätte …"
+
+  - id: de-politique-b2-03.e2
+    type: translate
+    prompt: "Translate: “Even if the reform failed, we would try again.”"
+    answer: "Selbst wenn die Reform scheitern würde, würden wir es noch einmal versuchen."
+    accept: ["Auch wenn die Reform scheitern würde, würden wir es noch einmal versuchen.", "Selbst wenn die Reform scheiterte, würden wir es noch einmal versuchen."]
+
+  - id: de-politique-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/souveranitat-de.mp3
+    answer: "Souveränität"
+    prompt: "Type the word you hear."
+
+  - id: de-politique-b2-03.e4
+    type: word_bank
+    prompt: "Build: “Even an abstention would change nothing.”"
+    tokens: ["Auch", "eine", "Stimmenthaltung", "würde", "nichts", "ändern", "wird", "ändert"]
+    answer: ["Auch", "eine", "Stimmenthaltung", "würde", "nichts", "ändern"]
+
+  - id: de-politique-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Reform", "reform"]
+      - ["die Macht", "power"]
+      - ["die Regierung", "government"]

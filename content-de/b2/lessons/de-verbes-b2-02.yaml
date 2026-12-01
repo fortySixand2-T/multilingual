@@ -1,0 +1,75 @@
+id: de-verbes-b2-02
+title: "Verbs of will, doubt & emotion"
+grammar_point: "dass-clauses and zu-infinitives after verbs of opinion and feeling: Ich bezweifle, dass …"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [de_fordern, de_befuerchten, de_bezweifeln, de_fuerchten, de_bedauern, de_einraeumen, de_nachvollziehen, de_in_erwaegung_ziehen, de_beklagen, de_erachten, de_behaupten, de_leugnen, de_bestreiten, de_billigen, de_vorwerfen, de_begruessen, de_vermuten, de_es_empfiehlt_sich, de_ins_gewicht_fallen, de_sich_wundern]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbes-b2-02.e1
+    type: match_pairs
+    pairs:
+      - ["fordern", "to demand"]
+      - ["fürchten", "to fear"]
+      - ["einräumen", "to admit, to concede"]
+      - ["nachvollziehen", "to understand, to follow (reasoning)"]
+      - ["in Erwägung ziehen", "to consider, to envisage"]
+
+  - id: de-verbes-b2-02.e2
+    type: match_pairs
+    pairs:
+      - ["beklagen", "to deplore"]
+      - ["erachten", "to deem, to judge"]
+      - ["behaupten", "to claim, to maintain"]
+      - ["billigen", "to approve"]
+      - ["vorwerfen", "to reproach, to accuse"]
+
+  - id: de-verbes-b2-02.e3
+    type: match_pairs
+    pairs:
+      - ["begrüßen", "to welcome (a decision)"]
+      - ["vermuten", "to suppose, to assume"]
+      - ["ins Gewicht fallen", "to matter, to carry weight"]
+      - ["sich wundern", "to be surprised"]
+      - ["befürchten", "to dread, to fear"]
+
+  - id: de-verbes-b2-02.e4
+    type: match_pairs
+    pairs:
+      - ["bezweifeln", "to doubt"]
+      - ["bedauern", "to regret"]
+      - ["leugnen", "to deny"]
+      - ["bestreiten", "to dispute, to contest"]
+      - ["es empfiehlt sich", "it is advisable"]
+
+  - id: de-verbes-b2-02.e5
+    type: mcq
+    prompt: "“Ich bezweifle, ___ das funktioniert.”"
+    options: ["dass", "ob", "zu"]
+    answer: "dass"
+    explain: "bezweifeln, befürchten, bedauern … take a dass-clause (verb at the end)."
+
+  - id: de-verbes-b2-02.e6
+    type: mcq
+    prompt: "“Sie bedauert, die Chance verpasst ___ haben.”"
+    options: ["zu", "dass", "um"]
+    answer: "zu"
+    explain: "With the same subject, use zu + infinitive (past: verpasst zu haben)."
+
+  - id: de-verbes-b2-02.e7
+    type: word_bank
+    prompt: "Build: “It is advisable to book early.”"
+    tokens: ["Es", "empfiehlt", "sich,", "früh", "zu", "buchen", "dass", "empfehlen"]
+    answer: ["Es", "empfiehlt", "sich,", "früh", "zu", "buchen"]
+
+  - id: de-verbes-b2-02.e8
+    type: translate
+    prompt: "Translate: “He denies having lied.”"
+    answer: "Er bestreitet, gelogen zu haben."
+    accept: ["Er leugnet, gelogen zu haben."]
+
+  - id: de-verbes-b2-02.e9
+    type: listen_type
+    audio_ref: b2/audio/befurchten-de.mp3
+    answer: "befürchten"
+    prompt: "Type the word you hear."
