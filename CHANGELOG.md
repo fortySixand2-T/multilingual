@@ -1162,3 +1162,5 @@
 - [2026-11-30] Modified: content-de/a2/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 48 hand-checked IPA entries (A2 loans, garbled Wiktionary rows); CHECKED now wins over Wiktionary
 - [2026-11-30] Modified: content-de/a1/vocab/{de-familie,de-verben,de-wegbeschreibung,de-zahlen}.yaml — fixed garbled IPA (Cousin, nehmen, sagen, Süden, vierzehn)
+- [2026-11-30] Created: content-de/a2/comprehension/de-listen-a2-{a-la-banque,a-la-gare,au-telephone-et-a-la-poste,chez-le-garagiste,probleme-d-ordinateur,un-accident-dans-la-rue}.yaml, de-listening-{directions-transport,doctor,interview,past-holiday,radio-ad,recipe,restaurant,traffic-weather,voicemail-travel,weekend-plans}.yaml — German A2 listening: 16 sets mirroring French A2, covering every card in the Geld, Kommunikation, Verkehr, Reisen, Kochen, Stadt, Notfälle, Feste and Freizeit decks
+- [2026-11-30] Created: content-de/a2/audio/de-listen-a2-*.mp3 — TTS audio (voice Anna) for the 16 German A2 listening sets
