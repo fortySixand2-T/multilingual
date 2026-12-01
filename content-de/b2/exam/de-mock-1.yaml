@@ -1,0 +1,19 @@
+id: de-b2-mock-1
+level: b2
+title: "Übungsprüfung — B2 (Technologie & Gesellschaft)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-b2-ai-workplace]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-b2-tech-ethics-debate]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-b2-open-letter, de-write-b2-misinformation]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Sollte man sich über die wachsende Rolle der künstlichen Intelligenz in unserem Leben eher freuen oder Sorgen machen? Entwickeln Sie einen differenzierten Standpunkt."
+      - "Manche meinen, man könne Informationen im Internet nicht mehr vertrauen. Was denken Sie? Begründen Sie Ihre Position mit konkreten Beispielen."

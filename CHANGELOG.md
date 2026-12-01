@@ -1201,3 +1201,5 @@
 - [2026-12-01] Created: content-de/b2/comprehension/de-listen-b2-*.yaml (15 files) — German B2 listening sets mirroring the French 15 one-for-one, re-set in Germany; scripts cover every card of the kultur, journalismus, landwirtschaft, gesundheitspolitik, digitale-welt, arbeitswelt, politik and wirtschaftsnachrichten decks
 - [2026-12-01] Created: content-de/b2/audio/de-listen-b2-*.mp3 (15 files) — TTS (Anna) of the B2 listening scripts
 - [2026-11-30] Created: content-de/b2/comprehension/de-read-b2-*.yaml (20 files) — German B2 reading sets mirroring the 20 French B2 sets one-for-one (same question counts, time limits, thresholds), re-set in Germany; passages cover every card of the volkswirtschaft, bildungspolitik, unternehmen, klima-energie, geschichte, justiz, migration, psychologie, wissenschaft, gesellschaft, verben-b2 and stadtentwicklung decks (321/321)
+- [2026-12-01] Created: content-de/b2/exam/de-mock-{1..4}.yaml — B2 level practice mocks mirroring French B2 (default format, no exam family)
+- [2026-12-01] Modified: scripts/check_content.py — German B2 comprehension coverage floor 100% (German A1–B2 now all at 100)

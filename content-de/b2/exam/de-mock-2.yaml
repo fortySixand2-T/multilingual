@@ -1,0 +1,19 @@
+id: de-b2-mock-2
+level: b2
+title: "Übungsprüfung — B2 (Gesundheit, Umwelt & Kultur)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-b2-healthcare]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-b2-culture-radio]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-b2-health-letter, de-write-b2-ecology]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Ist der Kampf gegen den Klimawandel Ihrer Meinung nach vor allem eine individuelle oder eine gemeinsame Verantwortung? Entwickeln Sie einen differenzierten Standpunkt."
+      - "Sollte der Zugang zur Kultur für alle kostenlos sein? Begründen Sie Ihre Position mit konkreten Beispielen."
