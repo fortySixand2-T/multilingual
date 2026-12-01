@@ -1,0 +1,56 @@
+id: de-vetements-a2-03
+title: "Clothes — review"
+grammar_point: "adjective endings in the accusative: Ich kaufe einen blauen Schal"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [de_pullover, de_muetze, de_socke, de_handschuh, de_schal, de_guertel, de_krawatte, de_farbe]
+pass_threshold: 8.0
+exercises:
+  - id: de-vetements-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["der Pullover", "jumper, sweater"]
+      - ["die Mütze", "woolly hat, cap"]
+      - ["die Socke", "sock"]
+      - ["der Handschuh", "glove"]
+
+  - id: de-vetements-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["der Schal", "scarf"]
+      - ["der Gürtel", "belt"]
+      - ["die Krawatte", "tie"]
+      - ["die Farbe", "colour"]
+
+  - id: de-vetements-a2-03.e3
+    type: mcq
+    prompt: "“Ich kaufe einen ___ Schal.”"
+    options: ["blauen", "blauer", "blaues"]
+    answer: "blauen"
+    explain: "der Schal → einen blauen Schal (accusative)."
+
+  - id: de-vetements-a2-03.e4
+    type: mcq
+    prompt: "“Welche ___ hat dein Pullover?” — “Grün.”"
+    options: ["Farbe", "Mütze", "Socke"]
+    answer: "Farbe"
+    explain: "die Farbe = the colour."
+
+  - id: de-vetements-a2-03.e5
+    type: mcq
+    prompt: "With a suit, a man often wears a …"
+    options: ["Krawatte", "Handschuh", "Socke"]
+    answer: "Krawatte"
+    explain: "die Krawatte = the tie."
+
+  - id: de-vetements-a2-03.e6
+    type: translate
+    prompt: "Translate: “the gloves”"
+    answer: "die Handschuhe"
+    accept: ["Handschuhe"]
+
+  - id: de-vetements-a2-03.e7
+    type: word_bank
+    prompt: "Build: “I am wearing a warm hat.”"
+    tokens: ["Ich", "trage", "eine", "warme", "Mütze", "einen", "warmer"]
+    answer: ["Ich", "trage", "eine", "warme", "Mütze"]

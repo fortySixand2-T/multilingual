@@ -1,0 +1,41 @@
+id: de-tech-a2-01
+title: "Devices & the internet"
+grammar_point: "everyday tech nouns: der Computer, das Handy, die E-Mail"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_computer, de_handy, de_internet, de_e_mail, de_bildschirm]
+pass_threshold: 8.0
+exercises:
+  - id: de-tech-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Computer", "computer"]
+      - ["das Handy", "mobile phone"]
+      - ["das Internet", "internet"]
+      - ["die E-Mail", "email"]
+      - ["der Bildschirm", "screen"]
+
+  - id: de-tech-a2-01.e2
+    type: mcq
+    prompt: "“Ich schreibe Ihnen eine ___.”"
+    options: ["E-Mail", "Bildschirm", "Internet"]
+    answer: "E-Mail"
+    explain: "die E-Mail = the email."
+
+  - id: de-tech-a2-01.e3
+    type: translate
+    prompt: "Translate: “the mobile phone”"
+    answer: "das Handy"
+    accept: ["Handy"]
+
+  - id: de-tech-a2-01.e4
+    type: listen_type
+    audio_ref: a2/audio/computer-de.mp3
+    answer: "Computer"
+    prompt: "Type the word you hear."
+
+  - id: de-tech-a2-01.e5
+    type: word_bank
+    prompt: "Build: “The screen is too small.”"
+    tokens: ["Der", "Bildschirm", "ist", "zu", "klein", "Die", "groß"]
+    answer: ["Der", "Bildschirm", "ist", "zu", "klein"]

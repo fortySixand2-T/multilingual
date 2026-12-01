@@ -1,0 +1,56 @@
+id: de-loisirs-a2-03
+title: "Free time — review"
+grammar_point: "gern → lieber → am liebsten"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_malen, de_zeichnen, de_reisen, de_gaertnern, de_fotografie, de_brettspiel, de_mannschaft, de_konzert]
+pass_threshold: 8.0
+exercises:
+  - id: de-loisirs-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["malen", "to paint"]
+      - ["zeichnen", "to draw"]
+      - ["reisen", "to travel"]
+      - ["gärtnern", "to garden"]
+
+  - id: de-loisirs-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["die Fotografie", "photography"]
+      - ["das Brettspiel", "board game"]
+      - ["die Mannschaft", "team"]
+      - ["das Konzert", "concert"]
+
+  - id: de-loisirs-a2-03.e3
+    type: mcq
+    prompt: "“Ich zeichne gern, aber ich male ___.” (I prefer painting)"
+    options: ["lieber", "gern", "am liebsten"]
+    answer: "lieber"
+    explain: "gern → lieber → am liebsten."
+
+  - id: de-loisirs-a2-03.e4
+    type: mcq
+    prompt: "“Am liebsten ___ ich nach Italien.”"
+    options: ["reise", "reist", "reisen"]
+    answer: "reise"
+    explain: "The verb comes second: Am liebsten reise ich …"
+
+  - id: de-loisirs-a2-03.e5
+    type: mcq
+    prompt: "A football team is a …"
+    options: ["Mannschaft", "Konzert", "Fotografie"]
+    answer: "Mannschaft"
+    explain: "die Mannschaft = the team."
+
+  - id: de-loisirs-a2-03.e6
+    type: translate
+    prompt: "Translate: “the concert”"
+    answer: "das Konzert"
+    accept: ["Konzert"]
+
+  - id: de-loisirs-a2-03.e7
+    type: word_bank
+    prompt: "Build: “We are playing a board game.”"
+    tokens: ["Wir", "spielen", "ein", "Brettspiel", "einen", "spielt"]
+    answer: ["Wir", "spielen", "ein", "Brettspiel"]

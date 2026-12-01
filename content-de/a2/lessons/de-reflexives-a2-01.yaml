@@ -1,0 +1,47 @@
+id: de-reflexives-a2-01
+title: "Reflexive verbs"
+grammar_point: "reflexive verbs take haben in the Perfekt: ich habe mich gefreut"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [de_sich_freuen, de_sich_sorgen_machen, de_sich_verlieben, de_sich_interessieren, de_sich_erinnern, de_sich_streiten]
+pass_threshold: 8.0
+exercises:
+  - id: de-reflexives-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["sich freuen", "to be glad"]
+      - ["sich Sorgen machen", "to worry"]
+      - ["sich verlieben", "to fall in love"]
+
+  - id: de-reflexives-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["sich interessieren für", "to be interested in"]
+      - ["sich erinnern an", "to remember"]
+      - ["sich streiten", "to argue, to quarrel"]
+
+  - id: de-reflexives-a2-01.e3
+    type: mcq
+    prompt: "“Ich ___ mich sehr über dein Geschenk gefreut.”"
+    options: ["habe", "bin", "hat"]
+    answer: "habe"
+    explain: "Reflexive verbs take haben: ich habe mich gefreut."
+
+  - id: de-reflexives-a2-01.e4
+    type: mcq
+    prompt: "“Interessierst du ___ für Musik?”"
+    options: ["dich", "dir", "sich"]
+    answer: "dich"
+    explain: "du → dich: Interessierst du dich für …?"
+
+  - id: de-reflexives-a2-01.e5
+    type: word_bank
+    prompt: "Build: “I remember the holiday.”"
+    tokens: ["Ich", "erinnere", "mich", "an", "den", "Urlaub", "mir", "dem"]
+    answer: ["Ich", "erinnere", "mich", "an", "den", "Urlaub"]
+
+  - id: de-reflexives-a2-01.e6
+    type: translate
+    prompt: "Translate: “Don't worry!” (to a friend)"
+    answer: "Mach dir keine Sorgen!"
+    accept: ["Mach dir keine Sorgen"]

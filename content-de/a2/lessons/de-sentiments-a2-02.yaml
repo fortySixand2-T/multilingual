@@ -1,0 +1,41 @@
+id: de-sentiments-a2-02
+title: "How do you feel?"
+grammar_point: "emotion adjectives: Ich bin glücklich / wütend; Angst haben vor + dative"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [de_gluecklich, de_wuetend, de_angst, de_hassen, de_hoffen]
+pass_threshold: 8.0
+exercises:
+  - id: de-sentiments-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["glücklich", "happy"]
+      - ["wütend", "angry"]
+      - ["die Angst", "fear"]
+      - ["hassen", "to hate"]
+      - ["hoffen", "to hope"]
+
+  - id: de-sentiments-a2-02.e2
+    type: mcq
+    prompt: "“Ich habe ___ vor Hunden.”"
+    options: ["Angst", "wütend", "glücklich"]
+    answer: "Angst"
+    explain: "Angst haben vor + dative = to be afraid of."
+
+  - id: de-sentiments-a2-02.e3
+    type: translate
+    prompt: "Translate: “I hope so.”"
+    answer: "Ich hoffe es."
+    accept: ["Ich hoffe es", "Hoffentlich"]
+
+  - id: de-sentiments-a2-02.e4
+    type: listen_type
+    audio_ref: a2/audio/gluecklich-de.mp3
+    answer: "glücklich"
+    prompt: "Type the word you hear."
+
+  - id: de-sentiments-a2-02.e5
+    type: word_bank
+    prompt: "Build: “He is angry.”"
+    tokens: ["Er", "ist", "wütend", "hat", "glücklich"]
+    answer: ["Er", "ist", "wütend"]

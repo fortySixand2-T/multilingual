@@ -1,0 +1,36 @@
+id: de-loisirs-a2-01
+title: "Free time"
+grammar_point: "spielen or treiben: Tennis spielen, Sport treiben"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_hobby, de_sport, de_spielen, de_schwimmen, de_buch]
+pass_threshold: 8.0
+exercises:
+  - id: de-loisirs-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["das Hobby", "hobby"]
+      - ["der Sport", "sport"]
+      - ["spielen", "to play"]
+      - ["schwimmen", "to swim"]
+      - ["das Buch", "book"]
+
+  - id: de-loisirs-a2-01.e2
+    type: mcq
+    prompt: "“Ich ___ gern Sport.”"
+    options: ["treibe", "spiele", "gehe"]
+    answer: "treibe"
+    explain: "Sport treiben (or Sport machen); a game you spielen: Tennis spielen."
+
+  - id: de-loisirs-a2-01.e3
+    type: mcq
+    prompt: "“Was ist dein ___?” — “Lesen. Ich lese jeden Abend ein Buch.”"
+    options: ["Hobby", "Buch", "Sport"]
+    answer: "Hobby"
+    explain: "das Hobby = hobby; Lesen ist mein Hobby."
+
+  - id: de-loisirs-a2-01.e4
+    type: translate
+    prompt: "Translate: “I like to swim.”"
+    answer: "Ich schwimme gern."
+    accept: ["Ich schwimme gern", "Ich schwimme gerne", "Ich schwimme gerne."]

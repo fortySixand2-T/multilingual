@@ -1,0 +1,72 @@
+id: de-travail-a2-04
+title: "Getting hired"
+grammar_point: "sich bewerben um + accusative; the Perfekt: ich habe mich beworben"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_lebenslauf, de_mitarbeiter, de_arbeitgeber, de_aufgabe, de_mittagspause, de_krankschreibung, de_mindestlohn, de_lohn, de_vollzeit, de_teilzeit, de_schicht, de_sich_bewerben, de_einstellen, de_kuendigen, de_teamleiter, de_arbeitssicherheit, de_werkzeug]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-a2-04.e1
+    type: match_pairs
+    pairs:
+      - ["der Lebenslauf", "CV, résumé"]
+      - ["der Mitarbeiter", "employee"]
+      - ["der Arbeitgeber", "employer"]
+      - ["die Aufgabe", "task"]
+      - ["die Mittagspause", "lunch break"]
+
+  - id: de-travail-a2-04.e2
+    type: match_pairs
+    pairs:
+      - ["die Krankschreibung", "sick note, sick leave"]
+      - ["der Mindestlohn", "minimum wage"]
+      - ["der Lohn", "wage, pay"]
+      - ["die Vollzeit", "full time"]
+
+  - id: de-travail-a2-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Teilzeit", "part time"]
+      - ["die Schicht", "shift (work)"]
+      - ["sich bewerben", "to apply (for a job)"]
+      - ["einstellen", "to hire, to take on"]
+
+  - id: de-travail-a2-04.e4
+    type: match_pairs
+    pairs:
+      - ["kündigen", "to quit, to give notice"]
+      - ["der Teamleiter", "team leader"]
+      - ["die Arbeitssicherheit", "workplace safety"]
+      - ["das Werkzeug", "tool"]
+
+  - id: de-travail-a2-04.e5
+    type: mcq
+    prompt: "“Ich ___ mich um die Stelle beworben.”"
+    options: ["habe", "bin", "hat"]
+    answer: "habe"
+    explain: "Reflexive verbs take haben: ich habe mich beworben."
+
+  - id: de-travail-a2-04.e6
+    type: mcq
+    prompt: "“Die Firma ___ zwei neue Mitarbeiter ein.”"
+    options: ["stellt", "stellen", "einstellt"]
+    answer: "stellt"
+    explain: "einstellen is separable: die Firma stellt … ein."
+
+  - id: de-travail-a2-04.e7
+    type: word_bank
+    prompt: "Build: “I work part-time.”"
+    tokens: ["Ich", "arbeite", "in", "Teilzeit", "Vollzeit", "im"]
+    answer: ["Ich", "arbeite", "in", "Teilzeit"]
+
+  - id: de-travail-a2-04.e8
+    type: translate
+    prompt: "Translate: “the CV”"
+    answer: "der Lebenslauf"
+    accept: ["Lebenslauf"]
+
+  - id: de-travail-a2-04.e9
+    type: listen_type
+    audio_ref: a2/audio/werkzeug-de.mp3
+    answer: "Werkzeug"
+    prompt: "Type the word you hear."

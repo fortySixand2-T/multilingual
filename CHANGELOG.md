@@ -1153,3 +1153,5 @@
 - [2026-11-30] Created: content-de/a1/exam/de-mock-{1..6}.yaml — six A1 level practice mocks (default format, no exam family named); 4–6 mirror the French diploma-mock structure
 - [2026-11-30] Modified: scripts/check_content.py — German A1 comprehension coverage floor set to 100%
 - [2026-11-30] Created: content-de/a2/vocab/*.yaml (25 decks) — German A2 vocabulary, 518 cards mirroring French A2 topic for topic
+- [2026-11-30] Created: content-de/a2/lessons/de-*.yaml (59 lessons) — German A2 lessons, same exercise-type mix as French A2
+- [2026-11-30] Created: content-de/a2/path.yaml — 35 units de-a2.u1–u35 mirroring the French A2 path

@@ -1,0 +1,33 @@
+id: de-cuisine-a2-01
+title: "Following a recipe"
+grammar_point: "recipe steps in the infinitive: Zucker hinzufügen, gut mischen"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_kochen, de_rezept, de_backofen, de_hinzufuegen, de_mischen]
+pass_threshold: 8.0
+exercises:
+  - id: de-cuisine-a2-01.e1
+    type: mcq
+    prompt: "In a recipe: “Den Kuchen 30 Minuten im ___ backen.”"
+    options: ["Backofen", "Rezept", "Kühlschrank"]
+    answer: "Backofen"
+    explain: "der Backofen = the oven; das Rezept = the recipe."
+
+  - id: de-cuisine-a2-01.e2
+    type: mcq
+    prompt: "“Zucker ___ und gut mischen.” (add)"
+    options: ["hinzufügen", "kochen", "mischen"]
+    answer: "hinzufügen"
+    explain: "German recipes use the infinitive at the end: Zucker hinzufügen, gut mischen, 10 Minuten kochen."
+
+  - id: de-cuisine-a2-01.e3
+    type: translate
+    prompt: "Translate: “the recipe”"
+    answer: "das Rezept"
+    accept: ["Rezept", "ein Rezept"]
+
+  - id: de-cuisine-a2-01.e4
+    type: word_bank
+    prompt: "Build: “I like to cook.”"
+    tokens: ["Ich", "koche", "gern", "kocht", "viel"]
+    answer: ["Ich", "koche", "gern"]

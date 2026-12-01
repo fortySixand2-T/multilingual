@@ -1,0 +1,72 @@
+id: de-transport-a2-04
+title: "Taking the bus & the car"
+grammar_point: "einsteigen in / aussteigen aus: Ich steige in den Bus ein"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_strassenbahn, de_lastwagen, de_motorrad, de_sitz, de_kofferraum, de_motor, de_bremse, de_lenkrad, de_scheinwerfer, de_rad, de_tank, de_rueckfahrkarte, de_einfache_fahrt, de_entwerten, de_einsteigen, de_aussteigen, de_verpassen]
+pass_threshold: 8.0
+exercises:
+  - id: de-transport-a2-04.e1
+    type: match_pairs
+    pairs:
+      - ["die Straßenbahn", "tram"]
+      - ["der Lastwagen", "lorry, truck"]
+      - ["das Motorrad", "motorbike"]
+      - ["der Sitz", "seat"]
+      - ["der Kofferraum", "boot (of a car)"]
+
+  - id: de-transport-a2-04.e2
+    type: match_pairs
+    pairs:
+      - ["der Motor", "engine"]
+      - ["die Bremse", "brake"]
+      - ["das Lenkrad", "steering wheel"]
+      - ["der Scheinwerfer", "headlight"]
+
+  - id: de-transport-a2-04.e3
+    type: match_pairs
+    pairs:
+      - ["das Rad", "wheel"]
+      - ["der Tank", "tank (fuel)"]
+      - ["die Rückfahrkarte", "return ticket"]
+      - ["die einfache Fahrt", "single (one-way) journey"]
+
+  - id: de-transport-a2-04.e4
+    type: match_pairs
+    pairs:
+      - ["entwerten", "to validate (a ticket)"]
+      - ["einsteigen", "to get on, to board"]
+      - ["aussteigen", "to get off"]
+      - ["verpassen", "to miss (a bus, a train)"]
+
+  - id: de-transport-a2-04.e5
+    type: mcq
+    prompt: "“Ich steige an der nächsten Haltestelle ___.”"
+    options: ["aus", "ab", "auf"]
+    answer: "aus"
+    explain: "aussteigen is separable: ich steige … aus."
+
+  - id: de-transport-a2-04.e6
+    type: mcq
+    prompt: "“Schnell, ___ Sie ein!”"
+    options: ["steigen", "steigt", "steige"]
+    answer: "steigen"
+    explain: "Sie-imperative of einsteigen: Steigen Sie ein!"
+
+  - id: de-transport-a2-04.e7
+    type: word_bank
+    prompt: "Build: “I missed the tram.”"
+    tokens: ["Ich", "habe", "die", "Straßenbahn", "verpasst", "bin", "den"]
+    answer: ["Ich", "habe", "die", "Straßenbahn", "verpasst"]
+
+  - id: de-transport-a2-04.e8
+    type: translate
+    prompt: "Translate: “a return ticket”"
+    answer: "eine Rückfahrkarte"
+    accept: ["Rückfahrkarte", "die Rückfahrkarte"]
+
+  - id: de-transport-a2-04.e9
+    type: listen_type
+    audio_ref: a2/audio/motorrad-de.mp3
+    answer: "Motorrad"
+    prompt: "Type the word you hear."

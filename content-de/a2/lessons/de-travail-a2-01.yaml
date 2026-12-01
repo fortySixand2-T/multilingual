@@ -1,0 +1,29 @@
+id: de-travail-a2-01
+title: "At work"
+grammar_point: "talking about your job: Ich arbeite im Büro"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_arbeit, de_buero, de_kollege, de_besprechung, de_stelle]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Arbeit", "work"]
+      - ["das Büro", "office"]
+      - ["der Kollege", "colleague"]
+      - ["die Besprechung", "meeting"]
+      - ["die Stelle", "job, position"]
+
+  - id: de-travail-a2-01.e2
+    type: mcq
+    prompt: "“Ich habe um zehn Uhr eine ___.”"
+    options: ["Besprechung", "Stelle", "Arbeit"]
+    answer: "Besprechung"
+    explain: "die Besprechung = the meeting."
+
+  - id: de-travail-a2-01.e3
+    type: translate
+    prompt: "Translate: “my colleague” (a woman)"
+    answer: "meine Kollegin"
+    accept: ["Kollegin", "die Kollegin"]

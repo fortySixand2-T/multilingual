@@ -1,0 +1,61 @@
+id: de-everyday-a2-02
+title: "Where, and what you notice"
+grammar_point: "where? → dative: am Ende, an der Wand, auf der anderen Seite"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_ort, de_seite, de_ende, de_linie, de_laerm, de_licht, de_stimme, de_bild, de_ruhe, de_koerper]
+pass_threshold: 8.0
+exercises:
+  - id: de-everyday-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["der Ort", "place, spot"]
+      - ["die Seite", "side; page"]
+      - ["das Ende", "end"]
+      - ["die Linie", "line"]
+
+  - id: de-everyday-a2-02.e2
+    type: match_pairs
+    pairs:
+      - ["der Lärm", "noise"]
+      - ["das Licht", "light"]
+      - ["die Stimme", "voice"]
+
+  - id: de-everyday-a2-02.e3
+    type: match_pairs
+    pairs:
+      - ["das Bild", "picture, image"]
+      - ["die Ruhe", "quiet, silence"]
+      - ["der Körper", "body"]
+
+  - id: de-everyday-a2-02.e4
+    type: mcq
+    prompt: "“Die Toilette ist ___ Ende des Flurs.”"
+    options: ["am", "an die", "auf das"]
+    answer: "am"
+    explain: "Where? → dative: an + dem = am Ende."
+
+  - id: de-everyday-a2-02.e5
+    type: mcq
+    prompt: "“Das Bild hängt ___ Wand.”"
+    options: ["an der", "an die", "auf der"]
+    answer: "an der"
+    explain: "Where? → dative: an der Wand. (Where to? → an die Wand.)"
+
+  - id: de-everyday-a2-02.e6
+    type: word_bank
+    prompt: "Build: “I need quiet.”"
+    tokens: ["Ich", "brauche", "Ruhe", "Lärm", "brauchst"]
+    answer: ["Ich", "brauche", "Ruhe"]
+
+  - id: de-everyday-a2-02.e7
+    type: translate
+    prompt: "Translate: “the noise”"
+    answer: "der Lärm"
+    accept: ["Lärm"]
+
+  - id: de-everyday-a2-02.e8
+    type: listen_type
+    audio_ref: a2/audio/stimme-de.mp3
+    answer: "Stimme"
+    prompt: "Type the word you hear."

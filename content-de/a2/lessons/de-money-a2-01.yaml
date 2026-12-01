@@ -1,0 +1,75 @@
+id: de-money-a2-01
+title: "Money & paying"
+grammar_point: "the Perfekt with haben: Ich habe 20 Euro ausgegeben"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_portemonnaie, de_muenze, de_konto, de_schalter, de_geldautomat, de_bankkarte, de_ueberweisung, de_kosten, de_ausgeben, de_sparen, de_leihen, de_zurueckzahlen, de_steuer, de_gebuehr, de_rabatt, de_versicherung, de_bargeld, de_schulden, de_reich, de_arm]
+pass_threshold: 8.0
+exercises:
+  - id: de-money-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["das Portemonnaie", "wallet, purse"]
+      - ["die Münze", "coin"]
+      - ["das Konto", "bank account"]
+      - ["der Schalter", "counter (bank, post office)"]
+      - ["der Geldautomat", "cash machine, ATM"]
+
+  - id: de-money-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Bankkarte", "bank card"]
+      - ["die Überweisung", "bank transfer"]
+      - ["kosten", "to cost"]
+      - ["ausgeben", "to spend"]
+      - ["sparen", "to save (money)"]
+
+  - id: de-money-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["leihen", "to lend; to borrow"]
+      - ["zurückzahlen", "to pay back"]
+      - ["die Steuer", "tax"]
+      - ["die Gebühr", "fee, charge"]
+      - ["der Rabatt", "discount"]
+
+  - id: de-money-a2-01.e4
+    type: match_pairs
+    pairs:
+      - ["die Versicherung", "insurance"]
+      - ["das Bargeld", "cash"]
+      - ["die Schulden", "debts (plural only)"]
+      - ["reich", "rich"]
+      - ["arm", "poor"]
+
+  - id: de-money-a2-01.e5
+    type: mcq
+    prompt: "“Gestern ___ ich viel Geld ausgegeben.”"
+    options: ["habe", "bin", "hat"]
+    answer: "habe"
+    explain: "ausgeben takes haben: ich habe … ausgegeben."
+
+  - id: de-money-a2-01.e6
+    type: mcq
+    prompt: "“Wie viel ___ das?”"
+    options: ["kostet", "kosten", "kostest"]
+    answer: "kostet"
+    explain: "das kostet = that costs."
+
+  - id: de-money-a2-01.e7
+    type: word_bank
+    prompt: "Build: “I have saved money.”"
+    tokens: ["Ich", "habe", "Geld", "gespart", "bin", "sparen"]
+    answer: ["Ich", "habe", "Geld", "gespart"]
+
+  - id: de-money-a2-01.e8
+    type: translate
+    prompt: "Translate: “cash”"
+    answer: "das Bargeld"
+    accept: ["Bargeld"]
+
+  - id: de-money-a2-01.e9
+    type: listen_type
+    audio_ref: a2/audio/geldautomat-de.mp3
+    answer: "Geldautomat"
+    prompt: "Type the word you hear."

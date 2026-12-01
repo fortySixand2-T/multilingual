@@ -1,0 +1,40 @@
+id: de-transport-a2-02
+title: "Ways to travel"
+grammar_point: "mit + dative: mit dem Fahrrad, mit dem Flugzeug"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_fahrrad, de_flugzeug, de_s_bahn, de_haltestelle, de_verkehr]
+pass_threshold: 8.0
+exercises:
+  - id: de-transport-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["das Fahrrad", "bicycle"]
+      - ["das Flugzeug", "plane"]
+      - ["die S-Bahn", "suburban train"]
+      - ["die Haltestelle", "stop (bus, tram)"]
+      - ["der Verkehr", "traffic"]
+
+  - id: de-transport-a2-02.e2
+    type: mcq
+    prompt: "“Wo ist die nächste ___?” — “Der Bus hält da drüben.”"
+    options: ["Haltestelle", "S-Bahn", "Verkehr"]
+    answer: "Haltestelle"
+    explain: "die Haltestelle = the (bus, tram) stop."
+
+  - id: de-transport-a2-02.e3
+    type: translate
+    prompt: "Translate: “by plane”"
+    answer: "mit dem Flugzeug"
+
+  - id: de-transport-a2-02.e4
+    type: listen_type
+    audio_ref: a2/audio/fahrrad-de.mp3
+    answer: "Fahrrad"
+    prompt: "Type the word you hear."
+
+  - id: de-transport-a2-02.e5
+    type: word_bank
+    prompt: "Build: “There is a lot of traffic today.”"
+    tokens: ["Heute", "ist", "viel", "Verkehr", "gibt", "sind"]
+    answer: ["Heute", "ist", "viel", "Verkehr"]

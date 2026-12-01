@@ -1,0 +1,71 @@
+id: de-celebrations-a2-01
+title: "Celebrations"
+grammar_point: "wishing people well: jemandem etwas wünschen, feiern"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_fest, de_geburtstag, de_geschenk, de_einladung, de_weihnachten, de_ostern, de_silvester, de_valentinstag, de_erntedankfest, de_karneval, de_hochzeit, de_taufe, de_feuerwerk, de_dekoration, de_kerze, de_wuenschen, de_feiern, de_einladen, de_festumzug, de_kostuem]
+pass_threshold: 8.0
+exercises:
+  - id: de-celebrations-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["das Fest", "party, festival"]
+      - ["der Geburtstag", "birthday"]
+      - ["das Geschenk", "present, gift"]
+      - ["die Einladung", "invitation"]
+      - ["Weihnachten", "Christmas"]
+      - ["Ostern", "Easter"]
+      - ["Silvester", "New Year's Eve"]
+
+  - id: de-celebrations-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Valentinstag", "Valentine's Day"]
+      - ["das Erntedankfest", "harvest festival, Thanksgiving"]
+      - ["der Karneval", "carnival"]
+      - ["die Hochzeit", "wedding"]
+      - ["die Taufe", "christening"]
+      - ["das Feuerwerk", "fireworks"]
+      - ["die Dekoration", "decoration"]
+
+  - id: de-celebrations-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Kerze", "candle"]
+      - ["wünschen", "to wish"]
+      - ["feiern", "to celebrate"]
+      - ["einladen", "to invite"]
+      - ["der Festumzug", "parade"]
+      - ["das Kostüm", "costume"]
+
+  - id: de-celebrations-a2-01.e4
+    type: mcq
+    prompt: "“Ich ___ dir alles Gute zum Geburtstag!”"
+    options: ["wünsche", "feiere", "lade"]
+    answer: "wünsche"
+    explain: "jemandem etwas wünschen: Ich wünsche dir alles Gute."
+
+  - id: de-celebrations-a2-01.e5
+    type: mcq
+    prompt: "When is Weihnachten?"
+    options: ["am 25. Dezember", "im April", "am 31. Oktober"]
+    answer: "am 25. Dezember"
+    explain: "Weihnachten is on 25 December; Ostern is in spring; Silvester is on 31 December."
+
+  - id: de-celebrations-a2-01.e6
+    type: word_bank
+    prompt: "Build: “We are celebrating my birthday.”"
+    tokens: ["Wir", "feiern", "meinen", "Geburtstag", "mein", "feiert"]
+    answer: ["Wir", "feiern", "meinen", "Geburtstag"]
+
+  - id: de-celebrations-a2-01.e7
+    type: translate
+    prompt: "Translate: “the present” (a gift)"
+    answer: "das Geschenk"
+    accept: ["Geschenk", "ein Geschenk"]
+
+  - id: de-celebrations-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/kerze-de.mp3
+    answer: "Kerze"
+    prompt: "Type the word you hear."
