@@ -1114,3 +1114,7 @@
 - [2026-11-30] Modified: tests/test_parity.py, tests/test_health.py — parity tests parametrised over twin packs; German health + neuter tests
 - [2026-11-30] Modified: web/src/{api.ts,VocabWord.tsx,VocabWord.test.tsx,screens/MyDeck.tsx} — (n) neuter badge
 - [2026-11-30] Modified: app/config/settings.py — language comment lists de
+- [2026-11-30] Created: content-de/a1/vocab/de-*.yaml — German A1 bank: 23 decks, 461 cards mirroring French A1 topics and sizes (de_ ids, der/die/das genders)
+- [2026-11-30] Created: content-de/a1/lessons/de-*.yaml — 52 German A1 lessons / 331 exercises mirroring the French A1 sequence and exercise types
+- [2026-11-30] Created: content-de/a1/path.yaml — 24 German A1 units (de-a1.u1–u24), same titles, icons and unlock chain as French
+- [2026-11-30] Created: content-de/a1/audio/*.mp3 — TTS clips (voice Anna) for every German A1 card, feminine form and listen_type answer

@@ -1,0 +1,120 @@
+- id: de_zeit
+  de: "die Zeit"
+  en: "time"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_mal
+  de: "das Mal"
+  en: "time (occasion): einmal, zweimal"
+  gender: n
+  pos: noun
+  tags: ["time"]
+
+- id: de_wochenende
+  de: "das Wochenende"
+  en: "weekend"
+  gender: n
+  pos: noun
+  tags: ["time"]
+
+- id: de_nacht
+  de: "die Nacht"
+  en: "night"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_morgen_tageszeit
+  de: "der Morgen"
+  en: "morning"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_leben
+  de: "das Leben"
+  en: "life"
+  gender: n
+  pos: noun
+  tags: ["time"]
+
+- id: de_moment
+  de: "der Moment"
+  en: "moment"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_immer
+  de: "immer"
+  en: "always"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_nie
+  de: "nie"
+  en: "never"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_oft
+  de: "oft"
+  en: "often"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_manchmal
+  de: "manchmal"
+  en: "sometimes"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_schon
+  de: "schon"
+  en: "already"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_noch
+  de: "noch"
+  en: "still; yet; more"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_bald
+  de: "bald"
+  en: "soon"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_lange
+  de: "lange"
+  en: "a long time"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_zuerst
+  de: "zuerst"
+  en: "first, at first"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_dann
+  de: "dann"
+  en: "then"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_schliesslich
+  de: "schließlich"
+  en: "finally, in the end"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_danach
+  de: "danach"
+  en: "afterwards, after that"
+  pos: adverb
+  tags: ["time"]

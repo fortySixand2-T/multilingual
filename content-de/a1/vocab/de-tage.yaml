@@ -1,0 +1,121 @@
+- id: de_montag
+  de: "der Montag"
+  en: "Monday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_dienstag
+  de: "der Dienstag"
+  en: "Tuesday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_mittwoch
+  de: "der Mittwoch"
+  en: "Wednesday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_donnerstag
+  de: "der Donnerstag"
+  en: "Thursday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_freitag
+  de: "der Freitag"
+  en: "Friday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_samstag
+  de: "der Samstag"
+  en: "Saturday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_sonntag
+  de: "der Sonntag"
+  en: "Sunday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_heute
+  de: "heute"
+  en: "today"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_morgen
+  de: "morgen"
+  en: "tomorrow"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_stunde
+  de: "die Stunde"
+  en: "hour"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_gestern
+  de: "gestern"
+  en: "yesterday"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_woche
+  de: "die Woche"
+  en: "week"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_monat
+  de: "der Monat"
+  en: "month"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_jahr
+  de: "das Jahr"
+  en: "year"
+  gender: n
+  pos: noun
+  tags: ["time"]
+
+- id: de_tag
+  de: "der Tag"
+  en: "day"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_minute
+  de: "die Minute"
+  en: "minute"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_abend
+  de: "der Abend"
+  en: "evening"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_jetzt
+  de: "jetzt"
+  en: "now"
+  pos: adverb
+  tags: ["time"]

@@ -1,0 +1,140 @@
+- id: de_hund
+  de: "der Hund"
+  en: "dog"
+  gender: mf
+  fem: "die Hündin"
+  pos: noun
+  tags: ["animals"]
+
+- id: de_katze
+  de: "die Katze"
+  en: "cat"
+  gender: f
+  pos: noun
+  tags: ["animals"]
+
+- id: de_vogel
+  de: "der Vogel"
+  en: "bird"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_pferd
+  de: "das Pferd"
+  en: "horse"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_kuh
+  de: "die Kuh"
+  en: "cow"
+  gender: f
+  pos: noun
+  tags: ["animals"]
+
+- id: de_schwein
+  de: "das Schwein"
+  en: "pig"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_schaf
+  de: "das Schaf"
+  en: "sheep"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_huhn
+  de: "das Huhn"
+  en: "hen, chicken"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_ente
+  de: "die Ente"
+  en: "duck"
+  gender: f
+  pos: noun
+  tags: ["animals"]
+
+- id: de_kaninchen
+  de: "das Kaninchen"
+  en: "rabbit"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_baer
+  de: "der Bär"
+  en: "bear"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_wolf
+  de: "der Wolf"
+  en: "wolf"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_fuchs
+  de: "der Fuchs"
+  en: "fox"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_eichhoernchen
+  de: "das Eichhörnchen"
+  en: "squirrel"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_biene
+  de: "die Biene"
+  en: "bee"
+  gender: f
+  pos: noun
+  tags: ["animals"]
+
+- id: de_schmetterling
+  de: "der Schmetterling"
+  en: "butterfly"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_tier
+  de: "das Tier"
+  en: "animal"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_bauernhof
+  de: "der Bauernhof"
+  en: "farm"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_kaetzchen
+  de: "das Kätzchen"
+  en: "kitten"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_welpe
+  de: "der Welpe"
+  en: "puppy"
+  gender: m
+  pos: noun
+  tags: ["animals"]

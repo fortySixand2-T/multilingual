@@ -1,0 +1,77 @@
+- id: de_rot
+  de: "rot"
+  en: "red"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_blau
+  de: "blau"
+  en: "blue"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_gruen
+  de: "grün"
+  en: "green"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_gelb
+  de: "gelb"
+  en: "yellow"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_schwarz
+  de: "schwarz"
+  en: "black"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_weiss
+  de: "weiß"
+  en: "white"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_grau
+  de: "grau"
+  en: "grey"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_rosa
+  de: "rosa"
+  en: "pink"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_orange
+  de: "orange"
+  en: "orange"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_braun
+  de: "braun"
+  en: "brown"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_lila
+  de: "lila"
+  en: "purple"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_hell
+  de: "hell"
+  en: "light (colour); bright"
+  pos: adjective
+  tags: ["colours"]
+
+- id: de_dunkel
+  de: "dunkel"
+  en: "dark"
+  pos: adjective
+  tags: ["colours"]

@@ -1,0 +1,138 @@
+- id: de_kanada
+  de: "Kanada"
+  en: "Canada"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_oesterreich
+  de: "Österreich"
+  en: "Austria"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_frankreich
+  de: "Frankreich"
+  en: "France"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_belgien
+  de: "Belgien"
+  en: "Belgium"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_schweiz
+  de: "die Schweiz"
+  en: "Switzerland"
+  gender: f
+  pos: noun
+  tags: ["countries"]
+
+- id: de_marokko
+  de: "Marokko"
+  en: "Morocco"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_tuerkei
+  de: "die Türkei"
+  en: "Turkey"
+  gender: f
+  pos: noun
+  tags: ["countries"]
+
+- id: de_polen
+  de: "Polen"
+  en: "Poland"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_griechenland
+  de: "Griechenland"
+  en: "Greece"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_russland
+  de: "Russland"
+  en: "Russia"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_usa
+  de: "die USA"
+  en: "the United States (plural: in den USA)"
+  pos: noun
+  tags: ["countries"]
+
+- id: de_mexiko
+  de: "Mexiko"
+  en: "Mexico"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_brasilien
+  de: "Brasilien"
+  en: "Brazil"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_china
+  de: "China"
+  en: "China"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_japan
+  de: "Japan"
+  en: "Japan"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_indien
+  de: "Indien"
+  en: "India"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_deutschland
+  de: "Deutschland"
+  en: "Germany"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_spanien
+  de: "Spanien"
+  en: "Spain"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_italien
+  de: "Italien"
+  en: "Italy"
+  gender: n
+  pos: noun
+  tags: ["countries"]
+
+- id: de_england
+  de: "England"
+  en: "England"
+  gender: n
+  pos: noun
+  tags: ["countries"]

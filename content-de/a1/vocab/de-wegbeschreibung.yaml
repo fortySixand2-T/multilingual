@@ -1,0 +1,118 @@
+- id: de_links
+  de: "links"
+  en: "left, on the left"
+  pos: adverb
+  tags: ["directions"]
+
+- id: de_rechts
+  de: "rechts"
+  en: "right, on the right"
+  pos: adverb
+  tags: ["directions"]
+
+- id: de_geradeaus
+  de: "geradeaus"
+  en: "straight ahead"
+  pos: adverb
+  tags: ["directions"]
+
+- id: de_strasse
+  de: "die Straße"
+  en: "street"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_bahnhof
+  de: "der Bahnhof"
+  en: "train station"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_krankenhaus
+  de: "das Krankenhaus"
+  en: "hospital"
+  gender: n
+  pos: noun
+  tags: ["city"]
+
+- id: de_bank
+  de: "die Bank"
+  en: "bank"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_hier
+  de: "hier"
+  en: "here"
+  pos: adverb
+  tags: ["directions"]
+
+- id: de_da_drueben
+  de: "da drüben"
+  en: "over there"
+  pos: phrase
+  tags: ["directions"]
+
+- id: de_weit
+  de: "weit"
+  en: "far"
+  pos: adjective
+  tags: ["directions"]
+
+- id: de_nah
+  de: "nah"
+  en: "near, close"
+  pos: adjective
+  tags: ["directions"]
+
+- id: de_ecke
+  de: "die Ecke"
+  en: "corner"
+  gender: f
+  pos: noun
+  tags: ["directions"]
+
+- id: de_ampel
+  de: "die Ampel"
+  en: "traffic light"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_bruecke
+  de: "die Brücke"
+  en: "bridge"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_platz
+  de: "der Platz"
+  en: "square; place, seat"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_kreuzung
+  de: "die Kreuzung"
+  en: "crossroads, intersection"
+  gender: f
+  pos: noun
+  tags: ["directions"]
+
+- id: de_norden
+  de: "der Norden"
+  en: "north"
+  gender: m
+  pos: noun
+  tags: ["directions"]
+
+- id: de_sueden
+  de: "der Süden"
+  en: "south"
+  gender: m
+  pos: noun
+  tags: ["directions"]

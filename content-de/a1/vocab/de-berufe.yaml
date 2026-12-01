@@ -1,0 +1,159 @@
+- id: de_krankenpfleger
+  de: "der Krankenpfleger"
+  en: "nurse"
+  gender: mf
+  fem: "die Krankenpflegerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_polizist
+  de: "der Polizist"
+  en: "police officer"
+  gender: mf
+  fem: "die Polizistin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_feuerwehrmann
+  de: "der Feuerwehrmann"
+  en: "firefighter"
+  gender: mf
+  fem: "die Feuerwehrfrau"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_baecker
+  de: "der Bäcker"
+  en: "baker"
+  gender: mf
+  fem: "die Bäckerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_koch
+  de: "der Koch"
+  en: "cook"
+  gender: mf
+  fem: "die Köchin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_friseur
+  de: "der Friseur"
+  en: "hairdresser"
+  gender: mf
+  fem: "die Friseurin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_brieftraeger
+  de: "der Briefträger"
+  en: "mail carrier"
+  gender: mf
+  fem: "die Briefträgerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_fahrer
+  de: "der Fahrer"
+  en: "driver"
+  gender: mf
+  fem: "die Fahrerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_mechaniker
+  de: "der Mechaniker"
+  en: "mechanic"
+  gender: mf
+  fem: "die Mechanikerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_elektriker
+  de: "der Elektriker"
+  en: "electrician"
+  gender: mf
+  fem: "die Elektrikerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_klempner
+  de: "der Klempner"
+  en: "plumber"
+  gender: mf
+  fem: "die Klempnerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_anwalt
+  de: "der Anwalt"
+  en: "lawyer"
+  gender: mf
+  fem: "die Anwältin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_ingenieur
+  de: "der Ingenieur"
+  en: "engineer"
+  gender: mf
+  fem: "die Ingenieurin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_kassierer
+  de: "der Kassierer"
+  en: "cashier"
+  gender: mf
+  fem: "die Kassiererin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_gaertner
+  de: "der Gärtner"
+  en: "gardener"
+  gender: mf
+  fem: "die Gärtnerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_apotheker
+  de: "der Apotheker"
+  en: "pharmacist"
+  gender: mf
+  fem: "die Apothekerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_uebersetzer
+  de: "der Übersetzer"
+  en: "translator"
+  gender: mf
+  fem: "die Übersetzerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_musiker
+  de: "der Musiker"
+  en: "musician"
+  gender: mf
+  fem: "die Musikerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_schauspieler
+  de: "der Schauspieler"
+  en: "actor"
+  gender: mf
+  fem: "die Schauspielerin"
+  pos: noun
+  tags: ["jobs"]
+
+- id: de_direktor
+  de: "der Direktor"
+  en: "director, manager"
+  gender: mf
+  fem: "die Direktorin"
+  pos: noun
+  tags: ["jobs"]

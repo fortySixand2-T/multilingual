@@ -1,0 +1,209 @@
+- id: de_gross
+  de: "groß"
+  en: "big, tall"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_klein
+  de: "klein"
+  en: "small"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_neu
+  de: "neu"
+  en: "new"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_alt
+  de: "alt"
+  en: "old"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_jung
+  de: "jung"
+  en: "young"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schoen
+  de: "schön"
+  en: "beautiful, nice"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_huebsch
+  de: "hübsch"
+  en: "pretty"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_gut
+  de: "gut"
+  en: "good"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schlecht
+  de: "schlecht"
+  en: "bad"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_einfach
+  de: "einfach"
+  en: "easy, simple"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schwierig
+  de: "schwierig"
+  en: "difficult"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_lang
+  de: "lang"
+  en: "long"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_kurz
+  de: "kurz"
+  en: "short"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_stark
+  de: "stark"
+  en: "strong"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schwach
+  de: "schwach"
+  en: "weak"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schnell
+  de: "schnell"
+  en: "fast"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_langsam
+  de: "langsam"
+  en: "slow"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_sauber
+  de: "sauber"
+  en: "clean"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schmutzig
+  de: "schmutzig"
+  en: "dirty"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_voll
+  de: "voll"
+  en: "full"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_wichtig
+  de: "wichtig"
+  en: "important"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_moeglich
+  de: "möglich"
+  en: "possible"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_richtig
+  de: "richtig"
+  en: "right, correct"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_falsch
+  de: "falsch"
+  en: "wrong, false"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_allein
+  de: "allein"
+  en: "alone"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_andere
+  de: "andere"
+  en: "other"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_erste
+  de: "erste"
+  en: "first"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_letzte
+  de: "letzte"
+  en: "last"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_naechste
+  de: "nächste"
+  en: "next"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_frei
+  de: "frei"
+  en: "free, available"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_beschaeftigt
+  de: "beschäftigt"
+  en: "busy"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_fertig
+  de: "fertig"
+  en: "ready, finished"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_leicht
+  de: "leicht"
+  en: "light (not heavy); easy"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schwer
+  de: "schwer"
+  en: "heavy; hard"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_hoch
+  de: "hoch"
+  en: "high"
+  pos: adjective
+  tags: ["adjectives"]

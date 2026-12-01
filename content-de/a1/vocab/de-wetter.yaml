@@ -1,0 +1,121 @@
+- id: de_sonne
+  de: "die Sonne"
+  en: "sun"
+  gender: f
+  pos: noun
+  tags: ["weather"]
+
+- id: de_regen
+  de: "der Regen"
+  en: "rain"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_schnee
+  de: "der Schnee"
+  en: "snow"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_wind
+  de: "der Wind"
+  en: "wind"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_warm
+  de: "warm"
+  en: "warm, hot"
+  pos: adjective
+  tags: ["weather"]
+
+- id: de_kalt
+  de: "kalt"
+  en: "cold"
+  pos: adjective
+  tags: ["weather"]
+
+- id: de_wolke
+  de: "die Wolke"
+  en: "cloud"
+  gender: f
+  pos: noun
+  tags: ["weather"]
+
+- id: de_wetter
+  de: "das Wetter"
+  en: "weather"
+  gender: n
+  pos: noun
+  tags: ["weather"]
+
+- id: de_gewitter
+  de: "das Gewitter"
+  en: "thunderstorm"
+  gender: n
+  pos: noun
+  tags: ["weather"]
+
+- id: de_wetterbericht
+  de: "der Wetterbericht"
+  en: "weather forecast"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_sonnig
+  de: "sonnig"
+  en: "sunny"
+  pos: adjective
+  tags: ["weather"]
+
+- id: de_temperatur
+  de: "die Temperatur"
+  en: "temperature"
+  gender: f
+  pos: noun
+  tags: ["weather"]
+
+- id: de_grad
+  de: "der Grad"
+  en: "degree (20 Grad)"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_feucht
+  de: "feucht"
+  en: "humid, damp"
+  pos: adjective
+  tags: ["weather"]
+
+- id: de_nebel
+  de: "der Nebel"
+  en: "fog"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_himmel
+  de: "der Himmel"
+  en: "sky"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_jahreszeit
+  de: "die Jahreszeit"
+  en: "season"
+  gender: f
+  pos: noun
+  tags: ["weather"]
+
+- id: de_regenschirm
+  de: "der Regenschirm"
+  en: "umbrella"
+  gender: m
+  pos: noun
+  tags: ["weather"]

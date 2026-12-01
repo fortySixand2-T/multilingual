@@ -1,0 +1,139 @@
+- id: de_guten_tag
+  de: "Guten Tag"
+  en: "hello, good day (formal)"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_hallo
+  de: "Hallo"
+  en: "hi, hello"
+  pos: interjection
+  tags: ["greeting"]
+
+- id: de_guten_abend
+  de: "Guten Abend"
+  en: "good evening"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_auf_wiedersehen
+  de: "Auf Wiedersehen"
+  en: "goodbye (formal)"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_danke
+  de: "danke"
+  en: "thank you"
+  pos: interjection
+  tags: ["politeness"]
+
+- id: de_bitte
+  de: "bitte"
+  en: "please"
+  pos: interjection
+  tags: ["politeness"]
+
+- id: de_entschuldigung
+  de: "Entschuldigung"
+  en: "sorry / excuse me"
+  pos: interjection
+  tags: ["politeness"]
+
+- id: de_ja
+  de: "ja"
+  en: "yes"
+  pos: adverb
+  tags: ["basics"]
+
+- id: de_nein
+  de: "nein"
+  en: "no"
+  pos: adverb
+  tags: ["basics"]
+
+- id: de_guten_morgen
+  de: "Guten Morgen"
+  en: "good morning"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_wie_gehts
+  de: "Wie geht's?"
+  en: "how are you? / how's it going?"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_freut_mich
+  de: "Freut mich"
+  en: "pleased to meet you"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_bis_bald
+  de: "Bis bald"
+  en: "see you soon"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_gern_geschehen
+  de: "Gern geschehen"
+  en: "you're welcome"
+  pos: phrase
+  tags: ["politeness"]
+
+- id: de_entschuldigen_sie
+  de: "Entschuldigen Sie"
+  en: "excuse me (formal, to a stranger)"
+  pos: phrase
+  tags: ["politeness"]
+
+- id: de_willkommen
+  de: "Willkommen"
+  en: "welcome"
+  pos: interjection
+  tags: ["greeting"]
+
+- id: de_gute_nacht
+  de: "Gute Nacht"
+  en: "good night"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_bis_morgen
+  de: "Bis morgen"
+  en: "see you tomorrow"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_es_tut_mir_leid
+  de: "Es tut mir leid"
+  en: "I'm sorry"
+  pos: phrase
+  tags: ["politeness"]
+
+- id: de_tschuess
+  de: "Tschüss"
+  en: "bye (casual)"
+  pos: interjection
+  tags: ["greeting"]
+
+- id: de_herr
+  de: "der Herr"
+  en: "gentleman; Mr (Herr Weber)"
+  gender: m
+  pos: noun
+  tags: ["politeness"]
+
+- id: de_dame
+  de: "die Dame"
+  en: "lady"
+  gender: f
+  pos: noun
+  tags: ["politeness"]
+
+- id: de_vielen_dank
+  de: "Vielen Dank"
+  en: "thank you very much"
+  pos: phrase
+  tags: ["politeness"]

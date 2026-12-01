@@ -1,0 +1,131 @@
+- id: de_eins
+  de: "eins"
+  en: "one"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_zwei
+  de: "zwei"
+  en: "two"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_drei
+  de: "drei"
+  en: "three"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_vier
+  de: "vier"
+  en: "four"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_fuenf
+  de: "fünf"
+  en: "five"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_sechs
+  de: "sechs"
+  en: "six"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_sieben
+  de: "sieben"
+  en: "seven"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_acht
+  de: "acht"
+  en: "eight"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_neun
+  de: "neun"
+  en: "nine"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_zehn
+  de: "zehn"
+  en: "ten"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_elf
+  de: "elf"
+  en: "eleven"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_zwoelf
+  de: "zwölf"
+  en: "twelve"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_zwanzig
+  de: "zwanzig"
+  en: "twenty"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_hundert
+  de: "hundert"
+  en: "a hundred"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_dreizehn
+  de: "dreizehn"
+  en: "thirteen"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_vierzehn
+  de: "vierzehn"
+  en: "fourteen"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_fuenfzehn
+  de: "fünfzehn"
+  en: "fifteen"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_sechzehn
+  de: "sechzehn"
+  en: "sixteen"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_dreissig
+  de: "dreißig"
+  en: "thirty"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_vierzig
+  de: "vierzig"
+  en: "forty"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_fuenfzig
+  de: "fünfzig"
+  en: "fifty"
+  pos: numeral
+  tags: ["numbers"]
+
+- id: de_tausend
+  de: "tausend"
+  en: "a thousand"
+  pos: numeral
+  tags: ["numbers"]

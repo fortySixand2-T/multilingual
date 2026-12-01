@@ -1,0 +1,122 @@
+- id: de_geschaeft
+  de: "das Geschäft"
+  en: "shop, store"
+  gender: n
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_preis
+  de: "der Preis"
+  en: "price"
+  gender: m
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_geld
+  de: "das Geld"
+  en: "money"
+  gender: n
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_karte
+  de: "die Karte"
+  en: "card (payment)"
+  gender: f
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_kaufen
+  de: "kaufen"
+  en: "to buy"
+  pos: verb
+  tags: ["shopping"]
+
+- id: de_teuer
+  de: "teuer"
+  en: "expensive"
+  pos: adjective
+  tags: ["shopping"]
+
+- id: de_angebot
+  de: "das Angebot"
+  en: "special offer, sale"
+  gender: n
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_groesse
+  de: "die Größe"
+  en: "size"
+  gender: f
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_kasse
+  de: "die Kasse"
+  en: "checkout, till"
+  gender: f
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_euro
+  de: "der Euro"
+  en: "euro"
+  gender: m
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_verkaeufer
+  de: "der Verkäufer"
+  en: "salesperson"
+  gender: mf
+  fem: "die Verkäuferin"
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_kunde
+  de: "der Kunde"
+  en: "customer"
+  gender: mf
+  fem: "die Kundin"
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_bezahlen
+  de: "bezahlen"
+  en: "to pay"
+  pos: verb
+  tags: ["shopping"]
+
+- id: de_kostenlos
+  de: "kostenlos"
+  en: "free (of charge)"
+  pos: adjective
+  tags: ["shopping"]
+
+- id: de_kleingeld
+  de: "das Kleingeld"
+  en: "change (coins)"
+  gender: n
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_quittung
+  de: "die Quittung"
+  en: "receipt"
+  gender: f
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_korb
+  de: "der Korb"
+  en: "basket"
+  gender: m
+  pos: noun
+  tags: ["shopping"]
+
+- id: de_anprobieren
+  de: "anprobieren"
+  en: "to try on"
+  pos: verb
+  tags: ["shopping"]
