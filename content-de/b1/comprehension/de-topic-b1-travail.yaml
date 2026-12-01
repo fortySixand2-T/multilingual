@@ -1,0 +1,76 @@
+id: de-topic-b1-travail
+level: b1
+skill: reading
+exam: tcf
+topic: Arbeit
+vocab: [de_verguetung, de_tarifvertrag, de_probezeit, de_einarbeitung, de_gleitzeit, de_ueberstunden, de_hierarchie, de_versetzung, de_kuendigung, de_betriebszugehoerigkeit, de_frist]
+title: "Kurztexte · Die Arbeitswelt"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Text 1 — Aushang an einem Restaurant
+
+  Wir suchen Servicekräfte für die Sommersaison, Vollzeit oder Teilzeit. Sie haben
+  keine Erfahrung? Kein Problem: Wir bieten eine Einarbeitung von zwei Wochen mit
+  einer erfahrenen Kollegin. Vergütung über dem Mindestlohn, Trinkgeld und ein
+  kostenloses Essen pro Schicht. Kommen Sie einfach mit Ihrem Lebenslauf vorbei.
+
+  Text 2 — Mitteilung an das Personal
+
+  Liebe Kolleginnen und Kollegen, ab dem 1. Mai gilt in unserer Abteilung Gleitzeit.
+  Sie können zwischen 7 und 10 Uhr beginnen und zwischen 15 und 19 Uhr gehen. In der
+  Kernzeit von 10 bis 15 Uhr müssen aber alle im Büro sein. Überstunden tragen Sie
+  bitte wie bisher in die Liste ein. Ihre Personalabteilung
+
+  Text 3 — Aus einem Ratgeber
+
+  In der Probezeit hat ein neuer Mitarbeiter die gleichen Rechte wie seine Kollegen:
+  Er bekommt Urlaub, er wird bei Krankheit weiter bezahlt, und auch der
+  Tarifvertrag gilt für ihn. Nur die Kündigung ist einfacher: Beide Seiten können
+  den Vertrag mit einer Frist von zwei Wochen beenden. Nach der Probezeit wächst der
+  Schutz mit der Betriebszugehörigkeit.
+
+  Text 4 — Aus einer Zeitschrift
+
+  Fast jeder dritte Beschäftigte denkt über einen neuen Beruf nach. Manche wünschen
+  sich weniger Hierarchie, andere eine Versetzung in eine andere Stadt oder einfach
+  mehr Sinn in ihrer Arbeit. Experten raten, den Wechsel gut vorzubereiten: mit
+  Gesprächen, Praktika und, wenn nötig, einer Weiterbildung. Wer zu schnell
+  kündigt, bereut es oft.
+questions:
+  - id: de-topic-b1-travail.q1
+    prompt: "Text 1: Was bietet das Restaurant Bewerbern ohne Erfahrung an?"
+    options:
+      - "Einen höheren Lohn"
+      - "Eine Einarbeitung"
+      - "Eine Wohnung"
+      - "Nur Teilzeitstellen"
+    answer: "Eine Einarbeitung"
+    explain: "« Wir bieten eine Einarbeitung von zwei Wochen mit einer erfahrenen Kollegin »."
+  - id: de-topic-b1-travail.q2
+    prompt: "Text 2: Welche Regel müssen alle Mitarbeiter beachten?"
+    options:
+      - "Sie müssen um 7 Uhr beginnen."
+      - "Sie dürfen keine Überstunden machen."
+      - "Sie dürfen nicht vor 19 Uhr gehen."
+      - "Sie müssen zwischen 10 und 15 Uhr im Büro sein."
+    answer: "Sie müssen zwischen 10 und 15 Uhr im Büro sein."
+    explain: "« In der Kernzeit von 10 bis 15 Uhr müssen aber alle im Büro sein »."
+  - id: de-topic-b1-travail.q3
+    prompt: "Text 3: In der Probezeit …"
+    options:
+      - "bekommt ein neuer Mitarbeiter keinen Urlaub."
+      - "gilt der Tarifvertrag noch nicht."
+      - "hat ein neuer Mitarbeiter die gleichen Rechte wie seine Kollegen."
+      - "kann man den Vertrag nicht beenden."
+    answer: "hat ein neuer Mitarbeiter die gleichen Rechte wie seine Kollegen."
+    explain: "« In der Probezeit hat ein neuer Mitarbeiter die gleichen Rechte wie seine Kollegen »."
+  - id: de-topic-b1-travail.q4
+    prompt: "Text 4: Was raten Experten Menschen, die den Beruf wechseln möchten?"
+    options:
+      - "Den Wechsel gut vorzubereiten"
+      - "Sofort zu kündigen"
+      - "In eine andere Stadt zu ziehen"
+      - "Auf eine Versetzung zu warten"
+    answer: "Den Wechsel gut vorzubereiten"
+    explain: "« Experten raten, den Wechsel gut vorzubereiten »."

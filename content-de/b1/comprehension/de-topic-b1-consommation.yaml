@@ -1,0 +1,77 @@
+id: de-topic-b1-consommation
+level: b1
+skill: reading
+exam: tcf
+topic: Konsum
+vocab: [de_einkauf, de_preisnachlass, de_rueckerstattung, de_verbraucher, de_kredit, de_dispokredit, de_ratenkredit, de_kreditrahmen, de_kontostand, de_beschwerde, de_beraten, de_ersetzen]
+title: "Kurztexte · Einkaufen und bezahlen"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Text 1 — Schild an der Kasse eines Schuhgeschäfts
+
+  Winterschlussverkauf: bis zu 50 % Preisnachlass auf alle Stiefel! Bitte beachten
+  Sie: Reduzierte Ware ist vom Umtausch ausgeschlossen, und eine Rückerstattung ist
+  nicht möglich. Probieren Sie die Schuhe deshalb
+  in Ruhe an, bevor Sie bezahlen. Unsere Verkäuferinnen helfen Ihnen gern, die
+  richtige Größe zu finden.
+
+  Text 2 — Brief einer Bank
+
+  Sehr geehrte Frau Petrović, Ihr Kontostand liegt seit dem 3. Februar bei minus
+  420 Euro. Damit haben Sie den Kreditrahmen Ihres Dispokredits überschritten. Bitte gleichen Sie das Konto
+  innerhalb von zehn Tagen aus. Gern beraten wir Sie in einem persönlichen Gespräch.
+  Rufen Sie uns an oder vereinbaren Sie online einen Termin.
+
+  Text 3 — Antwort einer Firma auf eine Beschwerde
+
+  Sehr geehrter Herr Wagner, vielen Dank für Ihre Nachricht. Es tut uns leid, dass
+  Ihr Staubsauger schon nach vier Monaten nicht mehr funktioniert. Da das Gerät noch
+  unter Gewährleistung steht, werden wir es kostenlos ersetzen. Bitte schicken Sie
+  es mit dem beiliegenden Paketschein an uns zurück.
+
+  Text 4 — Aus einem Artikel
+
+  „Jetzt kaufen, später bezahlen“: Immer mehr Onlineshops bieten diese Möglichkeit
+  an. Mit einem Klick ist der neue Fernseher bestellt, die Rechnung kommt erst in
+  30 Tagen. Für den Verbraucher ist ein solcher Einkauf bequem, aber im Grunde ist es
+  ein kleiner Ratenkredit. Die Verbraucherzentralen warnen jedoch vor diesem einfachen Kredit. Wer
+  mehrere solche Käufe macht, verliert schnell den Überblick, und bei einer
+  verspäteten Zahlung kommen hohe Gebühren dazu.
+questions:
+  - id: de-topic-b1-consommation.q1
+    prompt: "Text 1: Was kann man mit reduzierten Stiefeln machen, die nicht passen?"
+    options:
+      - "Man kann sie innerhalb von 14 Tagen zurückgeben."
+      - "Man kann sie gegen eine andere Größe umtauschen."
+      - "Man bekommt einen Gutschein."
+      - "Nichts: Reduzierte Ware wird nicht umgetauscht."
+    answer: "Nichts: Reduzierte Ware wird nicht umgetauscht."
+    explain: "« Reduzierte Ware ist vom Umtausch ausgeschlossen »."
+  - id: de-topic-b1-consommation.q2
+    prompt: "Text 2: Warum schreibt die Bank an Frau Petrović?"
+    options:
+      - "Ihr Konto ist zu stark im Minus."
+      - "Sie hat einen neuen Kredit bekommen."
+      - "Ihre Karte ist abgelaufen."
+      - "Die Bank schließt ihre Filiale."
+    answer: "Ihr Konto ist zu stark im Minus."
+    explain: "« Damit haben Sie den Kreditrahmen Ihres Dispokredits überschritten »."
+  - id: de-topic-b1-consommation.q3
+    prompt: "Text 3: Was wird die Firma tun?"
+    options:
+      - "Herrn Wagner das Geld zurückzahlen"
+      - "Den Staubsauger kostenlos ersetzen"
+      - "Einen Techniker zu Herrn Wagner schicken"
+      - "Die Reparatur in Rechnung stellen"
+    answer: "Den Staubsauger kostenlos ersetzen"
+    explain: "« werden wir es kostenlos ersetzen »."
+  - id: de-topic-b1-consommation.q4
+    prompt: "Text 4: Wovor warnen die Verbraucherzentralen?"
+    options:
+      - "Vor dem Einkaufen in Geschäften"
+      - "Vor zu teuren Fernsehern"
+      - "Vor dem einfachen Kredit beim Onlinekauf"
+      - "Vor Onlineshops ohne Rechnung"
+    answer: "Vor dem einfachen Kredit beim Onlinekauf"
+    explain: "« Die Verbraucherzentralen warnen jedoch vor diesem einfachen Kredit »."

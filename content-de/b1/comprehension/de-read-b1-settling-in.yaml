@@ -1,0 +1,57 @@
+id: de-read-b1-settling-in
+level: b1
+skill: reading
+title: "Gut ankommen im neuen Land"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Die ersten Wochen in einem neuen Land sind oft anstrengend. Gleich nach der
+  Ankunft muss man einiges erledigen: die Anmeldung beim Bürgeramt, ein Bankkonto
+  eröffnen und eine Wohnung finden. Ohne Anmeldung bekommt man keine
+  Steuer-Identifikationsnummer, und ohne sie ist es schwer, eine Arbeit anzufangen.
+
+  Viele Vereine und Beratungsstellen unterstützen die Neuankömmlinge. Sie helfen
+  kostenlos beim Ausfüllen der Formulare und erklären, welche Rechte man hat. In
+  manchen Städten gibt es auch Patenschaften: Eine Person, die schon lange hier
+  lebt, begleitet die Familie in den ersten Monaten.
+
+  Die Sprache bleibt der Schlüssel zur Integration. Im Integrationskurs lernt man
+  Deutsch und erfährt viel über das Leben in Deutschland. Wer die Sprache spricht,
+  findet leichter Arbeit und kommt mit den Nachbarn ins Gespräch.
+
+  Natürlich muss man sich gewöhnen an vieles: an das Wetter, an die Pünktlichkeit,
+  an die Ruhezeiten im Haus. Trotzdem sagen die meisten Einwanderer nach einigen
+  Monaten, dass sie sich wohler fühlen und ihre Stadt besser kennen.
+questions:
+  - id: de-read-b1-settling-in.q1
+    prompt: "Was muss man gleich nach der Ankunft erledigen?"
+    options:
+      - "Sich anmelden, ein Bankkonto eröffnen und eine Wohnung finden"
+      - "Einen Integrationskurs abschließen"
+      - "Eine Patenschaft übernehmen"
+    answer: "Sich anmelden, ein Bankkonto eröffnen und eine Wohnung finden"
+    explain: "« die Anmeldung beim Bürgeramt, ein Bankkonto eröffnen und eine Wohnung finden »."
+  - id: de-read-b1-settling-in.q2
+    prompt: "Wie helfen Vereine und Beratungsstellen den Neuankömmlingen?"
+    options:
+      - "Sie bezahlen die erste Miete."
+      - "Sie suchen eine Arbeit für sie."
+      - "Sie helfen kostenlos bei Formularen und erklären ihre Rechte."
+    answer: "Sie helfen kostenlos bei Formularen und erklären ihre Rechte."
+    explain: "« Sie helfen kostenlos beim Ausfüllen der Formulare und erklären, welche Rechte man hat »."
+  - id: de-read-b1-settling-in.q3
+    prompt: "Warum ist die Sprache so wichtig?"
+    options:
+      - "Sie ist Pflicht für jede Anmeldung."
+      - "Man findet leichter Arbeit und spricht mit den Nachbarn."
+      - "Ohne Sprache bekommt man kein Bankkonto."
+    answer: "Man findet leichter Arbeit und spricht mit den Nachbarn."
+    explain: "« Wer die Sprache spricht, findet leichter Arbeit und kommt mit den Nachbarn ins Gespräch »."
+  - id: de-read-b1-settling-in.q4
+    prompt: "Wie fühlen sich die meisten Einwanderer nach einigen Monaten?"
+    options:
+      - "Sie möchten zurück in ihr Herkunftsland."
+      - "Sie haben sich noch an nichts gewöhnt."
+      - "Sie fühlen sich wohler und kennen ihre Stadt besser."
+    answer: "Sie fühlen sich wohler und kennen ihre Stadt besser."
+    explain: "« dass sie sich wohler fühlen und ihre Stadt besser kennen »."

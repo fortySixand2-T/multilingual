@@ -1185,3 +1185,5 @@
 - [2026-11-30] Modified: content-de/b1/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 65 hand-checked B1 IPA entries (loans, prefix stress, -in feminines, garbled Wiktionary rows)
 - [2026-11-30] Modified: content-de/b2/writing/{health-letter,ecology,work} — target_vocab ids that collide with B1 swapped (rettungsdienst, erneuerbare_energien, ressourcenschonung, wertschaetzung)
+- [2026-11-30] Created: content-de/b1/comprehension/de-read-b1-*.yaml (30 files) — German B1 reading sets mirroring the French B1 reading sets, set in Germany; cover every card of 13 B1 decks
+- [2026-11-30] Created: content-de/b1/comprehension/de-topic-b1-*.yaml (6 files) — German B1 short-text topic sets (4 options, topic + vocab deck from the text)

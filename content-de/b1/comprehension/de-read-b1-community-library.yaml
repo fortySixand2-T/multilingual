@@ -1,0 +1,53 @@
+id: de-read-b1-community-library
+level: b1
+skill: reading
+title: "Die Stadtteilbibliothek"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Die Stadtteilbibliothek Lindenau ist von Dienstag bis Samstag geöffnet, am Montag
+  bleibt sie geschlossen. Für die Anmeldung brauchen Sie einen Ausweis und eine
+  Meldebescheinigung mit Ihrer Adresse. Der Bibliotheksausweis kostet 12 Euro im
+  Jahr; für Kinder, Schüler und Studierende ist er kostenlos. Sie können bis zu fünf
+  Medien gleichzeitig ausleihen, jeweils für drei Wochen. Bücher aller Art,
+  Zeitschriften, Filme und Spiele stehen bereit.
+
+  Im ersten Stock gibt es ruhige Lernplätze für alle, die sich auf eine Prüfung
+  vorbereiten, egal in welchem Fach. Jeden Mittwoch beginnt um 17 Uhr eine neue
+  Folge unserer Veranstaltungsreihe „Bildung für alle“, mit kostenlosen Vorträgen.
+
+  Neu seit diesem Jahr: Sie können ein Buch im Internet reservieren und es dann
+  hier abholen. Wir legen es drei Tage für Sie zurück.
+questions:
+  - id: de-read-b1-community-library.q1
+    prompt: "An welchem Tag ist die Bibliothek geschlossen?"
+    options:
+      - "Am Montag"
+      - "Am Mittwoch"
+      - "Am Samstag"
+    answer: "Am Montag"
+    explain: "« am Montag bleibt sie geschlossen »."
+  - id: de-read-b1-community-library.q2
+    prompt: "Was braucht man für die Anmeldung?"
+    options:
+      - "Ein Foto und 12 Euro in bar"
+      - "Einen Ausweis und eine Meldebescheinigung"
+      - "Einen Studierendenausweis"
+    answer: "Einen Ausweis und eine Meldebescheinigung"
+    explain: "« Für die Anmeldung brauchen Sie einen Ausweis und eine Meldebescheinigung mit Ihrer Adresse »."
+  - id: de-read-b1-community-library.q3
+    prompt: "Wie viele Medien kann man ausleihen, und wie lange?"
+    options:
+      - "Drei Medien für fünf Wochen"
+      - "So viele man will, für einen Monat"
+      - "Bis zu fünf Medien für drei Wochen"
+    answer: "Bis zu fünf Medien für drei Wochen"
+    explain: "« Sie können bis zu fünf Medien gleichzeitig ausleihen, jeweils für drei Wochen »."
+  - id: de-read-b1-community-library.q4
+    prompt: "Was ist seit diesem Jahr möglich?"
+    options:
+      - "Ein Buch im Internet reservieren und in der Bibliothek abholen"
+      - "Bücher per Post nach Hause bekommen"
+      - "Am Montag Bücher zurückgeben"
+    answer: "Ein Buch im Internet reservieren und in der Bibliothek abholen"
+    explain: "« Sie können ein Buch im Internet reservieren und es dann hier abholen »."

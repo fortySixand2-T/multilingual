@@ -1,0 +1,63 @@
+id: de-read-b1-comprendre-son-dossier
+level: b1
+skill: reading
+title: "Den eigenen Antrag verstehen"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Wer in Deutschland einen Aufenthaltstitel beantragt, bekommt Briefe voller
+  schwieriger Wörter. Hier erklären wir die wichtigsten.
+
+  Zuerst prüft die Ausländerbehörde die Zulässigkeit: Ist das Formular vollständig,
+  ist die Bearbeitungsgebühr bezahlt? Sie müssen dem Antrag alle Unterlagen
+  beifügen, also Ihren Pass, zwei biometrische Fotos und manchmal ein
+  Führungszeugnis. Erst danach geht es um den Anspruch: Erfüllen Sie die
+  Bedingungen für diese Aufenthaltserlaubnis? Ein vollständiger Antrag bedeutet
+  also noch keine Zusage.
+
+  Als Fachkraft brauchen Sie oft die Anerkennung Ihres Berufsabschlusses. Die
+  Prüfung der Gleichwertigkeit dauert mehrere Monate. Deshalb sollten Sie sie früh
+  beantragen, am besten schon vor der Einreise.
+
+  Achten Sie auf das Ablaufdatum Ihres Titels. Die Verlängerung müssen Sie vorher
+  beantragen, niemals danach, sonst riskieren Sie Probleme mit Ihrem
+  Aufenthaltsstatus und mit Ihrer Arbeit. Beim Termin nimmt man auch Ihre
+  Fingerabdrücke.
+
+  Die Bearbeitungszeit auf der Webseite der Behörde ist ein Durchschnitt, kein
+  Versprechen. Und wenn ein Bescheid eine Ablehnung enthält, lesen Sie die
+  Begründung genau: Oft fehlt nur ein Dokument. Lassen Sie sich dann schnell
+  beraten, denn gegen einen Bescheid kann man sich nur innerhalb einer Frist wehren.
+questions:
+  - id: de-read-b1-comprendre-son-dossier.q1
+    prompt: "Welchen Unterschied macht der Text zwischen Zulässigkeit und Anspruch?"
+    options:
+      - "Die Zulässigkeit betrifft die Familie, der Anspruch die Arbeit."
+      - "Die Zulässigkeit prüft, ob der Antrag vollständig ist, der Anspruch, ob man die Bedingungen erfüllt."
+      - "Beide Wörter bedeuten dasselbe."
+    answer: "Die Zulässigkeit prüft, ob der Antrag vollständig ist, der Anspruch, ob man die Bedingungen erfüllt."
+    explain: "« Ist das Formular vollständig » … « Erst danach geht es um den Anspruch: Erfüllen Sie die Bedingungen für diese Aufenthaltserlaubnis? »"
+  - id: de-read-b1-comprendre-son-dossier.q2
+    prompt: "Warum sollte man die Anerkennung des Berufsabschlusses früh beantragen?"
+    options:
+      - "Weil die Prüfung mehrere Monate dauert"
+      - "Weil sie nach der Einreise teurer wird"
+      - "Weil man ohne sie keinen Pass bekommt"
+    answer: "Weil die Prüfung mehrere Monate dauert"
+    explain: "« Die Prüfung der Gleichwertigkeit dauert mehrere Monate »."
+  - id: de-read-b1-comprendre-son-dossier.q3
+    prompt: "Wann muss man die Verlängerung des Aufenthaltstitels beantragen?"
+    options:
+      - "Genau am Ablaufdatum"
+      - "Einen Monat nach dem Ablaufdatum"
+      - "Vor dem Ablaufdatum, niemals danach"
+    answer: "Vor dem Ablaufdatum, niemals danach"
+    explain: "« Die Verlängerung müssen Sie vorher beantragen, niemals danach »."
+  - id: de-read-b1-comprendre-son-dossier.q4
+    prompt: "Was sagt der Text über die Bearbeitungszeit auf der Webseite?"
+    options:
+      - "Sie ist ein Durchschnitt, kein Versprechen."
+      - "Sie ist für alle Anträge garantiert."
+      - "Sie gilt nur für Fachkräfte."
+    answer: "Sie ist ein Durchschnitt, kein Versprechen."
+    explain: "« Die Bearbeitungszeit auf der Webseite der Behörde ist ein Durchschnitt, kein Versprechen »."

@@ -1,0 +1,61 @@
+id: de-read-b1-city-or-country
+level: b1
+skill: reading
+title: "Raus aufs Land?"
+time_limit_seconds: 330
+pass_threshold: 0.6
+passage: |
+  Jedes Jahr verlassen Tausende Menschen die Großstadt, um aufs Land zu ziehen. Sie
+  sind müde vom Lärm, von der Verschmutzung der Luft und von den hohen Mieten. Sie
+  träumen von Platz, Ruhe und einem Leben näher an der Natur. Das Homeoffice hat
+  diese Entscheidung für viele möglich gemacht: Man kann heute weit weg vom Büro
+  wohnen. Auf dem Land sind die Häuser oft größer und billiger, und die
+  Nachbarschaft ist herzlicher.
+
+  Trotzdem ist nicht alles so einfach. Geschäfte, Schulen und Ärzte sind manchmal
+  weit entfernt, und der Bus fährt nur zweimal am Tag. Ohne Auto wird das Leben
+  schnell kompliziert. Manche vermissen auch das Leben in der Stadt, die Kinos und
+  die Cafés. Nach einigen Monaten kehrt ein Teil der neuen Bewohner zurück. Für die
+  anderen dagegen ist der Umzug genau das Richtige. Es hängt also davon ab, was
+  jeder wirklich sucht.
+questions:
+  - id: de-read-b1-city-or-country.q1
+    prompt: "Worum geht es in diesem Text vor allem?"
+    options:
+      - "Um den Bau neuer Städte"
+      - "Um die Vor- und Nachteile eines Lebens auf dem Land"
+      - "Um die Benzinpreise auf dem Land"
+    answer: "Um die Vor- und Nachteile eines Lebens auf dem Land"
+    explain: "Der Text nennt das Positive (Ruhe, Platz, Natur) und das Negative (lange Wege, wenig Busse) eines Umzugs aufs Land."
+  - id: de-read-b1-city-or-country.q2
+    prompt: "Warum hat das Homeoffice diese Entscheidung leichter gemacht?"
+    options:
+      - "Weil man heute weit weg vom Büro wohnen kann"
+      - "Weil Firmen den Umzug bezahlen"
+      - "Weil es auf dem Land schnelleres Internet gibt"
+    answer: "Weil man heute weit weg vom Büro wohnen kann"
+    explain: "« Man kann heute weit weg vom Büro wohnen »."
+  - id: de-read-b1-city-or-country.q3
+    prompt: "Warum braucht man auf dem Land oft ein Auto?"
+    options:
+      - "Weil die Straßen besser sind"
+      - "Weil das Fahrrad verboten ist"
+      - "Weil Geschäfte, Schulen und Ärzte weit weg sind und selten ein Bus fährt"
+    answer: "Weil Geschäfte, Schulen und Ärzte weit weg sind und selten ein Bus fährt"
+    explain: "« Geschäfte, Schulen und Ärzte sind manchmal weit entfernt, und der Bus fährt nur zweimal am Tag »."
+  - id: de-read-b1-city-or-country.q4
+    prompt: "Was bedeutet es, dass „ein Teil der neuen Bewohner zurückkehrt“?"
+    options:
+      - "Das Leben auf dem Land passt nicht zu jedem."
+      - "Die Häuser auf dem Land sind zu teuer."
+      - "Die Nachbarn sind unfreundlich."
+    answer: "Das Leben auf dem Land passt nicht zu jedem."
+    explain: "Wer zurück in die Stadt zieht, hat auf dem Land nicht das gefunden, was er gesucht hat."
+  - id: de-read-b1-city-or-country.q5
+    prompt: "Zu welchem Schluss kommt der Text?"
+    options:
+      - "Jeder sollte aufs Land ziehen."
+      - "Die Stadt ist immer besser."
+      - "Die richtige Wahl hängt davon ab, was jeder sucht."
+    answer: "Die richtige Wahl hängt davon ab, was jeder sucht."
+    explain: "« Es hängt also davon ab, was jeder wirklich sucht »."

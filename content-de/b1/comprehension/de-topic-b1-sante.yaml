@@ -1,0 +1,75 @@
+id: de-topic-b1-sante
+level: b1
+skill: reading
+exam: tcf
+topic: Gesundheit
+vocab: [de_sprechstunde, de_krankenkasse, de_gesundheitskarte, de_impfung, de_antibiotikum, de_dosierung, de_nebenwirkung, de_befund, de_roentgenaufnahme, de_gutartig, de_operation, de_nachsorge, de_notaufnahme, de_empfehlen]
+title: "Kurztexte · Gesund werden"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Text 1 — Plakat in der Hausarztpraxis
+
+  Grippeimpfung ab dem 1. Oktober! Die Impfung ist kostenlos für alle Personen ab
+  60 Jahren, für Schwangere und für chronisch Kranke: Die Krankenkasse übernimmt die Kosten. Sie brauchen nur Ihre
+  Gesundheitskarte. Ein Termin ist nicht nötig: Kommen Sie einfach in die
+  Sprechstunde am Dienstag oder Donnerstag.
+
+  Text 2 — Aus einem Beipackzettel
+
+  Nehmen Sie das Antibiotikum zweimal täglich nach dem Essen, sieben Tage lang.
+  Ändern Sie die Dosierung nicht selbst. Wenn Sie sich nach drei Tagen besser
+  fühlen, nehmen Sie das Medikament trotzdem weiter bis zum Ende. Bei einer
+  Nebenwirkung wie Hautausschlag oder starkem Durchfall fragen Sie sofort Ihren Arzt.
+
+  Text 3 — Brief aus der Facharztpraxis
+
+  Sehr geehrte Frau Yilmaz, wir haben den Befund Ihrer Röntgenaufnahme erhalten. Der
+  kleine Knoten ist gutartig, eine Operation ist nicht nötig. Zur Nachsorge möchten
+  wir Sie in drei Monaten noch einmal sehen. Bitte vereinbaren Sie dafür telefonisch
+  einen Termin.
+
+  Text 4 — Aus einer Zeitung
+
+  Viele Menschen gehen am Wochenende mit Fieber oder Rückenschmerzen direkt in die
+  Notaufnahme. Dort warten sie dann stundenlang, weil schwere Fälle zuerst
+  drankommen. Ärzte empfehlen deshalb, zuerst die Nummer 116 117 anzurufen, den
+  ärztlichen Bereitschaftsdienst. Er sagt Ihnen, welche Praxis geöffnet ist. So
+  sinkt die Wartezeit in der Notaufnahme für alle.
+questions:
+  - id: de-topic-b1-sante.q1
+    prompt: "Text 1: Wer kann sich ohne eigene Kosten impfen lassen?"
+    options:
+      - "Alle Patienten der Praxis"
+      - "Nur Kinder"
+      - "Personen ab 60 Jahren"
+      - "Nur Patienten mit Termin"
+    answer: "Personen ab 60 Jahren"
+    explain: "« Die Impfung ist kostenlos für alle Personen ab 60 Jahren, für Schwangere und für chronisch Kranke »."
+  - id: de-topic-b1-sante.q2
+    prompt: "Text 2: Was soll der Patient tun, wenn er sich nach drei Tagen besser fühlt?"
+    options:
+      - "Das Medikament weiter bis zum Ende nehmen"
+      - "Das Medikament sofort absetzen"
+      - "Die Dosierung halbieren"
+      - "Den Arzt anrufen"
+    answer: "Das Medikament weiter bis zum Ende nehmen"
+    explain: "« nehmen Sie das Medikament trotzdem weiter bis zum Ende »."
+  - id: de-topic-b1-sante.q3
+    prompt: "Text 3: Was soll Frau Yilmaz tun?"
+    options:
+      - "Sich auf eine Operation vorbereiten"
+      - "Eine neue Röntgenaufnahme machen lassen"
+      - "Zu ihrem Hausarzt gehen"
+      - "Einen Termin zur Nachsorge in drei Monaten vereinbaren"
+    answer: "Einen Termin zur Nachsorge in drei Monaten vereinbaren"
+    explain: "« Zur Nachsorge möchten wir Sie in drei Monaten noch einmal sehen. Bitte vereinbaren Sie dafür telefonisch einen Termin »."
+  - id: de-topic-b1-sante.q4
+    prompt: "Text 4: Warum empfehlen Ärzte, zuerst die 116 117 anzurufen?"
+    options:
+      - "Weil die Notaufnahme am Wochenende geschlossen ist"
+      - "Damit die Wartezeit in der Notaufnahme sinkt"
+      - "Weil der Anruf Geld spart"
+      - "Damit ein Krankenwagen kommt"
+    answer: "Damit die Wartezeit in der Notaufnahme sinkt"
+    explain: "« So sinkt die Wartezeit in der Notaufnahme für alle »."

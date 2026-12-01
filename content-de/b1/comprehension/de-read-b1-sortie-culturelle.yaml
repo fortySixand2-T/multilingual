@@ -1,0 +1,61 @@
+id: de-read-b1-sortie-culturelle
+level: b1
+skill: reading
+title: "Kultur für wenig Geld"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Kultur muss nicht teuer sein. Viele Theater verkaufen an der Theaterkasse
+  günstige Karten für eine offene Probe. Das lohnt sich: Man sieht die Schauspieler
+  auf der Bühne arbeiten, Fehler machen und eine Szene noch einmal beginnen.
+  Manchmal unterbricht der Regisseur und erklärt, was er möchte. So versteht das
+  Publikum das Theaterstück viel besser.
+
+  Im Sommer sind viele Konzerte im Park kostenlos: ein Orchester, ein Sänger, ein
+  bekanntes Lied. Wer selbst ein Instrument spielt, hört dabei Dinge, die anderen
+  nicht auffallen.
+
+  Im Herbst öffnen Künstler in vielen Städten ihr Atelier. Die Galerie zeigt die
+  fertigen Bilder, im Atelier sieht man die Arbeit. Haben Sie keine Angst, Fragen zu
+  stellen, zum Beispiel: Warum ist diese Leinwand unvollendet geblieben? Die Antwort
+  ist oft spannender als das Bild.
+
+  In der Stadtbibliothek leiht man kostenlos einen Roman oder einen Band Lyrik aus.
+  Achten Sie beim Lesen weniger auf die Handlung als darauf, wie sich eine Figur
+  verändert. Und wer Kino mag: Manchmal sucht eine Firma Statisten für Dreharbeiten
+  in der Stadt. Ein Tipp zum Schluss: Lesen Sie die Kritik erst nach der
+  Vorstellung, nicht vorher. Und Tanz? Viele Tanzschulen bieten eine kostenlose
+  Probestunde an.
+questions:
+  - id: de-read-b1-sortie-culturelle.q1
+    prompt: "Warum lohnt es sich laut Text, eine offene Probe zu besuchen?"
+    options:
+      - "Die Schauspieler geben danach Autogramme."
+      - "Man sieht die Schauspieler arbeiten, Fehler machen und neu beginnen."
+      - "Die Karten sind teurer, aber die Plätze besser."
+    answer: "Man sieht die Schauspieler arbeiten, Fehler machen und neu beginnen."
+    explain: "« Man sieht die Schauspieler auf der Bühne arbeiten, Fehler machen und eine Szene noch einmal beginnen »."
+  - id: de-read-b1-sortie-culturelle.q2
+    prompt: "Welchen Vorteil haben Menschen, die selbst ein Instrument spielen?"
+    options:
+      - "Sie hören Dinge, die anderen nicht auffallen."
+      - "Sie dürfen im Orchester mitspielen."
+      - "Sie bekommen günstigere Karten."
+    answer: "Sie hören Dinge, die anderen nicht auffallen."
+    explain: "« Wer selbst ein Instrument spielt, hört dabei Dinge, die anderen nicht auffallen »."
+  - id: de-read-b1-sortie-culturelle.q3
+    prompt: "Was empfiehlt der Text in einem offenen Atelier?"
+    options:
+      - "Ein Bild zu kaufen"
+      - "Keine Fragen zu stellen, um nicht zu stören"
+      - "Zu fragen, warum eine Leinwand unvollendet geblieben ist"
+    answer: "Zu fragen, warum eine Leinwand unvollendet geblieben ist"
+    explain: "« Warum ist diese Leinwand unvollendet geblieben? »"
+  - id: de-read-b1-sortie-culturelle.q4
+    prompt: "Worauf soll man beim Lesen eines Romans vor allem achten?"
+    options:
+      - "Darauf, wie sich eine Figur verändert"
+      - "Auf die Handlung"
+      - "Auf die Kritik in der Zeitung"
+    answer: "Darauf, wie sich eine Figur verändert"
+    explain: "« Achten Sie beim Lesen weniger auf die Handlung als darauf, wie sich eine Figur verändert »."
