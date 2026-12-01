@@ -1,0 +1,126 @@
+- id: de_kuenstliche_intelligenz
+  de: "die künstliche Intelligenz"
+  en: "artificial intelligence"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_digitalisierung
+  de: "die Digitalisierung"
+  en: "digitalisation"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_datensatz
+  de: "der Datensatz"
+  en: "data set, record"
+  gender: m
+  pos: noun
+  tags: ["science"]
+
+- id: de_algorithmus
+  de: "der Algorithmus"
+  en: "algorithm"
+  gender: m
+  pos: noun
+  tags: ["science"]
+
+- id: de_innovation
+  de: "die Innovation"
+  en: "innovation"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_vernetztes_geraet
+  de: "das vernetzte Gerät"
+  en: "connected device"
+  gender: n
+  pos: noun
+  tags: ["science"]
+
+- id: de_cybersicherheit
+  de: "die Cybersicherheit"
+  en: "cybersecurity"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_privatsphaere
+  de: "die Privatsphäre"
+  en: "privacy"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_ethik
+  de: "die Ethik"
+  en: "ethics"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_automatisierung
+  de: "die Automatisierung"
+  en: "automation"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_software
+  de: "die Software"
+  en: "software"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_nutzer
+  de: "der Nutzer"
+  en: "user"
+  gender: mf
+  fem: "die Nutzerin"
+  pos: noun
+  tags: ["science"]
+
+- id: de_entdeckung
+  de: "die Entdeckung"
+  en: "discovery"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_versuchsreihe
+  de: "die Versuchsreihe"
+  en: "series of experiments"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_zuverlaessigkeit
+  de: "die Zuverlässigkeit"
+  en: "reliability"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_abhaengigkeit
+  de: "die Abhängigkeit"
+  en: "dependence"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_robotik
+  de: "die Robotik"
+  en: "robotics"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_ueberwachung
+  de: "die Überwachung"
+  en: "surveillance"
+  gender: f
+  pos: noun
+  tags: ["science"]

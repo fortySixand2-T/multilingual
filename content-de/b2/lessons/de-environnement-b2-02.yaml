@@ -1,0 +1,46 @@
+id: de-environnement-b2-02
+title: "Pollution & the present participle"
+grammar_point: "Partizip I as an adjective: das fortschreitende Artensterben"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_pestizid, de_ueberkonsum, de_ressourcenschonung, de_artensterben, de_verursacher, de_aktivismus]
+pass_threshold: 8.0
+exercises:
+  - id: de-environnement-b2-02.e1
+    type: mcq
+    prompt: "“Das ___ Artensterben beunruhigt die Forscher.” (the advancing extinction of species)"
+    options: ["fortschreitende", "fortgeschritten", "fortschreiten"]
+    answer: "fortschreitende"
+    explain: "Partizip I = infinitive + d, declined like an adjective: das fortschreitende Artensterben."
+
+  - id: de-environnement-b2-02.e2
+    type: translate
+    prompt: "Translate: “the growing overconsumption”"
+    answer: "der wachsende Überkonsum"
+    accept: ["der steigende Überkonsum"]
+
+  - id: de-environnement-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/pestizid-de.mp3
+    answer: "Pestizid"
+    prompt: "Type the word you hear."
+
+  - id: de-environnement-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The polluter bears the costs.”"
+    tokens: ["Der", "Verursacher", "trägt", "die", "Kosten", "tragen", "den"]
+    answer: ["Der", "Verursacher", "trägt", "die", "Kosten"]
+
+  - id: de-environnement-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Ressourcenschonung", "conserving resources, restraint"]
+      - ["das Pestizid", "pesticide"]
+      - ["der Überkonsum", "overconsumption"]
+
+  - id: de-environnement-b2-02.e6
+    type: mcq
+    prompt: "“der stark ___ Aktivismus junger Menschen” (the fast-growing activism of young people)"
+    options: ["wachsende", "gewachsen", "wachsend"]
+    answer: "wachsende"
+    explain: "After der, the Partizip I takes the weak ending -e: der wachsende Aktivismus."

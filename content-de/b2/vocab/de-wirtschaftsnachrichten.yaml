@@ -1,0 +1,226 @@
+- id: de_konzern
+  de: "der Konzern"
+  en: "group, corporation"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_branche
+  de: "die Branche"
+  en: "sector, industry"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_gewinn
+  de: "der Gewinn"
+  en: "profit"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_anstieg
+  de: "der Anstieg"
+  en: "rise, increase"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_rueckgang
+  de: "der Rückgang"
+  en: "fall, decrease"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_umsatz
+  de: "der Umsatz"
+  en: "sales, turnover"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_kennzahl
+  de: "die Kennzahl"
+  en: "(key) figure, indicator"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_quote
+  de: "die Quote"
+  en: "rate (e.g. unemployment rate)"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_wert
+  de: "der Wert"
+  en: "value"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_bericht
+  de: "der Bericht"
+  en: "report"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_herstellung
+  de: "die Herstellung"
+  en: "production, manufacturing"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_unternehmensgruppe
+  de: "die Unternehmensgruppe"
+  en: "group (of companies)"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_anteil
+  de: "der Anteil"
+  en: "share, portion"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_mitgliedstaat
+  de: "der Mitgliedstaat"
+  en: "member state (country)"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_weltmarkt
+  de: "der Weltmarkt"
+  en: "world market"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_lage
+  de: "die Lage"
+  en: "situation, position"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_streitfrage
+  de: "die Streitfrage"
+  en: "(disputed) question, issue"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_fallbeispiel
+  de: "das Fallbeispiel"
+  en: "case study, example"
+  gender: n
+  pos: noun
+  tags: ["news"]
+
+- id: de_auswirkung
+  de: "die Auswirkung"
+  en: "effect, impact"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_einzelfall
+  de: "der Einzelfall"
+  en: "individual case"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_begriff
+  de: "der Begriff"
+  en: "term, concept"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_beginn
+  de: "der Beginn"
+  en: "beginning, start"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_beweggrund
+  de: "der Beweggrund"
+  en: "motive, reason"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_anzahl
+  de: "die Anzahl"
+  en: "number, quantity"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_schlusspunkt
+  de: "der Schlusspunkt"
+  en: "end, end point"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_aktie
+  de: "die Aktie"
+  en: "share (stock)"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_produktqualitaet
+  de: "die Produktqualität"
+  en: "(product) quality"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_zeitpunkt
+  de: "der Zeitpunkt"
+  en: "moment, point in time"
+  gender: m
+  pos: noun
+  tags: ["news"]
+
+- id: de_dienstleistung
+  de: "die Dienstleistung"
+  en: "service"
+  gender: f
+  pos: noun
+  tags: ["news"]
+
+- id: de_wirtschaftlich
+  de: "wirtschaftlich"
+  en: "economic"
+  pos: adjective
+  tags: ["news"]
+
+- id: de_politisch
+  de: "politisch"
+  en: "political"
+  pos: adjective
+  tags: ["news"]
+
+- id: de_insbesondere
+  de: "insbesondere"
+  en: "notably, in particular"
+  pos: adverb
+  tags: ["news"]
+
+- id: de_gleichwohl
+  de: "gleichwohl"
+  en: "however, nevertheless"
+  pos: adverb
+  tags: ["news"]

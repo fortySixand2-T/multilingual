@@ -1,0 +1,39 @@
+id: de-societe-b2-02
+title: "Protest & the passive voice"
+grammar_point: "the passive with von (agent) and durch (means)"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [de_aktivist, de_demonstration, de_oeffentliche_meinung, de_medien, de_influencer, de_toleranz]
+pass_threshold: 8.0
+exercises:
+  - id: de-societe-b2-02.e1
+    type: mcq
+    prompt: "“Die Demonstration wurde ___ einer Aktivistin organisiert.”"
+    options: ["von", "durch", "mit"]
+    answer: "von"
+    explain: "In the passive, the person who acts follows von + Dativ; a means or cause follows durch."
+
+  - id: de-societe-b2-02.e2
+    type: translate
+    prompt: "Translate: “Public opinion is influenced by the media.”"
+    answer: "Die öffentliche Meinung wird von den Medien beeinflusst."
+    accept: ["Die öffentliche Meinung wird durch die Medien beeinflusst."]
+
+  - id: de-societe-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/toleranz-de.mp3
+    answer: "Toleranz"
+    prompt: "Type the word you hear."
+
+  - id: de-societe-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The post was shared by an influencer.”"
+    tokens: ["Der", "Beitrag", "wurde", "von", "einem", "Influencer", "geteilt", "wird", "durch"]
+    answer: ["Der", "Beitrag", "wurde", "von", "einem", "Influencer", "geteilt"]
+
+  - id: de-societe-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Aktivist", "activist"]
+      - ["die Demonstration", "demonstration, protest"]
+      - ["die öffentliche Meinung", "public opinion"]

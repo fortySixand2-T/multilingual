@@ -1,0 +1,45 @@
+id: de-politique-b2-02
+title: "Elections & “so sehr … auch”"
+grammar_point: "concession: so sehr … auch (however much)"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_grundfreiheit, de_bundestagswahl, de_abstimmung, de_abgeordnete, de_mandat, de_korruption]
+pass_threshold: 8.0
+exercises:
+  - id: de-politique-b2-02.e1
+    type: mcq
+    prompt: "“So sehr sich die Abgeordnete ___ bemüht, sie verliert ihr Mandat.”"
+    options: ["auch", "noch", "doch"]
+    answer: "auch"
+    explain: "so sehr … auch = however much; the verb goes to the end of that clause, the main clause keeps normal order."
+
+  - id: de-politique-b2-02.e2
+    type: translate
+    prompt: "Translate: “the federal election”"
+    answer: "die Bundestagswahl"
+    accept: ["Bundestagswahl"]
+
+  - id: de-politique-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/korruption-de.mp3
+    answer: "Korruption"
+    prompt: "Type the word you hear."
+
+  - id: de-politique-b2-02.e4
+    type: word_bank
+    prompt: "Build: “However hard he tries, the vote is lost.”"
+    tokens: ["So", "sehr", "er", "sich", "auch", "bemüht,", "die", "Abstimmung", "ist", "verloren", "noch", "wird"]
+    answer: ["So", "sehr", "er", "sich", "auch", "bemüht,", "die", "Abstimmung", "ist", "verloren"]
+
+  - id: de-politique-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Grundfreiheit", "fundamental freedom"]
+      - ["die Bundestagswahl", "federal election"]
+      - ["die Abstimmung", "vote, ballot"]
+
+  - id: de-politique-b2-02.e6
+    type: word_bank
+    prompt: "Build: “Freedom of the press is a fundamental freedom.”"
+    tokens: ["Pressefreiheit", "ist", "eine", "Grundfreiheit", "ein", "sind"]
+    answer: ["Pressefreiheit", "ist", "eine", "Grundfreiheit"]

@@ -1,0 +1,140 @@
+- id: de_berufsethik
+  de: "die Berufsethik"
+  en: "professional ethics"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_blattlinie
+  de: "die Blattlinie"
+  en: "editorial line"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_redaktion
+  de: "die Redaktion"
+  en: "newsroom, editorial team"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_titelseite
+  de: "die Titelseite"
+  en: "front page"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_leitartikel
+  de: "der Leitartikel"
+  en: "editorial, leading article"
+  gender: m
+  pos: noun
+  tags: ["media"]
+
+- id: de_kolumne
+  de: "die Kolumne"
+  en: "column"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_recherche
+  de: "die Recherche"
+  en: "investigation, research"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_faktencheck
+  de: "der Faktencheck"
+  en: "fact-check"
+  gender: m
+  pos: noun
+  tags: ["media"]
+
+- id: de_sensationsgier
+  de: "die Sensationsgier"
+  en: "sensationalism"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_berichterstattung
+  de: "die Berichterstattung"
+  en: "coverage, reporting"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_medienecho
+  de: "das Medienecho"
+  en: "press coverage, media response"
+  gender: n
+  pos: noun
+  tags: ["media"]
+
+- id: de_meinungsvielfalt
+  de: "die Meinungsvielfalt"
+  en: "pluralism, diversity of opinion"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_unabhaengigkeit
+  de: "die Unabhängigkeit"
+  en: "independence"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_abonnent
+  de: "der Abonnent"
+  en: "subscriber"
+  gender: mf
+  fem: "die Abonnentin"
+  pos: noun
+  tags: ["media"]
+
+- id: de_reichweite
+  de: "die Reichweite"
+  en: "reach, audience figures"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_viralitaet
+  de: "die Viralität"
+  en: "virality"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_polarisierung
+  de: "die Polarisierung"
+  en: "polarisation, divide"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_filterblase
+  de: "die Filterblase"
+  en: "filter bubble"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_abgleich
+  de: "der Abgleich"
+  en: "cross-check, comparison"
+  gender: m
+  pos: noun
+  tags: ["media"]
+
+- id: de_glaubwuerdigkeit
+  de: "die Glaubwürdigkeit"
+  en: "credibility"
+  gender: f
+  pos: noun
+  tags: ["media"]

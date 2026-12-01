@@ -1,0 +1,46 @@
+id: de-politique-b2-01
+title: "Democracy & concession"
+grammar_point: "concession: trotz + Genitiv (despite)"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_demokratie, de_justiz, de_gesetzentwurf, de_grundrecht, de_verfassungsgericht, de_gleichheit]
+pass_threshold: 8.0
+exercises:
+  - id: de-politique-b2-01.e1
+    type: mcq
+    prompt: "“___ der Kritik wurde der Gesetzentwurf angenommen.”"
+    options: ["Trotz", "Wegen", "Dank"]
+    answer: "Trotz"
+    explain: "trotz + Genitiv = despite: trotz der Kritik."
+
+  - id: de-politique-b2-01.e2
+    type: translate
+    prompt: "Translate: “Equality is a fundamental right.”"
+    answer: "Gleichheit ist ein Grundrecht."
+    accept: ["Die Gleichheit ist ein Grundrecht."]
+
+  - id: de-politique-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/demokratie-de.mp3
+    answer: "Demokratie"
+    prompt: "Type the word you hear."
+
+  - id: de-politique-b2-01.e4
+    type: word_bank
+    prompt: "Build: “The constitutional court protects the fundamental rights.”"
+    tokens: ["Das", "Verfassungsgericht", "schützt", "die", "Grundrechte", "schützen", "dem"]
+    answer: ["Das", "Verfassungsgericht", "schützt", "die", "Grundrechte"]
+
+  - id: de-politique-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Demokratie", "democracy"]
+      - ["die Justiz", "justice, judiciary"]
+      - ["der Gesetzentwurf", "bill (draft law)"]
+
+  - id: de-politique-b2-01.e6
+    type: mcq
+    prompt: "“Die Justiz bleibt ___ des politischen Drucks unabhängig.”"
+    options: ["trotz", "dank", "statt"]
+    answer: "trotz"
+    explain: "trotz des Drucks (Genitiv): the judiciary stays independent despite the pressure."

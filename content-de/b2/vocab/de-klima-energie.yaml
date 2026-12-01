@@ -1,0 +1,244 @@
+- id: de_kohleausstieg
+  de: "der Kohleausstieg"
+  en: "coal phase-out (energy transition)"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_klimawandel
+  de: "der Klimawandel"
+  en: "climate change"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_co2_fussabdruck
+  de: "der CO2-Fußabdruck"
+  en: "carbon footprint"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_erneuerbare_energien
+  de: "die erneuerbaren Energien"
+  en: "renewable energies (plural)"
+  pos: noun
+  tags: ["environment"]
+
+- id: de_zukunftsfaehigkeit
+  de: "die Zukunftsfähigkeit"
+  en: "sustainability, viability"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_abholzung
+  de: "die Abholzung"
+  en: "deforestation"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_pestizid
+  de: "das Pestizid"
+  en: "pesticide"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_ueberkonsum
+  de: "der Überkonsum"
+  en: "overconsumption"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_ressourcenschonung
+  de: "die Ressourcenschonung"
+  en: "conserving resources, restraint"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_artensterben
+  de: "das Artensterben"
+  en: "extinction of species"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_verursacher
+  de: "der Verursacher"
+  en: "polluter, party responsible"
+  gender: mf
+  fem: "die Verursacherin"
+  pos: noun
+  tags: ["environment"]
+
+- id: de_aktivismus
+  de: "der Aktivismus"
+  en: "activism"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_naturkatastrophe
+  de: "die Naturkatastrophe"
+  en: "natural disaster"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_duerre
+  de: "die Dürre"
+  en: "drought"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_ueberschwemmung
+  de: "die Überschwemmung"
+  en: "flood"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_fahrgemeinschaft
+  de: "die Fahrgemeinschaft"
+  en: "carpool"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_kompostierung
+  de: "die Kompostierung"
+  en: "composting"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_oekostrom
+  de: "der Ökostrom"
+  en: "green electricity"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_treibhausgas
+  de: "das Treibhausgas"
+  en: "greenhouse gas"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_klimaneutralitaet
+  de: "die Klimaneutralität"
+  en: "carbon neutrality"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_eindaemmung
+  de: "die Eindämmung"
+  en: "mitigation, containment"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_trinkwasser
+  de: "das Trinkwasser"
+  en: "drinking water"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_einzugsgebiet
+  de: "das Einzugsgebiet"
+  en: "catchment area, watershed"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_feuchtgebiet
+  de: "das Feuchtgebiet"
+  en: "wetland"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_schutzgebiet
+  de: "das Schutzgebiet"
+  en: "protected area"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_aufforstung
+  de: "die Aufforstung"
+  en: "reforestation"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_fossiler_brennstoff
+  de: "der fossile Brennstoff"
+  en: "fossil fuel"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_wasserkraft
+  de: "die Wasserkraft"
+  en: "hydroelectric power"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_windrad
+  de: "das Windrad"
+  en: "wind turbine"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_erdwaerme
+  de: "die Erdwärme"
+  en: "geothermal energy"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_pfand
+  de: "das Pfand"
+  en: "(bottle) deposit"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_muelldeponie
+  de: "die Mülldeponie"
+  en: "landfill"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_wiederverwertung
+  de: "die Wiederverwertung"
+  en: "recovery, reuse"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_hitzeinsel
+  de: "die Hitzeinsel"
+  en: "(urban) heat island"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_permafrost
+  de: "der Permafrost"
+  en: "permafrost"
+  gender: m
+  pos: noun
+  tags: ["environment"]

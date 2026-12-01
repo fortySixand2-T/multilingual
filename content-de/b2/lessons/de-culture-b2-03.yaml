@@ -1,0 +1,46 @@
+id: de-culture-b2-03
+title: "Cultural life — consequence & synthesis"
+grammar_point: "consequence: folglich, infolgedessen (verb in position 2)"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_malerei, de_festspiele, de_inszenierung, de_maezenatentum, de_denkmalpflege, de_verbreitung]
+pass_threshold: 8.0
+exercises:
+  - id: de-culture-b2-03.e1
+    type: mcq
+    prompt: "“Die Stadt hat kein Geld. ___ fallen die Festspiele aus.”"
+    options: ["Folglich", "Obwohl", "Weil"]
+    answer: "Folglich"
+    explain: "folglich = consequently; in position 1 it is followed directly by the verb: Folglich fallen …"
+
+  - id: de-culture-b2-03.e2
+    type: translate
+    prompt: "Translate: “The staging was a great success.”"
+    answer: "Die Inszenierung war ein großer Erfolg."
+    accept: ["Die Inszenierung war ein riesiger Erfolg."]
+
+  - id: de-culture-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/malerei-de.mp3
+    answer: "Malerei"
+    prompt: "Type the word you hear."
+
+  - id: de-culture-b2-03.e4
+    type: word_bank
+    prompt: "Build: “As a result, the preservation of monuments needs patronage.”"
+    tokens: ["Infolgedessen", "braucht", "die", "Denkmalpflege", "Mäzenatentum", "Infolge", "brauchen"]
+    answer: ["Infolgedessen", "braucht", "die", "Denkmalpflege", "Mäzenatentum"]
+
+  - id: de-culture-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Malerei", "painting"]
+      - ["die Festspiele", "festival (plural only)"]
+      - ["die Inszenierung", "staging, production"]
+
+  - id: de-culture-b2-03.e6
+    type: mcq
+    prompt: "“Das Internet beschleunigt die ___ von Kunst.” (the spread of art)"
+    options: ["Verbreitung", "Malerei", "Inszenierung"]
+    answer: "Verbreitung"
+    explain: "die Verbreitung = spread, dissemination (from verbreiten)."

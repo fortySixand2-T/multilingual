@@ -1,0 +1,75 @@
+id: de-verbes-b2-01
+title: "Verbs + preposition"
+grammar_point: "verbs with fixed prepositions and da-compounds: rechnen mit → damit"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [de_rechnen_mit, de_beruecksichtigen, de_bewaeltigen, de_verzichten_auf, de_beitragen_zu, de_fuehren_zu, de_achten_auf, de_zurueckgreifen_auf, de_stossen_auf, de_gelangen_zu, de_profitieren_von, de_auskommen_ohne, de_zeugen_von, de_fallen_unter, de_leiden_unter, de_ahnen, de_sich_orientieren_an, de_vorenthalten, de_ueberzeugen_von, de_sich_befassen_mit]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbes-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["bewältigen", "to cope with, to face"]
+      - ["beitragen zu", "to contribute to"]
+      - ["zurückgreifen auf", "to resort to, to fall back on"]
+      - ["stoßen auf", "to come up against"]
+      - ["gelangen zu", "to reach, to arrive at"]
+
+  - id: de-verbes-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["profitieren von", "to benefit from"]
+      - ["auskommen ohne", "to manage without"]
+      - ["zeugen von", "to testify to, to be evidence of"]
+      - ["fallen unter", "to fall under"]
+      - ["ahnen", "to suspect, to sense"]
+
+  - id: de-verbes-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["sich orientieren an", "to take one's lead from"]
+      - ["vorenthalten", "to withhold, to deprive of"]
+      - ["überzeugen von", "to convince of"]
+      - ["sich befassen mit", "to deal with, to take on"]
+      - ["rechnen mit", "to expect, to reckon with"]
+
+  - id: de-verbes-b2-01.e4
+    type: match_pairs
+    pairs:
+      - ["berücksichtigen", "to take into account"]
+      - ["verzichten auf", "to give up, to do without"]
+      - ["führen zu", "to lead to, to result in"]
+      - ["achten auf", "to pay attention to, to ensure"]
+      - ["leiden unter", "to suffer from"]
+
+  - id: de-verbes-b2-01.e5
+    type: mcq
+    prompt: "“Damit haben wir nicht gerechnet.” Which verb + preposition hides in „damit“?"
+    options: ["rechnen mit", "achten auf", "führen zu"]
+    answer: "rechnen mit"
+    explain: "da + preposition replaces a thing or a whole idea: rechnen mit → damit."
+
+  - id: de-verbes-b2-01.e6
+    type: mcq
+    prompt: "“Die Regierung verzichtet ___ neue Steuern.”"
+    options: ["auf", "an", "von"]
+    answer: "auf"
+    explain: "verzichten auf + Akkusativ = to do without, to give up."
+
+  - id: de-verbes-b2-01.e7
+    type: word_bank
+    prompt: "Build: “Many people suffer from the heat.”"
+    tokens: ["Viele", "Menschen", "leiden", "unter", "der", "Hitze", "an", "die"]
+    answer: ["Viele", "Menschen", "leiden", "unter", "der", "Hitze"]
+
+  - id: de-verbes-b2-01.e8
+    type: translate
+    prompt: "Translate: “That contributes to the solution.”"
+    answer: "Das trägt zur Lösung bei."
+    accept: ["Das trägt zu der Lösung bei."]
+
+  - id: de-verbes-b2-01.e9
+    type: listen_type
+    audio_ref: b2/audio/berucksichtigen-de.mp3
+    answer: "berücksichtigen"
+    prompt: "Type the word you hear."

@@ -1,0 +1,243 @@
+- id: de_globalisierung
+  de: "die Globalisierung"
+  en: "globalisation"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_wachstum
+  de: "das Wachstum"
+  en: "(economic) growth"
+  gender: n
+  pos: noun
+  tags: ["economy"]
+
+- id: de_ungleichheit
+  de: "die Ungleichheit"
+  en: "inequality"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_wettbewerb
+  de: "der Wettbewerb"
+  en: "competition"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_prekaere_beschaeftigung
+  de: "die prekäre Beschäftigung"
+  en: "precarious employment"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_handel
+  de: "der Handel"
+  en: "trade, commerce"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_investition
+  de: "die Investition"
+  en: "investment"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_reichtum
+  de: "der Reichtum"
+  en: "wealth"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_armut
+  de: "die Armut"
+  en: "poverty"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_weltkonzern
+  de: "der Weltkonzern"
+  en: "multinational (company)"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_standortverlagerung
+  de: "die Standortverlagerung"
+  en: "offshoring, relocation"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_inflation
+  de: "die Inflation"
+  en: "inflation"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_ueberschuldung
+  de: "die Überschuldung"
+  en: "over-indebtedness"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_rentabilitaet
+  de: "die Rentabilität"
+  en: "profitability"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_arbeitskraefte
+  de: "die Arbeitskräfte"
+  en: "workforce, labour (plural)"
+  pos: noun
+  tags: ["economy"]
+
+- id: de_export
+  de: "der Export"
+  en: "export"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_import
+  de: "der Import"
+  en: "import"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_profit
+  de: "der Profit"
+  en: "profit"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_rezession
+  de: "die Rezession"
+  en: "recession"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_aufschwung
+  de: "der Aufschwung"
+  en: "(economic) upturn, recovery"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_sparpolitik
+  de: "die Sparpolitik"
+  en: "austerity"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_defizit
+  de: "das Defizit"
+  en: "deficit"
+  gender: n
+  pos: noun
+  tags: ["economy"]
+
+- id: de_ueberschuss
+  de: "der Überschuss"
+  en: "surplus"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_staatsverschuldung
+  de: "die Staatsverschuldung"
+  en: "public debt"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_bruttoinlandsprodukt
+  de: "das Bruttoinlandsprodukt"
+  en: "GDP"
+  gender: n
+  pos: noun
+  tags: ["economy"]
+
+- id: de_versorgung
+  de: "die Versorgung"
+  en: "supply"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_spekulation
+  de: "die Spekulation"
+  en: "speculation"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_immobilienblase
+  de: "die Immobilienblase"
+  en: "housing bubble"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_leitzins
+  de: "der Leitzins"
+  en: "key interest rate"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_zentralbank
+  de: "die Zentralbank"
+  en: "central bank"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_subvention
+  de: "die Subvention"
+  en: "subsidy"
+  gender: f
+  pos: noun
+  tags: ["economy"]
+
+- id: de_protektionismus
+  de: "der Protektionismus"
+  en: "protectionism"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_freihandel
+  de: "der Freihandel"
+  en: "free trade"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_strafzoll
+  de: "der Strafzoll"
+  en: "(punitive) tariff"
+  gender: m
+  pos: noun
+  tags: ["economy"]
+
+- id: de_monopol
+  de: "das Monopol"
+  en: "monopoly"
+  gender: n
+  pos: noun
+  tags: ["economy"]

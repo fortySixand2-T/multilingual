@@ -1,0 +1,39 @@
+id: de-travail-b2-02
+title: "Recognition at work & um … zu"
+grammar_point: "purpose: um … zu (same subject) vs. damit"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [de_wertschaetzung, de_flexibilitaet, de_wettbewerbsfaehigkeit, de_praemie, de_freistellung, de_fachkraeftemangel]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-b2-02.e1
+    type: mcq
+    prompt: "“Viele Firmen zahlen eine Prämie, ___ Fachkräfte zu halten.”"
+    options: ["um", "damit", "für"]
+    answer: "um"
+    explain: "um … zu + infinitive when the subject stays the same (the firms pay, the firms keep)."
+
+  - id: de-travail-b2-02.e2
+    type: translate
+    prompt: "Translate: “We need flexibility to stay competitive.”"
+    answer: "Wir brauchen Flexibilität, um wettbewerbsfähig zu bleiben."
+    accept: ["Wir benötigen Flexibilität, um wettbewerbsfähig zu bleiben."]
+
+  - id: de-travail-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/freistellung-de.mp3
+    answer: "Freistellung"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-b2-02.e4
+    type: word_bank
+    prompt: "Build: “Appreciation helps against the shortage of skilled workers.”"
+    tokens: ["Wertschätzung", "hilft", "gegen", "den", "Fachkräftemangel", "helfen", "dem"]
+    answer: ["Wertschätzung", "hilft", "gegen", "den", "Fachkräftemangel"]
+
+  - id: de-travail-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Wettbewerbsfähigkeit", "competitiveness"]
+      - ["die Wertschätzung", "recognition, appreciation"]
+      - ["die Flexibilität", "flexibility"]

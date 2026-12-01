@@ -1,0 +1,248 @@
+- id: de_demokratie
+  de: "die Demokratie"
+  en: "democracy"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_justiz
+  de: "die Justiz"
+  en: "justice, judiciary"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_gesetzentwurf
+  de: "der Gesetzentwurf"
+  en: "bill (draft law)"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_grundrecht
+  de: "das Grundrecht"
+  en: "fundamental right"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_verfassungsgericht
+  de: "das Verfassungsgericht"
+  en: "constitutional court"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_gleichheit
+  de: "die Gleichheit"
+  en: "equality"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_grundfreiheit
+  de: "die Grundfreiheit"
+  en: "fundamental freedom"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_bundestagswahl
+  de: "die Bundestagswahl"
+  en: "federal election"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_abstimmung
+  de: "die Abstimmung"
+  en: "vote, ballot"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_abgeordnete
+  de: "der Abgeordnete"
+  en: "member of parliament"
+  gender: mf
+  fem: "die Abgeordnete"
+  pos: noun
+  tags: ["politics"]
+
+- id: de_mandat
+  de: "das Mandat"
+  en: "mandate, seat"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_korruption
+  de: "die Korruption"
+  en: "corruption"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_reform
+  de: "die Reform"
+  en: "reform"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_macht
+  de: "die Macht"
+  en: "power"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_regierung
+  de: "die Regierung"
+  en: "government"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_verfassung
+  de: "die Verfassung"
+  en: "constitution"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_stimmenthaltung
+  de: "die Stimmenthaltung"
+  en: "abstention"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_souveraenitaet
+  de: "die Souveränität"
+  en: "sovereignty"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_wahlrecht
+  de: "das Wahlrecht"
+  en: "right to vote, suffrage"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_wahlkreis
+  de: "der Wahlkreis"
+  en: "constituency"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_kandidat
+  de: "der Kandidat"
+  en: "candidate"
+  gender: mf
+  fem: "die Kandidatin"
+  pos: noun
+  tags: ["politics"]
+
+- id: de_wahlkampf
+  de: "der Wahlkampf"
+  en: "election campaign"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_meinungsumfrage
+  de: "die Meinungsumfrage"
+  en: "opinion poll"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_koalition
+  de: "die Koalition"
+  en: "coalition"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_opposition
+  de: "die Opposition"
+  en: "the opposition"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_mehrheit
+  de: "die Mehrheit"
+  en: "majority"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_minderheit
+  de: "die Minderheit"
+  en: "minority"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_saekularismus
+  de: "der Säkularismus"
+  en: "secularism"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_foederalismus
+  de: "der Föderalismus"
+  en: "federalism"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_bundesland
+  de: "das Bundesland"
+  en: "federal state (Land)"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_bundestag
+  de: "der Bundestag"
+  en: "Bundestag (federal parliament)"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_bundeskanzler
+  de: "der Bundeskanzler"
+  en: "federal chancellor"
+  gender: mf
+  fem: "die Bundeskanzlerin"
+  pos: noun
+  tags: ["politics"]
+
+- id: de_minister
+  de: "der Minister"
+  en: "minister"
+  gender: mf
+  fem: "die Ministerin"
+  pos: noun
+  tags: ["politics"]
+
+- id: de_populismus
+  de: "der Populismus"
+  en: "populism"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_extremismus
+  de: "der Extremismus"
+  en: "extremism"
+  gender: m
+  pos: noun
+  tags: ["politics"]

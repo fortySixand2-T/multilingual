@@ -1,0 +1,140 @@
+- id: de_schulabbruch
+  de: "der Schulabbruch"
+  en: "dropping out of school"
+  gender: m
+  pos: noun
+  tags: ["education"]
+
+- id: de_anwesenheit
+  de: "die Anwesenheit"
+  en: "attendance, presence"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_exzellenz
+  de: "die Exzellenz"
+  en: "excellence"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_leistungsgesellschaft
+  de: "die Leistungsgesellschaft"
+  en: "meritocracy, achievement-oriented society"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_elitedenken
+  de: "das Elitedenken"
+  en: "elitism"
+  gender: n
+  pos: noun
+  tags: ["education"]
+
+- id: de_wissensvermittlung
+  de: "die Wissensvermittlung"
+  en: "popularisation, passing on knowledge"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_duale_ausbildung
+  de: "die duale Ausbildung"
+  en: "dual vocational training (work-study)"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_lehrplan
+  de: "der Lehrplan"
+  en: "curriculum"
+  gender: m
+  pos: noun
+  tags: ["education"]
+
+- id: de_leistungsbewertung
+  de: "die Leistungsbewertung"
+  en: "assessment"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_betreuung
+  de: "die Betreuung"
+  en: "supervision, care"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_begleitung
+  de: "die Begleitung"
+  en: "support, mentoring"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_tutorium
+  de: "das Tutorium"
+  en: "tutorial, tutoring"
+  gender: n
+  pos: noun
+  tags: ["education"]
+
+- id: de_soziale_durchmischung
+  de: "die soziale Durchmischung"
+  en: "social mix, social diversity"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_berufsberatung
+  de: "die Berufsberatung"
+  en: "careers guidance"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_berufseinstieg
+  de: "der Berufseinstieg"
+  en: "entry into the workforce"
+  gender: m
+  pos: noun
+  tags: ["education"]
+
+- id: de_know_how
+  de: "das Know-how"
+  en: "know-how"
+  gender: n
+  pos: noun
+  tags: ["education"]
+
+- id: de_autodidakt
+  de: "der Autodidakt"
+  en: "self-taught person"
+  gender: mf
+  fem: "die Autodidaktin"
+  pos: noun
+  tags: ["education"]
+
+- id: de_finanzierung
+  de: "die Finanzierung"
+  en: "funding"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_studienabbruch
+  de: "der Studienabbruch"
+  en: "dropping out of university"
+  gender: m
+  pos: noun
+  tags: ["education"]
+
+- id: de_anforderung
+  de: "die Anforderung"
+  en: "requirement, demand"
+  gender: f
+  pos: noun
+  tags: ["education"]

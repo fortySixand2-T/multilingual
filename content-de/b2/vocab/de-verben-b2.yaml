@@ -1,0 +1,359 @@
+- id: de_rechnen_mit
+  de: "rechnen mit"
+  en: "to expect, to reckon with"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_beruecksichtigen
+  de: "berücksichtigen"
+  en: "to take into account"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bewaeltigen
+  de: "bewältigen"
+  en: "to cope with, to face"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verzichten_auf
+  de: "verzichten auf"
+  en: "to give up, to do without"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_beitragen_zu
+  de: "beitragen zu"
+  en: "to contribute to"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_fuehren_zu
+  de: "führen zu"
+  en: "to lead to, to result in"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_achten_auf
+  de: "achten auf"
+  en: "to pay attention to, to ensure"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zurueckgreifen_auf
+  de: "zurückgreifen auf"
+  en: "to resort to, to fall back on"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_stossen_auf
+  de: "stoßen auf"
+  en: "to come up against"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_gelangen_zu
+  de: "gelangen zu"
+  en: "to reach, to arrive at"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_profitieren_von
+  de: "profitieren von"
+  en: "to benefit from"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_auskommen_ohne
+  de: "auskommen ohne"
+  en: "to manage without"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zeugen_von
+  de: "zeugen von"
+  en: "to testify to, to be evidence of"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_fallen_unter
+  de: "fallen unter"
+  en: "to fall under"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_leiden_unter
+  de: "leiden unter"
+  en: "to suffer from"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ahnen
+  de: "ahnen"
+  en: "to suspect, to sense"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_orientieren_an
+  de: "sich orientieren an"
+  en: "to take one's lead from"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_vorenthalten
+  de: "vorenthalten"
+  en: "to withhold, to deprive of"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ueberzeugen_von
+  de: "überzeugen von"
+  en: "to convince of"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_befassen_mit
+  de: "sich befassen mit"
+  en: "to deal with, to take on"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_fordern
+  de: "fordern"
+  en: "to demand"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_befuerchten
+  de: "befürchten"
+  en: "to dread, to fear"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bezweifeln
+  de: "bezweifeln"
+  en: "to doubt"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_fuerchten
+  de: "fürchten"
+  en: "to fear"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bedauern
+  de: "bedauern"
+  en: "to regret"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_einraeumen
+  de: "einräumen"
+  en: "to admit, to concede"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_nachvollziehen
+  de: "nachvollziehen"
+  en: "to understand, to follow (reasoning)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_in_erwaegung_ziehen
+  de: "in Erwägung ziehen"
+  en: "to consider, to envisage"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_beklagen
+  de: "beklagen"
+  en: "to deplore"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_erachten
+  de: "erachten"
+  en: "to deem, to judge"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_behaupten
+  de: "behaupten"
+  en: "to claim, to maintain"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_leugnen
+  de: "leugnen"
+  en: "to deny"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bestreiten
+  de: "bestreiten"
+  en: "to dispute, to contest"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_billigen
+  de: "billigen"
+  en: "to approve"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_vorwerfen
+  de: "vorwerfen"
+  en: "to reproach, to accuse"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_begruessen
+  de: "begrüßen"
+  en: "to welcome (a decision)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_vermuten
+  de: "vermuten"
+  en: "to suppose, to assume"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_es_empfiehlt_sich
+  de: "es empfiehlt sich"
+  en: "it is advisable"
+  pos: phrase
+  tags: ["verbs"]
+
+- id: de_ins_gewicht_fallen
+  de: "ins Gewicht fallen"
+  en: "to matter, to carry weight"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_wundern
+  de: "sich wundern"
+  en: "to be surprised"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_umsetzen
+  de: "umsetzen"
+  en: "to implement"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_hervorheben
+  de: "hervorheben"
+  en: "to stress, to underline"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_konstatieren
+  de: "konstatieren"
+  en: "to note, to observe"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_nachweisen
+  de: "nachweisen"
+  en: "to prove, to demonstrate"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_veranschaulichen
+  de: "veranschaulichen"
+  en: "to illustrate"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_relativieren
+  de: "relativieren"
+  en: "to qualify, to put into perspective"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zusammenfassen
+  de: "zusammenfassen"
+  en: "to summarise"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_darlegen
+  de: "darlegen"
+  en: "to set out, to state"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_erweisen
+  de: "sich erweisen"
+  en: "to prove to be, to turn out"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_ergeben_aus
+  de: "sich ergeben aus"
+  en: "to result from, to follow from"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_nach_sich_ziehen
+  de: "nach sich ziehen"
+  en: "to bring about, to entail"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_hervorrufen
+  de: "hervorrufen"
+  en: "to arouse, to provoke"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verschaerfen
+  de: "verschärfen"
+  en: "to sharpen, to intensify"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_abmildern
+  de: "abmildern"
+  en: "to soften, to mitigate"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_infrage_stellen
+  de: "infrage stellen"
+  en: "to call into question"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verdeutlichen
+  de: "verdeutlichen"
+  en: "to make clear, to highlight"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_stellung_nehmen
+  de: "Stellung nehmen"
+  en: "to take a stand"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_den_ausschlag_geben
+  de: "den Ausschlag geben"
+  en: "to tip the balance, to settle"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_vereinbaren
+  de: "vereinbaren"
+  en: "to reconcile, to combine"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_befuerworten
+  de: "befürworten"
+  en: "to advocate, to recommend"
+  pos: verb
+  tags: ["verbs"]

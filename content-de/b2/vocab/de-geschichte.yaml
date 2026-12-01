@@ -1,0 +1,141 @@
+- id: de_kolonialisierung
+  de: "die Kolonialisierung"
+  en: "colonisation"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_entkolonialisierung
+  de: "die Entkolonialisierung"
+  en: "decolonisation"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_revolution
+  de: "die Revolution"
+  en: "revolution"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_eroberung
+  de: "die Eroberung"
+  en: "conquest"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_abkommen
+  de: "das Abkommen"
+  en: "treaty, agreement"
+  gender: n
+  pos: noun
+  tags: ["history"]
+
+- id: de_volksentscheid
+  de: "der Volksentscheid"
+  en: "referendum"
+  gender: m
+  pos: noun
+  tags: ["history"]
+
+- id: de_monarchie
+  de: "die Monarchie"
+  en: "monarchy"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_republik
+  de: "die Republik"
+  en: "republic"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_kaiserreich
+  de: "das Kaiserreich"
+  en: "empire"
+  gender: n
+  pos: noun
+  tags: ["history"]
+
+- id: de_jahrtausend
+  de: "das Jahrtausend"
+  en: "millennium"
+  gender: n
+  pos: noun
+  tags: ["history"]
+
+- id: de_epoche
+  de: "die Epoche"
+  en: "era, epoch"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_ueberbleibsel
+  de: "das Überbleibsel"
+  en: "remains, relic"
+  gender: n
+  pos: noun
+  tags: ["history"]
+
+- id: de_archiv
+  de: "das Archiv"
+  en: "archive"
+  gender: n
+  pos: noun
+  tags: ["history"]
+
+- id: de_gedenken
+  de: "das Gedenken"
+  en: "commemoration, remembrance"
+  gender: n
+  pos: noun
+  tags: ["history"]
+
+- id: de_erinnerungskultur
+  de: "die Erinnerungskultur"
+  en: "culture of remembrance, collective memory"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_vorfahr
+  de: "der Vorfahr"
+  en: "ancestor"
+  gender: mf
+  fem: "die Vorfahrin"
+  pos: noun
+  tags: ["history"]
+
+- id: de_zeitleiste
+  de: "die Zeitleiste"
+  en: "timeline"
+  gender: f
+  pos: noun
+  tags: ["history"]
+
+- id: de_geschichtsbild
+  de: "das Geschichtsbild"
+  en: "view of history, national narrative"
+  gender: n
+  pos: noun
+  tags: ["history"]
+
+- id: de_geschichtsrevisionismus
+  de: "der Geschichtsrevisionismus"
+  en: "historical revisionism"
+  gender: m
+  pos: noun
+  tags: ["history"]
+
+- id: de_ureinwohner
+  de: "der Ureinwohner"
+  en: "Indigenous person"
+  gender: mf
+  fem: "die Ureinwohnerin"
+  pos: noun
+  tags: ["history"]

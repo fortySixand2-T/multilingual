@@ -1,0 +1,45 @@
+id: de-alimentation-b2-03
+title: "Responsible consumption & emphasis"
+grammar_point: "emphasis: Was …, ist … / Es sind …, die …"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_viehbestand, de_saatgut, de_selbstversorgung, de_kennzeichnung, de_erzeuger, de_grundnahrungsmittel]
+pass_threshold: 8.0
+exercises:
+  - id: de-alimentation-b2-03.e1
+    type: mcq
+    prompt: "“___ mich überzeugt, ist die klare Kennzeichnung.” (What convinces me is the clear labelling.)"
+    options: ["Was", "Das", "Welches"]
+    answer: "Was"
+    explain: "Was …, ist … puts the key information at the end: Was mich überzeugt, ist die Kennzeichnung."
+
+  - id: de-alimentation-b2-03.e2
+    type: translate
+    prompt: "Translate: “It is the producers who bear the risk.”"
+    answer: "Es sind die Erzeuger, die das Risiko tragen."
+    accept: ["Es sind die Erzeuger, die das Risiko tragen"]
+
+  - id: de-alimentation-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/saatgut-de.mp3
+    answer: "Saatgut"
+    prompt: "Type the word you hear."
+
+  - id: de-alimentation-b2-03.e4
+    type: word_bank
+    prompt: "Build: “What counts is self-sufficiency.”"
+    tokens: ["Was", "zählt,", "ist", "die", "Selbstversorgung", "Das", "sind"]
+    answer: ["Was", "zählt,", "ist", "die", "Selbstversorgung"]
+
+  - id: de-alimentation-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["der Viehbestand", "livestock, herd"]
+      - ["das Saatgut", "seed(s)"]
+      - ["die Selbstversorgung", "self-sufficiency"]
+
+  - id: de-alimentation-b2-03.e6
+    type: word_bank
+    prompt: "Build: “Bread is a staple food.”"
+    tokens: ["Brot", "ist", "ein", "Grundnahrungsmittel", "eine", "sind"]
+    answer: ["Brot", "ist", "ein", "Grundnahrungsmittel"]

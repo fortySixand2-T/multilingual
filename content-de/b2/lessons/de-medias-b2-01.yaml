@@ -1,0 +1,74 @@
+id: de-medias-b2-01
+title: "Media & credibility"
+grammar_point: "reporting claims: laut / zufolge, sollen (is said to)"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_berufsethik, de_blattlinie, de_redaktion, de_titelseite, de_leitartikel, de_kolumne, de_recherche, de_faktencheck, de_sensationsgier, de_berichterstattung, de_medienecho, de_meinungsvielfalt, de_unabhaengigkeit, de_abonnent, de_reichweite, de_viralitaet, de_polarisierung, de_filterblase, de_abgleich, de_glaubwuerdigkeit]
+pass_threshold: 8.0
+exercises:
+  - id: de-medias-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Berufsethik", "professional ethics"]
+      - ["die Blattlinie", "editorial line"]
+      - ["die Titelseite", "front page"]
+      - ["der Leitartikel", "editorial, leading article"]
+      - ["die Sensationsgier", "sensationalism"]
+
+  - id: de-medias-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Berichterstattung", "coverage, reporting"]
+      - ["das Medienecho", "press coverage, media response"]
+      - ["die Meinungsvielfalt", "pluralism, diversity of opinion"]
+      - ["die Unabhängigkeit", "independence"]
+      - ["der Abonnent", "subscriber"]
+
+  - id: de-medias-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Reichweite", "reach, audience figures"]
+      - ["die Viralität", "virality"]
+      - ["die Polarisierung", "polarisation, divide"]
+      - ["die Filterblase", "filter bubble"]
+      - ["der Abgleich", "cross-check, comparison"]
+
+  - id: de-medias-b2-01.e4
+    type: mcq
+    prompt: "“___ dem Faktencheck ist die Meldung falsch.” (According to the fact-check …)"
+    options: ["Laut", "Trotz", "Statt"]
+    answer: "Laut"
+    explain: "laut + Dativ = according to; with zufolge the noun comes first: dem Bericht zufolge."
+
+  - id: de-medias-b2-01.e5
+    type: mcq
+    prompt: "“Der Minister ___ von der Recherche gewusst haben.” (The minister is said to have known …)"
+    options: ["soll", "will", "muss"]
+    answer: "soll"
+    explain: "sollen can report a claim by others: er soll gewusst haben = he is said to have known."
+
+  - id: de-medias-b2-01.e6
+    type: word_bank
+    prompt: "Build: “The newsroom checks every source.”"
+    tokens: ["Die", "Redaktion", "prüft", "jede", "Quelle", "prüfen", "jeder"]
+    answer: ["Die", "Redaktion", "prüft", "jede", "Quelle"]
+
+  - id: de-medias-b2-01.e7
+    type: translate
+    prompt: "Translate: “the credibility of the media”"
+    answer: "die Glaubwürdigkeit der Medien"
+
+  - id: de-medias-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/kolumne-de.mp3
+    answer: "Kolumne"
+    prompt: "Type the word you hear."
+
+  - id: de-medias-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["die Redaktion", "newsroom, editorial team"]
+      - ["die Kolumne", "column"]
+      - ["die Recherche", "investigation, research"]
+      - ["der Faktencheck", "fact-check"]
+      - ["die Glaubwürdigkeit", "credibility"]

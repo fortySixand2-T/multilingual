@@ -1,0 +1,126 @@
+- id: de_landwirtschaft
+  de: "die Landwirtschaft"
+  en: "agriculture"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_landwirt
+  de: "der Landwirt"
+  en: "farmer"
+  gender: mf
+  fem: "die Landwirtin"
+  pos: noun
+  tags: ["food"]
+
+- id: de_tierhaltung
+  de: "die Tierhaltung"
+  en: "livestock farming"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_ernte
+  de: "die Ernte"
+  en: "harvest"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_duenger
+  de: "der Dünger"
+  en: "fertiliser"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_oekologisch
+  de: "ökologisch"
+  en: "organic, ecological"
+  pos: adjective
+  tags: ["food"]
+
+- id: de_direktvermarktung
+  de: "die Direktvermarktung"
+  en: "direct selling (farm to consumer)"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_lebensmittelverschwendung
+  de: "die Lebensmittelverschwendung"
+  en: "food waste"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_fastfood
+  de: "das Fastfood"
+  en: "fast food, junk food"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_ernaehrungssouveraenitaet
+  de: "die Ernährungssouveränität"
+  en: "food sovereignty"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_herkunftsregion
+  de: "die Herkunftsregion"
+  en: "region of origin"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_wertschoepfungskette
+  de: "die Wertschöpfungskette"
+  en: "value chain, sector"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_viehbestand
+  de: "der Viehbestand"
+  en: "livestock, herd"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_saatgut
+  de: "das Saatgut"
+  en: "seed(s)"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_selbstversorgung
+  de: "die Selbstversorgung"
+  en: "self-sufficiency"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_kennzeichnung
+  de: "die Kennzeichnung"
+  en: "labelling"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_erzeuger
+  de: "der Erzeuger"
+  en: "producer"
+  gender: mf
+  fem: "die Erzeugerin"
+  pos: noun
+  tags: ["food"]
+
+- id: de_grundnahrungsmittel
+  de: "das Grundnahrungsmittel"
+  en: "staple food, foodstuff"
+  gender: n
+  pos: noun
+  tags: ["food"]

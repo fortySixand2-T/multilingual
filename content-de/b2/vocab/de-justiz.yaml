@@ -1,0 +1,140 @@
+- id: de_rechtsprechung
+  de: "die Rechtsprechung"
+  en: "case law, administration of justice"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_staatsanwalt
+  de: "der Staatsanwalt"
+  en: "public prosecutor"
+  gender: mf
+  fem: "die Staatsanwältin"
+  pos: noun
+  tags: ["justice"]
+
+- id: de_prozess
+  de: "der Prozess"
+  en: "trial"
+  gender: m
+  pos: noun
+  tags: ["justice"]
+
+- id: de_urteilsspruch
+  de: "der Urteilsspruch"
+  en: "verdict"
+  gender: m
+  pos: noun
+  tags: ["justice"]
+
+- id: de_strafmass
+  de: "das Strafmaß"
+  en: "sentence (length of penalty)"
+  gender: n
+  pos: noun
+  tags: ["justice"]
+
+- id: de_unschuldsvermutung
+  de: "die Unschuldsvermutung"
+  en: "presumption of innocence"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_plaedoyer
+  de: "das Plädoyer"
+  en: "closing speech, plea"
+  gender: n
+  pos: noun
+  tags: ["justice"]
+
+- id: de_rueckfall
+  de: "der Rückfall"
+  en: "reoffending, relapse"
+  gender: m
+  pos: noun
+  tags: ["justice"]
+
+- id: de_straflosigkeit
+  de: "die Straflosigkeit"
+  en: "impunity"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_sanktion
+  de: "die Sanktion"
+  en: "sanction, penalty"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_entschaedigung
+  de: "die Entschädigung"
+  en: "compensation"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_haft
+  de: "die Haft"
+  en: "detention, custody"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_resozialisierung
+  de: "die Resozialisierung"
+  en: "rehabilitation, reintegration"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_verjaehrung
+  de: "die Verjährung"
+  en: "statute of limitations"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_revision
+  de: "die Revision"
+  en: "appeal (on points of law)"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_fairness
+  de: "die Fairness"
+  en: "fairness"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_legitimitaet
+  de: "die Legitimität"
+  en: "legitimacy"
+  gender: f
+  pos: noun
+  tags: ["justice"]
+
+- id: de_verstoss
+  de: "der Verstoß"
+  en: "offence, violation"
+  gender: m
+  pos: noun
+  tags: ["justice"]
+
+- id: de_vergehen
+  de: "das Vergehen"
+  en: "misdemeanour, offence"
+  gender: n
+  pos: noun
+  tags: ["justice"]
+
+- id: de_strafverfolgung
+  de: "die Strafverfolgung"
+  en: "prosecution"
+  gender: f
+  pos: noun
+  tags: ["justice"]

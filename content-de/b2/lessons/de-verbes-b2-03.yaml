@@ -1,0 +1,74 @@
+id: de-verbes-b2-03
+title: "The verbs of argument"
+grammar_point: "argument verbs: hervorheben, relativieren, darlegen, sich erweisen als"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [de_umsetzen, de_hervorheben, de_konstatieren, de_nachweisen, de_veranschaulichen, de_relativieren, de_zusammenfassen, de_darlegen, de_sich_erweisen, de_sich_ergeben_aus, de_nach_sich_ziehen, de_hervorrufen, de_verschaerfen, de_abmildern, de_infrage_stellen, de_verdeutlichen, de_stellung_nehmen, de_den_ausschlag_geben, de_vereinbaren, de_befuerworten]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbes-b2-03.e1
+    type: match_pairs
+    pairs:
+      - ["konstatieren", "to note, to observe"]
+      - ["nachweisen", "to prove, to demonstrate"]
+      - ["zusammenfassen", "to summarise"]
+      - ["darlegen", "to set out, to state"]
+      - ["sich ergeben aus", "to result from, to follow from"]
+
+  - id: de-verbes-b2-03.e2
+    type: match_pairs
+    pairs:
+      - ["nach sich ziehen", "to bring about, to entail"]
+      - ["hervorrufen", "to arouse, to provoke"]
+      - ["abmildern", "to soften, to mitigate"]
+      - ["infrage stellen", "to call into question"]
+      - ["verdeutlichen", "to make clear, to highlight"]
+
+  - id: de-verbes-b2-03.e3
+    type: match_pairs
+    pairs:
+      - ["Stellung nehmen", "to take a stand"]
+      - ["den Ausschlag geben", "to tip the balance, to settle"]
+      - ["vereinbaren", "to reconcile, to combine"]
+      - ["befürworten", "to advocate, to recommend"]
+      - ["umsetzen", "to implement"]
+
+  - id: de-verbes-b2-03.e4
+    type: match_pairs
+    pairs:
+      - ["hervorheben", "to stress, to underline"]
+      - ["veranschaulichen", "to illustrate"]
+      - ["relativieren", "to qualify, to put into perspective"]
+      - ["sich erweisen", "to prove to be, to turn out"]
+      - ["verschärfen", "to sharpen, to intensify"]
+
+  - id: de-verbes-b2-03.e5
+    type: mcq
+    prompt: "“Die These hat sich als falsch ___.” (… turned out to be wrong.)"
+    options: ["erwiesen", "erweist", "erwies"]
+    answer: "erwiesen"
+    explain: "sich erweisen als = to turn out to be; Perfekt: hat sich als … erwiesen."
+
+  - id: de-verbes-b2-03.e6
+    type: mcq
+    prompt: "“Diese Zahlen muss man ___: Die Stichprobe war klein.” (put into perspective)"
+    options: ["relativieren", "verschärfen", "umsetzen"]
+    answer: "relativieren"
+    explain: "relativieren = to qualify, to put into perspective."
+
+  - id: de-verbes-b2-03.e7
+    type: word_bank
+    prompt: "Build: “The author (a woman) stresses the risks.”"
+    tokens: ["Die", "Autorin", "hebt", "die", "Risiken", "hervor", "hervorheben", "Risiko"]
+    answer: ["Die", "Autorin", "hebt", "die", "Risiken", "hervor"]
+
+  - id: de-verbes-b2-03.e8
+    type: translate
+    prompt: "Translate: “The government must implement the reform.”"
+    answer: "Die Regierung muss die Reform umsetzen."
+
+  - id: de-verbes-b2-03.e9
+    type: listen_type
+    audio_ref: b2/audio/veranschaulichen-de.mp3
+    answer: "veranschaulichen"
+    prompt: "Type the word you hear."

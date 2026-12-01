@@ -1,0 +1,125 @@
+- id: de_kulturerbe
+  de: "das Kulturerbe"
+  en: "cultural heritage"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_werk
+  de: "das Werk"
+  en: "work (of art)"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_kulturschaffende
+  de: "der Kulturschaffende"
+  en: "artist, creative"
+  gender: mf
+  fem: "die Kulturschaffende"
+  pos: noun
+  tags: ["culture"]
+
+- id: de_auffuehrung
+  de: "die Aufführung"
+  en: "show, performance"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_vernissage
+  de: "die Vernissage"
+  en: "exhibition opening"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_schoepfung
+  de: "die Schöpfung"
+  en: "creation"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_brauchtum
+  de: "das Brauchtum"
+  en: "customs, tradition"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_kulturelle_identitaet
+  de: "die kulturelle Identität"
+  en: "cultural identity"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_vermaechtnis
+  de: "das Vermächtnis"
+  en: "legacy"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_meisterwerk
+  de: "das Meisterwerk"
+  en: "masterpiece"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_skulptur
+  de: "die Skulptur"
+  en: "sculpture"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_belletristik
+  de: "die Belletristik"
+  en: "fiction, literature"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_malerei
+  de: "die Malerei"
+  en: "painting"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_festspiele
+  de: "die Festspiele"
+  en: "festival (plural only)"
+  pos: noun
+  tags: ["culture"]
+
+- id: de_inszenierung
+  de: "die Inszenierung"
+  en: "staging, production"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_maezenatentum
+  de: "das Mäzenatentum"
+  en: "patronage"
+  gender: n
+  pos: noun
+  tags: ["culture"]
+
+- id: de_denkmalpflege
+  de: "die Denkmalpflege"
+  en: "preservation of monuments"
+  gender: f
+  pos: noun
+  tags: ["culture"]
+
+- id: de_verbreitung
+  de: "die Verbreitung"
+  en: "dissemination, spread"
+  gender: f
+  pos: noun
+  tags: ["culture"]

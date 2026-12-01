@@ -1,0 +1,139 @@
+- id: de_maschinelles_lernen
+  de: "das maschinelle Lernen"
+  en: "machine learning"
+  gender: n
+  pos: noun
+  tags: ["technology"]
+
+- id: de_verzerrung
+  de: "die Verzerrung"
+  en: "bias, distortion"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_anonymisierung
+  de: "die Anonymisierung"
+  en: "anonymisation"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_verschluesselung
+  de: "die Verschlüsselung"
+  en: "encryption"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_digitale_souveraenitaet
+  de: "die digitale Souveränität"
+  en: "digital sovereignty"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_geplante_obsoleszenz
+  de: "die geplante Obsoleszenz"
+  en: "planned obsolescence"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_interoperabilitaet
+  de: "die Interoperabilität"
+  en: "interoperability"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_einfuehrung
+  de: "die Einführung"
+  en: "rollout, introduction"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_prototyp
+  de: "der Prototyp"
+  en: "prototype"
+  gender: m
+  pos: noun
+  tags: ["technology"]
+
+- id: de_patent
+  de: "das Patent"
+  en: "patent"
+  gender: n
+  pos: noun
+  tags: ["technology"]
+
+- id: de_open_source_software
+  de: "die Open-Source-Software"
+  en: "open-source software"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_digitale_kluft
+  de: "die digitale Kluft"
+  en: "digital divide"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_digitale_spur
+  de: "die digitale Spur"
+  en: "digital footprint"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_boom
+  de: "der Boom"
+  en: "boom, rapid growth"
+  gender: m
+  pos: noun
+  tags: ["technology"]
+
+- id: de_inhaltsmoderation
+  de: "die Inhaltsmoderation"
+  en: "content moderation"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_staendige_erreichbarkeit
+  de: "die ständige Erreichbarkeit"
+  en: "being always reachable, hyperconnectivity"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_cloud_computing
+  de: "das Cloud-Computing"
+  en: "cloud computing"
+  gender: n
+  pos: noun
+  tags: ["technology"]
+
+- id: de_datenauswertung
+  de: "die Datenauswertung"
+  en: "data analysis, data exploitation"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_transparenz
+  de: "die Transparenz"
+  en: "transparency"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_wachsamkeit
+  de: "die Wachsamkeit"
+  en: "watchfulness, vigilance"
+  gender: f
+  pos: noun
+  tags: ["technology"]

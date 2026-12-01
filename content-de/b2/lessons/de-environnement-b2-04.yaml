@@ -1,0 +1,72 @@
+id: de-environnement-b2-04
+title: "Climate & energy"
+grammar_point: "projections: Futur I (wird … steigen) and Futur II (wird … erreicht haben)"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_treibhausgas, de_klimaneutralitaet, de_eindaemmung, de_trinkwasser, de_einzugsgebiet, de_feuchtgebiet, de_schutzgebiet, de_aufforstung, de_fossiler_brennstoff, de_wasserkraft, de_windrad, de_erdwaerme, de_pfand, de_muelldeponie, de_wiederverwertung, de_hitzeinsel, de_permafrost]
+pass_threshold: 8.0
+exercises:
+  - id: de-environnement-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["das Treibhausgas", "greenhouse gas"]
+      - ["die Eindämmung", "mitigation, containment"]
+      - ["das Einzugsgebiet", "catchment area, watershed"]
+      - ["das Feuchtgebiet", "wetland"]
+      - ["das Schutzgebiet", "protected area"]
+
+  - id: de-environnement-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["der fossile Brennstoff", "fossil fuel"]
+      - ["die Wasserkraft", "hydroelectric power"]
+      - ["die Erdwärme", "geothermal energy"]
+      - ["das Pfand", "(bottle) deposit"]
+      - ["die Mülldeponie", "landfill"]
+
+  - id: de-environnement-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Wiederverwertung", "recovery, reuse"]
+      - ["die Hitzeinsel", "(urban) heat island"]
+      - ["die Klimaneutralität", "carbon neutrality"]
+      - ["das Trinkwasser", "drinking water"]
+      - ["die Aufforstung", "reforestation"]
+
+  - id: de-environnement-b2-04.e4
+    type: mcq
+    prompt: "“Bis 2045 ___ Deutschland die Klimaneutralität erreicht haben.”"
+    options: ["wird", "würde", "hat"]
+    answer: "wird"
+    explain: "Futur II (werden + Partizip II + haben) = completed by a point in the future."
+
+  - id: de-environnement-b2-04.e5
+    type: mcq
+    prompt: "“Der Permafrost ___ weiter tauen.” (… will keep thawing.)"
+    options: ["wird", "werdet", "würden"]
+    answer: "wird"
+    explain: "Futur I = werden + infinitive; er/sie/es wird."
+
+  - id: de-environnement-b2-04.e6
+    type: word_bank
+    prompt: "Build: “Wind turbines will produce more electricity.”"
+    tokens: ["Windräder", "werden", "mehr", "Strom", "produzieren", "wird", "produziert"]
+    answer: ["Windräder", "werden", "mehr", "Strom", "produzieren"]
+
+  - id: de-environnement-b2-04.e7
+    type: translate
+    prompt: "Translate: “Drinking water will become scarce.”"
+    answer: "Trinkwasser wird knapp werden."
+    accept: ["Das Trinkwasser wird knapp werden.", "Trinkwasser wird knapp."]
+
+  - id: de-environnement-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/aufforstung-de.mp3
+    answer: "Aufforstung"
+    prompt: "Type the word you hear."
+
+  - id: de-environnement-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["das Windrad", "wind turbine"]
+      - ["der Permafrost", "permafrost"]

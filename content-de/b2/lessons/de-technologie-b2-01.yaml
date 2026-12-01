@@ -1,0 +1,73 @@
+id: de-technologie-b2-01
+title: "Data & digital society"
+grammar_point: "abstract nouns in -ung, -ierung, -ität (always feminine)"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_maschinelles_lernen, de_verzerrung, de_anonymisierung, de_verschluesselung, de_digitale_souveraenitaet, de_geplante_obsoleszenz, de_interoperabilitaet, de_einfuehrung, de_prototyp, de_patent, de_open_source_software, de_digitale_kluft, de_digitale_spur, de_boom, de_inhaltsmoderation, de_staendige_erreichbarkeit, de_cloud_computing, de_datenauswertung, de_transparenz, de_wachsamkeit]
+pass_threshold: 8.0
+exercises:
+  - id: de-technologie-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["das maschinelle Lernen", "machine learning"]
+      - ["die Verzerrung", "bias, distortion"]
+      - ["die digitale Souveränität", "digital sovereignty"]
+      - ["die geplante Obsoleszenz", "planned obsolescence"]
+      - ["die Einführung", "rollout, introduction"]
+
+  - id: de-technologie-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Open-Source-Software", "open-source software"]
+      - ["die digitale Kluft", "digital divide"]
+      - ["die digitale Spur", "digital footprint"]
+      - ["der Boom", "boom, rapid growth"]
+      - ["die Inhaltsmoderation", "content moderation"]
+
+  - id: de-technologie-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die ständige Erreichbarkeit", "being always reachable, hyperconnectivity"]
+      - ["das Cloud-Computing", "cloud computing"]
+      - ["die Datenauswertung", "data analysis, data exploitation"]
+      - ["die Wachsamkeit", "watchfulness, vigilance"]
+      - ["die Anonymisierung", "anonymisation"]
+
+  - id: de-technologie-b2-01.e4
+    type: mcq
+    prompt: "What is the article of „Interoperabilität“?"
+    options: ["die", "der", "das"]
+    answer: "die"
+    explain: "Nouns ending in -ität, -ung and -ierung are always feminine."
+
+  - id: de-technologie-b2-01.e5
+    type: mcq
+    prompt: "“Die ___ der Daten schützt die Privatsphäre.” (anonymising the data)"
+    options: ["Anonymisierung", "Anonymität", "Anonym"]
+    answer: "Anonymisierung"
+    explain: "anonymisieren → die Anonymisierung (the process)."
+
+  - id: de-technologie-b2-01.e6
+    type: word_bank
+    prompt: "Build: “Encryption creates trust.”"
+    tokens: ["Verschlüsselung", "schafft", "Vertrauen", "schaffen", "Vertrauens"]
+    answer: ["Verschlüsselung", "schafft", "Vertrauen"]
+
+  - id: de-technologie-b2-01.e7
+    type: translate
+    prompt: "Translate: “The patent protects the prototype.”"
+    answer: "Das Patent schützt den Prototyp."
+    accept: ["Das Patent schützt den Prototypen."]
+
+  - id: de-technologie-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/transparenz-de.mp3
+    answer: "Transparenz"
+    prompt: "Type the word you hear."
+
+  - id: de-technologie-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["die Verschlüsselung", "encryption"]
+      - ["die Interoperabilität", "interoperability"]
+      - ["der Prototyp", "prototype"]

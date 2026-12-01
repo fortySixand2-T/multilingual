@@ -1,0 +1,244 @@
+- id: de_unternehmertum
+  de: "das Unternehmertum"
+  en: "entrepreneurship"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_management
+  de: "das Management"
+  en: "management"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_personalgewinnung
+  de: "die Personalgewinnung"
+  en: "recruitment"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_qualifikation
+  de: "die Qualifikation"
+  en: "qualification"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_koerperliche_belastung
+  de: "die körperliche Belastung"
+  en: "physical strain, hardship (of work)"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_belaestigung
+  de: "die Belästigung"
+  en: "harassment"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_wertschaetzung
+  de: "die Wertschätzung"
+  en: "recognition, appreciation"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_flexibilitaet
+  de: "die Flexibilität"
+  en: "flexibility"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_wettbewerbsfaehigkeit
+  de: "die Wettbewerbsfähigkeit"
+  en: "competitiveness"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_praemie
+  de: "die Prämie"
+  en: "bonus"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_freistellung
+  de: "die Freistellung"
+  en: "leave, time off (granted by the employer)"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_fachkraeftemangel
+  de: "der Fachkräftemangel"
+  en: "shortage of skilled workers"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_weiterqualifizierung
+  de: "die Weiterqualifizierung"
+  en: "reskilling, upskilling"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_fehlzeiten
+  de: "die Fehlzeiten"
+  en: "absenteeism, days absent (plural)"
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsleistung
+  de: "die Arbeitsleistung"
+  en: "output, work performance"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_fuehrungskraft
+  de: "die Führungskraft"
+  en: "executive, manager"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_berufliche_mobilitaet
+  de: "die berufliche Mobilität"
+  en: "job mobility"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_gewerkschaftsbewegung
+  de: "die Gewerkschaftsbewegung"
+  en: "trade unionism"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_unterbesetzung
+  de: "die Unterbesetzung"
+  en: "understaffing"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsueberlastung
+  de: "die Arbeitsüberlastung"
+  en: "work overload"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_vereinbarkeit
+  de: "die Vereinbarkeit von Familie und Beruf"
+  en: "work-life balance"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_lohngerechtigkeit
+  de: "die Lohngerechtigkeit"
+  en: "pay equity"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_glaeserne_decke
+  de: "die gläserne Decke"
+  en: "glass ceiling"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_prekarisierung
+  de: "die Prekarisierung"
+  en: "growing job insecurity"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_plattformarbeit
+  de: "die Plattformarbeit"
+  en: "gig work, platform work"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_subunternehmer
+  de: "der Subunternehmer"
+  en: "subcontractor"
+  gender: mf
+  fem: "die Subunternehmerin"
+  pos: noun
+  tags: ["work"]
+
+- id: de_vielseitigkeit
+  de: "die Vielseitigkeit"
+  en: "versatility"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_mitarbeiterbindung
+  de: "die Mitarbeiterbindung"
+  en: "staff retention"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_fluktuation
+  de: "die Fluktuation"
+  en: "staff turnover"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_betriebsklima
+  de: "das Betriebsklima"
+  en: "workplace atmosphere"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsmedizin
+  de: "die Arbeitsmedizin"
+  en: "occupational health"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsunfall
+  de: "der Arbeitsunfall"
+  en: "workplace accident"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_dienstaufsichtsbeschwerde
+  de: "die Dienstaufsichtsbeschwerde"
+  en: "formal grievance"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_tarifverhandlung
+  de: "die Tarifverhandlung"
+  en: "collective bargaining"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_streik
+  de: "der Streik"
+  en: "strike"
+  gender: m
+  pos: noun
+  tags: ["work"]

@@ -1,0 +1,140 @@
+- id: de_aktionaer
+  de: "der Aktionär"
+  en: "shareholder"
+  gender: mf
+  fem: "die Aktionärin"
+  pos: noun
+  tags: ["business"]
+
+- id: de_unternehmensfuehrung
+  de: "die Unternehmensführung"
+  en: "(corporate) governance, management"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_strategie
+  de: "die Strategie"
+  en: "strategy"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_fusion
+  de: "die Fusion"
+  en: "merger"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_uebernahme
+  de: "die Übernahme"
+  en: "takeover, acquisition"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_tochtergesellschaft
+  de: "die Tochtergesellschaft"
+  en: "subsidiary"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_outsourcing
+  de: "das Outsourcing"
+  en: "outsourcing"
+  gender: n
+  pos: noun
+  tags: ["business"]
+
+- id: de_lieferkette
+  de: "die Lieferkette"
+  en: "supply chain"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_gewinnspanne
+  de: "die Gewinnspanne"
+  en: "(profit) margin"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_liquiditaet
+  de: "die Liquidität"
+  en: "cash flow, liquidity"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_finanzierungsrunde
+  de: "die Finanzierungsrunde"
+  en: "funding round"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_start_up
+  de: "das Start-up"
+  en: "start-up"
+  gender: n
+  pos: noun
+  tags: ["business"]
+
+- id: de_vermoegenswert
+  de: "der Vermögenswert"
+  en: "asset"
+  gender: m
+  pos: noun
+  tags: ["business"]
+
+- id: de_verbindlichkeit
+  de: "die Verbindlichkeit"
+  en: "liability"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_wirtschaftspruefung
+  de: "die Wirtschaftsprüfung"
+  en: "audit"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_compliance
+  de: "die Compliance"
+  en: "compliance"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_umstrukturierung
+  de: "die Umstrukturierung"
+  en: "restructuring"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_expansion
+  de: "die Expansion"
+  en: "expansion"
+  gender: f
+  pos: noun
+  tags: ["business"]
+
+- id: de_marktanteil
+  de: "der Marktanteil"
+  en: "market share"
+  gender: m
+  pos: noun
+  tags: ["business"]
+
+- id: de_positionierung
+  de: "die Positionierung"
+  en: "positioning"
+  gender: f
+  pos: noun
+  tags: ["business"]

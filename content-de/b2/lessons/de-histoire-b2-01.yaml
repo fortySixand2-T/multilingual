@@ -1,0 +1,72 @@
+id: de-histoire-b2-01
+title: "History & memory"
+grammar_point: "the Präteritum in written narrative: eroberte, wurde gegründet"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_kolonialisierung, de_entkolonialisierung, de_revolution, de_eroberung, de_abkommen, de_volksentscheid, de_monarchie, de_republik, de_kaiserreich, de_jahrtausend, de_epoche, de_ueberbleibsel, de_archiv, de_gedenken, de_erinnerungskultur, de_vorfahr, de_zeitleiste, de_geschichtsbild, de_geschichtsrevisionismus, de_ureinwohner]
+pass_threshold: 8.0
+exercises:
+  - id: de-histoire-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Kolonialisierung", "colonisation"]
+      - ["die Entkolonialisierung", "decolonisation"]
+      - ["die Eroberung", "conquest"]
+      - ["der Volksentscheid", "referendum"]
+      - ["die Republik", "republic"]
+
+  - id: de-histoire-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["das Jahrtausend", "millennium"]
+      - ["das Überbleibsel", "remains, relic"]
+      - ["das Archiv", "archive"]
+      - ["das Gedenken", "commemoration, remembrance"]
+      - ["der Vorfahr", "ancestor"]
+
+  - id: de-histoire-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Zeitleiste", "timeline"]
+      - ["das Geschichtsbild", "view of history, national narrative"]
+      - ["der Geschichtsrevisionismus", "historical revisionism"]
+      - ["der Ureinwohner", "Indigenous person"]
+      - ["die Revolution", "revolution"]
+
+  - id: de-histoire-b2-01.e4
+    type: mcq
+    prompt: "“1871 ___ das Deutsche Kaiserreich gegründet.”"
+    options: ["wurde", "wird", "würde"]
+    answer: "wurde"
+    explain: "Written history uses the Präteritum; the passive past is wurde + Partizip II."
+
+  - id: de-histoire-b2-01.e5
+    type: mcq
+    prompt: "“Die Revolution ___ 1918 die Monarchie.” (The revolution ended the monarchy in 1918.)"
+    options: ["beendete", "beendet", "beendigte zu"]
+    answer: "beendete"
+    explain: "Weak verbs form the Präteritum with -te: beenden → beendete."
+
+  - id: de-histoire-b2-01.e6
+    type: word_bank
+    prompt: "Build: “The treaty was signed in 1990.”"
+    tokens: ["Das", "Abkommen", "wurde", "1990", "unterzeichnet", "wird", "unterschrieb"]
+    answer: ["Das", "Abkommen", "wurde", "1990", "unterzeichnet"]
+
+  - id: de-histoire-b2-01.e7
+    type: translate
+    prompt: "Translate: “the culture of remembrance in Germany”"
+    answer: "die Erinnerungskultur in Deutschland"
+
+  - id: de-histoire-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/epoche-de.mp3
+    answer: "Epoche"
+    prompt: "Type the word you hear."
+
+  - id: de-histoire-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["das Abkommen", "treaty, agreement"]
+      - ["die Monarchie", "monarchy"]
+      - ["das Kaiserreich", "empire"]

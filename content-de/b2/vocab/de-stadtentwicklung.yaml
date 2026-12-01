@@ -1,0 +1,125 @@
+- id: de_stadtplanung
+  de: "die Stadtplanung"
+  en: "urban planning"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_mobilitaet
+  de: "die Mobilität"
+  en: "mobility"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_berufsverkehr
+  de: "der Berufsverkehr"
+  en: "rush-hour traffic"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_umland
+  de: "das Umland"
+  en: "surrounding area, outskirts"
+  gender: n
+  pos: noun
+  tags: ["city"]
+
+- id: de_stadtentwicklung
+  de: "die Stadtentwicklung"
+  en: "urban development"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_verdichtung
+  de: "die Verdichtung"
+  en: "(urban) densification, density"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_fussgaengerzone
+  de: "die Fußgängerzone"
+  en: "pedestrian zone"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_infrastruktur
+  de: "die Infrastruktur"
+  en: "infrastructure"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_gentrifizierung
+  de: "die Gentrifizierung"
+  en: "gentrification"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_sozialer_wohnungsbau
+  de: "der soziale Wohnungsbau"
+  en: "social housing"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_nahverkehr
+  de: "der öffentliche Nahverkehr"
+  en: "local public transport"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_strassennetz
+  de: "das Straßennetz"
+  en: "road network"
+  gender: n
+  pos: noun
+  tags: ["city"]
+
+- id: de_metropole
+  de: "die Metropole"
+  en: "metropolis"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_zersiedelung
+  de: "die Zersiedelung"
+  en: "urban sprawl"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_sanierung
+  de: "die Sanierung"
+  en: "renovation, rehabilitation"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_radweg
+  de: "der Radweg"
+  en: "cycle path"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_verkehrsbelastung
+  de: "die Verkehrsbelastung"
+  en: "traffic congestion, traffic load"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_gruenflaeche
+  de: "die Grünfläche"
+  en: "green space"
+  gender: f
+  pos: noun
+  tags: ["city"]
