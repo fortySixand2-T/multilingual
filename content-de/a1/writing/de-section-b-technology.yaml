@@ -1,0 +1,11 @@
+id: de-write-b-technology
+level: a1
+section: B
+title: "Das Handy im Alltag"
+min_words: 150
+max_words: 250
+prompt: |
+  Heute benutzen viele Menschen ihr Handy den ganzen Tag. Finden Sie das gut?
+  Sagen Sie Ihre Meinung und begründen Sie sie mit konkreten Beispielen aus
+  Ihrer Erfahrung.
+target_vocab: [de_stunde, de_tag, de_jetzt, de_abend]

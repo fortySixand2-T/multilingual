@@ -1114,3 +1114,9 @@
 - [2026-11-30] Modified: tests/test_parity.py, tests/test_health.py — parity tests parametrised over twin packs; German health + neuter tests
 - [2026-11-30] Modified: web/src/{api.ts,VocabWord.tsx,VocabWord.test.tsx,screens/MyDeck.tsx} — (n) neuter badge
 - [2026-11-30] Modified: app/config/settings.py — language comment lists de
+- [2026-11-30] Created: app/tutor/prompts/de/{a1,a2,b1,b2}_drill.md — German drill tutor prompts (no exam named; articles, V2, Perfekt, cases, Konjunktiv)
+- [2026-11-30] Created: app/speech/prompts/de/{examiner,conversation}.md — German speaking examiner (Teil A role-play, Sie register) and conversation partner
+- [2026-11-30] Created: app/assessment/prompts/de/writing_grader.md — German writing grader; the fixed reference keys mapped to German grammar (cases, gender, adjective endings, V2/verb-final, Perfekt haben/sein, contractions)
+- [2026-11-30] Created: app/ai/prompts/de/pairwise_judge.md, app/content/prompts/de/{enrich,forms}.md — German judge, lexicographer (gender m/f/n) and forms reference
+- [2026-11-30] Created: content-de/a1/speaking/*.yaml — 11 German A1 speaking topics (Teil A ×3, Teil B ×3, 5 conversations), de:/en: openers
+- [2026-11-30] Created: content-de/a1/writing/*.yaml, content-de/a1/writing/calibration/samples.yaml — 8 German A1 writing tasks (target_vocab ids agreed with the A1 bank) and 2 calibration samples

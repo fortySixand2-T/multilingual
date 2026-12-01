@@ -1,0 +1,29 @@
+id: de-speak-a1-c-freund
+level: a1
+section: C
+title: "Einen Freund treffen"
+prompt: |
+  Sie treffen einen Freund, den Sie lange nicht gesehen haben. Begrüßen Sie ihn,
+  fragen Sie, wie es ihm geht, und erzählen Sie ein bisschen von sich.
+prompt_en: "You bump into a friend you haven't seen in a while. Say hello, ask how they are, and talk a little about yourself."
+points:
+  - "Hallo sagen und fragen: „Wie geht's?“"
+  - "sagen, was Sie gerade machen"
+  - "Ihrem Freund eine Frage stellen"
+  - "ein neues Treffen vorschlagen"
+points_en:
+  - "Say hello and ask how they're doing"
+  - "Say what you're up to these days — work, studies, where you live"
+  - "Ask them a question back — don't only answer"
+  - "Suggest meeting up again, and say when"
+openers:
+  - de: "Oh, hallo! Lange nicht gesehen! Wie geht's dir?"
+    en: "Oh, hi! Long time no see! How are you?"
+  - de: "Hallo! Was für eine Überraschung! Geht es dir gut?"
+    en: "Hello! What a surprise! Are you well?"
+  - de: "Hallo, du bist es! Schön, dich zu sehen. Was gibt's Neues?"
+    en: "Hi, it's you! Nice to see you. What's new?"
+  - de: "Hey! Ich freue mich sehr, dich zu sehen! Wohnst du noch hier?"
+    en: "Hey! I'm really happy to see you! Do you still live here?"
+  - de: "Ach, hallo! Wie geht's? Was machst du gerade so?"
+    en: "Ah, hi! How are you? What are you up to these days?"

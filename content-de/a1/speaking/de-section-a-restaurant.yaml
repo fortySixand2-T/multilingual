@@ -1,0 +1,24 @@
+id: de-speak-a1-a-restaurant
+level: a1
+section: A
+title: "Einen Tisch reservieren"
+prompt: |
+  Sie möchten in einem Restaurant einen Tisch reservieren. Stellen Sie dem
+  Mitarbeiter oder der Mitarbeiterin Fragen, um die Informationen zu bekommen, die
+  Sie brauchen (Tag, Uhrzeit, Anzahl der Personen, Preis für das Menü).
+points:
+  - "der Tag und die Uhrzeit"
+  - "die Anzahl der Personen"
+  - "der Preis für das Menü"
+  - "eine Frage zu den Gerichten"
+openers:
+  - de: "Restaurant Zum Goldenen Hirsch, guten Tag! Wie kann ich Ihnen helfen?"
+    en: "Zum Goldenen Hirsch restaurant, good day! How can I help you?"
+  - de: "Hallo, willkommen im Restaurant! Möchten Sie einen Tisch reservieren?"
+    en: "Hello, welcome to the restaurant! Would you like to book a table?"
+  - de: "Guten Tag! Hier ist das Restaurant Lindenhof. Was kann ich für Sie tun?"
+    en: "Good day! This is the Lindenhof restaurant. What can I do for you?"
+  - de: "Ja, hallo? Restaurant Am Markt. Bitte sehr!"
+    en: "Yes, hello? Am Markt restaurant. Go ahead!"
+  - de: "Guten Abend und herzlich willkommen! Ist es für eine Reservierung?"
+    en: "Good evening and welcome! Is it for a booking?"

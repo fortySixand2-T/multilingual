@@ -1,0 +1,10 @@
+id: de-write-a-note
+level: a1
+section: A
+title: "Eine Notiz für einen Kollegen"
+min_words: 40
+max_words: 100
+prompt: |
+  Sie gehen heute früher aus dem Büro. Schreiben Sie einem Kollegen eine Notiz:
+  Erklären Sie, warum Sie gehen, was er für Sie machen soll, und bedanken Sie sich.
+target_vocab: [de_danke, de_heute, de_morgen, de_stunde]
