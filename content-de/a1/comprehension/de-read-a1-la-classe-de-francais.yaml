@@ -1,0 +1,40 @@
+id: de-read-a1-la-classe-de-francais
+level: a1
+skill: reading
+title: "Der Deutschkurs"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  In meinem Deutschkurs kommen wir von überall. Amina kommt aus Marokko und Paulo aus
+  Brasilien. Diego kommt aus Mexiko. Wei kommt aus China, Yuki aus Japan und Priya aus
+  Indien. Emma kommt aus England und Luc aus Belgien. Camille kommt aus Frankreich und
+  Sophie aus Kanada. Anna kommt aus Polen, Eleni aus Griechenland und Olga aus
+  Russland. Mehmet kommt aus der Türkei. Carmen kommt aus Spanien und Marco aus
+  Italien. Unsere Lehrerin, Frau Huber, kommt aus Österreich. Jetzt wohnen wir alle
+  in Deutschland. Nächste Woche kommen zwei Studenten aus den USA und eine
+  Studentin aus der Schweiz.
+questions:
+  - id: de-read-a1-la-classe-de-francais.q1
+    prompt: "Woher kommt Mehmet?"
+    options:
+      - "Aus der Türkei"
+      - "Aus Griechenland"
+      - "Aus Polen"
+    answer: "Aus der Türkei"
+    explain: "« Mehmet kommt aus der Türkei. »"
+  - id: de-read-a1-la-classe-de-francais.q2
+    prompt: "Wo wohnen jetzt alle?"
+    options:
+      - "In Deutschland"
+      - "In der Schweiz"
+      - "In Österreich"
+    answer: "In Deutschland"
+    explain: "« Jetzt wohnen wir alle in Deutschland. »"
+  - id: de-read-a1-la-classe-de-francais.q3
+    prompt: "Wer kommt nächste Woche?"
+    options:
+      - "Eine Lehrerin aus Österreich"
+      - "Zwei Studenten aus Kanada"
+      - "Zwei Studenten aus den USA und eine Studentin aus der Schweiz"
+    answer: "Zwei Studenten aus den USA und eine Studentin aus der Schweiz"
+    explain: "« Nächste Woche kommen zwei Studenten aus den USA und eine Studentin aus der Schweiz. »"

@@ -1147,3 +1147,4 @@
 - [2026-11-30] Modified: app/lang/__init__.py — Lexis.capitalize_nouns (German on): a noun's headword is capitalised
 - [2026-11-30] Modified: app/content/enrich.py — My deck lookup returns German nouns capitalised (Hund, not hund)
 - [2026-11-30] Modified: tests/test_lexicon_de.py — noun-only capitalisation test
+- [2026-11-30] Created: content-de/a1/comprehension/de-read-a1-*.yaml, de-reading-*.yaml — 28 German A1 reading sets (twins of the French a1 reading sets), covering every card of the adjektive/adverbien/berufe/familie/farben/haus/koerper/laender/menschen/orte/schule/tiere/verben decks

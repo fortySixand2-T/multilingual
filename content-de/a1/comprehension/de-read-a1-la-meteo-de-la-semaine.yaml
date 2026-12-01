@@ -1,0 +1,37 @@
+id: de-read-a1-la-meteo-de-la-semaine
+level: a1
+skill: reading
+title: "Das Wetter der Woche"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Am Montag ist das Wetter schön: Der Himmel ist blau und es gibt keine Wolke. Die
+  Temperatur steigt auf zwanzig Grad. Am Dienstag gibt es am Morgen Nebel. Am Mittwoch
+  ist das Wetter schlecht: Nehmen Sie einen Regenschirm mit! Am Donnerstagabend gibt
+  es ein Gewitter. Die Luft ist sehr feucht. Das ist normal: In dieser Jahreszeit
+  ändert sich das Wetter schnell.
+questions:
+  - id: de-read-a1-la-meteo-de-la-semaine.q1
+    prompt: "Wie ist das Wetter am Montag?"
+    options:
+      - "Neblig"
+      - "Schön"
+      - "Schlecht"
+    answer: "Schön"
+    explain: "« Am Montag ist das Wetter schön »."
+  - id: de-read-a1-la-meteo-de-la-semaine.q2
+    prompt: "Was sollen Sie am Mittwoch mitnehmen?"
+    options:
+      - "Eine Sonnenbrille"
+      - "Einen Mantel"
+      - "Einen Regenschirm"
+    answer: "Einen Regenschirm"
+    explain: "« Nehmen Sie einen Regenschirm mit! »"
+  - id: de-read-a1-la-meteo-de-la-semaine.q3
+    prompt: "Wie warm ist es am Montag?"
+    options:
+      - "Zwanzig Grad"
+      - "Zehn Grad"
+      - "Dreißig Grad"
+    answer: "Zwanzig Grad"
+    explain: "« Die Temperatur steigt auf zwanzig Grad. »"

@@ -1,0 +1,37 @@
+id: de-read-a1-les-metiers-de-ma-famille
+level: a1
+skill: reading
+title: "Die Berufe in meiner Familie"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Meine Mutter ist Ingenieurin. Mein Vater ist Gärtner. Meine Schwester arbeitet als
+  Kassiererin im Supermarkt. Mein Cousin ist Anwalt. Meine Tante ist Apothekerin.
+  Mein Onkel ist Übersetzer: Er kann vier Sprachen sprechen. Mein Großvater war
+  Musiker. Und unser Nachbar ist Schauspieler am Theater. Der Direktor von meiner
+  Schule sagt: „Alle Berufe sind wichtig.“
+questions:
+  - id: de-read-a1-les-metiers-de-ma-famille.q1
+    prompt: "Was ist der Vater von Beruf?"
+    options:
+      - "Musiker"
+      - "Anwalt"
+      - "Gärtner"
+    answer: "Gärtner"
+    explain: "« Mein Vater ist Gärtner. »"
+  - id: de-read-a1-les-metiers-de-ma-famille.q2
+    prompt: "Warum ist der Onkel Übersetzer?"
+    options:
+      - "Er arbeitet am Theater."
+      - "Er kann vier Sprachen sprechen."
+      - "Er arbeitet im Supermarkt."
+    answer: "Er kann vier Sprachen sprechen."
+    explain: "« Mein Onkel ist Übersetzer: Er kann vier Sprachen sprechen. »"
+  - id: de-read-a1-les-metiers-de-ma-famille.q3
+    prompt: "Was sagt der Direktor?"
+    options:
+      - "Die Schule ist groß."
+      - "Musiker ist der beste Beruf."
+      - "Alle Berufe sind wichtig."
+    answer: "Alle Berufe sind wichtig."
+    explain: "« Alle Berufe sind wichtig. »"

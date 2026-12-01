@@ -1,0 +1,38 @@
+id: de-read-a1-le-demenagement
+level: a1
+skill: reading
+title: "Der Umzug"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Heute ist mein letzter Tag in dieser Wohnung. Die nächste Wohnung liegt hoch: im
+  fünften Stock. Meine Kisten sind voll. Eine Kiste ist leicht, die andere ist sehr
+  schwer. Der Boden ist schmutzig: Ich muss putzen. Mein Freund ist heute
+  beschäftigt, also bin ich allein. Ist es möglich, alles an einem Tag zu machen?
+  Nein, das ist nicht richtig, das ist falsch: Ich brauche zwei Tage. Es ist
+  wichtig, früh zu beginnen, denn ich habe nur wenig Zeit. Am Sonntag bin ich hoffentlich fertig.
+questions:
+  - id: de-read-a1-le-demenagement.q1
+    prompt: "In welchem Stock ist die nächste Wohnung?"
+    options:
+      - "Im fünften Stock"
+      - "Im ersten Stock"
+      - "Im Keller"
+    answer: "Im fünften Stock"
+    explain: "« Die nächste Wohnung liegt hoch: im fünften Stock. »"
+  - id: de-read-a1-le-demenagement.q2
+    prompt: "Warum ist die Person allein?"
+    options:
+      - "Sie möchte allein sein."
+      - "Ihr Freund ist beschäftigt."
+      - "Ihr Freund ist krank."
+    answer: "Ihr Freund ist beschäftigt."
+    explain: "« Mein Freund ist heute beschäftigt, also bin ich allein. »"
+  - id: de-read-a1-le-demenagement.q3
+    prompt: "Wie viele Tage braucht die Person?"
+    options:
+      - "Zwei"
+      - "Drei"
+      - "Einen"
+    answer: "Zwei"
+    explain: "« Ich brauche zwei Tage. »"

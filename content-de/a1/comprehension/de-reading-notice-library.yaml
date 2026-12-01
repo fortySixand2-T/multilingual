@@ -1,0 +1,40 @@
+id: de-read-notice-library
+level: a1
+skill: reading
+title: "Ein Aushang: die Bibliothek"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  STADTBIBLIOTHEK
+  Öffnungszeiten:
+  Dienstag bis Samstag, 10 bis 18 Uhr.
+  Am Sonntag und am Montag geschlossen.
+  Die Ausleihe ist für alle Bürger der Stadt kostenlos.
+  Bitte sprechen Sie hier nur leise. Essen und Trinken sind leider nicht erlaubt.
+  Bitte legen Sie die Bücher nach dem Lesen auf den Tisch. Ist ein Buch kaputt?
+  Dann sagen Sie es uns bitte.
+questions:
+  - id: de-read-notice-library.q1
+    prompt: "An welchen Tagen ist die Bibliothek geschlossen?"
+    options:
+      - "Am Dienstag"
+      - "Am Sonntag und am Montag"
+      - "Am Samstag"
+    answer: "Am Sonntag und am Montag"
+    explain: "« Am Sonntag und am Montag geschlossen. »"
+  - id: de-read-notice-library.q2
+    prompt: "Wann schließt die Bibliothek?"
+    options:
+      - "Um 18 Uhr"
+      - "Um 20 Uhr"
+      - "Um 10 Uhr"
+    answer: "Um 18 Uhr"
+    explain: "« Dienstag bis Samstag, 10 bis 18 Uhr. »"
+  - id: de-read-notice-library.q3
+    prompt: "Muss man für die Ausleihe bezahlen?"
+    options:
+      - "Nein, sie ist kostenlos."
+      - "Ja, aber nur am Samstag."
+      - "Ja, fünf Euro."
+    answer: "Nein, sie ist kostenlos."
+    explain: "« Die Ausleihe ist für alle Bürger der Stadt kostenlos. »"
