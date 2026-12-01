@@ -10,7 +10,7 @@ pass_threshold: 0.6
 script: |
   Hilfe! Schnell, rufen Sie die 112! Es gab einen Unfall, und ein Mann ist verletzt.
   Der Krankenwagen kommt in fünf Minuten und bringt ihn ins Krankenhaus. Er hat eine
-  Verletzung am Arm. Ich habe einen Kurs in Erste Hilfe gemacht; ich will helfen.
+  Verletzung am Arm. Ich habe einen Kurs gemacht und kann Erste Hilfe leisten; ich will helfen.
   Vorsicht, Gefahr: Ich sehe einen Brand im Auto! Holen Sie den Feuerlöscher! Der
   Alarm läuft schon. Ich muss die anderen Autofahrer warnen. Ein Zeuge sagt, ein Dieb
   ist nach dem Diebstahl einer Tasche weggelaufen. Wir müssen die Polizei rufen, und
