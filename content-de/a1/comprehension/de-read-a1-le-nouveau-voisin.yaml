@@ -1,0 +1,45 @@
+id: de-read-a1-le-nouveau-voisin
+level: a1
+skill: reading
+title: "Der neue Nachbar"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Ein Mann kommt mit seiner Frau und ihrem Jungen in unsere Straße. Der Papa heißt
+  Karim. Der Name der Familie ist Haddad. Der Junge ist fast zehn Jahre alt. In diesem
+  Alter spielt er gern draußen, besonders mit seinen Freunden. Die Leute in der Straße
+  freuen sich wirklich: Sie wollen zusammen ein kleines Essen für die neuen Nachbarn
+  machen. Vielleicht am Samstag?
+questions:
+  - id: de-read-a1-le-nouveau-voisin.q1
+    prompt: "Wer kommt in die Straße?"
+    options:
+      - "Ein alter Mann"
+      - "Eine Frau und ihr Mädchen"
+      - "Ein Mann, seine Frau und ihr Junge"
+    answer: "Ein Mann, seine Frau und ihr Junge"
+    explain: "« Ein Mann kommt mit seiner Frau und ihrem Jungen in unsere Straße. »"
+  - id: de-read-a1-le-nouveau-voisin.q2
+    prompt: "Wie ist der Name der Familie?"
+    options:
+      - "Huber"
+      - "Karim"
+      - "Haddad"
+    answer: "Haddad"
+    explain: "« Der Name der Familie ist Haddad. »"
+  - id: de-read-a1-le-nouveau-voisin.q3
+    prompt: "Wo spielt der Junge gern?"
+    options:
+      - "Im Haus"
+      - "In der Schule"
+      - "Draußen"
+    answer: "Draußen"
+    explain: "« spielt er gern draußen »."
+  - id: de-read-a1-le-nouveau-voisin.q4
+    prompt: "Was wollen die Leute in der Straße machen?"
+    options:
+      - "Ein Haus kaufen"
+      - "Zusammen ein kleines Essen machen"
+      - "Ins Kino gehen"
+    answer: "Zusammen ein kleines Essen machen"
+    explain: "« Sie wollen zusammen ein kleines Essen für die neuen Nachbarn machen. »"

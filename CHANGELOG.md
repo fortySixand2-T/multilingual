@@ -1144,3 +1144,4 @@
 - [2026-11-30] Created: content-de/a1/audio/*.mp3 — TTS clips (voice Anna) for every German A1 card, feminine form and listen_type answer
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — CHECKED table of hand-verified IPA for 19 course words the rules got wrong (countries in -ien, foreign stress, -in feminines)
 - [2026-11-30] Modified: content-de/a1/vocab/*.yaml — ipa / fem_ipa written for all 461 German A1 cards
+- [2026-11-30] Created: content-de/a1/comprehension/de-read-a1-*.yaml, de-reading-*.yaml — 28 German A1 reading sets (twins of the French a1 reading sets), covering every card of the adjektive/adverbien/berufe/familie/farben/haus/koerper/laender/menschen/orte/schule/tiere/verben decks

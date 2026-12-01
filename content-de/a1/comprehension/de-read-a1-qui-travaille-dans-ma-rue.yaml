@@ -1,0 +1,39 @@
+id: de-read-a1-qui-travaille-dans-ma-rue
+level: a1
+skill: reading
+title: "Wer arbeitet in meiner Straße?"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Am Morgen öffnet der Bäcker seinen Laden. Die Briefträgerin bringt die Briefe. Ein
+  Polizist fährt mit dem Auto vorbei. Der Fahrer vom Schulbus wartet auf die Kinder.
+  Bei einem Problem mit dem Wasser rufen wir den Klempner. Bei einem Problem mit dem
+  Licht kommt der Elektriker. Der Mechaniker repariert die Autos, und die Friseurin
+  schneidet die Haare. Im Restaurant an der Ecke arbeitet ein Koch aus Italien. Meine
+  Nachbarin ist Krankenpflegerin im Krankenhaus. Der Feuerwehrmann kommt zum Glück
+  nur selten.
+questions:
+  - id: de-read-a1-qui-travaille-dans-ma-rue.q1
+    prompt: "Wer bringt die Briefe?"
+    options:
+      - "Der Bäcker"
+      - "Die Briefträgerin"
+      - "Der Polizist"
+    answer: "Die Briefträgerin"
+    explain: "« Die Briefträgerin bringt die Briefe. »"
+  - id: de-read-a1-qui-travaille-dans-ma-rue.q2
+    prompt: "Wen rufen die Leute bei einem Problem mit dem Wasser?"
+    options:
+      - "Den Mechaniker"
+      - "Den Elektriker"
+      - "Den Klempner"
+    answer: "Den Klempner"
+    explain: "« Bei einem Problem mit dem Wasser rufen wir den Klempner. »"
+  - id: de-read-a1-qui-travaille-dans-ma-rue.q3
+    prompt: "Was macht die Friseurin?"
+    options:
+      - "Sie schneidet die Haare."
+      - "Sie bringt die Briefe."
+      - "Sie repariert die Autos."
+    answer: "Sie schneidet die Haare."
+    explain: "« die Friseurin schneidet die Haare »."

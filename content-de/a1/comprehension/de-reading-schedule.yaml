@@ -1,0 +1,38 @@
+id: de-read-schedule
+level: a1
+skill: reading
+title: "Der Fahrplan"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  Berlin Hauptbahnhof → München Hauptbahnhof
+  Zug 1: Abfahrt 8:00 Uhr, Ankunft 12:10 Uhr.
+  Zug 2: Abfahrt 10:30 Uhr, Ankunft 14:45 Uhr.
+  Zug 3: Abfahrt 14:00 Uhr, Ankunft 18:15 Uhr.
+  Fahrkarten gibt es am Schalter und online.
+  Achtung: Zug 2 kann heute zehn Minuten später ankommen.
+questions:
+  - id: de-read-schedule.q1
+    prompt: "Wann fährt der erste Zug ab?"
+    options:
+      - "Um 14:00 Uhr"
+      - "Um 8:00 Uhr"
+      - "Um 10:30 Uhr"
+    answer: "Um 8:00 Uhr"
+    explain: "« Zug 1: Abfahrt 8:00 Uhr »."
+  - id: de-read-schedule.q2
+    prompt: "Wann kommt der Zug von 10:30 Uhr in München an?"
+    options:
+      - "Um 14:45 Uhr"
+      - "Um 12:10 Uhr"
+      - "Um 18:15 Uhr"
+    answer: "Um 14:45 Uhr"
+    explain: "« Zug 2: Abfahrt 10:30 Uhr, Ankunft 14:45 Uhr. »"
+  - id: de-read-schedule.q3
+    prompt: "Wo kann man Fahrkarten kaufen?"
+    options:
+      - "Nur im Zug"
+      - "Am Schalter und online"
+      - "Im Supermarkt"
+    answer: "Am Schalter und online"
+    explain: "« Fahrkarten gibt es am Schalter und online. »"

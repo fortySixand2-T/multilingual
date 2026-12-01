@@ -1,0 +1,37 @@
+id: de-read-a1-journee-a-l-ecole
+level: a1
+skill: reading
+title: "Ein Tag in der Schule"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Der Unterricht fängt um acht Uhr an. Der Lehrer schreibt die Lektion an die Tafel.
+  Jeder Schüler schreibt die Wörter in sein Heft. Wenn ich ein Wort nicht verstehe,
+  suche ich im Wörterbuch. Um zehn Uhr ist Pause: Wir gehen auf den Schulhof. Am
+  Nachmittag bekommen wir Hausaufgaben für morgen. Unsere Klasse ist klein: Wir sind
+  nur zwölf Schüler.
+questions:
+  - id: de-read-a1-journee-a-l-ecole.q1
+    prompt: "Wo schreibt der Lehrer die Lektion hin?"
+    options:
+      - "In das Heft"
+      - "In das Wörterbuch"
+      - "An die Tafel"
+    answer: "An die Tafel"
+    explain: "« Der Lehrer schreibt die Lektion an die Tafel. »"
+  - id: de-read-a1-journee-a-l-ecole.q2
+    prompt: "Was macht die Person, wenn sie ein Wort nicht versteht?"
+    options:
+      - "Sie sucht im Wörterbuch."
+      - "Sie fragt den Lehrer."
+      - "Sie geht nach Hause."
+    answer: "Sie sucht im Wörterbuch."
+    explain: "« Wenn ich ein Wort nicht verstehe, suche ich im Wörterbuch. »"
+  - id: de-read-a1-journee-a-l-ecole.q3
+    prompt: "Was ist um zehn Uhr?"
+    options:
+      - "Mittagessen"
+      - "Pause"
+      - "Deutschunterricht"
+    answer: "Pause"
+    explain: "« Um zehn Uhr ist Pause »."
