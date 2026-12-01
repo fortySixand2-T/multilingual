@@ -1,0 +1,13 @@
+id: de-write-b2-health-letter
+level: b2
+section: A
+title: "Brief an das Krankenhaus"
+min_words: 120
+max_words: 200
+prompt: |
+  Die Wartezeiten in der Notaufnahme des Krankenhauses in Ihrer Stadt werden immer
+  länger. Schreiben Sie einen Brief an die Krankenhausleitung: Beschreiben Sie das
+  Problem genau, erklären Sie seine Folgen für die Patienten und schlagen Sie
+  mindestens eine konkrete Lösung vor. Schreiben Sie formell und begründen Sie
+  Ihre Vorschläge.
+target_vocab: [de_notaufnahme, de_pflegekraft, de_gesundheitssystem, de_frueherkennung]

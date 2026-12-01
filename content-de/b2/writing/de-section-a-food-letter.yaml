@@ -1,0 +1,15 @@
+id: de-write-b2-food-letter
+level: b2
+section: A
+title: "Brief an die Kantine"
+min_words: 120
+max_words: 200
+prompt: |
+  Die Kantine an Ihrem Arbeitsplatz (oder in Ihrer Mensa) bietet Essen von
+  schlechter Qualität an, und es werden viele Lebensmittel weggeworfen. Schreiben
+  Sie einen Brief an die Leitung: Beschreiben Sie die Probleme, die Sie
+  festgestellt haben, erklären Sie ihre Folgen und schlagen Sie konkrete
+  Verbesserungen vor (Produkte direkt von regionalen Erzeugern, Maßnahmen gegen
+  Verschwendung).
+  Schreiben Sie formell und begründen Sie Ihre Vorschläge.
+target_vocab: [de_fastfood, de_lebensmittelverschwendung, de_direktvermarktung, de_erzeuger]

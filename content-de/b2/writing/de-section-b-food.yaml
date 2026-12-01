@@ -1,0 +1,13 @@
+id: de-write-b2-food-essay
+level: b2
+section: B
+title: "Weniger Fleisch essen?"
+min_words: 250
+max_words: 350
+prompt: |
+  „Um den Planeten zu schützen, sollte jeder deutlich weniger Fleisch essen.“
+  Teilen Sie diese Meinung? Stellen Sie in einem argumentierenden, gut
+  gegliederten Text die Argumente dafür und dagegen dar, veranschaulichen Sie sie
+  mit konkreten Beispielen und formulieren Sie am Schluss Ihre eigene Meinung.
+  Achten Sie auf passende Konnektoren.
+target_vocab: [de_tierhaltung, de_landwirtschaft, de_ernaehrungssouveraenitaet, de_selbstversorgung]

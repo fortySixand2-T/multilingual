@@ -1,0 +1,14 @@
+id: de-write-b2-open-letter
+level: b2
+section: A
+title: "Leserbrief an die Zeitung"
+min_words: 120
+max_words: 200
+prompt: |
+  Eine große Tageszeitung veröffentlicht eine Artikelserie über die Rolle der
+  künstlichen Intelligenz in der Arbeitswelt. Reagieren Sie mit einem Leserbrief
+  an die Redaktion: Legen Sie Ihren Standpunkt differenziert dar, stützen Sie ihn
+  mit einem konkreten Beispiel und schlagen Sie eine Maßnahme vor, die den
+  Beschäftigten bei diesen Veränderungen hilft. Schreiben Sie sachlich und gut
+  gegliedert.
+target_vocab: [de_innovation, de_automatisierung, de_ethik, de_digitalisierung]

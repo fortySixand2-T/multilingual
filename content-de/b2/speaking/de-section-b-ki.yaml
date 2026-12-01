@@ -1,0 +1,24 @@
+id: de-speak-b2-b-ki
+level: b2
+section: B
+title: "Künstliche Intelligenz in der Arbeitswelt"
+prompt: |
+  „Künstliche Intelligenz in der Arbeitswelt: Bedrohung oder Chance?“
+  Entwickeln Sie einen differenzierten Standpunkt und gehen Sie dabei auf die
+  Gegenargumente ein.
+points:
+  - "welche Berufe sich durch die Automatisierung verändern könnten"
+  - "was man tun müsste, um den Wandel zu begleiten"
+  - "relativieren: die tatsächlichen Produktivitätsgewinne"
+  - "wovon eine akzeptable Einführung abhängt"
+openers:
+  - de: "Guten Tag! Künstliche Intelligenz in der Arbeitswelt: Bedrohung oder Chance? Mich interessiert Ihr Standpunkt."
+    en: "Good day! Artificial intelligence at work: threat or opportunity? I'm interested in your position."
+  - de: "Guten Tag! Man hört oft, dass künstliche Intelligenz Millionen von Arbeitsplätzen vernichten wird. Teilen Sie diese Sorge?"
+    en: "Good day! We often hear that AI will wipe out millions of jobs. Do you share that concern?"
+  - de: "Guten Tag! Manche sehen in der KI einen wertvollen Assistenten, andere einen Konkurrenten. Auf welcher Seite stehen Sie?"
+    en: "Good day! Some see AI as a valuable assistant, others as a competitor. Which side are you on?"
+  - de: "In meiner Firma schreibt eine Software schon die Hälfte der Berichte. Sollte man sich darüber freuen oder Sorgen machen?"
+    en: "At my company, software already writes half the reports. Should we be glad or worried?"
+  - de: "Guten Abend! Glauben Sie, dass künstliche Intelligenz die Arbeit interessanter oder unsicherer machen wird?"
+    en: "Good evening! Do you think artificial intelligence will make work more interesting, or more precarious?"
