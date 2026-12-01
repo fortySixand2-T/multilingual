@@ -1,0 +1,65 @@
+id: de-read-b1-bien-s-installer
+level: b1
+skill: reading
+title: "Forum: Gut ankommen in Hamburg"
+time_limit_seconds: 240
+pass_threshold: 0.6
+passage: |
+  Nadia, 34: Ich lebe seit drei Jahren in Hamburg und möchte den Neuen hier ein paar
+  Tipps geben.
+
+  Erstens: Misstrauen Sie Anzeigen mit sehr niedrigen Mieten. Eine
+  Dreizimmerwohnung in Eppendorf für 600 Euro gibt es nicht. Oft verlangt der
+  „Vermieter“ eine Kaution, bevor Sie die Wohnung überhaupt gesehen haben, und dann
+  ist er verschwunden. Zahlen Sie nie etwas ohne Mietvertrag.
+
+  Zweitens: Wenn Sie innerhalb der Stadt umziehen, müssen Sie sich ummelden, und zwar
+  innerhalb von zwei Wochen. Sonst kann es ein Bußgeld geben.
+
+  Mein größter Fehler am Anfang war, alles in einer Woche verstehen zu wollen: die
+  Bürokratie, die Sprache, die Mülltrennung, den Nahverkehr. Nach sieben Tagen war
+  ich völlig erschöpft. Man kann nicht alles gleichzeitig schaffen.
+
+  Wann ich gemerkt habe, dass ich Fortschritte mache? Eines Tages habe ich beim
+  Bäcker bestellt, ohne vorher im Kopf zu übersetzen. Das war ein schöner Moment!
+
+  Und der Winter? Er ist hier nicht besonders kalt, aber lang, grau und dunkel. Mein
+  Rat: Treten Sie gleich im ersten Jahr einem Sportverein bei, egal ob Schwimmen,
+  Rudern oder Volleyball. Man bewegt sich, trifft Leute und hat einen Grund, das
+  Haus zu verlassen.
+
+  Ach, und noch etwas: Zögern Sie nicht, Fragen zu stellen. Viele Hamburger wirken am
+  Anfang kühl, aber sie helfen gern.
+questions:
+  - id: de-read-b1-bien-s-installer.q1
+    prompt: "Wovor warnt Nadia?"
+    options:
+      - "Vor sehr niedrigen Mieten"
+      - "Vor Wohnungen in Eppendorf"
+      - "Vor Sportvereinen"
+    answer: "Vor sehr niedrigen Mieten"
+    explain: "« Misstrauen Sie Anzeigen mit sehr niedrigen Mieten »."
+  - id: de-read-b1-bien-s-installer.q2
+    prompt: "Welchen Fehler hat Nadia am Anfang gemacht?"
+    options:
+      - "Sie hat sich nicht umgemeldet."
+      - "Sie wollte alles in einer Woche verstehen."
+      - "Sie hat eine Kaution ohne Vertrag bezahlt."
+    answer: "Sie wollte alles in einer Woche verstehen."
+    explain: "« Mein größter Fehler am Anfang war, alles in einer Woche verstehen zu wollen »."
+  - id: de-read-b1-bien-s-installer.q3
+    prompt: "Woran hat Nadia gemerkt, dass sie Fortschritte macht?"
+    options:
+      - "Sie hat einen Deutschkurs bestanden."
+      - "Die Leute haben sie nicht mehr gefragt, woher sie kommt."
+      - "Sie musste beim Bestellen nicht mehr im Kopf übersetzen."
+    answer: "Sie musste beim Bestellen nicht mehr im Kopf übersetzen."
+    explain: "« Eines Tages habe ich beim Bäcker bestellt, ohne vorher im Kopf zu übersetzen »."
+  - id: de-read-b1-bien-s-installer.q4
+    prompt: "Was empfiehlt Nadia für den Winter?"
+    options:
+      - "Im Winter in den Süden zu reisen"
+      - "Gleich im ersten Jahr einem Sportverein beizutreten"
+      - "Möglichst viel zu Hause zu bleiben"
+    answer: "Gleich im ersten Jahr einem Sportverein beizutreten"
+    explain: "« Treten Sie gleich im ersten Jahr einem Sportverein bei »."

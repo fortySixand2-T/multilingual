@@ -1105,3 +1105,101 @@
 - [2026-11-30] Modified: qa/issues/1258-lookup-accepts-french-words-as-spanish.md — post-deploy check: maison/house still pass the lexicon guard (frequent in Spanish text); stricter rule rejected (would refuse 107 course words)
 - [2026-11-30] Created: tests/test_language_separation.py — each language keeps its own deck set: no shared content ids or audio files between packs, prefixed packs' ids all carry their prefix
 - [2026-11-30] Renamed: content-es/*/vocab/*.yaml (91 files) — Spanish deck files get es- prefixed Spanish names (animals.yaml → es-animales.yaml); Modified: tests/test_language_separation.py — deck file names may not be shared between packs and carry the pack prefix
+- [2026-11-30] Created: docs/german-parallel-plan.md — German parallel system plan (Standard German, exam family left open, waves 0–4)
+- [2026-11-30] Created: content-de/README.md — German content tree scaffold and its rules
+- [2026-11-30] Modified: app/lang/__init__.py — `de` pack (Deutsch Prep, de_ ids, no exam family named); Lexis.genders + LanguagePack.noun_genders
+- [2026-11-30] Modified: app/content/models.py, app/speech/topics.py — word field accepts every pack code (`de:`); gender may be `n`
+- [2026-11-30] Modified: app/content/{personal_api,enrich,forms}.py — gender checks use the pack's noun_genders
+- [2026-11-30] Modified: scripts/check_parity.py, scripts/check_content.py — gate every non-French pack with a level; German coverage/conjugation tables
+- [2026-11-30] Modified: tests/test_parity.py, tests/test_health.py — parity tests parametrised over twin packs; German health + neuter tests
+- [2026-11-30] Modified: web/src/{api.ts,VocabWord.tsx,VocabWord.test.tsx,screens/MyDeck.tsx} — (n) neuter badge
+- [2026-11-30] Modified: app/config/settings.py — language comment lists de
+- [2026-11-30] Created: app/tutor/prompts/de/{a1,a2,b1,b2}_drill.md — German drill tutor prompts (no exam named; articles, V2, Perfekt, cases, Konjunktiv)
+- [2026-11-30] Created: app/speech/prompts/de/{examiner,conversation}.md — German speaking examiner (Teil A role-play, Sie register) and conversation partner
+- [2026-11-30] Created: app/assessment/prompts/de/writing_grader.md — German writing grader; the fixed reference keys mapped to German grammar (cases, gender, adjective endings, V2/verb-final, Perfekt haben/sein, contractions)
+- [2026-11-30] Created: app/ai/prompts/de/pairwise_judge.md, app/content/prompts/de/{enrich,forms}.md — German judge, lexicographer (gender m/f/n) and forms reference
+- [2026-11-30] Created: content-de/a1/speaking/*.yaml — 11 German A1 speaking topics (Teil A ×3, Teil B ×3, 5 conversations), de:/en: openers
+- [2026-11-30] Created: content-de/a1/writing/*.yaml, content-de/a1/writing/calibration/samples.yaml — 8 German A1 writing tasks (target_vocab ids agreed with the A1 bank) and 2 calibration samples
+- [2026-11-30] Modified: app/lang/__init__.py — German Lexis (case articles, three-gender article/suffix rules, umlaut-keeping fold, persons, sich, weak-verb rule, separable prefixes, verb-second); new Lexis fields verb_second, separable_prefixes; gender_suffixes exceptions now map word -> real gender; new pack field typed_spellings
+- [2026-11-30] Modified: app/content/enrich.py — suffix_gender returns an exception's own gender (no two-gender flip)
+- [2026-11-30] Modified: app/content/conjugation.py — verb-second order (ich freue mich, ich habe Angst), separable verbs (ich stehe auf) judged by their base verb; phrase rest keeps its case
+- [2026-11-30] Modified: app/content/forms.py — Spanish -se rule skipped when the pack has no pronominal suffix; separable particle moved last (ich aufstehe -> ich stehe auf)
+- [2026-11-30] Modified: app/api/health.py, web/src/api.ts, web/src/screens/Lesson.tsx — typed answers spell out the pack's typed_spellings (German Strasse = Straße, schon != schön)
+- [2026-11-30] Modified: Dockerfile — de_DE-thorsten-medium voice (in the unloadable-voice check), content-de copied
+- [2026-11-30] Created: docker-compose.de.yml — German instance (project multilingual-de, port 9002, French Ollama network, CPU Whisper)
+- [2026-11-30] Modified: .github/workflows/ci.yml — boot + smoke de:9002; id assertion generalised to each pack's prefix
+- [2026-11-30] Modified: bench/voices/{compare_voices,word_voices}.py, bench/voices/README.md — BENCH_LANG selects the language; German voice results
+- [2026-11-30] Created: bench/voices/words-de.txt — 80 German words for the isolated-word voice bench
+- [2026-11-30] Modified: tests/{conftest,test_lang_backend,test_health}.py, web/src/screens/Lesson.test.tsx — German fixture and cases (articles, suffix gender, weak/strong/separable verbs, forms, folding, voices, typed spellings)
+- [2026-11-30] Created: scripts/build_lexicon_de.py — builds the German lexicon tables (gloss, forms, conj, gender, ipa) from the kaikki German extract + wordfreq
+- [2026-11-30] Created: app/content/data/de_{gloss,forms,conj,ipa}.tsv.gz, app/content/data/de_gender.tsv — German lexicon tables (m/f/n genders, separable verbs, sich rows, lowercase keys)
+- [2026-11-30] Created: scripts/build_vocab_ipa_de.py — fills ipa/fem_ipa on content-de vocab cards: Wiktionary, then compounds, then spelling rules
+- [2026-11-30] Created: tests/fixtures/content-de/a1/vocab/de-fixture.yaml — 50 common A1 words for the German IPA builder
+- [2026-11-30] Created: tests/test_build_vocab_ipa_de.py, tests/test_lexicon_de.py — German IPA builder and lexicon tests (neuter gender, separable verb, unknown word refused)
+- [2026-11-30] Modified: app/lang/__init__.py — de pack reads its lexicon tables; Lexis require_known_word + wordfreq credit
+- [2026-11-30] Modified: app/content/data/NOTICE.md — German tables' sources and changes
+- [2026-11-30] Created: content-de/a1/vocab/de-*.yaml — German A1 bank: 23 decks, 461 cards mirroring French A1 topics and sizes (de_ ids, der/die/das genders)
+- [2026-11-30] Created: content-de/a1/lessons/de-*.yaml — 52 German A1 lessons / 331 exercises mirroring the French A1 sequence and exercise types
+- [2026-11-30] Created: content-de/a1/path.yaml — 24 German A1 units (de-a1.u1–u24), same titles, icons and unlock chain as French
+- [2026-11-30] Created: content-de/a1/audio/*.mp3 — TTS clips (voice Anna) for every German A1 card, feminine form and listen_type answer
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — CHECKED table of hand-verified IPA for 19 course words the rules got wrong (countries in -ien, foreign stress, -in feminines)
+- [2026-11-30] Modified: content-de/a1/vocab/*.yaml — ipa / fem_ipa written for all 461 German A1 cards
+- [2026-11-30] Modified: app/lang/__init__.py — Lexis.capitalize_nouns (German on): a noun's headword is capitalised
+- [2026-11-30] Modified: app/content/enrich.py — My deck lookup returns German nouns capitalised (Hund, not hund)
+- [2026-11-30] Modified: tests/test_lexicon_de.py — noun-only capitalisation test
+- [2026-11-30] Created: content-de/a1/comprehension/de-read-a1-*.yaml, de-reading-*.yaml — 28 German A1 reading sets (twins of the French a1 reading sets), covering every card of the adjektive/adverbien/berufe/familie/farben/haus/koerper/laender/menschen/orte/schule/tiere/verben decks
+- [2026-11-30] Created: content-de/a1/comprehension/de-listen*.yaml — 18 German A1 listening sets, one per French set; cover every card of the greetings, café, shopping, food, restaurant, directions, weather, numbers, time and days decks
+- [2026-11-30] Created: content-de/a1/audio/de-listen-*.mp3, de-greet-de.mp3 — TTS (voice Anna) of the 18 listening scripts
+- [2026-11-30] Created: content-de/a1/exam/de-mock-{1..6}.yaml — six A1 level practice mocks (default format, no exam family named); 4–6 mirror the French diploma-mock structure
+- [2026-11-30] Modified: scripts/check_content.py — German A1 comprehension coverage floor set to 100%
+- [2026-11-30] Created: content-de/a2/speaking/de-section-{a,b}-*.yaml — six German A2 speaking topics (A: bibliothek, wohnung, reise; B: markt, viertel, verkehrsmittel), twins of the French A2 topics
+- [2026-11-30] Created: content-de/a2/writing/de-section-{a,b}-*.yaml — eight German A2 writing tasks (doctor, hotel, landlord, weekend, healthy-eating, public-transport, remote-work, travel) with de_ target_vocab ids from the A2 bank
+- [2026-11-30] Modified: content-de/a2/speaking — "Ruhe oder Trubel" for le calme ou l'animation
+- [2026-11-30] Created: content-de/a2/vocab/*.yaml (25 decks) — German A2 vocabulary, 518 cards mirroring French A2 topic for topic
+- [2026-11-30] Created: content-de/a2/lessons/de-*.yaml (59 lessons) — German A2 lessons, same exercise-type mix as French A2
+- [2026-11-30] Created: content-de/a2/path.yaml — 35 units de-a2.u1–u35 mirroring the French A2 path
+- [2026-11-30] Created: content-de/a2/audio/*.mp3 (566 files) — TTS of the 518 A2 cards, 13 feminine forms and 35 listen_type answers
+- [2026-11-30] Modified: content-de/a2/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 48 hand-checked IPA entries (A2 loans, garbled Wiktionary rows); CHECKED now wins over Wiktionary
+- [2026-11-30] Modified: content-de/a1/vocab/{de-familie,de-verben,de-wegbeschreibung,de-zahlen}.yaml — fixed garbled IPA (Cousin, nehmen, sagen, Süden, vierzehn)
+- [2026-11-30] Created: content-de/b1/speaking/de-section-a-{weiterbildung,wohnungssuche,problem}.yaml — German B1 Section A speaking topics (Weiterbildung, Hausverwaltung call, heating problem with Vermieter)
+- [2026-11-30] Created: content-de/b1/speaking/de-section-b-{flugreisen,ehrenamt,bildschirme}.yaml — German B1 Section B speaking topics (air travel, compulsory social year, children and screens)
+- [2026-11-30] Created: content-de/b1/writing/de-section-a-{bank-error,cover-letter,remote-request,rental-issue}.yaml — German B1 Section A writing tasks (80–150 words)
+- [2026-11-30] Created: content-de/b1/writing/de-section-b-{education,environment,immigration,social-media}.yaml — German B1 Section B writing tasks (180–300 words)
+- [2026-11-30] Modified: content-de/b1/speaking — phone line "Ich höre Sie schlecht"
+- [2026-11-30] Created: content-de/a2/comprehension/de-listen-a2-{a-la-banque,a-la-gare,au-telephone-et-a-la-poste,chez-le-garagiste,probleme-d-ordinateur,un-accident-dans-la-rue}.yaml, de-listening-{directions-transport,doctor,interview,past-holiday,radio-ad,recipe,restaurant,traffic-weather,voicemail-travel,weekend-plans}.yaml — German A2 listening: 16 sets mirroring French A2, covering every card in the Geld, Kommunikation, Verkehr, Reisen, Kochen, Stadt, Notfälle, Feste and Freizeit decks
+- [2026-11-30] Created: content-de/a2/audio/de-listen-a2-*.mp3 — TTS audio (voice Anna) for the 16 German A2 listening sets
+- [2026-11-30] Modified: content-de/a2/comprehension/de-listen-a2-un-accident-dans-la-rue.yaml (+mp3) — "kann Erste Hilfe leisten" instead of ungrammatical "Kurs in Erste Hilfe"
+- [2026-11-30] Created: content-de/a2/comprehension/de-read-a2-*.yaml (20 files) — German A2 reading sets mirroring the French read-a2-* sets one-for-one, re-authored for Germany
+- [2026-11-30] Created: content-de/a2/comprehension/de-reading-*.yaml (9 files) — German A2 reading sets (blog, complaint, hotel e-mail, forum, itinerary, job ad, news, recipe, review); with the 20 above they cover all 336 cards of the 16 assigned A2 decks
+- [2026-11-30] Created: content-de/a2/exam/de-mock-{1,2,3}.yaml — A2 level practice mocks (default format, no exam family)
+- [2026-11-30] Modified: scripts/check_content.py — German A2 comprehension coverage floor 100%
+- [2026-11-30] Modified: content-de/a2/comprehension — genitive "des Semesters" / "des Sees" for spoken "vom"
+- [2026-11-30] Created: content-de/b2/speaking/de-section-{a-mietvertrag,a-rechnung,a-umschulung,b-ki,b-soziale-medien,b-homeoffice}.yaml — German B2 speaking topics (sections A and B), mirroring French B2
+- [2026-11-30] Created: content-de/b2/writing/de-section-{a-city-letter,a-food-letter,a-health-letter,a-open-letter,b-ecology,b-food,b-misinformation,b-work}.yaml — German B2 writing tasks, mirroring French B2 (target_vocab awaits the B2 bank)
+- [2026-11-30] Modified: content-de/b2/speaking/de-section-a-umschulung.yaml — "Bestandsaufnahme machen" instead of calqued "Bilanz ziehen"
+- [2026-11-30] Created: content-de/b1/vocab/*.yaml (23 decks) — German B1 vocabulary, 552 cards mirroring the French B1 decks
+- [2026-11-30] Created: content-de/b1/lessons/*.yaml (52 files) — German B1 lessons mirroring French B1 exercise mix and new-word counts
+- [2026-11-30] Created: content-de/b1/path.yaml — 31 units de-b1.u1–u31 mirroring the French B1 path
+- [2026-11-30] Created: content-de/b1/audio/*.mp3 (624 files) — TTS of the 552 B1 cards, 24 feminine forms and 48 listen_type answers
+- [2026-11-30] Modified: content-de/b1/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 65 hand-checked B1 IPA entries (loans, prefix stress, -in feminines, garbled Wiktionary rows)
+- [2026-11-30] Modified: content-de/b2/writing/{health-letter,ecology,work} — target_vocab ids that collide with B1 swapped (rettungsdienst, erneuerbare_energien, ressourcenschonung, wertschaetzung)
+- [2026-11-30] Created: content-de/b1/comprehension/de-listen-b1-*.yaml (19 files) — German B1 listening sets mirroring the 19 French B1 listening sets, re-set in Germany; cover every card of the finanzen, rechte, mobilitaet, technologie, beziehungen, medien, zukunft, lebensstil, ratschlaege and verben-b1-2 decks
+- [2026-11-30] Created: content-de/b1/audio/de-listen-b1-*.mp3 (19 files) — TTS audio (voice Anna) for the German B1 listening sets
+- [2026-11-30] Created: content-de/b1/comprehension/de-read-b1-*.yaml (30 files) — German B1 reading sets mirroring the French B1 reading sets, set in Germany; cover every card of 13 B1 decks
+- [2026-11-30] Created: content-de/b1/comprehension/de-topic-b1-*.yaml (6 files) — German B1 short-text topic sets (4 options, topic + vocab deck from the text)
+- [2026-11-30] Created: content-de/b1/exam/de-mock-{1..5}.yaml — B1 level practice mocks mirroring French B1 (default format, no exam family)
+- [2026-11-30] Modified: scripts/check_content.py — German B1 comprehension coverage floor 100%
+- [2026-11-30] Created: content-de/b2/vocab/*.yaml (20 decks) — German B2 bank, 535 cards mirroring the French B2 decks
+- [2026-11-30] Created: content-de/b2/lessons/*.yaml (49 lessons) — de-<French id> lessons with the French exercise-type order, new-word counts and match_pairs sizes
+- [2026-11-30] Created: content-de/b2/path.yaml — 28 units de-b2.u1–u28 mirroring the French B2 path
+- [2026-11-30] Modified: content-de/b2/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 143 hand-checked B2 IPA entries (Latin/French stress, loans, -in feminines, mis-split compounds, garbled Wiktionary rows)
+- [2026-11-30] Created: content-de/b2/audio/*.mp3 (604 files) — TTS of the 535 B2 cards, their feminine forms and the listen_type answers
+- [2026-11-30] Modified: content-de/b2/writing/{food-letter,food} — prompts now name their target words (Fastfood, Direktvermarktung; Tierhaltung, Selbstversorgung, Ernährungssouveränität)
+- [2026-12-01] Created: content-de/b2/comprehension/de-listen-b2-*.yaml (15 files) — German B2 listening sets mirroring the French 15 one-for-one, re-set in Germany; scripts cover every card of the kultur, journalismus, landwirtschaft, gesundheitspolitik, digitale-welt, arbeitswelt, politik and wirtschaftsnachrichten decks
+- [2026-12-01] Created: content-de/b2/audio/de-listen-b2-*.mp3 (15 files) — TTS (Anna) of the B2 listening scripts
+- [2026-11-30] Created: content-de/b2/comprehension/de-read-b2-*.yaml (20 files) — German B2 reading sets mirroring the 20 French B2 sets one-for-one (same question counts, time limits, thresholds), re-set in Germany; passages cover every card of the volkswirtschaft, bildungspolitik, unternehmen, klima-energie, geschichte, justiz, migration, psychologie, wissenschaft, gesellschaft, verben-b2 and stadtentwicklung decks (321/321)
+- [2026-12-01] Created: content-de/b2/exam/de-mock-{1..4}.yaml — B2 level practice mocks mirroring French B2 (default format, no exam family)
+- [2026-12-01] Modified: scripts/check_content.py — German B2 comprehension coverage floor 100% (German A1–B2 now all at 100)

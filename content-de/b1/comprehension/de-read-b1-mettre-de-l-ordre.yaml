@@ -1,0 +1,61 @@
+id: de-read-b1-mettre-de-l-ordre
+level: b1
+skill: reading
+title: "Ordnung in die Finanzen bringen"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Im Januar möchten viele Menschen ihre Finanzen endlich in Ordnung bringen. Sie
+  haben große Pläne: Schulden zurückzahlen, sparen, vielleicht eine Wohnung kaufen.
+  Man kann viel vorhaben, aber man braucht vor allem Geduld. Im Januar will man sich
+  bemühen; schwierig ist es, im März und im Juni weiterzumachen. Nicht die
+  Begeisterung vom Anfang macht den Unterschied, sondern die Ausdauer: Man muss den
+  Plan fortsetzen, auch wenn es einmal schlecht läuft.
+
+  Ein guter Tipp: Fragen Sie einmal im Jahr kostenlos Ihre Daten bei der Schufa ab.
+  Ihr Score entscheidet nämlich mit, welchen Zinssatz die Bank Ihnen für einen
+  Kredit anbietet. Ein Fehler in den Daten kann Sie somit viel Geld kosten.
+
+  Viele lassen sich von einem Anlageberater helfen. Das kann sinnvoll sein, aber
+  denken Sie daran: Er wird für seine Beratung bezahlt, oft durch Provisionen. Kein
+  Berater kann die Zukunft vorhersagen, und niemand kann den Markt dauerhaft
+  übertreffen.
+
+  Und wenn ein ernstes Problem kommt, zum Beispiel eine Krankheit oder der Verlust der
+  Arbeit? Dann sollten Sie früh darüber sprechen, mit der Bank oder mit einer
+  Schuldnerberatung. Eine schwierige Angelegenheit wird nicht leichter, wenn man
+  wartet. Wer sich entschließen kann, früh zu handeln, wird sein Ziel trotzdem
+  erreichen.
+questions:
+  - id: de-read-b1-mettre-de-l-ordre.q1
+    prompt: "Was macht laut Text den Unterschied?"
+    options:
+      - "Die Ausdauer, nicht die Begeisterung vom Anfang"
+      - "Ein hohes Einkommen"
+      - "Ein guter Anlageberater"
+    answer: "Die Ausdauer, nicht die Begeisterung vom Anfang"
+    explain: "« Nicht die Begeisterung vom Anfang macht den Unterschied, sondern die Ausdauer »."
+  - id: de-read-b1-mettre-de-l-ordre.q2
+    prompt: "Warum soll man einmal im Jahr seine Daten bei der Schufa abfragen?"
+    options:
+      - "Weil es Pflicht ist"
+      - "Weil der Score den Zinssatz für einen Kredit mitbestimmt"
+      - "Weil man sonst kein Konto eröffnen kann"
+    answer: "Weil der Score den Zinssatz für einen Kredit mitbestimmt"
+    explain: "« Ihr Score entscheidet nämlich mit, welchen Zinssatz die Bank Ihnen für einen Kredit anbietet »."
+  - id: de-read-b1-mettre-de-l-ordre.q3
+    prompt: "Was sagt der Text über einen Anlageberater?"
+    options:
+      - "Er kann die Zukunft vorhersagen."
+      - "Er arbeitet kostenlos."
+      - "Er kann helfen, wird aber für seine Beratung bezahlt."
+    answer: "Er kann helfen, wird aber für seine Beratung bezahlt."
+    explain: "« Das kann sinnvoll sein, aber denken Sie daran: Er wird für seine Beratung bezahlt »."
+  - id: de-read-b1-mettre-de-l-ordre.q4
+    prompt: "Was rät der Autor, wenn ein ernstes Problem kommt?"
+    options:
+      - "Früh darüber zu sprechen"
+      - "Abzuwarten, bis es sich von selbst löst"
+      - "Einen neuen Kredit aufzunehmen"
+    answer: "Früh darüber zu sprechen"
+    explain: "« Dann sollten Sie früh darüber sprechen »."

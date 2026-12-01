@@ -1,0 +1,38 @@
+id: de-couleurs-03
+title: "Shades & review"
+grammar_point: "light / dark shades: hellblau, dunkelblau"
+grammar_category: "Adjectives & comparison"
+est_minutes: 5
+new_vocab: [de_lila, de_hell, de_dunkel]
+pass_threshold: 8.0
+exercises:
+  - id: de-couleurs-03.e1
+    type: mcq
+    prompt: "“dark blue” = ?"
+    options: ["dunkelblau", "hellblau", "rosa"]
+    answer: "dunkelblau"
+    explain: "dunkel + blau = dunkelblau; hell + blau = hellblau (light blue)."
+
+  - id: de-couleurs-03.e2
+    type: translate
+    prompt: "Translate: “purple”"
+    answer: "lila"
+    accept: ["violett"]
+
+  - id: de-couleurs-03.e3
+    type: translate
+    prompt: "Translate: “light (colour)”"
+    answer: "hell"
+
+  - id: de-couleurs-03.e4
+    type: word_bank
+    prompt: "Build: “The sky is dark.”"
+    tokens: ["Der", "Himmel", "ist", "dunkel", "hell"]
+    answer: ["Der", "Himmel", "ist", "dunkel"]
+
+  - id: de-couleurs-03.e5
+    type: match_pairs
+    pairs:
+      - ["lila", "purple"]
+      - ["hell", "light (colour); bright"]
+      - ["dunkel", "dark"]

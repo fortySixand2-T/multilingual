@@ -1,0 +1,40 @@
+id: de-read-b1-advice-forum
+level: b1
+skill: reading
+title: "Forum: Den Beruf wechseln?"
+time_limit_seconds: 240
+pass_threshold: 0.6
+passage: |
+  Julia: Ich bin seit zehn Jahren Bankkauffrau und langweile mich. Ich träume von
+  einer Ausbildung als Tischlerin, aber ich zögere: Ich habe zwei Kinder, und ohne
+  mein Gehalt wird es finanziell schwierig. Soll ich es trotzdem wagen?
+
+  Marc: Ich war in derselben Situation. Mein Rat: Kündigen Sie nicht sofort. Machen
+  Sie zuerst einen Kurs am Abend und behalten Sie Ihre Stelle. So sehen Sie, ob der
+  neue Beruf Ihnen wirklich gefällt. Fragen Sie auch bei der Arbeitsagentur, ob es
+  Unterstützung gibt. Das Wichtigste ist, das Projekt vorsichtig vorzubereiten.
+questions:
+  - id: de-read-b1-advice-forum.q1
+    prompt: "Was ist Julias Problem?"
+    options:
+      - "Sie hat keine Arbeit."
+      - "Ein Berufswechsel ist für sie ein finanzielles Risiko."
+      - "Ihre Kinder wollen nicht, dass sie arbeitet."
+    answer: "Ein Berufswechsel ist für sie ein finanzielles Risiko."
+    explain: "« ohne mein Gehalt wird es finanziell schwierig »."
+  - id: de-read-b1-advice-forum.q2
+    prompt: "Was soll Julia laut Marc zuerst tun?"
+    options:
+      - "Sofort kündigen"
+      - "Eine neue Bank suchen"
+      - "Einen Kurs am Abend machen und ihre Stelle behalten"
+    answer: "Einen Kurs am Abend machen und ihre Stelle behalten"
+    explain: "« Machen Sie zuerst einen Kurs am Abend und behalten Sie Ihre Stelle »."
+  - id: de-read-b1-advice-forum.q3
+    prompt: "Was ist für Marc das Wichtigste?"
+    options:
+      - "Das Projekt vorsichtig vorzubereiten"
+      - "Schnell eine Entscheidung zu treffen"
+      - "Mit den Kindern zu sprechen"
+    answer: "Das Projekt vorsichtig vorzubereiten"
+    explain: "« Das Wichtigste ist, das Projekt vorsichtig vorzubereiten »."

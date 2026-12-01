@@ -18,6 +18,8 @@ from typing import Annotated, Literal
 
 from pydantic import AliasChoices, BaseModel, ConfigDict, Field, model_validator
 
+from app.lang import PACKS
+
 _Strict = ConfigDict(extra="forbid")
 
 
@@ -140,19 +142,20 @@ class Lesson(BaseModel):
 class Vocab(BaseModel):
     model_config = _Strict
     id: str  # this IS the FSRS card key
-    # The word itself. YAML spells the key for the pack (`fr:` / `es:`); code reads
+    # The word itself. YAML spells the key for the pack (`fr:` / `es:` / `de:`); code reads
     # `.fr` either way and dumps it as `fr`, so every consumer is unchanged.
-    fr: str = Field(validation_alias=AliasChoices("fr", "es"))
+    fr: str = Field(validation_alias=AliasChoices(*PACKS))
     en: str
     audio: str = ""
     pos: str = ""
     tags: list[str] = []
-    # Grammatical gender of the word, shown to learners as (m)/(fe):
-    #   "m"  masculine    "f"  feminine    "mf" both forms exist (e.g. ami / amie)
+    # Grammatical gender of the word, shown to learners as (m)/(fe)/(n):
+    #   "m"  masculine    "f"  feminine    "n"  neuter (German; only in packs that have it)
+    #   "mf" both forms exist (e.g. ami / amie)
     #   ""   not gendered (verbs, adverbs, phrases, numerals…)
     # `fem` is the feminine spelling and is REQUIRED for (and only for) "mf" words; its
     # pronunciation clip follows the convention `<level>/audio/<id>_f.mp3`.
-    gender: Literal["", "m", "f", "mf"] = ""
+    gender: Literal["", "m", "f", "n", "mf"] = ""
     fem: str = ""
     # Checked IPA for `fr` / `fem`, built by scripts/build_vocab_ipa.py (Lexique383 +
     # Piper, disagreements hand-reviewed) — never hand-typed per card.

@@ -1,0 +1,20 @@
+id: de-mock-4
+level: a1
+title: "Übungsprüfung — A1 (4): Mitteilungen und Anzeigen"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 1800
+    comprehension_set_ids: [de-read-ad-apartment, de-read-notice-library, de-read-jobad, de-read-email-invite]
+  - skill: listening
+    time_limit_seconds: 1200
+    comprehension_set_ids: [de-listen-phone-msg, de-listen-announcement, de-listen-time, de-listen-a1-au-restaurant-ce-soir]
+  - skill: writing
+    time_limit_seconds: 1800
+    writing_task_ids: [de-write-a-invite]
+  - skill: speaking
+    time_limit_seconds: 1020
+    speaking_prompts:
+      - "Gespräch über Sie (1 Min.): Der Prüfer fragt Sie nach Ihrem Namen, Ihrer Nationalität, Ihrer Familie, Ihrer Arbeit und Ihren Hobbys. Antworten Sie einfach."
+      - "Informationen austauschen (2 Min.): Sie möchten den Prüfer kennenlernen. Stellen Sie Fragen mit diesen Wörtern: Vorname? · Arbeit? · Familie? · Adresse? · Sport? · Wochenende?"
+      - "Rollenspiel (2 Min.) — In der Bäckerei. Sie kaufen das Frühstück für Ihre Familie. Der Prüfer ist der Verkäufer. Preise: Brötchen 0,50 € · Brezel 0,90 € · Croissant 1,20 € · Orangensaft 2,50 €. Fragen Sie nach den Preisen, sagen Sie die Menge und bezahlen Sie. Vergessen Sie nicht, zu grüßen und höflich zu sein."

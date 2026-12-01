@@ -1,0 +1,54 @@
+id: de-connecteurs-b1-01
+title: "However, therefore"
+grammar_point: "connector adverbs take position 1, the verb comes next: Trotzdem gehen wir …"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [de_trotzdem, de_jedoch, de_dennoch, de_daher, de_somit, de_allerdings]
+pass_threshold: 8.0
+exercises:
+  - id: de-connecteurs-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["dennoch", "yet, still"]
+      - ["trotzdem", "nevertheless, anyway"]
+      - ["jedoch", "however"]
+
+  - id: de-connecteurs-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["daher", "therefore, that's why"]
+      - ["somit", "thus, consequently"]
+      - ["allerdings", "admittedly, however"]
+
+  - id: de-connecteurs-b1-01.e3
+    type: mcq
+    prompt: "“Es regnet. ___ gehen wir spazieren.”"
+    options: ["Trotzdem", "Obwohl", "Weil"]
+    answer: "Trotzdem"
+    explain: "trotzdem is followed directly by the verb: Trotzdem gehen wir …"
+
+  - id: de-connecteurs-b1-01.e4
+    type: mcq
+    prompt: "“Die Wohnung ist schön, ___ ist sie sehr teuer.”"
+    options: ["allerdings", "obwohl", "damit"]
+    answer: "allerdings"
+    explain: "allerdings = admittedly, however; the verb follows it."
+
+  - id: de-connecteurs-b1-01.e5
+    type: mcq
+    prompt: "“Er war krank, ___ konnte er nicht kommen.”"
+    options: ["daher", "trotzdem", "jedoch"]
+    answer: "daher"
+    explain: "daher = therefore, that's why."
+
+  - id: de-connecteurs-b1-01.e6
+    type: word_bank
+    prompt: "Build: “The plan is good, but expensive.”"
+    tokens: ["Der", "Plan", "ist", "gut,", "jedoch", "teuer", "obwohl", "sind"]
+    answer: ["Der", "Plan", "ist", "gut,", "jedoch", "teuer"]
+
+  - id: de-connecteurs-b1-01.e7
+    type: translate
+    prompt: "Translate: “Thus the problem is solved.”"
+    answer: "Somit ist das Problem gelöst."
+    accept: ["Damit ist das Problem gelöst."]

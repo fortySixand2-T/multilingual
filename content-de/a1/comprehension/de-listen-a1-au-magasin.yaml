@@ -1,0 +1,39 @@
+id: de-listen-a1-au-magasin
+level: a1
+skill: listening
+title: "Im Geschäft"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-a1-au-magasin.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Entschuldigung, wo ist das Geschäft? Gehen Sie nach Norden, dann an der Kreuzung nach Süden.
+  Es ist nicht hier. Danke! Guten Tag, kann ich diesen Mantel anprobieren? Natürlich. Legen
+  Sie Ihre Sachen in den Korb. Hier sind Ihr Kleingeld und Ihre Quittung. Gestern waren auch
+  viele Kunden hier. Ja, jedes Jahr im Dezember.
+questions:
+  - id: de-listen-a1-au-magasin.q1
+    prompt: "Welchen Weg muss man nehmen?"
+    options:
+      - "Nach Norden, dann nach Süden"
+      - "Immer geradeaus"
+      - "Nach links, dann nach rechts"
+    answer: "Nach Norden, dann nach Süden"
+    explain: "« Gehen Sie nach Norden, dann an der Kreuzung nach Süden. »"
+  - id: de-listen-a1-au-magasin.q2
+    prompt: "Was möchte der Kunde?"
+    options:
+      - "Einen Mantel anprobieren"
+      - "Einen Korb kaufen"
+      - "Mit Karte bezahlen"
+    answer: "Einen Mantel anprobieren"
+    explain: "« kann ich diesen Mantel anprobieren? »"
+  - id: de-listen-a1-au-magasin.q3
+    prompt: "Wann sind viele Kunden hier?"
+    options:
+      - "Jedes Jahr im Dezember"
+      - "Jeden Montag"
+      - "Nie"
+    answer: "Jedes Jahr im Dezember"
+    explain: "« Ja, jedes Jahr im Dezember. »"

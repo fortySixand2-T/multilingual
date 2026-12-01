@@ -1,0 +1,39 @@
+id: de-listen-a2-voicemail-travel
+level: a2
+skill: listening
+title: "Nachricht: Ihr Flug ist geändert"
+time_limit_seconds: 100
+audio_ref: a2/audio/de-listen-a2-voicemail-travel.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Guten Tag, Frau Wagner, hier ist das Reisebüro Sonnenschein. Ihr Flug am Dienstag ist
+  wegen des schlechten Wetters gestrichen. Wir haben für Sie einen Platz im Flug am
+  Mittwochmorgen um neun Uhr reserviert. Seien Sie bitte um sieben Uhr am Flughafen.
+  Bitte rufen Sie uns zurück, um das zu bestätigen. Vielen Dank!
+questions:
+  - id: de-listen-a2-voicemail-travel.q1
+    prompt: "Warum ist der Flug gestrichen?"
+    options:
+      - "Wegen des schlechten Wetters"
+      - "Wegen eines Streiks"
+      - "Wegen eines Unfalls"
+    answer: "Wegen des schlechten Wetters"
+    explain: "« wegen des schlechten Wetters gestrichen »"
+  - id: de-listen-a2-voicemail-travel.q2
+    prompt: "Wann ist der neue Flug?"
+    options:
+      - "Am Mittwochmorgen um neun Uhr"
+      - "Am Dienstag um neun Uhr"
+      - "Am Mittwochabend um sieben Uhr"
+    answer: "Am Mittwochmorgen um neun Uhr"
+    explain: "« einen Platz im Flug am Mittwochmorgen um neun Uhr reserviert »"
+  - id: de-listen-a2-voicemail-travel.q3
+    prompt: "Was soll Frau Wagner machen?"
+    options:
+      - "Das Reisebüro zurückrufen"
+      - "Zum Reisebüro gehen"
+      - "Eine E-Mail schreiben"
+    answer: "Das Reisebüro zurückrufen"
+    explain: "« Bitte rufen Sie uns zurück, um das zu bestätigen. »"

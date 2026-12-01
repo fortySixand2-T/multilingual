@@ -1,0 +1,79 @@
+id: de-immigration-b1-04
+title: "Your immigration file"
+grammar_point: "Passiv Präteritum: Mein Antrag wurde genehmigt / abgelehnt"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [de_niederlassungserlaubnis, de_asylbewerber, de_zulaessigkeit, de_anspruch, de_biometrisches_foto, de_fingerabdruck, de_fuehrungszeugnis, de_bescheid, de_buerge, de_familiennachzug, de_fachkraft, de_gleichwertigkeit, de_anerkennung, de_aufenthaltstitel, de_verlaengerung, de_ablaufdatum, de_ablehnung, de_bearbeitungszeit, de_bearbeitungsgebuehr, de_aufenthaltserlaubnis]
+pass_threshold: 8.0
+exercises:
+  - id: de-immigration-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["die Niederlassungserlaubnis", "permanent residence permit"]
+      - ["der Asylbewerber", "asylum seeker"]
+      - ["die Zulässigkeit", "admissibility"]
+      - ["der Anspruch", "entitlement, claim"]
+      - ["das biometrische Foto", "biometric photo"]
+
+  - id: de-immigration-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["der Bürge", "guarantor"]
+      - ["der Familiennachzug", "family reunification"]
+      - ["die Fachkraft", "skilled worker"]
+      - ["die Gleichwertigkeit", "equivalence (of a diploma)"]
+      - ["die Anerkennung", "recognition (of qualifications)"]
+
+  - id: de-immigration-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Aufenthaltserlaubnis", "temporary residence permit"]
+      - ["der Fingerabdruck", "fingerprint"]
+      - ["das Führungszeugnis", "police certificate (criminal record check)"]
+      - ["der Bescheid", "official decision, notice"]
+      - ["der Aufenthaltstitel", "residence title"]
+
+  - id: de-immigration-b1-04.e4
+    type: mcq
+    prompt: "“Mein Antrag auf Verlängerung ___ letzte Woche genehmigt.”"
+    options: ["wurde", "wird", "war"]
+    answer: "wurde"
+    explain: "Passiv Präteritum: wurde + Partizip II (was approved)."
+
+  - id: de-immigration-b1-04.e5
+    type: mcq
+    prompt: "“Die ___ beträgt etwa drei Monate.”"
+    options: ["Bearbeitungszeit", "Bearbeitungsgebühr", "Ablehnung"]
+    answer: "Bearbeitungszeit"
+    explain: "die Bearbeitungszeit = the processing time."
+
+  - id: de-immigration-b1-04.e6
+    type: word_bank
+    prompt: "Build: “My diploma was recognised.”"
+    tokens: ["Mein", "Diplom", "wurde", "anerkannt", "wird", "anerkennen"]
+    answer: ["Mein", "Diplom", "wurde", "anerkannt"]
+
+  - id: de-immigration-b1-04.e7
+    type: translate
+    prompt: "Translate: “I have received a notice.”"
+    answer: "Ich habe einen Bescheid bekommen."
+    accept: ["Ich habe einen Bescheid erhalten."]
+
+  - id: de-immigration-b1-04.e8
+    type: listen_type
+    audio_ref: b1/audio/fingerabdruck-de.mp3
+    answer: "Fingerabdruck"
+    prompt: "Type the word you hear."
+
+  - id: de-immigration-b1-04.e9
+    type: match_pairs
+    pairs:
+      - ["die Verlängerung", "renewal, extension"]
+      - ["das Ablaufdatum", "expiry date"]
+
+  - id: de-immigration-b1-04.e10
+    type: mcq
+    prompt: "“Mein Aufenthaltstitel läuft bald ab. Wann ist das ___?”"
+    options: ["Ablaufdatum", "Führungszeugnis", "Visum"]
+    answer: "Ablaufdatum"
+    explain: "das Ablaufdatum = the expiry date."

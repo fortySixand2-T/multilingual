@@ -199,3 +199,143 @@ def test_exam_note_names_the_packs_exam(spanish):
     assert (
         aggregate_report({"reading": 5})["note"] == "Estimate only — not an official DELE result."
     )
+
+
+# --- German (the de pack's lexis: three genders, verb-second, separable verbs) -----
+
+_DE_PRESENT = {
+    "machen": ("mache", "machst", "macht", "machen", "macht", "machen"),
+    "arbeiten": ("arbeite", "arbeitest", "arbeitet", "arbeiten", "arbeitet", "arbeiten"),
+    "rechnen": ("rechne", "rechnest", "rechnet", "rechnen", "rechnet", "rechnen"),
+    "wohnen": ("wohne", "wohnst", "wohnt", "wohnen", "wohnt", "wohnen"),
+    "tanzen": ("tanze", "tanzt", "tanzt", "tanzen", "tanzt", "tanzen"),
+    "wandern": ("wandere", "wanderst", "wandert", "wandern", "wandert", "wandern"),
+    "lächeln": ("lächle", "lächelst", "lächelt", "lächeln", "lächelt", "lächeln"),
+    "antworten": ("antworte", "antwortest", "antwortet", "antworten", "antwortet", "antworten"),
+    "freuen": ("freue", "freust", "freut", "freuen", "freut", "freuen"),
+    "fahren": ("fahre", "fährst", "fährt", "fahren", "fahrt", "fahren"),
+    "haben": ("habe", "hast", "hat", "haben", "habt", "haben"),
+    "stehen": ("stehe", "stehst", "steht", "stehen", "steht", "stehen"),
+    "ziehen": ("ziehe", "ziehst", "zieht", "ziehen", "zieht", "ziehen"),
+    # A table that conjugates the whole separable verb, particle last (Wiktionary's way).
+    "anfangen": ("fange an", "fängst an", "fängt an", "fangen an", "fangt an", "fangen an"),
+    "regnen": ("", "", "regnet", "", "", ""),
+}
+
+
+@pytest.fixture
+def german_verbs(german, monkeypatch):
+    monkeypatch.setattr(conjugation, "_table", lambda: _DE_PRESENT)
+    return german
+
+
+def test_german_articles_say_three_genders_and_strip_in_every_case(german):
+    from app.content.enrich import article_gender, strip_leading_article
+
+    said = [article_gender(w) for w in ("der Tisch", "die Frau", "das Kind", "einen Hund")]
+    assert said == ["m", "f", "n", "m"]
+    # ein / dem / des are m or n: they say nothing.
+    assert [article_gender(w) for w in ("ein Haus", "dem Kind", "des Mannes")] == ["", "", ""]
+    for typed in ("der Tisch", "den Tisch", "einem Tisch", "eines Tisches", "eine Tasse"):
+        assert strip_leading_article(typed) in ("Tisch", "Tisches", "Tasse"), typed
+
+
+def test_german_vocab_review_fits_a_neuter_card(german):
+    from app.speech.vocab_review import _fits_article
+
+    card = SimpleNamespace(data={"pos": "noun", "gender": "n"})
+    assert _fits_article("das Kind", card) and _fits_article("ein Kind", card)
+    assert not _fits_article("der Kind", card)
+
+
+def test_german_suffix_gender_includes_neuter_and_real_gender_exceptions(german):
+    from app.content.enrich import suffix_gender
+
+    words = ("Zeitung", "Freiheit", "Mädchen", "Museum", "Dokument", "Frühling", "Tourismus")
+    assert [suffix_gender(w) for w in words] == ["f", "f", "n", "n", "n", "m", "m"]
+    # Exceptions carry their own gender, not "the other one" of two: Stadion is neuter
+    # though -ion says f, Irrtum masculine though -um says n.
+    assert [suffix_gender(w) for w in ("Stadion", "Spion", "Irrtum", "Moment")] == [
+        "n",
+        "m",
+        "m",
+        "m",
+    ]
+    assert suffix_gender("Lebensraum") == "m" and suffix_gender("Tisch") == ""
+
+
+def test_every_suffix_exception_has_one_of_its_packs_genders():
+    for pack in PACKS.values():
+        for _, gender, exceptions in pack.lexis.gender_suffixes:
+            assert {gender, *exceptions.values()} <= set(pack.lexis.genders), pack.code
+
+
+def test_german_weak_verbs_are_regular_and_strong_ones_irregular(german_verbs):
+    regular = ("machen", "arbeiten", "rechnen", "wohnen", "tanzen", "wandern", "lächeln")
+    assert [conjugation.group(v) for v in regular] == ["regular"] * len(regular)
+    assert conjugation.group("fahren") == "irregular"  # fährst
+    assert conjugation.group("haben") == "irregular"  # hast
+    assert conjugation.group("regnen") == "regular"  # es regnet: absent persons aren't judged
+
+
+def test_german_present_puts_the_verb_second(german_verbs):
+    assert conjugation.present("arbeiten")[:3] == [
+        ("ich", "arbeite"),
+        ("du", "arbeitest"),
+        ("er / sie / es", "arbeitet"),
+    ]
+    assert conjugation.present("sich freuen")[0] == ("ich", "freue mich")
+    assert conjugation.present("Angst haben")[1] == ("du", "hast Angst")  # the noun keeps its case
+    assert conjugation.present("regnen") == [("es", "regnet")]
+
+
+def test_german_separable_verbs_send_the_particle_last(german_verbs):
+    # aufstehen from stehen's table; anfangen from its own table, particle already last.
+    assert conjugation.present("aufstehen")[0] == ("ich", "stehe auf")
+    assert conjugation.present("anfangen")[1] == ("du", "fängst an")
+    assert conjugation.present("sich anziehen")[3] == ("wir", "ziehen uns an")
+    # Judged by the base verb: stehen is weak in the present, fangen strong (fängst).
+    assert conjugation.group("aufstehen") == "regular"
+    assert conjugation.group("anfangen") == "irregular"
+    # antworten is no an- verb: "tworten" isn't one.
+    assert conjugation.present("antworten")[0] == ("ich", "antworte")
+
+
+def test_german_forms_move_a_separable_particle_last(german_verbs):
+    from app.content.forms import tidy_forms
+
+    got = tidy_forms(
+        [
+            {"label": "Präsens", "fr": "ich aufstehe"},
+            {"label": "Präteritum", "fr": "ich aufstand"},
+            {"label": "Perfekt", "fr": "ich bin aufgestanden"},
+            {"label": "Präsens", "fr": "ich stehe auf"},
+        ],
+        "aufstehen",
+        "verb",
+    )
+    assert [f["fr"] for f in got] == [
+        "ich stehe auf",
+        "ich stand auf",
+        "ich bin aufgestanden",
+        "ich stehe auf",
+    ]
+    # No Spanish -se rule here: German forms keep their words.
+    assert tidy_forms([{"label": "Präsens", "fr": "ich gehe"}], "gehen", "verb") == [
+        {"label": "Präsens", "fr": "ich gehe"}
+    ]
+
+
+def test_german_folding_keeps_umlauts(german):
+    assert lexicon.fold("schön") != lexicon.fold("schon")
+    assert lexicon.fold("Straße") == "straße"
+
+
+def test_german_voices_are_thorsten():
+    assert PACKS["de"].piper_voice == "/app/voices/de_DE-thorsten-medium.onnx"
+    assert PACKS["de"].piper_word_voice == "/app/voices/de_DE-thorsten-medium.onnx"
+
+
+def test_only_german_typed_answers_spell_out_letters():
+    assert PACKS["de"].typed_spellings == {"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}
+    assert PACKS["fr"].typed_spellings == {} and PACKS["es"].typed_spellings == {}

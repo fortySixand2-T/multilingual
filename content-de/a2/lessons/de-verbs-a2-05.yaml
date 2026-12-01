@@ -1,0 +1,59 @@
+id: de-verbs-a2-05
+title: "Things you do"
+grammar_point: "the Perfekt with haben: ich habe geschrien, er hat geträumt"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_schreien, de_kaputtmachen, de_ueberqueren, de_kuessen, de_umarmen, de_traeumen, de_ueben, de_vorstellen, de_stehlen]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbs-a2-05.e1
+    type: match_pairs
+    pairs:
+      - ["schreien", "to shout, to scream"]
+      - ["kaputtmachen", "to break"]
+      - ["überqueren", "to cross"]
+
+  - id: de-verbs-a2-05.e2
+    type: match_pairs
+    pairs:
+      - ["küssen", "to kiss"]
+      - ["umarmen", "to hug"]
+      - ["träumen", "to dream"]
+
+  - id: de-verbs-a2-05.e3
+    type: match_pairs
+    pairs:
+      - ["üben", "to practise"]
+      - ["vorstellen", "to introduce"]
+      - ["stehlen", "to steal"]
+
+  - id: de-verbs-a2-05.e4
+    type: mcq
+    prompt: "“Das Baby hat die ganze Nacht ___.”"
+    options: ["geschrien", "geschreit", "schreien"]
+    answer: "geschrien"
+    explain: "schreien → hat geschrien (strong verb)."
+
+  - id: de-verbs-a2-05.e5
+    type: mcq
+    prompt: "“Wer hat mein Fahrrad ___?”"
+    options: ["gestohlen", "gestehlt", "stehlen"]
+    answer: "gestohlen"
+    explain: "stehlen → hat gestohlen."
+
+  - id: de-verbs-a2-05.e6
+    type: word_bank
+    prompt: "Build: “I dreamed about you.”"
+    tokens: ["Ich", "habe", "von", "dir", "geträumt", "bin", "dich"]
+    answer: ["Ich", "habe", "von", "dir", "geträumt"]
+
+  - id: de-verbs-a2-05.e7
+    type: translate
+    prompt: "Translate: “to hug”"
+    answer: "umarmen"
+
+  - id: de-verbs-a2-05.e8
+    type: listen_type
+    audio_ref: a2/audio/kuessen-de.mp3
+    answer: "küssen"
+    prompt: "Type the word you hear."

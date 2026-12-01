@@ -1,0 +1,14 @@
+id: de-write-b2-work-essay
+level: b2
+section: B
+title: "Flexibilität im Beruf"
+min_words: 250
+max_words: 350
+prompt: |
+  „Flexible Arbeitszeiten und Arbeitsorte sind vor allem ein Fortschritt für die
+  Beschäftigten.“ Teilen Sie diese Meinung? Stellen Sie in einem
+  argumentierenden, gut gegliederten Text die Vorteile und die Grenzen der
+  Flexibilität im Beruf dar, veranschaulichen Sie sie mit konkreten Beispielen und
+  formulieren Sie am Schluss Ihre eigene Meinung. Achten Sie auf passende
+  Konnektoren.
+target_vocab: [de_flexibilitaet, de_wertschaetzung, de_wettbewerbsfaehigkeit, de_koerperliche_belastung]

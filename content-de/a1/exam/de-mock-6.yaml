@@ -1,0 +1,20 @@
+id: de-mock-6
+level: a1
+title: "Übungsprüfung — A1 (6): Gesundheit, Stadt und Einkaufen"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 1800
+    comprehension_set_ids: [de-read-a1-chez-le-medecin, de-read-a1-une-semaine-chargee, de-read-a1-mon-quartier, de-read-a1-deux-appartements]
+  - skill: listening
+    time_limit_seconds: 1200
+    comprehension_set_ids: [de-listen-weather, de-listen-a1-la-liste-des-courses, de-listen-a1-au-magasin, de-listen-a1-au-musee]
+  - skill: writing
+    time_limit_seconds: 1800
+    writing_task_ids: [de-write-a-note]
+  - skill: speaking
+    time_limit_seconds: 1020
+    speaking_prompts:
+      - "Gespräch über Sie (1 Min.): Der Prüfer fragt Sie nach Ihrem Namen, Ihrer Nationalität, Ihrer Familie, Ihrer Arbeit und Ihren Hobbys. Antworten Sie einfach."
+      - "Informationen austauschen (2 Min.): Sie möchten den Prüfer kennenlernen. Stellen Sie Fragen mit diesen Wörtern: Alter? · Kinder? · Wohnung? · Kochen? · Tiere? · Morgen?"
+      - "Rollenspiel (2 Min.) — Auf dem Markt. Sie kaufen Obst und Gemüse. Der Prüfer ist der Verkäufer. Preise: Äpfel 2,40 € das Kilo · Tomaten 3 € das Kilo · Salat 1 € das Stück · Käse 4,50 €. Fragen Sie nach den Preisen, wählen Sie die Mengen und bezahlen Sie. Vergessen Sie nicht, zu grüßen und höflich zu sein."

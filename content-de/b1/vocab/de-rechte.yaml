@@ -1,0 +1,159 @@
+- id: de_pflicht
+  de: "die Pflicht"
+  ipa: diː pflɪçt
+  en: "obligation, duty"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_widerspruch
+  de: "der Widerspruch"
+  ipa: deːɐ ˈviːdɐʃpʁʊx
+  en: "objection, appeal"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_bussgeld
+  de: "das Bußgeld"
+  ipa: das ˈbuːsgɛlt
+  en: "fine"
+  gender: n
+  pos: noun
+  tags: ["rights"]
+
+- id: de_strafzettel
+  de: "der Strafzettel"
+  ipa: deːɐ ˈʃtʁaːftsɛtəl
+  en: "(parking) ticket"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_rechtsstreit
+  de: "der Rechtsstreit"
+  ipa: deːɐ ˈʁɛçtsʃtʁaɪt
+  en: "legal dispute"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_schlichtung
+  de: "die Schlichtung"
+  ipa: diː ˈʃlɪçtʊŋ
+  en: "mediation"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_schiedsverfahren
+  de: "das Schiedsverfahren"
+  ipa: das ˈʃiːtsfɛɐfaːʁən
+  en: "arbitration"
+  gender: n
+  pos: noun
+  tags: ["rights"]
+
+- id: de_klausel
+  de: "die Klausel"
+  ipa: diː ˈklaʊzəl
+  en: "clause"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_widerruf
+  de: "der Widerruf"
+  ipa: deːɐ ˈviːdɐʁuːf
+  en: "cancellation, withdrawal"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_kuendigungsfrist
+  de: "die Kündigungsfrist"
+  ipa: diː ˈkʏndɪgʊŋsfʁɪst
+  en: "notice period"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_bescheinigung
+  de: "die Bescheinigung"
+  ipa: diː bəˈʃaɪnɪgʊŋ
+  en: "certificate, written confirmation"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_zertifikat
+  de: "das Zertifikat"
+  ipa: das tsɛʁtifiˈkaːt
+  en: "certificate"
+  gender: n
+  pos: noun
+  tags: ["rights"]
+
+- id: de_notar
+  de: "der Notar"
+  ipa: deːɐ noˈtaːɐ
+  en: "notary"
+  gender: mf
+  fem: "die Notarin"
+  fem_ipa: diː noˈtaːʁɪn
+  pos: noun
+  tags: ["rights"]
+
+- id: de_vollmacht
+  de: "die Vollmacht"
+  ipa: diː ˈfɔlmaxt
+  en: "power of attorney"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_einwilligung
+  de: "die Einwilligung"
+  ipa: diː ˈaɪnvɪlɪgʊŋ
+  en: "consent"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_datenschutz
+  de: "der Datenschutz"
+  ipa: deːɐ ˈdaːtənʃʊts
+  en: "data protection, privacy"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_beschwerde
+  de: "die Beschwerde"
+  ipa: diː bəˈʃveːɐdə
+  en: "complaint"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_frist
+  de: "die Frist"
+  ipa: diː fʁɪst
+  en: "deadline, time limit"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_melden
+  de: "melden"
+  ipa: ˈmɛldən
+  en: "to report"
+  pos: verb
+  tags: ["rights"]
+
+- id: de_anzeige_erstatten
+  de: "Anzeige erstatten"
+  ipa: ˈantsaɪgə ɛɐˈʃtatən
+  en: "to file a complaint (with the police)"
+  pos: phrase
+  tags: ["rights"]

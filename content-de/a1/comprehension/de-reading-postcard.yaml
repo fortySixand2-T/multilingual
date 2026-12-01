@@ -1,0 +1,38 @@
+id: de-read-postcard
+level: a1
+skill: reading
+title: "Eine Postkarte"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  Liebe Mama,
+  ich bin seit Montag an der Ostsee. Das Wetter ist sehr schön und warm. Ich gehe
+  jeden Tag an den Strand und esse viel Eis! Morgen besuche ich ein Museum. Am
+  Samstag komme ich zurück.
+  Viele Grüße
+  deine Lena
+questions:
+  - id: de-read-postcard.q1
+    prompt: "Wo ist Lena?"
+    options:
+      - "An der Ostsee"
+      - "In Berlin"
+      - "In den Bergen"
+    answer: "An der Ostsee"
+    explain: "« ich bin seit Montag an der Ostsee »."
+  - id: de-read-postcard.q2
+    prompt: "Wie ist das Wetter?"
+    options:
+      - "Sehr schön und warm"
+      - "Kalt"
+      - "Regnerisch"
+    answer: "Sehr schön und warm"
+    explain: "« Das Wetter ist sehr schön und warm. »"
+  - id: de-read-postcard.q3
+    prompt: "Wann kommt Lena zurück?"
+    options:
+      - "Morgen"
+      - "Am Montag"
+      - "Am Samstag"
+    answer: "Am Samstag"
+    explain: "« Am Samstag komme ich zurück. »"

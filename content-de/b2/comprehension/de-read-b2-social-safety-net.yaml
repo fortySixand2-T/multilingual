@@ -1,0 +1,76 @@
+id: de-read-b2-social-safety-net
+level: b2
+skill: reading
+title: "Trägt das soziale Netz noch?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Dienstagmorgen vor einer Lebensmittelausgabe in Dortmund: Die Schlange reicht bis
+  zur Straßenecke. Neben Rentnerinnen und Alleinerziehenden stehen auch Menschen,
+  die einen Job haben. Seit der Inflation der letzten Jahre reicht für viele das
+  Einkommen nicht mehr bis zum Monatsende. Träger der Tafel ist der gemeinnützige
+  Verein des Stadtteils, und sie lebt vom Ehrenamt; ohne die Freiwilligen gäbe es sie nicht.
+
+  Eigentlich soll das soziale Netz verhindern, dass Menschen in Not geraten. Das
+  Bürgergeld, das die frühere Grundsicherung für Arbeitsuchende ersetzt hat, und die
+  Sozialhilfe für Menschen, die nicht arbeiten können, sichern ein Existenzminimum.
+  Doch das Netz hat Löcher. Wer eine prekäre Beschäftigung hat, mit befristeten
+  Verträgen und wechselnden Stunden, fällt leicht durch die Maschen. Überschuldung
+  ist für Hunderttausende Haushalte Alltag, und weil der bezahlbare Wohnraum in den
+  Städten knapp geworden ist, wächst auch die Obdachlosigkeit.
+
+  Politisch ist das Thema umkämpft. Die einen verlangen, dass mehr Druck auf
+  Leistungsempfänger ausgeübt wird; die anderen beklagen die Stigmatisierung von
+  Menschen, die oft unverschuldet in Not geraten sind. Nach Jahren der
+  Sparpolitik und angesichts einer hohen Staatsverschuldung wird jede Erhöhung
+  zum Streitfall, vor allem in einer Rezession, wenn die Steuereinnahmen sinken und
+  das Defizit wächst. Ein Aufschwung allein löst das Problem jedoch nicht, wie die
+  Schlange in Dortmund zeigt.
+
+  Armut ist dabei nicht nur eine Frage des Geldes. Sie führt zu Marginalisierung:
+  Wer sich den Kinobesuch oder das Vereinsfest nicht leisten kann, zieht sich
+  zurück. Hier setzt die Nachbarschaftshilfe an, die in vielen Vierteln entstanden
+  ist. Sie ersetzt keinen Sozialstaat, stärkt aber den Gemeinsinn. Am Ende könnte
+  genau das den Ausschlag geben: ob eine Gesellschaft das Miteinander als Aufgabe
+  aller versteht. Denn Zusammenhalt lässt sich nicht verordnen, man muss ihn leben.
+questions:
+  - id: de-read-b2-social-safety-net.q1
+    prompt: "Was fällt an der Schlange vor der Lebensmittelausgabe auf?"
+    options:
+      - "Es stehen dort nur Rentnerinnen."
+      - "Es stehen dort auch Menschen, die einen Job haben."
+      - "Es stehen dort vor allem Studierende."
+    answer: "Es stehen dort auch Menschen, die einen Job haben."
+    explain: "« Neben Rentnerinnen und Alleinerziehenden stehen auch Menschen, die einen Job haben »."
+  - id: de-read-b2-social-safety-net.q2
+    prompt: "Wer fällt laut Text leicht durch die Maschen des sozialen Netzes?"
+    options:
+      - "Wer eine unbefristete Vollzeitstelle hat"
+      - "Wer Beamter ist"
+      - "Wer eine prekäre Beschäftigung hat"
+    answer: "Wer eine prekäre Beschäftigung hat"
+    explain: "« Wer eine prekäre Beschäftigung hat, mit befristeten Verträgen und wechselnden Stunden, fällt leicht durch die Maschen »."
+  - id: de-read-b2-social-safety-net.q3
+    prompt: "Warum wächst die Obdachlosigkeit laut Text?"
+    options:
+      - "Weil der bezahlbare Wohnraum in den Städten knapp geworden ist"
+      - "Weil das Bürgergeld abgeschafft wurde"
+      - "Weil die Tafeln geschlossen haben"
+    answer: "Weil der bezahlbare Wohnraum in den Städten knapp geworden ist"
+    explain: "« weil der bezahlbare Wohnraum in den Städten knapp geworden ist, wächst auch die Obdachlosigkeit »."
+  - id: de-read-b2-social-safety-net.q4
+    prompt: "Was beklagt eine Seite der politischen Debatte?"
+    options:
+      - "Zu geringen Druck auf Leistungsempfänger"
+      - "Die Stigmatisierung von Menschen, die oft unverschuldet in Not geraten sind"
+      - "Zu viele Freiwillige in den Tafeln"
+    answer: "Die Stigmatisierung von Menschen, die oft unverschuldet in Not geraten sind"
+    explain: "« die anderen beklagen die Stigmatisierung von Menschen, die oft unverschuldet in Not geraten sind »."
+  - id: de-read-b2-social-safety-net.q5
+    prompt: "Welche Rolle spielt die Nachbarschaftshilfe laut Autor?"
+    options:
+      - "Sie ersetzt keinen Sozialstaat, stärkt aber den Gemeinsinn."
+      - "Sie macht den Sozialstaat überflüssig."
+      - "Sie verschärft die Marginalisierung."
+    answer: "Sie ersetzt keinen Sozialstaat, stärkt aber den Gemeinsinn."
+    explain: "« Sie ersetzt keinen Sozialstaat, stärkt aber den Gemeinsinn »."

@@ -1,0 +1,24 @@
+id: de-speak-b2-a-rechnung
+level: b2
+section: A
+title: "Eine Rechnung beanstanden"
+prompt: |
+  Ihre Stromrechnung hat sich ohne Erklärung verdoppelt. Rufen Sie den
+  Kundenservice Ihres Stromanbieters an, um die Gründe zu verstehen und eine
+  Korrektur der Rechnung zu erreichen.
+points:
+  - "sich die einzelnen Posten der Rechnung erklären lassen"
+  - "was die Erhöhung erklären könnte"
+  - "welche schriftlichen Nachweise Sie brauchen"
+  - "eine Zusage mit einem festen Datum bekommen"
+openers:
+  - de: "Kundenservice, guten Tag. Mein Name ist Claudia Hoffmann, was kann ich für Sie tun?"
+    en: "Customer service, good day. My name is Claudia Hoffmann, what can I do for you?"
+  - de: "Guten Tag, Kundenservice Strom. Darf ich fragen, worum es bei Ihrem Anruf geht?"
+    en: "Good day, electricity customer service. May I ask what your call is about?"
+  - de: "Guten Tag und vielen Dank für Ihre Geduld. Ich höre, was stimmt mit Ihrer Rechnung nicht?"
+    en: "Good day and thank you for your patience. I'm listening, what's wrong with your bill?"
+  - de: "Beschwerdestelle, guten Tag. Können Sie mir bitte Ihre Kundennummer nennen und die Situation schildern?"
+    en: "Complaints department, good day. Could you give me your customer number and describe the situation?"
+  - de: "Ja, ich höre. Es geht um eine Rechnung, richtig?"
+    en: "Yes, I'm listening. It's about a bill, is that right?"

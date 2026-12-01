@@ -1,0 +1,40 @@
+id: de-read-a2-chercher-un-emploi
+level: a2
+skill: reading
+title: "Arbeit suchen"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Markus möchte eine neue Arbeit suchen. Er hat einen Abschluss in Informatik und viel
+  Erfahrung mit Computern. Seit sechs Monaten ist er ohne Arbeit, und die
+  Arbeitslosigkeit macht ihn traurig. Jetzt will er sich bewerben: Er schickt seinen
+  Lebenslauf an eine große Firma. Die Firma lädt ihn zu einem Vorstellungsgespräch ein.
+  Der Chef empfängt ihn in seinem Büro und fragt nach seinen Fähigkeiten. Nach der
+  Besprechung bietet er ihm einen Vertrag an: zuerst ein Praktikum von drei Monaten,
+  dann eine feste Stelle. Am Anfang wird Markus weniger verdienen, aber für seine
+  Karriere ist das ein guter Start. Er sagt Ja.
+questions:
+  - id: de-read-a2-chercher-un-emploi.q1
+    prompt: "Was hat Markus schon?"
+    options:
+      - "Eine feste Stelle"
+      - "Einen Abschluss in Informatik"
+      - "Einen Vertrag mit einer Firma"
+    answer: "Einen Abschluss in Informatik"
+    explain: "« Er hat einen Abschluss in Informatik und viel Erfahrung mit Computern. »"
+  - id: de-read-a2-chercher-un-emploi.q2
+    prompt: "Was macht Markus, um sich zu bewerben?"
+    options:
+      - "Er schickt seinen Lebenslauf an eine Firma."
+      - "Er ruft den Chef an."
+      - "Er geht zu einer Besprechung."
+    answer: "Er schickt seinen Lebenslauf an eine Firma."
+    explain: "« Er schickt seinen Lebenslauf an eine große Firma. »"
+  - id: de-read-a2-chercher-un-emploi.q3
+    prompt: "Was bekommt Markus zuerst?"
+    options:
+      - "Eine feste Stelle"
+      - "Ein höheres Gehalt"
+      - "Ein Praktikum von drei Monaten"
+    answer: "Ein Praktikum von drei Monaten"
+    explain: "« zuerst ein Praktikum von drei Monaten, dann eine feste Stelle »"

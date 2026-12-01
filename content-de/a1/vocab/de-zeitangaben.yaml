@@ -1,0 +1,139 @@
+- id: de_zeit
+  de: "die Zeit"
+  ipa: diː tsaɪt
+  en: "time"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_mal
+  de: "das Mal"
+  ipa: das maːl
+  en: "time (occasion): einmal, zweimal"
+  gender: n
+  pos: noun
+  tags: ["time"]
+
+- id: de_wochenende
+  de: "das Wochenende"
+  ipa: das ˈvɔxənɛndə
+  en: "weekend"
+  gender: n
+  pos: noun
+  tags: ["time"]
+
+- id: de_nacht
+  de: "die Nacht"
+  ipa: diː naxt
+  en: "night"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_morgen_tageszeit
+  de: "der Morgen"
+  ipa: deːɐ ˈmɔʁgən
+  en: "morning"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_leben
+  de: "das Leben"
+  ipa: das ˈleːbən
+  en: "life"
+  gender: n
+  pos: noun
+  tags: ["time"]
+
+- id: de_moment
+  de: "der Moment"
+  ipa: deːɐ moˈmɛnt
+  en: "moment"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_immer
+  de: "immer"
+  ipa: ˈɪmɐ
+  en: "always"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_nie
+  de: "nie"
+  ipa: niː
+  en: "never"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_oft
+  de: "oft"
+  ipa: ɔft
+  en: "often"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_manchmal
+  de: "manchmal"
+  ipa: ˈmançmaːl
+  en: "sometimes"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_schon
+  de: "schon"
+  ipa: ʃoːn
+  en: "already"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_noch
+  de: "noch"
+  ipa: nɔx
+  en: "still; yet; more"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_bald
+  de: "bald"
+  ipa: balt
+  en: "soon"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_lange
+  de: "lange"
+  ipa: ˈlaŋə
+  en: "a long time"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_zuerst
+  de: "zuerst"
+  ipa: tsuˈeːɐst
+  en: "first, at first"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_dann
+  de: "dann"
+  ipa: dan
+  en: "then"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_schliesslich
+  de: "schließlich"
+  ipa: ˈʃliːslɪç
+  en: "finally, in the end"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_danach
+  de: "danach"
+  ipa: daˈnaːx
+  en: "afterwards, after that"
+  pos: adverb
+  tags: ["time"]

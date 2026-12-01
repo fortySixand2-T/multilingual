@@ -1,0 +1,63 @@
+id: de-listen-b1-ce-qui-fait-tenir-un-couple
+level: b1
+skill: listening
+title: "Was ein Paar zusammenhält"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-ce-qui-fait-tenir-un-couple.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Unser Gast heute ist die Familienberaterin Anna Weber. Frau Weber, was hält ein Paar
+  zusammen? Nicht, dass es keine Konflikte gibt. Streit ist nicht das Problem; Menschen,
+  die nie streiten, hören sich selten zu. Was zählt, sind Vertrautheit und
+  Unterstützung, vor allem wenn es einem der beiden schlecht geht. Und natürlich
+  Vertrauen und Respekt. Liebe allein reicht nicht, und ein gutes Paar muss nicht wie im
+  Film aussehen. Am Anfang ist alles neu; mit den Jahren zählt der Blick, den man noch
+  auf den anderen hat. Ein gebrochenes Versprechen wiegt schwer. In einer Beziehung
+  gewinnt niemand einen Krieg: Man sucht den Frieden, und man muss lernen, sich zu
+  entschuldigen. Ist Eifersucht ein Zeichen? Oft ja, aber nicht das, was wir denken: Sie
+  sagt mehr über einen selbst als über den anderen. Und Missverständnisse? Fast alle
+  kommen von etwas, das nicht ausgesprochen wurde. Ein Missverständnis, das sich
+  wiederholt, führt zur Trennung, genau wie ein Streit, der nie aufhört. Was sagen Sie
+  jemandem, der zweifelt? Eine Verlobung löst nichts, eine Scheidung auch nicht. Manche
+  Paare wollen sich trennen, wenn eigentlich nur ein ehrliches Gespräch fehlt. Ledig zu
+  sein ist kein Wartezimmer; manchmal kommt die schönste Begegnung, wenn man nicht
+  sucht. Und die Schwiegereltern? Das Thema, über das man vorher nie spricht und das
+  danach immer zurückkommt. Sprechen Sie früh mit Ihrem Partner darüber. Sich zu
+  entschuldigen kostet nichts. Eine Versöhnung ist immer möglich, aber dafür braucht es
+  zwei. Übrigens gelten für die Freundschaft dieselben Regeln, und sogar für das
+  Verhältnis zu einem Nachbarn.
+questions:
+  - id: de-listen-b1-ce-qui-fait-tenir-un-couple.q1
+    prompt: "Was denkt Frau Weber über Paare, die nie streiten?"
+    options:
+      - "Sie sind die glücklichsten Paare"
+      - "Sie hören sich selten zu"
+      - "Sie trennen sich nie"
+    answer: "Sie hören sich selten zu"
+    explain: "« Menschen, die nie streiten, hören sich selten zu »."
+  - id: de-listen-b1-ce-qui-fait-tenir-un-couple.q2
+    prompt: "Was sagt sie über Eifersucht?"
+    options:
+      - "Sie sagt mehr über einen selbst als über den anderen"
+      - "Sie ist immer ein Zeichen von Liebe"
+      - "Sie ist nie ein Zeichen"
+    answer: "Sie sagt mehr über einen selbst als über den anderen"
+    explain: "« Sie sagt mehr über einen selbst als über den anderen »."
+  - id: de-listen-b1-ce-qui-fait-tenir-un-couple.q3
+    prompt: "Woher kommen laut ihr fast alle Missverständnisse?"
+    options:
+      - "Von den Schwiegereltern"
+      - "Von zu vielen Gesprächen"
+      - "Von etwas, das nicht ausgesprochen wurde"
+    answer: "Von etwas, das nicht ausgesprochen wurde"
+    explain: "« Fast alle kommen von etwas, das nicht ausgesprochen wurde »."
+  - id: de-listen-b1-ce-qui-fait-tenir-un-couple.q4
+    prompt: "Was sagt sie über die Versöhnung?"
+    options:
+      - "Sie ist nach einer Trennung unmöglich"
+      - "Sie ist immer möglich, aber dafür braucht es zwei"
+      - "Ein Partner allein kann sie schaffen"
+    answer: "Sie ist immer möglich, aber dafür braucht es zwei"
+    explain: "« Eine Versöhnung ist immer möglich, aber dafür braucht es zwei »."

@@ -1,0 +1,12 @@
+id: de-write-b1-social-media
+level: b1
+section: B
+title: "Nachrichten aus den sozialen Netzwerken"
+min_words: 180
+max_words: 300
+prompt: |
+  Immer mehr Menschen informieren sich nur noch über soziale Netzwerke. Ist das
+  Ihrer Meinung nach ein guter Weg, um die Nachrichten zu verfolgen? Sagen Sie
+  Ihre Meinung in einem argumentierenden Text: Nennen Sie Vorteile und Nachteile
+  und begründen Sie Ihre Position mit konkreten Beispielen.
+target_vocab: [de_soziales_netzwerk, de_information, de_geruecht, de_einfluss, de_debatte]

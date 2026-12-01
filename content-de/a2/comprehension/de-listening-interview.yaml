@@ -1,0 +1,42 @@
+id: de-listen-a2-interview
+level: a2
+skill: listening
+title: "Ein kurzes Interview"
+time_limit_seconds: 100
+audio_ref: a2/audio/de-listen-a2-interview.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Hallo, können Sie sich kurz vorstellen? Ja, ich heiße Markus, ich bin dreißig Jahre
+  alt und arbeite als Koch in einem Restaurant in München. Ich mag meine Arbeit, weil
+  ich sehr gern koche. In meiner Freizeit fahre ich Fahrrad und lese viele Bücher. Mein
+  zweites Hobby ist die Musik: Ich singe in einem Chor, und am Wochenende gehe ich
+  manchmal tanzen. Meine Frau kann gut malen und zeichnen, und sie liebt die
+  Fotografie. Im Sommer gärtnern wir zusammen, und abends spielen wir oft ein
+  Brettspiel mit den Kindern.
+questions:
+  - id: de-listen-a2-interview.q1
+    prompt: "Was ist Markus von Beruf?"
+    options:
+      - "Koch"
+      - "Lehrer"
+      - "Kellner"
+    answer: "Koch"
+    explain: "« arbeite als Koch in einem Restaurant in München »"
+  - id: de-listen-a2-interview.q2
+    prompt: "Warum mag er seine Arbeit?"
+    options:
+      - "Weil er sehr gern kocht"
+      - "Weil er viel Geld verdient"
+      - "Weil er viel reist"
+    answer: "Weil er sehr gern kocht"
+    explain: "« Ich mag meine Arbeit, weil ich sehr gern koche. »"
+  - id: de-listen-a2-interview.q3
+    prompt: "Was macht er in seiner Freizeit?"
+    options:
+      - "Er fährt Fahrrad und liest"
+      - "Er spielt Fußball"
+      - "Er sieht fern"
+    answer: "Er fährt Fahrrad und liest"
+    explain: "« In meiner Freizeit fahre ich Fahrrad und lese viele Bücher. »"

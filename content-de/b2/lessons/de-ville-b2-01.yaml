@@ -1,0 +1,46 @@
+id: de-ville-b2-01
+title: "Urban planning & intensity"
+grammar_point: "intensity with a cause: umso + comparative, als …"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_stadtplanung, de_mobilitaet, de_berufsverkehr, de_umland, de_stadtentwicklung, de_verdichtung]
+pass_threshold: 8.0
+exercises:
+  - id: de-ville-b2-01.e1
+    type: mcq
+    prompt: "“Die Stadtplanung ist umso wichtiger, ___ die Stadt schnell wächst.”"
+    options: ["als", "wie", "dass"]
+    answer: "als"
+    explain: "umso + comparative, als … = all the more …, as …; the verb goes to the end."
+
+  - id: de-ville-b2-01.e2
+    type: translate
+    prompt: "Translate: “Mobility is changing.”"
+    answer: "Die Mobilität verändert sich."
+    accept: ["Die Mobilität ändert sich."]
+
+  - id: de-ville-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/umland-de.mp3
+    answer: "Umland"
+    prompt: "Type the word you hear."
+
+  - id: de-ville-b2-01.e4
+    type: word_bank
+    prompt: "Build: “The rush-hour traffic is all the worse because it is raining.”"
+    tokens: ["Der", "Berufsverkehr", "ist", "umso", "schlimmer,", "weil", "es", "regnet", "wie", "regnen"]
+    answer: ["Der", "Berufsverkehr", "ist", "umso", "schlimmer,", "weil", "es", "regnet"]
+
+  - id: de-ville-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Stadtplanung", "urban planning"]
+      - ["die Mobilität", "mobility"]
+      - ["der Berufsverkehr", "rush-hour traffic"]
+
+  - id: de-ville-b2-01.e6
+    type: mcq
+    prompt: "“Die ___ der Innenstadt schafft neuen Wohnraum.” (densification)"
+    options: ["Verdichtung", "Stadtentwicklung", "Mobilität"]
+    answer: "Verdichtung"
+    explain: "die Verdichtung = building more densely on land already in use."

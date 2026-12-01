@@ -121,6 +121,14 @@ describe("Lesson — typed answers and feedback", () => {
 });
 
 describe("norm (typed-answer comparison)", () => {
+  it("accepts a pack's spelled-out letters but not a bare vowel (German ae = ä, ss = ß)", () => {
+    const de = { ä: "ae", ö: "oe", ü: "ue", ß: "ss" };
+    expect(norm("der Schluessel", de)).toBe(norm("der Schlüssel", de));
+    expect(norm("die Strasse", de)).toBe(norm("die STRAẞE", de));
+    expect(norm("schon", de)).not.toBe(norm("schön", de));
+    expect(norm("die Strasse")).not.toBe(norm("die Straße")); // off without the pack's spellings
+  });
+
   it("forgives a space before the final period and decomposed accents (QA 1282)", () => {
     expect(norm("Hace frío .")).toBe(norm("Hace frío."));
     expect(norm("Cómo se llama usted")).toBe(norm("¿Cómo se llama usted?"));

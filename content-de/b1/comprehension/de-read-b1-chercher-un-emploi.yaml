@@ -1,0 +1,58 @@
+id: de-read-b1-chercher-un-emploi
+level: b1
+skill: reading
+title: "Anders nach Arbeit suchen"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Wer eine Stelle sucht, liest Stellenanzeigen und schickt Bewerbungen. Das ist
+  richtig, aber es reicht nicht. Viele Stellen werden besetzt, bevor überhaupt eine
+  Stellenanzeige erscheint. Deshalb ist das Netzwerken so wichtig: Erzählen Sie
+  Freunden, ehemaligen Kollegen und Nachbarn, was Sie suchen. Manche Firmen bieten
+  auch Mentoring für Berufseinsteiger an; fragen Sie danach.
+
+  Ihr Anschreiben muss eine einzige Frage beantworten: Warum gerade Sie, für genau
+  diese Stelle? Ein allgemeiner Text, den Sie an zwanzig Firmen schicken, führt fast
+  immer zu einer Absage. Legen Sie Ihre Arbeitszeugnisse bei, und wenn man Sie um
+  eine Arbeitsprobe bittet, nehmen Sie sich Zeit dafür.
+
+  Nach der Einstellung beginnt die Probezeit. Man beobachtet Sie, aber Sie
+  beobachten auch: Passt das Team zu Ihnen, ist die Einarbeitung gut organisiert?
+  Wenn die Stelle nicht Ihren Erwartungen entspricht, sagen Sie es früh.
+
+  Und die Verhandlung? Es geht nicht nur um das Gehalt. Die Arbeitszeiten und die
+  Weiterbildung sind oft genauso wichtig. Wer gut verhandelt, denkt an die nächsten
+  fünf Jahre, nicht nur an den nächsten Monat.
+questions:
+  - id: de-read-b1-chercher-un-emploi.q1
+    prompt: "Warum ist das Netzwerken laut Text so wichtig?"
+    options:
+      - "Weil Stellenanzeigen nicht mehr erscheinen"
+      - "Weil viele Stellen besetzt werden, bevor eine Anzeige erscheint"
+      - "Weil Firmen keine Bewerbungen mehr lesen"
+    answer: "Weil viele Stellen besetzt werden, bevor eine Anzeige erscheint"
+    explain: "« Viele Stellen werden besetzt, bevor überhaupt eine Stellenanzeige erscheint »."
+  - id: de-read-b1-chercher-un-emploi.q2
+    prompt: "Auf welche Frage muss das Anschreiben antworten?"
+    options:
+      - "Warum gerade Sie, für genau diese Stelle?"
+      - "Wie viel möchten Sie verdienen?"
+      - "Wo haben Sie studiert?"
+    answer: "Warum gerade Sie, für genau diese Stelle?"
+    explain: "« Ihr Anschreiben muss eine einzige Frage beantworten: Warum gerade Sie, für genau diese Stelle? »"
+  - id: de-read-b1-chercher-un-emploi.q3
+    prompt: "Was rät der Text zur Probezeit?"
+    options:
+      - "Man soll in dieser Zeit keine Fragen stellen."
+      - "Man soll in der Probezeit nur beobachten und nichts sagen."
+      - "Man wird beobachtet, beobachtet aber auch selbst und spricht Probleme früh an."
+    answer: "Man wird beobachtet, beobachtet aber auch selbst und spricht Probleme früh an."
+    explain: "« Man beobachtet Sie, aber Sie beobachten auch » … « sagen Sie es früh »."
+  - id: de-read-b1-chercher-un-emploi.q4
+    prompt: "Worum geht es bei der Verhandlung laut dem Autor?"
+    options:
+      - "Nur um das Gehalt"
+      - "Nicht nur um das Gehalt: Arbeitszeiten und Weiterbildung sind genauso wichtig"
+      - "Vor allem um den Urlaub"
+    answer: "Nicht nur um das Gehalt: Arbeitszeiten und Weiterbildung sind genauso wichtig"
+    explain: "« Es geht nicht nur um das Gehalt. Die Arbeitszeiten und die Weiterbildung sind oft genauso wichtig »."

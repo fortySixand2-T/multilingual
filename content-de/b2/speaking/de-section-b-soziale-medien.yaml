@@ -1,0 +1,24 @@
+id: de-speak-b2-b-soziale-medien
+level: b2
+section: B
+title: "Soziale Medien und Information"
+prompt: |
+  „Sind soziale Medien eine Gefahr für die Qualität der Information?“
+  Vertreten Sie einen begründeten Standpunkt, wägen Sie ab und nennen Sie
+  Beispiele.
+points:
+  - "die Verbreitung von Falschmeldungen"
+  - "der schnelle und demokratische Zugang zu Informationen"
+  - "die Rolle der Algorithmen und der Filterblasen"
+  - "die Verantwortung der Plattformen und der Nutzer"
+openers:
+  - de: "Guten Tag! Sind soziale Medien eine Gefahr für die Qualität der Information? Was meinen Sie?"
+    en: "Good day! Are social media a threat to the quality of information? What do you think?"
+  - de: "Guten Tag! Heute informieren sich viele Leute nur noch über soziale Medien. Finden Sie das bedenklich?"
+    en: "Good day! Today many people get their news only from social media. Do you find that worrying?"
+  - de: "Guten Tag! Soziale Medien verbreiten Falschmeldungen, aber sie geben auch allen eine Stimme. Wie sehen Sie das?"
+    en: "Good day! Social media spreads false information, but it also gives everyone a voice. How do you see it?"
+  - de: "Ich persönlich informiere mich vor allem über soziale Medien und finde das sehr praktisch. Halten Sie mich für naiv?"
+    en: "Personally, I get my news mostly from social media, and I find it very practical. Do you think I'm naive?"
+  - de: "Guten Abend! Kann man einer Information aus den sozialen Medien vertrauen? Wie ist Ihre Position?"
+    en: "Good evening! Can you trust information from social media? What's your position?"

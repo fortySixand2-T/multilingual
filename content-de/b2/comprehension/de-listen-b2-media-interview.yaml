@@ -1,0 +1,62 @@
+id: de-listen-b2-media-interview
+level: b2
+skill: listening
+title: "Sich informieren im Zeitalter der sozialen Medien"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-media-interview.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Heute ist Lea Fischer bei uns, Medienwissenschaftlerin. Frau Fischer, man sagt,
+  Desinformation sei noch nie so verbreitet gewesen. Stimmt das? Falsche Nachrichten
+  hat es immer gegeben. Was sich geändert hat, ist das Tempo: Ein Gerücht geht heute
+  in wenigen Minuten um die Welt. Viralität ist zur Währung geworden, und die
+  Plattformen belohnen Inhalte, die starke Gefühle auslösen, ob sie wahr sind oder
+  nicht. Das nährt die Sensationsgier und die Polarisierung. Wie kann sich das
+  Publikum schützen? Erste Regel: Misstrauen Sie allem, was Sie zu schnell reagieren
+  lässt. Zweitens: Prüfen Sie die Quelle. Wer spricht, und in wessen Interesse? Ich
+  rate auch zum Abgleich mehrerer Medien, bevor man etwas teilt. Wer in seiner
+  Filterblase bleibt, merkt nicht, was fehlt. Und die Zeitungen selbst? Eine Redaktion
+  lebt von ihrer Glaubwürdigkeit: sorgfältige Recherche, ein Faktencheck vor der
+  Veröffentlichung, Berufsethik statt Reichweite um jeden Preis. Ohne Recherche wäre
+  manche Korruption nie ans Licht gekommen. Eine Titelseite, die schockiert, bringt
+  Klicks, aber keine Abonnenten. Ein Leitartikel darf eine klare Blattlinie haben,
+  ebenso eine Kolumne, solange die Berichterstattung sauber getrennt bleibt.
+  Meinungsvielfalt und Unabhängigkeit sind kein Luxus, Pressefreiheit ist ein
+  Grundrecht. Und ein großes Medienecho beweist nichts über die Wahrheit. Doch am
+  Ende ist die Verantwortung nicht nur individuell: Auch die Plattformen und die
+  Schule spielen eine wesentliche Rolle.
+questions:
+  - id: de-listen-b2-media-interview.q1
+    prompt: "Was hat sich laut Frau Fischer bei der Desinformation wirklich verändert?"
+    options:
+      - "Falsche Nachrichten gibt es erst seit dem Internet"
+      - "Die Zeitungen verbreiten mehr Gerüchte als früher"
+      - "Das Tempo: Ein Gerücht geht in wenigen Minuten um die Welt"
+    answer: "Das Tempo: Ein Gerücht geht in wenigen Minuten um die Welt"
+    explain: "« Was sich geändert hat, ist das Tempo: Ein Gerücht geht heute in wenigen Minuten um die Welt »."
+  - id: de-listen-b2-media-interview.q2
+    prompt: "Warum begünstigen die Plattformen Desinformation?"
+    options:
+      - "Sie belohnen Inhalte, die starke Gefühle auslösen"
+      - "Sie prüfen jede Nachricht automatisch"
+      - "Sie zeigen nur Inhalte von Redaktionen"
+    answer: "Sie belohnen Inhalte, die starke Gefühle auslösen"
+    explain: "« die Plattformen belohnen Inhalte, die starke Gefühle auslösen, ob sie wahr sind oder nicht »."
+  - id: de-listen-b2-media-interview.q3
+    prompt: "Welchen Rat gibt sie, um sich zu schützen?"
+    options:
+      - "Nur noch eine einzige Zeitung lesen"
+      - "Mehrere Medien vergleichen, bevor man etwas teilt"
+      - "Nachrichten möglichst schnell weitergeben"
+    answer: "Mehrere Medien vergleichen, bevor man etwas teilt"
+    explain: "« Ich rate auch zum Abgleich mehrerer Medien, bevor man etwas teilt »."
+  - id: de-listen-b2-media-interview.q4
+    prompt: "Wer trägt laut Frau Fischer die Verantwortung im Kampf gegen Desinformation?"
+    options:
+      - "Allein jeder Einzelne"
+      - "Nur die Redaktionen"
+      - "Nicht nur der Einzelne, sondern auch die Plattformen und die Schule"
+    answer: "Nicht nur der Einzelne, sondern auch die Plattformen und die Schule"
+    explain: "« die Verantwortung nicht nur individuell: Auch die Plattformen und die Schule spielen eine wesentliche Rolle »."

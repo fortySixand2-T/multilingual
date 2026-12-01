@@ -1,0 +1,36 @@
+id: de-read-a1-dans-mon-sac-a-dos
+level: a1
+skill: reading
+title: "In meinem Rucksack"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Ich habe einen blauen Rucksack. Darin ist ein Mäppchen. Im Mäppchen sind ein
+  Kugelschreiber, ein Bleistift, ein Radiergummi und ein Lineal. Ich habe auch ein
+  Heft und ein Blatt Papier. Für den Kunstunterricht nehme ich eine Schere und einen
+  Kleber mit. Am Montag ist mein Rucksack sehr schwer!
+questions:
+  - id: de-read-a1-dans-mon-sac-a-dos.q1
+    prompt: "Was ist im Mäppchen?"
+    options:
+      - "Ein Heft und ein Blatt Papier"
+      - "Ein Kugelschreiber, ein Bleistift, ein Radiergummi und ein Lineal"
+      - "Eine Schere und ein Kleber"
+    answer: "Ein Kugelschreiber, ein Bleistift, ein Radiergummi und ein Lineal"
+    explain: "« Im Mäppchen sind ein Kugelschreiber, ein Bleistift, ein Radiergummi und ein Lineal. »"
+  - id: de-read-a1-dans-mon-sac-a-dos.q2
+    prompt: "Was nimmt die Person für den Kunstunterricht mit?"
+    options:
+      - "Ein Wörterbuch"
+      - "Ein Lineal"
+      - "Eine Schere und einen Kleber"
+    answer: "Eine Schere und einen Kleber"
+    explain: "« Für den Kunstunterricht nehme ich eine Schere und einen Kleber mit. »"
+  - id: de-read-a1-dans-mon-sac-a-dos.q3
+    prompt: "Wie ist der Rucksack am Montag?"
+    options:
+      - "Leer"
+      - "Sehr schwer"
+      - "Leicht"
+    answer: "Sehr schwer"
+    explain: "« Am Montag ist mein Rucksack sehr schwer! »"

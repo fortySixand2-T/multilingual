@@ -1,0 +1,12 @@
+id: de-write-b1-bank-error
+level: b1
+section: A
+title: "Ein Fehler auf Ihrem Konto"
+min_words: 80
+max_words: 150
+prompt: |
+  Auf Ihrem Kontoauszug sehen Sie eine Lastschrift, die Sie nicht genehmigt haben.
+  Schreiben Sie eine E-Mail an Ihre Bank: Erklären Sie das Problem, nennen Sie den
+  Betrag und das Datum der Abbuchung, und bitten Sie um eine schnelle
+  Rückerstattung.
+target_vocab: [de_lastschrift, de_rueckerstattung, de_abrechnung, de_bankueberweisung, de_ausgabe]

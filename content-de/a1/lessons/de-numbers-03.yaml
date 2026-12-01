@@ -1,0 +1,54 @@
+id: de-numbers-03
+title: "Up to a thousand"
+grammar_point: "bigger numbers: -zehn and -zig"
+grammar_category: "Expressions & communication"
+est_minutes: 7
+new_vocab: [de_elf, de_zwoelf, de_zwanzig, de_dreizehn, de_vierzehn, de_fuenfzehn, de_sechzehn, de_dreissig, de_vierzig, de_fuenfzig, de_tausend]
+pass_threshold: 8.0
+exercises:
+  - id: de-numbers-03.e1
+    type: mcq
+    prompt: "“zwanzig” = ?"
+    options: ["20", "12", "100"]
+    answer: "20"
+    explain: "zwanzig = 20; zwölf = 12; hundert = 100."
+
+  - id: de-numbers-03.e2
+    type: translate
+    prompt: "Translate: “eleven”"
+    answer: "elf"
+
+  - id: de-numbers-03.e3
+    type: mcq
+    prompt: "What comes right after “elf”?"
+    options: ["zwölf", "zehn", "zwanzig"]
+    answer: "zwölf"
+    explain: "zehn, elf, zwölf = 10, 11, 12."
+
+  - id: de-numbers-03.e4
+    type: word_bank
+    prompt: "Order: ten, eleven, twelve."
+    tokens: ["zehn", "elf", "zwölf", "zwanzig"]
+    answer: ["zehn", "elf", "zwölf"]
+
+  - id: de-numbers-03.e5
+    type: match_pairs
+    pairs:
+      - ["dreizehn", "thirteen"]
+      - ["vierzehn", "fourteen"]
+      - ["sechzehn", "sixteen"]
+
+  - id: de-numbers-03.e6
+    type: match_pairs
+    pairs:
+      - ["dreißig", "thirty"]
+      - ["vierzig", "forty"]
+      - ["fünfzig", "fifty"]
+      - ["tausend", "a thousand"]
+
+  - id: de-numbers-03.e7
+    type: mcq
+    prompt: "“15 = ___”"
+    options: ["fünfzehn", "vierzehn", "sechzehn"]
+    answer: "fünfzehn"
+    explain: "13–19 are the unit + zehn: fünf + zehn = fünfzehn. Watch sechzehn (not sechszehn)."

@@ -1,0 +1,82 @@
+id: de-sports-a2-01
+title: "Sports"
+grammar_point: "spielen with ball games, fahren / laufen with the rest: Tennis spielen, Ski fahren"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [de_fussball, de_eishockey, de_basketball, de_tennis, de_schwimmen_sport, de_joggen, de_skifahren, de_schlittschuh, de_eisbahn, de_spiel, de_training, de_trainer, de_spieler, de_ball, de_schlaeger, de_verlieren, de_aufwaermen, de_turnen, de_marathon, de_spielfeld]
+pass_threshold: 8.0
+exercises:
+  - id: de-sports-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Fußball", "football, soccer"]
+      - ["das Eishockey", "ice hockey"]
+      - ["der Basketball", "basketball"]
+      - ["das Tennis", "tennis"]
+      - ["das Schwimmen", "swimming"]
+
+  - id: de-sports-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["das Joggen", "jogging, running"]
+      - ["das Skifahren", "skiing"]
+      - ["der Schlittschuh", "ice skate"]
+      - ["die Eisbahn", "ice rink"]
+      - ["das Spiel", "game, match"]
+
+  - id: de-sports-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Training", "training"]
+      - ["der Trainer", "coach"]
+      - ["der Spieler", "player"]
+      - ["der Ball", "ball"]
+      - ["der Schläger", "racket, bat"]
+
+  - id: de-sports-a2-01.e4
+    type: match_pairs
+    pairs:
+      - ["verlieren", "to lose"]
+      - ["das Aufwärmen", "warm-up"]
+      - ["das Turnen", "gymnastics"]
+      - ["der Marathon", "marathon"]
+      - ["das Spielfeld", "pitch, playing field"]
+
+  - id: de-sports-a2-01.e5
+    type: mcq
+    prompt: "“Im Winter fahre ich ___.”"
+    options: ["Ski", "Tennis", "Fußball"]
+    answer: "Ski"
+    explain: "Ski fahren (das Skifahren); ball games take spielen: Tennis spielen."
+
+  - id: de-sports-a2-01.e6
+    type: mcq
+    prompt: "“Wir ___ jeden Samstag Fußball.”"
+    options: ["spielen", "machen", "fahren"]
+    answer: "spielen"
+    explain: "Fußball spielen, Basketball spielen."
+
+  - id: de-sports-a2-01.e7
+    type: mcq
+    prompt: "“Unsere Mannschaft hat das Spiel ___.” (lost)"
+    options: ["verloren", "verliert", "verlieren"]
+    answer: "verloren"
+    explain: "verlieren → hat verloren."
+
+  - id: de-sports-a2-01.e8
+    type: word_bank
+    prompt: "Build: “The coach is strict.”"
+    tokens: ["Der", "Trainer", "ist", "streng", "Die", "Spieler"]
+    answer: ["Der", "Trainer", "ist", "streng"]
+
+  - id: de-sports-a2-01.e9
+    type: translate
+    prompt: "Translate: “swimming” (the sport)"
+    answer: "das Schwimmen"
+    accept: ["Schwimmen"]
+
+  - id: de-sports-a2-01.e10
+    type: listen_type
+    audio_ref: a2/audio/marathon-de.mp3
+    answer: "Marathon"
+    prompt: "Type the word you hear."

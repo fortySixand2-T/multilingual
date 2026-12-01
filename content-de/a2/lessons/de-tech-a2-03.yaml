@@ -1,0 +1,39 @@
+id: de-tech-a2-03
+title: "Accounts & review"
+grammar_point: "herunterladen is separable: ich lade die Datei herunter"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_passwort, de_netzwerk, de_herunterladen]
+pass_threshold: 8.0
+exercises:
+  - id: de-tech-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["das Passwort", "password"]
+      - ["das Netzwerk", "network"]
+      - ["herunterladen", "to download"]
+
+  - id: de-tech-a2-03.e2
+    type: mcq
+    prompt: "“Ich ___ die Datei herunter.”"
+    options: ["lade", "lädt", "herunterlade"]
+    answer: "lade"
+    explain: "herunterladen is separable: ich lade … herunter."
+
+  - id: de-tech-a2-03.e3
+    type: translate
+    prompt: "Translate: “the password”"
+    answer: "das Passwort"
+    accept: ["Passwort"]
+
+  - id: de-tech-a2-03.e4
+    type: listen_type
+    audio_ref: a2/audio/netzwerk-de.mp3
+    answer: "Netzwerk"
+    prompt: "Type the word you hear."
+
+  - id: de-tech-a2-03.e5
+    type: word_bank
+    prompt: "Build: “I have forgotten my password.”"
+    tokens: ["Ich", "habe", "mein", "Passwort", "vergessen", "meine", "bin"]
+    answer: ["Ich", "habe", "mein", "Passwort", "vergessen"]

@@ -1,0 +1,161 @@
+- id: de_hund
+  de: "der Hund"
+  ipa: deːɐ hʊnt
+  en: "dog"
+  gender: mf
+  fem: "die Hündin"
+  fem_ipa: diː ˈhʏndɪn
+  pos: noun
+  tags: ["animals"]
+
+- id: de_katze
+  de: "die Katze"
+  ipa: diː ˈkatsə
+  en: "cat"
+  gender: f
+  pos: noun
+  tags: ["animals"]
+
+- id: de_vogel
+  de: "der Vogel"
+  ipa: deːɐ ˈfoːgəl
+  en: "bird"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_pferd
+  de: "das Pferd"
+  ipa: das pfeːɐt
+  en: "horse"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_kuh
+  de: "die Kuh"
+  ipa: diː kuː
+  en: "cow"
+  gender: f
+  pos: noun
+  tags: ["animals"]
+
+- id: de_schwein
+  de: "das Schwein"
+  ipa: das ʃʋaen
+  en: "pig"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_schaf
+  de: "das Schaf"
+  ipa: das ʃaːf
+  en: "sheep"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_huhn
+  de: "das Huhn"
+  ipa: das huːn
+  en: "hen, chicken"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_ente
+  de: "die Ente"
+  ipa: diː ˈɛntə
+  en: "duck"
+  gender: f
+  pos: noun
+  tags: ["animals"]
+
+- id: de_kaninchen
+  de: "das Kaninchen"
+  ipa: das kaˈniːnçən
+  en: "rabbit"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_baer
+  de: "der Bär"
+  ipa: deːɐ bɛːɐ
+  en: "bear"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_wolf
+  de: "der Wolf"
+  ipa: deːɐ vɔlf
+  en: "wolf"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_fuchs
+  de: "der Fuchs"
+  ipa: deːɐ fʊks
+  en: "fox"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_eichhoernchen
+  de: "das Eichhörnchen"
+  ipa: das ˈaɪçhœʁnçən
+  en: "squirrel"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_biene
+  de: "die Biene"
+  ipa: diː ˈbiːnə
+  en: "bee"
+  gender: f
+  pos: noun
+  tags: ["animals"]
+
+- id: de_schmetterling
+  de: "der Schmetterling"
+  ipa: deːɐ ˈʃmɛtɐlɪŋ
+  en: "butterfly"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_tier
+  de: "das Tier"
+  ipa: das tiːɐ
+  en: "animal"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_bauernhof
+  de: "der Bauernhof"
+  ipa: deːɐ ˈbaʊɐnhoːf
+  en: "farm"
+  gender: m
+  pos: noun
+  tags: ["animals"]
+
+- id: de_kaetzchen
+  de: "das Kätzchen"
+  ipa: das ˈkɛtsçən
+  en: "kitten"
+  gender: n
+  pos: noun
+  tags: ["animals"]
+
+- id: de_welpe
+  de: "der Welpe"
+  ipa: deːɐ ˈvɛlpə
+  en: "puppy"
+  gender: m
+  pos: noun
+  tags: ["animals"]

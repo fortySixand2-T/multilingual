@@ -1,0 +1,39 @@
+id: de-read-a2-email-hotel
+level: a2
+skill: reading
+title: "E-Mail an ein Hotel"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Sehr geehrte Damen und Herren,
+  ich möchte ein Zimmer für zwei Personen vom 12. bis 15. August reservieren, also für
+  drei Nächte. Wir kommen ungefähr um 18 Uhr an. Ist das Frühstück im Preis inbegriffen?
+  Haben Sie einen Parkplatz für Gäste? Und gibt es im Zimmer Internet?
+  Bitte bestätigen Sie mir die Reservierung.
+  Mit freundlichen Grüßen
+  Julian Weber
+questions:
+  - id: de-read-a2-email-hotel.q1
+    prompt: "Für wie viele Nächte möchte Julian ein Zimmer?"
+    options:
+      - "Für zwei Nächte"
+      - "Für drei Nächte"
+      - "Für fünfzehn Nächte"
+    answer: "Für drei Nächte"
+    explain: "« vom 12. bis 15. August reservieren, also für drei Nächte »"
+  - id: de-read-a2-email-hotel.q2
+    prompt: "Wann kommen die Gäste an?"
+    options:
+      - "Ungefähr um 18 Uhr"
+      - "Am Morgen"
+      - "Um 12 Uhr"
+    answer: "Ungefähr um 18 Uhr"
+    explain: "« Wir kommen ungefähr um 18 Uhr an. »"
+  - id: de-read-a2-email-hotel.q3
+    prompt: "Was möchte Julian wissen?"
+    options:
+      - "Wie viel ein Taxi kostet"
+      - "Ob es ein Restaurant gibt"
+      - "Ob das Frühstück im Preis inbegriffen ist"
+    answer: "Ob das Frühstück im Preis inbegriffen ist"
+    explain: "« Ist das Frühstück im Preis inbegriffen? »"

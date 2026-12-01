@@ -1,0 +1,59 @@
+id: de-listen-b2-union-bargaining
+level: b2
+skill: listening
+title: "Verhandeln, wenn sich die Arbeit verändert"
+time_limit_seconds: 240
+audio_ref: b2/audio/de-listen-b2-union-bargaining.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Bei uns ist Nadine Koch, Gewerkschaftssekretärin. Frau Koch, man spricht vom
+  Niedergang der Gewerkschaftsbewegung. Das tut man seit vierzig Jahren. Verändert hat
+  sich das Gelände: Prekarisierung und Plattformarbeit haben Beschäftigte
+  hervorgebracht, die unsere Strukturen nicht erreichen. Eine Tarifverhandlung ist
+  schwer vorzubereiten, wenn jeder offiziell selbstständig ist oder als Subunternehmer
+  arbeitet. Man verkauft ihnen Unternehmertum; geerbt haben sie vor allem das Risiko.
+  Was verteidigen Sie vorrangig? Drei Dinge. Lohngerechtigkeit, weil die Lücke selbst
+  bei gleicher Stelle bleibt und Gleichheit auf dem Papier nicht reicht. Die gläserne
+  Decke, weil man sie nur in der Statistik sieht. Und die körperliche Belastung, die
+  große Vergessene der Tarifverträge: Einen kaputten Rücken mit fünfzig nennt niemand
+  einen Arbeitsunfall. Spielt die Arbeitsmedizin ihre Rolle? Schlecht, weil ihr die
+  Mittel fehlen. Sie stellt fest, sie beugt nicht vor. Dazu kommen Unterbesetzung und
+  Arbeitsüberlastung, die die Fehlzeiten in die Höhe treiben. Und die Belästigung? Eine
+  Beschwerde allein führt selten zu etwas, im öffentlichen Dienst nicht einmal eine
+  Dienstaufsichtsbeschwerde. Deshalb bleibt der Streik ein Werkzeug: nicht das erste,
+  aber das einzige, das die Kräfteverhältnisse wirklich verändert.
+questions:
+  - id: de-listen-b2-union-bargaining.q1
+    prompt: "Was hat sich laut Frau Koch verändert?"
+    options:
+      - "Die Gewerkschaften haben keine Mitglieder mehr"
+      - "Prekarisierung und Plattformarbeit haben Beschäftigte hervorgebracht, die die Gewerkschaften nicht erreichen"
+      - "Tarifverhandlungen sind überflüssig geworden"
+    answer: "Prekarisierung und Plattformarbeit haben Beschäftigte hervorgebracht, die die Gewerkschaften nicht erreichen"
+    explain: "« Prekarisierung und Plattformarbeit haben Beschäftigte hervorgebracht, die unsere Strukturen nicht erreichen »."
+  - id: de-listen-b2-union-bargaining.q2
+    prompt: "Was sagt sie über das Unternehmertum, das man diesen Beschäftigten verkauft?"
+    options:
+      - "Geerbt haben sie vor allem das Risiko"
+      - "Es hat ihnen mehr Freiheit und Geld gebracht"
+      - "Es schützt sie besser als ein Tarifvertrag"
+    answer: "Geerbt haben sie vor allem das Risiko"
+    explain: "« Man verkauft ihnen Unternehmertum; geerbt haben sie vor allem das Risiko »."
+  - id: de-listen-b2-union-bargaining.q3
+    prompt: "Was bedauert sie bei der körperlichen Belastung?"
+    options:
+      - "Dass die Arbeitsmedizin zu viel Geld bekommt"
+      - "Dass sie nur ältere Beschäftigte betrifft"
+      - "Dass sie in den Tarifverträgen vergessen wird und ein kaputter Rücken nicht als Arbeitsunfall gilt"
+    answer: "Dass sie in den Tarifverträgen vergessen wird und ein kaputter Rücken nicht als Arbeitsunfall gilt"
+    explain: "« die große Vergessene der Tarifverträge: Einen kaputten Rücken mit fünfzig nennt niemand einen Arbeitsunfall »."
+  - id: de-listen-b2-union-bargaining.q4
+    prompt: "Welche Rolle gibt sie dem Streik?"
+    options:
+      - "Er sollte immer das erste Mittel sein"
+      - "Er ist nicht das erste Werkzeug, aber das einzige, das die Kräfteverhältnisse wirklich verändert"
+      - "Er hat heute keine Wirkung mehr"
+    answer: "Er ist nicht das erste Werkzeug, aber das einzige, das die Kräfteverhältnisse wirklich verändert"
+    explain: "« Deshalb bleibt der Streik ein Werkzeug: nicht das erste, aber das einzige, das die Kräfteverhältnisse wirklich verändert »."

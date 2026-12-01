@@ -1,0 +1,73 @@
+id: de-read-b2-democracy
+level: b2
+skill: reading
+title: "Leidet die Demokratie an fehlendem Vertrauen?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Umfragen zeichnen ein ernüchterndes Bild: Nur noch eine Minderheit der Deutschen
+  vertraut den Parteien, und viele beklagen, dass die Politik nicht mehr zuhöre.
+  Daraus zu schließen, die Bürger hätten sich von der Demokratie abgewandt, wäre
+  jedoch falsch. Das Engagement ist keineswegs verschwunden. Anfang 2024 gingen
+  Hunderttausende auf die Straße; die größte Demonstration seit Jahren richtete sich
+  gegen Rechtsextremismus. Die Mobilisierung zeigt: Gleichgültigkeit ist nicht das
+  Problem.
+
+  Das Problem ist eher die soziale Spaltung. Wer wenig verdient, geht seltener wählen
+  und fühlt sich seltener vertreten. Die öffentliche Meinung zerfällt in Lager, die
+  einander in den Medien und in sozialen Netzwerken kaum noch begegnen. Jede
+  Kontroverse wird zur Grundsatzfrage, und selbst die Meinungsfreiheit wird zum
+  Kampfbegriff: Viele leiden unter dem Eindruck, man dürfe bestimmte Dinge nicht mehr
+  sagen, obwohl sie täglich gesagt werden.
+
+  Als Antwort experimentiert der Bundestag mit Bürgerräten. Ausgeloste Bürgerinnen
+  und Bürger beraten mehrere Wochenenden lang über eine Frage und formulieren
+  Empfehlungen. Ihre Legitimität beruht nicht auf einer Wahl, sondern auf Zufall und
+  Vielfalt: Die Rentnerin aus Sachsen sitzt neben dem Studenten aus Hamburg.
+
+  Ob das Modell das Vertrauen stärkt, muss sich erweisen. Entscheidend wird sein, ob
+  die Empfehlungen in der Gesetzgebung tatsächlich ins Gewicht fallen oder in einer
+  Schublade verschwinden. Die Teilnehmenden fordern genau das. Ihre wichtigste
+  Forderung lautet, das Parlament solle innerhalb eines Jahres zu jeder Empfehlung
+  öffentlich Stellung nehmen. Wer gefragt wird, will auch gehört werden.
+questions:
+  - id: de-read-b2-democracy.q1
+    prompt: "Welchen Schluss hält der Autor für falsch?"
+    options:
+      - "Dass die Bürger sich von der Demokratie abgewandt hätten"
+      - "Dass die Parteien an Vertrauen verloren haben"
+      - "Dass die Gesellschaft gespalten ist"
+    answer: "Dass die Bürger sich von der Demokratie abgewandt hätten"
+    explain: "« Daraus zu schließen, die Bürger hätten sich von der Demokratie abgewandt, wäre jedoch falsch »."
+  - id: de-read-b2-democracy.q2
+    prompt: "Worin sieht der Autor das eigentliche Problem?"
+    options:
+      - "In der Gleichgültigkeit der jungen Leute"
+      - "In der sozialen Spaltung"
+      - "In zu vielen Demonstrationen"
+    answer: "In der sozialen Spaltung"
+    explain: "« Das Problem ist eher die soziale Spaltung »."
+  - id: de-read-b2-democracy.q3
+    prompt: "Worauf beruht die Legitimität der Bürgerräte?"
+    options:
+      - "Auf einer Wahl durch das Parlament"
+      - "Auf der Erfahrung der Teilnehmenden"
+      - "Auf Zufall und Vielfalt"
+    answer: "Auf Zufall und Vielfalt"
+    explain: "« Ihre Legitimität beruht nicht auf einer Wahl, sondern auf Zufall und Vielfalt »."
+  - id: de-read-b2-democracy.q4
+    prompt: "Wovon hängt der Erfolg der Bürgerräte laut Text ab?"
+    options:
+      - "Davon, ob ihre Empfehlungen in der Gesetzgebung wirklich berücksichtigt werden"
+      - "Von der Zahl der Teilnehmenden"
+      - "Von der Berichterstattung im Fernsehen"
+    answer: "Davon, ob ihre Empfehlungen in der Gesetzgebung wirklich berücksichtigt werden"
+    explain: "« ob die Empfehlungen in der Gesetzgebung tatsächlich ins Gewicht fallen oder in einer Schublade verschwinden »."
+  - id: de-read-b2-democracy.q5
+    prompt: "Was ist die wichtigste Forderung der Teilnehmenden?"
+    options:
+      - "Eine Bezahlung für ihre Arbeit"
+      - "Mehr Bürgerräte in jedem Bundesland"
+      - "Eine öffentliche Stellungnahme des Parlaments zu jeder Empfehlung"
+    answer: "Eine öffentliche Stellungnahme des Parlaments zu jeder Empfehlung"
+    explain: "« das Parlament solle innerhalb eines Jahres zu jeder Empfehlung öffentlich Stellung nehmen »."

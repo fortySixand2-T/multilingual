@@ -1,0 +1,39 @@
+id: de-immigration-b1-01
+title: "Arriving in the country"
+grammar_point: "Präteritum in narratives: ich kam, wir wanderten ein, es gab"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_einwanderung, de_einwanderer, de_wohnsitz, de_staatsbuergerschaft]
+pass_threshold: 8.0
+exercises:
+  - id: de-immigration-b1-01.e1
+    type: mcq
+    prompt: "“Meine Großeltern ___ 1965 nach Deutschland.” (came)"
+    options: ["kamen", "kommen", "kamt"]
+    answer: "kamen"
+    explain: "Präteritum of kommen: sie kamen — the usual tense for a story in writing."
+
+  - id: de-immigration-b1-01.e2
+    type: translate
+    prompt: "Translate: “She is an immigrant from Poland.”"
+    answer: "Sie ist Einwanderin aus Polen."
+    accept: ["Sie ist eine Einwanderin aus Polen."]
+
+  - id: de-immigration-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/staatsburgerschaft-de.mp3
+    answer: "Staatsbürgerschaft"
+    prompt: "Type the word you hear."
+
+  - id: de-immigration-b1-01.e4
+    type: word_bank
+    prompt: "Build: “My place of residence was in Berlin.”"
+    tokens: ["Mein", "Wohnsitz", "war", "in", "Berlin", "Meine", "wurde"]
+    answer: ["Mein", "Wohnsitz", "war", "in", "Berlin"]
+
+  - id: de-immigration-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Einwanderung", "immigration"]
+      - ["der Einwanderer", "immigrant"]
+      - ["der Wohnsitz", "place of residence"]

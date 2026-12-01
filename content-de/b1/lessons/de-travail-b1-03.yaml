@@ -1,0 +1,53 @@
+id: de-travail-b1-03
+title: "Work & rights — review"
+grammar_point: "review: work and workers' rights"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_entlassung, de_freiberufler, de_gewerkschaft, de_verguetung, de_versetzung, de_hierarchie, de_umschulung, de_verhandlung, de_aufstieg, de_kuendigung]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-b1-03.e1
+    type: mcq
+    prompt: "“Nach zehn Jahren hat er seine ___ eingereicht.” (He handed in his notice.)"
+    options: ["Kündigung", "Gewerkschaft", "Hierarchie"]
+    answer: "Kündigung"
+    explain: "die Kündigung einreichen = to hand in your notice."
+
+  - id: de-travail-b1-03.e2
+    type: translate
+    prompt: "Translate: “She works as a freelancer.”"
+    answer: "Sie arbeitet als Freiberuflerin."
+    accept: ["Sie ist Freiberuflerin."]
+
+  - id: de-travail-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/gewerkschaft-de.mp3
+    answer: "Gewerkschaft"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-b1-03.e4
+    type: word_bank
+    prompt: "Build: “The negotiation lasted three hours.”"
+    tokens: ["Die", "Verhandlung", "dauerte", "drei", "Stunden", "dauert", "Tage"]
+    answer: ["Die", "Verhandlung", "dauerte", "drei", "Stunden"]
+
+  - id: de-travail-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Vergütung", "pay, remuneration"]
+      - ["der Aufstieg", "advancement, rise"]
+      - ["die Entlassung", "dismissal, layoff"]
+
+  - id: de-travail-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["der Freiberufler", "freelancer"]
+      - ["die Gewerkschaft", "trade union"]
+      - ["die Versetzung", "job transfer"]
+
+  - id: de-travail-b1-03.e7
+    type: mcq
+    prompt: "“Nach ihrer ___ arbeitet sie jetzt als Pflegerin.” (After her retraining…)"
+    options: ["Umschulung", "Versetzung", "Entlassung"]
+    answer: "Umschulung"
+    explain: "die Umschulung = retraining for a new job."

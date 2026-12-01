@@ -1,0 +1,20 @@
+# Human-rated sample answers for grader calibration (R3).
+# The grader's clb_estimate (a 1–12 band, 7 ≈ B2) should land within tolerance of expected_clb.
+- task_id: de-write-a-invite
+  section: A
+  task_prompt: "Antworten Sie auf eine Einladung zu einer Party: Sagen Sie zu oder ab, und stellen Sie eine Frage."
+  expected_clb: 4
+  text: |
+    Hallo! Danke für deine Einladung. Ja, ich kann am Samstagabend kommen. Ich
+    bringe Saft mit. Um wie viel Uhr beginnt die Party? Bis Samstag!
+
+- task_id: de-write-a-invite
+  section: A
+  task_prompt: "Antworten Sie auf eine Einladung zu einer Party: Sagen Sie zu oder ab, und stellen Sie eine Frage."
+  expected_clb: 7
+  text: |
+    Hallo! Vielen Dank für die Einladung, darüber freue ich mich wirklich sehr.
+    Leider kann ich am Samstag nicht kommen, weil ich an dem Abend bis spät
+    arbeiten muss. Wie schade, ich wäre so gern dabei gewesen! Planst du am
+    nächsten Wochenende vielleicht noch etwas anderes? Dann würde ich das gern
+    nachholen. Es tut mir wirklich leid, und viel Spaß euch allen!

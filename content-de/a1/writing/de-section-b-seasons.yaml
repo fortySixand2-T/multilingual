@@ -1,0 +1,11 @@
+id: de-write-b-seasons
+level: a1
+section: B
+title: "Ihre Lieblingsjahreszeit"
+min_words: 150
+max_words: 250
+prompt: |
+  Welche Jahreszeit mögen Sie am liebsten? Erklären Sie, warum, und begründen
+  Sie Ihre Wahl mit konkreten Beispielen: Wie ist das Wetter, was machen Sie,
+  und wie fühlen Sie sich in dieser Zeit des Jahres?
+target_vocab: [de_sonne, de_regen, de_schnee, de_warm, de_kalt, de_jahreszeit]

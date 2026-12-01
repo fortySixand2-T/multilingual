@@ -1,0 +1,39 @@
+id: de-sciences-b2-03
+title: "Discovery & the past Konjunktiv I"
+grammar_point: "Konjunktiv I (past): es habe … gemacht, sie sei … gewesen"
+grammar_category: "Subjunctive"
+est_minutes: 7
+new_vocab: [de_entdeckung, de_versuchsreihe, de_zuverlaessigkeit, de_abhaengigkeit, de_robotik, de_ueberwachung]
+pass_threshold: 8.0
+exercises:
+  - id: de-sciences-b2-03.e1
+    type: mcq
+    prompt: "“Das Labor behauptet, es ___ eine wichtige Entdeckung gemacht.”"
+    options: ["habe", "hat", "hätte gehabt"]
+    answer: "habe"
+    explain: "Konjunktiv I past = habe / sei + Partizip II: es habe … gemacht."
+
+  - id: de-sciences-b2-03.e2
+    type: translate
+    prompt: "Translate: “She said the series of experiments had been reliable.”"
+    answer: "Sie sagte, die Versuchsreihe sei zuverlässig gewesen."
+    accept: ["Sie sagte, die Versuchsreihe wäre zuverlässig gewesen."]
+
+  - id: de-sciences-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/robotik-de.mp3
+    answer: "Robotik"
+    prompt: "Type the word you hear."
+
+  - id: de-sciences-b2-03.e4
+    type: word_bank
+    prompt: "Build: “Critics say surveillance has increased.”"
+    tokens: ["Kritiker", "sagen,", "die", "Überwachung", "habe", "zugenommen", "hat", "sei"]
+    answer: ["Kritiker", "sagen,", "die", "Überwachung", "habe", "zugenommen"]
+
+  - id: de-sciences-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Zuverlässigkeit", "reliability"]
+      - ["die Abhängigkeit", "dependence"]
+      - ["die Entdeckung", "discovery"]

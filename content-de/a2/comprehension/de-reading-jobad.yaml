@@ -1,0 +1,36 @@
+id: de-read-a2-jobad
+level: a2
+skill: reading
+title: "Stellenanzeige: Verkäufer/in"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Unser Modegeschäft sucht einen Verkäufer oder eine Verkäuferin in Teilzeit. Sie
+  arbeiten von Dienstag bis Samstag, von 13 bis 19 Uhr. Erste Erfahrung im Verkauf ist
+  erwünscht. Sie sollen gern mit Kunden sprechen. Gehalt: 14 € pro Stunde. Schicken Sie
+  Ihren Lebenslauf bis zum 30. Juni per E-Mail.
+questions:
+  - id: de-read-a2-jobad.q1
+    prompt: "Was für eine Stelle ist das?"
+    options:
+      - "Eine Stelle in Vollzeit"
+      - "Ein Praktikum"
+      - "Eine Stelle in Teilzeit"
+    answer: "Eine Stelle in Teilzeit"
+    explain: "« Unser Modegeschäft sucht einen Verkäufer oder eine Verkäuferin in Teilzeit. »"
+  - id: de-read-a2-jobad.q2
+    prompt: "Wann arbeitet man?"
+    options:
+      - "Von Dienstag bis Samstag, von 13 bis 19 Uhr"
+      - "Von Montag bis Freitag, von 8 bis 16 Uhr"
+      - "Nur am Wochenende"
+    answer: "Von Dienstag bis Samstag, von 13 bis 19 Uhr"
+    explain: "« Sie arbeiten von Dienstag bis Samstag, von 13 bis 19 Uhr. »"
+  - id: de-read-a2-jobad.q3
+    prompt: "Was soll man schicken?"
+    options:
+      - "Ein Foto"
+      - "Den Lebenslauf per E-Mail"
+      - "Ein Zeugnis per Post"
+    answer: "Den Lebenslauf per E-Mail"
+    explain: "« Schicken Sie Ihren Lebenslauf bis zum 30. Juni per E-Mail. »"

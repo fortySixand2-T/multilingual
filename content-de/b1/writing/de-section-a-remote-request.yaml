@@ -1,0 +1,12 @@
+id: de-write-b1-remote-request
+level: b1
+section: A
+title: "Antrag auf Homeoffice"
+min_words: 80
+max_words: 150
+prompt: |
+  Sie möchten öfter von zu Hause aus arbeiten. Schreiben Sie eine E-Mail an Ihre
+  Vorgesetzte: Erklären Sie Ihren Wunsch, nennen Sie zwei Argumente (zum Beispiel
+  zur Produktivität oder zum Gleichgewicht zwischen Arbeit und Privatleben), und
+  schlagen Sie eine konkrete Organisation für Ihre Homeoffice-Tage vor.
+target_vocab: [de_homeoffice, de_produktivitaet, de_verantwortung, de_gleichgewicht]

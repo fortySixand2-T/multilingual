@@ -1,0 +1,39 @@
+id: de-corps-03
+title: "Body & review"
+grammar_point: "consolidating body vocabulary"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_knie, de_herz, de_haut]
+pass_threshold: 8.0
+exercises:
+  - id: de-corps-03.e1
+    type: mcq
+    prompt: "“Das ___ schlägt.” (the … beats)"
+    options: ["Herz", "Knie", "Haut"]
+    answer: "Herz"
+    explain: "das Herz = the heart."
+
+  - id: de-corps-03.e2
+    type: translate
+    prompt: "Translate: “the knee”"
+    answer: "das Knie"
+    accept: ["Knie"]
+
+  - id: de-corps-03.e3
+    type: listen_type
+    audio_ref: a1/audio/haut-de.mp3
+    answer: "Haut"
+    prompt: "Type the body part you hear."
+
+  - id: de-corps-03.e4
+    type: word_bank
+    prompt: "Build: “my heart”"
+    tokens: ["mein", "Herz", "meine"]
+    answer: ["mein", "Herz"]
+
+  - id: de-corps-03.e5
+    type: match_pairs
+    pairs:
+      - ["das Knie", "knee"]
+      - ["das Herz", "heart"]
+      - ["die Haut", "skin"]

@@ -1,0 +1,71 @@
+id: de-rights-b1-01
+title: "Contracts & your rights"
+grammar_point: "obligation: müssen, verpflichtet sein, haben … zu + infinitive"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_pflicht, de_widerspruch, de_bussgeld, de_strafzettel, de_rechtsstreit, de_schlichtung, de_schiedsverfahren, de_klausel, de_widerruf, de_kuendigungsfrist, de_bescheinigung, de_zertifikat, de_notar, de_vollmacht, de_einwilligung, de_datenschutz, de_beschwerde, de_frist, de_melden, de_anzeige_erstatten]
+pass_threshold: 8.0
+exercises:
+  - id: de-rights-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Pflicht", "obligation, duty"]
+      - ["der Strafzettel", "(parking) ticket"]
+      - ["der Rechtsstreit", "legal dispute"]
+      - ["die Schlichtung", "mediation"]
+      - ["das Schiedsverfahren", "arbitration"]
+
+  - id: de-rights-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Klausel", "clause"]
+      - ["der Widerruf", "cancellation, withdrawal"]
+      - ["die Bescheinigung", "certificate, written confirmation"]
+      - ["das Zertifikat", "certificate"]
+      - ["der Notar", "notary"]
+
+  - id: de-rights-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Einwilligung", "consent"]
+      - ["die Beschwerde", "complaint"]
+      - ["die Frist", "deadline, time limit"]
+      - ["melden", "to report"]
+      - ["der Widerspruch", "objection, appeal"]
+
+  - id: de-rights-b1-01.e4
+    type: mcq
+    prompt: "“Sie haben die Rechnung innerhalb von 14 Tagen ___ bezahlen.”"
+    options: ["zu", "um", "zum"]
+    answer: "zu"
+    explain: "haben + zu + infinitive expresses an obligation: Sie haben … zu bezahlen = you must pay."
+
+  - id: de-rights-b1-01.e5
+    type: mcq
+    prompt: "“Gegen den Bescheid können Sie innerhalb eines Monats ___ einlegen.”"
+    options: ["Widerspruch", "Datenschutz", "Vollmacht"]
+    answer: "Widerspruch"
+    explain: "Widerspruch einlegen = to lodge an objection."
+
+  - id: de-rights-b1-01.e6
+    type: word_bank
+    prompt: "Build: “The notice period is three months.”"
+    tokens: ["Die", "Kündigungsfrist", "beträgt", "drei", "Monate", "Der", "Wochen"]
+    answer: ["Die", "Kündigungsfrist", "beträgt", "drei", "Monate"]
+
+  - id: de-rights-b1-01.e7
+    type: translate
+    prompt: "Translate: “I would like to file a complaint with the police.”"
+    answer: "Ich möchte Anzeige erstatten."
+    accept: ["Ich will Anzeige erstatten.", "Ich möchte bei der Polizei Anzeige erstatten."]
+
+  - id: de-rights-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/bussgeld-de.mp3
+    answer: "Bußgeld"
+    prompt: "Type the word you hear."
+
+  - id: de-rights-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["das Bußgeld", "fine"]

@@ -1,0 +1,153 @@
+- id: de_sehr
+  de: "sehr"
+  ipa: zɛɐ
+  en: "very"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_viel
+  de: "viel"
+  ipa: fiːl
+  en: "a lot, much"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_wenig
+  de: "wenig"
+  ipa: ˈveːnɪç
+  en: "little, not much"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_zu
+  de: "zu"
+  ipa: tsuː
+  en: "too (zu teuer = too expensive)"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_genug
+  de: "genug"
+  ipa: gəˈnuːk
+  en: "enough"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_auch
+  de: "auch"
+  ipa: aʊx
+  en: "also, too"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_gern
+  de: "gern"
+  ipa: gɛʁn
+  en: "gladly; (verb + gern) to like doing"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_leider
+  de: "leider"
+  ipa: ˈlaɪdɐ
+  en: "unfortunately"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_besser
+  de: "besser"
+  ipa: ˈbɛsɐ
+  en: "better"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_sofort
+  de: "sofort"
+  ipa: zoˈfɔʁt
+  en: "immediately, right away"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_wirklich
+  de: "wirklich"
+  ipa: ˈvɪʁklɪç
+  en: "really"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_vielleicht
+  de: "vielleicht"
+  ipa: fiˈlaɪçt
+  en: "maybe, perhaps"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_zusammen
+  de: "zusammen"
+  ipa: tsuˈzaməm
+  en: "together"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_dort
+  de: "dort"
+  ipa: dɔʁt
+  en: "there"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_ueberall
+  de: "überall"
+  ipa: ʏbɐˈal
+  en: "everywhere"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_draussen
+  de: "draußen"
+  ipa: ˈdʁaʊsən
+  en: "outside"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_warum
+  de: "warum"
+  ipa: vaˈʁʊm
+  en: "why"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_wie
+  de: "wie"
+  ipa: viː
+  en: "how"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_wie_viel
+  de: "wie viel"
+  ipa: viː fiːl
+  en: "how much; how many"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_besonders
+  de: "besonders"
+  ipa: beˈsɔndɐs
+  en: "especially"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_nur
+  de: "nur"
+  ipa: nuːɐ
+  en: "only"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_fast
+  de: "fast"
+  ipa: fast
+  en: "almost"
+  pos: adverb
+  tags: ["adverbs"]

@@ -13,6 +13,7 @@ from app.main import create_app
     [
         ("fr", {"code": "fr", "name": "French", "locale": "fr-CA"}),
         ("es", {"code": "es", "name": "Spanish", "locale": "es-ES"}),
+        ("de", {"code": "de", "name": "German", "locale": "de-DE"}),
     ],
 )
 def test_health_reports_the_active_language_pack(monkeypatch, code, expected):
@@ -27,3 +28,6 @@ def test_health_reports_the_active_language_pack(monkeypatch, code, expected):
     assert {k: lang[k] for k in expected} == expected
     # Every pack fills the same UI keys, so the SPA never falls back to French copy.
     assert set(lang["ui"]) == set(get_pack("fr").ui)
+    # Typed answers may spell out only German's letters (ä as ae); none elsewhere.
+    want = {"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"} if code == "de" else {}
+    assert lang["typed_spellings"] == want

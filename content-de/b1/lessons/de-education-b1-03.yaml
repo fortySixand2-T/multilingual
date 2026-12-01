@@ -1,0 +1,47 @@
+id: de-education-b1-03
+title: "Research and learning (review)"
+grammar_point: "review: the world of study"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_abschlussarbeit, de_forschung, de_unterricht, de_dozent, de_einschreibung, de_niveau, de_selbststaendigkeit, de_paedagogik, de_bildung, de_studium]
+pass_threshold: 8.0
+exercises:
+  - id: de-education-b1-03.e1
+    type: mcq
+    prompt: "“Mein ___ dauert noch zwei Semester.”"
+    options: ["Studium", "Unterricht", "Niveau"]
+    answer: "Studium"
+    explain: "das Studium = university studies (der Unterricht = classroom lessons)."
+
+  - id: de-education-b1-03.e2
+    type: translate
+    prompt: "Translate: “The lecturer who teaches us comes from Hamburg.” (a woman)"
+    answer: "Die Dozentin, die uns unterrichtet, kommt aus Hamburg."
+    accept: ["Die Dozentin, die uns unterrichtet, ist aus Hamburg."]
+
+  - id: de-education-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/einschreibung-de.mp3
+    answer: "Einschreibung"
+    prompt: "Type the word you hear."
+
+  - id: de-education-b1-03.e4
+    type: word_bank
+    prompt: "Build: “I am writing my thesis.”"
+    tokens: ["Ich", "schreibe", "meine", "Abschlussarbeit", "mein", "schreibt"]
+    answer: ["Ich", "schreibe", "meine", "Abschlussarbeit"]
+
+  - id: de-education-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Selbstständigkeit", "independence, autonomy"]
+      - ["die Pädagogik", "teaching methods, pedagogy"]
+      - ["die Bildung", "education (being educated)"]
+      - ["die Abschlussarbeit", "thesis, dissertation"]
+
+  - id: de-education-b1-03.e6
+    type: mcq
+    prompt: "“Welches ___ hat Ihr Deutsch? B1?”"
+    options: ["Niveau", "Studium", "Forschung"]
+    answer: "Niveau"
+    explain: "das Niveau = the level."

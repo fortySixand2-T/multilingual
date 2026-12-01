@@ -1,0 +1,62 @@
+id: de-read-b1-preparer-sa-consultation
+level: b1
+skill: reading
+title: "Gut vorbereitet in die Sprechstunde"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  In Deutschland ist die Hausarztpraxis meistens die erste Adresse, wenn man krank
+  ist. Ein Allgemeinmediziner hat in der Sprechstunde oft nur zehn Minuten pro
+  Patient. Deshalb lohnt es sich, den Besuch vorzubereiten. Und vergessen Sie nicht
+  die Gesundheitskarte Ihrer Krankenkasse.
+
+  Für die Diagnose stützt sich der Arzt genauso auf das, was Sie erzählen, wie auf
+  das, was er sieht. Beschreiben Sie also genau: Seit wann haben Sie den Schmerz?
+  Wann wird er stärker? Schreiben Sie das am besten vorher auf einen Zettel.
+
+  Sagen Sie immer, wenn Sie eine Allergie haben, auch wenn Sie denken, dass sie
+  nicht wichtig ist. Eine Allergie, von der der Arzt nichts weiß, kann aus einem
+  gutartigen Problem einen Notfall machen.
+
+  Wenn der Arzt eine Blutabnahme oder eine Röntgenaufnahme vorschlägt, ist das kein
+  schlechtes Zeichen. Oft hilft gerade der Befund, eine unnötige Behandlung zu
+  vermeiden. Bei Bedarf schickt er Sie mit einer Überweisung zu einem Facharzt, den
+  Sie dann selbst aufsuchen.
+
+  Fragen Sie nach der Dosierung und nach möglichen Nebenwirkungen. Und nehmen Sie
+  ein Antibiotikum immer bis zum Ende: Wer es beim ersten Zeichen von Besserung
+  absetzt, fängt oft zwei Wochen später wieder von vorn an. Eine Infektion braucht
+  Zeit, um ganz zu heilen.
+questions:
+  - id: de-read-b1-preparer-sa-consultation.q1
+    prompt: "Worauf stützt sich der Allgemeinmediziner für seine Diagnose?"
+    options:
+      - "Nur auf die Ergebnisse vom Labor"
+      - "Auf das, was der Patient erzählt, genauso wie auf das, was er sieht"
+      - "Auf die Unterlagen der Krankenkasse"
+    answer: "Auf das, was der Patient erzählt, genauso wie auf das, was er sieht"
+    explain: "« Für die Diagnose stützt sich der Arzt genauso auf das, was Sie erzählen, wie auf das, was er sieht »."
+  - id: de-read-b1-preparer-sa-consultation.q2
+    prompt: "Warum soll man jede Allergie nennen?"
+    options:
+      - "Weil die Krankenkasse sonst nicht bezahlt"
+      - "Weil der Arzt sonst kein Antibiotikum verschreiben darf"
+      - "Weil eine unbekannte Allergie aus einem harmlosen Problem einen Notfall machen kann"
+    answer: "Weil eine unbekannte Allergie aus einem harmlosen Problem einen Notfall machen kann"
+    explain: "« Eine Allergie, von der der Arzt nichts weiß, kann aus einem gutartigen Problem einen Notfall machen »."
+  - id: de-read-b1-preparer-sa-consultation.q3
+    prompt: "Warum ist eine Blutabnahme oder eine Röntgenaufnahme kein schlechtes Zeichen?"
+    options:
+      - "Der Befund hilft oft, eine unnötige Behandlung zu vermeiden."
+      - "Sie ist immer kostenlos."
+      - "Sie ersetzt den Besuch beim Facharzt."
+    answer: "Der Befund hilft oft, eine unnötige Behandlung zu vermeiden."
+    explain: "« Oft hilft gerade der Befund, eine unnötige Behandlung zu vermeiden »."
+  - id: de-read-b1-preparer-sa-consultation.q4
+    prompt: "Was passiert, wenn man ein Antibiotikum beim ersten Zeichen von Besserung absetzt?"
+    options:
+      - "Man hat weniger Nebenwirkungen."
+      - "Man fängt oft zwei Wochen später wieder von vorn an."
+      - "Man wird schneller gesund."
+    answer: "Man fängt oft zwei Wochen später wieder von vorn an."
+    explain: "« Wer es beim ersten Zeichen von Besserung absetzt, fängt oft zwei Wochen später wieder von vorn an »."

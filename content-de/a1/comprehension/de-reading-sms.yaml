@@ -1,0 +1,40 @@
+id: de-read-sms
+level: a1
+skill: reading
+title: "Nachrichten unter Freunden"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  Lea: Hallo! Hast du heute Abend Zeit?
+  Tom: Ja, nach 18 Uhr. Warum?
+  Lea: Wir gehen mit Marie ins Kino. Kommst du mit?
+  Tom: Gern! Wo treffen wir uns?
+  Lea: Vor dem Kino um 20 Uhr. Der Film soll um 20:15 Uhr anfangen.
+  Tom: Und wann soll er aufhören? Ich muss morgen früh arbeiten.
+  Lea: Um 22 Uhr. Ich kann dir dann sofort deine Karte geben.
+  Tom: Super! Ich kenne Marie noch nicht. Bis später!
+questions:
+  - id: de-read-sms.q1
+    prompt: "Wohin gehen sie?"
+    options:
+      - "Ins Kino"
+      - "Zum Bahnhof"
+      - "Ins Restaurant"
+    answer: "Ins Kino"
+    explain: "« Wir gehen mit Marie ins Kino. »"
+  - id: de-read-sms.q2
+    prompt: "Wann treffen sie sich?"
+    options:
+      - "Um 22 Uhr"
+      - "Um 18 Uhr"
+      - "Um 20 Uhr"
+    answer: "Um 20 Uhr"
+    explain: "« Vor dem Kino um 20 Uhr. »"
+  - id: de-read-sms.q3
+    prompt: "Wer kommt auch mit?"
+    options:
+      - "Lea"
+      - "Marie"
+      - "Niemand"
+    answer: "Marie"
+    explain: "« Wir gehen mit Marie ins Kino. »"

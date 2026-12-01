@@ -1,0 +1,58 @@
+id: de-listen-b2-addiction-crisis
+level: b2
+skill: listening
+title: "Sucht: Hilfe statt Strafe"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-addiction-crisis.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Wir sprechen jetzt mit Jonas Weber, Suchtberater in Frankfurt. Herr Weber, die
+  Zahl der Todesfälle durch eine Überdosis beunruhigt. Zu Recht. Hinter jeder
+  Überdosis steht eine Sucht, die man nicht rechtzeitig behandelt hat. Oft hat sich
+  auch niemand um die psychische Gesundheit gekümmert. Reicht ein Entzug allein?
+  Nie. Ohne Begleitung ist der Rückfall die Regel. Und die Drogensucht trifft heute
+  alle Schichten. Man hat diese Krise oft mit der Pandemie verglichen. Der Vergleich
+  hat Grenzen. Während der Epidemie haben wir den Lockdown und die Quarantäne
+  akzeptiert, jede Virusvariante verfolgt und die Immunisierung der ganzen
+  Bevölkerung organisiert. Der Impfstoff hat gewirkt, weil man die Kampagne
+  finanziert hat. Hier finanziert man vor allem die Strafverfolgung. Sonst noch
+  etwas? Ja. Bei Mangelernährung und Fettleibigkeit folgt man derselben Logik: Man
+  behandelt jede Vorerkrankung einzeln, statt die Lebensbedingungen anzugehen.
+  Ernährungsweise, körperliche Betätigung, Wohnung und Arbeit gehören zusammen. Ein
+  Heilmittel für alles gibt es nicht. Wir denken immer noch so, als wäre die
+  Ansteckung das einzige gemeinsame Risiko.
+questions:
+  - id: de-listen-b2-addiction-crisis.q1
+    prompt: "Was steht laut Herrn Weber hinter jeder Überdosis?"
+    options:
+      - "Ein Mangel an Informationen in der Öffentlichkeit"
+      - "Eine Sucht, die man nicht rechtzeitig behandelt hat"
+      - "Eine Virusvariante, die niemand verfolgt hat"
+    answer: "Eine Sucht, die man nicht rechtzeitig behandelt hat"
+    explain: "« Hinter jeder Überdosis steht eine Sucht, die man nicht rechtzeitig behandelt hat »."
+  - id: de-listen-b2-addiction-crisis.q2
+    prompt: "Was sagt er über einen Entzug ohne weitere Hilfe?"
+    options:
+      - "Ohne Begleitung ist der Rückfall die Regel"
+      - "Er reicht in den meisten Fällen aus"
+      - "Er wirkt besser als jede Therapie"
+    answer: "Ohne Begleitung ist der Rückfall die Regel"
+    explain: "« Reicht ein Entzug allein? Nie. Ohne Begleitung ist der Rückfall die Regel »."
+  - id: de-listen-b2-addiction-crisis.q3
+    prompt: "Welchen Unterschied zur Pandemie sieht er?"
+    options:
+      - "Damals hat niemand den Lockdown akzeptiert"
+      - "Damals gab es keinen wirksamen Impfstoff"
+      - "Damals hat man die Kampagne finanziert, heute vor allem die Strafverfolgung"
+    answer: "Damals hat man die Kampagne finanziert, heute vor allem die Strafverfolgung"
+    explain: "« Der Impfstoff hat gewirkt, weil man die Kampagne finanziert hat. Hier finanziert man vor allem die Strafverfolgung »."
+  - id: de-listen-b2-addiction-crisis.q4
+    prompt: "Was kritisiert er im Umgang mit Fettleibigkeit und Mangelernährung?"
+    options:
+      - "Man spricht zu viel über die Ernährungsweise"
+      - "Man behandelt jede Vorerkrankung einzeln, statt die Lebensbedingungen anzugehen"
+      - "Man setzt zu stark auf körperliche Betätigung"
+    answer: "Man behandelt jede Vorerkrankung einzeln, statt die Lebensbedingungen anzugehen"
+    explain: "« Man behandelt jede Vorerkrankung einzeln, statt die Lebensbedingungen anzugehen »."

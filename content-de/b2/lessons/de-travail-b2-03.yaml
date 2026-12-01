@@ -1,0 +1,46 @@
+id: de-travail-b2-03
+title: "Careers & Futur II"
+grammar_point: "Futur II: Bis Mai werde ich … abgeschlossen haben"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_weiterqualifizierung, de_fehlzeiten, de_arbeitsleistung, de_fuehrungskraft, de_berufliche_mobilitaet, de_gewerkschaftsbewegung]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-b2-03.e1
+    type: mcq
+    prompt: "“Bis Juni ___ ich meine Weiterqualifizierung abgeschlossen haben.”"
+    options: ["werde", "würde", "habe"]
+    answer: "werde"
+    explain: "Futur II = werden + Partizip II + haben / sein: completed before a future point."
+
+  - id: de-travail-b2-03.e2
+    type: translate
+    prompt: "Translate: “By then she will have become a manager.”"
+    answer: "Bis dahin wird sie Führungskraft geworden sein."
+    accept: ["Bis dahin wird sie eine Führungskraft geworden sein."]
+
+  - id: de-travail-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/fehlzeiten-de.mp3
+    answer: "Fehlzeiten"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-b2-03.e4
+    type: word_bank
+    prompt: "Build: “The work performance will have improved.”"
+    tokens: ["Die", "Arbeitsleistung", "wird", "sich", "verbessert", "haben", "hat", "werden"]
+    answer: ["Die", "Arbeitsleistung", "wird", "sich", "verbessert", "haben"]
+
+  - id: de-travail-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["die berufliche Mobilität", "job mobility"]
+      - ["die Gewerkschaftsbewegung", "trade unionism"]
+      - ["die Weiterqualifizierung", "reskilling, upskilling"]
+
+  - id: de-travail-b2-03.e6
+    type: mcq
+    prompt: "“Er wird wohl krank gewesen sein.” What does the Futur II express here?"
+    options: ["an assumption about the past", "a plan for the future", "an order"]
+    answer: "an assumption about the past"
+    explain: "Futur II + wohl often expresses a guess about something already past: he was probably ill."

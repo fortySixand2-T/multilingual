@@ -1,0 +1,66 @@
+id: de-animals-01
+title: "Animals"
+grammar_point: "definite article der / die / das with animals"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_hund, de_katze, de_vogel, de_pferd, de_kuh, de_schwein, de_schaf, de_huhn, de_ente, de_kaninchen, de_baer, de_wolf, de_fuchs, de_eichhoernchen, de_biene, de_schmetterling, de_tier, de_bauernhof, de_kaetzchen, de_welpe]
+pass_threshold: 8.0
+exercises:
+  - id: de-animals-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Hund", "dog"]
+      - ["die Katze", "cat"]
+      - ["der Vogel", "bird"]
+      - ["das Pferd", "horse"]
+      - ["die Kuh", "cow"]
+
+  - id: de-animals-01.e2
+    type: match_pairs
+    pairs:
+      - ["das Kaninchen", "rabbit"]
+      - ["der Bär", "bear"]
+      - ["der Wolf", "wolf"]
+      - ["der Fuchs", "fox"]
+      - ["das Eichhörnchen", "squirrel"]
+
+  - id: de-animals-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Schwein", "pig"]
+      - ["das Huhn", "hen, chicken"]
+      - ["die Biene", "bee"]
+      - ["der Schmetterling", "butterfly"]
+      - ["der Bauernhof", "farm"]
+
+  - id: de-animals-01.e4
+    type: mcq
+    prompt: "Welches Tier gibt Milch?"
+    options: ["die Kuh", "der Hund", "die Ente"]
+    answer: "die Kuh"
+    explain: "die Kuh = the cow. Welches Tier…? = Which animal…?"
+
+  - id: de-animals-01.e5
+    type: translate
+    prompt: "Translate: “a duck”"
+    answer: "eine Ente"
+    accept: ["Ente", "die Ente"]
+
+  - id: de-animals-01.e6
+    type: word_bank
+    prompt: "Build: “the kitten”"
+    tokens: ["das", "Kätzchen", "der", "Welpe"]
+    answer: ["das", "Kätzchen"]
+
+  - id: de-animals-01.e7
+    type: listen_type
+    audio_ref: a1/audio/schaf-de.mp3
+    answer: "Schaf"
+    prompt: "Type the animal you hear."
+
+  - id: de-animals-01.e8
+    type: mcq
+    prompt: "“ein Welpe” is a baby…"
+    options: ["dog", "cat", "horse"]
+    answer: "dog"
+    explain: "der Welpe = the puppy; das Kätzchen = the kitten (every -chen word is das)."

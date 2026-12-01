@@ -1,0 +1,244 @@
+- id: de_gross
+  de: "groß"
+  ipa: gʁoːs
+  en: "big, tall"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_klein
+  de: "klein"
+  ipa: klaɪn
+  en: "small"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_neu
+  de: "neu"
+  ipa: nɔʏ
+  en: "new"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_alt
+  de: "alt"
+  ipa: alt
+  en: "old"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_jung
+  de: "jung"
+  ipa: jʊŋ
+  en: "young"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schoen
+  de: "schön"
+  ipa: ʃøːn
+  en: "beautiful, nice"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_huebsch
+  de: "hübsch"
+  ipa: hʏpʃ
+  en: "pretty"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_gut
+  de: "gut"
+  ipa: guːt
+  en: "good"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schlecht
+  de: "schlecht"
+  ipa: ʃlɛçt
+  en: "bad"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_einfach
+  de: "einfach"
+  ipa: ˈaɪnfax
+  en: "easy, simple"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schwierig
+  de: "schwierig"
+  ipa: ˈʃviːʁɪç
+  en: "difficult"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_lang
+  de: "lang"
+  ipa: laŋ
+  en: "long"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_kurz
+  de: "kurz"
+  ipa: kʊʁts
+  en: "short"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_stark
+  de: "stark"
+  ipa: ʃtaʁk
+  en: "strong"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schwach
+  de: "schwach"
+  ipa: ʃvax
+  en: "weak"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schnell
+  de: "schnell"
+  ipa: ʃnɛl
+  en: "fast"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_langsam
+  de: "langsam"
+  ipa: ˈlaŋzaːm
+  en: "slow"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_sauber
+  de: "sauber"
+  ipa: ˈzaʊbɐ
+  en: "clean"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schmutzig
+  de: "schmutzig"
+  ipa: ˈʃmʊtsɪç
+  en: "dirty"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_voll
+  de: "voll"
+  ipa: fɔl
+  en: "full"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_wichtig
+  de: "wichtig"
+  ipa: ˈvɪʃtɪʃ
+  en: "important"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_moeglich
+  de: "möglich"
+  ipa: ˈmøːklɪç
+  en: "possible"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_richtig
+  de: "richtig"
+  ipa: ˈʁɪçtɪç
+  en: "right, correct"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_falsch
+  de: "falsch"
+  ipa: falʃ
+  en: "wrong, false"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_allein
+  de: "allein"
+  ipa: aˈlaɪn
+  en: "alone"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_andere
+  de: "andere"
+  ipa: ˈandəʁə
+  en: "other"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_erste
+  de: "erste"
+  ipa: ˈeːɐstə
+  en: "first"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_letzte
+  de: "letzte"
+  ipa: ˈlɛtstə
+  en: "last"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_naechste
+  de: "nächste"
+  ipa: ˈnɛːçstə
+  en: "next"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_frei
+  de: "frei"
+  ipa: fʁaɪ
+  en: "free, available"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_beschaeftigt
+  de: "beschäftigt"
+  ipa: bəˈʃɛftɪkt
+  en: "busy"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_fertig
+  de: "fertig"
+  ipa: ˈfɛʁtɪç
+  en: "ready, finished"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_leicht
+  de: "leicht"
+  ipa: laɪçt
+  en: "light (not heavy); easy"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_schwer
+  de: "schwer"
+  ipa: ʃveːɐ
+  en: "heavy; hard"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_hoch
+  de: "hoch"
+  ipa: hoːx
+  en: "high"
+  pos: adjective
+  tags: ["adjectives"]

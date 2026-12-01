@@ -1,0 +1,74 @@
+id: de-jobs-01
+title: "Jobs"
+grammar_point: "er ist / sie ist + job (no article); feminine -in"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_krankenpfleger, de_polizist, de_feuerwehrmann, de_baecker, de_koch, de_friseur, de_brieftraeger, de_fahrer, de_mechaniker, de_elektriker, de_klempner, de_anwalt, de_ingenieur, de_kassierer, de_gaertner, de_apotheker, de_uebersetzer, de_musiker, de_schauspieler, de_direktor]
+pass_threshold: 8.0
+exercises:
+  - id: de-jobs-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Krankenpfleger", "nurse"]
+      - ["der Polizist", "police officer"]
+      - ["der Feuerwehrmann", "firefighter"]
+      - ["der Bäcker", "baker"]
+      - ["der Koch", "cook"]
+
+  - id: de-jobs-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Friseur", "hairdresser"]
+      - ["der Briefträger", "mail carrier"]
+      - ["der Mechaniker", "mechanic"]
+      - ["der Klempner", "plumber"]
+      - ["der Anwalt", "lawyer"]
+
+  - id: de-jobs-01.e3
+    type: match_pairs
+    pairs:
+      - ["der Ingenieur", "engineer"]
+      - ["der Kassierer", "cashier"]
+      - ["der Gärtner", "gardener"]
+      - ["der Musiker", "musician"]
+      - ["der Schauspieler", "actor"]
+
+  - id: de-jobs-01.e4
+    type: mcq
+    prompt: "“Sie ___ Krankenpflegerin.”"
+    options: ["ist", "ist eine", "hat"]
+    answer: "ist"
+    explain: "German drops the article before a job: Sie ist Krankenpflegerin."
+
+  - id: de-jobs-01.e5
+    type: mcq
+    prompt: "The feminine of “der Koch” is…"
+    options: ["die Köchin", "die Kochin", "die Kochfrau"]
+    answer: "die Köchin"
+    explain: "Most jobs add -in for a woman, sometimes with an umlaut: der Koch → die Köchin."
+
+  - id: de-jobs-01.e6
+    type: word_bank
+    prompt: "Build: “He is a pharmacist.”"
+    tokens: ["Er", "ist", "Apotheker", "ein"]
+    answer: ["Er", "ist", "Apotheker"]
+
+  - id: de-jobs-01.e7
+    type: listen_type
+    audio_ref: a1/audio/elektriker-de.mp3
+    answer: "Elektriker"
+    prompt: "Type the job you hear."
+
+  - id: de-jobs-01.e8
+    type: translate
+    prompt: "Translate: “she is a firefighter”"
+    answer: "sie ist Feuerwehrfrau"
+    accept: ["Sie ist Feuerwehrfrau"]
+
+  - id: de-jobs-01.e9
+    type: match_pairs
+    pairs:
+      - ["der Fahrer", "driver"]
+      - ["der Übersetzer", "translator"]
+      - ["der Direktor", "director, manager"]
+      - ["der Apotheker", "pharmacist"]

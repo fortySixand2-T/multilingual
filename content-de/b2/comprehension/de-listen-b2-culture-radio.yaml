@@ -1,0 +1,59 @@
+id: de-listen-b2-culture-radio
+level: b2
+skill: listening
+title: "Kolumne: Soll Kultur kostenlos sein?"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-culture-radio.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Guten Tag und willkommen zu unserer Kolumne am Sonntag. Heute eine Frage, über die
+  gestritten wird: Soll der Zugang zur Kultur völlig kostenlos sein? Die Befürworter
+  haben ein starkes Argument: Museen, Theater und Belletristik gehören zu unserem
+  gemeinsamen Kulturerbe, und niemand sollte aus Geldmangel ausgeschlossen sein.
+  Mehrere Städte bieten inzwischen an einem Sonntag im Monat freien Eintritt in ihre
+  Museen an, und die Besucherzahlen sind deutlich gestiegen, vor allem bei jungen
+  Leuten. Die Gegner erinnern jedoch daran, dass Kultur etwas kostet. Ohne
+  Eintrittskarten muss jemand die Kulturschaffenden bezahlen, die Erhaltung jedes
+  Werks, die Denkmalpflege und den Unterhalt der Häuser. Völlige Gratiskultur hinge
+  dann von Steuern oder vom privaten Mäzenatentum ab, und das ist für die Freiheit
+  der Kunst nicht ohne Risiko. Auch die großen Festspiele leben längst von Sponsoren.
+  Die digitale Verbreitung der Sammlungen hilft, ersetzt aber den Besuch nicht. Eine
+  Zwischenlösung findet immer mehr Anklang: freier Eintritt für bestimmte Gruppen,
+  ermäßigte Preise für andere. Im Grunde geht es vielleicht gar nicht um den Preis,
+  sondern darum, jedem Lust zu machen, die Tür eines Museums aufzustoßen oder eine
+  Aufführung zu besuchen.
+questions:
+  - id: de-listen-b2-culture-radio.q1
+    prompt: "Worum geht es in dieser Kolumne?"
+    options:
+      - "Um die Frage, ob der Zugang zur Kultur kostenlos sein soll"
+      - "Um die Eröffnung eines neuen Museums"
+      - "Um die Löhne der Kulturschaffenden"
+    answer: "Um die Frage, ob der Zugang zur Kultur kostenlos sein soll"
+    explain: "« Soll der Zugang zur Kultur völlig kostenlos sein? »"
+  - id: de-listen-b2-culture-radio.q2
+    prompt: "Welches Argument bringen die Befürworter vor?"
+    options:
+      - "Kostenlose Museen bringen den Städten mehr Geld"
+      - "Kultur ist gemeinsames Erbe, und niemand sollte aus Geldmangel ausgeschlossen sein"
+      - "Die Festspiele brauchen keine Sponsoren mehr"
+    answer: "Kultur ist gemeinsames Erbe, und niemand sollte aus Geldmangel ausgeschlossen sein"
+    explain: "« Museen, Theater und Belletristik gehören zu unserem gemeinsamen Kulturerbe, und niemand sollte aus Geldmangel ausgeschlossen sein »."
+  - id: de-listen-b2-culture-radio.q3
+    prompt: "Woran erinnern die Gegner einer völligen Gratiskultur?"
+    options:
+      - "Dass junge Leute ohnehin nicht ins Museum gehen"
+      - "Dass die digitale Verbreitung den Besuch ersetzt"
+      - "Dass Kultur etwas kostet und jemand die Kulturschaffenden bezahlen muss"
+    answer: "Dass Kultur etwas kostet und jemand die Kulturschaffenden bezahlen muss"
+    explain: "« Die Gegner erinnern jedoch daran, dass Kultur etwas kostet. Ohne Eintrittskarten muss jemand die Kulturschaffenden bezahlen »."
+  - id: de-listen-b2-culture-radio.q4
+    prompt: "Welcher Gedanke steht am Ende der Kolumne?"
+    options:
+      - "Die Preise müssen überall gesenkt werden"
+      - "Das Mäzenatentum sollte die Kultur ganz übernehmen"
+      - "Es geht weniger um den Preis als darum, Lust auf Kultur zu machen"
+    answer: "Es geht weniger um den Preis als darum, Lust auf Kultur zu machen"
+    explain: "« Im Grunde geht es vielleicht gar nicht um den Preis, sondern darum, jedem Lust zu machen, die Tür eines Museums aufzustoßen »."

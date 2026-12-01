@@ -1,0 +1,39 @@
+id: de-travail-b1-01
+title: "Applying for a job"
+grammar_point: "Perfekt of reflexive verbs: Ich habe mich beworben"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_bewerbung, de_personalchef, de_einstellung, de_ziel]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-b1-01.e1
+    type: mcq
+    prompt: "“Ich habe meine ___ gestern abgeschickt.” (I sent my application yesterday.)"
+    options: ["Bewerbung", "Einstellung", "Ziel"]
+    answer: "Bewerbung"
+    explain: "die Bewerbung = the job application; sich bewerben → ich habe mich beworben."
+
+  - id: de-travail-b1-01.e2
+    type: translate
+    prompt: "Translate: “the head of HR” (a woman)"
+    answer: "die Personalchefin"
+    accept: ["Personalchefin"]
+
+  - id: de-travail-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/einstellung-de.mp3
+    answer: "Einstellung"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-b1-01.e4
+    type: word_bank
+    prompt: "Build: “My goal is a permanent job.”"
+    tokens: ["Mein", "Ziel", "ist", "eine", "feste", "Stelle", "Meine", "Zweck"]
+    answer: ["Mein", "Ziel", "ist", "eine", "feste", "Stelle"]
+
+  - id: de-travail-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Bewerbung", "job application"]
+      - ["der Personalchef", "head of HR, recruiter"]
+      - ["die Einstellung", "hiring"]

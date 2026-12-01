@@ -1,0 +1,11 @@
+id: de-write-b-city-country
+level: a1
+section: B
+title: "Stadt oder Land?"
+min_words: 150
+max_words: 250
+prompt: |
+  Manche Menschen wohnen lieber in der Stadt, andere lieber auf dem Land.
+  Und Sie? Wo möchten Sie lieber wohnen? Sagen Sie Ihre Meinung und begründen
+  Sie sie mit konkreten Beispielen aus Ihrem Alltag.
+target_vocab: [de_strasse, de_bahnhof, de_bank, de_weit, de_nah]

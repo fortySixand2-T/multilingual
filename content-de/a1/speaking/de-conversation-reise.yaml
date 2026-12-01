@@ -1,0 +1,29 @@
+id: de-speak-a1-c-reise
+level: a1
+section: C
+title: "Eine Reise planen"
+prompt: |
+  Sie planen eine Reise mit einem Freund. Sagen Sie, wohin Sie fahren möchten,
+  wann und was Sie dort machen möchten.
+prompt_en: "You're planning a trip with a friend. Say where you want to go, when, and what you want to do there."
+points:
+  - "das Reiseziel und warum"
+  - "das Datum und wie viele Tage"
+  - "wie Sie dorthin fahren"
+  - "zwei Dinge, die Sie dort machen möchten"
+points_en:
+  - "Name the place and say why you want to go"
+  - "Say when you'd leave and how long you'd stay"
+  - "Say how you'd travel — plane, train, bus, car"
+  - "Name two things you want to do there"
+openers:
+  - de: "Hallo! Also, machen wir zusammen eine Reise? Wohin möchtest du fahren?"
+    en: "Hi! So, are we going on a trip together? Where do you want to go?"
+  - de: "Hallo! Ich möchte mit dir Urlaub machen. Fährst du lieber ans Meer oder in die Berge?"
+    en: "Hi! I'd like to go on holiday with you. Would you rather go to the sea or the mountains?"
+  - de: "Hallo! Planen wir unsere Reise? Wann möchtest du losfahren?"
+    en: "Hi! Shall we plan our trip? When do you want to set off?"
+  - de: "Hey! Ich habe eine Idee: eine Reise zusammen im Sommer! Möchtest du nach Österreich oder in ein anderes Land?"
+    en: "Hey! I have an idea: a trip together in the summer! Do you want to go to Austria or another country?"
+  - de: "Hallo! Wir haben eine Woche Urlaub. Wohin fahren wir, was meinst du?"
+    en: "Hi! We have a week of holiday. Where shall we go, what do you think?"

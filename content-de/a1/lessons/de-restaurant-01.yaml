@@ -1,0 +1,31 @@
+id: de-restaurant-01
+title: "Ordering at a restaurant"
+grammar_point: "polite requests with “ich möchte”"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_restaurant, de_speisekarte, de_kellner, de_bestellen, de_rechnung]
+pass_threshold: 8.0
+exercises:
+  - id: de-restaurant-01.e1
+    type: mcq
+    prompt: "Who serves you in a restaurant?"
+    options: ["der Kellner", "die Speisekarte", "der Tisch"]
+    answer: "der Kellner"
+    explain: "der Kellner / die Kellnerin = the waiter / waitress."
+
+  - id: de-restaurant-01.e2
+    type: listen_type
+    audio_ref: a1/audio/rechnung-de.mp3
+    answer: "Rechnung"
+    prompt: "Type the word you hear (the bill)."
+
+  - id: de-restaurant-01.e3
+    type: word_bank
+    prompt: "Build: “The menu, please.”"
+    tokens: ["Die", "Speisekarte", "bitte", "Der"]
+    answer: ["Die", "Speisekarte", "bitte"]
+
+  - id: de-restaurant-01.e4
+    type: translate
+    prompt: "Translate: “to order”"
+    answer: "bestellen"

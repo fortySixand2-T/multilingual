@@ -1,0 +1,293 @@
+- id: de_unterkunft
+  de: "die Unterkunft"
+  ipa: diː ˈʊntɐkʊnft
+  en: "housing, accommodation"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_kaution
+  de: "die Kaution"
+  ipa: diː kaʊˈtsioːn
+  en: "deposit"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mieter
+  de: "der Mieter"
+  ipa: deːɐ ˈmiːtɐ
+  en: "tenant"
+  gender: mf
+  fem: "die Mieterin"
+  fem_ipa: diː ˈmiːtəʁɪn
+  pos: noun
+  tags: ["housing"]
+
+- id: de_vermieter
+  de: "der Vermieter"
+  ipa: deːɐ fɛɐˈmiːtɐ
+  en: "landlord"
+  gender: mf
+  fem: "die Vermieterin"
+  fem_ipa: diː fɛʁˈmiːtəʁɪn
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mietvertrag
+  de: "der Mietvertrag"
+  ipa: deːɐ ˈmiːtfɛɐtʁaːk
+  en: "lease, rental contract"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mehrfamilienhaus
+  de: "das Mehrfamilienhaus"
+  ipa: das ˈmeːɐfamiːliənhaʊs
+  en: "apartment building"
+  gender: n
+  pos: noun
+  tags: ["housing"]
+
+- id: de_nachbarschaft
+  de: "die Nachbarschaft"
+  ipa: diː ˈnaxbaʃaft
+  en: "neighbourhood"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_wohngemeinschaft
+  de: "die Wohngemeinschaft"
+  ipa: diː ˈvoːngəmaɪnʃaft
+  en: "flat share"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_umzug
+  de: "der Umzug"
+  ipa: deːɐ ˈʊmtsuːk
+  en: "move (house)"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_nebenkosten
+  de: "die Nebenkosten"
+  ipa: diː ˈneːbəmkɔstən
+  en: "utilities, service charges (plural only)"
+  pos: noun
+  tags: ["housing"]
+
+- id: de_makler
+  de: "der Makler"
+  ipa: deːɐ ˈmaːklɐ
+  en: "estate agent"
+  gender: mf
+  fem: "die Maklerin"
+  fem_ipa: diː ˈmaːkləʁɪn
+  pos: noun
+  tags: ["housing"]
+
+- id: de_wohnflaeche
+  de: "die Wohnfläche"
+  ipa: diː ˈvoːnflɛçə
+  en: "living space, floor area"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_heizung
+  de: "die Heizung"
+  ipa: diː ˈhaɪtsʊŋ
+  en: "heating"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_einrichtung
+  de: "die Einrichtung"
+  ipa: diː ˈaɪnʁɪçtʊŋ
+  en: "furnishings"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_einziehen
+  de: "einziehen"
+  ipa: ˈaɪntsiːən
+  en: "to move in"
+  pos: verb
+  tags: ["housing"]
+
+- id: de_hypothek
+  de: "die Hypothek"
+  ipa: diː hypoˈteːk
+  en: "mortgage"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_vorort
+  de: "der Vorort"
+  ipa: deːɐ ˈfoːɐɔʁt
+  en: "suburb"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_eigentumswohnung
+  de: "die Eigentumswohnung"
+  ipa: diː ˈaɪgəntuːmsvoːnʊŋ
+  en: "owner-occupied flat, condo"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_untermiete
+  de: "die Untermiete"
+  ipa: diː ˈʊntɐmiːtə
+  en: "subletting"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_uebergabeprotokoll
+  de: "das Übergabeprotokoll"
+  ipa: das ˈyːbɐgaːbəpʁotokɔl
+  en: "handover report (move-in inspection)"
+  gender: n
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mietminderung
+  de: "die Mietminderung"
+  ipa: diː ˈmiːtmɪndəʁʊŋ
+  en: "rent reduction"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_hausmeister
+  de: "der Hausmeister"
+  ipa: deːɐ ˈhaʊsmaɪstɐ
+  en: "caretaker, superintendent"
+  gender: mf
+  fem: "die Hausmeisterin"
+  fem_ipa: diː ˈhaʊsmaɪstəʁɪn
+  pos: noun
+  tags: ["housing"]
+
+- id: de_hausverwaltung
+  de: "die Hausverwaltung"
+  ipa: diː ˈhaʊsfɛʁvaltʊŋ
+  en: "property management"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_renovierung
+  de: "die Renovierung"
+  ipa: diː ʁenoˈviːʁʊŋ
+  en: "renovation"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_daemmung
+  de: "die Dämmung"
+  ipa: diː ˈdɛmʊŋ
+  en: "insulation"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_feuchtigkeit
+  de: "die Feuchtigkeit"
+  ipa: diː ˈfɔʏçtɪçkaɪt
+  en: "damp, humidity"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_schimmel
+  de: "der Schimmel"
+  ipa: deːɐ ˈʃɪməl
+  en: "mould"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_wasserschaden
+  de: "der Wasserschaden"
+  ipa: deːɐ ˈvasɐʃaːdən
+  en: "water damage"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_rohr
+  de: "das Rohr"
+  ipa: das ʁoːɐ
+  en: "pipe"
+  gender: n
+  pos: noun
+  tags: ["housing"]
+
+- id: de_strom
+  de: "der Strom"
+  ipa: deːɐ ʃtʁoːm
+  en: "electricity"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_klimaanlage
+  de: "die Klimaanlage"
+  ipa: diː ˈkliːmaanlaːgə
+  en: "air conditioning"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_thermostat
+  de: "der Thermostat"
+  ipa: deːɐ tɛʁmoˈstaːt
+  en: "thermostat"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_dachboden
+  de: "der Dachboden"
+  ipa: deːɐ ˈdaxboːdən
+  en: "attic"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_abstellraum
+  de: "der Abstellraum"
+  ipa: deːɐ ˈapʃtɛlʁaʊm
+  en: "storage room"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_zwangsraeumung
+  de: "die Zwangsräumung"
+  ipa: diː ˈtsvaŋsʁɔʏmʊŋ
+  en: "eviction"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mieterverein
+  de: "der Mieterverein"
+  ipa: deːɐ ˈmiːtɐfɛɐʔaɪn
+  en: "tenants' association"
+  gender: m
+  pos: noun
+  tags: ["housing"]

@@ -20,7 +20,7 @@ from pydantic import AliasChoices, BaseModel, ConfigDict, Field
 from sqlalchemy import delete
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.lang import current_pack
+from app.lang import PACKS, current_pack
 from app.loaders import load_keyed_yaml
 from app.speech.tables import SpeakingTopicRow
 
@@ -34,8 +34,8 @@ class TopicError(Exception):
 class TopicOpener(BaseModel):
     model_config = ConfigDict(extra="forbid")
     # Plain TTS-safe target-language line: one greeting/role line + one question.
-    # Spelled `fr:` or `es:` in YAML, like Vocab's word field.
-    fr: str = Field(validation_alias=AliasChoices("fr", "es"))
+    # Spelled by pack code (`fr:`, `es:`, `de:`) in YAML, like Vocab's word field.
+    fr: str = Field(validation_alias=AliasChoices(*PACKS))
     en: str  # authored subtitle, so the opener never needs a translation call
 
 

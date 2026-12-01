@@ -1,0 +1,37 @@
+id: de-read-a1-mon-quartier
+level: a1
+skill: reading
+title: "Mein Viertel"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Ich wohne in einem schönen Viertel. Es gibt ein Schwimmbad und ein Stadion in der
+  Nähe. Am Samstag gehe ich mit meinen Kindern ins Theater oder in den Zoo. Für
+  Bücher gibt es eine Buchhandlung. Für Fleisch gibt es eine Metzgerei, und für
+  Kuchen eine Konditorei. Der Supermarkt ist jeden Tag außer Sonntag geöffnet. Der
+  Kiosk schließt erst um Mitternacht. Das Einkaufszentrum ist ein bisschen weit weg.
+questions:
+  - id: de-read-a1-mon-quartier.q1
+    prompt: "Wohin geht die Person am Samstag?"
+    options:
+      - "Ins Stadion"
+      - "Ins Theater oder in den Zoo"
+      - "In die Buchhandlung"
+    answer: "Ins Theater oder in den Zoo"
+    explain: "« Am Samstag gehe ich mit meinen Kindern ins Theater oder in den Zoo. »"
+  - id: de-read-a1-mon-quartier.q2
+    prompt: "Wo kauft man Kuchen?"
+    options:
+      - "In der Metzgerei"
+      - "In der Konditorei"
+      - "Am Kiosk"
+    answer: "In der Konditorei"
+    explain: "« für Kuchen eine Konditorei »."
+  - id: de-read-a1-mon-quartier.q3
+    prompt: "Wann schließt der Kiosk?"
+    options:
+      - "Am Sonntag"
+      - "Um Mitternacht"
+      - "Um acht Uhr"
+    answer: "Um Mitternacht"
+    explain: "« Der Kiosk schließt erst um Mitternacht. »"

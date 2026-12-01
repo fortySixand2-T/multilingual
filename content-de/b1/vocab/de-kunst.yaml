@@ -1,0 +1,162 @@
+- id: de_roman
+  de: "der Roman"
+  ipa: deːɐ ʁoˈmaːn
+  en: "novel"
+  gender: m
+  pos: noun
+  tags: ["arts"]
+
+- id: de_lyrik
+  de: "die Lyrik"
+  ipa: diː ˈlyːʁɪk
+  en: "poetry"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_theaterstueck
+  de: "das Theaterstück"
+  ipa: das teˈaːtɐʃtʏk
+  en: "play (theatre)"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_buehne
+  de: "die Bühne"
+  ipa: diː ˈbyːnə
+  en: "stage"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_publikum
+  de: "das Publikum"
+  ipa: das ˈpuːblikʊm
+  en: "audience"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_regisseur
+  de: "der Regisseur"
+  ipa: deːɐ ʁeʒɪˈsøːɐ
+  en: "director (film, stage)"
+  gender: mf
+  fem: "die Regisseurin"
+  fem_ipa: diː ʁeʒɪˈsøːʁɪn
+  pos: noun
+  tags: ["arts"]
+
+- id: de_dreharbeiten
+  de: "die Dreharbeiten"
+  ipa: diː ˈdʁeːaʁbaɪtən
+  en: "filming, shoot (plural only)"
+  pos: noun
+  tags: ["arts"]
+
+- id: de_figur
+  de: "die Figur"
+  ipa: diː fiˈguːɐ
+  en: "character (in a story)"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_handlung
+  de: "die Handlung"
+  ipa: diː ˈhandlʊŋ
+  en: "plot"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_lied
+  de: "das Lied"
+  ipa: das liːt
+  en: "song"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_saenger
+  de: "der Sänger"
+  ipa: deːɐ ˈzɛŋɐ
+  en: "singer"
+  gender: mf
+  fem: "die Sängerin"
+  fem_ipa: diː ˈzɛŋəʁɪn
+  pos: noun
+  tags: ["arts"]
+
+- id: de_orchester
+  de: "das Orchester"
+  ipa: das ɔʁˈkɛstɐ
+  en: "orchestra"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_instrument
+  de: "das Instrument"
+  ipa: das ɪnstʁuˈmɛnt
+  en: "instrument"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_galerie
+  de: "die Galerie"
+  ipa: diː galəˈʁiː
+  en: "gallery"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_atelier
+  de: "das Atelier"
+  ipa: das atəˈljeː
+  en: "studio, workshop (artist's)"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_kritik
+  de: "die Kritik"
+  ipa: diː kʁiˈtiːk
+  en: "review, criticism"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_theaterkasse
+  de: "die Theaterkasse"
+  ipa: diː teˈaːtɐkasə
+  en: "box office"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_probe
+  de: "die Probe"
+  ipa: diː ˈpʁoːbə
+  en: "rehearsal"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_leinwand
+  de: "die Leinwand"
+  ipa: diː ˈlaɪnvant
+  en: "canvas, screen"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_tanz
+  de: "der Tanz"
+  ipa: deːɐ tans
+  en: "dance"
+  gender: m
+  pos: noun
+  tags: ["arts"]

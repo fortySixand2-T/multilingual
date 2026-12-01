@@ -1,0 +1,139 @@
+- id: de_sonne
+  de: "die Sonne"
+  ipa: diː ˈzɔnə
+  en: "sun"
+  gender: f
+  pos: noun
+  tags: ["weather"]
+
+- id: de_regen
+  de: "der Regen"
+  ipa: deːɐ ˈʁeːgən
+  en: "rain"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_schnee
+  de: "der Schnee"
+  ipa: deːɐ ʃneː
+  en: "snow"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_wind
+  de: "der Wind"
+  ipa: deːɐ vɪnt
+  en: "wind"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_warm
+  de: "warm"
+  ipa: vaʁm
+  en: "warm, hot"
+  pos: adjective
+  tags: ["weather"]
+
+- id: de_kalt
+  de: "kalt"
+  ipa: kalt
+  en: "cold"
+  pos: adjective
+  tags: ["weather"]
+
+- id: de_wolke
+  de: "die Wolke"
+  ipa: diː ˈvɔlkə
+  en: "cloud"
+  gender: f
+  pos: noun
+  tags: ["weather"]
+
+- id: de_wetter
+  de: "das Wetter"
+  ipa: das ˈvɛtɐ
+  en: "weather"
+  gender: n
+  pos: noun
+  tags: ["weather"]
+
+- id: de_gewitter
+  de: "das Gewitter"
+  ipa: das gəˈvɪtɐ
+  en: "thunderstorm"
+  gender: n
+  pos: noun
+  tags: ["weather"]
+
+- id: de_wetterbericht
+  de: "der Wetterbericht"
+  ipa: deːɐ ˈvɛtɐbəʁɪçt
+  en: "weather forecast"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_sonnig
+  de: "sonnig"
+  ipa: ˈzɔnɪç
+  en: "sunny"
+  pos: adjective
+  tags: ["weather"]
+
+- id: de_temperatur
+  de: "die Temperatur"
+  ipa: diː tɛmpəʁaˈtuːɐ
+  en: "temperature"
+  gender: f
+  pos: noun
+  tags: ["weather"]
+
+- id: de_grad
+  de: "der Grad"
+  ipa: deːɐ gʁaːt
+  en: "degree (20 Grad)"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_feucht
+  de: "feucht"
+  ipa: fɔʏçt
+  en: "humid, damp"
+  pos: adjective
+  tags: ["weather"]
+
+- id: de_nebel
+  de: "der Nebel"
+  ipa: deːɐ ˈneːbəl
+  en: "fog"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_himmel
+  de: "der Himmel"
+  ipa: deːɐ ˈhɪməl
+  en: "sky"
+  gender: m
+  pos: noun
+  tags: ["weather"]
+
+- id: de_jahreszeit
+  de: "die Jahreszeit"
+  ipa: diː ˈjaːʁəstsaɪt
+  en: "season"
+  gender: f
+  pos: noun
+  tags: ["weather"]
+
+- id: de_regenschirm
+  de: "der Regenschirm"
+  ipa: deːɐ ˈʁeːgənʃɪɐm
+  en: "umbrella"
+  gender: m
+  pos: noun
+  tags: ["weather"]

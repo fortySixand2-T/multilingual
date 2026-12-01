@@ -1,0 +1,146 @@
+- id: de_schlank
+  de: "schlank"
+  ipa: ʃlaŋk
+  en: "slim"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_dick
+  de: "dick"
+  ipa: dɪk
+  en: "fat, thick"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_glatze
+  de: "die Glatze"
+  ipa: diː ˈglatsə
+  en: "bald head"
+  gender: f
+  pos: noun
+  tags: ["people"]
+
+- id: de_bart
+  de: "der Bart"
+  ipa: deːɐ baːɐt
+  en: "beard"
+  gender: m
+  pos: noun
+  tags: ["people"]
+
+- id: de_brille
+  de: "die Brille"
+  ipa: diː ˈbʁɪlə
+  en: "glasses"
+  gender: f
+  pos: noun
+  tags: ["people"]
+
+- id: de_nett
+  de: "nett"
+  ipa: nɛt
+  en: "kind, nice"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_hoeflich
+  de: "höflich"
+  ipa: ˈhøːflɪç
+  en: "polite"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_schuechtern
+  de: "schüchtern"
+  ipa: ˈʃʏçtɐn
+  en: "shy"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_gespraechig
+  de: "gesprächig"
+  ipa: gəˈʃpʁɛːçɪç
+  en: "talkative"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_lustig
+  de: "lustig"
+  ipa: ˈlʊstɪç
+  en: "funny"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_ernst
+  de: "ernst"
+  ipa: ɛʁnst
+  en: "serious"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_faul
+  de: "faul"
+  ipa: faʊl
+  en: "lazy"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_mutig
+  de: "mutig"
+  ipa: ˈmuːtɪç
+  en: "brave"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_grosszuegig
+  de: "großzügig"
+  ipa: ˈgʁoːstsyːgɪç
+  en: "generous"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_ehrlich
+  de: "ehrlich"
+  ipa: ˈeːɐlɪç
+  en: "honest"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_geduldig
+  de: "geduldig"
+  ipa: gəˈdʊldɪç
+  en: "patient"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_neugierig
+  de: "neugierig"
+  ipa: ˈnɔʏgiːʁɪç
+  en: "curious"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_freundlich
+  de: "freundlich"
+  ipa: ˈfʁɔʏntlɪç
+  en: "friendly"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_freund
+  de: "der Freund"
+  ipa: deːɐ fʁɔʏnt
+  en: "friend; boyfriend"
+  gender: mf
+  fem: "die Freundin"
+  fem_ipa: diː ˈfʁɔʏndɪn
+  pos: noun
+  tags: ["people"]
+
+- id: de_kumpel
+  de: "der Kumpel"
+  ipa: deːɐ ˈkʊmpəl
+  en: "buddy, mate"
+  gender: m
+  pos: noun
+  tags: ["people"]

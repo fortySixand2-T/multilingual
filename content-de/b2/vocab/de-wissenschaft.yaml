@@ -1,0 +1,145 @@
+- id: de_kuenstliche_intelligenz
+  de: "die künstliche Intelligenz"
+  ipa: diː ˈkʏnstlɪçə ɪntɛliˈgɛnts
+  en: "artificial intelligence"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_digitalisierung
+  de: "die Digitalisierung"
+  ipa: diː digitaliˈziːʁʊŋ
+  en: "digitalisation"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_datensatz
+  de: "der Datensatz"
+  ipa: deːɐ ˈdaːtənzats
+  en: "data set, record"
+  gender: m
+  pos: noun
+  tags: ["science"]
+
+- id: de_algorithmus
+  de: "der Algorithmus"
+  ipa: deːɐ algoˈʁɪtmʊs
+  en: "algorithm"
+  gender: m
+  pos: noun
+  tags: ["science"]
+
+- id: de_innovation
+  de: "die Innovation"
+  ipa: diː ɪnovaˈtsjoːn
+  en: "innovation"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_vernetztes_geraet
+  de: "das vernetzte Gerät"
+  ipa: das fɛɐˈnɛtstə gəˈʁɛːt
+  en: "connected device"
+  gender: n
+  pos: noun
+  tags: ["science"]
+
+- id: de_cybersicherheit
+  de: "die Cybersicherheit"
+  ipa: diː ˈsaɪbɐzɪçɐhaɪt
+  en: "cybersecurity"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_privatsphaere
+  de: "die Privatsphäre"
+  ipa: diː pʁiˈvaːtsfɛːʁə
+  en: "privacy"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_ethik
+  de: "die Ethik"
+  ipa: diː ˈeːtɪk
+  en: "ethics"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_automatisierung
+  de: "die Automatisierung"
+  ipa: diː aʊtomatiˈziːʁʊŋ
+  en: "automation"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_software
+  de: "die Software"
+  ipa: diː ˈsɔftvɛːɐ
+  en: "software"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_nutzer
+  de: "der Nutzer"
+  ipa: deːɐ ˈnʊtsɐ
+  en: "user"
+  gender: mf
+  fem: "die Nutzerin"
+  fem_ipa: diː ˈnʊtsɐʁɪn
+  pos: noun
+  tags: ["science"]
+
+- id: de_entdeckung
+  de: "die Entdeckung"
+  ipa: diː ɛntˈdɛkʊŋ
+  en: "discovery"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_versuchsreihe
+  de: "die Versuchsreihe"
+  ipa: diː fɛɐˈzuːxsʁaɪə
+  en: "series of experiments"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_zuverlaessigkeit
+  de: "die Zuverlässigkeit"
+  ipa: diː ˈtsuːfɛɐlɛsɪçkaɪt
+  en: "reliability"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_abhaengigkeit
+  de: "die Abhängigkeit"
+  ipa: diː ˈaphɛŋɪçkaɪt
+  en: "dependence"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_robotik
+  de: "die Robotik"
+  ipa: diː ʁoˈboːtɪk
+  en: "robotics"
+  gender: f
+  pos: noun
+  tags: ["science"]
+
+- id: de_ueberwachung
+  de: "die Überwachung"
+  ipa: diː yːbɐˈvaxʊŋ
+  en: "surveillance"
+  gender: f
+  pos: noun
+  tags: ["science"]

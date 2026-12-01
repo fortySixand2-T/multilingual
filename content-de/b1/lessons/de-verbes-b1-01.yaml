@@ -1,0 +1,75 @@
+id: de-verbes-b1-01
+title: "Verbs + infinitive"
+grammar_point: "verb + zu + infinitive: Ich versuche, pünktlich zu sein"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [de_versuchen, de_beginnen, de_beschliessen, de_vorhaben, de_sich_entschliessen, de_zoegern, de_vergessen, de_versprechen, de_erlauben, de_verbieten, de_vorschlagen, de_ablehnen, de_akzeptieren, de_vermeiden, de_riskieren, de_sich_weigern, de_schaffen, de_sich_bemuehen, de_fortsetzen, de_wagen]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbes-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["beginnen", "to begin"]
+      - ["vorhaben", "to plan, to intend"]
+      - ["sich entschließen", "to make up one's mind"]
+      - ["zögern", "to hesitate"]
+      - ["versprechen", "to promise"]
+
+  - id: de-verbes-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["erlauben", "to allow"]
+      - ["verbieten", "to forbid"]
+      - ["vorschlagen", "to suggest"]
+      - ["ablehnen", "to turn down, to decline"]
+      - ["akzeptieren", "to accept"]
+
+  - id: de-verbes-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["riskieren", "to risk"]
+      - ["sich weigern", "to refuse"]
+      - ["schaffen", "to manage (to do)"]
+      - ["sich bemühen", "to make an effort"]
+      - ["fortsetzen", "to continue"]
+
+  - id: de-verbes-b1-01.e4
+    type: match_pairs
+    pairs:
+      - ["wagen", "to dare"]
+      - ["versuchen", "to try"]
+      - ["beschließen", "to decide"]
+      - ["vergessen", "to forget"]
+      - ["vermeiden", "to avoid"]
+
+  - id: de-verbes-b1-01.e5
+    type: mcq
+    prompt: "“Ich habe vergessen, die Tür ___.”"
+    options: ["abzuschließen", "zu abschließen", "abschließen"]
+    answer: "abzuschließen"
+    explain: "Separable verbs put zu between the prefix and the stem: abzuschließen."
+
+  - id: de-verbes-b1-01.e6
+    type: mcq
+    prompt: "“Wir haben ___, nach Leipzig umzuziehen.”"
+    options: ["beschlossen", "beschließen", "beschloss"]
+    answer: "beschlossen"
+    explain: "beschließen, zu … = to decide to; Perfekt: haben beschlossen."
+
+  - id: de-verbes-b1-01.e7
+    type: word_bank
+    prompt: "Build: “I try to speak German every day.”"
+    tokens: ["Ich", "versuche,", "jeden", "Tag", "Deutsch", "zu", "sprechen", "sprichst", "um"]
+    answer: ["Ich", "versuche,", "jeden", "Tag", "Deutsch", "zu", "sprechen"]
+
+  - id: de-verbes-b1-01.e8
+    type: translate
+    prompt: "Translate: “She promised to come.”"
+    answer: "Sie hat versprochen zu kommen."
+    accept: ["Sie hat versprochen, zu kommen.", "Sie versprach zu kommen.", "Sie versprach, zu kommen."]
+
+  - id: de-verbes-b1-01.e9
+    type: listen_type
+    audio_ref: b1/audio/vermeiden-de.mp3
+    answer: "vermeiden"
+    prompt: "Type the word you hear."

@@ -1,0 +1,39 @@
+id: de-listen-a2-doctor
+level: a2
+skill: listening
+title: "Beim Arzt"
+time_limit_seconds: 100
+audio_ref: a2/audio/de-listen-a2-doctor.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Guten Tag, was fehlt Ihnen? Ich habe seit zwei Tagen Kopfschmerzen und bin sehr
+  müde. Haben Sie Fieber? Ein bisschen. Gut, ruhen Sie sich aus und trinken Sie viel
+  Wasser. Hier ist ein Rezept für ein Medikament; das bekommen Sie in der Apotheke.
+  Taschentücher können Sie auch in der Drogerie kaufen.
+questions:
+  - id: de-listen-a2-doctor.q1
+    prompt: "Welches Problem hat der Patient?"
+    options:
+      - "Kopfschmerzen und Müdigkeit"
+      - "Bauchschmerzen"
+      - "Schmerzen im Bein"
+    answer: "Kopfschmerzen und Müdigkeit"
+    explain: "« Ich habe seit zwei Tagen Kopfschmerzen und bin sehr müde. »"
+  - id: de-listen-a2-doctor.q2
+    prompt: "Seit wann?"
+    options:
+      - "Seit zwei Tagen"
+      - "Seit zwei Wochen"
+      - "Seit zwei Stunden"
+    answer: "Seit zwei Tagen"
+    explain: "« seit zwei Tagen »"
+  - id: de-listen-a2-doctor.q3
+    prompt: "Was rät der Arzt?"
+    options:
+      - "Sich ausruhen und Wasser trinken"
+      - "Sport machen"
+      - "Mehr essen"
+    answer: "Sich ausruhen und Wasser trinken"
+    explain: "« ruhen Sie sich aus und trinken Sie viel Wasser »"

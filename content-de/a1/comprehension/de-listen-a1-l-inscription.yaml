@@ -1,0 +1,39 @@
+id: de-listen-a1-l-inscription
+level: a1
+skill: listening
+title: "Die Anmeldung zum Kurs"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-a1-l-inscription.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Wie ist Ihre Telefonnummer? Null eins sechs, sieben, neun, elf, zwei, acht. Und Ihre
+  Adresse? Gartenstraße zwölf, Wohnung dreizehn. Danke. Der Kurs beginnt um sechzehn Uhr,
+  immer am Montag und am Donnerstag. Der Preis ist hundert Euro im Monat. Und für das ganze
+  Jahr? Tausend Euro. Kann ich mit Karte bezahlen? Ja, natürlich.
+questions:
+  - id: de-listen-a1-l-inscription.q1
+    prompt: "In welcher Wohnung wohnt die Person?"
+    options:
+      - "Wohnung dreizehn"
+      - "Wohnung zwölf"
+      - "Wohnung sechzehn"
+    answer: "Wohnung dreizehn"
+    explain: "« Gartenstraße zwölf, Wohnung dreizehn. »"
+  - id: de-listen-a1-l-inscription.q2
+    prompt: "Um wie viel Uhr beginnt der Kurs?"
+    options:
+      - "Um sechzehn Uhr"
+      - "Um sechs Uhr"
+      - "Um vierzehn Uhr"
+    answer: "Um sechzehn Uhr"
+    explain: "« Der Kurs beginnt um sechzehn Uhr »"
+  - id: de-listen-a1-l-inscription.q3
+    prompt: "Wie viel kostet das ganze Jahr?"
+    options:
+      - "Tausend Euro"
+      - "Hundert Euro"
+      - "Fünfzig Euro"
+    answer: "Tausend Euro"
+    explain: "« Und für das ganze Jahr? Tausend Euro. »"

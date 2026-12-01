@@ -1,0 +1,142 @@
+- id: de_familie
+  de: "die Familie"
+  ipa: diː faˈmiːliə
+  en: "family"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_mutter
+  de: "die Mutter"
+  ipa: diː ˈmʊtɐ
+  en: "mother"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_vater
+  de: "der Vater"
+  ipa: deːɐ ˈfaːtɐ
+  en: "father"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_bruder
+  de: "der Bruder"
+  ipa: deːɐ ˈbʁuːdɐ
+  en: "brother"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_schwester
+  de: "die Schwester"
+  ipa: diː ˈʃvɛstɐ
+  en: "sister"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_sohn
+  de: "der Sohn"
+  ipa: deːɐ zoːn
+  en: "son"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_tochter
+  de: "die Tochter"
+  ipa: diː ˈtɔxtɐ
+  en: "daughter"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_kind
+  de: "das Kind"
+  ipa: das kɪnt
+  en: "child"
+  gender: n
+  pos: noun
+  tags: ["family"]
+
+- id: de_ehemann
+  de: "der Ehemann"
+  ipa: deːɐ ˈeːəman
+  en: "husband"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_ehefrau
+  de: "die Ehefrau"
+  ipa: diː ˈeːəfʁaʊ
+  en: "wife"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_grossmutter
+  de: "die Großmutter"
+  ipa: diː ˈgʁoːsmʊtɐ
+  en: "grandmother"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_grossvater
+  de: "der Großvater"
+  ipa: deːɐ ˈgʁoːsfatɐ
+  en: "grandfather"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_onkel
+  de: "der Onkel"
+  ipa: deːɐ ˈɔŋkəl
+  en: "uncle"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_tante
+  de: "die Tante"
+  ipa: diː ˈtantə
+  en: "aunt"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_cousin
+  de: "der Cousin"
+  ipa: deːɐ kuˈzɛ̃ː
+  en: "cousin (m)"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_cousine
+  de: "die Cousine"
+  ipa: diː kuˈziːnə
+  en: "cousin (f)"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_baby
+  de: "das Baby"
+  ipa: das ˈbeːbi
+  en: "baby"
+  gender: n
+  pos: noun
+  tags: ["family"]
+
+- id: de_eltern
+  de: "die Eltern"
+  ipa: diː ˈɛltɐn
+  en: "parents (plural only)"
+  pos: noun
+  tags: ["family"]

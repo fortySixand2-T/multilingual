@@ -1,0 +1,162 @@
+- id: de_guten_tag
+  de: "Guten Tag"
+  ipa: ˈguːtən taːk
+  en: "hello, good day (formal)"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_hallo
+  de: "Hallo"
+  ipa: haˈloː
+  en: "hi, hello"
+  pos: interjection
+  tags: ["greeting"]
+
+- id: de_guten_abend
+  de: "Guten Abend"
+  ipa: ˈguːtən ˈaːbənt
+  en: "good evening"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_auf_wiedersehen
+  de: "Auf Wiedersehen"
+  ipa: aʊf ˈviːdɐzeːn
+  en: "goodbye (formal)"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_danke
+  de: "danke"
+  ipa: ˈdaŋkə
+  en: "thank you"
+  pos: interjection
+  tags: ["politeness"]
+
+- id: de_bitte
+  de: "bitte"
+  ipa: ˈbɪtə
+  en: "please"
+  pos: interjection
+  tags: ["politeness"]
+
+- id: de_entschuldigung
+  de: "Entschuldigung"
+  ipa: ɛntˈʃʊldigʊŋ
+  en: "sorry / excuse me"
+  pos: interjection
+  tags: ["politeness"]
+
+- id: de_ja
+  de: "ja"
+  ipa: jäː
+  en: "yes"
+  pos: adverb
+  tags: ["basics"]
+
+- id: de_nein
+  de: "nein"
+  ipa: naɪn
+  en: "no"
+  pos: adverb
+  tags: ["basics"]
+
+- id: de_guten_morgen
+  de: "Guten Morgen"
+  ipa: ˈguːtən ˈmɔʁgən
+  en: "good morning"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_wie_gehts
+  de: "Wie geht's?"
+  ipa: viː geːts
+  en: "how are you? / how's it going?"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_freut_mich
+  de: "Freut mich"
+  ipa: fʁɔʏt mɪç
+  en: "pleased to meet you"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_bis_bald
+  de: "Bis bald"
+  ipa: bɪs balt
+  en: "see you soon"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_gern_geschehen
+  de: "Gern geschehen"
+  ipa: gɛʁn gəˈʃeːən
+  en: "you're welcome"
+  pos: phrase
+  tags: ["politeness"]
+
+- id: de_entschuldigen_sie
+  de: "Entschuldigen Sie"
+  ipa: ɛntˈʃʊldɪgən ziː
+  en: "excuse me (formal, to a stranger)"
+  pos: phrase
+  tags: ["politeness"]
+
+- id: de_willkommen
+  de: "Willkommen"
+  ipa: vɪlˈkɔmən
+  en: "welcome"
+  pos: interjection
+  tags: ["greeting"]
+
+- id: de_gute_nacht
+  de: "Gute Nacht"
+  ipa: ˈguːtə naxt
+  en: "good night"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_bis_morgen
+  de: "Bis morgen"
+  ipa: bɪs ˈmɔʁgən
+  en: "see you tomorrow"
+  pos: phrase
+  tags: ["greeting"]
+
+- id: de_es_tut_mir_leid
+  de: "Es tut mir leid"
+  ipa: ɛs tuːt miːɐ laɪt
+  en: "I'm sorry"
+  pos: phrase
+  tags: ["politeness"]
+
+- id: de_tschuess
+  de: "Tschüss"
+  ipa: tʃʏs
+  en: "bye (casual)"
+  pos: interjection
+  tags: ["greeting"]
+
+- id: de_herr
+  de: "der Herr"
+  ipa: deːɐ hɛʁ
+  en: "gentleman; Mr (Herr Weber)"
+  gender: m
+  pos: noun
+  tags: ["politeness"]
+
+- id: de_dame
+  de: "die Dame"
+  ipa: diː ˈdaːmə
+  en: "lady"
+  gender: f
+  pos: noun
+  tags: ["politeness"]
+
+- id: de_vielen_dank
+  de: "Vielen Dank"
+  ipa: ˈfiːlən daŋk
+  en: "thank you very much"
+  pos: phrase
+  tags: ["politeness"]

@@ -1,0 +1,76 @@
+id: de-topic-b1-environnement
+level: b1
+skill: reading
+exam: tcf
+topic: Umwelt
+vocab: [de_klima, de_erderwaermung, de_abfall, de_verschwendung, de_planet, de_solidaritaet, de_artenvielfalt, de_nachhaltigkeit, de_ressource, de_tierart, de_energiewende, de_fussabdruck, de_heizung, de_thermostat, de_bussgeld, de_sinken]
+title: "Kurztexte · Umwelt und Wohnviertel"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Text 1 — Aus dem Abfallkalender der Stadt
+
+  Alte Möbel, Matratzen und große Teppiche gehören nicht in die Restmülltonne. Bringen
+  Sie sie selbst zum Wertstoffhof oder melden Sie online einen Termin für die
+  Sperrmüllabholung an. Elektrogeräte und Batterien nehmen auch viele Supermärkte
+  zurück. Wer Abfall einfach auf die Straße stellt, muss mit einem Bußgeld rechnen.
+
+  Text 2 — Aufruf eines Vereins
+
+  Am Samstag, dem 22. April, räumen wir gemeinsam den Park am Fluss auf. Treffpunkt
+  ist um 9 Uhr am Spielplatz. Wir stellen allen Helfern Handschuhe und Müllsäcke zur
+  Verfügung, und zum Schluss gibt es ein gemeinsames Mittagessen. Kommen Sie mit der
+  ganzen Familie: Jeder Bürger kann mitmachen. Für die Artenvielfalt im Park ist
+  jedes Stück Plastik weniger ein Gewinn.
+
+  Text 3 — Tipp der Verbraucherzentrale
+
+  Drehen Sie den Thermostat Ihrer Heizung um ein Grad herunter. Sie merken es kaum,
+  aber Ihre Heizkosten sinken um etwa sechs Prozent. So schonen Sie die Ressourcen
+  und verkleinern Ihren ökologischen Fußabdruck, ohne zu frieren.
+
+  Text 4 — Aus einem Artikel
+
+  Apps gegen die Verschwendung von Lebensmitteln sind sehr beliebt: Bäckereien und
+  Restaurants verkaufen ihre Reste am Abend billiger. Experten finden die Idee gut,
+  aber sie warnen: Gegen die Erderwärmung reicht das allein nicht. Für echte
+  Nachhaltigkeit brauchen wir auch die Energiewende und einen anderen Konsum. Es
+  geht um das Klima, um bedrohte Tierarten und um die Solidarität mit den nächsten
+  Generationen auf unserem Planeten.
+questions:
+  - id: de-topic-b1-environnement.q1
+    prompt: "Text 1: Was soll man mit einer alten Matratze machen?"
+    options:
+      - "Sie in die Restmülltonne werfen"
+      - "Sie zum Wertstoffhof bringen oder die Sperrmüllabholung bestellen"
+      - "Sie in den Supermarkt bringen"
+      - "Sie auf die Straße stellen"
+    answer: "Sie zum Wertstoffhof bringen oder die Sperrmüllabholung bestellen"
+    explain: "« Bringen Sie sie selbst zum Wertstoffhof oder melden Sie online einen Termin für die Sperrmüllabholung an »."
+  - id: de-topic-b1-environnement.q2
+    prompt: "Text 2: Was bekommen die Helfer vom Verein?"
+    options:
+      - "Ein kleines Geschenk für die Kinder"
+      - "Geld für die Fahrt"
+      - "Eine Eintrittskarte für den Park"
+      - "Handschuhe, Müllsäcke und ein Mittagessen"
+    answer: "Handschuhe, Müllsäcke und ein Mittagessen"
+    explain: "« Wir stellen allen Helfern Handschuhe und Müllsäcke zur Verfügung, und zum Schluss gibt es ein gemeinsames Mittagessen »."
+  - id: de-topic-b1-environnement.q3
+    prompt: "Text 3: Was passiert, wenn man den Thermostat um ein Grad herunterdreht?"
+    options:
+      - "Man bezahlt weniger für die Heizung."
+      - "Die Wohnung wird zu kalt."
+      - "Die Heizung geht kaputt."
+      - "Man bekommt Geld von der Stadt."
+    answer: "Man bezahlt weniger für die Heizung."
+    explain: "« Ihre Heizkosten sinken um etwa sechs Prozent »."
+  - id: de-topic-b1-environnement.q4
+    prompt: "Text 4: Was denken die Experten über die Apps gegen Lebensmittelverschwendung?"
+    options:
+      - "Sie sind gefährlich für die Restaurants."
+      - "Sie lösen das Problem der Erderwärmung."
+      - "Sie sind nützlich, reichen aber allein nicht."
+      - "Sie sind zu teuer."
+    answer: "Sie sind nützlich, reichen aber allein nicht."
+    explain: "« Experten finden die Idee gut, aber sie warnen: Gegen die Erderwärmung reicht das allein nicht »."

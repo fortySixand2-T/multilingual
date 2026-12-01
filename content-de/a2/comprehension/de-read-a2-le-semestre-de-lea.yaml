@@ -1,0 +1,43 @@
+id: de-read-a2-le-semestre-de-lea
+level: a2
+skill: reading
+title: "Das Semester von Lea"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Lea kommt aus Spanien und studiert Biologie in Heidelberg. Am Anfang des Semesters muss
+  sie sich anmelden: für drei Kurse und eine Vorlesung. Sie hat ein Stipendium bekommen,
+  deshalb muss sie nicht arbeiten. Jeden Morgen lässt sie ihren Mantel im Schließfach.
+  Mittags isst sie in der Mensa, nachmittags arbeitet sie im Labor. Im Deutschkurs am
+  Abend lernt sie Verben mit Präposition, zum Beispiel „sich interessieren für“ und
+  „sich erinnern an“. Nächste Woche hat sie ein Referat. Sie will gute Noten, also muss
+  sie viel wiederholen und Wörter auswendig lernen.
+  Ihr kleiner Bruder Tim hat nach dem Schulanfang einen neuen Stundenplan. Ein
+  Nachhilfelehrer hilft ihm jeden Mittwoch, und ein Mitschüler lernt mit ihm. Wenn Tim
+  in Mathe durchfallen sollte, muss er sitzen bleiben. Aber er wartet ruhig auf sein
+  Zeugnis: Er glaubt, dass er die Prüfung bestehen kann.
+questions:
+  - id: de-read-a2-le-semestre-de-lea.q1
+    prompt: "Warum muss Lea nicht arbeiten?"
+    options:
+      - "Sie wohnt bei ihren Eltern."
+      - "Sie hat ein Stipendium bekommen."
+      - "Sie hat keine Zeit."
+    answer: "Sie hat ein Stipendium bekommen."
+    explain: "« Sie hat ein Stipendium bekommen, deshalb muss sie nicht arbeiten. »"
+  - id: de-read-a2-le-semestre-de-lea.q2
+    prompt: "Wo isst Lea mittags?"
+    options:
+      - "In der Mensa"
+      - "Im Labor"
+      - "Zu Hause"
+    answer: "In der Mensa"
+    explain: "« Mittags isst sie in der Mensa »"
+  - id: de-read-a2-le-semestre-de-lea.q3
+    prompt: "Was passiert, wenn Tim in Mathe durchfällt?"
+    options:
+      - "Er bekommt einen Nachhilfelehrer."
+      - "Er bekommt kein Zeugnis."
+      - "Er muss sitzen bleiben."
+    answer: "Er muss sitzen bleiben."
+    explain: "« Wenn Tim in Mathe durchfallen sollte, muss er sitzen bleiben. »"

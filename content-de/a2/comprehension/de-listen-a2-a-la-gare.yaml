@@ -1,0 +1,45 @@
+id: de-listen-a2-a-la-gare
+level: a2
+skill: listening
+title: "Am Bahnhof"
+time_limit_seconds: 110
+audio_ref: a2/audio/de-listen-a2-a-la-gare.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Guten Tag, ich hätte gern eine Fahrkarte nach Hamburg. Eine einfache Fahrt oder
+  eine Rückfahrkarte? Eine Rückfahrkarte, bitte. Der Zug fährt von Bahnsteig drei,
+  aber er hat zwanzig Minuten Verspätung. Die Abfahrt ist jetzt um zehn Uhr fünfzig,
+  die Ankunft in Hamburg um dreizehn Uhr. Dort müssen Sie am Hauptbahnhof aussteigen.
+  Und der Bus zum Hafen? Der ist schon weg. Sie haben ihn leider verpasst. So ein
+  Pech, ich wollte den Bus nicht verpassen! Der nächste kommt in einer Stunde; schauen
+  Sie auf den Fahrplan an der Haltestelle. Kann ich ein Taxi nehmen? Das ist teuer.
+  Es gibt auch ein Schiff, aber nicht im Winter. Die S-Bahn oder die Straßenbahn
+  sind billiger. Vergessen Sie nicht, die Fahrkarte am Automaten zu entwerten, bevor
+  Sie einsteigen. Und das Flugzeug ist für mich viel zu teuer.
+questions:
+  - id: de-listen-a2-a-la-gare.q1
+    prompt: "Welche Fahrkarte kauft die Person?"
+    options:
+      - "Eine Rückfahrkarte"
+      - "Eine einfache Fahrt"
+      - "Eine Monatskarte"
+    answer: "Eine Rückfahrkarte"
+    explain: "« Eine Rückfahrkarte, bitte. »"
+  - id: de-listen-a2-a-la-gare.q2
+    prompt: "Warum kann die Person den Bus nicht nehmen?"
+    options:
+      - "Er ist schon weg"
+      - "Er hat Verspätung"
+      - "Er fährt nicht im Winter"
+    answer: "Er ist schon weg"
+    explain: "« Der ist schon weg. Sie haben ihn leider verpasst. »"
+  - id: de-listen-a2-a-la-gare.q3
+    prompt: "Was muss man vor dem Einsteigen machen?"
+    options:
+      - "Die Fahrkarte entwerten"
+      - "Ein Taxi rufen"
+      - "Die Fahrkarte zurückgeben"
+    answer: "Die Fahrkarte entwerten"
+    explain: "« Vergessen Sie nicht, die Fahrkarte am Automaten zu entwerten, bevor Sie einsteigen. »"

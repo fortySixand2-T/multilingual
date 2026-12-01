@@ -1,0 +1,51 @@
+id: de-listen-b1-un-voisin-courageux
+level: b1
+skill: listening
+title: "Ein mutiger Nachbar"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-un-voisin-courageux.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Gestern Abend ist in einem Mehrfamilienhaus in der Hauptstraße ein Feuer
+  ausgebrochen. Viele Bewohner wollten gerade zu Abend essen. Karim, ein
+  fünfundzwanzigjähriger Nachbar, hat den Rauch bemerkt und beschlossen zu handeln: Er
+  ist durch das ganze Haus gelaufen, um an alle Türen zu klopfen und die Nachbarn zu
+  warnen. Eine ältere Dame wollte zuerst nicht ohne ihre Katze gehen, die bei Gefahr
+  immer unter dem Bett verschwindet. Karim musste sie sanft am Arm bis zur Treppe
+  ziehen, und am Ende war sie bereit, ihm zu folgen. „Ich habe mein Herz noch nie so
+  laut schlagen hören“, erzählt sie. Von der Straße aus konnten die ersten Zeugen die
+  Flammen im dritten Stock erblicken. Dank Karim wurde niemand verletzt, und die
+  Feuerwehr konnte sogar die Katze retten. Rauchmelder sind in Deutschland Pflicht,
+  aber im Treppenhaus existiert keiner, und der Vermieter hat das lange ignoriert. Die
+  Bewohner wollen deshalb Anzeige erstatten. Die Feuerwehr erinnert daran: Bleiben Sie
+  nie in einem brennenden Haus, denn der Rauch ist giftig, und manchmal reichen zwei
+  Minuten. Ein Rauchmelder ist die einfachste Vorsichtsmaßnahme, um ein Unglück zu
+  verhindern; diese kleine Ausgabe kann sich lohnen. Und wenn Sie Hilfe brauchen,
+  bitten Sie Ihre Nachbarn darum.
+questions:
+  - id: de-listen-b1-un-voisin-courageux.q1
+    prompt: "Wie hat Karim die Nachbarn gewarnt?"
+    options:
+      - "Er hat die Feuerwehr angerufen"
+      - "Er hat an alle Türen geklopft"
+      - "Er hat laut auf der Straße gerufen"
+    answer: "Er hat an alle Türen geklopft"
+    explain: "« um an alle Türen zu klopfen und die Nachbarn zu warnen »."
+  - id: de-listen-b1-un-voisin-courageux.q2
+    prompt: "Warum wollte die ältere Dame nicht gehen?"
+    options:
+      - "Sie wollte nicht ohne ihre Katze gehen"
+      - "Sie hatte keine Angst"
+      - "Sie konnte die Treppe nicht finden"
+    answer: "Sie wollte nicht ohne ihre Katze gehen"
+    explain: "« Eine ältere Dame wollte zuerst nicht ohne ihre Katze gehen »."
+  - id: de-listen-b1-un-voisin-courageux.q3
+    prompt: "Woran erinnert die Feuerwehr?"
+    options:
+      - "Man soll zuerst seine Sachen retten"
+      - "Man soll das Fenster öffnen und warten"
+      - "Man soll nie in einem brennenden Haus bleiben"
+    answer: "Man soll nie in einem brennenden Haus bleiben"
+    explain: "« Bleiben Sie nie in einem brennenden Haus »."

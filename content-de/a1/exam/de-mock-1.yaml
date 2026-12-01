@@ -1,0 +1,19 @@
+id: de-mock-1
+level: a1
+title: "Übungsprüfung — A1"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-cafe-01]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-greet-01]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-a-invite, de-write-b-opinion]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Stellen Sie sich vor: Ihr Name, woher Sie kommen und was Sie gern machen."
+      - "Sie möchten mit einem Freund ausgehen. Stellen Sie ihm Fragen."

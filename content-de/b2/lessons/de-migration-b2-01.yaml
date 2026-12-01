@@ -1,0 +1,73 @@
+id: de-migration-b2-01
+title: "Migration & belonging"
+grammar_point: "contrast and concession: während, wohingegen, obwohl"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_diaspora, de_exil, de_auswanderung, de_asyl, de_staatenlose, de_obergrenze, de_bleiberecht, de_illegalitaet, de_exodus, de_braindrain, de_akkulturation, de_assimilation, de_zusammenleben, de_entwurzelung, de_gastfreundschaft, de_fremdenfeindlichkeit, de_migrationsbewegung, de_rueckfuehrung, de_daueraufenthalt, de_sprachfoerderung]
+pass_threshold: 8.0
+exercises:
+  - id: de-migration-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Diaspora", "diaspora"]
+      - ["die Auswanderung", "emigration"]
+      - ["der Staatenlose", "stateless person"]
+      - ["die Obergrenze", "cap, upper limit"]
+      - ["die Illegalität", "living without legal status, illegality"]
+
+  - id: de-migration-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Exodus", "exodus"]
+      - ["die Akkulturation", "acculturation"]
+      - ["die Assimilation", "assimilation"]
+      - ["das Zusammenleben", "living together, coexistence"]
+      - ["die Entwurzelung", "uprooting"]
+
+  - id: de-migration-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Migrationsbewegung", "migration flow"]
+      - ["die Rückführung", "repatriation, return"]
+      - ["der Daueraufenthalt", "permanent residence"]
+      - ["die Sprachförderung", "language support (for newcomers)"]
+      - ["das Exil", "exile"]
+
+  - id: de-migration-b2-01.e4
+    type: mcq
+    prompt: "“Sie lebt im Exil, ___ ihre Familie in der Heimat geblieben ist.”"
+    options: ["während", "obwohl", "damit"]
+    answer: "während"
+    explain: "während = while, whereas (contrast); the verb goes to the end."
+
+  - id: de-migration-b2-01.e5
+    type: mcq
+    prompt: "“___ er das Bleiberecht hat, fühlt er sich fremd.”"
+    options: ["Obwohl", "Wohingegen", "Weil"]
+    answer: "Obwohl"
+    explain: "obwohl = although (concession)."
+
+  - id: de-migration-b2-01.e6
+    type: word_bank
+    prompt: "Build: “Xenophobia is growing, whereas hospitality is declining.”"
+    tokens: ["Die", "Fremdenfeindlichkeit", "wächst,", "wohingegen", "die", "Gastfreundschaft", "abnimmt", "obwohl", "wachsen"]
+    answer: ["Die", "Fremdenfeindlichkeit", "wächst,", "wohingegen", "die", "Gastfreundschaft", "abnimmt"]
+
+  - id: de-migration-b2-01.e7
+    type: translate
+    prompt: "Translate: “the brain drain”"
+    answer: "der Braindrain"
+    accept: ["Braindrain"]
+
+  - id: de-migration-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/asyl-de.mp3
+    answer: "Asyl"
+    prompt: "Type the word you hear."
+
+  - id: de-migration-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["das Asyl", "asylum"]
+      - ["das Bleiberecht", "right to remain"]
+      - ["der Braindrain", "brain drain"]

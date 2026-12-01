@@ -1,0 +1,55 @@
+id: de-time-words-01
+title: "How often?"
+grammar_point: "the verb comes second: Ich trinke oft Tee / Oft trinke ich Tee"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [de_zeit, de_mal, de_wochenende, de_nacht, de_morgen_tageszeit, de_leben, de_moment, de_immer, de_nie, de_oft]
+pass_threshold: 8.0
+exercises:
+  - id: de-time-words-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Zeit", "time"]
+      - ["das Mal", "time (occasion): einmal, zweimal"]
+      - ["das Wochenende", "weekend"]
+      - ["die Nacht", "night"]
+
+  - id: de-time-words-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Morgen", "morning"]
+      - ["das Leben", "life"]
+      - ["der Moment", "moment"]
+
+  - id: de-time-words-01.e3
+    type: match_pairs
+    pairs:
+      - ["immer", "always"]
+      - ["nie", "never"]
+      - ["oft", "often"]
+
+  - id: de-time-words-01.e4
+    type: mcq
+    prompt: "Which word order is correct? (I often drink tea)"
+    options: ["Ich trinke oft Tee.", "Ich oft trinke Tee.", "Oft ich trinke Tee."]
+    answer: "Ich trinke oft Tee."
+    explain: "The verb is always the second element: Ich trinke oft Tee. / Oft trinke ich Tee."
+
+  - id: de-time-words-01.e5
+    type: word_bank
+    prompt: "Build: “I work at night.”"
+    tokens: ["Ich", "arbeite", "in", "der", "Nacht", "nie"]
+    answer: ["Ich", "arbeite", "in", "der", "Nacht"]
+
+  - id: de-time-words-01.e6
+    type: mcq
+    prompt: "“Er ist zwanzig ___ alt.”"
+    options: ["Jahre", "Mal", "Zeit"]
+    answer: "Jahre"
+    explain: "Er ist zwanzig Jahre alt = he is twenty years old."
+
+  - id: de-time-words-01.e7
+    type: translate
+    prompt: "Translate: “one more time”"
+    answer: "noch einmal"
+    accept: ["noch mal", "nochmal"]

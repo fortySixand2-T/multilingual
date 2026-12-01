@@ -42,7 +42,7 @@ KNOWN_GAPS: dict[tuple[str, str], set[str]] = {}
 
 # `vouloir` in a1/verbs-01 is shown only as the conjugated word_bank answer
 # "veux", which a headword match cannot see.
-KNOWN_CONJUGATED_ONLY = {"fr": {("a1", "verbs-01"): {"vouloir"}}, "es": {}}[PACK.code]
+KNOWN_CONJUGATED_ONLY = {"fr": {("a1", "verbs-01"): {"vouloir"}}}.get(PACK.code, {})
 
 # One spelling per part of speech. `adj` vs `adjective` drifted in four entries
 # before this was checked.
@@ -57,6 +57,7 @@ KNOWN_POS = {"noun", "verb", "adjective", "adverb", "numeral", "phrase", "interj
 MIN_COMPREHENSION_COVERAGE = {
     "fr": {"a1": 95, "a2": 100, "b1": 100, "b2": 100},
     "es": {"a1": 100, "a2": 100, "b1": 100, "b2": 100},
+    "de": {"a1": 100, "a2": 100, "b1": 100, "b2": 100},
 }[PACK.code]
 
 _ARTICLES = PACK.articles
@@ -178,6 +179,8 @@ def check_vocab_fields(level, bundle, report):
             report(f"{level}/{vid}: pos {w.pos!r} is not one of {sorted(KNOWN_POS)}")
         if not getattr(w, "tags", None):
             report(f"{level}/{vid}: no tags — it will not appear under any deck")
+        if w.gender and w.gender not in PACK.noun_genders:
+            report(f"{level}/{vid}: {PACK.name} has no gender {w.gender!r}")
         if getattr(w, "gender", None) == "mf" and not getattr(w, "fem", None):
             report(f"{level}/{vid}: gender 'mf' needs a distinct `fem` spelling")
         if not w.ipa or (w.fem and not w.fem_ipa):

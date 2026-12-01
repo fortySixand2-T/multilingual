@@ -1,0 +1,51 @@
+id: de-listen-a1-au-restaurant-ce-soir
+level: a1
+skill: listening
+title: "Heute Abend im Restaurant"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-a1-au-restaurant-ce-soir.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Guten Abend und willkommen in unserem Restaurant! Guten Abend, ich habe eine Reservierung
+  für zwei Personen. Sehr gut, Ihr Tisch ist fertig. Die Tischdecke ist sauber, und hier ist
+  eine Serviette. Entschuldigung, es fehlt eine Gabel. Oh, Verzeihung! Hier sind eine Gabel
+  und ein Messer. Und hier ist die Speisekarte. Möchten Sie bestellen? Das Tagesgericht ist
+  Hähnchen mit Reis. Ich bin Vegetarierin. Ich esse kein Fleisch und keinen Fisch. Haben Sie
+  ein vegetarisches Gericht? Ja, ich empfehle Ihnen das Gemüse. Und als Vorspeise eine Suppe
+  oder einen Salat. Und als Getränk? Ein Glas Wein, bitte. Den Nachtisch bestelle ich später.
+  Guten Appetit! Danke, das ist sehr lecker.
+questions:
+  - id: de-listen-a1-au-restaurant-ce-soir.q1
+    prompt: "Für wie viele Personen ist die Reservierung?"
+    options:
+      - "Für zwei Personen"
+      - "Für vier Personen"
+      - "Für eine Person"
+    answer: "Für zwei Personen"
+    explain: "« ich habe eine Reservierung für zwei Personen »"
+  - id: de-listen-a1-au-restaurant-ce-soir.q2
+    prompt: "Was fehlt auf dem Tisch?"
+    options:
+      - "Eine Gabel"
+      - "Eine Serviette"
+      - "Eine Tischdecke"
+    answer: "Eine Gabel"
+    explain: "« Entschuldigung, es fehlt eine Gabel. »"
+  - id: de-listen-a1-au-restaurant-ce-soir.q3
+    prompt: "Warum nimmt die Frau nicht das Tagesgericht?"
+    options:
+      - "Sie isst kein Fleisch"
+      - "Sie hat keinen Hunger"
+      - "Es ist zu teuer"
+    answer: "Sie isst kein Fleisch"
+    explain: "« Ich esse kein Fleisch und keinen Fisch. »"
+  - id: de-listen-a1-au-restaurant-ce-soir.q4
+    prompt: "Was empfiehlt der Kellner?"
+    options:
+      - "Das Gemüse"
+      - "Das Hähnchen"
+      - "Den Fisch"
+    answer: "Das Gemüse"
+    explain: "« ich empfehle Ihnen das Gemüse »"

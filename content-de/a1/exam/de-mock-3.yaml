@@ -1,0 +1,19 @@
+id: de-mock-3
+level: a1
+title: "Übungsprüfung — A1 (3)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-schedule]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-shopping]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-a-shopping, de-write-b-seasons]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Sie kaufen auf dem Markt ein. Fragen Sie den Verkäufer nach Preisen und Mengen."
+      - "Welche Jahreszeit mögen Sie am liebsten? Beschreiben Sie das Wetter und was Sie dann gern machen."

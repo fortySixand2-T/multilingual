@@ -1,0 +1,19 @@
+id: de-b2-mock-3
+level: b2
+title: "Übungsprüfung — B2 (Demokratie, Stadt & Arbeit)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-b2-democracy]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-b2-work-future]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-b2-city-letter, de-write-b2-work-essay]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Wie kann man Bürgerinnen und Bürgern wieder Lust machen, sich am demokratischen Leben zu beteiligen? Entwickeln Sie einen begründeten Standpunkt."
+      - "Ist Flexibilität bei der Arbeit eher eine Chance oder eine Bedrohung? Begründen Sie Ihre Position mit Beispielen."

@@ -1,0 +1,39 @@
+id: de-read-a2-un-voyage-a-quebec
+level: a2
+skill: reading
+title: "Eine Reise nach Dresden"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Für unseren Urlaub planen wir eine Reise nach Dresden. Wir fliegen nicht, wir fahren
+  mit dem Zug: Das ist billiger und besser für die Umwelt. Wir bleiben eine Woche. Ein
+  Stadtführer zeigt uns die Altstadt und die Frauenkirche. Auf dem Weihnachtsmarkt
+  verkauft eine Frau Stollen, und ich kaufe ein kleines Souvenir für meine Mutter. Die
+  Zugfahrkarte will ich als Erinnerung behalten.
+  Bei uns zu Hause im Viertel ist alles nah: die Post, die Bücherei, der Supermarkt und
+  die Bäckerei. Die Polizei ist direkt neben der Schule.
+questions:
+  - id: de-read-a2-un-voyage-a-quebec.q1
+    prompt: "Wie fährt die Familie nach Dresden?"
+    options:
+      - "Mit dem Flugzeug"
+      - "Mit dem Auto"
+      - "Mit dem Zug"
+    answer: "Mit dem Zug"
+    explain: "« Wir fliegen nicht, wir fahren mit dem Zug »"
+  - id: de-read-a2-un-voyage-a-quebec.q2
+    prompt: "Was zeigt der Stadtführer?"
+    options:
+      - "Die Altstadt und die Frauenkirche"
+      - "Den Weihnachtsmarkt"
+      - "Die Post und die Bücherei"
+    answer: "Die Altstadt und die Frauenkirche"
+    explain: "« Ein Stadtführer zeigt uns die Altstadt und die Frauenkirche. »"
+  - id: de-read-a2-un-voyage-a-quebec.q3
+    prompt: "Was ist neben der Schule?"
+    options:
+      - "Die Bäckerei"
+      - "Die Polizei"
+      - "Der Supermarkt"
+    answer: "Die Polizei"
+    explain: "« Die Polizei ist direkt neben der Schule. »"

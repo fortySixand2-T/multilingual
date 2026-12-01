@@ -1,0 +1,60 @@
+id: de-read-b1-salle-urgence
+level: b1
+skill: reading
+title: "Was in der Notaufnahme wirklich passiert"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Wer die Notaufnahme aufsuchen muss, wundert sich oft über die lange Wartezeit.
+  Hier ein paar Erklärungen.
+
+  Die Patienten kommen nicht in der Reihenfolge ihrer Ankunft dran. Bei der
+  Ersteinschätzung entscheidet eine Pflegekraft, wie dringend jeder Fall ist. Ein
+  akuter und schwerwiegender Fall, zum Beispiel ein Mann, den die
+  Notfallsanitäter auf einer Trage hereinbringen, kommt vor einem verstauchten Fuß
+  dran, auch wenn dieser schon seit zwei Stunden wartet.
+
+  Wer ansteckend sein könnte, muss in einem separaten Raum warten. Das ist keine
+  Strafe, sondern eine Regel: Im Wartezimmer sitzen auch ältere Menschen und Kranke
+  mit einem schwachen Immunsystem.
+
+  Nach einer Operation ist der Krankenhausaufenthalt heute viel kürzer als früher.
+  Nach kleinen Eingriffen geht man oft noch am selben Tag nach Hause, und die
+  Nachsorge übernimmt dann die Hausarztpraxis.
+
+  Für die Genesung sind Physiotherapie und Rehabilitation keine Extras: Sie helfen
+  oft, eine zweite Operation zu vermeiden. Auch die Erholung zu Hause braucht Zeit.
+  Lassen Sie sich von Ihrer Familie pflegen und haben Sie Geduld mit sich selbst.
+questions:
+  - id: de-read-b1-salle-urgence.q1
+    prompt: "In welcher Reihenfolge kommen die Patienten in der Notaufnahme dran?"
+    options:
+      - "Nach der Reihenfolge ihrer Ankunft"
+      - "Nach ihrem Alter"
+      - "Nach der Ersteinschätzung: Ein akuter Fall kommt vor einem leichteren Fall."
+    answer: "Nach der Ersteinschätzung: Ein akuter Fall kommt vor einem leichteren Fall."
+    explain: "« Bei der Ersteinschätzung entscheidet eine Pflegekraft, wie dringend jeder Fall ist »."
+  - id: de-read-b1-salle-urgence.q2
+    prompt: "Warum muss ein Patient, der ansteckend sein könnte, separat warten?"
+    options:
+      - "Das ist eine Strafe, weil er zu spät gekommen ist."
+      - "Das ist keine Strafe, sondern eine Regel zum Schutz der anderen."
+      - "Weil er zuerst operiert wird."
+    answer: "Das ist keine Strafe, sondern eine Regel zum Schutz der anderen."
+    explain: "« Das ist keine Strafe, sondern eine Regel »: Im Wartezimmer sitzen auch Menschen mit einem schwachen Immunsystem."
+  - id: de-read-b1-salle-urgence.q3
+    prompt: "Was sagt der Text über den Krankenhausaufenthalt nach einer Operation?"
+    options:
+      - "Er ist kürzer als früher; oft geht man am selben Tag nach Hause."
+      - "Er dauert immer mindestens eine Woche."
+      - "Er ist länger als früher."
+    answer: "Er ist kürzer als früher; oft geht man am selben Tag nach Hause."
+    explain: "« Nach kleinen Eingriffen geht man oft noch am selben Tag nach Hause »."
+  - id: de-read-b1-salle-urgence.q4
+    prompt: "Wie beschreibt der Text Physiotherapie und Rehabilitation?"
+    options:
+      - "Als teure Extras, die man nicht braucht"
+      - "Als Ersatz für den Hausarzt"
+      - "Als wichtig, weil sie oft eine zweite Operation vermeiden"
+    answer: "Als wichtig, weil sie oft eine zweite Operation vermeiden"
+    explain: "« Sie helfen oft, eine zweite Operation zu vermeiden »."

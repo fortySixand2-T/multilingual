@@ -1,0 +1,62 @@
+id: de-restaurant-03
+title: "At the restaurant — review"
+grammar_point: "ordering a full meal"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [de_gabel, de_serviette, de_tagesgericht, de_tischdecke, de_messer, de_guten_appetit, de_lecker, de_vegetarisch]
+pass_threshold: 8.0
+exercises:
+  - id: de-restaurant-03.e1
+    type: mcq
+    prompt: "Who brings your food?"
+    options: ["der Kellner", "die Speisekarte", "der Tisch"]
+    answer: "der Kellner"
+    explain: "der Kellner = the waiter."
+
+  - id: de-restaurant-03.e2
+    type: translate
+    prompt: "Translate: “the bill”"
+    answer: "die Rechnung"
+    accept: ["Rechnung"]
+
+  - id: de-restaurant-03.e3
+    type: word_bank
+    prompt: "Build: “The bill, please.”"
+    tokens: ["Die", "Rechnung", "bitte", "Das"]
+    answer: ["Die", "Rechnung", "bitte"]
+
+  - id: de-restaurant-03.e4
+    type: mcq
+    prompt: "“bestellen” means…"
+    options: ["to order", "to eat", "to pay"]
+    answer: "to order"
+    explain: "bestellen = to order; bezahlen = to pay."
+
+  - id: de-restaurant-03.e5
+    type: match_pairs
+    pairs:
+      - ["das Restaurant", "restaurant"]
+      - ["das Getränk", "drink"]
+      - ["die Reservierung", "reservation"]
+
+  - id: de-restaurant-03.e6
+    type: match_pairs
+    pairs:
+      - ["die Gabel", "fork"]
+      - ["die Serviette", "napkin"]
+      - ["die Tischdecke", "tablecloth"]
+      - ["das Messer", "knife"]
+
+  - id: de-restaurant-03.e7
+    type: match_pairs
+    pairs:
+      - ["Guten Appetit", "enjoy your meal"]
+      - ["lecker", "delicious, tasty"]
+      - ["vegetarisch", "vegetarian"]
+
+  - id: de-restaurant-03.e8
+    type: mcq
+    prompt: "“Ich nehme das ___, bitte.” (the dish of the day)"
+    options: ["Tagesgericht", "Trinkgeld", "Messer"]
+    answer: "Tagesgericht"
+    explain: "das Tagesgericht = the dish of the day."

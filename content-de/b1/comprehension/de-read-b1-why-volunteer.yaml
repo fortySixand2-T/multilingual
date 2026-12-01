@@ -1,0 +1,72 @@
+id: de-read-b1-why-volunteer
+level: b1
+skill: reading
+title: "Zeit schenken: das Ehrenamt"
+time_limit_seconds: 330
+pass_threshold: 0.6
+passage: |
+  In Deutschland engagiert sich fast jeder Dritte ehrenamtlich: bei der Tafel, im
+  Sportverein, bei der Freiwilligen Feuerwehr oder in der Nachbarschaftshilfe. Warum
+  schenken so viele Menschen ihre Freizeit? Es gibt eine ganze Reihe von Gründen.
+
+  Viele sagen, dass sie genauso viel bekommen, wie sie geben. „Jemand muss sich
+  kümmern um die Älteren im Viertel, um die Kinder, um die Neuen“, sagt Helga, 67,
+  die jede Woche einer Runde von Seniorinnen aus der Zeitung vorliest. „Dafür bekomme
+  ich Dankbarkeit, Kontakte und das Gefühl, gebraucht zu werden.“ In ihrem
+  Nachbarschaftscafé lernen Neue auch, wie man im Alltag zurechtkommen kann.
+
+  Auch für junge Leute ist das Ehrenamt interessant. Sie entdecken Berufe, sammeln
+  Erfahrung und haben etwas Besonderes im Lebenslauf. Arbeitgeber können ein solches
+  Engagement durchaus anerkennen. Für Tarek war die Arbeit mit Kindern nach seiner
+  Rückkehr aus einem Jahr im Ausland der Anlass, Erzieher zu werden.
+
+  Die Vereine haben allerdings ein Problem: Viele Menschen wollen heute nur noch bei
+  einem einzelnen Projekt helfen, nicht jede Woche. Es ist deshalb schwer, Freiwillige
+  zu finden, die regelmäßig kommen. Auf Online-Plattformen kann man sich
+  registrieren und ein passendes Projekt suchen; viele Städte wollen dieses Angebot
+  ausbauen. Kein Verein kann alle Probleme auf einen Schlag lösen. Aber wer sein
+  Ehrenamt über Jahre beibehalten will, sollte nicht zu viel auf einmal übernehmen.
+
+  Das Ehrenamt hält unsere Gesellschaft zusammen. Es verdient mehr Anerkennung und
+  mehr Unterstützung.
+questions:
+  - id: de-read-b1-why-volunteer.q1
+    prompt: "Was ist das Hauptthema des Textes?"
+    options:
+      - "Die Probleme der Freiwilligen Feuerwehr"
+      - "Die Gründe, warum Menschen ehrenamtlich arbeiten"
+      - "Die Arbeit in einer Tafel"
+    answer: "Die Gründe, warum Menschen ehrenamtlich arbeiten"
+    explain: "« Warum schenken so viele Menschen ihre Freizeit? Es gibt eine ganze Reihe von Gründen »."
+  - id: de-read-b1-why-volunteer.q2
+    prompt: "Was meint der Text damit, dass Ehrenamtliche „genauso viel bekommen, wie sie geben“?"
+    options:
+      - "Sie werden für ihre Arbeit gut bezahlt."
+      - "Sie bekommen Geschenke von den Vereinen."
+      - "Das Ehrenamt bringt ihnen auch persönlich etwas."
+    answer: "Das Ehrenamt bringt ihnen auch persönlich etwas."
+    explain: "« Dafür bekomme ich Dankbarkeit, Kontakte und das Gefühl, gebraucht zu werden »."
+  - id: de-read-b1-why-volunteer.q3
+    prompt: "Warum ist das Ehrenamt für junge Leute interessant?"
+    options:
+      - "Sie entdecken Berufe und haben etwas Besonderes im Lebenslauf."
+      - "Sie müssen dann keinen Wehrdienst machen."
+      - "Sie bekommen einen Studienplatz."
+    answer: "Sie entdecken Berufe und haben etwas Besonderes im Lebenslauf."
+    explain: "« Sie entdecken Berufe, sammeln Erfahrung und haben etwas Besonderes im Lebenslauf »."
+  - id: de-read-b1-why-volunteer.q4
+    prompt: "Welches Problem haben die Vereine?"
+    options:
+      - "Sie haben zu viele Freiwillige."
+      - "Es ist schwer, Freiwillige zu finden, die regelmäßig kommen."
+      - "Die Städte geben ihnen kein Geld mehr."
+    answer: "Es ist schwer, Freiwillige zu finden, die regelmäßig kommen."
+    explain: "« Es ist deshalb schwer, Freiwillige zu finden, die regelmäßig kommen »."
+  - id: de-read-b1-why-volunteer.q5
+    prompt: "Was möchte der Autor zeigen?"
+    options:
+      - "Das Ehrenamt ist nützlich und verdient mehr Unterstützung."
+      - "Das Ehrenamt ist nur etwas für Rentner."
+      - "Die Vereine sollten ihre Helfer bezahlen."
+    answer: "Das Ehrenamt ist nützlich und verdient mehr Unterstützung."
+    explain: "« Es verdient mehr Anerkennung und mehr Unterstützung »."

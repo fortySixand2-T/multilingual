@@ -2,7 +2,7 @@ import { VocabCard } from "./api";
 import AudioButton from "./AudioButton";
 
 // The French headword of a vocab card with its gender shown to the learner:
-//   "m"  → "café (m)"        "f"  → "eau (fe)"
+//   "m"  → "café (m)"        "f"  → "eau (fe)"      "n"  → "das Haus (n)" (German)
 //   "mf" → "ami (m) / amie (fe)"  — both forms, each with its own pronunciation
 //   ""   → just the word (verbs, adverbs, phrases…)
 // Used on the flashcard front; the audio keys come from the API (fr → `audio`,
@@ -10,7 +10,7 @@ import AudioButton from "./AudioButton";
 const BIG = { fontSize: 34, fontWeight: 800 } as const;
 
 // gender code → the marker a learner sees next to the word
-const MARK = { m: "(m)", f: "(fe)" } as const;
+const MARK = { m: "(m)", f: "(fe)", n: "(n)" } as const;
 
 // Epicene nouns: invariant spelling, but the article/agreement varies with the
 // referent's sex ("le témoin" / "la témoin"). The content schema's `gender`
@@ -69,7 +69,7 @@ function Headword({ card }: { card: VocabCard }) {
   }
 
   const epicene = EPICENE_IDS.has(card.id);
-  const marked = card.gender === "m" || card.gender === "f";
+  const marked = card.gender === "m" || card.gender === "f" || card.gender === "n";
   return (
     <div className="vocab-word">
       <span style={BIG}>
@@ -77,7 +77,7 @@ function Headword({ card }: { card: VocabCard }) {
         {epicene ? (
           <> <span className="gender-mark">(m/f)</span></>
         ) : (
-          marked && <> <span className="gender-mark">{MARK[card.gender as "m" | "f"]}</span></>
+          marked && <> <span className="gender-mark">{MARK[card.gender as keyof typeof MARK]}</span></>
         )}
       </span>
       {card.audio && <AudioButton key={card.id} audioKey={card.audio} label="🔊" slow />}

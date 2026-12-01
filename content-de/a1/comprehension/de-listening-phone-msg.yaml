@@ -1,0 +1,30 @@
+id: de-listen-phone-msg
+level: a1
+skill: listening
+title: "Eine Nachricht auf dem Anrufbeantworter"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-phone-msg.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Guten Tag, hier ist Doktor Becker. Ich möchte Ihren Termin bestätigen: Mittwoch, um vierzehn
+  Uhr. Wenn Sie nicht kommen können, rufen Sie mich bitte vor Dienstag an. Danke und einen
+  schönen Tag noch.
+questions:
+  - id: de-listen-phone-msg.q1
+    prompt: "Wer hinterlässt die Nachricht?"
+    options:
+      - "Doktor Becker"
+      - "Ein Lehrer"
+      - "Eine Freundin"
+    answer: "Doktor Becker"
+    explain: "« hier ist Doktor Becker »"
+  - id: de-listen-phone-msg.q2
+    prompt: "Wann ist der Termin?"
+    options:
+      - "Am Mittwoch um vierzehn Uhr"
+      - "Am Dienstag um vier Uhr"
+      - "Am Montag um vierzehn Uhr"
+    answer: "Am Mittwoch um vierzehn Uhr"
+    explain: "« Mittwoch, um vierzehn Uhr »"

@@ -1,0 +1,71 @@
+id: de-sante-a2-04
+title: "Symptoms & the pharmacy"
+grammar_point: "Mir tut … weh; Halsschmerzen / Husten haben"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_halsschmerzen, de_magen, de_lunge, de_knoechel, de_handgelenk, de_zeh, de_grippe, de_migraene, de_sich_uebergeben, de_husten_verb, de_niesen, de_bluten, de_pflaster, de_hustensaft, de_tablette, de_spritze, de_thermometer]
+pass_threshold: 8.0
+exercises:
+  - id: de-sante-a2-04.e1
+    type: match_pairs
+    pairs:
+      - ["die Halsschmerzen", "sore throat (plural only)"]
+      - ["der Magen", "stomach"]
+      - ["die Lunge", "lung"]
+      - ["der Knöchel", "ankle"]
+      - ["das Handgelenk", "wrist"]
+
+  - id: de-sante-a2-04.e2
+    type: match_pairs
+    pairs:
+      - ["der Zeh", "toe"]
+      - ["die Grippe", "flu"]
+      - ["die Migräne", "migraine"]
+      - ["sich übergeben", "to vomit"]
+
+  - id: de-sante-a2-04.e3
+    type: match_pairs
+    pairs:
+      - ["husten", "to cough"]
+      - ["niesen", "to sneeze"]
+      - ["bluten", "to bleed"]
+      - ["das Pflaster", "plaster, bandage"]
+
+  - id: de-sante-a2-04.e4
+    type: match_pairs
+    pairs:
+      - ["der Hustensaft", "cough syrup"]
+      - ["die Tablette", "tablet, pill"]
+      - ["die Spritze", "injection, shot"]
+      - ["das Thermometer", "thermometer"]
+
+  - id: de-sante-a2-04.e5
+    type: mcq
+    prompt: "“Ich habe Husten. Haben Sie einen ___?”"
+    options: ["Hustensaft", "Zeh", "Knöchel"]
+    answer: "Hustensaft"
+    explain: "der Hustensaft = cough syrup."
+
+  - id: de-sante-a2-04.e6
+    type: mcq
+    prompt: "“Mir ist schlecht. Ich muss mich ___.”"
+    options: ["übergeben", "niesen", "bluten"]
+    answer: "übergeben"
+    explain: "sich übergeben = to vomit."
+
+  - id: de-sante-a2-04.e7
+    type: word_bank
+    prompt: "Build: “I have a sore throat.”"
+    tokens: ["Ich", "habe", "Halsschmerzen", "bin", "Hals"]
+    answer: ["Ich", "habe", "Halsschmerzen"]
+
+  - id: de-sante-a2-04.e8
+    type: translate
+    prompt: "Translate: “to sneeze”"
+    answer: "niesen"
+
+  - id: de-sante-a2-04.e9
+    type: listen_type
+    audio_ref: a2/audio/tablette-de.mp3
+    answer: "Tablette"
+    prompt: "Type the word you hear."

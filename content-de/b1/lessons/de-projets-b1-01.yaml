@@ -1,0 +1,39 @@
+id: de-projets-b1-01
+title: "Talking about the future"
+grammar_point: "Futur I: werden + infinitive (Ich werde mein Projekt verwirklichen)"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_projekt, de_zukunft, de_zweck, de_verwirklichen]
+pass_threshold: 8.0
+exercises:
+  - id: de-projets-b1-01.e1
+    type: mcq
+    prompt: "“In Zukunft ___ ich mein eigenes Projekt verwirklichen.”"
+    options: ["werde", "wird", "wurde"]
+    answer: "werde"
+    explain: "Futur I: ich werde + the infinitive at the end of the sentence."
+
+  - id: de-projets-b1-01.e2
+    type: translate
+    prompt: "Translate: “What is the purpose of the project?”"
+    answer: "Was ist der Zweck des Projekts?"
+    accept: ["Was ist der Zweck des Projektes?"]
+
+  - id: de-projets-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/zukunft-de.mp3
+    answer: "Zukunft"
+    prompt: "Type the word you hear."
+
+  - id: de-projets-b1-01.e4
+    type: word_bank
+    prompt: "Build: “We will realise our plan.”"
+    tokens: ["Wir", "werden", "unseren", "Plan", "verwirklichen", "wird", "verwirklicht"]
+    answer: ["Wir", "werden", "unseren", "Plan", "verwirklichen"]
+
+  - id: de-projets-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["das Projekt", "project"]
+      - ["die Zukunft", "future"]
+      - ["der Zweck", "purpose, aim"]

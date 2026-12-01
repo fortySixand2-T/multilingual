@@ -1,0 +1,24 @@
+id: de-speak-b2-a-umschulung
+level: b2
+section: A
+title: "Sich über eine Umschulung informieren"
+prompt: |
+  Sie denken über eine berufliche Neuorientierung nach. Rufen Sie die
+  Berufsberatung der Agentur für Arbeit an, um die Informationen zu bekommen, die
+  Sie brauchen, bevor Sie sich entscheiden.
+points:
+  - "welche Förderprogramme Sie nutzen können"
+  - "welche Kosten die Förderung übernimmt"
+  - "mit welcher Dauer Sie rechnen müssen"
+  - "wovon die Bewilligung des Antrags abhängt"
+openers:
+  - de: "Guten Tag, Berufsberatung, Sie sprechen mit Frau Schulz. Sie denken über eine Umschulung nach, richtig? Ich höre."
+    en: "Good day, careers advice, you're speaking to Ms Schulz. You're thinking about retraining, is that right? I'm listening."
+  - de: "Guten Tag! Danke für Ihren Anruf. Welche Fragen haben Sie zu Ihren Plänen für eine Umschulung?"
+    en: "Good day! Thank you for calling. What questions do you have about your retraining plans?"
+  - de: "Guten Tag. Den Beruf zu wechseln ist eine große Entscheidung. Womit möchten Sie anfangen?"
+    en: "Good day. Changing careers is a big decision. Where would you like to start?"
+  - de: "Berufsberatung, guten Tag. Sie möchten eine Bestandsaufnahme Ihrer beruflichen Pläne machen?"
+    en: "Careers advice, good day. You'd like to take stock of your career plans?"
+  - de: "Guten Abend! Viele Menschen zögern, bevor sie einen neuen Weg einschlagen. Was führt Sie zu uns?"
+    en: "Good evening! Many people hesitate before taking a new path. What brings you to us?"

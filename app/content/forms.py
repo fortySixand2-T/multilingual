@@ -27,6 +27,7 @@ from pathlib import Path
 import anyio
 
 from app.ai.interfaces import LLMResult, Msg
+from app.content import conjugation
 from app.content.enrich import strip_leading_article
 from app.lang import current_pack, read_prompt
 
@@ -216,13 +217,29 @@ def _tidy_other(forms: list[dict], lemma: str, pos: str) -> list[dict]:
     if pos != "verb":
         return out
     out = [f for f in out if lemma == "haber" or _HABER_FORMS.isdisjoint(f["fr"].lower().split())]
-    if lemma.endswith(lexis.pronominal_suffix):
+    if lexis.pronominal_suffix and lemma.endswith(lexis.pronominal_suffix):
         subject, reflexive = lexis.persons[0], lexis.reflexives[0]
         for f in out:
             words = f["fr"].split(" ", 1)
             if words[0] == subject and len(words) == 2 and reflexive not in f["fr"].split():
                 f["fr"] = f"{subject} {reflexive} {words[1]}"
+    if particle := conjugation.separable(lemma.lower())[1]:
+        for f in out:
+            f["fr"] = _separate(f["fr"], particle, lemma.lower())
     return out
+
+
+def _separate(form: str, particle: str, lemma: str) -> str:
+    """A separable verb's finite form with its particle last: "ich aufstehe" -> "ich
+    stehe auf". The infinitive and the participle (aufgestanden) keep it in front."""
+    subjects = {s for p in current_pack().lexis.persons for s in p.split(" / ")}
+    words = form.split(" ")
+    if len(words) != 2 or words[0] not in subjects:
+        return form
+    verb = words[1]
+    if verb == lemma or not verb.startswith(particle) or verb.startswith(particle + "ge"):
+        return form
+    return f"{words[0]} {verb[len(particle) :]} {particle}"
 
 
 def tidy_forms(forms: list[dict], fr: str, pos: str) -> list[dict]:
@@ -270,7 +287,7 @@ async def generate_forms(
     if not lemma or pos not in _INFLECTING_POS:
         return [], None
     prompt = f"Headword: {lemma}\nPart of speech: {pos}"
-    if pos == "noun" and gender in ("m", "f", "mf"):
+    if pos == "noun" and gender in current_pack().noun_genders:
         prompt += f"\nGender: {gender}"
     result = await anyio.to_thread.run_sync(
         functools.partial(
