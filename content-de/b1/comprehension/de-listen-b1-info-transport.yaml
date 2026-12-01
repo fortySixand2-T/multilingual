@@ -1,0 +1,58 @@
+id: de-listen-b1-info-transport
+level: b1
+skill: listening
+title: "Der Verkehr am Morgen"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-info-transport.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Der Verkehr, mit Julia Möller. Julia, was muss man heute Morgen wissen? Zuerst: Auf
+  der Autobahn gibt es eine Baustelle, mit einer Umleitung bis Freitag. Fahren Sie
+  langsamer: Dort gilt ein Tempolimit von achtzig, und zu schnell fahren wird teuer.
+  Achten Sie auf jedes Verkehrsschild. Und der Nahverkehr? Der Anschluss ins Zentrum
+  läuft jetzt über einen kostenlosen Shuttlebus. Behalten Sie trotzdem Ihr
+  Monatsticket: Es wird kontrolliert. Ein Tipp für die Autofahrer? Prüfen Sie die
+  Reifen vor dem ersten Frost, und lesen Sie Ihre Kfz-Versicherung noch einmal: Viele
+  Autofahrer wissen nicht, was sie wirklich bezahlt, zum Beispiel eine Reparatur oder
+  einen verletzten Beifahrer. Parken im Zentrum bleibt teuer, auch im Parkhaus, und
+  wer falsch parkt, bekommt schnell einen Strafzettel. Carsharing ist oft billiger als
+  ein eigenes Auto, und der Arbeitsweg wird entspannter. Und die Maut? Keine
+  Änderung, sie gilt weiter nur für Lastwagen. Für alle, die elektrisch fahren: Diese
+  Woche kommt eine neue Ladesäule am Bahnhof dazu. Und zum Schluss: Auf dem E-Roller
+  wie auf dem Fahrrad ist der Helm nicht überall Pflicht, aber im Krankenhaus macht das
+  keinen Unterschied.
+questions:
+  - id: de-listen-b1-info-transport.q1
+    prompt: "Was gibt es auf der Autobahn?"
+    options:
+      - "Einen Unfall mit vielen Verletzten"
+      - "Neue Ladesäulen"
+      - "Eine Baustelle mit einer Umleitung bis Freitag"
+    answer: "Eine Baustelle mit einer Umleitung bis Freitag"
+    explain: "« Auf der Autobahn gibt es eine Baustelle, mit einer Umleitung bis Freitag »."
+  - id: de-listen-b1-info-transport.q2
+    prompt: "Was soll man trotz des kostenlosen Shuttlebusses behalten?"
+    options:
+      - "Das Monatsticket"
+      - "Den Führerschein"
+      - "Den Parkschein"
+    answer: "Das Monatsticket"
+    explain: "« Behalten Sie trotzdem Ihr Monatsticket: Es wird kontrolliert »."
+  - id: de-listen-b1-info-transport.q3
+    prompt: "Was sagt Julia über das Parken im Zentrum?"
+    options:
+      - "Es ist jetzt kostenlos"
+      - "Es bleibt teuer, auch im Parkhaus"
+      - "Es ist nur für Elektroautos erlaubt"
+    answer: "Es bleibt teuer, auch im Parkhaus"
+    explain: "« Parken im Zentrum bleibt teuer, auch im Parkhaus »."
+  - id: de-listen-b1-info-transport.q4
+    prompt: "Was sagt sie über den Helm?"
+    options:
+      - "Er ist überall Pflicht"
+      - "Er ist nur auf dem Fahrrad nützlich"
+      - "Er ist nicht überall Pflicht, aber im Krankenhaus macht das keinen Unterschied"
+    answer: "Er ist nicht überall Pflicht, aber im Krankenhaus macht das keinen Unterschied"
+    explain: "« der Helm nicht überall Pflicht, aber im Krankenhaus macht das keinen Unterschied »."

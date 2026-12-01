@@ -1,0 +1,48 @@
+id: de-listen-b1-future-plans
+level: b1
+skill: listening
+title: "Meine Pläne für das Jahr"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-future-plans.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Nächstes Jahr will ich endlich ein altes Projekt verwirklichen: Ich mache eine
+  Umschulung, um den Beruf zu wechseln. Die Entscheidung ist gefallen, und der Zweck
+  ist klar. Ich möchte programmieren lernen und fange im September mit dem Kurs an. Die
+  Agentur für Arbeit unterstützt mich dabei. In meiner Firma erwarte ich keine
+  Beförderung mehr, und ich will lieber lange vor der Rente etwas ändern. Ich habe eine
+  Mentorin, die mir sehr hilft. Es wird eine echte Herausforderung, aber es ist eine
+  gute Gelegenheit. Am Anfang behalte ich meine jetzige Stelle und lerne abends. Mein
+  Ziel ist, diesen Schritt ohne zu viel Stress zu schaffen. Ich brauche gute Planung,
+  Ausdauer und viel Motivation, denn sicher kommt irgendwann ein Hindernis. Meine
+  Familie bleibt meine Priorität. Ich habe keine Angst vor einem Misserfolg: Jeder
+  kleine Fortschritt ist schon ein Erfolg. Wenn alles gut geht, finde ich in zwei Jahren
+  eine neue Stelle. Das wird eine große Veränderung in meinem Leben, aber ich habe
+  Ehrgeiz und möchte in Zukunft etwas anderes machen.
+questions:
+  - id: de-listen-b1-future-plans.q1
+    prompt: "Was ist das Projekt der Person?"
+    options:
+      - "Eine Umschulung, um den Beruf zu wechseln"
+      - "Eine Beförderung in ihrer Firma"
+      - "Früher in Rente gehen"
+    answer: "Eine Umschulung, um den Beruf zu wechseln"
+    explain: "« Ich mache eine Umschulung, um den Beruf zu wechseln »."
+  - id: de-listen-b1-future-plans.q2
+    prompt: "Was macht sie am Anfang?"
+    options:
+      - "Sie kündigt sofort ihre Stelle"
+      - "Sie lernt nur am Wochenende"
+      - "Sie behält ihre Stelle und lernt abends"
+    answer: "Sie behält ihre Stelle und lernt abends"
+    explain: "« Am Anfang behalte ich meine jetzige Stelle und lerne abends »."
+  - id: de-listen-b1-future-plans.q3
+    prompt: "Wann hofft sie, eine neue Stelle zu finden?"
+    options:
+      - "Im September"
+      - "In zwei Jahren"
+      - "Nächstes Jahr"
+    answer: "In zwei Jahren"
+    explain: "« Wenn alles gut geht, finde ich in zwei Jahren eine neue Stelle »."
