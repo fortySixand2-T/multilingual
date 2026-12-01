@@ -1,0 +1,23 @@
+id: de-speak-a2-b-verkehrsmittel
+level: a2
+section: B
+title: "Zug oder Auto?"
+prompt: |
+  „Ist es besser, mit dem Zug oder mit dem Auto in den Urlaub zu fahren?“
+  Sagen Sie Ihre Meinung und antworten Sie auf Einwände.
+points:
+  - "der Preis der Fahrt"
+  - "die Dauer und die Müdigkeit"
+  - "die Freiheit am Urlaubsort"
+  - "die Umwelt"
+openers:
+  - de: "Guten Tag! Fahren Sie lieber mit dem Zug oder mit dem Auto in den Urlaub? Warum?"
+    en: "Good day! Do you prefer going on holiday by train or by car? Why?"
+  - de: "Hallo! Ich fahre immer mit dem Auto, da ist man freier. Und was meinen Sie?"
+    en: "Hello! I always go by car, you have more freedom. And what do you think?"
+  - de: "Guten Tag! Man sagt, der Zug ist besser für die Umwelt, aber er kostet viel. Was denken Sie?"
+    en: "Good day! People say the train is better for the environment, but it costs a lot. What do you think?"
+  - de: "Diesen Sommer fahre ich an die Ostsee. Mit dem Auto, natürlich! Das ist doch die beste Idee, oder?"
+    en: "This summer I'm going to the Baltic coast. By car, of course! That's the best idea, isn't it?"
+  - de: "Hallo! Die Bahn ist oft verspätet und voll. Warum sollte man sie nehmen?"
+    en: "Hi! Trains are often late and full. Why take them?"

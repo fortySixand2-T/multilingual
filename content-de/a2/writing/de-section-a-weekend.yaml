@@ -1,0 +1,11 @@
+id: de-write-a2-weekend
+level: a2
+section: A
+title: "Vom Wochenende erzählen"
+min_words: 60
+max_words: 120
+prompt: |
+  Ein Freund fragt Sie, wie Ihr Wochenende war. Antworten Sie mit einer
+  Nachricht: Erzählen Sie, was Sie gemacht haben (benutzen Sie das Perfekt), mit
+  wem, und sagen Sie, ob es Ihnen gefallen hat.
+target_vocab: [de_sport, de_film, de_spaziergang, de_sich_ausruhen, de_mittagessen]

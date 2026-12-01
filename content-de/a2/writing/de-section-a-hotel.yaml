@@ -1,0 +1,11 @@
+id: de-write-a2-hotel
+level: a2
+section: A
+title: "An ein Hotel schreiben"
+min_words: 60
+max_words: 120
+prompt: |
+  Sie möchten für Ihren Urlaub ein Hotelzimmer reservieren. Schreiben Sie eine
+  E-Mail an das Hotel: Nennen Sie die Daten und die Zahl der Personen, und stellen
+  Sie zwei Fragen (zum Beispiel zum Frühstück, zum Parkplatz oder zum Preis).
+target_vocab: [de_hotel, de_reservieren, de_urlaub, de_zimmer, de_aufenthalt]
