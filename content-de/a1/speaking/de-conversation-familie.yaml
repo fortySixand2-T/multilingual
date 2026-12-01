@@ -1,0 +1,28 @@
+id: de-speak-a1-c-familie
+level: a1
+section: C
+title: "Über Ihre Familie sprechen"
+prompt: |
+  Beschreiben Sie Ihre Familie: Wer sind sie, wo wohnen sie und wie sind sie?
+prompt_en: "Describe your family: who they are, where they live, what they're like."
+points:
+  - "wie viele Personen in Ihrer Familie sind"
+  - "wer wo wohnt"
+  - "das Alter und der Beruf von jeder Person"
+  - "eine Person, die Ihnen nahesteht"
+points_en:
+  - "Say how many people are in your family"
+  - "Say who lives where — « Meine Schwester wohnt in… »"
+  - "Give an age or a job for one or two of them"
+  - "Pick one person you're close to and say why"
+openers:
+  - de: "Hallo! Heute sprechen wir über Ihre Familie. Haben Sie Geschwister?"
+    en: "Hello! Today we're talking about your family. Do you have any brothers or sisters?"
+  - de: "Hallo! Sprechen wir über Ihre Familie. Mit wem wohnen Sie zusammen?"
+    en: "Hello! Let's talk about your family. Who do you live with?"
+  - de: "Guten Tag! Ich möchte Ihre Familie kennenlernen. Ist Ihre Familie groß oder klein?"
+    en: "Good day! I'd like to hear about your family. Is your family big or small?"
+  - de: "Freut mich! Erzählen Sie mir ein bisschen von Ihrer Familie. Haben Sie Kinder?"
+    en: "Nice to meet you! Tell me a little about your family. Do you have children?"
+  - de: "Hallo! Heute ist das Thema Familie. Wo wohnen Ihre Eltern?"
+    en: "Hi! Today's topic is family. Where do your parents live?"
