@@ -1,0 +1,24 @@
+id: de-speak-b2-b-homeoffice
+level: b2
+section: B
+title: "Homeoffice"
+prompt: |
+  „Ist das Homeoffice eine gute Sache für Beschäftigte und Unternehmen?“
+  Entwickeln Sie einen differenzierten Standpunkt mit gut gegliederten Argumenten
+  und Beispielen.
+points:
+  - "die Vereinbarkeit von Beruf und Privatleben"
+  - "die Produktivität und der Kontakt zu den Kollegen"
+  - "die Kosten für das Unternehmen und die Umwelt"
+  - "die Ungleichheit zwischen verschiedenen Berufen"
+openers:
+  - de: "Guten Tag! Ist das Homeoffice eine gute Sache für Beschäftigte und Unternehmen? Wie ist Ihre Position?"
+    en: "Good day! Is working from home a good thing for employees and companies? What's your position?"
+  - de: "Guten Tag! In den letzten Jahren ist das Homeoffice ganz normal geworden. Ist das Ihrer Meinung nach ein Fortschritt?"
+    en: "Good day! In recent years working from home has become completely normal. In your view, is it progress?"
+  - de: "Guten Tag! Manche Unternehmen holen ihre Beschäftigten zurück ins Büro. Können Sie das verstehen?"
+    en: "Good day! Some companies are bringing their staff back to the office. Can you understand that?"
+  - de: "Mein Chef sagt, das Homeoffice zerstört den Teamgeist. Sind Sie derselben Meinung?"
+    en: "My boss says working from home destroys team spirit. Do you agree?"
+  - de: "Guten Abend! Wenn Sie wählen könnten, würden Sie zu Hause oder im Büro arbeiten? Und warum?"
+    en: "Good evening! If you could choose, would you work at home or in the office? And why?"

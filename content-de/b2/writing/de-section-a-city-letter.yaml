@@ -1,0 +1,13 @@
+id: de-write-b2-city-letter
+level: b2
+section: A
+title: "Brief an die Bürgermeisterin"
+min_words: 120
+max_words: 200
+prompt: |
+  In Ihrem Stadtviertel gibt es zu wenige Grünflächen und kaum sichere Radwege.
+  Schreiben Sie einen Brief an die Bürgermeisterin Ihrer Stadt: Beschreiben Sie
+  die aktuelle Situation, erklären Sie, welche Folgen sie für die Lebensqualität
+  der Anwohner hat, und schlagen Sie zwei konkrete Maßnahmen vor. Schreiben Sie
+  formell und begründen Sie Ihre Vorschläge.
+target_vocab: [de_gruenflaeche, de_radweg, de_stadtplanung, de_mobilitaet]

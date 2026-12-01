@@ -1175,3 +1175,5 @@
 - [2026-11-30] Created: content-de/a2/exam/de-mock-{1,2,3}.yaml — A2 level practice mocks (default format, no exam family)
 - [2026-11-30] Modified: scripts/check_content.py — German A2 comprehension coverage floor 100%
 - [2026-11-30] Modified: content-de/a2/comprehension — genitive "des Semesters" / "des Sees" for spoken "vom"
+- [2026-11-30] Created: content-de/b2/speaking/de-section-{a-mietvertrag,a-rechnung,a-umschulung,b-ki,b-soziale-medien,b-homeoffice}.yaml — German B2 speaking topics (sections A and B), mirroring French B2
+- [2026-11-30] Created: content-de/b2/writing/de-section-{a-city-letter,a-food-letter,a-health-letter,a-open-letter,b-ecology,b-food,b-misinformation,b-work}.yaml — German B2 writing tasks, mirroring French B2 (target_vocab awaits the B2 bank)
