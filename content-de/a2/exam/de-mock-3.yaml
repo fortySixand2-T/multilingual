@@ -1,0 +1,19 @@
+id: de-a2-mock-3
+level: a2
+title: "Übungsprüfung — A2 (3)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-a2-itinerary]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-a2-directions-transport]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-a2-doctor, de-write-a2-public-transport]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Sie vereinbaren einen Termin beim Arzt. Beschreiben Sie Ihre Beschwerden und stellen Sie Ihre Fragen."
+      - "Fahren Sie lieber mit öffentlichen Verkehrsmitteln oder mit dem Auto? Begründen Sie Ihre Wahl mit Beispielen."

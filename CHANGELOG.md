@@ -1172,3 +1172,6 @@
 - [2026-11-30] Modified: content-de/a2/comprehension/de-listen-a2-un-accident-dans-la-rue.yaml (+mp3) — "kann Erste Hilfe leisten" instead of ungrammatical "Kurs in Erste Hilfe"
 - [2026-11-30] Created: content-de/a2/comprehension/de-read-a2-*.yaml (20 files) — German A2 reading sets mirroring the French read-a2-* sets one-for-one, re-authored for Germany
 - [2026-11-30] Created: content-de/a2/comprehension/de-reading-*.yaml (9 files) — German A2 reading sets (blog, complaint, hotel e-mail, forum, itinerary, job ad, news, recipe, review); with the 20 above they cover all 336 cards of the 16 assigned A2 decks
+- [2026-11-30] Created: content-de/a2/exam/de-mock-{1,2,3}.yaml — A2 level practice mocks (default format, no exam family)
+- [2026-11-30] Modified: scripts/check_content.py — German A2 comprehension coverage floor 100%
+- [2026-11-30] Modified: content-de/a2/comprehension — genitive "des Semesters" / "des Sees" for spoken "vom"

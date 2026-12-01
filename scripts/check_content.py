@@ -57,7 +57,7 @@ KNOWN_POS = {"noun", "verb", "adjective", "adverb", "numeral", "phrase", "interj
 MIN_COMPREHENSION_COVERAGE = {
     "fr": {"a1": 95, "a2": 100, "b1": 100, "b2": 100},
     "es": {"a1": 100, "a2": 100, "b1": 100, "b2": 100},
-    "de": {"a1": 100},  # raise per level as German comprehension lands
+    "de": {"a1": 100, "a2": 100},  # raise per level as German comprehension lands
 }[PACK.code]
 
 _ARTICLES = PACK.articles

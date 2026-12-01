@@ -1,0 +1,19 @@
+id: de-a2-mock-2
+level: a2
+title: "Übungsprüfung — A2 (2)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-a2-jobad]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-a2-doctor]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-a2-hotel, de-write-a2-travel]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Sie reservieren telefonisch ein Hotelzimmer. Spielen Sie das Gespräch."
+      - "Sprechen Sie über Ihre Arbeit oder Ihr Studium: was Sie machen und was Ihnen gefällt."
