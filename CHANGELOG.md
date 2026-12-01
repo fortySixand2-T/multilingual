@@ -1150,3 +1150,5 @@
 - [2026-11-30] Created: content-de/a1/comprehension/de-read-a1-*.yaml, de-reading-*.yaml — 28 German A1 reading sets (twins of the French a1 reading sets), covering every card of the adjektive/adverbien/berufe/familie/farben/haus/koerper/laender/menschen/orte/schule/tiere/verben decks
 - [2026-11-30] Created: content-de/a1/comprehension/de-listen*.yaml — 18 German A1 listening sets, one per French set; cover every card of the greetings, café, shopping, food, restaurant, directions, weather, numbers, time and days decks
 - [2026-11-30] Created: content-de/a1/audio/de-listen-*.mp3, de-greet-de.mp3 — TTS (voice Anna) of the 18 listening scripts
+- [2026-11-30] Created: content-de/a1/exam/de-mock-{1..6}.yaml — six A1 level practice mocks (default format, no exam family named); 4–6 mirror the French diploma-mock structure
+- [2026-11-30] Modified: scripts/check_content.py — German A1 comprehension coverage floor set to 100%
