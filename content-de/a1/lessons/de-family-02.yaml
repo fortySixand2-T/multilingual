@@ -1,0 +1,46 @@
+id: de-family-02
+title: "More family members"
+grammar_point: "possessives mein / meine"
+grammar_category: "Articles & determiners"
+est_minutes: 6
+new_vocab: [de_sohn, de_tochter, de_kind, de_ehemann, de_ehefrau]
+pass_threshold: 8.0
+exercises:
+  - id: de-family-02.e1
+    type: mcq
+    prompt: "“meine Tochter” = ?"
+    options: ["my son", "my daughter", "my sister"]
+    answer: "my daughter"
+    explain: "die Tochter = the daughter; der Sohn = the son."
+
+  - id: de-family-02.e2
+    type: translate
+    prompt: "Translate: “the child”"
+    answer: "das Kind"
+    accept: ["Kind"]
+
+  - id: de-family-02.e3
+    type: listen_type
+    audio_ref: a1/audio/sohn-de.mp3
+    answer: "Sohn"
+    prompt: "Type the word you hear."
+
+  - id: de-family-02.e4
+    type: word_bank
+    prompt: "Build: “My husband and my daughter.”"
+    tokens: ["Mein", "Ehemann", "und", "meine", "Tochter", "mein"]
+    answer: ["Mein", "Ehemann", "und", "meine", "Tochter"]
+
+  - id: de-family-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Sohn", "son"]
+      - ["die Tochter", "daughter"]
+      - ["der Ehemann", "husband"]
+
+  - id: de-family-02.e6
+    type: mcq
+    prompt: "“Das ist ___ Ehefrau, Anna.” (This is my wife, Anna.)"
+    options: ["meine", "mein", "meinen"]
+    answer: "meine"
+    explain: "die Ehefrau is feminine → meine Ehefrau."

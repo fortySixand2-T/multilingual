@@ -1,0 +1,31 @@
+id: de-numbers-01
+title: "Numbers 1–5"
+grammar_point: "cardinal numbers"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_eins, de_zwei, de_drei, de_vier, de_fuenf]
+pass_threshold: 8.0
+exercises:
+  - id: de-numbers-01.e1
+    type: mcq
+    prompt: "“drei” = ?"
+    options: ["two", "three", "four"]
+    answer: "three"
+    explain: "eins, zwei, drei = one, two, three."
+
+  - id: de-numbers-01.e2
+    type: listen_type
+    audio_ref: a1/audio/fuenf-de.mp3
+    answer: "fünf"
+    prompt: "Type the number you hear."
+
+  - id: de-numbers-01.e3
+    type: word_bank
+    prompt: "Order: one, two, three."
+    tokens: ["eins", "zwei", "drei", "vier"]
+    answer: ["eins", "zwei", "drei"]
+
+  - id: de-numbers-01.e4
+    type: translate
+    prompt: "Translate: “four”"
+    answer: "vier"

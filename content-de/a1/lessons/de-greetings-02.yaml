@@ -1,0 +1,48 @@
+id: de-greetings-02
+title: "Casual greetings"
+grammar_point: "informal register"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_ja, de_nein, de_guten_morgen, de_wie_gehts, de_freut_mich]
+pass_threshold: 8.0
+exercises:
+  - id: de-greetings-02.e1
+    type: mcq
+    prompt: "“___! Wie geht's?” (a greeting before noon)"
+    options: ["Guten Morgen", "Gute Nacht", "Auf Wiedersehen"]
+    answer: "Guten Morgen"
+    explain: "‘Guten Morgen’ = good morning, used until about 10–11 am."
+
+  - id: de-greetings-02.e2
+    type: translate
+    prompt: "Translate: “pleased to meet you”"
+    answer: "Freut mich"
+    accept: ["Es freut mich", "Freut mich!"]
+
+  - id: de-greetings-02.e3
+    type: listen_type
+    audio_ref: a1/audio/guten-morgen-de.mp3
+    answer: "Guten Morgen"
+    prompt: "Type what you hear."
+
+  - id: de-greetings-02.e4
+    type: word_bank
+    prompt: "Build: “Yes, I'm doing well.”"
+    tokens: ["Ja", "mir", "geht", "es", "gut", "Nein"]
+    answer: ["Ja", "mir", "geht", "es", "gut"]
+
+  - id: de-greetings-02.e5
+    type: mcq
+    prompt: "The opposite of “ja” is…"
+    options: ["nein", "hallo", "danke"]
+    answer: "nein"
+    explain: "ja = yes, nein = no."
+
+  - id: de-greetings-02.e6
+    type: match_pairs
+    pairs:
+      - ["Guten Morgen", "good morning"]
+      - ["Wie geht's?", "how are you? / how's it going?"]
+      - ["Freut mich", "pleased to meet you"]
+      - ["ja", "yes"]
+      - ["nein", "no"]

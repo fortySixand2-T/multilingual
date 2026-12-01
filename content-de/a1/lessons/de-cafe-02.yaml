@@ -1,0 +1,40 @@
+id: de-cafe-02
+title: "More drinks"
+grammar_point: "ein / eine with drinks; einen after möchte"
+grammar_category: "Articles & determiners"
+est_minutes: 5
+new_vocab: [de_tee, de_milch, de_zucker, de_saft]
+pass_threshold: 8.0
+exercises:
+  - id: de-cafe-02.e1
+    type: mcq
+    prompt: "“ein ___ mit Milch” (tea)"
+    options: ["Tee", "Saft", "Wein"]
+    answer: "Tee"
+    explain: "der Tee = tea → ein Tee mit Milch."
+
+  - id: de-cafe-02.e2
+    type: translate
+    prompt: "Translate: “milk”"
+    answer: "die Milch"
+    accept: ["Milch"]
+
+  - id: de-cafe-02.e3
+    type: listen_type
+    audio_ref: a1/audio/zucker-de.mp3
+    answer: "Zucker"
+    prompt: "Type the word you hear."
+
+  - id: de-cafe-02.e4
+    type: word_bank
+    prompt: "Build: “I'd like a juice, please.”"
+    tokens: ["Ich", "möchte", "einen", "Saft", "bitte", "ein"]
+    answer: ["Ich", "möchte", "einen", "Saft", "bitte"]
+
+  - id: de-cafe-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Tee", "tea"]
+      - ["die Milch", "milk"]
+      - ["der Zucker", "sugar"]
+      - ["der Saft", "juice"]

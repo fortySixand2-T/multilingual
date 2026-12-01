@@ -1,0 +1,40 @@
+id: de-politeness-03
+title: "Politeness — review"
+grammar_point: "polite formulas"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: []
+pass_threshold: 8.0
+exercises:
+  - id: de-politeness-03.e1
+    type: mcq
+    prompt: "To apologize, you say…"
+    options: ["Entschuldigung", "Hallo", "Ja"]
+    answer: "Entschuldigung"
+    explain: "Entschuldigung = sorry / excuse me."
+
+  - id: de-politeness-03.e2
+    type: translate
+    prompt: "Translate: “thank you”"
+    answer: "danke"
+    accept: ["Danke schön", "danke sehr", "vielen Dank"]
+
+  - id: de-politeness-03.e3
+    type: word_bank
+    prompt: "Build: “I'm sorry.”"
+    tokens: ["Es", "tut", "mir", "leid", "dir"]
+    answer: ["Es", "tut", "mir", "leid"]
+
+  - id: de-politeness-03.e4
+    type: mcq
+    prompt: "How do you say goodbye (formal)?"
+    options: ["Auf Wiedersehen", "Guten Tag", "Danke"]
+    answer: "Auf Wiedersehen"
+    explain: "Auf Wiedersehen = goodbye; Tschüss is the casual one."
+
+  - id: de-politeness-03.e5
+    type: match_pairs
+    pairs:
+      - ["danke", "thank you"]
+      - ["Entschuldigung", "sorry / excuse me"]
+      - ["Gern geschehen", "you're welcome"]
