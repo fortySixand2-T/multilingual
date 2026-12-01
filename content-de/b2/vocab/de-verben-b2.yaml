@@ -1,359 +1,419 @@
 - id: de_rechnen_mit
   de: "rechnen mit"
+  ipa: ˈʁɛçnən mɪt
   en: "to expect, to reckon with"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beruecksichtigen
   de: "berücksichtigen"
+  ipa: bəˈʁʏkzɪçtɪgən
   en: "to take into account"
   pos: verb
   tags: ["verbs"]
 
 - id: de_bewaeltigen
   de: "bewältigen"
+  ipa: bəˈvɛltɪgən
   en: "to cope with, to face"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verzichten_auf
   de: "verzichten auf"
+  ipa: fɛɐˈtsɪçtən aʊf
   en: "to give up, to do without"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beitragen_zu
   de: "beitragen zu"
+  ipa: ˈbaɪtʁaːgən tsuː
   en: "to contribute to"
   pos: verb
   tags: ["verbs"]
 
 - id: de_fuehren_zu
   de: "führen zu"
+  ipa: ˈfyːʁən tsuː
   en: "to lead to, to result in"
   pos: verb
   tags: ["verbs"]
 
 - id: de_achten_auf
   de: "achten auf"
+  ipa: ˈaxtən aʊf
   en: "to pay attention to, to ensure"
   pos: verb
   tags: ["verbs"]
 
 - id: de_zurueckgreifen_auf
   de: "zurückgreifen auf"
+  ipa: tsuˈʁʏkgʁaɪfən aʊf
   en: "to resort to, to fall back on"
   pos: verb
   tags: ["verbs"]
 
 - id: de_stossen_auf
   de: "stoßen auf"
+  ipa: ˈʃtoːsən aʊf
   en: "to come up against"
   pos: verb
   tags: ["verbs"]
 
 - id: de_gelangen_zu
   de: "gelangen zu"
+  ipa: gəˈlaŋən tsuː
   en: "to reach, to arrive at"
   pos: verb
   tags: ["verbs"]
 
 - id: de_profitieren_von
   de: "profitieren von"
+  ipa: pʁofiˈtiːʁən fɔn
   en: "to benefit from"
   pos: verb
   tags: ["verbs"]
 
 - id: de_auskommen_ohne
   de: "auskommen ohne"
+  ipa: ˈaʊskɔmən ˈoːnə
   en: "to manage without"
   pos: verb
   tags: ["verbs"]
 
 - id: de_zeugen_von
   de: "zeugen von"
+  ipa: ˈtsɔʏgən fɔn
   en: "to testify to, to be evidence of"
   pos: verb
   tags: ["verbs"]
 
 - id: de_fallen_unter
   de: "fallen unter"
+  ipa: ˈfalən ˈʊntɐ
   en: "to fall under"
   pos: verb
   tags: ["verbs"]
 
 - id: de_leiden_unter
   de: "leiden unter"
+  ipa: ˈlaɪdən ˈʊntɐ
   en: "to suffer from"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ahnen
   de: "ahnen"
+  ipa: ˈaːnən
   en: "to suspect, to sense"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_orientieren_an
   de: "sich orientieren an"
+  ipa: zɪç oʁiɛnˈtiːʁən an
   en: "to take one's lead from"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vorenthalten
   de: "vorenthalten"
+  ipa: ˈfoːɐɛnthaltən
   en: "to withhold, to deprive of"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ueberzeugen_von
   de: "überzeugen von"
+  ipa: yːbɐˈtsɔʏgən fɔn
   en: "to convince of"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_befassen_mit
   de: "sich befassen mit"
+  ipa: zɪç bəˈfasən mɪt
   en: "to deal with, to take on"
   pos: verb
   tags: ["verbs"]
 
 - id: de_fordern
   de: "fordern"
+  ipa: ˈfɔʁdɐn
   en: "to demand"
   pos: verb
   tags: ["verbs"]
 
 - id: de_befuerchten
   de: "befürchten"
+  ipa: bəˈfʏʁçtən
   en: "to dread, to fear"
   pos: verb
   tags: ["verbs"]
 
 - id: de_bezweifeln
   de: "bezweifeln"
+  ipa: bəˈtsvaɪfəln
   en: "to doubt"
   pos: verb
   tags: ["verbs"]
 
 - id: de_fuerchten
   de: "fürchten"
+  ipa: ˈfʏʁçtən
   en: "to fear"
   pos: verb
   tags: ["verbs"]
 
 - id: de_bedauern
   de: "bedauern"
+  ipa: bəˈdaʊɐn
   en: "to regret"
   pos: verb
   tags: ["verbs"]
 
 - id: de_einraeumen
   de: "einräumen"
+  ipa: ˈaɪnʁɔʏmən
   en: "to admit, to concede"
   pos: verb
   tags: ["verbs"]
 
 - id: de_nachvollziehen
   de: "nachvollziehen"
+  ipa: ˈnaːxfɔltsiːən
   en: "to understand, to follow (reasoning)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_in_erwaegung_ziehen
   de: "in Erwägung ziehen"
+  ipa: ɪn ɛɐˈvɛːgʊŋ ˈtsiːən
   en: "to consider, to envisage"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beklagen
   de: "beklagen"
+  ipa: bəˈklaːgən
   en: "to deplore"
   pos: verb
   tags: ["verbs"]
 
 - id: de_erachten
   de: "erachten"
+  ipa: ɛɐˈaxtən
   en: "to deem, to judge"
   pos: verb
   tags: ["verbs"]
 
 - id: de_behaupten
   de: "behaupten"
+  ipa: bəˈhaʊptən
   en: "to claim, to maintain"
   pos: verb
   tags: ["verbs"]
 
 - id: de_leugnen
   de: "leugnen"
+  ipa: ˈlɔʏgnən
   en: "to deny"
   pos: verb
   tags: ["verbs"]
 
 - id: de_bestreiten
   de: "bestreiten"
+  ipa: bəˈʃtʁaɪtən
   en: "to dispute, to contest"
   pos: verb
   tags: ["verbs"]
 
 - id: de_billigen
   de: "billigen"
+  ipa: ˈbɪlɪgən
   en: "to approve"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vorwerfen
   de: "vorwerfen"
+  ipa: ˈfoːɐvɛʁfən
   en: "to reproach, to accuse"
   pos: verb
   tags: ["verbs"]
 
 - id: de_begruessen
   de: "begrüßen"
+  ipa: bəˈgʁyːsən
   en: "to welcome (a decision)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vermuten
   de: "vermuten"
+  ipa: fɛɐˈmuːtən
   en: "to suppose, to assume"
   pos: verb
   tags: ["verbs"]
 
 - id: de_es_empfiehlt_sich
   de: "es empfiehlt sich"
+  ipa: ɛs ɛmˈpfiːlt zɪç
   en: "it is advisable"
   pos: phrase
   tags: ["verbs"]
 
 - id: de_ins_gewicht_fallen
   de: "ins Gewicht fallen"
+  ipa: ɪns gəˈvɪçt ˈfalən
   en: "to matter, to carry weight"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_wundern
   de: "sich wundern"
+  ipa: zɪç ˈvʊndɐn
   en: "to be surprised"
   pos: verb
   tags: ["verbs"]
 
 - id: de_umsetzen
   de: "umsetzen"
+  ipa: ˈʊmzɛtsən
   en: "to implement"
   pos: verb
   tags: ["verbs"]
 
 - id: de_hervorheben
   de: "hervorheben"
+  ipa: hɛʁˈfoːɐheːbən
   en: "to stress, to underline"
   pos: verb
   tags: ["verbs"]
 
 - id: de_konstatieren
   de: "konstatieren"
+  ipa: kɔnstaˈtiːʁən
   en: "to note, to observe"
   pos: verb
   tags: ["verbs"]
 
 - id: de_nachweisen
   de: "nachweisen"
+  ipa: ˈnaːxvaɪzən
   en: "to prove, to demonstrate"
   pos: verb
   tags: ["verbs"]
 
 - id: de_veranschaulichen
   de: "veranschaulichen"
+  ipa: fɛɐˈanʃaʊlɪçən
   en: "to illustrate"
   pos: verb
   tags: ["verbs"]
 
 - id: de_relativieren
   de: "relativieren"
+  ipa: ʁɛlatiˈviːʁən
   en: "to qualify, to put into perspective"
   pos: verb
   tags: ["verbs"]
 
 - id: de_zusammenfassen
   de: "zusammenfassen"
+  ipa: tsuˈzamənfasən
   en: "to summarise"
   pos: verb
   tags: ["verbs"]
 
 - id: de_darlegen
   de: "darlegen"
+  ipa: ˈdaːɐleːgən
   en: "to set out, to state"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_erweisen
   de: "sich erweisen"
+  ipa: zɪç ɛɐˈvaɪzən
   en: "to prove to be, to turn out"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_ergeben_aus
   de: "sich ergeben aus"
+  ipa: zɪç ɛʁˈgeːbən aʊs
   en: "to result from, to follow from"
   pos: verb
   tags: ["verbs"]
 
 - id: de_nach_sich_ziehen
   de: "nach sich ziehen"
+  ipa: naːx zɪç ˈtsiːən
   en: "to bring about, to entail"
   pos: verb
   tags: ["verbs"]
 
 - id: de_hervorrufen
   de: "hervorrufen"
+  ipa: hɛʁˈfoːʁuːfən
   en: "to arouse, to provoke"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verschaerfen
   de: "verschärfen"
+  ipa: fɛʁˈʃɛʁfən
   en: "to sharpen, to intensify"
   pos: verb
   tags: ["verbs"]
 
 - id: de_abmildern
   de: "abmildern"
+  ipa: ˈapmɪldɐn
   en: "to soften, to mitigate"
   pos: verb
   tags: ["verbs"]
 
 - id: de_infrage_stellen
   de: "infrage stellen"
+  ipa: ɪnˈfʁaːgə ˈʃtɛlən
   en: "to call into question"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verdeutlichen
   de: "verdeutlichen"
+  ipa: fɛɐˈdɔʏtlɪçən
   en: "to make clear, to highlight"
   pos: verb
   tags: ["verbs"]
 
 - id: de_stellung_nehmen
   de: "Stellung nehmen"
+  ipa: ˈʃtɛlʊŋ ˈneːmən
   en: "to take a stand"
   pos: verb
   tags: ["verbs"]
 
 - id: de_den_ausschlag_geben
   de: "den Ausschlag geben"
+  ipa: den ˈaʊsʃlaːk ˈgeːbəm
   en: "to tip the balance, to settle"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vereinbaren
   de: "vereinbaren"
+  ipa: fɛʁˈaɪnbaːʁən
   en: "to reconcile, to combine"
   pos: verb
   tags: ["verbs"]
 
 - id: de_befuerworten
   de: "befürworten"
+  ipa: bəˈfyːɐvɔʁtən
   en: "to advocate, to recommend"
   pos: verb
   tags: ["verbs"]

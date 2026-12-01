@@ -1,5 +1,6 @@
 - id: de_konzern
   de: "der Konzern"
+  ipa: deːɐ kɔnˈtsɛʁn
   en: "group, corporation"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_branche
   de: "die Branche"
+  ipa: diː ˈbʁɔŋʃə
   en: "sector, industry"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_gewinn
   de: "der Gewinn"
+  ipa: deːɐ gəˈvɪn
   en: "profit"
   gender: m
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_anstieg
   de: "der Anstieg"
+  ipa: deːɐ ˈanʃtiːk
   en: "rise, increase"
   gender: m
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_rueckgang
   de: "der Rückgang"
+  ipa: deːɐ ˈʁʏkgaŋ
   en: "fall, decrease"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_umsatz
   de: "der Umsatz"
+  ipa: deːɐ ˈʊmzats
   en: "sales, turnover"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_kennzahl
   de: "die Kennzahl"
+  ipa: diː ˈkɛntsaːl
   en: "(key) figure, indicator"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_quote
   de: "die Quote"
+  ipa: diː ˈkʋoːtə
   en: "rate (e.g. unemployment rate)"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_wert
   de: "der Wert"
+  ipa: deːɐ veːɐt
   en: "value"
   gender: m
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_bericht
   de: "der Bericht"
+  ipa: deːɐ bəˈʁɪçt
   en: "report"
   gender: m
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_herstellung
   de: "die Herstellung"
+  ipa: diː ˈhɛɐʃtɛlʊŋ
   en: "production, manufacturing"
   gender: f
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_unternehmensgruppe
   de: "die Unternehmensgruppe"
+  ipa: diː ʊntɐˈneːmənsgʁʊpə
   en: "group (of companies)"
   gender: f
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_anteil
   de: "der Anteil"
+  ipa: deːɐ ˈantaɪl
   en: "share, portion"
   gender: m
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_mitgliedstaat
   de: "der Mitgliedstaat"
+  ipa: deːɐ ˈmɪtgliːtʃtaːt
   en: "member state (country)"
   gender: m
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_weltmarkt
   de: "der Weltmarkt"
+  ipa: deːɐ ˈvɛltmaʁkt
   en: "world market"
   gender: m
   pos: noun
@@ -105,6 +120,7 @@
 
 - id: de_lage
   de: "die Lage"
+  ipa: diː ˈlaːgə
   en: "situation, position"
   gender: f
   pos: noun
@@ -112,6 +128,7 @@
 
 - id: de_streitfrage
   de: "die Streitfrage"
+  ipa: diː ˈʃtʁaɪtfʁaːgə
   en: "(disputed) question, issue"
   gender: f
   pos: noun
@@ -119,6 +136,7 @@
 
 - id: de_fallbeispiel
   de: "das Fallbeispiel"
+  ipa: das ˈfalbaɪʃpiːl
   en: "case study, example"
   gender: n
   pos: noun
@@ -126,6 +144,7 @@
 
 - id: de_auswirkung
   de: "die Auswirkung"
+  ipa: diː ˈaʊsvɪʁkʊŋ
   en: "effect, impact"
   gender: f
   pos: noun
@@ -133,6 +152,7 @@
 
 - id: de_einzelfall
   de: "der Einzelfall"
+  ipa: deːɐ ˈaɪntsəlfal
   en: "individual case"
   gender: m
   pos: noun
@@ -140,6 +160,7 @@
 
 - id: de_begriff
   de: "der Begriff"
+  ipa: deːɐ bəˈgʁɪf
   en: "term, concept"
   gender: m
   pos: noun
@@ -147,6 +168,7 @@
 
 - id: de_beginn
   de: "der Beginn"
+  ipa: deːɐ bəˈgɪn
   en: "beginning, start"
   gender: m
   pos: noun
@@ -154,6 +176,7 @@
 
 - id: de_beweggrund
   de: "der Beweggrund"
+  ipa: deːɐ bəˈveːkgʁʊnt
   en: "motive, reason"
   gender: m
   pos: noun
@@ -161,6 +184,7 @@
 
 - id: de_anzahl
   de: "die Anzahl"
+  ipa: diː ˈantsaːl
   en: "number, quantity"
   gender: f
   pos: noun
@@ -168,6 +192,7 @@
 
 - id: de_schlusspunkt
   de: "der Schlusspunkt"
+  ipa: deːɐ ˈʃlʊspʊŋkt
   en: "end, end point"
   gender: m
   pos: noun
@@ -175,6 +200,7 @@
 
 - id: de_aktie
   de: "die Aktie"
+  ipa: diː ˈaktsiə
   en: "share (stock)"
   gender: f
   pos: noun
@@ -182,6 +208,7 @@
 
 - id: de_produktqualitaet
   de: "die Produktqualität"
+  ipa: diː pʁoˈdʊktkʋalitɛːt
   en: "(product) quality"
   gender: f
   pos: noun
@@ -189,6 +216,7 @@
 
 - id: de_zeitpunkt
   de: "der Zeitpunkt"
+  ipa: deːɐ ˈtsaɪtpʊŋkt
   en: "moment, point in time"
   gender: m
   pos: noun
@@ -196,6 +224,7 @@
 
 - id: de_dienstleistung
   de: "die Dienstleistung"
+  ipa: diː ˈdiːnstlaɪstʊŋ
   en: "service"
   gender: f
   pos: noun
@@ -203,24 +232,28 @@
 
 - id: de_wirtschaftlich
   de: "wirtschaftlich"
+  ipa: ˈvɪʁtʃaftlɪç
   en: "economic"
   pos: adjective
   tags: ["news"]
 
 - id: de_politisch
   de: "politisch"
+  ipa: poˈliːtɪʃ
   en: "political"
   pos: adjective
   tags: ["news"]
 
 - id: de_insbesondere
   de: "insbesondere"
+  ipa: ɪnsbəˈzɔndəʁə
   en: "notably, in particular"
   pos: adverb
   tags: ["news"]
 
 - id: de_gleichwohl
   de: "gleichwohl"
+  ipa: glaɪçˈvoːl
   en: "however, nevertheless"
   pos: adverb
   tags: ["news"]

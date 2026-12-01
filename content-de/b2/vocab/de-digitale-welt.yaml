@@ -1,5 +1,6 @@
 - id: de_maschinelles_lernen
   de: "das maschinelle Lernen"
+  ipa: das maʃiˈnɛlə ˈlɛʁnən
   en: "machine learning"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_verzerrung
   de: "die Verzerrung"
+  ipa: diː fɛɐˈtsɛʁʊŋ
   en: "bias, distortion"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_anonymisierung
   de: "die Anonymisierung"
+  ipa: diː anonymiˈziːʁʊŋ
   en: "anonymisation"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_verschluesselung
   de: "die Verschlüsselung"
+  ipa: diː fɛɐˈʃlʏsəlʊŋ
   en: "encryption"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_digitale_souveraenitaet
   de: "die digitale Souveränität"
+  ipa: diː digiˈtaːlə zuvəʁɛniˈtɛːt
   en: "digital sovereignty"
   gender: f
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_geplante_obsoleszenz
   de: "die geplante Obsoleszenz"
+  ipa: diː gəˈplantə ɔpzolɛsˈtsɛnts
   en: "planned obsolescence"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_interoperabilitaet
   de: "die Interoperabilität"
+  ipa: diː ɪntɐopəʁabiliˈtɛːt
   en: "interoperability"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_einfuehrung
   de: "die Einführung"
+  ipa: diː ˈaɪnfyːʁʊŋ
   en: "rollout, introduction"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_prototyp
   de: "der Prototyp"
+  ipa: deːɐ ˈpʁoːtotyːp
   en: "prototype"
   gender: m
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_patent
   de: "das Patent"
+  ipa: das paˈtɛnt
   en: "patent"
   gender: n
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_open_source_software
   de: "die Open-Source-Software"
+  ipa: diː ˈoːpənsɔːɐssɔftvɛːɐ
   en: "open-source software"
   gender: f
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_digitale_kluft
   de: "die digitale Kluft"
+  ipa: diː digiˈtaːlə klʊft
   en: "digital divide"
   gender: f
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_digitale_spur
   de: "die digitale Spur"
+  ipa: diː digiˈtaːlə ʃpuːɐ
   en: "digital footprint"
   gender: f
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_boom
   de: "der Boom"
+  ipa: deːɐ buːm
   en: "boom, rapid growth"
   gender: m
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_inhaltsmoderation
   de: "die Inhaltsmoderation"
+  ipa: diː ˈɪnhaltsmodəʁatsjoːn
   en: "content moderation"
   gender: f
   pos: noun
@@ -105,6 +120,7 @@
 
 - id: de_staendige_erreichbarkeit
   de: "die ständige Erreichbarkeit"
+  ipa: diː ˈʃtɛndɪgə ɛɐˈʁaɪçbaːɐkaɪt
   en: "being always reachable, hyperconnectivity"
   gender: f
   pos: noun
@@ -112,6 +128,7 @@
 
 - id: de_cloud_computing
   de: "das Cloud-Computing"
+  ipa: das ˈklaʊtkɔmpjuːtɪŋ
   en: "cloud computing"
   gender: n
   pos: noun
@@ -119,6 +136,7 @@
 
 - id: de_datenauswertung
   de: "die Datenauswertung"
+  ipa: diː ˈdaːtənaʊsveːɐtʊŋ
   en: "data analysis, data exploitation"
   gender: f
   pos: noun
@@ -126,6 +144,7 @@
 
 - id: de_transparenz
   de: "die Transparenz"
+  ipa: diː tʁanspaˈʁɛnts
   en: "transparency"
   gender: f
   pos: noun
@@ -133,6 +152,7 @@
 
 - id: de_wachsamkeit
   de: "die Wachsamkeit"
+  ipa: diː ˈvaxzaːmkaɪt
   en: "watchfulness, vigilance"
   gender: f
   pos: noun

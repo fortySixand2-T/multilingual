@@ -1,13 +1,16 @@
 - id: de_aktionaer
   de: "der Aktionär"
+  ipa: deːɐ aktsioˈnɛːɐ
   en: "shareholder"
   gender: mf
   fem: "die Aktionärin"
+  fem_ipa: diː aktsjoˈnɛːʁɪn
   pos: noun
   tags: ["business"]
 
 - id: de_unternehmensfuehrung
   de: "die Unternehmensführung"
+  ipa: diː ʊntɐˈneːmənsfyːʁʊŋ
   en: "(corporate) governance, management"
   gender: f
   pos: noun
@@ -15,6 +18,7 @@
 
 - id: de_strategie
   de: "die Strategie"
+  ipa: diː ʃtʁateˈgiː
   en: "strategy"
   gender: f
   pos: noun
@@ -22,6 +26,7 @@
 
 - id: de_fusion
   de: "die Fusion"
+  ipa: diː fuˈzioːn
   en: "merger"
   gender: f
   pos: noun
@@ -29,6 +34,7 @@
 
 - id: de_uebernahme
   de: "die Übernahme"
+  ipa: diː ˈyːbɐnaːmə
   en: "takeover, acquisition"
   gender: f
   pos: noun
@@ -36,6 +42,7 @@
 
 - id: de_tochtergesellschaft
   de: "die Tochtergesellschaft"
+  ipa: diː ˈtɔxtɐgəzɛlʃaft
   en: "subsidiary"
   gender: f
   pos: noun
@@ -43,6 +50,7 @@
 
 - id: de_outsourcing
   de: "das Outsourcing"
+  ipa: das ˈaʊtsɔːsɪŋ
   en: "outsourcing"
   gender: n
   pos: noun
@@ -50,6 +58,7 @@
 
 - id: de_lieferkette
   de: "die Lieferkette"
+  ipa: diː ˈliːfɐkɛtə
   en: "supply chain"
   gender: f
   pos: noun
@@ -57,6 +66,7 @@
 
 - id: de_gewinnspanne
   de: "die Gewinnspanne"
+  ipa: diː gəˈvɪnspanə
   en: "(profit) margin"
   gender: f
   pos: noun
@@ -64,6 +74,7 @@
 
 - id: de_liquiditaet
   de: "die Liquidität"
+  ipa: diː likvidiˈtɛːt
   en: "cash flow, liquidity"
   gender: f
   pos: noun
@@ -71,6 +82,7 @@
 
 - id: de_finanzierungsrunde
   de: "die Finanzierungsrunde"
+  ipa: diː finanˈtsiːʁʊŋsʁʊndə
   en: "funding round"
   gender: f
   pos: noun
@@ -78,6 +90,7 @@
 
 - id: de_start_up
   de: "das Start-up"
+  ipa: das ˈstaːɐtap
   en: "start-up"
   gender: n
   pos: noun
@@ -85,6 +98,7 @@
 
 - id: de_vermoegenswert
   de: "der Vermögenswert"
+  ipa: deːɐ fɛʁˈmøːgənsveːɐt
   en: "asset"
   gender: m
   pos: noun
@@ -92,6 +106,7 @@
 
 - id: de_verbindlichkeit
   de: "die Verbindlichkeit"
+  ipa: diː fɛɐˈbɪntlɪçkaɪt
   en: "liability"
   gender: f
   pos: noun
@@ -99,6 +114,7 @@
 
 - id: de_wirtschaftspruefung
   de: "die Wirtschaftsprüfung"
+  ipa: diː ˈvɪʁtʃaftspʁyːfʊŋ
   en: "audit"
   gender: f
   pos: noun
@@ -106,6 +122,7 @@
 
 - id: de_compliance
   de: "die Compliance"
+  ipa: diː kɔmˈplaɪəns
   en: "compliance"
   gender: f
   pos: noun
@@ -113,6 +130,7 @@
 
 - id: de_umstrukturierung
   de: "die Umstrukturierung"
+  ipa: diː ˈʊmʃtʁʊktuʁiːʁʊŋ
   en: "restructuring"
   gender: f
   pos: noun
@@ -120,6 +138,7 @@
 
 - id: de_expansion
   de: "die Expansion"
+  ipa: diː ɛkspanˈzioːn
   en: "expansion"
   gender: f
   pos: noun
@@ -127,6 +146,7 @@
 
 - id: de_marktanteil
   de: "der Marktanteil"
+  ipa: deːɐ ˈmaʁktantaɪl
   en: "market share"
   gender: m
   pos: noun
@@ -134,6 +154,7 @@
 
 - id: de_positionierung
   de: "die Positionierung"
+  ipa: diː pozitsjoˈniːʁʊŋ
   en: "positioning"
   gender: f
   pos: noun

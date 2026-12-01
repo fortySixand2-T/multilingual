@@ -1,5 +1,6 @@
 - id: de_globalisierung
   de: "die Globalisierung"
+  ipa: diː globaliˈziːʁʊŋ
   en: "globalisation"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_wachstum
   de: "das Wachstum"
+  ipa: das ˈvakstuːm
   en: "(economic) growth"
   gender: n
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_ungleichheit
   de: "die Ungleichheit"
+  ipa: diː ˈʊnglaɪçhaɪt
   en: "inequality"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_wettbewerb
   de: "der Wettbewerb"
+  ipa: deːɐ ˈvɛtbəvɛʁp
   en: "competition"
   gender: m
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_prekaere_beschaeftigung
   de: "die prekäre Beschäftigung"
+  ipa: diː pʁeˈkɛːʁə bəˈʃɛftɪgʊŋ
   en: "precarious employment"
   gender: f
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_handel
   de: "der Handel"
+  ipa: deːɐ ˈhandəl
   en: "trade, commerce"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_investition
   de: "die Investition"
+  ipa: diː ɪnvɛstiˈtsioːn
   en: "investment"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_reichtum
   de: "der Reichtum"
+  ipa: deːɐ ˈʁaɪçtuːm
   en: "wealth"
   gender: m
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_armut
   de: "die Armut"
+  ipa: diː ˈaʁmuːt
   en: "poverty"
   gender: f
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_weltkonzern
   de: "der Weltkonzern"
+  ipa: deːɐ ˈvɛltkɔntsɛʁn
   en: "multinational (company)"
   gender: m
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_standortverlagerung
   de: "die Standortverlagerung"
+  ipa: diː ˈʃtantɔʁtfɛɐlaːgəʁʊŋ
   en: "offshoring, relocation"
   gender: f
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_inflation
   de: "die Inflation"
+  ipa: diː ɪnflaˈtsioːn
   en: "inflation"
   gender: f
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_ueberschuldung
   de: "die Überschuldung"
+  ipa: diː yːbɐˈʃʊldʊŋ
   en: "over-indebtedness"
   gender: f
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_rentabilitaet
   de: "die Rentabilität"
+  ipa: diː ʁɛntabiliˈtɛːt
   en: "profitability"
   gender: f
   pos: noun
@@ -98,12 +112,14 @@
 
 - id: de_arbeitskraefte
   de: "die Arbeitskräfte"
+  ipa: diː ˈaʁbaɪtskʁɛftə
   en: "workforce, labour (plural)"
   pos: noun
   tags: ["economy"]
 
 - id: de_export
   de: "der Export"
+  ipa: deːɐ ɛksˈpɔʁt
   en: "export"
   gender: m
   pos: noun
@@ -111,6 +127,7 @@
 
 - id: de_import
   de: "der Import"
+  ipa: deːɐ ɪmˈpɔʁt
   en: "import"
   gender: m
   pos: noun
@@ -118,6 +135,7 @@
 
 - id: de_profit
   de: "der Profit"
+  ipa: deːɐ pʁoˈfiːt
   en: "profit"
   gender: m
   pos: noun
@@ -125,6 +143,7 @@
 
 - id: de_rezession
   de: "die Rezession"
+  ipa: diː ʁetsɛˈsioːn
   en: "recession"
   gender: f
   pos: noun
@@ -132,6 +151,7 @@
 
 - id: de_aufschwung
   de: "der Aufschwung"
+  ipa: deːɐ ˈaʊfʃvʊŋ
   en: "(economic) upturn, recovery"
   gender: m
   pos: noun
@@ -139,6 +159,7 @@
 
 - id: de_sparpolitik
   de: "die Sparpolitik"
+  ipa: diː ˈʃpaːɐpolitiːk
   en: "austerity"
   gender: f
   pos: noun
@@ -146,6 +167,7 @@
 
 - id: de_defizit
   de: "das Defizit"
+  ipa: das ˈdeːfitsiːt
   en: "deficit"
   gender: n
   pos: noun
@@ -153,6 +175,7 @@
 
 - id: de_ueberschuss
   de: "der Überschuss"
+  ipa: deːɐ ˈyːbɐʃʊs
   en: "surplus"
   gender: m
   pos: noun
@@ -160,6 +183,7 @@
 
 - id: de_staatsverschuldung
   de: "die Staatsverschuldung"
+  ipa: diː ˈʃtaːtsfɛɐʃʊldʊŋ
   en: "public debt"
   gender: f
   pos: noun
@@ -167,6 +191,7 @@
 
 - id: de_bruttoinlandsprodukt
   de: "das Bruttoinlandsprodukt"
+  ipa: das bʁʊtoˈɪnlantspʁodʊkt
   en: "GDP"
   gender: n
   pos: noun
@@ -174,6 +199,7 @@
 
 - id: de_versorgung
   de: "die Versorgung"
+  ipa: diː fɛɐˈzɔʁgʊŋ
   en: "supply"
   gender: f
   pos: noun
@@ -181,6 +207,7 @@
 
 - id: de_spekulation
   de: "die Spekulation"
+  ipa: diː ʃpekulaˈtsjoːn
   en: "speculation"
   gender: f
   pos: noun
@@ -188,6 +215,7 @@
 
 - id: de_immobilienblase
   de: "die Immobilienblase"
+  ipa: diː ɪmoˈbiːliənblaːzə
   en: "housing bubble"
   gender: f
   pos: noun
@@ -195,6 +223,7 @@
 
 - id: de_leitzins
   de: "der Leitzins"
+  ipa: deːɐ ˈlaɪttsɪns
   en: "key interest rate"
   gender: m
   pos: noun
@@ -202,6 +231,7 @@
 
 - id: de_zentralbank
   de: "die Zentralbank"
+  ipa: diː tsɛnˈtʁaːlbaŋk
   en: "central bank"
   gender: f
   pos: noun
@@ -209,6 +239,7 @@
 
 - id: de_subvention
   de: "die Subvention"
+  ipa: diː zʊpvɛnˈtsjoːn
   en: "subsidy"
   gender: f
   pos: noun
@@ -216,6 +247,7 @@
 
 - id: de_protektionismus
   de: "der Protektionismus"
+  ipa: deːɐ pʁotɛktsioˈnɪsmʊs
   en: "protectionism"
   gender: m
   pos: noun
@@ -223,6 +255,7 @@
 
 - id: de_freihandel
   de: "der Freihandel"
+  ipa: deːɐ ˈfʁaɪhandəl
   en: "free trade"
   gender: m
   pos: noun
@@ -230,6 +263,7 @@
 
 - id: de_strafzoll
   de: "der Strafzoll"
+  ipa: deːɐ ˈʃtʁaːftsɔl
   en: "(punitive) tariff"
   gender: m
   pos: noun
@@ -237,6 +271,7 @@
 
 - id: de_monopol
   de: "das Monopol"
+  ipa: das monoˈpoːl
   en: "monopoly"
   gender: n
   pos: noun

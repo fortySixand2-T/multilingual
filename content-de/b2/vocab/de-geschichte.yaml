@@ -1,5 +1,6 @@
 - id: de_kolonialisierung
   de: "die Kolonialisierung"
+  ipa: diː kolonialiˈziːʁʊŋ
   en: "colonisation"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_entkolonialisierung
   de: "die Entkolonialisierung"
+  ipa: diː ɛntkolonialiˈziːʁʊŋ
   en: "decolonisation"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_revolution
   de: "die Revolution"
+  ipa: diː ʁevoluˈtsioːn
   en: "revolution"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_eroberung
   de: "die Eroberung"
+  ipa: diː ɛɐˈoːbəʁʊŋ
   en: "conquest"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_abkommen
   de: "das Abkommen"
+  ipa: das ˈapkɔmən
   en: "treaty, agreement"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_volksentscheid
   de: "der Volksentscheid"
+  ipa: deːɐ ˈfɔlksɛntʃaɪt
   en: "referendum"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_monarchie
   de: "die Monarchie"
+  ipa: diː monaʁˈçiː
   en: "monarchy"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_republik
   de: "die Republik"
+  ipa: diː ʁepuˈbliːk
   en: "republic"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_kaiserreich
   de: "das Kaiserreich"
+  ipa: das ˈkaɪzɐʁaɪç
   en: "empire"
   gender: n
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_jahrtausend
   de: "das Jahrtausend"
+  ipa: das jaːɐˈtaʊzənt
   en: "millennium"
   gender: n
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_epoche
   de: "die Epoche"
+  ipa: diː eˈpɔxə
   en: "era, epoch"
   gender: f
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_ueberbleibsel
   de: "das Überbleibsel"
+  ipa: das ˈyːbɐblaɪpsəl
   en: "remains, relic"
   gender: n
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_archiv
   de: "das Archiv"
+  ipa: das aʁˈçiːf
   en: "archive"
   gender: n
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_gedenken
   de: "das Gedenken"
+  ipa: das gəˈdɛŋkən
   en: "commemoration, remembrance"
   gender: n
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_erinnerungskultur
   de: "die Erinnerungskultur"
+  ipa: diː ɛɐˈʁɪnəʁʊŋskʊltuːɐ
   en: "culture of remembrance, collective memory"
   gender: f
   pos: noun
@@ -105,14 +120,17 @@
 
 - id: de_vorfahr
   de: "der Vorfahr"
+  ipa: deːɐ ˈfoːɐfaːɐ
   en: "ancestor"
   gender: mf
   fem: "die Vorfahrin"
+  fem_ipa: diː ˈfoːɐfaːʁɪn
   pos: noun
   tags: ["history"]
 
 - id: de_zeitleiste
   de: "die Zeitleiste"
+  ipa: diː ˈtsaɪtlaɪstə
   en: "timeline"
   gender: f
   pos: noun
@@ -120,6 +138,7 @@
 
 - id: de_geschichtsbild
   de: "das Geschichtsbild"
+  ipa: das gəˈʃɪçtsbɪlt
   en: "view of history, national narrative"
   gender: n
   pos: noun
@@ -127,6 +146,7 @@
 
 - id: de_geschichtsrevisionismus
   de: "der Geschichtsrevisionismus"
+  ipa: deːɐ gəˈʃɪçtsʁevizionɪsmʊs
   en: "historical revisionism"
   gender: m
   pos: noun
@@ -134,8 +154,10 @@
 
 - id: de_ureinwohner
   de: "der Ureinwohner"
+  ipa: deːɐ ˈuːɐaɪnvoːnɐ
   en: "Indigenous person"
   gender: mf
   fem: "die Ureinwohnerin"
+  fem_ipa: diː ˈuːɐaɪnvoːnəʁɪn
   pos: noun
   tags: ["history"]

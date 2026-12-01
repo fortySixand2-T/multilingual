@@ -1,5 +1,6 @@
 - id: de_engagement
   de: "das Engagement"
+  ipa: das ãgaʒəˈmãː
   en: "commitment, involvement"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_manipulation
   de: "die Manipulation"
+  ipa: diː manipulaˈtsjoːn
   en: "manipulation"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_vielfalt
   de: "die Vielfalt"
+  ipa: diː ˈfiːlfalt
   en: "diversity"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_kontroverse
   de: "die Kontroverse"
+  ipa: diː kɔntʁoˈvɛʁzə
   en: "controversy"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_meinungsfreiheit
   de: "die Meinungsfreiheit"
+  ipa: diː ˈmaɪnʊŋsfʁaɪhaɪt
   en: "freedom of expression"
   gender: f
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_gemeinsinn
   de: "der Gemeinsinn"
+  ipa: deːɐ gəˈmaɪnzɪn
   en: "civic-mindedness, public spirit"
   gender: m
   pos: noun
@@ -42,14 +48,17 @@
 
 - id: de_aktivist
   de: "der Aktivist"
+  ipa: deːɐ aktiˈvɪst
   en: "activist"
   gender: mf
   fem: "die Aktivistin"
+  fem_ipa: diː aktiˈvɪstɪn
   pos: noun
   tags: ["society"]
 
 - id: de_demonstration
   de: "die Demonstration"
+  ipa: diː demɔnstʁaˈtsioːn
   en: "demonstration, protest"
   gender: f
   pos: noun
@@ -57,6 +66,7 @@
 
 - id: de_oeffentliche_meinung
   de: "die öffentliche Meinung"
+  ipa: diː ˈœfəntlɪçə ˈmaɪnʊŋ
   en: "public opinion"
   gender: f
   pos: noun
@@ -64,20 +74,24 @@
 
 - id: de_medien
   de: "die Medien"
+  ipa: diː ˈmeːdiən
   en: "the media (plural)"
   pos: noun
   tags: ["society"]
 
 - id: de_influencer
   de: "der Influencer"
+  ipa: deːɐ ˈɪnfluɛnsɐ
   en: "influencer"
   gender: mf
   fem: "die Influencerin"
+  fem_ipa: diː ˈɪnfluənsəʁɪn
   pos: noun
   tags: ["society"]
 
 - id: de_toleranz
   de: "die Toleranz"
+  ipa: diː toləˈʁants
   en: "tolerance"
   gender: f
   pos: noun
@@ -85,6 +99,7 @@
 
 - id: de_diskriminierung
   de: "die Diskriminierung"
+  ipa: diː dɪskʁimiˈniːʁʊŋ
   en: "discrimination"
   gender: f
   pos: noun
@@ -92,6 +107,7 @@
 
 - id: de_nachbarschaftshilfe
   de: "die Nachbarschaftshilfe"
+  ipa: diː ˈnaxbaːɐʃaftshɪlfə
   en: "mutual aid (between neighbours)"
   gender: f
   pos: noun
@@ -99,6 +115,7 @@
 
 - id: de_soziale_spaltung
   de: "die soziale Spaltung"
+  ipa: diː zoˈtsjaːlə ˈʃpaltʊŋ
   en: "social divide"
   gender: f
   pos: noun
@@ -106,6 +123,7 @@
 
 - id: de_mobilisierung
   de: "die Mobilisierung"
+  ipa: diː mobiliˈziːʁʊŋ
   en: "mobilisation"
   gender: f
   pos: noun
@@ -113,6 +131,7 @@
 
 - id: de_forderung
   de: "die Forderung"
+  ipa: diː ˈfɔʁdəʁʊŋ
   en: "demand, claim"
   gender: f
   pos: noun
@@ -120,6 +139,7 @@
 
 - id: de_erfahrungsbericht
   de: "der Erfahrungsbericht"
+  ipa: deːɐ ɛɐˈfaːʁʊŋsbəʁɪçt
   en: "testimony, first-hand account"
   gender: m
   pos: noun
@@ -127,6 +147,7 @@
 
 - id: de_zusammenhalt
   de: "der Zusammenhalt"
+  ipa: deːɐ tsuˈzamənhalt
   en: "(social) cohesion"
   gender: m
   pos: noun
@@ -134,6 +155,7 @@
 
 - id: de_miteinander
   de: "das Miteinander"
+  ipa: das mɪtaɪˈnandɐ
   en: "living together, togetherness"
   gender: n
   pos: noun
@@ -141,6 +163,7 @@
 
 - id: de_inklusion
   de: "die Inklusion"
+  ipa: diː ɪnkluˈzioːn
   en: "inclusion"
   gender: f
   pos: noun
@@ -148,6 +171,7 @@
 
 - id: de_ausgrenzung
   de: "die Ausgrenzung"
+  ipa: diː ˈaʊsgʁɛntsʊŋ
   en: "exclusion"
   gender: f
   pos: noun
@@ -155,6 +179,7 @@
 
 - id: de_marginalisierung
   de: "die Marginalisierung"
+  ipa: diː maʁginaliˈziːʁʊŋ
   en: "marginalisation"
   gender: f
   pos: noun
@@ -162,6 +187,7 @@
 
 - id: de_obdachlosigkeit
   de: "die Obdachlosigkeit"
+  ipa: diː ˈɔpdaxloːzɪçkaɪt
   en: "homelessness"
   gender: f
   pos: noun
@@ -169,6 +195,7 @@
 
 - id: de_lebensmittelausgabe
   de: "die Lebensmittelausgabe"
+  ipa: diː ˈleːbənsmɪtəlaʊsgaːbə
   en: "food bank (distribution point)"
   gender: f
   pos: noun
@@ -176,6 +203,7 @@
 
 - id: de_ehrenamt
   de: "das Ehrenamt"
+  ipa: das ˈeːʁənamt
   en: "volunteering, voluntary post"
   gender: n
   pos: noun
@@ -183,6 +211,7 @@
 
 - id: de_gemeinnuetziger_verein
   de: "der gemeinnützige Verein"
+  ipa: deːɐ gəˈmaɪnnʏtsɪgə fɛˈʁaɪn
   en: "community (non-profit) organisation"
   gender: m
   pos: noun
@@ -190,6 +219,7 @@
 
 - id: de_soziales_netz
   de: "das soziale Netz"
+  ipa: das zoˈtsjaːlə nɛts
   en: "social safety net"
   gender: n
   pos: noun
@@ -197,6 +227,7 @@
 
 - id: de_sozialhilfe
   de: "die Sozialhilfe"
+  ipa: diː zoˈtsiaːlhɪlfə
   en: "welfare, social assistance"
   gender: f
   pos: noun
@@ -204,6 +235,7 @@
 
 - id: de_bezahlbarer_wohnraum
   de: "der bezahlbare Wohnraum"
+  ipa: deːɐ bəˈtsaːlbaːʁə ˈvoːnʁaʊm
   en: "affordable housing"
   gender: m
   pos: noun
@@ -211,6 +243,7 @@
 
 - id: de_generationenkonflikt
   de: "der Generationenkonflikt"
+  ipa: deːɐ genəʁaˈtsjoːnənkɔnflɪkt
   en: "generation gap"
   gender: m
   pos: noun
@@ -218,6 +251,7 @@
 
 - id: de_individualismus
   de: "der Individualismus"
+  ipa: deːɐ ɪndividuaˈlɪsmʊs
   en: "individualism"
   gender: m
   pos: noun
@@ -225,6 +259,7 @@
 
 - id: de_konsumgesellschaft
   de: "die Konsumgesellschaft"
+  ipa: diː kɔnˈzuːmgəzɛlʃaft
   en: "consumer society, consumerism"
   gender: f
   pos: noun
@@ -232,6 +267,7 @@
 
 - id: de_stigmatisierung
   de: "die Stigmatisierung"
+  ipa: diː ʃtɪgmatiˈziːʁʊŋ
   en: "stigmatisation"
   gender: f
   pos: noun
@@ -239,6 +275,7 @@
 
 - id: de_vorurteil
   de: "das Vorurteil"
+  ipa: das ˈfoːʁʊʁtaɪl
   en: "prejudice"
   gender: n
   pos: noun

@@ -1,5 +1,6 @@
 - id: de_berufsethik
   de: "die Berufsethik"
+  ipa: diː bəˈʁuːfseːtɪk
   en: "professional ethics"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_blattlinie
   de: "die Blattlinie"
+  ipa: diː ˈblatliːniə
   en: "editorial line"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_redaktion
   de: "die Redaktion"
+  ipa: diː ʁedakˈtsjoːn
   en: "newsroom, editorial team"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_titelseite
   de: "die Titelseite"
+  ipa: diː ˈtiːtəlzaɪtə
   en: "front page"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_leitartikel
   de: "der Leitartikel"
+  ipa: deːɐ ˈlaɪtaʁtiːkəl
   en: "editorial, leading article"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_kolumne
   de: "die Kolumne"
+  ipa: diː koˈlʊmnə
   en: "column"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_recherche
   de: "die Recherche"
+  ipa: diː ʁeˈʃɛʁʃə
   en: "investigation, research"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_faktencheck
   de: "der Faktencheck"
+  ipa: deːɐ ˈfaktəntʃɛk
   en: "fact-check"
   gender: m
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_sensationsgier
   de: "die Sensationsgier"
+  ipa: diː zɛnzaˈtsjoːnsgiːɐ
   en: "sensationalism"
   gender: f
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_berichterstattung
   de: "die Berichterstattung"
+  ipa: diː bəˈʁɪçtɛɐʃtatʊŋ
   en: "coverage, reporting"
   gender: f
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_medienecho
   de: "das Medienecho"
+  ipa: das ˈmeːdiənɛço
   en: "press coverage, media response"
   gender: n
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_meinungsvielfalt
   de: "die Meinungsvielfalt"
+  ipa: diː ˈmaɪnʊŋsfiːlfalt
   en: "pluralism, diversity of opinion"
   gender: f
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_unabhaengigkeit
   de: "die Unabhängigkeit"
+  ipa: diː ˈʊnaphɛŋɪçkaɪt
   en: "independence"
   gender: f
   pos: noun
@@ -91,14 +104,17 @@
 
 - id: de_abonnent
   de: "der Abonnent"
+  ipa: deːɐ aboˈnɛnt
   en: "subscriber"
   gender: mf
   fem: "die Abonnentin"
+  fem_ipa: diː aboˈnɛntɪn
   pos: noun
   tags: ["media"]
 
 - id: de_reichweite
   de: "die Reichweite"
+  ipa: diː ˈʁaɪçvaɪtə
   en: "reach, audience figures"
   gender: f
   pos: noun
@@ -106,6 +122,7 @@
 
 - id: de_viralitaet
   de: "die Viralität"
+  ipa: diː viʁaliˈtɛːt
   en: "virality"
   gender: f
   pos: noun
@@ -113,6 +130,7 @@
 
 - id: de_polarisierung
   de: "die Polarisierung"
+  ipa: diː polaʁiˈziːʁʊŋ
   en: "polarisation, divide"
   gender: f
   pos: noun
@@ -120,6 +138,7 @@
 
 - id: de_filterblase
   de: "die Filterblase"
+  ipa: diː ˈfɪltɐblaːzə
   en: "filter bubble"
   gender: f
   pos: noun
@@ -127,6 +146,7 @@
 
 - id: de_abgleich
   de: "der Abgleich"
+  ipa: deːɐ ˈapglaɪç
   en: "cross-check, comparison"
   gender: m
   pos: noun
@@ -134,6 +154,7 @@
 
 - id: de_glaubwuerdigkeit
   de: "die Glaubwürdigkeit"
+  ipa: diː ˈglaʊpvʏʁdɪçkaɪt
   en: "credibility"
   gender: f
   pos: noun

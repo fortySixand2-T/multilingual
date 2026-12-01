@@ -1188,3 +1188,5 @@
 - [2026-11-30] Created: content-de/b2/vocab/*.yaml (20 decks) — German B2 bank, 535 cards mirroring the French B2 decks
 - [2026-11-30] Created: content-de/b2/lessons/*.yaml (49 lessons) — de-<French id> lessons with the French exercise-type order, new-word counts and match_pairs sizes
 - [2026-11-30] Created: content-de/b2/path.yaml — 28 units de-b2.u1–u28 mirroring the French B2 path
+- [2026-11-30] Modified: content-de/b2/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 149 hand-checked B2 IPA entries (Latin/French stress, loans, -in feminines, mis-split compounds, garbled Wiktionary rows)

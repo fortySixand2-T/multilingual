@@ -1,5 +1,6 @@
 - id: de_kohleausstieg
   de: "der Kohleausstieg"
+  ipa: deːɐ ˈkoːləaʊsʃtiːk
   en: "coal phase-out (energy transition)"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_klimawandel
   de: "der Klimawandel"
+  ipa: deːɐ ˈkliːmavandəl
   en: "climate change"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_co2_fussabdruck
   de: "der CO2-Fußabdruck"
+  ipa: deːɐ tseːoːˈtsvaɪfuːsapdʁʊk
   en: "carbon footprint"
   gender: m
   pos: noun
@@ -21,12 +24,14 @@
 
 - id: de_erneuerbare_energien
   de: "die erneuerbaren Energien"
+  ipa: diː ɛɐˈnɔʏɐbaːʁən enɛʁˈgiːən
   en: "renewable energies (plural)"
   pos: noun
   tags: ["environment"]
 
 - id: de_zukunftsfaehigkeit
   de: "die Zukunftsfähigkeit"
+  ipa: diː ˈtsuːkʊnftsfɛːɪçkaɪt
   en: "sustainability, viability"
   gender: f
   pos: noun
@@ -34,6 +39,7 @@
 
 - id: de_abholzung
   de: "die Abholzung"
+  ipa: diː ˈaphɔltsʊŋ
   en: "deforestation"
   gender: f
   pos: noun
@@ -41,6 +47,7 @@
 
 - id: de_pestizid
   de: "das Pestizid"
+  ipa: das pɛstiˈtsiːt
   en: "pesticide"
   gender: n
   pos: noun
@@ -48,6 +55,7 @@
 
 - id: de_ueberkonsum
   de: "der Überkonsum"
+  ipa: deːɐ ˈyːbɐkɔnzuːm
   en: "overconsumption"
   gender: m
   pos: noun
@@ -55,6 +63,7 @@
 
 - id: de_ressourcenschonung
   de: "die Ressourcenschonung"
+  ipa: diː ʁeˈsʊʁsənʃoːnʊŋ
   en: "conserving resources, restraint"
   gender: f
   pos: noun
@@ -62,6 +71,7 @@
 
 - id: de_artensterben
   de: "das Artensterben"
+  ipa: das ˈaʁtənʃtɛʁbən
   en: "extinction of species"
   gender: n
   pos: noun
@@ -69,14 +79,17 @@
 
 - id: de_verursacher
   de: "der Verursacher"
+  ipa: deːɐ fɛʁˈuːɐzaxɐ
   en: "polluter, party responsible"
   gender: mf
   fem: "die Verursacherin"
+  fem_ipa: diː fɛɐˈuːɐzaxəʁɪn
   pos: noun
   tags: ["environment"]
 
 - id: de_aktivismus
   de: "der Aktivismus"
+  ipa: deːɐ aktiˈvɪsmʊs
   en: "activism"
   gender: m
   pos: noun
@@ -84,6 +97,7 @@
 
 - id: de_naturkatastrophe
   de: "die Naturkatastrophe"
+  ipa: diː naˈtuːɐkatastʁoːfə
   en: "natural disaster"
   gender: f
   pos: noun
@@ -91,6 +105,7 @@
 
 - id: de_duerre
   de: "die Dürre"
+  ipa: diː ˈdʏʁə
   en: "drought"
   gender: f
   pos: noun
@@ -98,6 +113,7 @@
 
 - id: de_ueberschwemmung
   de: "die Überschwemmung"
+  ipa: diː yːbɐˈʃvɛmʊŋ
   en: "flood"
   gender: f
   pos: noun
@@ -105,6 +121,7 @@
 
 - id: de_fahrgemeinschaft
   de: "die Fahrgemeinschaft"
+  ipa: diː ˈfaːɐgəmaɪnʃaft
   en: "carpool"
   gender: f
   pos: noun
@@ -112,6 +129,7 @@
 
 - id: de_kompostierung
   de: "die Kompostierung"
+  ipa: diː kɔmpɔsˈtiːʁʊŋ
   en: "composting"
   gender: f
   pos: noun
@@ -119,6 +137,7 @@
 
 - id: de_oekostrom
   de: "der Ökostrom"
+  ipa: deːɐ ˈøːkoʃtʁoːm
   en: "green electricity"
   gender: m
   pos: noun
@@ -126,6 +145,7 @@
 
 - id: de_treibhausgas
   de: "das Treibhausgas"
+  ipa: das ˈtʁaɪphaʊsgas
   en: "greenhouse gas"
   gender: n
   pos: noun
@@ -133,6 +153,7 @@
 
 - id: de_klimaneutralitaet
   de: "die Klimaneutralität"
+  ipa: diː ˈkliːmanɔʏtʁalitɛːt
   en: "carbon neutrality"
   gender: f
   pos: noun
@@ -140,6 +161,7 @@
 
 - id: de_eindaemmung
   de: "die Eindämmung"
+  ipa: diː ˈaɪndɛmʊŋ
   en: "mitigation, containment"
   gender: f
   pos: noun
@@ -147,6 +169,7 @@
 
 - id: de_trinkwasser
   de: "das Trinkwasser"
+  ipa: das ˈtʁɪŋkvasɐ
   en: "drinking water"
   gender: n
   pos: noun
@@ -154,6 +177,7 @@
 
 - id: de_einzugsgebiet
   de: "das Einzugsgebiet"
+  ipa: das ˈaɪntsuːksgəbiːt
   en: "catchment area, watershed"
   gender: n
   pos: noun
@@ -161,6 +185,7 @@
 
 - id: de_feuchtgebiet
   de: "das Feuchtgebiet"
+  ipa: das ˈfɔʏçtgəbiːt
   en: "wetland"
   gender: n
   pos: noun
@@ -168,6 +193,7 @@
 
 - id: de_schutzgebiet
   de: "das Schutzgebiet"
+  ipa: das ˈʃʊtsgəbiːt
   en: "protected area"
   gender: n
   pos: noun
@@ -175,6 +201,7 @@
 
 - id: de_aufforstung
   de: "die Aufforstung"
+  ipa: diː ˈaʊffɔʁstʊŋ
   en: "reforestation"
   gender: f
   pos: noun
@@ -182,6 +209,7 @@
 
 - id: de_fossiler_brennstoff
   de: "der fossile Brennstoff"
+  ipa: deːɐ fɔˈsiːlə ˈbʁɛnʃtɔf
   en: "fossil fuel"
   gender: m
   pos: noun
@@ -189,6 +217,7 @@
 
 - id: de_wasserkraft
   de: "die Wasserkraft"
+  ipa: diː ˈvasɐkʁaft
   en: "hydroelectric power"
   gender: f
   pos: noun
@@ -196,6 +225,7 @@
 
 - id: de_windrad
   de: "das Windrad"
+  ipa: das ˈvɪntʁat
   en: "wind turbine"
   gender: n
   pos: noun
@@ -203,6 +233,7 @@
 
 - id: de_erdwaerme
   de: "die Erdwärme"
+  ipa: diː ˈeːɐtvɛʁmə
   en: "geothermal energy"
   gender: f
   pos: noun
@@ -210,6 +241,7 @@
 
 - id: de_pfand
   de: "das Pfand"
+  ipa: das pfant
   en: "(bottle) deposit"
   gender: n
   pos: noun
@@ -217,6 +249,7 @@
 
 - id: de_muelldeponie
   de: "die Mülldeponie"
+  ipa: diː ˈmʏldeponiː
   en: "landfill"
   gender: f
   pos: noun
@@ -224,6 +257,7 @@
 
 - id: de_wiederverwertung
   de: "die Wiederverwertung"
+  ipa: diː ˈviːdɐfɛɐveːɐtʊŋ
   en: "recovery, reuse"
   gender: f
   pos: noun
@@ -231,6 +265,7 @@
 
 - id: de_hitzeinsel
   de: "die Hitzeinsel"
+  ipa: diː ˈhɪtsəɪnzəl
   en: "(urban) heat island"
   gender: f
   pos: noun
@@ -238,6 +273,7 @@
 
 - id: de_permafrost
   de: "der Permafrost"
+  ipa: deːɐ ˈpɛʁmafʁɔst
   en: "permafrost"
   gender: m
   pos: noun

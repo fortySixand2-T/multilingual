@@ -1,5 +1,6 @@
 - id: de_landwirtschaft
   de: "die Landwirtschaft"
+  ipa: diː ˈlantvɪʁtʃaft
   en: "agriculture"
   gender: f
   pos: noun
@@ -7,14 +8,17 @@
 
 - id: de_landwirt
   de: "der Landwirt"
+  ipa: deːɐ ˈlantvɪʁt
   en: "farmer"
   gender: mf
   fem: "die Landwirtin"
+  fem_ipa: diː ˈlantvɪʁtɪn
   pos: noun
   tags: ["food"]
 
 - id: de_tierhaltung
   de: "die Tierhaltung"
+  ipa: diː ˈtiːɐhaltʊŋ
   en: "livestock farming"
   gender: f
   pos: noun
@@ -22,6 +26,7 @@
 
 - id: de_ernte
   de: "die Ernte"
+  ipa: diː ˈɛʁntə
   en: "harvest"
   gender: f
   pos: noun
@@ -29,6 +34,7 @@
 
 - id: de_duenger
   de: "der Dünger"
+  ipa: deːɐ ˈdʏŋɐ
   en: "fertiliser"
   gender: m
   pos: noun
@@ -36,12 +42,14 @@
 
 - id: de_oekologisch
   de: "ökologisch"
+  ipa: økoˈloːgɪʃ
   en: "organic, ecological"
   pos: adjective
   tags: ["food"]
 
 - id: de_direktvermarktung
   de: "die Direktvermarktung"
+  ipa: diː diˈʁɛktfɛɐmaʁktʊŋ
   en: "direct selling (farm to consumer)"
   gender: f
   pos: noun
@@ -49,6 +57,7 @@
 
 - id: de_lebensmittelverschwendung
   de: "die Lebensmittelverschwendung"
+  ipa: diː ˈleːbənsmɪtəlfɛʁʃvɛndʊŋ
   en: "food waste"
   gender: f
   pos: noun
@@ -56,6 +65,7 @@
 
 - id: de_fastfood
   de: "das Fastfood"
+  ipa: das ˈfaːstfuːt
   en: "fast food, junk food"
   gender: n
   pos: noun
@@ -63,6 +73,7 @@
 
 - id: de_ernaehrungssouveraenitaet
   de: "die Ernährungssouveränität"
+  ipa: diː ɛɐˈnɛːʁʊŋszuvəʁɛnitɛːt
   en: "food sovereignty"
   gender: f
   pos: noun
@@ -70,6 +81,7 @@
 
 - id: de_herkunftsregion
   de: "die Herkunftsregion"
+  ipa: diː ˈheːɐkʊnftsʁegjoːn
   en: "region of origin"
   gender: f
   pos: noun
@@ -77,6 +89,7 @@
 
 - id: de_wertschoepfungskette
   de: "die Wertschöpfungskette"
+  ipa: diː ˈveːɐtʃœpfʊŋskɛtə
   en: "value chain, sector"
   gender: f
   pos: noun
@@ -84,6 +97,7 @@
 
 - id: de_viehbestand
   de: "der Viehbestand"
+  ipa: deːɐ ˈfiːbəʃtant
   en: "livestock, herd"
   gender: m
   pos: noun
@@ -91,6 +105,7 @@
 
 - id: de_saatgut
   de: "das Saatgut"
+  ipa: das ˈzaːtguːt
   en: "seed(s)"
   gender: n
   pos: noun
@@ -98,6 +113,7 @@
 
 - id: de_selbstversorgung
   de: "die Selbstversorgung"
+  ipa: diː ˈzɛlpstfɛɐzɔʁgʊŋ
   en: "self-sufficiency"
   gender: f
   pos: noun
@@ -105,6 +121,7 @@
 
 - id: de_kennzeichnung
   de: "die Kennzeichnung"
+  ipa: diː ˈkɛntsaɪçnʊŋ
   en: "labelling"
   gender: f
   pos: noun
@@ -112,14 +129,17 @@
 
 - id: de_erzeuger
   de: "der Erzeuger"
+  ipa: deːɐ ɛɐˈtsɔʏgɐ
   en: "producer"
   gender: mf
   fem: "die Erzeugerin"
+  fem_ipa: diː ɛɐˈtsɔʏgəʁɪn
   pos: noun
   tags: ["food"]
 
 - id: de_grundnahrungsmittel
   de: "das Grundnahrungsmittel"
+  ipa: das ˈgʁʊntnaːʁʊŋsmɪtəl
   en: "staple food, foodstuff"
   gender: n
   pos: noun

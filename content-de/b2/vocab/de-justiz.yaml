@@ -1,5 +1,6 @@
 - id: de_rechtsprechung
   de: "die Rechtsprechung"
+  ipa: diː ˈʁɛçtʃpʁɛçʊŋ
   en: "case law, administration of justice"
   gender: f
   pos: noun
@@ -7,14 +8,17 @@
 
 - id: de_staatsanwalt
   de: "der Staatsanwalt"
+  ipa: deːɐ ˈʃtaːtsanvalt
   en: "public prosecutor"
   gender: mf
   fem: "die Staatsanwältin"
+  fem_ipa: diː ˈʃtaːtsanvɛltɪn
   pos: noun
   tags: ["justice"]
 
 - id: de_prozess
   de: "der Prozess"
+  ipa: deːɐ pʁoˈtsɛs
   en: "trial"
   gender: m
   pos: noun
@@ -22,6 +26,7 @@
 
 - id: de_urteilsspruch
   de: "der Urteilsspruch"
+  ipa: deːɐ ˈuːɐtaɪlsʃpʁʊx
   en: "verdict"
   gender: m
   pos: noun
@@ -29,6 +34,7 @@
 
 - id: de_strafmass
   de: "das Strafmaß"
+  ipa: das ˈʃtʁaːfmaːs
   en: "sentence (length of penalty)"
   gender: n
   pos: noun
@@ -36,6 +42,7 @@
 
 - id: de_unschuldsvermutung
   de: "die Unschuldsvermutung"
+  ipa: diː ˈʊnʃʊltsfɛɐmuːtʊŋ
   en: "presumption of innocence"
   gender: f
   pos: noun
@@ -43,6 +50,7 @@
 
 - id: de_plaedoyer
   de: "das Plädoyer"
+  ipa: das plɛdoaˈjeː
   en: "closing speech, plea"
   gender: n
   pos: noun
@@ -50,6 +58,7 @@
 
 - id: de_rueckfall
   de: "der Rückfall"
+  ipa: deːɐ ˈʁʏkfal
   en: "reoffending, relapse"
   gender: m
   pos: noun
@@ -57,6 +66,7 @@
 
 - id: de_straflosigkeit
   de: "die Straflosigkeit"
+  ipa: diː ˈʃtʁaːfloːzɪçkaɪt
   en: "impunity"
   gender: f
   pos: noun
@@ -64,6 +74,7 @@
 
 - id: de_sanktion
   de: "die Sanktion"
+  ipa: diː zaŋkˈtsioːn
   en: "sanction, penalty"
   gender: f
   pos: noun
@@ -71,6 +82,7 @@
 
 - id: de_entschaedigung
   de: "die Entschädigung"
+  ipa: diː ɛntˈʃɛːdɪgʊŋ
   en: "compensation"
   gender: f
   pos: noun
@@ -78,6 +90,7 @@
 
 - id: de_haft
   de: "die Haft"
+  ipa: diː haft
   en: "detention, custody"
   gender: f
   pos: noun
@@ -85,6 +98,7 @@
 
 - id: de_resozialisierung
   de: "die Resozialisierung"
+  ipa: diː ʁezotsialiˈziːʁʊŋ
   en: "rehabilitation, reintegration"
   gender: f
   pos: noun
@@ -92,6 +106,7 @@
 
 - id: de_verjaehrung
   de: "die Verjährung"
+  ipa: diː fɛɐˈjɛːʁʊŋ
   en: "statute of limitations"
   gender: f
   pos: noun
@@ -99,6 +114,7 @@
 
 - id: de_revision
   de: "die Revision"
+  ipa: diː ʁeviˈzjoːn
   en: "appeal (on points of law)"
   gender: f
   pos: noun
@@ -106,6 +122,7 @@
 
 - id: de_fairness
   de: "die Fairness"
+  ipa: diː ˈfɛːɐnɛs
   en: "fairness"
   gender: f
   pos: noun
@@ -113,6 +130,7 @@
 
 - id: de_legitimitaet
   de: "die Legitimität"
+  ipa: diː legitimiˈtɛːt
   en: "legitimacy"
   gender: f
   pos: noun
@@ -120,6 +138,7 @@
 
 - id: de_verstoss
   de: "der Verstoß"
+  ipa: deːɐ fɛɐˈʃtoːs
   en: "offence, violation"
   gender: m
   pos: noun
@@ -127,6 +146,7 @@
 
 - id: de_vergehen
   de: "das Vergehen"
+  ipa: das fɛɐˈgeːən
   en: "misdemeanour, offence"
   gender: n
   pos: noun
@@ -134,6 +154,7 @@
 
 - id: de_strafverfolgung
   de: "die Strafverfolgung"
+  ipa: diː ˈʃtʁaːffɛɐfɔlgʊŋ
   en: "prosecution"
   gender: f
   pos: noun

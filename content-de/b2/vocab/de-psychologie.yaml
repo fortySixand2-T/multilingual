@@ -1,5 +1,6 @@
 - id: de_angststoerung
   de: "die Angststörung"
+  ipa: diː ˈaŋstʃtøːʁʊŋ
   en: "anxiety disorder"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_depression
   de: "die Depression"
+  ipa: diː depʁɛˈsioːn
   en: "depression"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_burn_out
   de: "das Burn-out"
+  ipa: das ˈbœːɐnaʊt
   en: "burnout"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_resilienz
   de: "die Resilienz"
+  ipa: diː ʁeziˈliɛnts
   en: "resilience"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_selbstwertgefuehl
   de: "das Selbstwertgefühl"
+  ipa: das ˈzɛlpstveːɐtgəfyːl
   en: "self-esteem"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_empathie
   de: "die Empathie"
+  ipa: diː ɛmpaˈtiː
   en: "empathy"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_therapie
   de: "die Therapie"
+  ipa: diː teʁaˈpiː
   en: "therapy"
   gender: f
   pos: noun
@@ -49,14 +56,17 @@
 
 - id: de_psychologe
   de: "der Psychologe"
+  ipa: deːɐ psyçoˈloːgə
   en: "psychologist"
   gender: mf
   fem: "die Psychologin"
+  fem_ipa: diː psyçoˈloːgɪn
   pos: noun
   tags: ["psychology"]
 
 - id: de_stoerung
   de: "die Störung"
+  ipa: diː ˈʃtøːʁʊŋ
   en: "disorder"
   gender: f
   pos: noun
@@ -64,6 +74,7 @@
 
 - id: de_phobie
   de: "die Phobie"
+  ipa: diː foˈbiː
   en: "phobia"
   gender: f
   pos: noun
@@ -71,6 +82,7 @@
 
 - id: de_verdraengung
   de: "die Verdrängung"
+  ipa: diː fɛɐˈdʁɛŋʊŋ
   en: "denial, repression"
   gender: f
   pos: noun
@@ -78,6 +90,7 @@
 
 - id: de_emotion
   de: "die Emotion"
+  ipa: diː emoˈtsioːn
   en: "emotion"
   gender: f
   pos: noun
@@ -85,6 +98,7 @@
 
 - id: de_verhalten
   de: "das Verhalten"
+  ipa: das fɛɐˈhaltən
   en: "behaviour"
   gender: n
   pos: noun
@@ -92,6 +106,7 @@
 
 - id: de_wahrnehmung
   de: "die Wahrnehmung"
+  ipa: diː ˈvaːɐneːmʊŋ
   en: "perception"
   gender: f
   pos: noun
@@ -99,6 +114,7 @@
 
 - id: de_bewusstsein
   de: "das Bewusstsein"
+  ipa: das bəˈvʊstzaɪn
   en: "awareness, consciousness"
   gender: n
   pos: noun
@@ -106,6 +122,7 @@
 
 - id: de_unterbewusstsein
   de: "das Unterbewusstsein"
+  ipa: das ˈʊntɐbəvʊstzaɪn
   en: "the subconscious"
   gender: n
   pos: noun
@@ -113,6 +130,7 @@
 
 - id: de_trauma
   de: "das Trauma"
+  ipa: das ˈtʁaʊma
   en: "trauma"
   gender: n
   pos: noun
@@ -120,6 +138,7 @@
 
 - id: de_mentale_belastung
   de: "die mentale Belastung"
+  ipa: diː mɛnˈtaːlə bəˈlastʊŋ
   en: "mental load"
   gender: f
   pos: noun
@@ -127,6 +146,7 @@
 
 - id: de_achtsamkeit
   de: "die Achtsamkeit"
+  ipa: diː ˈaxtzaːmkaɪt
   en: "mindfulness"
   gender: f
   pos: noun
@@ -134,6 +154,7 @@
 
 - id: de_bewaeltigung
   de: "die Bewältigung"
+  ipa: diː bəˈvɛltɪgʊŋ
   en: "coping"
   gender: f
   pos: noun

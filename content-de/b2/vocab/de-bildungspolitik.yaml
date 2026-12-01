@@ -1,5 +1,6 @@
 - id: de_schulabbruch
   de: "der Schulabbruch"
+  ipa: deːɐ ˈʃuːlapbʁʊx
   en: "dropping out of school"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_anwesenheit
   de: "die Anwesenheit"
+  ipa: diː ˈanveːzənhaɪt
   en: "attendance, presence"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_exzellenz
   de: "die Exzellenz"
+  ipa: diː ɛkstsɛˈlɛnts
   en: "excellence"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_leistungsgesellschaft
   de: "die Leistungsgesellschaft"
+  ipa: diː ˈlaɪstʊŋsgəzɛlʃaft
   en: "meritocracy, achievement-oriented society"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_elitedenken
   de: "das Elitedenken"
+  ipa: das eˈliːtədɛŋkən
   en: "elitism"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_wissensvermittlung
   de: "die Wissensvermittlung"
+  ipa: diː ˈvɪsənsfɛʁmɪtlʊŋ
   en: "popularisation, passing on knowledge"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_duale_ausbildung
   de: "die duale Ausbildung"
+  ipa: diː duˈaːlə ˈaʊsbɪldʊŋ
   en: "dual vocational training (work-study)"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_lehrplan
   de: "der Lehrplan"
+  ipa: deːɐ ˈleːɐplaːn
   en: "curriculum"
   gender: m
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_leistungsbewertung
   de: "die Leistungsbewertung"
+  ipa: diː ˈlaɪstʊŋsbəveːɐtʊŋ
   en: "assessment"
   gender: f
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_betreuung
   de: "die Betreuung"
+  ipa: diː bəˈtʁɔʏʊŋ
   en: "supervision, care"
   gender: f
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_begleitung
   de: "die Begleitung"
+  ipa: diː bəˈglaɪtʊŋ
   en: "support, mentoring"
   gender: f
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_tutorium
   de: "das Tutorium"
+  ipa: das tuˈtoːʁiʊm
   en: "tutorial, tutoring"
   gender: n
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_soziale_durchmischung
   de: "die soziale Durchmischung"
+  ipa: diː zoˈtsjaːlə ˈdʊʁçmɪʃʊŋ
   en: "social mix, social diversity"
   gender: f
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_berufsberatung
   de: "die Berufsberatung"
+  ipa: diː bəˈʁuːfsbəʁaːtʊŋ
   en: "careers guidance"
   gender: f
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_berufseinstieg
   de: "der Berufseinstieg"
+  ipa: deːɐ bəˈʁuːfsaɪnʃtiːk
   en: "entry into the workforce"
   gender: m
   pos: noun
@@ -105,6 +120,7 @@
 
 - id: de_know_how
   de: "das Know-how"
+  ipa: das noːˈhaʊ
   en: "know-how"
   gender: n
   pos: noun
@@ -112,14 +128,17 @@
 
 - id: de_autodidakt
   de: "der Autodidakt"
+  ipa: deːɐ aʊtodiˈdakt
   en: "self-taught person"
   gender: mf
   fem: "die Autodidaktin"
+  fem_ipa: diː aʊtodiˈdaktɪn
   pos: noun
   tags: ["education"]
 
 - id: de_finanzierung
   de: "die Finanzierung"
+  ipa: diː finanˈtsiːʁʊŋ
   en: "funding"
   gender: f
   pos: noun
@@ -127,6 +146,7 @@
 
 - id: de_studienabbruch
   de: "der Studienabbruch"
+  ipa: deːɐ ˈʃtuːdiənapbʁʊx
   en: "dropping out of university"
   gender: m
   pos: noun
@@ -134,6 +154,7 @@
 
 - id: de_anforderung
   de: "die Anforderung"
+  ipa: diː ˈanfɔʁdəʁʊŋ
   en: "requirement, demand"
   gender: f
   pos: noun
