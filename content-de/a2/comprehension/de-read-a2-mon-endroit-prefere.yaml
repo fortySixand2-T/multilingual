@@ -1,0 +1,50 @@
+id: de-read-a2-mon-endroit-prefere
+level: a2
+skill: reading
+title: "Mein Lieblingsort"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Mein Lieblingsort ist ein kleiner See am Ende einer Landstraße. Von der Stadt sind es
+  zwanzig Kilometer: Ich fahre mit der Linie 7, und die letzte Strecke gehe ich zu Fuß.
+  Der Weg ist ein bisschen hart, aber auf der anderen Seite vom See steht eine Bank. Am
+  Morgen ist das Licht auf dem Wasser wunderschön: Dieses Bild bleibt in meinem Kopf, und
+  ich mache immer ein Foto. Dort gibt es keinen Lärm, nur Ruhe und die Stimmen der Vögel.
+  Ich schwimme ein bisschen: Das ist gut für den Körper und für den Kopf. Mein Freund
+  Marc findet mich verrückt und sagt, dass das Meer besser ist. Da bin ich nicht sicher:
+  Für mich ist das nicht das Gleiche, und der See ist der beste Ort für meinen Kopf! Das
+  Meer ist eine andere Sache. Also habe ich eine Idee: Nächsten Sommer nehme ich Marc mit
+  zum See.
+questions:
+  - id: de-read-a2-mon-endroit-prefere.q1
+    prompt: "Wo ist der Lieblingsort der Person?"
+    options:
+      - "Am Meer"
+      - "An einem kleinen See am Ende einer Landstraße"
+      - "In der Stadt"
+    answer: "An einem kleinen See am Ende einer Landstraße"
+    explain: "« Mein Lieblingsort ist ein kleiner See am Ende einer Landstraße. »"
+  - id: de-read-a2-mon-endroit-prefere.q2
+    prompt: "Wie ist es dort?"
+    options:
+      - "Es gibt viel Lärm."
+      - "Es gibt keinen Lärm, nur Ruhe."
+      - "Es gibt viele Leute."
+    answer: "Es gibt keinen Lärm, nur Ruhe."
+    explain: "« Dort gibt es keinen Lärm, nur Ruhe und die Stimmen der Vögel. »"
+  - id: de-read-a2-mon-endroit-prefere.q3
+    prompt: "Was denkt Marc?"
+    options:
+      - "Das Meer ist besser."
+      - "Der See ist der beste Ort."
+      - "Der Weg ist zu hart."
+    answer: "Das Meer ist besser."
+    explain: "« Mein Freund Marc findet mich verrückt und sagt, dass das Meer besser ist. »"
+  - id: de-read-a2-mon-endroit-prefere.q4
+    prompt: "Was ist die Idee der Person?"
+    options:
+      - "Nächsten Sommer ans Meer fahren"
+      - "Ein Foto für Marc machen"
+      - "Marc nächsten Sommer zum See mitnehmen"
+    answer: "Marc nächsten Sommer zum See mitnehmen"
+    explain: "« Also habe ich eine Idee: Nächsten Sommer nehme ich Marc mit zum See. »"

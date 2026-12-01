@@ -1,0 +1,40 @@
+id: de-read-a2-visite-a-la-clinique
+level: a2
+skill: reading
+title: "Ein Besuch beim Hausarzt"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Julia geht es nicht gut. Sie hat eine Erkältung, Husten und Halsschmerzen. Sie macht
+  einen Termin bei ihrem Hausarzt. Der Arzt schaut in ihren Hals und hört ihre Lunge ab.
+  Seit gestern tut ihr der Rücken weh, und auch der Arm, das linke Bein und der rechte
+  Fuß. Auch der Bauch tut weh: Sie hat Probleme mit dem Magen. Der Arzt schaut sich auch
+  ihre linke Hand an. Er sagt, dass ihre Gesundheit gut ist und dass sie sich bewegen
+  soll. Sie ist nur ein bisschen krank. Er gibt ihr ein Rezept für ein Medikament. Julia
+  geht in die Apotheke, bevor sie nach Hause fährt. Zu Hause legt sie sich ins Bett, weil
+  ihr jetzt auch der Kopf wehtut.
+questions:
+  - id: de-read-a2-visite-a-la-clinique.q1
+    prompt: "Was hat Julia?"
+    options:
+      - "Fieber und Migräne"
+      - "Eine Erkältung, Husten und Halsschmerzen"
+      - "Ein gebrochenes Bein"
+    answer: "Eine Erkältung, Husten und Halsschmerzen"
+    explain: "« Sie hat eine Erkältung, Husten und Halsschmerzen. »"
+  - id: de-read-a2-visite-a-la-clinique.q2
+    prompt: "Was sagt der Arzt über Julias Gesundheit?"
+    options:
+      - "Sie ist gut."
+      - "Sie ist sehr schlecht."
+      - "Julia muss ins Krankenhaus."
+    answer: "Sie ist gut."
+    explain: "« Er sagt, dass ihre Gesundheit gut ist »"
+  - id: de-read-a2-visite-a-la-clinique.q3
+    prompt: "Wohin geht Julia, bevor sie nach Hause fährt?"
+    options:
+      - "Ins Krankenhaus"
+      - "Zur Arbeit"
+      - "In die Apotheke"
+    answer: "In die Apotheke"
+    explain: "« Julia geht in die Apotheke, bevor sie nach Hause fährt. »"

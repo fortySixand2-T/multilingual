@@ -1,0 +1,36 @@
+id: de-read-a2-news
+level: a2
+skill: reading
+title: "Eine kurze Meldung in der Zeitung"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Gestern hat die Stadt einen neuen Radweg von zehn Kilometern am Fluss eröffnet. Die
+  Bürgermeisterin hofft, dass jetzt mehr Leute mit dem Fahrrad zur Arbeit fahren. Das
+  Projekt hat zwei Millionen Euro gekostet. Im nächsten Frühling sollen dort Bäume
+  gepflanzt werden.
+questions:
+  - id: de-read-a2-news.q1
+    prompt: "Was hat die Stadt gestern eröffnet?"
+    options:
+      - "Eine neue Brücke"
+      - "Einen neuen Radweg"
+      - "Einen neuen Park"
+    answer: "Einen neuen Radweg"
+    explain: "« Gestern hat die Stadt einen neuen Radweg von zehn Kilometern am Fluss eröffnet. »"
+  - id: de-read-a2-news.q2
+    prompt: "Was hofft die Bürgermeisterin?"
+    options:
+      - "Dass mehr Leute mit dem Fahrrad zur Arbeit fahren"
+      - "Dass mehr Touristen kommen"
+      - "Dass das Projekt weniger kostet"
+    answer: "Dass mehr Leute mit dem Fahrrad zur Arbeit fahren"
+    explain: "« Die Bürgermeisterin hofft, dass jetzt mehr Leute mit dem Fahrrad zur Arbeit fahren. »"
+  - id: de-read-a2-news.q3
+    prompt: "Was passiert im nächsten Frühling?"
+    options:
+      - "Der Radweg wird länger."
+      - "Es kommt ein neuer Fluss."
+      - "Man pflanzt dort Bäume."
+    answer: "Man pflanzt dort Bäume."
+    explain: "« Im nächsten Frühling sollen dort Bäume gepflanzt werden. »"

@@ -1,0 +1,39 @@
+id: de-read-a2-les-regles-de-l-usine
+level: a2
+skill: reading
+title: "Die Regeln in der Fabrik"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  In unserer Fabrik bekommt jeder Mitarbeiter einen Arbeitsplan. Meine Schicht beginnt
+  um sieben Uhr, und ich arbeite in Vollzeit. Mein Kollege Ali arbeitet lieber in
+  Teilzeit. Der Teamleiter erklärt jeden Morgen die Aufgaben des Tages. Die Mittagspause
+  dauert dreißig Minuten. Der Arbeitgeber gibt jeder Person ein Werkzeug und spricht oft
+  über Arbeitssicherheit. Der Lohn kommt jeden Monat: Er ist höher als der Mindestlohn,
+  und ich finde ihn gerecht. Wenn ich krank bin, brauche ich eine Krankschreibung vom
+  Arzt. Im Mai will die Fabrik zehn Leute einstellen. Hier möchte niemand kündigen!
+questions:
+  - id: de-read-a2-les-regles-de-l-usine.q1
+    prompt: "Wann beginnt die Schicht der Person?"
+    options:
+      - "Um sieben Uhr"
+      - "Um acht Uhr"
+      - "Um dreißig Minuten nach sieben"
+    answer: "Um sieben Uhr"
+    explain: "« Meine Schicht beginnt um sieben Uhr »"
+  - id: de-read-a2-les-regles-de-l-usine.q2
+    prompt: "Was macht der Teamleiter jeden Morgen?"
+    options:
+      - "Er gibt jeder Person ein Werkzeug."
+      - "Er erklärt die Aufgaben des Tages."
+      - "Er zahlt den Lohn."
+    answer: "Er erklärt die Aufgaben des Tages."
+    explain: "« Der Teamleiter erklärt jeden Morgen die Aufgaben des Tages. »"
+  - id: de-read-a2-les-regles-de-l-usine.q3
+    prompt: "Was braucht man, wenn man krank ist?"
+    options:
+      - "Eine Krankschreibung vom Arzt"
+      - "Einen neuen Arbeitsplan"
+      - "Die Erlaubnis vom Teamleiter"
+    answer: "Eine Krankschreibung vom Arzt"
+    explain: "« Wenn ich krank bin, brauche ich eine Krankschreibung vom Arzt. »"

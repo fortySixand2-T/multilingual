@@ -1,0 +1,39 @@
+id: de-read-a2-mes-voisins
+level: a2
+skill: reading
+title: "Meine Nachbarn"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Herr Becker ist groß und schlank. Er hat eine Glatze, trägt eine Brille und hat einen
+  weißen Bart. Er ist sehr höflich und immer ehrlich. Seine Frau ist ein bisschen dick,
+  aber sehr nett und freundlich. Sie ist gesprächig: Sie spricht mit allen! Ihr Sohn ist
+  schüchtern und ernst. Er ist auch neugierig: Er stellt viele Fragen. Mein Kumpel sagt,
+  dass er faul ist, aber das stimmt nicht: Er ist sehr geduldig. Ihre Tochter ist
+  lustig, mutig und großzügig, und sie ist ihrem Vater sehr ähnlich. Ihr Freund wohnt
+  auch in unserer Straße.
+questions:
+  - id: de-read-a2-mes-voisins.q1
+    prompt: "Wie ist Herr Becker?"
+    options:
+      - "Klein und dick"
+      - "Jung und schüchtern"
+      - "Groß und schlank, mit Brille und Bart"
+    answer: "Groß und schlank, mit Brille und Bart"
+    explain: "« Herr Becker ist groß und schlank. Er hat eine Glatze, trägt eine Brille und hat einen weißen Bart. »"
+  - id: de-read-a2-mes-voisins.q2
+    prompt: "Warum ist Frau Becker gesprächig?"
+    options:
+      - "Sie spricht mit allen."
+      - "Sie stellt viele Fragen."
+      - "Sie ist sehr höflich."
+    answer: "Sie spricht mit allen."
+    explain: "« Sie ist gesprächig: Sie spricht mit allen! »"
+  - id: de-read-a2-mes-voisins.q3
+    prompt: "Was denkt die Person, wenn ihr Kumpel sagt, dass der Sohn faul ist?"
+    options:
+      - "Der Kumpel hat recht."
+      - "Das stimmt nicht."
+      - "Der Sohn ist schüchtern."
+    answer: "Das stimmt nicht."
+    explain: "« Mein Kumpel sagt, dass er faul ist, aber das stimmt nicht »"

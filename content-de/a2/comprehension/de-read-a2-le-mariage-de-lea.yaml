@@ -1,0 +1,49 @@
+id: de-read-a2-le-mariage-de-lea
+level: a2
+skill: reading
+title: "Die Hochzeit von Lea"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Am Samstag heiratet meine Cousine Lea ihren Freund Karim. Seit sie zehn Jahre alt ist,
+  träumt sie von diesem Tag! Lea erzählt gern, wie schnell zwei Menschen sich verlieben
+  können. Gestern mussten wir die Zeremonie zweimal üben. Mein Vater will unsere Oma mit
+  dem Auto abholen und sie um Mitternacht nach Hause zurückbringen. Während der
+  Zeremonie darf man nicht schreien. Danach wollen alle das Brautpaar umarmen und
+  küssen, und die Gäste bringen Geschenke. Die Kinder können sich freuen: Es gibt eine
+  große Torte. Lea ist ein bisschen nervös, aber sie findet es lustig, dass ihre Eltern
+  sich Sorgen machen: Alles ist fertig! Nur Karim hat ein bisschen Angst, dass seine
+  zwei Brüder sich streiten.
+questions:
+  - id: de-read-a2-le-mariage-de-lea.q1
+    prompt: "Seit wann träumt Lea von diesem Tag?"
+    options:
+      - "Seit gestern"
+      - "Seit sie zehn Jahre alt ist"
+      - "Seit zwei Jahren"
+    answer: "Seit sie zehn Jahre alt ist"
+    explain: "« Seit sie zehn Jahre alt ist, träumt sie von diesem Tag! »"
+  - id: de-read-a2-le-mariage-de-lea.q2
+    prompt: "Was macht der Vater?"
+    options:
+      - "Er holt die Oma ab und bringt sie wieder nach Hause."
+      - "Er übt die Zeremonie."
+      - "Er kauft eine große Torte."
+    answer: "Er holt die Oma ab und bringt sie wieder nach Hause."
+    explain: "« Mein Vater will unsere Oma mit dem Auto abholen und sie um Mitternacht nach Hause zurückbringen. »"
+  - id: de-read-a2-le-mariage-de-lea.q3
+    prompt: "Was darf man während der Zeremonie nicht machen?"
+    options:
+      - "Lächeln"
+      - "Sitzen"
+      - "Schreien"
+    answer: "Schreien"
+    explain: "« Während der Zeremonie darf man nicht schreien. »"
+  - id: de-read-a2-le-mariage-de-lea.q4
+    prompt: "Wovor hat Karim ein bisschen Angst?"
+    options:
+      - "Dass seine Brüder sich streiten"
+      - "Dass die Oma zu spät kommt"
+      - "Dass Lea nervös ist"
+    answer: "Dass seine Brüder sich streiten"
+    explain: "« Nur Karim hat ein bisschen Angst, dass seine zwei Brüder sich streiten. »"

@@ -1,0 +1,47 @@
+id: de-read-a2-un-message-de-sophie
+level: a2
+skill: reading
+title: "Eine Nachricht von Sophie"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Hallo Paul! Am Samstagmittag will ich aus Hamburg zurückkommen. Kannst du mich am
+  Bahnhof treffen? Danach wollen wir bei mir die Party für Julia vorbereiten. Wir müssen
+  den Tisch an die Wand schieben und Stühle finden: Alle sollen sich setzen können. Das
+  Geschenk will ich in meinem Zimmer verstecken. Zu mir musst du der Hauptstraße folgen;
+  an der Apotheke musst du links abbiegen. Ich will dir meine neuen Kollegen vorstellen!
+  Am Sonntagabend muss ich den Zug zurück nach Hamburg nehmen, denn am Montag will ich
+  mit meiner Arbeit weitermachen. Bis Samstag! Sophie
+questions:
+  - id: de-read-a2-un-message-de-sophie.q1
+    prompt: "Wann kommt Sophie zurück?"
+    options:
+      - "Am Samstagmittag"
+      - "Am Sonntagabend"
+      - "Am Montag"
+    answer: "Am Samstagmittag"
+    explain: "« Am Samstagmittag will ich aus Hamburg zurückkommen. »"
+  - id: de-read-a2-un-message-de-sophie.q2
+    prompt: "Was müssen Paul und Sophie mit dem Tisch machen?"
+    options:
+      - "Ihn verkaufen"
+      - "Ihn an die Wand schieben"
+      - "Ihn in das Zimmer stellen"
+    answer: "Ihn an die Wand schieben"
+    explain: "« Wir müssen den Tisch an die Wand schieben und Stühle finden »"
+  - id: de-read-a2-un-message-de-sophie.q3
+    prompt: "Wo muss Paul abbiegen?"
+    options:
+      - "Am Bahnhof"
+      - "An der Hauptstraße"
+      - "An der Apotheke"
+    answer: "An der Apotheke"
+    explain: "« an der Apotheke musst du links abbiegen »"
+  - id: de-read-a2-un-message-de-sophie.q4
+    prompt: "Warum fährt Sophie am Sonntagabend nach Hamburg?"
+    options:
+      - "Sie will am Montag mit ihrer Arbeit weitermachen."
+      - "Sie will ihre Kollegen treffen."
+      - "Sie hat am Montag Geburtstag."
+    answer: "Sie will am Montag mit ihrer Arbeit weitermachen."
+    explain: "« denn am Montag will ich mit meiner Arbeit weitermachen »"

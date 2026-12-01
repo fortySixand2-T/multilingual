@@ -1,0 +1,37 @@
+id: de-read-a2-itinerary
+level: a2
+skill: reading
+title: "Ein Reiseprogramm"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Reise nach Berlin – Programm
+  Tag 1: Ankunft am Flughafen, Check-in im Hotel, Abendessen in der Stadtmitte.
+  Tag 2: Am Vormittag Besuch der Museumsinsel, am Nachmittag Bootsfahrt auf der Spree.
+  Tag 3: Flohmarkt im Mauerpark, dann Abfahrt am Abend.
+  Vergessen Sie Ihren Ausweis und warme Kleidung nicht.
+questions:
+  - id: de-read-a2-itinerary.q1
+    prompt: "Was machen die Reisenden am ersten Abend?"
+    options:
+      - "Sie essen in der Stadtmitte."
+      - "Sie machen eine Bootsfahrt."
+      - "Sie gehen auf den Flohmarkt."
+    answer: "Sie essen in der Stadtmitte."
+    explain: "« Abendessen in der Stadtmitte »"
+  - id: de-read-a2-itinerary.q2
+    prompt: "Was gibt es am Nachmittag vom zweiten Tag?"
+    options:
+      - "Einen Besuch der Museumsinsel"
+      - "Eine Bootsfahrt auf der Spree"
+      - "Die Abfahrt"
+    answer: "Eine Bootsfahrt auf der Spree"
+    explain: "« am Nachmittag Bootsfahrt auf der Spree »"
+  - id: de-read-a2-itinerary.q3
+    prompt: "Was sollen die Reisenden nicht vergessen?"
+    options:
+      - "Ihren Ausweis und warme Kleidung"
+      - "Einen Regenschirm"
+      - "Ihr Handy"
+    answer: "Ihren Ausweis und warme Kleidung"
+    explain: "« Vergessen Sie Ihren Ausweis und warme Kleidung nicht. »"
