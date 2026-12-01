@@ -1,0 +1,251 @@
+- id: de_budget
+  de: "das Budget"
+  en: "budget"
+  gender: n
+  pos: noun
+  tags: ["money"]
+
+- id: de_ausgabe
+  de: "die Ausgabe"
+  en: "expense"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_ersparnisse
+  de: "die Ersparnisse"
+  en: "savings (plural only)"
+  pos: noun
+  tags: ["money"]
+
+- id: de_kredit
+  de: "der Kredit"
+  en: "credit, loan"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_verschuldung
+  de: "die Verschuldung"
+  en: "indebtedness, debt"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_abrechnung
+  de: "die Abrechnung"
+  en: "bill, statement"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_einkommensteuer
+  de: "die Einkommensteuer"
+  en: "income tax"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_einkommen
+  de: "das Einkommen"
+  en: "income"
+  gender: n
+  pos: noun
+  tags: ["money"]
+
+- id: de_einkauf
+  de: "der Einkauf"
+  en: "purchase, shopping"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_preisnachlass
+  de: "der Preisnachlass"
+  en: "price reduction"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_rueckerstattung
+  de: "die Rückerstattung"
+  en: "refund"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_barzahlung
+  de: "die Barzahlung"
+  en: "cash payment"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_kaufkraft
+  de: "die Kaufkraft"
+  en: "purchasing power"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_verbraucher
+  de: "der Verbraucher"
+  en: "consumer"
+  gender: mf
+  fem: "die Verbraucherin"
+  pos: noun
+  tags: ["money"]
+
+- id: de_lastschrift
+  de: "die Lastschrift"
+  en: "direct debit"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_bankueberweisung
+  de: "die Banküberweisung"
+  en: "bank transfer"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_dispokredit
+  de: "der Dispokredit"
+  en: "overdraft"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_darlehen
+  de: "das Darlehen"
+  en: "loan (from a bank)"
+  gender: n
+  pos: noun
+  tags: ["money"]
+
+- id: de_sparkonto
+  de: "das Sparkonto"
+  en: "savings account"
+  gender: n
+  pos: noun
+  tags: ["money"]
+
+- id: de_zinsen
+  de: "die Zinsen"
+  en: "interest (plural only)"
+  pos: noun
+  tags: ["money"]
+
+- id: de_zinssatz
+  de: "der Zinssatz"
+  en: "interest rate"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_ratenkredit
+  de: "der Ratenkredit"
+  en: "instalment loan"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_insolvenz
+  de: "die Insolvenz"
+  en: "insolvency, bankruptcy"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_kreditwuerdigkeit
+  de: "die Kreditwürdigkeit"
+  en: "creditworthiness, credit rating"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_kreditrahmen
+  de: "der Kreditrahmen"
+  en: "credit limit"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_geldanlage
+  de: "die Geldanlage"
+  en: "investment"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_fonds
+  de: "der Fonds"
+  en: "fund"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_anlageberater
+  de: "der Anlageberater"
+  en: "investment adviser"
+  gender: mf
+  fem: "die Anlageberaterin"
+  pos: noun
+  tags: ["money"]
+
+- id: de_nachlass
+  de: "der Nachlass"
+  en: "estate (of someone who died)"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_testament
+  de: "das Testament"
+  en: "will (testament)"
+  gender: n
+  pos: noun
+  tags: ["money"]
+
+- id: de_spende
+  de: "die Spende"
+  en: "donation"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_steuererklaerung
+  de: "die Steuererklärung"
+  en: "tax return"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_steuerrueckzahlung
+  de: "die Steuerrückzahlung"
+  en: "tax refund"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_kontofuehrungsgebuehr
+  de: "die Kontoführungsgebühr"
+  en: "bank account fee"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_kontostand
+  de: "der Kontostand"
+  en: "account balance"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_waehrung
+  de: "die Währung"
+  en: "currency"
+  gender: f
+  pos: noun
+  tags: ["money"]

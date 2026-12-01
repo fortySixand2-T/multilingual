@@ -1,0 +1,125 @@
+- id: de_ausbildung
+  de: "die Ausbildung"
+  en: "training, vocational training"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_studiengang
+  de: "der Studiengang"
+  en: "degree programme"
+  gender: m
+  pos: noun
+  tags: ["education"]
+
+- id: de_fach
+  de: "das Fach"
+  en: "subject (school, university)"
+  gender: n
+  pos: noun
+  tags: ["education"]
+
+- id: de_lernprozess
+  de: "der Lernprozess"
+  en: "learning (process)"
+  gender: m
+  pos: noun
+  tags: ["education"]
+
+- id: de_wissen
+  de: "das Wissen"
+  en: "knowledge"
+  gender: n
+  pos: noun
+  tags: ["education"]
+
+- id: de_pruefung
+  de: "die Prüfung"
+  en: "exam"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_studiengebuehren
+  de: "die Studiengebühren"
+  en: "tuition fees (plural only)"
+  pos: noun
+  tags: ["education"]
+
+- id: de_fakultaet
+  de: "die Fakultät"
+  en: "faculty"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_abschlussarbeit
+  de: "die Abschlussarbeit"
+  en: "thesis, dissertation"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_forschung
+  de: "die Forschung"
+  en: "research"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_unterricht
+  de: "der Unterricht"
+  en: "teaching, lessons"
+  gender: m
+  pos: noun
+  tags: ["education"]
+
+- id: de_dozent
+  de: "der Dozent"
+  en: "lecturer"
+  gender: mf
+  fem: "die Dozentin"
+  pos: noun
+  tags: ["education"]
+
+- id: de_einschreibung
+  de: "die Einschreibung"
+  en: "enrolment"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_niveau
+  de: "das Niveau"
+  en: "level"
+  gender: n
+  pos: noun
+  tags: ["education"]
+
+- id: de_selbststaendigkeit
+  de: "die Selbstständigkeit"
+  en: "independence, autonomy"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_paedagogik
+  de: "die Pädagogik"
+  en: "teaching methods, pedagogy"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_bildung
+  de: "die Bildung"
+  en: "education (being educated)"
+  gender: f
+  pos: noun
+  tags: ["education"]
+
+- id: de_studium
+  de: "das Studium"
+  en: "university studies"
+  gender: n
+  pos: noun
+  tags: ["education"]

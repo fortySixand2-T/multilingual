@@ -1,0 +1,125 @@
+- id: de_ratschlag
+  de: "der Ratschlag"
+  en: "piece of advice"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_loesung
+  de: "die Lösung"
+  en: "solution"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_problem
+  de: "das Problem"
+  en: "problem"
+  gender: n
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vorschlag
+  de: "der Vorschlag"
+  en: "suggestion, proposal"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_wahl
+  de: "die Wahl"
+  en: "choice"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_folge
+  de: "die Folge"
+  en: "consequence"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_risiko
+  de: "das Risiko"
+  en: "risk"
+  gender: n
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vorsicht
+  de: "die Vorsicht"
+  en: "caution"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vorteil
+  de: "der Vorteil"
+  en: "advantage"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_nachteil
+  de: "der Nachteil"
+  en: "disadvantage"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vermutung
+  de: "die Vermutung"
+  en: "assumption, hypothesis"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_fehler
+  de: "der Fehler"
+  en: "mistake, error"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_empfehlung
+  de: "die Empfehlung"
+  en: "recommendation"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_alternative
+  de: "die Alternative"
+  en: "alternative"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vorsichtsmassnahme
+  de: "die Vorsichtsmaßnahme"
+  en: "precaution"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_zweifel
+  de: "der Zweifel"
+  en: "doubt"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_kompromiss
+  de: "der Kompromiss"
+  en: "compromise"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_bilanz
+  de: "die Bilanz"
+  en: "assessment, results (taking stock)"
+  gender: f
+  pos: noun
+  tags: ["advice"]

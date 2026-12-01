@@ -1,0 +1,253 @@
+- id: de_unterkunft
+  de: "die Unterkunft"
+  en: "housing, accommodation"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_kaution
+  de: "die Kaution"
+  en: "deposit"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mieter
+  de: "der Mieter"
+  en: "tenant"
+  gender: mf
+  fem: "die Mieterin"
+  pos: noun
+  tags: ["housing"]
+
+- id: de_vermieter
+  de: "der Vermieter"
+  en: "landlord"
+  gender: mf
+  fem: "die Vermieterin"
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mietvertrag
+  de: "der Mietvertrag"
+  en: "lease, rental contract"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mehrfamilienhaus
+  de: "das Mehrfamilienhaus"
+  en: "apartment building"
+  gender: n
+  pos: noun
+  tags: ["housing"]
+
+- id: de_nachbarschaft
+  de: "die Nachbarschaft"
+  en: "neighbourhood"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_wohngemeinschaft
+  de: "die Wohngemeinschaft"
+  en: "flat share"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_umzug
+  de: "der Umzug"
+  en: "move (house)"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_nebenkosten
+  de: "die Nebenkosten"
+  en: "utilities, service charges (plural only)"
+  pos: noun
+  tags: ["housing"]
+
+- id: de_makler
+  de: "der Makler"
+  en: "estate agent"
+  gender: mf
+  fem: "die Maklerin"
+  pos: noun
+  tags: ["housing"]
+
+- id: de_wohnflaeche
+  de: "die Wohnfläche"
+  en: "living space, floor area"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_heizung
+  de: "die Heizung"
+  en: "heating"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_einrichtung
+  de: "die Einrichtung"
+  en: "furnishings"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_einziehen
+  de: "einziehen"
+  en: "to move in"
+  pos: verb
+  tags: ["housing"]
+
+- id: de_hypothek
+  de: "die Hypothek"
+  en: "mortgage"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_vorort
+  de: "der Vorort"
+  en: "suburb"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_eigentumswohnung
+  de: "die Eigentumswohnung"
+  en: "owner-occupied flat, condo"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_untermiete
+  de: "die Untermiete"
+  en: "subletting"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_uebergabeprotokoll
+  de: "das Übergabeprotokoll"
+  en: "handover report (move-in inspection)"
+  gender: n
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mietminderung
+  de: "die Mietminderung"
+  en: "rent reduction"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_hausmeister
+  de: "der Hausmeister"
+  en: "caretaker, superintendent"
+  gender: mf
+  fem: "die Hausmeisterin"
+  pos: noun
+  tags: ["housing"]
+
+- id: de_hausverwaltung
+  de: "die Hausverwaltung"
+  en: "property management"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_renovierung
+  de: "die Renovierung"
+  en: "renovation"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_daemmung
+  de: "die Dämmung"
+  en: "insulation"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_feuchtigkeit
+  de: "die Feuchtigkeit"
+  en: "damp, humidity"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_schimmel
+  de: "der Schimmel"
+  en: "mould"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_wasserschaden
+  de: "der Wasserschaden"
+  en: "water damage"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_rohr
+  de: "das Rohr"
+  en: "pipe"
+  gender: n
+  pos: noun
+  tags: ["housing"]
+
+- id: de_strom
+  de: "der Strom"
+  en: "electricity"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_klimaanlage
+  de: "die Klimaanlage"
+  en: "air conditioning"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_thermostat
+  de: "der Thermostat"
+  en: "thermostat"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_dachboden
+  de: "der Dachboden"
+  en: "attic"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_abstellraum
+  de: "der Abstellraum"
+  en: "storage room"
+  gender: m
+  pos: noun
+  tags: ["housing"]
+
+- id: de_zwangsraeumung
+  de: "die Zwangsräumung"
+  en: "eviction"
+  gender: f
+  pos: noun
+  tags: ["housing"]
+
+- id: de_mieterverein
+  de: "der Mieterverein"
+  en: "tenants' association"
+  gender: m
+  pos: noun
+  tags: ["housing"]

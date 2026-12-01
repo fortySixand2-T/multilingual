@@ -1,0 +1,107 @@
+- id: de_sich_lohnen
+  de: "sich lohnen"
+  en: "to be worth it"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_reichen
+  de: "reichen"
+  en: "to be enough"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_es_geht_um
+  de: "es geht um"
+  en: "it's about"
+  pos: phrase
+  tags: ["verbs"]
+
+- id: de_es_kommt_darauf_an
+  de: "es kommt darauf an"
+  en: "it depends"
+  pos: phrase
+  tags: ["verbs"]
+
+- id: de_existieren
+  de: "existieren"
+  en: "to exist"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ignorieren
+  de: "ignorieren"
+  en: "to ignore"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verhindern
+  de: "verhindern"
+  en: "to prevent"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_aehneln
+  de: "ähneln"
+  en: "to resemble"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verschwinden
+  de: "verschwinden"
+  en: "to disappear"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_entdecken
+  de: "entdecken"
+  en: "to discover"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_erblicken
+  de: "erblicken"
+  en: "to catch sight of"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_wiedersehen
+  de: "wiedersehen"
+  en: "to see again"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_abgeben
+  de: "abgeben"
+  en: "to hand in"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_retten
+  de: "retten"
+  en: "to save, to rescue"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bitten
+  de: "bitten"
+  en: "to ask (for), to request"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ziehen
+  de: "ziehen"
+  en: "to pull"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_klopfen
+  de: "klopfen"
+  en: "to knock"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_schlagen
+  de: "schlagen"
+  en: "to hit, to beat"
+  pos: verb
+  tags: ["verbs"]

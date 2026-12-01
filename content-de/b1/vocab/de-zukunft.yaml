@@ -1,0 +1,124 @@
+- id: de_projekt
+  de: "das Projekt"
+  en: "project"
+  gender: n
+  pos: noun
+  tags: ["future"]
+
+- id: de_zukunft
+  de: "die Zukunft"
+  en: "future"
+  gender: f
+  pos: noun
+  tags: ["future"]
+
+- id: de_zweck
+  de: "der Zweck"
+  en: "purpose, aim"
+  gender: m
+  pos: noun
+  tags: ["future"]
+
+- id: de_verwirklichen
+  de: "verwirklichen"
+  en: "to achieve, to make real"
+  pos: verb
+  tags: ["future"]
+
+- id: de_ehrgeiz
+  de: "der Ehrgeiz"
+  en: "ambition"
+  gender: m
+  pos: noun
+  tags: ["future"]
+
+- id: de_erfolg
+  de: "der Erfolg"
+  en: "success"
+  gender: m
+  pos: noun
+  tags: ["future"]
+
+- id: de_misserfolg
+  de: "der Misserfolg"
+  en: "failure"
+  gender: m
+  pos: noun
+  tags: ["future"]
+
+- id: de_herausforderung
+  de: "die Herausforderung"
+  en: "challenge"
+  gender: f
+  pos: noun
+  tags: ["future"]
+
+- id: de_schritt
+  de: "der Schritt"
+  en: "step"
+  gender: m
+  pos: noun
+  tags: ["future"]
+
+- id: de_entscheidung
+  de: "die Entscheidung"
+  en: "decision"
+  gender: f
+  pos: noun
+  tags: ["future"]
+
+- id: de_veraenderung
+  de: "die Veränderung"
+  en: "change"
+  gender: f
+  pos: noun
+  tags: ["future"]
+
+- id: de_gelegenheit
+  de: "die Gelegenheit"
+  en: "opportunity"
+  gender: f
+  pos: noun
+  tags: ["future"]
+
+- id: de_planung
+  de: "die Planung"
+  en: "planning"
+  gender: f
+  pos: noun
+  tags: ["future"]
+
+- id: de_motivation
+  de: "die Motivation"
+  en: "motivation"
+  gender: f
+  pos: noun
+  tags: ["future"]
+
+- id: de_ausdauer
+  de: "die Ausdauer"
+  en: "perseverance, stamina"
+  gender: f
+  pos: noun
+  tags: ["future"]
+
+- id: de_hindernis
+  de: "das Hindernis"
+  en: "obstacle"
+  gender: n
+  pos: noun
+  tags: ["future"]
+
+- id: de_fortschritt
+  de: "der Fortschritt"
+  en: "progress"
+  gender: m
+  pos: noun
+  tags: ["future"]
+
+- id: de_prioritaet
+  de: "die Priorität"
+  en: "priority"
+  gender: f
+  pos: noun
+  tags: ["future"]

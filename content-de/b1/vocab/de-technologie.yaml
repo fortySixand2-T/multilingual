@@ -1,0 +1,135 @@
+- id: de_update
+  de: "das Update"
+  en: "update"
+  gender: n
+  pos: noun
+  tags: ["technology"]
+
+- id: de_sicherungskopie
+  de: "die Sicherungskopie"
+  en: "backup"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_hackerangriff
+  de: "der Hackerangriff"
+  en: "hacking attack"
+  gender: m
+  pos: noun
+  tags: ["technology"]
+
+- id: de_virus
+  de: "das Virus"
+  en: "virus"
+  gender: n
+  pos: noun
+  tags: ["technology"]
+
+- id: de_browser
+  de: "der Browser"
+  en: "browser"
+  gender: m
+  pos: noun
+  tags: ["technology"]
+
+- id: de_suchmaschine
+  de: "die Suchmaschine"
+  en: "search engine"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_handyvertrag
+  de: "der Handyvertrag"
+  en: "mobile phone plan"
+  gender: m
+  pos: noun
+  tags: ["technology"]
+
+- id: de_verbindung
+  de: "die Verbindung"
+  en: "connection"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_bandbreite
+  de: "die Bandbreite"
+  en: "bandwidth, speed"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_wlan
+  de: "das WLAN"
+  en: "Wi-Fi"
+  gender: n
+  pos: noun
+  tags: ["technology"]
+
+- id: de_drucker
+  de: "der Drucker"
+  en: "printer"
+  gender: m
+  pos: noun
+  tags: ["technology"]
+
+- id: de_lautsprecher
+  de: "der Lautsprecher"
+  en: "loudspeaker"
+  gender: m
+  pos: noun
+  tags: ["technology"]
+
+- id: de_ladegeraet
+  de: "das Ladegerät"
+  en: "charger"
+  gender: n
+  pos: noun
+  tags: ["technology"]
+
+- id: de_akku
+  de: "der Akku"
+  en: "battery (rechargeable)"
+  gender: m
+  pos: noun
+  tags: ["technology"]
+
+- id: de_plattform
+  de: "die Plattform"
+  en: "platform"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_einstellungen
+  de: "die Einstellungen"
+  en: "settings (plural)"
+  pos: noun
+  tags: ["technology"]
+
+- id: de_anleitung
+  de: "die Anleitung"
+  en: "instructions, tutorial"
+  gender: f
+  pos: noun
+  tags: ["technology"]
+
+- id: de_installieren
+  de: "installieren"
+  en: "to install"
+  pos: verb
+  tags: ["technology"]
+
+- id: de_anschliessen
+  de: "anschließen"
+  en: "to plug in, to connect"
+  pos: verb
+  tags: ["technology"]
+
+- id: de_teilen
+  de: "teilen"
+  en: "to share"
+  pos: verb
+  tags: ["technology"]

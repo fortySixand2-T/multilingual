@@ -1,0 +1,268 @@
+- id: de_einwanderung
+  de: "die Einwanderung"
+  en: "immigration"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_einwanderer
+  de: "der Einwanderer"
+  en: "immigrant"
+  gender: mf
+  fem: "die Einwanderin"
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_wohnsitz
+  de: "der Wohnsitz"
+  en: "place of residence"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_staatsbuergerschaft
+  de: "die Staatsbürgerschaft"
+  en: "citizenship"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_staatsangehoerigkeit
+  de: "die Staatsangehörigkeit"
+  en: "nationality"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_visum
+  de: "das Visum"
+  en: "visa"
+  gender: n
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_arbeitserlaubnis
+  de: "die Arbeitserlaubnis"
+  en: "work permit"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_integration
+  de: "die Integration"
+  en: "integration"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_behoerdengang
+  de: "der Behördengang"
+  en: "official procedure (trip to an office)"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_formular
+  de: "das Formular"
+  en: "form"
+  gender: n
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_behoerde
+  de: "die Behörde"
+  en: "authority, government office"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_einbuergerung
+  de: "die Einbürgerung"
+  en: "naturalisation"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_fluechtling
+  de: "der Flüchtling"
+  en: "refugee"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_aufnahme
+  de: "die Aufnahme"
+  en: "reception, welcome"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_anmeldung
+  de: "die Anmeldung"
+  en: "registration (of your address)"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_antrag
+  de: "der Antrag"
+  en: "application, request"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_patenschaft
+  de: "die Patenschaft"
+  en: "sponsorship"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_aufenthaltsstatus
+  de: "der Aufenthaltsstatus"
+  en: "residence status"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_niederlassungserlaubnis
+  de: "die Niederlassungserlaubnis"
+  en: "permanent residence permit"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_asylbewerber
+  de: "der Asylbewerber"
+  en: "asylum seeker"
+  gender: mf
+  fem: "die Asylbewerberin"
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_zulaessigkeit
+  de: "die Zulässigkeit"
+  en: "admissibility"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_anspruch
+  de: "der Anspruch"
+  en: "entitlement, claim"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_biometrisches_foto
+  de: "das biometrische Foto"
+  en: "biometric photo"
+  gender: n
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_fingerabdruck
+  de: "der Fingerabdruck"
+  en: "fingerprint"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_fuehrungszeugnis
+  de: "das Führungszeugnis"
+  en: "police certificate (criminal record check)"
+  gender: n
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_bescheid
+  de: "der Bescheid"
+  en: "official decision, notice"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_buerge
+  de: "der Bürge"
+  en: "guarantor"
+  gender: mf
+  fem: "die Bürgin"
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_familiennachzug
+  de: "der Familiennachzug"
+  en: "family reunification"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_fachkraft
+  de: "die Fachkraft"
+  en: "skilled worker"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_gleichwertigkeit
+  de: "die Gleichwertigkeit"
+  en: "equivalence (of a diploma)"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_anerkennung
+  de: "die Anerkennung"
+  en: "recognition (of qualifications)"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_aufenthaltstitel
+  de: "der Aufenthaltstitel"
+  en: "residence title"
+  gender: m
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_verlaengerung
+  de: "die Verlängerung"
+  en: "renewal, extension"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_ablaufdatum
+  de: "das Ablaufdatum"
+  en: "expiry date"
+  gender: n
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_ablehnung
+  de: "die Ablehnung"
+  en: "refusal, rejection"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_bearbeitungszeit
+  de: "die Bearbeitungszeit"
+  en: "processing time"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_bearbeitungsgebuehr
+  de: "die Bearbeitungsgebühr"
+  en: "processing fee"
+  gender: f
+  pos: noun
+  tags: ["immigration"]
+
+- id: de_aufenthaltserlaubnis
+  de: "die Aufenthaltserlaubnis"
+  en: "temporary residence permit"
+  gender: f
+  pos: noun
+  tags: ["immigration"]

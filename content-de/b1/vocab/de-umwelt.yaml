@@ -1,0 +1,126 @@
+- id: de_umwelt
+  de: "die Umwelt"
+  en: "environment"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_verschmutzung
+  de: "die Verschmutzung"
+  en: "pollution"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_klima
+  de: "das Klima"
+  en: "climate"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_erderwaermung
+  de: "die Erderwärmung"
+  en: "global warming"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_recycling
+  de: "das Recycling"
+  en: "recycling"
+  gender: n
+  pos: noun
+  tags: ["environment"]
+
+- id: de_abfall
+  de: "der Abfall"
+  en: "waste, rubbish"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_verbrauch
+  de: "der Verbrauch"
+  en: "consumption"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_verschwendung
+  de: "die Verschwendung"
+  en: "waste (wasting)"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_planet
+  de: "der Planet"
+  en: "planet"
+  gender: m
+  pos: noun
+  tags: ["environment"]
+
+- id: de_natur
+  de: "die Natur"
+  en: "nature"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_buerger
+  de: "der Bürger"
+  en: "citizen"
+  gender: mf
+  fem: "die Bürgerin"
+  pos: noun
+  tags: ["environment"]
+
+- id: de_solidaritaet
+  de: "die Solidarität"
+  en: "solidarity"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_artenvielfalt
+  de: "die Artenvielfalt"
+  en: "biodiversity"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_nachhaltigkeit
+  de: "die Nachhaltigkeit"
+  en: "sustainability"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_ressource
+  de: "die Ressource"
+  en: "resource"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_tierart
+  de: "die Tierart"
+  en: "animal species"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_energiewende
+  de: "die Energiewende"
+  en: "energy transition"
+  gender: f
+  pos: noun
+  tags: ["environment"]
+
+- id: de_fussabdruck
+  de: "der Fußabdruck"
+  en: "(carbon) footprint"
+  gender: m
+  pos: noun
+  tags: ["environment"]

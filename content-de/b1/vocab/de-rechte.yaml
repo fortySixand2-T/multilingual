@@ -1,0 +1,138 @@
+- id: de_pflicht
+  de: "die Pflicht"
+  en: "obligation, duty"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_widerspruch
+  de: "der Widerspruch"
+  en: "objection, appeal"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_bussgeld
+  de: "das Bußgeld"
+  en: "fine"
+  gender: n
+  pos: noun
+  tags: ["rights"]
+
+- id: de_strafzettel
+  de: "der Strafzettel"
+  en: "(parking) ticket"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_rechtsstreit
+  de: "der Rechtsstreit"
+  en: "legal dispute"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_schlichtung
+  de: "die Schlichtung"
+  en: "mediation"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_schiedsverfahren
+  de: "das Schiedsverfahren"
+  en: "arbitration"
+  gender: n
+  pos: noun
+  tags: ["rights"]
+
+- id: de_klausel
+  de: "die Klausel"
+  en: "clause"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_widerruf
+  de: "der Widerruf"
+  en: "cancellation, withdrawal"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_kuendigungsfrist
+  de: "die Kündigungsfrist"
+  en: "notice period"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_bescheinigung
+  de: "die Bescheinigung"
+  en: "certificate, written confirmation"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_zertifikat
+  de: "das Zertifikat"
+  en: "certificate"
+  gender: n
+  pos: noun
+  tags: ["rights"]
+
+- id: de_notar
+  de: "der Notar"
+  en: "notary"
+  gender: mf
+  fem: "die Notarin"
+  pos: noun
+  tags: ["rights"]
+
+- id: de_vollmacht
+  de: "die Vollmacht"
+  en: "power of attorney"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_einwilligung
+  de: "die Einwilligung"
+  en: "consent"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_datenschutz
+  de: "der Datenschutz"
+  en: "data protection, privacy"
+  gender: m
+  pos: noun
+  tags: ["rights"]
+
+- id: de_beschwerde
+  de: "die Beschwerde"
+  en: "complaint"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_frist
+  de: "die Frist"
+  en: "deadline, time limit"
+  gender: f
+  pos: noun
+  tags: ["rights"]
+
+- id: de_melden
+  de: "melden"
+  en: "to report"
+  pos: verb
+  tags: ["rights"]
+
+- id: de_anzeige_erstatten
+  de: "Anzeige erstatten"
+  en: "to file a complaint (with the police)"
+  pos: phrase
+  tags: ["rights"]

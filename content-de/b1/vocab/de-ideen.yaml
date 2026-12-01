@@ -1,0 +1,152 @@
+- id: de_wahrheit
+  de: "die Wahrheit"
+  en: "truth"
+  gender: f
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_frieden
+  de: "der Frieden"
+  en: "peace"
+  gender: m
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_krieg
+  de: "der Krieg"
+  en: "war"
+  gender: m
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_liebe
+  de: "die Liebe"
+  en: "love"
+  gender: f
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_geist
+  de: "der Geist"
+  en: "mind, spirit"
+  gender: m
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_seele
+  de: "die Seele"
+  en: "soul"
+  gender: f
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_staat
+  de: "der Staat"
+  en: "state (country)"
+  gender: m
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_ordnung
+  de: "die Ordnung"
+  en: "order, tidiness"
+  gender: f
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_sinn
+  de: "der Sinn"
+  en: "sense, meaning"
+  gender: m
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_kraft
+  de: "die Kraft"
+  en: "strength, force"
+  gender: f
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_tod
+  de: "der Tod"
+  en: "death"
+  gender: m
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_beduerfnis
+  de: "das Bedürfnis"
+  en: "need"
+  gender: n
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_lust
+  de: "die Lust"
+  en: "desire (Lust haben = to feel like)"
+  gender: f
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_vergnuegen
+  de: "das Vergnügen"
+  en: "pleasure"
+  gender: n
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_glueck
+  de: "das Glück"
+  en: "luck, happiness"
+  gender: n
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_einverstanden
+  de: "einverstanden"
+  en: "agreed, in agreement"
+  pos: adjective
+  tags: ["ideas"]
+
+- id: de_ursache
+  de: "die Ursache"
+  en: "cause"
+  gender: f
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_aufmerksamkeit
+  de: "die Aufmerksamkeit"
+  en: "attention"
+  gender: f
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_ehrenwort
+  de: "das Ehrenwort"
+  en: "word of honour"
+  gender: n
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_traum
+  de: "der Traum"
+  en: "dream"
+  gender: m
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_blick
+  de: "der Blick"
+  en: "look, glance, view"
+  gender: m
+  pos: noun
+  tags: ["ideas"]
+
+- id: de_schuld
+  de: "die Schuld"
+  en: "fault, blame"
+  gender: f
+  pos: noun
+  tags: ["ideas"]

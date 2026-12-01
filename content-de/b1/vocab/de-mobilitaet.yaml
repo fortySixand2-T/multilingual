@@ -1,0 +1,139 @@
+- id: de_parkhaus
+  de: "das Parkhaus"
+  en: "multi-storey car park"
+  gender: n
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_autobahn
+  de: "die Autobahn"
+  en: "motorway"
+  gender: f
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_maut
+  de: "die Maut"
+  en: "toll"
+  gender: f
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_verkehrsschild
+  de: "das Verkehrsschild"
+  en: "road sign"
+  gender: n
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_tempolimit
+  de: "das Tempolimit"
+  en: "speed limit"
+  gender: n
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_helm
+  de: "der Helm"
+  en: "helmet"
+  gender: m
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_umleitung
+  de: "die Umleitung"
+  en: "diversion, detour"
+  gender: f
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_baustelle
+  de: "die Baustelle"
+  en: "roadworks, building site"
+  gender: f
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_anschluss
+  de: "der Anschluss"
+  en: "connection (train, bus)"
+  gender: m
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_shuttlebus
+  de: "der Shuttlebus"
+  en: "shuttle bus"
+  gender: m
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_arbeitsweg
+  de: "der Arbeitsweg"
+  en: "commute"
+  gender: m
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_monatsticket
+  de: "das Monatsticket"
+  en: "monthly pass"
+  gender: n
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_ladesaeule
+  de: "die Ladesäule"
+  en: "charging station"
+  gender: f
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_elektrisch
+  de: "elektrisch"
+  en: "electric"
+  pos: adjective
+  tags: ["mobility"]
+
+- id: de_reifen
+  de: "der Reifen"
+  en: "tyre"
+  gender: m
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_reparatur
+  de: "die Reparatur"
+  en: "repair"
+  gender: f
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_kfz_versicherung
+  de: "die Kfz-Versicherung"
+  en: "car insurance"
+  gender: f
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_autofahrer
+  de: "der Autofahrer"
+  en: "driver"
+  gender: mf
+  fem: "die Autofahrerin"
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_carsharing
+  de: "das Carsharing"
+  en: "car sharing"
+  gender: n
+  pos: noun
+  tags: ["mobility"]
+
+- id: de_e_roller
+  de: "der E-Roller"
+  en: "e-scooter"
+  gender: m
+  pos: noun
+  tags: ["mobility"]

@@ -1,0 +1,133 @@
+- id: de_portion
+  de: "die Portion"
+  en: "portion"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_naehrwert
+  de: "der Nährwert"
+  en: "nutritional value"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_kalorie
+  de: "die Kalorie"
+  en: "calorie"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_eiweiss
+  de: "das Eiweiß"
+  en: "protein"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_kohlenhydrat
+  de: "das Kohlenhydrat"
+  en: "carbohydrate"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_fett
+  de: "das Fett"
+  en: "fat"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_ballaststoffe
+  de: "die Ballaststoffe"
+  en: "dietary fibre (plural only)"
+  pos: noun
+  tags: ["food"]
+
+- id: de_vitamin
+  de: "das Vitamin"
+  en: "vitamin"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_nahrungsergaenzungsmittel
+  de: "das Nahrungsergänzungsmittel"
+  en: "dietary supplement"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_diaet
+  de: "die Diät"
+  en: "diet (to lose weight)"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_naschen
+  de: "naschen"
+  en: "to snack, to nibble (sweets)"
+  pos: verb
+  tags: ["food"]
+
+- id: de_verdauung
+  de: "die Verdauung"
+  en: "digestion"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_unvertraeglichkeit
+  de: "die Unverträglichkeit"
+  en: "intolerance (food)"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_mindesthaltbarkeitsdatum
+  de: "das Mindesthaltbarkeitsdatum"
+  en: "best-before date"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_herkunft
+  de: "die Herkunft"
+  en: "origin"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_rueckverfolgbarkeit
+  de: "die Rückverfolgbarkeit"
+  en: "traceability"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_tiefgekuehlt
+  de: "tiefgekühlt"
+  en: "frozen"
+  pos: adjective
+  tags: ["food"]
+
+- id: de_verarbeitet
+  de: "verarbeitet"
+  en: "processed"
+  pos: adjective
+  tags: ["food"]
+
+- id: de_wuerzen
+  de: "würzen"
+  en: "to season"
+  pos: verb
+  tags: ["food"]
+
+- id: de_koecheln
+  de: "köcheln"
+  en: "to simmer"
+  pos: verb
+  tags: ["food"]

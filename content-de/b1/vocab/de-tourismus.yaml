@@ -1,0 +1,138 @@
+- id: de_jugendherberge
+  de: "die Jugendherberge"
+  en: "youth hostel"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_ferienwohnung
+  de: "die Ferienwohnung"
+  en: "holiday flat"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_kreuzfahrt
+  de: "die Kreuzfahrt"
+  en: "cruise"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_ausflug
+  de: "der Ausflug"
+  en: "excursion, day trip"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_zwischenstopp
+  de: "der Zwischenstopp"
+  en: "stopover"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_zeitverschiebung
+  de: "die Zeitverschiebung"
+  en: "time difference, jet lag"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_gepaeck
+  de: "das Gepäck"
+  en: "luggage"
+  gender: n
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_boarding
+  de: "das Boarding"
+  en: "boarding"
+  gender: n
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_kurztrip
+  de: "der Kurztrip"
+  en: "short break, getaway"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_tapetenwechsel
+  de: "der Tapetenwechsel"
+  en: "change of scene"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_uebernachtung
+  de: "die Übernachtung"
+  en: "overnight stay"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_mietwagen
+  de: "der Mietwagen"
+  en: "rental car"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_reiseversicherung
+  de: "die Reiseversicherung"
+  en: "travel insurance"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_touristeninformation
+  de: "die Touristeninformation"
+  en: "tourist office"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_sehenswuerdigkeit
+  de: "die Sehenswürdigkeit"
+  en: "sight, attraction"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_aussichtspunkt
+  de: "der Aussichtspunkt"
+  en: "viewpoint, lookout"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_hochsaison
+  de: "die Hochsaison"
+  en: "high season"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_nebensaison
+  de: "die Nebensaison"
+  en: "off season"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_stornierung
+  de: "die Stornierung"
+  en: "cancellation"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_sich_aufhalten
+  de: "sich aufhalten"
+  en: "to stay (somewhere)"
+  pos: verb
+  tags: ["tourism"]

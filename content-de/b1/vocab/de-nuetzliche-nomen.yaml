@@ -1,0 +1,104 @@
+- id: de_art
+  de: "die Art"
+  en: "way, manner, kind"
+  gender: f
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_sorte
+  de: "die Sorte"
+  en: "sort, variety"
+  gender: f
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_fall
+  de: "der Fall"
+  en: "case"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_teil
+  de: "der Teil"
+  en: "part"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_rest
+  de: "der Rest"
+  en: "rest, remainder"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_reihe
+  de: "die Reihe"
+  en: "row, turn"
+  gender: f
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_punkt
+  de: "der Punkt"
+  en: "point, dot"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_grund
+  de: "der Grund"
+  en: "reason, ground"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_anlass
+  de: "der Anlass"
+  en: "occasion"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_eindruck
+  de: "der Eindruck"
+  en: "impression"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_schlag
+  de: "der Schlag"
+  en: "blow, stroke"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_typ
+  de: "der Typ"
+  en: "type, guy"
+  gender: m
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_runde
+  de: "die Runde"
+  en: "round"
+  gender: f
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_rueckkehr
+  de: "die Rückkehr"
+  en: "return"
+  gender: f
+  pos: noun
+  tags: ["expressions"]
+
+- id: de_angelegenheit
+  de: "die Angelegenheit"
+  en: "matter, affair"
+  gender: f
+  pos: noun
+  tags: ["expressions"]

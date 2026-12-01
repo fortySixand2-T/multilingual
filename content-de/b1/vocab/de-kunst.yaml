@@ -1,0 +1,140 @@
+- id: de_roman
+  de: "der Roman"
+  en: "novel"
+  gender: m
+  pos: noun
+  tags: ["arts"]
+
+- id: de_lyrik
+  de: "die Lyrik"
+  en: "poetry"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_theaterstueck
+  de: "das Theaterstück"
+  en: "play (theatre)"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_buehne
+  de: "die Bühne"
+  en: "stage"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_publikum
+  de: "das Publikum"
+  en: "audience"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_regisseur
+  de: "der Regisseur"
+  en: "director (film, stage)"
+  gender: mf
+  fem: "die Regisseurin"
+  pos: noun
+  tags: ["arts"]
+
+- id: de_dreharbeiten
+  de: "die Dreharbeiten"
+  en: "filming, shoot (plural only)"
+  pos: noun
+  tags: ["arts"]
+
+- id: de_figur
+  de: "die Figur"
+  en: "character (in a story)"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_handlung
+  de: "die Handlung"
+  en: "plot"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_lied
+  de: "das Lied"
+  en: "song"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_saenger
+  de: "der Sänger"
+  en: "singer"
+  gender: mf
+  fem: "die Sängerin"
+  pos: noun
+  tags: ["arts"]
+
+- id: de_orchester
+  de: "das Orchester"
+  en: "orchestra"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_instrument
+  de: "das Instrument"
+  en: "instrument"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_galerie
+  de: "die Galerie"
+  en: "gallery"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_atelier
+  de: "das Atelier"
+  en: "studio, workshop (artist's)"
+  gender: n
+  pos: noun
+  tags: ["arts"]
+
+- id: de_kritik
+  de: "die Kritik"
+  en: "review, criticism"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_theaterkasse
+  de: "die Theaterkasse"
+  en: "box office"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_probe
+  de: "die Probe"
+  en: "rehearsal"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_leinwand
+  de: "die Leinwand"
+  en: "canvas, screen"
+  gender: f
+  pos: noun
+  tags: ["arts"]
+
+- id: de_tanz
+  de: "der Tanz"
+  en: "dance"
+  gender: m
+  pos: noun
+  tags: ["arts"]

@@ -1,0 +1,138 @@
+- id: de_paar
+  de: "das Paar"
+  en: "couple"
+  gender: n
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_freundschaft
+  de: "die Freundschaft"
+  en: "friendship"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_vertrauen
+  de: "das Vertrauen"
+  en: "trust"
+  gender: n
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_streit
+  de: "der Streit"
+  en: "argument, quarrel"
+  gender: m
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_trennung
+  de: "die Trennung"
+  en: "break-up, separation"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_versoehnung
+  de: "die Versöhnung"
+  en: "reconciliation"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_scheidung
+  de: "die Scheidung"
+  en: "divorce"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_verlobung
+  de: "die Verlobung"
+  en: "engagement"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_ledig
+  de: "ledig"
+  en: "single (not married)"
+  pos: adjective
+  tags: ["relationships"]
+
+- id: de_partner
+  de: "der Partner"
+  en: "partner, spouse"
+  gender: mf
+  fem: "die Partnerin"
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_schwiegereltern
+  de: "die Schwiegereltern"
+  en: "in-laws (plural only)"
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_verhaeltnis
+  de: "das Verhältnis"
+  en: "relationship, terms"
+  gender: n
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_respekt
+  de: "der Respekt"
+  en: "respect"
+  gender: m
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_eifersucht
+  de: "die Eifersucht"
+  en: "jealousy"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_unterstuetzung
+  de: "die Unterstützung"
+  en: "support"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_vertrautheit
+  de: "die Vertrautheit"
+  en: "closeness, intimacy"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_missverstaendnis
+  de: "das Missverständnis"
+  en: "misunderstanding"
+  gender: n
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_sich_trennen
+  de: "sich trennen"
+  en: "to split up"
+  pos: verb
+  tags: ["relationships"]
+
+- id: de_begegnung
+  de: "die Begegnung"
+  en: "encounter, meeting"
+  gender: f
+  pos: noun
+  tags: ["relationships"]
+
+- id: de_nachbar
+  de: "der Nachbar"
+  en: "neighbour"
+  gender: mf
+  fem: "die Nachbarin"
+  pos: noun
+  tags: ["relationships"]

@@ -1,0 +1,240 @@
+- id: de_sprechstunde
+  de: "die Sprechstunde"
+  en: "consultation, surgery hours"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_diagnose
+  de: "die Diagnose"
+  en: "diagnosis"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_behandlung
+  de: "die Behandlung"
+  en: "treatment"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_operation
+  de: "die Operation"
+  en: "operation, surgery"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_befund
+  de: "der Befund"
+  en: "test results, findings"
+  gender: m
+  pos: noun
+  tags: ["health"]
+
+- id: de_roentgenaufnahme
+  de: "die Röntgenaufnahme"
+  en: "X-ray"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_facharzt
+  de: "der Facharzt"
+  en: "specialist (doctor)"
+  gender: mf
+  fem: "die Fachärztin"
+  pos: noun
+  tags: ["health"]
+
+- id: de_allgemeinmediziner
+  de: "der Allgemeinmediziner"
+  en: "general practitioner"
+  gender: mf
+  fem: "die Allgemeinmedizinerin"
+  pos: noun
+  tags: ["health"]
+
+- id: de_krankenkasse
+  de: "die Krankenkasse"
+  en: "health insurance (fund)"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_gesundheitskarte
+  de: "die Gesundheitskarte"
+  en: "health insurance card"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_nachsorge
+  de: "die Nachsorge"
+  en: "follow-up care"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_genesung
+  de: "die Genesung"
+  en: "recovery"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_schmerz
+  de: "der Schmerz"
+  en: "pain"
+  gender: m
+  pos: noun
+  tags: ["health"]
+
+- id: de_allergie
+  de: "die Allergie"
+  en: "allergy"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_antibiotikum
+  de: "das Antibiotikum"
+  en: "antibiotic"
+  gender: n
+  pos: noun
+  tags: ["health"]
+
+- id: de_nebenwirkung
+  de: "die Nebenwirkung"
+  en: "side effect"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_krankenhausaufenthalt
+  de: "der Krankenhausaufenthalt"
+  en: "hospital stay"
+  gender: m
+  pos: noun
+  tags: ["health"]
+
+- id: de_aufsuchen
+  de: "aufsuchen"
+  en: "to go and see (a doctor)"
+  pos: verb
+  tags: ["health"]
+
+- id: de_notaufnahme
+  de: "die Notaufnahme"
+  en: "emergency room, A&E"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_ersteinschaetzung
+  de: "die Ersteinschätzung"
+  en: "triage"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_trage
+  de: "die Trage"
+  en: "stretcher"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_notfallsanitaeter
+  de: "der Notfallsanitäter"
+  en: "paramedic"
+  gender: mf
+  fem: "die Notfallsanitäterin"
+  pos: noun
+  tags: ["health"]
+
+- id: de_blutabnahme
+  de: "die Blutabnahme"
+  en: "blood test (taking blood)"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_impfung
+  de: "die Impfung"
+  en: "vaccination"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_akut
+  de: "akut"
+  en: "acute"
+  pos: adjective
+  tags: ["health"]
+
+- id: de_gutartig
+  de: "gutartig"
+  en: "benign"
+  pos: adjective
+  tags: ["health"]
+
+- id: de_schwerwiegend
+  de: "schwerwiegend"
+  en: "serious, severe"
+  pos: adjective
+  tags: ["health"]
+
+- id: de_ansteckend
+  de: "ansteckend"
+  en: "contagious"
+  pos: adjective
+  tags: ["health"]
+
+- id: de_immunsystem
+  de: "das Immunsystem"
+  en: "immune system"
+  gender: n
+  pos: noun
+  tags: ["health"]
+
+- id: de_dosierung
+  de: "die Dosierung"
+  en: "dosage"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_physiotherapie
+  de: "die Physiotherapie"
+  en: "physiotherapy"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_rehabilitation
+  de: "die Rehabilitation"
+  en: "rehabilitation"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_erholung
+  de: "die Erholung"
+  en: "recuperation, convalescence"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_heilen
+  de: "heilen"
+  en: "to heal, to cure"
+  pos: verb
+  tags: ["health"]
+
+- id: de_pflegen
+  de: "pflegen"
+  en: "to care for, to nurse"
+  pos: verb
+  tags: ["health"]

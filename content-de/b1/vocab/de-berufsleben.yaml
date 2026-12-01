@@ -1,0 +1,266 @@
+- id: de_bewerbung
+  de: "die Bewerbung"
+  en: "job application"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_personalchef
+  de: "der Personalchef"
+  en: "head of HR, recruiter"
+  gender: mf
+  fem: "die Personalchefin"
+  pos: noun
+  tags: ["work"]
+
+- id: de_einstellung
+  de: "die Einstellung"
+  en: "hiring"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_ziel
+  de: "das Ziel"
+  en: "goal, target"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_befoerderung
+  de: "die Beförderung"
+  en: "promotion"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_verantwortung
+  de: "die Verantwortung"
+  en: "responsibility"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_homeoffice
+  de: "das Homeoffice"
+  en: "working from home"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_produktivitaet
+  de: "die Produktivität"
+  en: "productivity"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_entlassung
+  de: "die Entlassung"
+  en: "dismissal, layoff"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_freiberufler
+  de: "der Freiberufler"
+  en: "freelancer"
+  gender: mf
+  fem: "die Freiberuflerin"
+  pos: noun
+  tags: ["work"]
+
+- id: de_gewerkschaft
+  de: "die Gewerkschaft"
+  en: "trade union"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_verguetung
+  de: "die Vergütung"
+  en: "pay, remuneration"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_versetzung
+  de: "die Versetzung"
+  en: "job transfer"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_hierarchie
+  de: "die Hierarchie"
+  en: "hierarchy"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_umschulung
+  de: "die Umschulung"
+  en: "retraining"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_verhandlung
+  de: "die Verhandlung"
+  en: "negotiation"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_aufstieg
+  de: "der Aufstieg"
+  en: "advancement, rise"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_kuendigung
+  de: "die Kündigung"
+  en: "resignation, notice"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_anschreiben
+  de: "das Anschreiben"
+  en: "cover letter"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_stellenangebot
+  de: "das Stellenangebot"
+  en: "job offer, vacancy"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_stellenanzeige
+  de: "die Stellenanzeige"
+  en: "job advertisement"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_probezeit
+  de: "die Probezeit"
+  en: "probationary period"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_tarifvertrag
+  de: "der Tarifvertrag"
+  en: "collective agreement"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_ueberstunden
+  de: "die Überstunden"
+  en: "overtime (plural)"
+  pos: noun
+  tags: ["work"]
+
+- id: de_zusatzleistungen
+  de: "die Zusatzleistungen"
+  en: "benefits, perks (plural)"
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitslosengeld
+  de: "das Arbeitslosengeld"
+  en: "unemployment benefit"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_beitrag
+  de: "der Beitrag"
+  en: "contribution"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_rente
+  de: "die Rente"
+  en: "pension, retirement"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_betriebszugehoerigkeit
+  de: "die Betriebszugehörigkeit"
+  en: "length of service"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_mentoring
+  de: "das Mentoring"
+  en: "mentoring"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_netzwerken
+  de: "das Netzwerken"
+  en: "networking"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_vorgesetzte
+  de: "der Vorgesetzte"
+  en: "supervisor, boss"
+  gender: mf
+  fem: "die Vorgesetzte"
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsprobe
+  de: "die Arbeitsprobe"
+  en: "work sample, portfolio piece"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_absage
+  de: "die Absage"
+  en: "rejection (letter)"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitszeugnis
+  de: "das Arbeitszeugnis"
+  en: "reference (from an employer)"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_einarbeitung
+  de: "die Einarbeitung"
+  en: "induction, onboarding"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_elternzeit
+  de: "die Elternzeit"
+  en: "parental leave"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_gleitzeit
+  de: "die Gleitzeit"
+  en: "flexitime"
+  gender: f
+  pos: noun
+  tags: ["work"]
