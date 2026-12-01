@@ -330,7 +330,7 @@ def rules(word: str) -> str:
 
 # --- a card's word -------------------------------------------------------------------
 
-# Hand-checked IPA for course words Wiktionary's table lacks and the rules get wrong
+# Hand-checked IPA for course words Wiktionary's table lacks (or garbles) and the rules get wrong
 # (foreign stress: Italien, Reservierung; -ien as /iən/; feminines in -in whose
 # masculine stress the rules can't see). A word here counts as checked, not "rules".
 CHECKED = {
@@ -353,6 +353,53 @@ CHECKED = {
     "Spanien": "ˈʃpaːniən",
     "Italien": "iˈtaːliən",
     "Reservierung": "ʁezɛʁˈviːʁʊŋ",
+    # A2, and Wiktionary rows that come through garbled
+    "Cousin": "kuˈzɛ̃ː",
+    "nehmen": "ˈneːmən",
+    "sagen": "ˈzaːgən",
+    "Süden": "ˈzyːdən",
+    "vierzehn": "ˈfɪʁtseːn",
+    "Büro": "byˈʁoː",
+    "Sport": "ʃpɔʁt",
+    "Fahrrad": "ˈfaːɐʁaːt",
+    "bringen": "ˈbʁɪŋən",
+    "merken": "ˈmɛʁkən",
+    "einsteigen": "ˈaɪnʃtaɪgən",
+    "aussteigen": "ˈaʊsʃtaɪgən",
+    "folgen": "ˈfɔlgən",
+    "hinzufügen": "hɪnˈtsuːfyːgən",
+    "bedanken": "bəˈdaŋkən",
+    "Sorgen": "ˈzɔʁgən",
+    "durchfallen": "ˈdʊʁçfalən",
+    "malen": "ˈmaːlən",
+    "fallen": "ˈfalən",
+    "Flughafen": "ˈfluːkhaːfən",
+    "zurückgeben": "tsuˈʁʏkgeːbən",
+    "Lebenslauf": "ˈleːbənslaʊf",
+    "so": "zoː",
+    "Firma": "ˈfɪʁma",
+    "Steuer": "ˈʃtɔʏɐ",
+    "stehlen": "ˈʃteːlən",
+    "Schwimmen": "ˈʃvɪmən",
+    "tanzen": "ˈtantsən",
+    "Kirche": "ˈkɪʁçə",
+    "Mensa": "ˈmɛnza",
+    "Karriere": "kaˈʁjeːʁə",
+    "Erntedankfest": "ˈɛʁntədaŋkfɛst",
+    "Mailbox": "ˈmeːlbɔks",
+    "Dekoration": "dekoʁaˈtsjoːn",
+    "gelangweilt": "gəˈlaŋvaɪlt",
+    "Tablette": "taˈblɛtə",
+    "SMS": "ɛsʔɛmˈʔɛs",
+    "Adresse": "aˈdʁɛsə",
+    "Abschleppdienst": "ˈapʃlɛpdiːnst",
+    "reservieren": "ʁezɛʁˈviːʁən",
+    "Trainerin": "ˈtʁɛːnəʁɪn",
+    "E-Mail": "ˈiːmeːl",
+    "U-Bahn": "ˈuːbaːn",
+    "S-Bahn": "ˈɛsbaːn",
+    "Fahrplan": "ˈfaːɐplaːn",
+    "Lenkrad": "ˈlɛŋkʁaːt",
 }
 
 
@@ -361,10 +408,10 @@ def word_ipa(word: str) -> tuple[str, str]:
     word = word.strip(".,;:!?()\"'")
     if not word:
         return "", "wiktionary"
+    if ipa := CHECKED.get(word):  # hand-checked wins over a garbled Wiktionary row
+        return ipa, "checked"
     if ipa := known(word):
         return ipa, "wiktionary"
-    if ipa := CHECKED.get(word):
-        return ipa, "checked"
     if ipa := compound(word.lower()):
         return ipa, "compound"
     return rules(word), "rules"

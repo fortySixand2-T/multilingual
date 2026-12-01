@@ -1,0 +1,82 @@
+id: de-emergencies-a2-01
+title: "Emergencies"
+grammar_point: "the Sie-imperative: Rufen Sie die Polizei! Helfen Sie mir!"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 9
+new_vocab: [de_unfall, de_krankenwagen, de_verletzung, de_verletzt, de_hilfe, de_polizei, de_dieb, de_diebstahl, de_brand, de_alarm, de_gefahr, de_helfen, de_rufen, de_warnen, de_zeuge, de_anzeige, de_panne, de_abschleppdienst, de_erste_hilfe, de_feuerloescher]
+pass_threshold: 8.0
+exercises:
+  - id: de-emergencies-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Unfall", "accident"]
+      - ["der Krankenwagen", "ambulance"]
+      - ["die Verletzung", "injury"]
+      - ["verletzt", "injured"]
+      - ["die Hilfe", "help"]
+
+  - id: de-emergencies-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Polizei", "police"]
+      - ["der Dieb", "thief"]
+      - ["der Diebstahl", "theft"]
+      - ["der Brand", "fire (blaze)"]
+      - ["der Alarm", "alarm"]
+
+  - id: de-emergencies-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Gefahr", "danger"]
+      - ["helfen", "to help"]
+      - ["rufen", "to call, to shout"]
+      - ["warnen", "to warn"]
+      - ["der Zeuge", "witness"]
+
+  - id: de-emergencies-a2-01.e4
+    type: match_pairs
+    pairs:
+      - ["die Anzeige", "police report, complaint"]
+      - ["die Panne", "breakdown"]
+      - ["der Abschleppdienst", "towing service"]
+      - ["die Erste Hilfe", "first aid"]
+      - ["der Feuerlöscher", "fire extinguisher"]
+
+  - id: de-emergencies-a2-01.e5
+    type: mcq
+    prompt: "“___ Sie einen Krankenwagen!” (Call an ambulance!)"
+    options: ["Rufen", "Ruft", "Ruf"]
+    answer: "Rufen"
+    explain: "Sie-imperative: the verb comes first, then Sie: Rufen Sie …!"
+
+  - id: de-emergencies-a2-01.e6
+    type: mcq
+    prompt: "“Hilfe! ___ Sie mir, bitte!”"
+    options: ["Helfen", "Hilf", "Helft"]
+    answer: "Helfen"
+    explain: "helfen takes the dative: Helfen Sie mir!"
+
+  - id: de-emergencies-a2-01.e7
+    type: mcq
+    prompt: "Which number do you call for the police in Germany?"
+    options: ["110", "112", "911"]
+    answer: "110"
+    explain: "In Germany: 110 for the Polizei, 112 for the fire brigade and a Krankenwagen."
+
+  - id: de-emergencies-a2-01.e8
+    type: word_bank
+    prompt: "Build: “There has been an accident.”"
+    tokens: ["Es", "gab", "einen", "Unfall", "ein", "hat"]
+    answer: ["Es", "gab", "einen", "Unfall"]
+
+  - id: de-emergencies-a2-01.e9
+    type: translate
+    prompt: "Translate: “Help!”"
+    answer: "Hilfe!"
+    accept: ["Hilfe"]
+
+  - id: de-emergencies-a2-01.e10
+    type: listen_type
+    audio_ref: a2/audio/feuerloescher-de.mp3
+    answer: "Feuerlöscher"
+    prompt: "Type the word you hear."

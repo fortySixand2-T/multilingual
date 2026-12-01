@@ -1,0 +1,60 @@
+id: de-verbs-a2-01
+title: "Comings and goings"
+grammar_point: "the Perfekt with sein: ich bin zurückgekommen, sie ist gefallen"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_zurueckkommen, de_umziehen, de_fallen, de_werden, de_sterben, de_folgen, de_passieren, de_fliegen, de_verlassen]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbs-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["zurückkommen", "to come back"]
+      - ["umziehen", "to move (house)"]
+      - ["fallen", "to fall"]
+
+  - id: de-verbs-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["werden", "to become"]
+      - ["sterben", "to die"]
+      - ["folgen", "to follow"]
+
+  - id: de-verbs-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["passieren", "to happen"]
+      - ["fliegen", "to fly"]
+      - ["verlassen", "to leave (a place, a person)"]
+
+  - id: de-verbs-a2-01.e4
+    type: mcq
+    prompt: "“Das Kind ___ vom Stuhl gefallen.”"
+    options: ["ist", "hat", "war"]
+    answer: "ist"
+    explain: "Verbs of movement and change take sein: es ist gefallen."
+
+  - id: de-verbs-a2-01.e5
+    type: mcq
+    prompt: "“Er ___ Arzt geworden.”"
+    options: ["ist", "hat", "wird"]
+    answer: "ist"
+    explain: "werden takes sein: er ist … geworden."
+
+  - id: de-verbs-a2-01.e6
+    type: word_bank
+    prompt: "Build: “We moved last year.”"
+    tokens: ["Wir", "sind", "letztes", "Jahr", "umgezogen", "haben", "letzte"]
+    answer: ["Wir", "sind", "letztes", "Jahr", "umgezogen"]
+
+  - id: de-verbs-a2-01.e7
+    type: translate
+    prompt: "Translate: “What happened?”"
+    answer: "Was ist passiert?"
+    accept: ["Was ist passiert"]
+
+  - id: de-verbs-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/zurueckkommen-de.mp3
+    answer: "zurückkommen"
+    prompt: "Type the word you hear."

@@ -1,0 +1,48 @@
+id: de-travail-a2-02
+title: "The workplace"
+grammar_point: "bei + dative for where you work: bei einer Firma arbeiten"
+grammar_category: "Expressions & communication"
+est_minutes: 7
+new_vocab: [de_chef, de_firma, de_gehalt, de_arbeit_suchen, de_verdienen]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["der Chef", "boss"]
+      - ["die Firma", "company, firm"]
+      - ["das Gehalt", "salary"]
+      - ["Arbeit suchen", "to look for work"]
+      - ["verdienen", "to earn"]
+
+  - id: de-travail-a2-02.e2
+    type: mcq
+    prompt: "“Meine Schwester arbeitet ___ einer großen Firma.”"
+    options: ["bei", "in", "zu"]
+    answer: "bei"
+    explain: "bei + dative: bei einer Firma arbeiten."
+
+  - id: de-travail-a2-02.e3
+    type: mcq
+    prompt: "“Wie viel ___ du?” (earn)"
+    options: ["verdienst", "verdient", "verdiene"]
+    answer: "verdienst"
+    explain: "verdienen → du verdienst."
+
+  - id: de-travail-a2-02.e4
+    type: translate
+    prompt: "Translate: “the boss” (a woman)"
+    answer: "die Chefin"
+    accept: ["Chefin"]
+
+  - id: de-travail-a2-02.e5
+    type: listen_type
+    audio_ref: a2/audio/gehalt-de.mp3
+    answer: "Gehalt"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-a2-02.e6
+    type: word_bank
+    prompt: "Build: “I am looking for work.”"
+    tokens: ["Ich", "suche", "Arbeit", "sucht", "Stelle"]
+    answer: ["Ich", "suche", "Arbeit"]

@@ -1,0 +1,153 @@
+- id: de_fest
+  de: "das Fest"
+  ipa: das fɛst
+  en: "party, festival"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_geburtstag
+  de: "der Geburtstag"
+  ipa: deːɐ gəˈbuːɐtstaːk
+  en: "birthday"
+  gender: m
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_geschenk
+  de: "das Geschenk"
+  ipa: das gəˈʃɛŋk
+  en: "present, gift"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_einladung
+  de: "die Einladung"
+  ipa: diː ˈaɪnlaːdʊŋ
+  en: "invitation"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_weihnachten
+  de: "Weihnachten"
+  ipa: ˈvaɪnaxtən
+  en: "Christmas"
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_ostern
+  de: "Ostern"
+  ipa: ˈoːstɐn
+  en: "Easter"
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_silvester
+  de: "Silvester"
+  ipa: zɪlˈvɛstɐ
+  en: "New Year's Eve"
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_valentinstag
+  de: "der Valentinstag"
+  ipa: deːɐ ˈvalɛntiːnstaːk
+  en: "Valentine's Day"
+  gender: m
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_erntedankfest
+  de: "das Erntedankfest"
+  ipa: das ˈɛʁntədaŋkfɛst
+  en: "harvest festival, Thanksgiving"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_karneval
+  de: "der Karneval"
+  ipa: deːɐ ˈkaʁnəval
+  en: "carnival"
+  gender: m
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_hochzeit
+  de: "die Hochzeit"
+  ipa: diː ˈhɔxtsaɪt
+  en: "wedding"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_taufe
+  de: "die Taufe"
+  ipa: diː ˈtaʊfə
+  en: "christening"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_feuerwerk
+  de: "das Feuerwerk"
+  ipa: das ˈfɔʏɐvɛʁk
+  en: "fireworks"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_dekoration
+  de: "die Dekoration"
+  ipa: diː dekoʁaˈtsjoːn
+  en: "decoration"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_kerze
+  de: "die Kerze"
+  ipa: diː ˈkɛʁtsə
+  en: "candle"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_wuenschen
+  de: "wünschen"
+  ipa: ˈvʏnʃən
+  en: "to wish"
+  pos: verb
+  tags: ["celebrations"]
+
+- id: de_feiern
+  de: "feiern"
+  ipa: ˈfaɪɐn
+  en: "to celebrate"
+  pos: verb
+  tags: ["celebrations"]
+
+- id: de_einladen
+  de: "einladen"
+  ipa: ˈaɪnlaːdən
+  en: "to invite"
+  pos: verb
+  tags: ["celebrations"]
+
+- id: de_festumzug
+  de: "der Festumzug"
+  ipa: deːɐ ˈfɛstʊmtsuːk
+  en: "parade"
+  gender: m
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_kostuem
+  de: "das Kostüm"
+  ipa: das kɔsˈtyːm
+  en: "costume"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]

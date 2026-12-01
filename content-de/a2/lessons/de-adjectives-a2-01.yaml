@@ -1,0 +1,61 @@
+id: de-adjectives-a2-01
+title: "Sure, fair, the same"
+grammar_point: "comparatives and superlatives: hart → härter, gut → besser → am besten"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [de_sicher, de_gerecht, de_verrueckt, de_hart, de_bequem, de_aehnlich, de_gleich, de_beste, de_niedrig]
+pass_threshold: 8.0
+exercises:
+  - id: de-adjectives-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["sicher", "sure; safe"]
+      - ["gerecht", "fair, just"]
+      - ["verrückt", "crazy"]
+
+  - id: de-adjectives-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["hart", "hard"]
+      - ["bequem", "comfortable"]
+      - ["ähnlich", "similar"]
+
+  - id: de-adjectives-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["gleich", "the same, equal"]
+      - ["beste", "best"]
+      - ["niedrig", "low"]
+
+  - id: de-adjectives-a2-01.e4
+    type: mcq
+    prompt: "“Der Stein ist ___ als das Holz.” (harder)"
+    options: ["härter", "harter", "mehr hart"]
+    answer: "härter"
+    explain: "Short adjectives often take an umlaut in the comparative: hart → härter."
+
+  - id: de-adjectives-a2-01.e5
+    type: mcq
+    prompt: "“Das ist die ___ Idee!” (the best)"
+    options: ["beste", "besser", "gute"]
+    answer: "beste"
+    explain: "gut → besser → am besten; before a noun: die beste Idee."
+
+  - id: de-adjectives-a2-01.e6
+    type: mcq
+    prompt: "“Wir haben ___ Schuhe.” (the same shoes)"
+    options: ["die gleichen", "gleich", "die gleiche"]
+    answer: "die gleichen"
+    explain: "gleich takes adjective endings: die gleichen Schuhe (plural)."
+
+  - id: de-adjectives-a2-01.e7
+    type: word_bank
+    prompt: "Build: “This sofa is more comfortable.”"
+    tokens: ["Dieses", "Sofa", "ist", "bequemer", "bequem", "mehr"]
+    answer: ["Dieses", "Sofa", "ist", "bequemer"]
+
+  - id: de-adjectives-a2-01.e8
+    type: translate
+    prompt: "Translate: “Are you sure?” (formal)"
+    answer: "Sind Sie sicher?"
+    accept: ["Sind Sie sicher", "Bist du sicher?", "Bist du sicher"]

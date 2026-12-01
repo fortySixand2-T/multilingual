@@ -1,0 +1,75 @@
+id: de-studies-a2-01
+title: "Studying"
+grammar_point: "the Perfekt: sie hat bestanden, er ist durchgefallen"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_kurs, de_note, de_zeugnis, de_semester, de_schulanfang, de_mensa, de_stundenplan, de_stipendium, de_auswendig_lernen, de_wiederholen, de_sitzen_bleiben, de_bestehen, de_durchfallen, de_sich_anmelden, de_referat, de_mitschueler, de_vorlesung, de_labor, de_nachhilfelehrer, de_schliessfach]
+pass_threshold: 8.0
+exercises:
+  - id: de-studies-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Kurs", "course, class"]
+      - ["die Note", "grade, mark"]
+      - ["das Zeugnis", "school report"]
+      - ["das Semester", "semester, term"]
+      - ["der Schulanfang", "start of the school year"]
+
+  - id: de-studies-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Mensa", "canteen (school, university)"]
+      - ["der Stundenplan", "timetable (school)"]
+      - ["das Stipendium", "scholarship"]
+      - ["auswendig lernen", "to learn by heart"]
+      - ["wiederholen", "to revise, to go over"]
+
+  - id: de-studies-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["sitzen bleiben", "to repeat a year"]
+      - ["bestehen", "to pass (an exam)"]
+      - ["durchfallen", "to fail (an exam)"]
+      - ["sich anmelden", "to enrol, to register"]
+      - ["das Referat", "presentation (in class)"]
+
+  - id: de-studies-a2-01.e4
+    type: match_pairs
+    pairs:
+      - ["der Mitschüler", "classmate"]
+      - ["die Vorlesung", "lecture"]
+      - ["das Labor", "lab"]
+      - ["der Nachhilfelehrer", "tutor"]
+      - ["das Schließfach", "locker"]
+
+  - id: de-studies-a2-01.e5
+    type: mcq
+    prompt: "“Sie ___ die Prüfung bestanden.”"
+    options: ["hat", "ist", "haben"]
+    answer: "hat"
+    explain: "bestehen takes haben: sie hat bestanden."
+
+  - id: de-studies-a2-01.e6
+    type: mcq
+    prompt: "“Leider ___ er durchgefallen.”"
+    options: ["ist", "hat", "war"]
+    answer: "ist"
+    explain: "durchfallen takes sein: er ist durchgefallen."
+
+  - id: de-studies-a2-01.e7
+    type: word_bank
+    prompt: "Build: “I have a good grade.”"
+    tokens: ["Ich", "habe", "eine", "gute", "Note", "einen", "guter"]
+    answer: ["Ich", "habe", "eine", "gute", "Note"]
+
+  - id: de-studies-a2-01.e8
+    type: translate
+    prompt: "Translate: “the scholarship”"
+    answer: "das Stipendium"
+    accept: ["Stipendium"]
+
+  - id: de-studies-a2-01.e9
+    type: listen_type
+    audio_ref: a2/audio/vorlesung-de.mp3
+    answer: "Vorlesung"
+    prompt: "Type the word you hear."

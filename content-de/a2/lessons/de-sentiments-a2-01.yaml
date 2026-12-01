@@ -1,0 +1,32 @@
+id: de-sentiments-a2-01
+title: "Feelings & opinions"
+grammar_point: "Ich denke, dass …: dass sends the verb to the end"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_zufrieden, de_traurig, de_muede, de_moegen, de_denken]
+pass_threshold: 8.0
+exercises:
+  - id: de-sentiments-a2-01.e1
+    type: mcq
+    prompt: "“Ich denke, dass er ___ ist.” (tired)"
+    options: ["müde", "traurig", "zufrieden"]
+    answer: "müde"
+    explain: "After dass the verb goes to the end: …, dass er müde ist."
+
+  - id: de-sentiments-a2-01.e2
+    type: mcq
+    prompt: "“___ Sie Kaffee?” (Do you like coffee?)"
+    options: ["Mögen", "Möchten", "Magst"]
+    answer: "Mögen"
+    explain: "mögen = to like: Mögen Sie …? (formal)."
+
+  - id: de-sentiments-a2-01.e3
+    type: translate
+    prompt: "Translate: “sad”"
+    answer: "traurig"
+
+  - id: de-sentiments-a2-01.e4
+    type: word_bank
+    prompt: "Build: “I think that it is good.”"
+    tokens: ["Ich", "denke", "dass", "es", "gut", "ist", "das"]
+    answer: ["Ich", "denke", "dass", "es", "gut", "ist"]

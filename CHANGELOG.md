@@ -1155,3 +1155,10 @@
 - [2026-11-30] Created: content-de/a2/speaking/de-section-{a,b}-*.yaml — six German A2 speaking topics (A: bibliothek, wohnung, reise; B: markt, viertel, verkehrsmittel), twins of the French A2 topics
 - [2026-11-30] Created: content-de/a2/writing/de-section-{a,b}-*.yaml — eight German A2 writing tasks (doctor, hotel, landlord, weekend, healthy-eating, public-transport, remote-work, travel) with de_ target_vocab ids from the A2 bank
 - [2026-11-30] Modified: content-de/a2/speaking — "Ruhe oder Trubel" for le calme ou l'animation
+- [2026-11-30] Created: content-de/a2/vocab/*.yaml (25 decks) — German A2 vocabulary, 518 cards mirroring French A2 topic for topic
+- [2026-11-30] Created: content-de/a2/lessons/de-*.yaml (59 lessons) — German A2 lessons, same exercise-type mix as French A2
+- [2026-11-30] Created: content-de/a2/path.yaml — 35 units de-a2.u1–u35 mirroring the French A2 path
+- [2026-11-30] Created: content-de/a2/audio/*.mp3 (566 files) — TTS of the 518 A2 cards, 13 feminine forms and 35 listen_type answers
+- [2026-11-30] Modified: content-de/a2/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 48 hand-checked IPA entries (A2 loans, garbled Wiktionary rows); CHECKED now wins over Wiktionary
+- [2026-11-30] Modified: content-de/a1/vocab/{de-familie,de-verben,de-wegbeschreibung,de-zahlen}.yaml — fixed garbled IPA (Cousin, nehmen, sagen, Süden, vierzehn)

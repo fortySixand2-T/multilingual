@@ -1,0 +1,45 @@
+id: de-adverbs-a2-01
+title: "Since, so, even"
+grammar_point: "seit + dative for something still going on: Ich wohne seit zwei Jahren hier"
+grammar_category: "Logical connectors"
+est_minutes: 6
+new_vocab: [de_seit, de_also, de_so, de_sogar, de_deshalb]
+pass_threshold: 8.0
+exercises:
+  - id: de-adverbs-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["seit", "since; for (time)"]
+      - ["also", "so, therefore"]
+      - ["so", "so; as (so … wie = as … as)"]
+
+  - id: de-adverbs-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["sogar", "even"]
+      - ["deshalb", "that's why, therefore"]
+
+  - id: de-adverbs-a2-01.e3
+    type: mcq
+    prompt: "“Ich lerne ___ einem Jahr Deutsch.”"
+    options: ["seit", "vor", "für"]
+    answer: "seit"
+    explain: "seit + dative, with the present tense: the action is still going on."
+
+  - id: de-adverbs-a2-01.e4
+    type: mcq
+    prompt: "“Es regnet, ___ bleiben wir zu Hause.”"
+    options: ["deshalb", "weil", "sogar"]
+    answer: "deshalb"
+    explain: "deshalb (that's why) is followed by the verb: deshalb bleiben wir."
+
+  - id: de-adverbs-a2-01.e5
+    type: word_bank
+    prompt: "Build: “He is as tall as his father.”"
+    tokens: ["Er", "ist", "so", "groß", "wie", "sein", "Vater", "als"]
+    answer: ["Er", "ist", "so", "groß", "wie", "sein", "Vater"]
+
+  - id: de-adverbs-a2-01.e6
+    type: translate
+    prompt: "Translate: “even” (as in: even on Sundays)"
+    answer: "sogar"

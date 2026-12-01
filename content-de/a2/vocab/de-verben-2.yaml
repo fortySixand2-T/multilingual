@@ -1,0 +1,160 @@
+- id: de_schreien
+  de: "schreien"
+  ipa: ˈʃʁaɪən
+  en: "to shout, to scream"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_kaputtmachen
+  de: "kaputtmachen"
+  ipa: kaˈpʊtmaxən
+  en: "to break"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ueberqueren
+  de: "überqueren"
+  ipa: yːbɐˈkveːʁən
+  en: "to cross"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_kuessen
+  de: "küssen"
+  ipa: ˈkʏsən
+  en: "to kiss"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_umarmen
+  de: "umarmen"
+  ipa: ʊmˈaʁmən
+  en: "to hug"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_traeumen
+  de: "träumen"
+  ipa: ˈtʁɔʏmən
+  en: "to dream"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ueben
+  de: "üben"
+  ipa: ˈyːbən
+  en: "to practise"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_vorstellen
+  de: "vorstellen"
+  ipa: ˈfoːɐʃtɛlən
+  en: "to introduce"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_stehlen
+  de: "stehlen"
+  ipa: ˈʃteːlən
+  en: "to steal"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_mitnehmen
+  de: "mitnehmen"
+  ipa: ˈmɪtneːmən
+  en: "to take along"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_abholen
+  de: "abholen"
+  ipa: ˈaphoːlən
+  en: "to pick up, to collect"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zurueckbringen
+  de: "zurückbringen"
+  ipa: tsuˈʁʏkbʁɪŋən
+  en: "to bring back"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ausziehen
+  de: "ausziehen"
+  ipa: ˈaʊstsiːən
+  en: "to take off (clothes)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_halten
+  de: "halten"
+  ipa: ˈhaltən
+  en: "to hold; to stop"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_loslassen
+  de: "loslassen"
+  ipa: ˈloːslasən
+  en: "to let go"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_druecken
+  de: "drücken"
+  ipa: ˈdʁʏkən
+  en: "to press, to squeeze"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_rutschen
+  de: "rutschen"
+  ipa: ˈʁʊtʃən
+  en: "to slip, to slide"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_freuen
+  de: "sich freuen"
+  ipa: zɪç ˈfʁɔʏən
+  en: "to be glad"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_sorgen_machen
+  de: "sich Sorgen machen"
+  ipa: zɪç ˈzɔʁgən ˈmaxən
+  en: "to worry"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_verlieben
+  de: "sich verlieben"
+  ipa: zɪç fɐˈliːbən
+  en: "to fall in love"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_interessieren
+  de: "sich interessieren für"
+  ipa: zɪç ɪntəʁɛˈsiːʁən fyːɐ
+  en: "to be interested in"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_erinnern
+  de: "sich erinnern an"
+  ipa: zɪç ɛɐˈɪnɐn an
+  en: "to remember"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_streiten
+  de: "sich streiten"
+  ipa: zɪç ˈʃtʁaɪtən
+  en: "to argue, to quarrel"
+  pos: verb
+  tags: ["verbs"]

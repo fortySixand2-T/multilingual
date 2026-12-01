@@ -1,0 +1,284 @@
+- id: de_arbeit
+  de: "die Arbeit"
+  ipa: diː ˈaʁbaɪt
+  en: "work"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_buero
+  de: "das Büro"
+  ipa: das byˈʁoː
+  en: "office"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_kollege
+  de: "der Kollege"
+  ipa: deːɐ kɔˈleːgə
+  en: "colleague"
+  gender: mf
+  fem: "die Kollegin"
+  fem_ipa: diː kɔˈleːgɪn
+  pos: noun
+  tags: ["work"]
+
+- id: de_besprechung
+  de: "die Besprechung"
+  ipa: diː bəˈʃpʁɛçʊŋ
+  en: "meeting"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_chef
+  de: "der Chef"
+  ipa: deːɐ ʃɛf
+  en: "boss"
+  gender: mf
+  fem: "die Chefin"
+  fem_ipa: diː ˈʃɛfɪn
+  pos: noun
+  tags: ["work"]
+
+- id: de_firma
+  de: "die Firma"
+  ipa: diː ˈfɪʁma
+  en: "company, firm"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_gehalt
+  de: "das Gehalt"
+  ipa: das gəˈhalt
+  en: "salary"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_stelle
+  de: "die Stelle"
+  ipa: diː ˈʃtɛlə
+  en: "job, position"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeit_suchen
+  de: "Arbeit suchen"
+  ipa: ˈaʁbaɪt ˈzuːxən
+  en: "to look for work"
+  pos: phrase
+  tags: ["work"]
+
+- id: de_verdienen
+  de: "verdienen"
+  ipa: fɛɐˈdiːnən
+  en: "to earn"
+  pos: verb
+  tags: ["work"]
+
+- id: de_vorstellungsgespraech
+  de: "das Vorstellungsgespräch"
+  ipa: das ˈfoːɐʃtɛlʊŋsgəʃpʁɛːç
+  en: "job interview"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_vertrag
+  de: "der Vertrag"
+  ipa: deːɐ fɐˈtʁaːk
+  en: "contract"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_erfahrung
+  de: "die Erfahrung"
+  ipa: diː ɛɐˈfaːʁʊŋ
+  en: "experience"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_faehigkeit
+  de: "die Fähigkeit"
+  ipa: diː ˈfɛːɪçkaɪt
+  en: "skill, ability"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_karriere
+  de: "die Karriere"
+  ipa: diː kaˈʁjeːʁə
+  en: "career"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_abschluss
+  de: "der Abschluss"
+  ipa: deːɐ ˈapʃlʊs
+  en: "degree, qualification"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_praktikum
+  de: "das Praktikum"
+  ipa: das ˈpʁaktikʊm
+  en: "internship"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitslosigkeit
+  de: "die Arbeitslosigkeit"
+  ipa: diː ˈaʁbaɪtsloːzɪçkaɪt
+  en: "unemployment"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_lebenslauf
+  de: "der Lebenslauf"
+  ipa: deːɐ ˈleːbənslaʊf
+  en: "CV, résumé"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_mitarbeiter
+  de: "der Mitarbeiter"
+  ipa: deːɐ ˈmɪtaʁbaɪtɐ
+  en: "employee"
+  gender: mf
+  fem: "die Mitarbeiterin"
+  fem_ipa: diː ˈmɪtaʁbaɪtəʁɪn
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitgeber
+  de: "der Arbeitgeber"
+  ipa: deːɐ ˈaʁbaɪtgeːbɐ
+  en: "employer"
+  gender: mf
+  fem: "die Arbeitgeberin"
+  fem_ipa: diː ˈaʁbaɪtgeːbəʁɪn
+  pos: noun
+  tags: ["work"]
+
+- id: de_aufgabe
+  de: "die Aufgabe"
+  ipa: diː ˈaʊfgaːbə
+  en: "task"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_mittagspause
+  de: "die Mittagspause"
+  ipa: diː ˈmɪtaːkspaʊzə
+  en: "lunch break"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_krankschreibung
+  de: "die Krankschreibung"
+  ipa: diː ˈkʁaŋkʃʁaɪbʊŋ
+  en: "sick note, sick leave"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_mindestlohn
+  de: "der Mindestlohn"
+  ipa: deːɐ ˈmɪndəstloːn
+  en: "minimum wage"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_lohn
+  de: "der Lohn"
+  ipa: deːɐ loːn
+  en: "wage, pay"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_vollzeit
+  de: "die Vollzeit"
+  ipa: diː ˈfɔltsaɪt
+  en: "full time"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_teilzeit
+  de: "die Teilzeit"
+  ipa: diː ˈtaɪltsaɪt
+  en: "part time"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_schicht
+  de: "die Schicht"
+  ipa: diː ʃɪçt
+  en: "shift (work)"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_sich_bewerben
+  de: "sich bewerben"
+  ipa: zɪç bəˈvɛʁbən
+  en: "to apply (for a job)"
+  pos: verb
+  tags: ["work"]
+
+- id: de_einstellen
+  de: "einstellen"
+  ipa: ˈaɪnʃtɛlən
+  en: "to hire, to take on"
+  pos: verb
+  tags: ["work"]
+
+- id: de_kuendigen
+  de: "kündigen"
+  ipa: ˈkʏndɪgən
+  en: "to quit, to give notice"
+  pos: verb
+  tags: ["work"]
+
+- id: de_teamleiter
+  de: "der Teamleiter"
+  ipa: deːɐ ˈtiːmlaɪtɐ
+  en: "team leader"
+  gender: mf
+  fem: "die Teamleiterin"
+  fem_ipa: diː ˈtiːmlaɪtəʁɪn
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitssicherheit
+  de: "die Arbeitssicherheit"
+  ipa: diː ˈaʁbaɪtszɪçɐhaɪt
+  en: "workplace safety"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_werkzeug
+  de: "das Werkzeug"
+  ipa: das ˈvɛɐktsɔʏk
+  en: "tool"
+  gender: n
+  pos: noun
+  tags: ["work"]
