@@ -1185,3 +1185,5 @@
 - [2026-11-30] Modified: content-de/b1/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 65 hand-checked B1 IPA entries (loans, prefix stress, -in feminines, garbled Wiktionary rows)
 - [2026-11-30] Modified: content-de/b2/writing/{health-letter,ecology,work} — target_vocab ids that collide with B1 swapped (rettungsdienst, erneuerbare_energien, ressourcenschonung, wertschaetzung)
+- [2026-11-30] Created: content-de/b1/comprehension/de-listen-b1-*.yaml (19 files) — German B1 listening sets mirroring the 19 French B1 listening sets, re-set in Germany; cover every card of the finanzen, rechte, mobilitaet, technologie, beziehungen, medien, zukunft, lebensstil, ratschlaege and verben-b1-2 decks
+- [2026-11-30] Created: content-de/b1/audio/de-listen-b1-*.mp3 (19 files) — TTS audio (voice Anna) for the German B1 listening sets

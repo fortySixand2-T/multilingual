@@ -1,0 +1,60 @@
+id: de-listen-b1-vos-droits-au-travail
+level: b1
+skill: listening
+title: "Ihre Rechte bei der Arbeit"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-vos-droits-au-travail.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Ihre Rechte bei der Arbeit, mit dem Berater Lukas Fischer. Herr Fischer, man bietet
+  mir eine Versetzung in eine andere Stadt an. Soll ich annehmen? Lesen Sie zuerst
+  Ihren Tarifvertrag: Dort steht, was man Ihnen vorschreiben darf und was nicht. Prüfen
+  Sie auch, was mit Ihren Jahren im Betrieb passiert, denn sie zählen nicht immer
+  weiter. Und wenn ich ablehne? Eine Ablehnung ist keine Kündigung. Aber Vorsicht: Wenn
+  Sie selbst kündigen, bekommen Sie bei der Agentur für Arbeit oft eine Sperrzeit beim
+  Arbeitslosengeld, bei einer Kündigung durch den Arbeitgeber meistens nicht. Diesen
+  Unterschied entdecken viele zu spät. Lesen Sie auch jede Klausel im Vertrag, und
+  halten Sie immer die Kündigungsfrist ein. Was soll man also verhandeln? Nicht nur das
+  Gehalt. Zusatzleistungen, flexible Arbeitszeiten und Hilfe bei der Kinderbetreuung
+  sind manchmal mehr wert. Und Überstunden? Die werden bezahlt oder mit Freizeit
+  ausgeglichen; prüfen Sie, was in Ihrer Firma gilt. Eine Stelle verändert sich, und
+  keine Firma kann versprechen, dass alles gleich bleibt. Eine Firma, die ständig von
+  Produktivität spricht, aber ihre Sozialbeiträge vergisst, verdient eine direkte Frage.
+  Stellen Sie sie schriftlich. Wenn keine Antwort kommt, kann der Betriebsrat eine
+  Schlichtung vorschlagen. Manche Verträge sehen auch ein Schiedsverfahren vor. Als
+  letzter Schritt bleiben eine Beschwerde oder ein Rechtsstreit vor dem Arbeitsgericht.
+questions:
+  - id: de-listen-b1-vos-droits-au-travail.q1
+    prompt: "Was soll man zuerst lesen, bevor man eine Versetzung annimmt?"
+    options:
+      - "Den Tarifvertrag"
+      - "Die Stellenanzeige"
+      - "Die Zeitung"
+    answer: "Den Tarifvertrag"
+    explain: "« Lesen Sie zuerst Ihren Tarifvertrag »."
+  - id: de-listen-b1-vos-droits-au-travail.q2
+    prompt: "Welchen Unterschied betont Herr Fischer zwischen einer eigenen Kündigung und einer Kündigung durch den Arbeitgeber?"
+    options:
+      - "Es gibt keinen Unterschied"
+      - "Bei einer Kündigung durch den Arbeitgeber gibt es immer eine Sperrzeit"
+      - "Wer selbst kündigt, bekommt oft eine Sperrzeit beim Arbeitslosengeld"
+    answer: "Wer selbst kündigt, bekommt oft eine Sperrzeit beim Arbeitslosengeld"
+    explain: "« Wenn Sie selbst kündigen, bekommen Sie bei der Agentur für Arbeit oft eine Sperrzeit beim Arbeitslosengeld »."
+  - id: de-listen-b1-vos-droits-au-travail.q3
+    prompt: "Was soll man außer dem Gehalt verhandeln?"
+    options:
+      - "Die Farbe des Büros"
+      - "Zusatzleistungen, flexible Arbeitszeiten und Hilfe bei der Kinderbetreuung"
+      - "Den Namen der Firma"
+    answer: "Zusatzleistungen, flexible Arbeitszeiten und Hilfe bei der Kinderbetreuung"
+    explain: "« Zusatzleistungen, flexible Arbeitszeiten und Hilfe bei der Kinderbetreuung sind manchmal mehr wert »."
+  - id: de-listen-b1-vos-droits-au-travail.q4
+    prompt: "Wie soll man die Frage an eine Firma stellen, die ihre Sozialbeiträge vergisst?"
+    options:
+      - "Am Telefon"
+      - "Anonym im Internet"
+      - "Schriftlich"
+    answer: "Schriftlich"
+    explain: "« Stellen Sie sie schriftlich »."

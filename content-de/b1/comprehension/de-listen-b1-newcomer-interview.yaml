@@ -1,0 +1,57 @@
+id: de-listen-b1-newcomer-interview
+level: b1
+skill: listening
+title: "Interview: ein neues Leben in Deutschland"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-newcomer-interview.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Amina, Sie sind vor drei Jahren nach Leipzig gekommen. Wie war der Anfang? Ehrlich
+  gesagt waren die ersten Monate schwierig. Ich hatte im Integrationskurs Deutsch
+  gelernt, aber der Dialekt und manche Ausdrücke haben mich überrascht. Und dann der
+  Winter… ich hätte nie gedacht, dass es so früh dunkel wird! Am Anfang habe ich in
+  einer Unterkunft gewohnt, dann in einer WG. Was hat Ihnen am meisten geholfen? Ohne
+  Zweifel die Menschen. Meine Nachbarn haben mir erklärt, wie alles funktioniert, und
+  ein Verein hat mir bei den Behördengängen geholfen: die Anmeldung beim Bürgeramt, die
+  Krankenkasse, die Anerkennung meiner Abschlüsse. Dort habe ich auch andere
+  Neuankömmlinge kennengelernt, und das hat mich sehr beruhigt. Jede Woche habe ich
+  etwas Neues entdeckt, und manche Feste ähneln sogar denen in meiner Heimat. Das
+  Ankommen braucht Zeit. Und heute fühlen Sie sich zu Hause? Ja, immer mehr. Ich habe
+  eine Arbeit und Freunde, und nächstes Jahr möchte ich die Einbürgerung beantragen.
+  Mein Mann kommt bald über den Familiennachzug, und wir werden uns nach zwei Jahren
+  endlich wiedersehen. Es ist nicht immer leicht, aber ich bereue meine Wahl nicht.
+questions:
+  - id: de-listen-b1-newcomer-interview.q1
+    prompt: "Warum waren die ersten Monate für Amina schwierig?"
+    options:
+      - "Sie sprach noch kein Wort Deutsch"
+      - "Sie hatte keine Arbeit"
+      - "Der Dialekt und manche Ausdrücke haben sie überrascht"
+    answer: "Der Dialekt und manche Ausdrücke haben sie überrascht"
+    explain: "« der Dialekt und manche Ausdrücke haben mich überrascht »."
+  - id: de-listen-b1-newcomer-interview.q2
+    prompt: "Was hat ihr am meisten geholfen, sich einzuleben?"
+    options:
+      - "Die Menschen"
+      - "Das Wetter"
+      - "Das Internet"
+    answer: "Die Menschen"
+    explain: "« Ohne Zweifel die Menschen »."
+  - id: de-listen-b1-newcomer-interview.q3
+    prompt: "Wie fühlt sich Amina heute?"
+    options:
+      - "Sie möchte in ihre Heimat zurück"
+      - "Sie fühlt sich immer mehr zu Hause"
+      - "Sie fühlt sich oft allein"
+    answer: "Sie fühlt sich immer mehr zu Hause"
+    explain: "« Und heute fühlen Sie sich zu Hause? Ja, immer mehr »."
+  - id: de-listen-b1-newcomer-interview.q4
+    prompt: "Was möchte sie nächstes Jahr tun?"
+    options:
+      - "Die Einbürgerung beantragen"
+      - "In eine andere Stadt ziehen"
+      - "Einen Integrationskurs machen"
+    answer: "Die Einbürgerung beantragen"
+    explain: "« nächstes Jahr möchte ich die Einbürgerung beantragen »."

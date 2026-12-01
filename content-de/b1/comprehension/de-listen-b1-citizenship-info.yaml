@@ -1,0 +1,51 @@
+id: de-listen-b1-citizenship-info
+level: b1
+skill: listening
+title: "Die Einbürgerung"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-citizenship-info.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Sie hören Informationen für Neuankömmlinge. Bevor Sie anfangen, sollten Sie sich gut
+  informieren: Viele kommen mit einem Visum und einer befristeten Aufenthaltserlaubnis,
+  zum Beispiel als Fachkraft. Um die deutsche Staatsangehörigkeit zu bekommen, müssen
+  Sie zuerst mehrere Jahre rechtmäßig in Deutschland leben, mit einem gültigen
+  Aufenthaltstitel. Es ist Ihre Pflicht, den Titel rechtzeitig zu verlängern: Achten
+  Sie auf die Frist. Wenn Sie umziehen, müssen Sie sich innerhalb von zwei Wochen beim
+  Bürgeramt melden. Danach stellen Sie bei der Einbürgerungsbehörde einen Antrag und
+  zeigen Ihre Integration: Sie brauchen zum Beispiel ein Zertifikat über Ihre
+  Deutschkenntnisse und eine Bescheinigung über einen bestandenen Test zu Leben und
+  Gesellschaft in Deutschland. Außerdem dürfen Sie keine Vorstrafen haben, und Sie
+  müssen Ihren Lebensunterhalt selbst sichern. Eine Gebühr ist auch zu bezahlen. Die
+  Bearbeitung kann lange dauern, und gegen eine Ablehnung können Sie Widerspruch
+  einlegen. Eine Migrationsberatung kann Sie bei allen Behördengängen begleiten. Die
+  Einbürgerung endet mit einer offiziellen Feier, bei der Sie Ihre Urkunde bekommen.
+  Mit der Staatsangehörigkeit kommen neue Rechte, zum Beispiel das Wahlrecht bei allen
+  Wahlen.
+questions:
+  - id: de-listen-b1-citizenship-info.q1
+    prompt: "Was muss man zuerst tun, um die deutsche Staatsangehörigkeit zu bekommen?"
+    options:
+      - "Einen Antrag beim Bürgeramt stellen"
+      - "Mehrere Jahre rechtmäßig in Deutschland leben"
+      - "Eine Gebühr bezahlen"
+    answer: "Mehrere Jahre rechtmäßig in Deutschland leben"
+    explain: "« müssen Sie zuerst mehrere Jahre rechtmäßig in Deutschland leben »."
+  - id: de-listen-b1-citizenship-info.q2
+    prompt: "Was muss man mit dem Antrag zeigen?"
+    options:
+      - "Seine Integration, zum Beispiel seine Deutschkenntnisse"
+      - "Einen Arbeitsvertrag für zehn Jahre"
+      - "Eine eigene Wohnung"
+    answer: "Seine Integration, zum Beispiel seine Deutschkenntnisse"
+    explain: "« zeigen Ihre Integration: Sie brauchen zum Beispiel ein Zertifikat über Ihre Deutschkenntnisse »."
+  - id: de-listen-b1-citizenship-info.q3
+    prompt: "Womit endet die Einbürgerung?"
+    options:
+      - "Mit einem Brief der Migrationsberatung"
+      - "Mit einer Prüfung beim Bürgeramt"
+      - "Mit einer offiziellen Feier"
+    answer: "Mit einer offiziellen Feier"
+    explain: "« Die Einbürgerung endet mit einer offiziellen Feier »."

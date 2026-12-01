@@ -1,0 +1,46 @@
+id: de-listen-b1-student-orientation
+level: b1
+skill: listening
+title: "Die Einführung zum Semesterbeginn"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-student-orientation.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Guten Tag zusammen und herzlich willkommen zur Einführung zum Semesterbeginn. Dieses
+  Jahr läuft die Anmeldung zu den Kursen komplett online, und zwar bis zum fünfzehnten
+  Oktober. Alle Studierenden wählen ihre Kurse nach ihrem Niveau und ihrem Studiengang.
+  Unsere Empfehlung: Treffen Sie Ihre Wahl in Ruhe und sprechen Sie mit der
+  Studienberatung. Wir fördern auch die Selbstständigkeit: Die Bibliothek bleibt abends
+  für Ihre Forschungsarbeiten geöffnet, und wer an der Abschlussarbeit schreibt,
+  bekommt einen reservierten Raum. Wenn Sie finanzielle Unterstützung brauchen, zum
+  Beispiel BAföG, fragen Sie im Studierendensekretariat. Und die Lehrenden bieten jede
+  Woche eine Sprechstunde für Ihre Fragen an. Denken Sie daran: Das Lernen endet nicht
+  mit der Prüfung. Es kommt darauf an, was Sie an Wissen und Kompetenzen aus dem
+  Studium mitnehmen.
+questions:
+  - id: de-listen-b1-student-orientation.q1
+    prompt: "Wie läuft die Anmeldung zu den Kursen dieses Jahr?"
+    options:
+      - "Im Sekretariat"
+      - "Per Post"
+      - "Komplett online"
+    answer: "Komplett online"
+    explain: "« Dieses Jahr läuft die Anmeldung zu den Kursen komplett online »."
+  - id: de-listen-b1-student-orientation.q2
+    prompt: "Wonach wählen die Studierenden ihre Kurse?"
+    options:
+      - "Nach ihrem Niveau und ihrem Studiengang"
+      - "Nach den Wünschen der Lehrenden"
+      - "Nach der Uhrzeit"
+    answer: "Nach ihrem Niveau und ihrem Studiengang"
+    explain: "« Alle Studierenden wählen ihre Kurse nach ihrem Niveau und ihrem Studiengang »."
+  - id: de-listen-b1-student-orientation.q3
+    prompt: "Warum bleibt die Bibliothek abends geöffnet?"
+    options:
+      - "Für Partys der Studierenden"
+      - "Für die Forschungsarbeiten der Studierenden"
+      - "Für die Sprechstunde der Lehrenden"
+    answer: "Für die Forschungsarbeiten der Studierenden"
+    explain: "« Die Bibliothek bleibt abends für Ihre Forschungsarbeiten geöffnet »."

@@ -1,0 +1,60 @@
+id: de-listen-b1-medias-a-l-ecole
+level: b1
+skill: listening
+title: "Medien in der Schule unterrichten?"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-medias-a-l-ecole.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Unsere Sendung begrüßt heute Professor Markus Auer von der Fakultät für
+  Erziehungswissenschaften. Herr Professor, sollte man Medien in der Schule
+  unterrichten? Das ist sogar dringend geworden. Gegen eine Falschmeldung hilft nicht
+  die Zensur, sondern der Unterricht. Gute Pädagogik gibt keine Antworten: Sie lehrt,
+  eine Vermutung zu formulieren und sie zu prüfen. Konkret? Wir nehmen eine Reportage
+  aus der Presse oder von einem Sender, suchen die Quelle und notieren, was fehlt. Wir
+  trennen die Information vom Gerücht und von der Werbung. Die Schüler verstehen
+  schnell, dass soziale Netzwerke Klicks suchen, keine Genauigkeit. Das Fernsehen jagt
+  die Einschaltquote, und die Presse manchmal auch, obwohl ein guter Journalist
+  versucht, Nachrichten und Meinung zu trennen. Jede Woche organisieren wir eine
+  Debatte: Welchen Einfluss hat die Zeitung, die eure Eltern lesen? Wie neutral ist das
+  Abonnement der Familie? Manchmal lesen wir nur eine Schlagzeile und raten, was im
+  Artikel steht. Und der Fehler? Er gehört zur Arbeit. Ein Schüler, der einen Zweifel
+  hat, ist schon weitergekommen. Unser Vorschlag an die Eltern: Sprechen Sie über eine
+  Folge, statt zu verbieten. Die Alternative ist der Bildschirm im Geheimen. Ihre
+  Bilanz? Positiv. Das Ziel ist nicht, Experten auszubilden. Der Anspruch ist
+  einfacher: Die Schüler sollen wissen, wann sie etwas nicht wissen.
+questions:
+  - id: de-listen-b1-medias-a-l-ecole.q1
+    prompt: "Was hilft laut dem Professor gegen eine Falschmeldung?"
+    options:
+      - "Die Zensur"
+      - "Der Unterricht"
+      - "Das Verbot von Bildschirmen"
+    answer: "Der Unterricht"
+    explain: "« Gegen eine Falschmeldung hilft nicht die Zensur, sondern der Unterricht »."
+  - id: de-listen-b1-medias-a-l-ecole.q2
+    prompt: "Was lehrt gute Pädagogik, laut ihm?"
+    options:
+      - "Eine Vermutung zu formulieren und sie zu prüfen"
+      - "Die richtigen Antworten auswendig zu lernen"
+      - "Nur einer Zeitung zu vertrauen"
+    answer: "Eine Vermutung zu formulieren und sie zu prüfen"
+    explain: "« Sie lehrt, eine Vermutung zu formulieren und sie zu prüfen »."
+  - id: de-listen-b1-medias-a-l-ecole.q3
+    prompt: "Was verstehen die Schüler schnell über soziale Netzwerke?"
+    options:
+      - "Sie sind immer neutral"
+      - "Sie sind genauer als die Presse"
+      - "Sie suchen Klicks, keine Genauigkeit"
+    answer: "Sie suchen Klicks, keine Genauigkeit"
+    explain: "« soziale Netzwerke Klicks suchen, keine Genauigkeit »."
+  - id: de-listen-b1-medias-a-l-ecole.q4
+    prompt: "Welchen Vorschlag macht er den Eltern?"
+    options:
+      - "Über eine Folge sprechen, statt zu verbieten"
+      - "Den Bildschirm ganz verbieten"
+      - "Ein Abonnement für die Kinder kaufen"
+    answer: "Über eine Folge sprechen, statt zu verbieten"
+    explain: "« Sprechen Sie über eine Folge, statt zu verbieten »."
