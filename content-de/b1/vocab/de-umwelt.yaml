@@ -1,5 +1,6 @@
 - id: de_umwelt
   de: "die Umwelt"
+  ipa: diː ˈʊmvɛlt
   en: "environment"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_verschmutzung
   de: "die Verschmutzung"
+  ipa: diː fɛɐˈʃmʊtsʊŋ
   en: "pollution"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_klima
   de: "das Klima"
+  ipa: das ˈkliːma
   en: "climate"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_erderwaermung
   de: "die Erderwärmung"
+  ipa: diː ˈeːɐtɛɐvɛʁmʊŋ
   en: "global warming"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_recycling
   de: "das Recycling"
+  ipa: das ʁiˈsaɪklɪŋ
   en: "recycling"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_abfall
   de: "der Abfall"
+  ipa: deːɐ ˈapfal
   en: "waste, rubbish"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_verbrauch
   de: "der Verbrauch"
+  ipa: deːɐ fɛɐˈbʁaʊx
   en: "consumption"
   gender: m
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_verschwendung
   de: "die Verschwendung"
+  ipa: diː fɛʁˈʃvɛndʊŋ
   en: "waste (wasting)"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_planet
   de: "der Planet"
+  ipa: deːɐ plaˈneːt
   en: "planet"
   gender: m
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_natur
   de: "die Natur"
+  ipa: diː naˈtuːɐ
   en: "nature"
   gender: f
   pos: noun
@@ -70,14 +80,17 @@
 
 - id: de_buerger
   de: "der Bürger"
+  ipa: deːɐ ˈbʏʁgɐ
   en: "citizen"
   gender: mf
   fem: "die Bürgerin"
+  fem_ipa: diː ˈbʏʁgəʁɪn
   pos: noun
   tags: ["environment"]
 
 - id: de_solidaritaet
   de: "die Solidarität"
+  ipa: diː zolidaʁiˈtɛːt
   en: "solidarity"
   gender: f
   pos: noun
@@ -85,6 +98,7 @@
 
 - id: de_artenvielfalt
   de: "die Artenvielfalt"
+  ipa: diː ˈaːɐtənfiːlfalt
   en: "biodiversity"
   gender: f
   pos: noun
@@ -92,6 +106,7 @@
 
 - id: de_nachhaltigkeit
   de: "die Nachhaltigkeit"
+  ipa: diː ˈnaːxhaltɪçkaɪt
   en: "sustainability"
   gender: f
   pos: noun
@@ -99,6 +114,7 @@
 
 - id: de_ressource
   de: "die Ressource"
+  ipa: diː ʁeˈsʊʁsə
   en: "resource"
   gender: f
   pos: noun
@@ -106,6 +122,7 @@
 
 - id: de_tierart
   de: "die Tierart"
+  ipa: diː ˈtiːɐaːɐt
   en: "animal species"
   gender: f
   pos: noun
@@ -113,6 +130,7 @@
 
 - id: de_energiewende
   de: "die Energiewende"
+  ipa: diː enɛʁˈgiːvɛndə
   en: "energy transition"
   gender: f
   pos: noun
@@ -120,6 +138,7 @@
 
 - id: de_fussabdruck
   de: "der Fußabdruck"
+  ipa: deːɐ ˈfuːsapdʁʊk
   en: "(carbon) footprint"
   gender: m
   pos: noun

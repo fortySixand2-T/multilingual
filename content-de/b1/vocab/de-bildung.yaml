@@ -1,5 +1,6 @@
 - id: de_ausbildung
   de: "die Ausbildung"
+  ipa: diː ˈaʊsbɪldʊŋ
   en: "training, vocational training"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_studiengang
   de: "der Studiengang"
+  ipa: deːɐ ˈʃtuːdiəngaŋ
   en: "degree programme"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_fach
   de: "das Fach"
+  ipa: das fax
   en: "subject (school, university)"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_lernprozess
   de: "der Lernprozess"
+  ipa: deːɐ ˈlɛʁnpʁotsɛs
   en: "learning (process)"
   gender: m
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_wissen
   de: "das Wissen"
+  ipa: das ˈvɪsən
   en: "knowledge"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_pruefung
   de: "die Prüfung"
+  ipa: diː ˈpʁyːfʊŋ
   en: "exam"
   gender: f
   pos: noun
@@ -42,12 +48,14 @@
 
 - id: de_studiengebuehren
   de: "die Studiengebühren"
+  ipa: diː ˈʃtuːdiəngəbyːʁən
   en: "tuition fees (plural only)"
   pos: noun
   tags: ["education"]
 
 - id: de_fakultaet
   de: "die Fakultät"
+  ipa: diː fakʊlˈtɛːt
   en: "faculty"
   gender: f
   pos: noun
@@ -55,6 +63,7 @@
 
 - id: de_abschlussarbeit
   de: "die Abschlussarbeit"
+  ipa: diː ˈapʃlʊsaʁbaɪt
   en: "thesis, dissertation"
   gender: f
   pos: noun
@@ -62,6 +71,7 @@
 
 - id: de_forschung
   de: "die Forschung"
+  ipa: diː ˈfɔʁʃʊŋ
   en: "research"
   gender: f
   pos: noun
@@ -69,6 +79,7 @@
 
 - id: de_unterricht
   de: "der Unterricht"
+  ipa: deːɐ ˈʊntɐʁɪçt
   en: "teaching, lessons"
   gender: m
   pos: noun
@@ -76,14 +87,17 @@
 
 - id: de_dozent
   de: "der Dozent"
+  ipa: deːɐ doˈtsɛnt
   en: "lecturer"
   gender: mf
   fem: "die Dozentin"
+  fem_ipa: diː doˈtsɛntɪn
   pos: noun
   tags: ["education"]
 
 - id: de_einschreibung
   de: "die Einschreibung"
+  ipa: diː ˈaɪnʃʁaɪbʊŋ
   en: "enrolment"
   gender: f
   pos: noun
@@ -91,6 +105,7 @@
 
 - id: de_niveau
   de: "das Niveau"
+  ipa: das niˈvoː
   en: "level"
   gender: n
   pos: noun
@@ -98,6 +113,7 @@
 
 - id: de_selbststaendigkeit
   de: "die Selbstständigkeit"
+  ipa: diː ˈzɛlpstʃtɛndɪçkaɪt
   en: "independence, autonomy"
   gender: f
   pos: noun
@@ -105,6 +121,7 @@
 
 - id: de_paedagogik
   de: "die Pädagogik"
+  ipa: diː pɛdaˈgoːgɪk
   en: "teaching methods, pedagogy"
   gender: f
   pos: noun
@@ -112,6 +129,7 @@
 
 - id: de_bildung
   de: "die Bildung"
+  ipa: diː ˈbɪldʊŋ
   en: "education (being educated)"
   gender: f
   pos: noun
@@ -119,6 +137,7 @@
 
 - id: de_studium
   de: "das Studium"
+  ipa: das ˈʃtuːdiʊm
   en: "university studies"
   gender: n
   pos: noun

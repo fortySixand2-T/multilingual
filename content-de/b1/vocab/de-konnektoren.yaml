@@ -1,35 +1,41 @@
 - id: de_trotzdem
   de: "trotzdem"
+  ipa: ˈtʁɔtsdeːm
   en: "nevertheless, anyway"
   pos: adverb
   tags: ["connectors"]
 
 - id: de_jedoch
   de: "jedoch"
+  ipa: jeːˈdɔx
   en: "however"
   pos: adverb
   tags: ["connectors"]
 
 - id: de_dennoch
   de: "dennoch"
+  ipa: ˈdɛnɔx
   en: "yet, still"
   pos: adverb
   tags: ["connectors"]
 
 - id: de_daher
   de: "daher"
+  ipa: ˈdaːheːɐ
   en: "therefore, that's why"
   pos: adverb
   tags: ["connectors"]
 
 - id: de_somit
   de: "somit"
+  ipa: zoːˈmɪt
   en: "thus, consequently"
   pos: adverb
   tags: ["connectors"]
 
 - id: de_allerdings
   de: "allerdings"
+  ipa: ˈalɐdɪŋs
   en: "admittedly, however"
   pos: adverb
   tags: ["connectors"]

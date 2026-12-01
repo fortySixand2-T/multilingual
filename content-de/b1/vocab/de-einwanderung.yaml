@@ -1,5 +1,6 @@
 - id: de_einwanderung
   de: "die Einwanderung"
+  ipa: diː ˈaɪnvandəʁʊŋ
   en: "immigration"
   gender: f
   pos: noun
@@ -7,14 +8,17 @@
 
 - id: de_einwanderer
   de: "der Einwanderer"
+  ipa: deːɐ ˈaɪnvandəʁɐ
   en: "immigrant"
   gender: mf
   fem: "die Einwanderin"
+  fem_ipa: diː ˈaɪnvandɐʁɪn
   pos: noun
   tags: ["immigration"]
 
 - id: de_wohnsitz
   de: "der Wohnsitz"
+  ipa: deːɐ ˈvoːnzɪts
   en: "place of residence"
   gender: m
   pos: noun
@@ -22,6 +26,7 @@
 
 - id: de_staatsbuergerschaft
   de: "die Staatsbürgerschaft"
+  ipa: diː ˈʃtaːtsbʏʁgɐʃaft
   en: "citizenship"
   gender: f
   pos: noun
@@ -29,6 +34,7 @@
 
 - id: de_staatsangehoerigkeit
   de: "die Staatsangehörigkeit"
+  ipa: diː ˈʃtaːtsangəhøːʁɪçkaɪt
   en: "nationality"
   gender: f
   pos: noun
@@ -36,6 +42,7 @@
 
 - id: de_visum
   de: "das Visum"
+  ipa: das ˈviːzʊm
   en: "visa"
   gender: n
   pos: noun
@@ -43,6 +50,7 @@
 
 - id: de_arbeitserlaubnis
   de: "die Arbeitserlaubnis"
+  ipa: diː ˈaʁbaɪtsɛɐlaʊpnɪs
   en: "work permit"
   gender: f
   pos: noun
@@ -50,6 +58,7 @@
 
 - id: de_integration
   de: "die Integration"
+  ipa: diː ɪntegʁaˈtsjoːn
   en: "integration"
   gender: f
   pos: noun
@@ -57,6 +66,7 @@
 
 - id: de_behoerdengang
   de: "der Behördengang"
+  ipa: deːɐ bəˈhøːɐdəngaŋ
   en: "official procedure (trip to an office)"
   gender: m
   pos: noun
@@ -64,6 +74,7 @@
 
 - id: de_formular
   de: "das Formular"
+  ipa: das fɔʁmuˈlaːɐ
   en: "form"
   gender: n
   pos: noun
@@ -71,6 +82,7 @@
 
 - id: de_behoerde
   de: "die Behörde"
+  ipa: diː bəˈhøːɐdə
   en: "authority, government office"
   gender: f
   pos: noun
@@ -78,6 +90,7 @@
 
 - id: de_einbuergerung
   de: "die Einbürgerung"
+  ipa: diː ˈaɪnbʏʁgəʁʊŋ
   en: "naturalisation"
   gender: f
   pos: noun
@@ -85,6 +98,7 @@
 
 - id: de_fluechtling
   de: "der Flüchtling"
+  ipa: deːɐ ˈflʏçtlɪŋ
   en: "refugee"
   gender: m
   pos: noun
@@ -92,6 +106,7 @@
 
 - id: de_aufnahme
   de: "die Aufnahme"
+  ipa: diː ˈaʊfnaːmə
   en: "reception, welcome"
   gender: f
   pos: noun
@@ -99,6 +114,7 @@
 
 - id: de_anmeldung
   de: "die Anmeldung"
+  ipa: diː ˈanmɛldʊŋ
   en: "registration (of your address)"
   gender: f
   pos: noun
@@ -106,6 +122,7 @@
 
 - id: de_antrag
   de: "der Antrag"
+  ipa: deːɐ ˈantʁaːk
   en: "application, request"
   gender: m
   pos: noun
@@ -113,6 +130,7 @@
 
 - id: de_patenschaft
   de: "die Patenschaft"
+  ipa: diː ˈpaːtənʃaft
   en: "sponsorship"
   gender: f
   pos: noun
@@ -120,6 +138,7 @@
 
 - id: de_aufenthaltsstatus
   de: "der Aufenthaltsstatus"
+  ipa: deːɐ ˈaʊfɛnthaltsʃtaːtʊs
   en: "residence status"
   gender: m
   pos: noun
@@ -127,6 +146,7 @@
 
 - id: de_niederlassungserlaubnis
   de: "die Niederlassungserlaubnis"
+  ipa: diː ˈniːdɐlasʊŋsɛɐlaʊpnɪs
   en: "permanent residence permit"
   gender: f
   pos: noun
@@ -134,14 +154,17 @@
 
 - id: de_asylbewerber
   de: "der Asylbewerber"
+  ipa: deːɐ aˈzyːlbəvɛʁbɐ
   en: "asylum seeker"
   gender: mf
   fem: "die Asylbewerberin"
+  fem_ipa: diː aˈzyːlbəvɛʁbəʁɪn
   pos: noun
   tags: ["immigration"]
 
 - id: de_zulaessigkeit
   de: "die Zulässigkeit"
+  ipa: diː ˈtsuːlɛsɪçkaɪt
   en: "admissibility"
   gender: f
   pos: noun
@@ -149,6 +172,7 @@
 
 - id: de_anspruch
   de: "der Anspruch"
+  ipa: deːɐ ˈanʃpʁʊx
   en: "entitlement, claim"
   gender: m
   pos: noun
@@ -156,6 +180,7 @@
 
 - id: de_biometrisches_foto
   de: "das biometrische Foto"
+  ipa: das bioˈmeːtʁɪʃə ˈfoːto
   en: "biometric photo"
   gender: n
   pos: noun
@@ -163,6 +188,7 @@
 
 - id: de_fingerabdruck
   de: "der Fingerabdruck"
+  ipa: deːɐ ˈfɪŋɐapdʁʊk
   en: "fingerprint"
   gender: m
   pos: noun
@@ -170,6 +196,7 @@
 
 - id: de_fuehrungszeugnis
   de: "das Führungszeugnis"
+  ipa: das ˈfyːʁʊŋstsɔʏknɪs
   en: "police certificate (criminal record check)"
   gender: n
   pos: noun
@@ -177,6 +204,7 @@
 
 - id: de_bescheid
   de: "der Bescheid"
+  ipa: deːɐ bəˈʃaɪt
   en: "official decision, notice"
   gender: m
   pos: noun
@@ -184,14 +212,17 @@
 
 - id: de_buerge
   de: "der Bürge"
+  ipa: deːɐ ˈbʏʁgə
   en: "guarantor"
   gender: mf
   fem: "die Bürgin"
+  fem_ipa: diː ˈbʏʁgɪn
   pos: noun
   tags: ["immigration"]
 
 - id: de_familiennachzug
   de: "der Familiennachzug"
+  ipa: deːɐ faˈmiːliənnaxtsuːk
   en: "family reunification"
   gender: m
   pos: noun
@@ -199,6 +230,7 @@
 
 - id: de_fachkraft
   de: "die Fachkraft"
+  ipa: diː ˈfaxkʁaft
   en: "skilled worker"
   gender: f
   pos: noun
@@ -206,6 +238,7 @@
 
 - id: de_gleichwertigkeit
   de: "die Gleichwertigkeit"
+  ipa: diː ˈglaɪçveːɐtɪçkaɪt
   en: "equivalence (of a diploma)"
   gender: f
   pos: noun
@@ -213,6 +246,7 @@
 
 - id: de_anerkennung
   de: "die Anerkennung"
+  ipa: diː ˈanʔɛɐkɛnʊŋ
   en: "recognition (of qualifications)"
   gender: f
   pos: noun
@@ -220,6 +254,7 @@
 
 - id: de_aufenthaltstitel
   de: "der Aufenthaltstitel"
+  ipa: deːɐ ˈaʊfɛnthaltstiːtl
   en: "residence title"
   gender: m
   pos: noun
@@ -227,6 +262,7 @@
 
 - id: de_verlaengerung
   de: "die Verlängerung"
+  ipa: diː fɛɐˈlɛŋəʁʊŋ
   en: "renewal, extension"
   gender: f
   pos: noun
@@ -234,6 +270,7 @@
 
 - id: de_ablaufdatum
   de: "das Ablaufdatum"
+  ipa: das ˈaplaʊfdaːtʊm
   en: "expiry date"
   gender: n
   pos: noun
@@ -241,6 +278,7 @@
 
 - id: de_ablehnung
   de: "die Ablehnung"
+  ipa: diː ˈapleːnʊŋ
   en: "refusal, rejection"
   gender: f
   pos: noun
@@ -248,6 +286,7 @@
 
 - id: de_bearbeitungszeit
   de: "die Bearbeitungszeit"
+  ipa: diː bəˈaʁbaɪtʊŋstsaɪt
   en: "processing time"
   gender: f
   pos: noun
@@ -255,6 +294,7 @@
 
 - id: de_bearbeitungsgebuehr
   de: "die Bearbeitungsgebühr"
+  ipa: diː bəˈaʁbaɪtʊŋsgəbyːɐ
   en: "processing fee"
   gender: f
   pos: noun
@@ -262,6 +302,7 @@
 
 - id: de_aufenthaltserlaubnis
   de: "die Aufenthaltserlaubnis"
+  ipa: diː ˈaʊfɛnthaltsɛɐlaʊpnɪs
   en: "temporary residence permit"
   gender: f
   pos: noun

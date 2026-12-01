@@ -1,5 +1,6 @@
 - id: de_sprechstunde
   de: "die Sprechstunde"
+  ipa: diː ˈʃpʁɛçʃtʊndə
   en: "consultation, surgery hours"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_diagnose
   de: "die Diagnose"
+  ipa: diː diaˈgnoːzə
   en: "diagnosis"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_behandlung
   de: "die Behandlung"
+  ipa: diː bəˈhandlʊŋ
   en: "treatment"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_operation
   de: "die Operation"
+  ipa: diː ɔpəʁaˈtsioːn
   en: "operation, surgery"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_befund
   de: "der Befund"
+  ipa: deːɐ bəˈfʊnt
   en: "test results, findings"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_roentgenaufnahme
   de: "die Röntgenaufnahme"
+  ipa: diː ˈʁœntgənaʊfnaːmə
   en: "X-ray"
   gender: f
   pos: noun
@@ -42,22 +48,27 @@
 
 - id: de_facharzt
   de: "der Facharzt"
+  ipa: deːɐ ˈfaxaʁtst
   en: "specialist (doctor)"
   gender: mf
   fem: "die Fachärztin"
+  fem_ipa: diː ˈfaxɛʁtstɪn
   pos: noun
   tags: ["health"]
 
 - id: de_allgemeinmediziner
   de: "der Allgemeinmediziner"
+  ipa: deːɐ algəˈmaɪnmeditsiːnɐ
   en: "general practitioner"
   gender: mf
   fem: "die Allgemeinmedizinerin"
+  fem_ipa: diː algəˈmaɪnmeditsiːnəʁɪn
   pos: noun
   tags: ["health"]
 
 - id: de_krankenkasse
   de: "die Krankenkasse"
+  ipa: diː ˈkʁaŋkənkasə
   en: "health insurance (fund)"
   gender: f
   pos: noun
@@ -65,6 +76,7 @@
 
 - id: de_gesundheitskarte
   de: "die Gesundheitskarte"
+  ipa: diː gəˈzʊnthaɪtskaʁtə
   en: "health insurance card"
   gender: f
   pos: noun
@@ -72,6 +84,7 @@
 
 - id: de_nachsorge
   de: "die Nachsorge"
+  ipa: diː ˈnaːxzɔʁgə
   en: "follow-up care"
   gender: f
   pos: noun
@@ -79,6 +92,7 @@
 
 - id: de_genesung
   de: "die Genesung"
+  ipa: diː gəˈneːzʊŋ
   en: "recovery"
   gender: f
   pos: noun
@@ -86,6 +100,7 @@
 
 - id: de_schmerz
   de: "der Schmerz"
+  ipa: deːɐ ʃmɛʁts
   en: "pain"
   gender: m
   pos: noun
@@ -93,6 +108,7 @@
 
 - id: de_allergie
   de: "die Allergie"
+  ipa: diː alɛʁˈgiː
   en: "allergy"
   gender: f
   pos: noun
@@ -100,6 +116,7 @@
 
 - id: de_antibiotikum
   de: "das Antibiotikum"
+  ipa: das antiˈbjoːtikʊm
   en: "antibiotic"
   gender: n
   pos: noun
@@ -107,6 +124,7 @@
 
 - id: de_nebenwirkung
   de: "die Nebenwirkung"
+  ipa: diː ˈneːbənvɪʁkʊŋ
   en: "side effect"
   gender: f
   pos: noun
@@ -114,6 +132,7 @@
 
 - id: de_krankenhausaufenthalt
   de: "der Krankenhausaufenthalt"
+  ipa: deːɐ ˈkʁaŋkənhaʊsaʊfɛnthalt
   en: "hospital stay"
   gender: m
   pos: noun
@@ -121,12 +140,14 @@
 
 - id: de_aufsuchen
   de: "aufsuchen"
+  ipa: ˈaʊfzuːxən
   en: "to go and see (a doctor)"
   pos: verb
   tags: ["health"]
 
 - id: de_notaufnahme
   de: "die Notaufnahme"
+  ipa: diː ˈnoːtaʊfnaːmə
   en: "emergency room, A&E"
   gender: f
   pos: noun
@@ -134,6 +155,7 @@
 
 - id: de_ersteinschaetzung
   de: "die Ersteinschätzung"
+  ipa: diː ˈeːɐstaɪnʃɛtsʊŋ
   en: "triage"
   gender: f
   pos: noun
@@ -141,6 +163,7 @@
 
 - id: de_trage
   de: "die Trage"
+  ipa: diː ˈtʁaːgə
   en: "stretcher"
   gender: f
   pos: noun
@@ -148,14 +171,17 @@
 
 - id: de_notfallsanitaeter
   de: "der Notfallsanitäter"
+  ipa: deːɐ ˈnoːtfalzanitɛːtɐ
   en: "paramedic"
   gender: mf
   fem: "die Notfallsanitäterin"
+  fem_ipa: diː ˈnoːtfalzanitɛːtəʁɪn
   pos: noun
   tags: ["health"]
 
 - id: de_blutabnahme
   de: "die Blutabnahme"
+  ipa: diː ˈbluːtapnaːmə
   en: "blood test (taking blood)"
   gender: f
   pos: noun
@@ -163,6 +189,7 @@
 
 - id: de_impfung
   de: "die Impfung"
+  ipa: diː ˈɪmpfʊŋ
   en: "vaccination"
   gender: f
   pos: noun
@@ -170,30 +197,35 @@
 
 - id: de_akut
   de: "akut"
+  ipa: aˈkuːt
   en: "acute"
   pos: adjective
   tags: ["health"]
 
 - id: de_gutartig
   de: "gutartig"
+  ipa: ˈguːtaːɐtɪç
   en: "benign"
   pos: adjective
   tags: ["health"]
 
 - id: de_schwerwiegend
   de: "schwerwiegend"
+  ipa: ˈʃveːɐviːgənt
   en: "serious, severe"
   pos: adjective
   tags: ["health"]
 
 - id: de_ansteckend
   de: "ansteckend"
+  ipa: ˈanʃtɛkənt
   en: "contagious"
   pos: adjective
   tags: ["health"]
 
 - id: de_immunsystem
   de: "das Immunsystem"
+  ipa: das ɪˈmuːnzʏsteːm
   en: "immune system"
   gender: n
   pos: noun
@@ -201,6 +233,7 @@
 
 - id: de_dosierung
   de: "die Dosierung"
+  ipa: diː doˈziːʁʊŋ
   en: "dosage"
   gender: f
   pos: noun
@@ -208,6 +241,7 @@
 
 - id: de_physiotherapie
   de: "die Physiotherapie"
+  ipa: diː fyzioteʁaˈpiː
   en: "physiotherapy"
   gender: f
   pos: noun
@@ -215,6 +249,7 @@
 
 - id: de_rehabilitation
   de: "die Rehabilitation"
+  ipa: diː ʁehabilitaˈtsioːn
   en: "rehabilitation"
   gender: f
   pos: noun
@@ -222,6 +257,7 @@
 
 - id: de_erholung
   de: "die Erholung"
+  ipa: diː ɛʁˈhoːlʊŋ
   en: "recuperation, convalescence"
   gender: f
   pos: noun
@@ -229,12 +265,14 @@
 
 - id: de_heilen
   de: "heilen"
+  ipa: ˈhaɪlən
   en: "to heal, to cure"
   pos: verb
   tags: ["health"]
 
 - id: de_pflegen
   de: "pflegen"
+  ipa: pfleːgŋ
   en: "to care for, to nurse"
   pos: verb
   tags: ["health"]

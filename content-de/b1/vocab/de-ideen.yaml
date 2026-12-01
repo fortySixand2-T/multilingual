@@ -1,5 +1,6 @@
 - id: de_wahrheit
   de: "die Wahrheit"
+  ipa: diː ˈvaːɐhaɪt
   en: "truth"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_frieden
   de: "der Frieden"
+  ipa: deːɐ ˈfʁiːdən
   en: "peace"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_krieg
   de: "der Krieg"
+  ipa: deːɐ kʁiːk
   en: "war"
   gender: m
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_liebe
   de: "die Liebe"
+  ipa: diː ˈliːbə
   en: "love"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_geist
   de: "der Geist"
+  ipa: deːɐ gaɪst
   en: "mind, spirit"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_seele
   de: "die Seele"
+  ipa: diː ˈzeːlə
   en: "soul"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_staat
   de: "der Staat"
+  ipa: deːɐ ʃtaːt
   en: "state (country)"
   gender: m
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_ordnung
   de: "die Ordnung"
+  ipa: diː ˈɔʁdnʊŋ
   en: "order, tidiness"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_sinn
   de: "der Sinn"
+  ipa: deːɐ zɪn
   en: "sense, meaning"
   gender: m
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_kraft
   de: "die Kraft"
+  ipa: diː kʁaft
   en: "strength, force"
   gender: f
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_tod
   de: "der Tod"
+  ipa: deːɐ toːt
   en: "death"
   gender: m
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_beduerfnis
   de: "das Bedürfnis"
+  ipa: das bəˈdʏʁfnɪs
   en: "need"
   gender: n
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_lust
   de: "die Lust"
+  ipa: diː lʊst
   en: "desire (Lust haben = to feel like)"
   gender: f
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_vergnuegen
   de: "das Vergnügen"
+  ipa: das fɛɐˈgnyːgŋ
   en: "pleasure"
   gender: n
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_glueck
   de: "das Glück"
+  ipa: das glʏk
   en: "luck, happiness"
   gender: n
   pos: noun
@@ -105,12 +120,14 @@
 
 - id: de_einverstanden
   de: "einverstanden"
+  ipa: ˈaɪnfɛʁʃtandən
   en: "agreed, in agreement"
   pos: adjective
   tags: ["ideas"]
 
 - id: de_ursache
   de: "die Ursache"
+  ipa: diː ˈuːɐzaxə
   en: "cause"
   gender: f
   pos: noun
@@ -118,6 +135,7 @@
 
 - id: de_aufmerksamkeit
   de: "die Aufmerksamkeit"
+  ipa: diː ˈaʊfmɛʁkzaːmkaɪt
   en: "attention"
   gender: f
   pos: noun
@@ -125,6 +143,7 @@
 
 - id: de_ehrenwort
   de: "das Ehrenwort"
+  ipa: das ˈeːʁənvɔʁt
   en: "word of honour"
   gender: n
   pos: noun
@@ -132,6 +151,7 @@
 
 - id: de_traum
   de: "der Traum"
+  ipa: deːɐ tʁaʊm
   en: "dream"
   gender: m
   pos: noun
@@ -139,6 +159,7 @@
 
 - id: de_blick
   de: "der Blick"
+  ipa: deːɐ blɪk
   en: "look, glance, view"
   gender: m
   pos: noun
@@ -146,6 +167,7 @@
 
 - id: de_schuld
   de: "die Schuld"
+  ipa: diː ʃʊlt
   en: "fault, blame"
   gender: f
   pos: noun

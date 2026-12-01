@@ -1,5 +1,6 @@
 - id: de_parkhaus
   de: "das Parkhaus"
+  ipa: das ˈpaʁkhaʊs
   en: "multi-storey car park"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_autobahn
   de: "die Autobahn"
+  ipa: diː ˈaʊtobaːn
   en: "motorway"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_maut
   de: "die Maut"
+  ipa: diː maʊt
   en: "toll"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_verkehrsschild
   de: "das Verkehrsschild"
+  ipa: das fɛɐˈkeːɐsʃɪlt
   en: "road sign"
   gender: n
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_tempolimit
   de: "das Tempolimit"
+  ipa: das ˈtɛmpolɪmɪt
   en: "speed limit"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_helm
   de: "der Helm"
+  ipa: deːɐ hɛlm
   en: "helmet"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_umleitung
   de: "die Umleitung"
+  ipa: diː ˈʊmlaɪtʊŋ
   en: "diversion, detour"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_baustelle
   de: "die Baustelle"
+  ipa: diː ˈbaʊʃtɛlə
   en: "roadworks, building site"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_anschluss
   de: "der Anschluss"
+  ipa: deːɐ ˈanʃlʊs
   en: "connection (train, bus)"
   gender: m
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_shuttlebus
   de: "der Shuttlebus"
+  ipa: deːɐ ˈʃatl̩bʊs
   en: "shuttle bus"
   gender: m
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_arbeitsweg
   de: "der Arbeitsweg"
+  ipa: deːɐ ˈaʁbaɪtsveːk
   en: "commute"
   gender: m
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_monatsticket
   de: "das Monatsticket"
+  ipa: das ˈmoːnatstɪkət
   en: "monthly pass"
   gender: n
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_ladesaeule
   de: "die Ladesäule"
+  ipa: diː ˈlaːdəzɔʏlə
   en: "charging station"
   gender: f
   pos: noun
@@ -91,12 +104,14 @@
 
 - id: de_elektrisch
   de: "elektrisch"
+  ipa: eˈlɛktʁɪʃ
   en: "electric"
   pos: adjective
   tags: ["mobility"]
 
 - id: de_reifen
   de: "der Reifen"
+  ipa: deːɐ ˈʁaɪfən
   en: "tyre"
   gender: m
   pos: noun
@@ -104,6 +119,7 @@
 
 - id: de_reparatur
   de: "die Reparatur"
+  ipa: diː ʁepaʁaˈtuːɐ
   en: "repair"
   gender: f
   pos: noun
@@ -111,6 +127,7 @@
 
 - id: de_kfz_versicherung
   de: "die Kfz-Versicherung"
+  ipa: diː kaːʔɛfˈtsɛtfɛɐzɪçəʁʊŋ
   en: "car insurance"
   gender: f
   pos: noun
@@ -118,14 +135,17 @@
 
 - id: de_autofahrer
   de: "der Autofahrer"
+  ipa: deːɐ ˈaʊtofaːʁɐ
   en: "driver"
   gender: mf
   fem: "die Autofahrerin"
+  fem_ipa: diː ˈaʊtofaːʁəʁɪn
   pos: noun
   tags: ["mobility"]
 
 - id: de_carsharing
   de: "das Carsharing"
+  ipa: das ˈkaːɐʃɛːʁɪŋ
   en: "car sharing"
   gender: n
   pos: noun
@@ -133,6 +153,7 @@
 
 - id: de_e_roller
   de: "der E-Roller"
+  ipa: deːɐ ˈeːʁɔlɐ
   en: "e-scooter"
   gender: m
   pos: noun

@@ -1,5 +1,6 @@
 - id: de_paar
   de: "das Paar"
+  ipa: das paːɐ
   en: "couple"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_freundschaft
   de: "die Freundschaft"
+  ipa: diː ˈfʁɔʏntʃaft
   en: "friendship"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_vertrauen
   de: "das Vertrauen"
+  ipa: das fɛɐˈtʁaʊən
   en: "trust"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_streit
   de: "der Streit"
+  ipa: deːɐ ʃtʁaɪt
   en: "argument, quarrel"
   gender: m
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_trennung
   de: "die Trennung"
+  ipa: diː ˈtʁɛnʊŋ
   en: "break-up, separation"
   gender: f
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_versoehnung
   de: "die Versöhnung"
+  ipa: diː fɛɐˈzøːnʊŋ
   en: "reconciliation"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_scheidung
   de: "die Scheidung"
+  ipa: diː ˈʃaɪdʊŋ
   en: "divorce"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_verlobung
   de: "die Verlobung"
+  ipa: diː fɛɐˈloːbʊŋ
   en: "engagement"
   gender: f
   pos: noun
@@ -56,26 +64,31 @@
 
 - id: de_ledig
   de: "ledig"
+  ipa: ˈleːdɪç
   en: "single (not married)"
   pos: adjective
   tags: ["relationships"]
 
 - id: de_partner
   de: "der Partner"
+  ipa: deːɐ ˈpaʁtnɐ
   en: "partner, spouse"
   gender: mf
   fem: "die Partnerin"
+  fem_ipa: diː ˈpaʁtnəʁɪn
   pos: noun
   tags: ["relationships"]
 
 - id: de_schwiegereltern
   de: "die Schwiegereltern"
+  ipa: diː ˈʃviːgɐɛltɐn
   en: "in-laws (plural only)"
   pos: noun
   tags: ["relationships"]
 
 - id: de_verhaeltnis
   de: "das Verhältnis"
+  ipa: das fɛɐˈhɛltnɪs
   en: "relationship, terms"
   gender: n
   pos: noun
@@ -83,6 +96,7 @@
 
 - id: de_respekt
   de: "der Respekt"
+  ipa: deːɐ ʁəˈspɛkt
   en: "respect"
   gender: m
   pos: noun
@@ -90,6 +104,7 @@
 
 - id: de_eifersucht
   de: "die Eifersucht"
+  ipa: diː ˈaɪfɐzʊxt
   en: "jealousy"
   gender: f
   pos: noun
@@ -97,6 +112,7 @@
 
 - id: de_unterstuetzung
   de: "die Unterstützung"
+  ipa: diː ʊntɐˈʃtʏtsʊŋ
   en: "support"
   gender: f
   pos: noun
@@ -104,6 +120,7 @@
 
 - id: de_vertrautheit
   de: "die Vertrautheit"
+  ipa: diː fɛɐˈtʁaʊthaɪt
   en: "closeness, intimacy"
   gender: f
   pos: noun
@@ -111,6 +128,7 @@
 
 - id: de_missverstaendnis
   de: "das Missverständnis"
+  ipa: das ˈmɪsfɛɐʃtɛntnɪs
   en: "misunderstanding"
   gender: n
   pos: noun
@@ -118,12 +136,14 @@
 
 - id: de_sich_trennen
   de: "sich trennen"
+  ipa: zɪç ˈtʁɛnən
   en: "to split up"
   pos: verb
   tags: ["relationships"]
 
 - id: de_begegnung
   de: "die Begegnung"
+  ipa: diː bəˈgeːgnʊŋ
   en: "encounter, meeting"
   gender: f
   pos: noun
@@ -131,8 +151,10 @@
 
 - id: de_nachbar
   de: "der Nachbar"
+  ipa: deːɐ ˈnaxbaːɐ
   en: "neighbour"
   gender: mf
   fem: "die Nachbarin"
+  fem_ipa: diː ˈnaxbaːʁɪn
   pos: noun
   tags: ["relationships"]

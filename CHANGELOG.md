@@ -1165,3 +1165,6 @@
 - [2026-11-30] Created: content-de/b1/vocab/*.yaml (23 decks) — German B1 vocabulary, 552 cards mirroring the French B1 decks
 - [2026-11-30] Created: content-de/b1/lessons/*.yaml (52 files) — German B1 lessons mirroring French B1 exercise mix and new-word counts
 - [2026-11-30] Created: content-de/b1/path.yaml — 31 units de-b1.u1–u31 mirroring the French B1 path
+- [2026-11-30] Created: content-de/b1/audio/*.mp3 (624 files) — TTS of the 552 B1 cards, 24 feminine forms and 48 listen_type answers
+- [2026-11-30] Modified: content-de/b1/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 65 hand-checked B1 IPA entries (loans, prefix stress, -in feminines, garbled Wiktionary rows)

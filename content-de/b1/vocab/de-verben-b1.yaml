@@ -1,359 +1,419 @@
 - id: de_versuchen
   de: "versuchen"
+  ipa: fɛɐˈzuːxən
   en: "to try"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beginnen
   de: "beginnen"
+  ipa: bəˈgɪnən
   en: "to begin"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beschliessen
   de: "beschließen"
+  ipa: bəˈʃliːsən
   en: "to decide"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vorhaben
   de: "vorhaben"
+  ipa: ˈfoːɐhaːbən
   en: "to plan, to intend"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_entschliessen
   de: "sich entschließen"
+  ipa: zɪç ɛntˈʃliːsən
   en: "to make up one's mind"
   pos: verb
   tags: ["verbs"]
 
 - id: de_zoegern
   de: "zögern"
+  ipa: ˈtsøːgɐn
   en: "to hesitate"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vergessen
   de: "vergessen"
+  ipa: fɛɐˈgɛsən
   en: "to forget"
   pos: verb
   tags: ["verbs"]
 
 - id: de_versprechen
   de: "versprechen"
+  ipa: fɐˈʃpʁɛçən
   en: "to promise"
   pos: verb
   tags: ["verbs"]
 
 - id: de_erlauben
   de: "erlauben"
+  ipa: ɛɐˈlaʊbəm
   en: "to allow"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verbieten
   de: "verbieten"
+  ipa: fɛɐˈbiːtən
   en: "to forbid"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vorschlagen
   de: "vorschlagen"
+  ipa: ˈfoːɐʃlaːgŋ
   en: "to suggest"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ablehnen
   de: "ablehnen"
+  ipa: ˈapleːnən
   en: "to turn down, to decline"
   pos: verb
   tags: ["verbs"]
 
 - id: de_akzeptieren
   de: "akzeptieren"
+  ipa: aktsɛpˈtiːʁən
   en: "to accept"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vermeiden
   de: "vermeiden"
+  ipa: fɛɐˈmaɪdən
   en: "to avoid"
   pos: verb
   tags: ["verbs"]
 
 - id: de_riskieren
   de: "riskieren"
+  ipa: ʁɪsˈkiːʁən
   en: "to risk"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_weigern
   de: "sich weigern"
+  ipa: zɪç ˈvaɪgɐn
   en: "to refuse"
   pos: verb
   tags: ["verbs"]
 
 - id: de_schaffen
   de: "schaffen"
+  ipa: ˈʃafən
   en: "to manage (to do)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_bemuehen
   de: "sich bemühen"
+  ipa: zɪç bəˈmyːən
   en: "to make an effort"
   pos: verb
   tags: ["verbs"]
 
 - id: de_fortsetzen
   de: "fortsetzen"
+  ipa: ˈfɔʁtzɛtsən
   en: "to continue"
   pos: verb
   tags: ["verbs"]
 
 - id: de_wagen
   de: "wagen"
+  ipa: ˈvaːgən
   en: "to dare"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_registrieren
   de: "sich registrieren"
+  ipa: zɪç ʁegɪsˈtʁiːʁən
   en: "to register"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_erkundigen
   de: "sich erkundigen"
+  ipa: zɪç ɛɐˈkʊndɪgən
   en: "to enquire, to find out"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_beschweren
   de: "sich beschweren"
+  ipa: zɪç bəˈʃveːʁən
   en: "to complain"
   pos: verb
   tags: ["verbs"]
 
 - id: de_zurechtkommen
   de: "zurechtkommen"
+  ipa: tsuˈʁɛçtkɔmən
   en: "to cope, to get by"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_kuemmern
   de: "sich kümmern um"
+  ipa: zɪç ˈkʏmɐn ʊm
   en: "to take care of"
   pos: verb
   tags: ["verbs"]
 
 - id: de_feststellen
   de: "feststellen"
+  ipa: ˈfɛstʃtɛlən
   en: "to realise, to notice"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_gewoehnen
   de: "sich gewöhnen an"
+  ipa: zɪç gəˈvøːnən an
   en: "to get used to"
   pos: verb
   tags: ["verbs"]
 
 - id: de_nachdenken
   de: "nachdenken über"
+  ipa: ˈnaːxdɛŋkŋ ˈyːbɐ
   en: "to think about, to reflect on"
   pos: verb
   tags: ["verbs"]
 
 - id: de_misstrauen
   de: "misstrauen"
+  ipa: mɪsˈtʁaʊən
   en: "to distrust"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_entschuldigen
   de: "sich entschuldigen"
+  ipa: zɪç ɛntˈʃʊldɪgən
   en: "to apologise"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_ummelden
   de: "sich ummelden"
+  ipa: zɪç ˈʊmmɛldən
   en: "to register a change of address"
   pos: verb
   tags: ["verbs"]
 
 - id: de_erledigen
   de: "erledigen"
+  ipa: ɛɐˈleːdɪgŋ
   en: "to deal with, to get done"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ausfuellen
   de: "ausfüllen"
+  ipa: ˈaʊsfʏlən
   en: "to fill in"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beifuegen
   de: "beifügen"
+  ipa: ˈbaɪfyːgən
   en: "to attach, to enclose"
   pos: verb
   tags: ["verbs"]
 
 - id: de_mieten
   de: "mieten"
+  ipa: ˈmiːtən
   en: "to rent"
   pos: verb
   tags: ["verbs"]
 
 - id: de_erzaehlen
   de: "erzählen"
+  ipa: ɛɐˈtsɛːlən
   en: "to tell"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beschreiben
   de: "beschreiben"
+  ipa: bəˈʃʁaɪbəm
   en: "to describe"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vergleichen
   de: "vergleichen"
+  ipa: fɛʁˈglaɪçən
   en: "to compare"
   pos: verb
   tags: ["verbs"]
 
 - id: de_bemerken
   de: "bemerken"
+  ipa: bəˈmɛʁkən
   en: "to notice"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beraten
   de: "beraten"
+  ipa: bəˈʁaːtən
   en: "to advise"
   pos: verb
   tags: ["verbs"]
 
 - id: de_steigen
   de: "steigen"
+  ipa: ˈʃtaɪgən
   en: "to rise, to climb"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sinken
   de: "sinken"
+  ipa: ˈzɪŋkən
   en: "to fall, to sink"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verbessern
   de: "verbessern"
+  ipa: fɛɐˈbɛsɐn
   en: "to improve"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_verschlechtern
   de: "sich verschlechtern"
+  ipa: zɪç fɛɐˈʃlɛçtɐn
   en: "to get worse"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sich_entwickeln
   de: "sich entwickeln"
+  ipa: zɪç ɛntˈvɪkəln
   en: "to develop, to evolve"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verwandeln
   de: "verwandeln"
+  ipa: fɐˈvandəln
   en: "to transform"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ersetzen
   de: "ersetzen"
+  ipa: ɛɐˈzɛtsən
   en: "to replace"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verringern
   de: "verringern"
+  ipa: fɛɐˈʁɪŋɐn
   en: "to reduce"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ausbauen
   de: "ausbauen"
+  ipa: ˈaʊsbaʊən
   en: "to expand"
   pos: verb
   tags: ["verbs"]
 
 - id: de_beibehalten
   de: "beibehalten"
+  ipa: ˈbaɪbəhaltən
   en: "to maintain, to keep"
   pos: verb
   tags: ["verbs"]
 
 - id: de_erreichen
   de: "erreichen"
+  ipa: ɛɐˈʁaɪçən
   en: "to reach"
   pos: verb
   tags: ["verbs"]
 
 - id: de_uebertreffen
   de: "übertreffen"
+  ipa: yːbɐˈtʁɛfən
   en: "to exceed"
   pos: verb
   tags: ["verbs"]
 
 - id: de_dauern
   de: "dauern"
+  ipa: ˈdaʊɐn
   en: "to last, to take (time)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_fehlen
   de: "fehlen"
+  ipa: ˈfeːlən
   en: "to be missing, to lack"
   pos: verb
   tags: ["verbs"]
 
 - id: de_vorhersagen
   de: "vorhersagen"
+  ipa: ˈfoːɐheːɐzaːgŋ
   en: "to predict"
   pos: verb
   tags: ["verbs"]
 
 - id: de_empfehlen
   de: "empfehlen"
+  ipa: ɛmˈpfeːlən
   en: "to recommend"
   pos: verb
   tags: ["verbs"]
 
 - id: de_anerkennen
   de: "anerkennen"
+  ipa: ˈanɛʁkɛnən
   en: "to recognise, to acknowledge"
   pos: verb
   tags: ["verbs"]
 
 - id: de_bevorzugen
   de: "bevorzugen"
+  ipa: bəˈfoːɐtsuːgn
   en: "to prefer"
   pos: verb
   tags: ["verbs"]
 
 - id: de_loesen
   de: "lösen"
+  ipa: ˈløːzən
   en: "to solve"
   pos: verb
   tags: ["verbs"]
 
 - id: de_erhalten
   de: "erhalten"
+  ipa: ɛʁˈhaltən
   en: "to receive, to obtain"
   pos: verb
   tags: ["verbs"]

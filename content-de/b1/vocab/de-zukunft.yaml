@@ -1,5 +1,6 @@
 - id: de_projekt
   de: "das Projekt"
+  ipa: das pʁoˈjɛkt
   en: "project"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_zukunft
   de: "die Zukunft"
+  ipa: diː ˈtsuːkʊnft
   en: "future"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_zweck
   de: "der Zweck"
+  ipa: deːɐ tsvɛk
   en: "purpose, aim"
   gender: m
   pos: noun
@@ -21,12 +24,14 @@
 
 - id: de_verwirklichen
   de: "verwirklichen"
+  ipa: fɛɐˈvɪʁklɪçən
   en: "to achieve, to make real"
   pos: verb
   tags: ["future"]
 
 - id: de_ehrgeiz
   de: "der Ehrgeiz"
+  ipa: deːɐ ˈeːɐgaɪts
   en: "ambition"
   gender: m
   pos: noun
@@ -34,6 +39,7 @@
 
 - id: de_erfolg
   de: "der Erfolg"
+  ipa: deːɐ ɛɐˈfɔlk
   en: "success"
   gender: m
   pos: noun
@@ -41,6 +47,7 @@
 
 - id: de_misserfolg
   de: "der Misserfolg"
+  ipa: deːɐ ˈmɪsɛʁfɔlk
   en: "failure"
   gender: m
   pos: noun
@@ -48,6 +55,7 @@
 
 - id: de_herausforderung
   de: "die Herausforderung"
+  ipa: diː hɛˈʁaʊsfɔɐdəʁʊŋ
   en: "challenge"
   gender: f
   pos: noun
@@ -55,6 +63,7 @@
 
 - id: de_schritt
   de: "der Schritt"
+  ipa: deːɐ ʃʁɪt
   en: "step"
   gender: m
   pos: noun
@@ -62,6 +71,7 @@
 
 - id: de_entscheidung
   de: "die Entscheidung"
+  ipa: diː ɛntˈʃaɪdʊŋ
   en: "decision"
   gender: f
   pos: noun
@@ -69,6 +79,7 @@
 
 - id: de_veraenderung
   de: "die Veränderung"
+  ipa: diː fɛɐˈɛndəʁʊŋ
   en: "change"
   gender: f
   pos: noun
@@ -76,6 +87,7 @@
 
 - id: de_gelegenheit
   de: "die Gelegenheit"
+  ipa: diː gəˈleːgŋhaɪt
   en: "opportunity"
   gender: f
   pos: noun
@@ -83,6 +95,7 @@
 
 - id: de_planung
   de: "die Planung"
+  ipa: diː ˈplaːnʊŋ
   en: "planning"
   gender: f
   pos: noun
@@ -90,6 +103,7 @@
 
 - id: de_motivation
   de: "die Motivation"
+  ipa: diː motivaˈtsjoːn
   en: "motivation"
   gender: f
   pos: noun
@@ -97,6 +111,7 @@
 
 - id: de_ausdauer
   de: "die Ausdauer"
+  ipa: diː ˈaʊsdaʊɐ
   en: "perseverance, stamina"
   gender: f
   pos: noun
@@ -104,6 +119,7 @@
 
 - id: de_hindernis
   de: "das Hindernis"
+  ipa: das ˈhɪndɐnɪs
   en: "obstacle"
   gender: n
   pos: noun
@@ -111,6 +127,7 @@
 
 - id: de_fortschritt
   de: "der Fortschritt"
+  ipa: deːɐ ˈfɔʁtʃʁɪt
   en: "progress"
   gender: m
   pos: noun
@@ -118,6 +135,7 @@
 
 - id: de_prioritaet
   de: "die Priorität"
+  ipa: diː pʁioʁiˈtɛːt
   en: "priority"
   gender: f
   pos: noun

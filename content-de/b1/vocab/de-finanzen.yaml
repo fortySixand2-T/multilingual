@@ -1,5 +1,6 @@
 - id: de_budget
   de: "das Budget"
+  ipa: das byˈdʒeː
   en: "budget"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_ausgabe
   de: "die Ausgabe"
+  ipa: diː ˈaʊsgaːbə
   en: "expense"
   gender: f
   pos: noun
@@ -14,12 +16,14 @@
 
 - id: de_ersparnisse
   de: "die Ersparnisse"
+  ipa: diː ɛɐˈʃpaːɐnɪsə
   en: "savings (plural only)"
   pos: noun
   tags: ["money"]
 
 - id: de_kredit
   de: "der Kredit"
+  ipa: deːɐ kʁeˈdiːt
   en: "credit, loan"
   gender: m
   pos: noun
@@ -27,6 +31,7 @@
 
 - id: de_verschuldung
   de: "die Verschuldung"
+  ipa: diː fɛɐˈʃʊldʊŋ
   en: "indebtedness, debt"
   gender: f
   pos: noun
@@ -34,6 +39,7 @@
 
 - id: de_abrechnung
   de: "die Abrechnung"
+  ipa: diː ˈapʁɛçnʊŋ
   en: "bill, statement"
   gender: f
   pos: noun
@@ -41,6 +47,7 @@
 
 - id: de_einkommensteuer
   de: "die Einkommensteuer"
+  ipa: diː ˈaɪnkɔmənstɔʏɐ
   en: "income tax"
   gender: f
   pos: noun
@@ -48,6 +55,7 @@
 
 - id: de_einkommen
   de: "das Einkommen"
+  ipa: das ˈaɪnkɔmən
   en: "income"
   gender: n
   pos: noun
@@ -55,6 +63,7 @@
 
 - id: de_einkauf
   de: "der Einkauf"
+  ipa: deːɐ ˈaɪnkaʊf
   en: "purchase, shopping"
   gender: m
   pos: noun
@@ -62,6 +71,7 @@
 
 - id: de_preisnachlass
   de: "der Preisnachlass"
+  ipa: deːɐ ˈpʁaɪsnaxlas
   en: "price reduction"
   gender: m
   pos: noun
@@ -69,6 +79,7 @@
 
 - id: de_rueckerstattung
   de: "die Rückerstattung"
+  ipa: diː ˈʁʏkʔɛɐʃtatʊŋ
   en: "refund"
   gender: f
   pos: noun
@@ -76,6 +87,7 @@
 
 - id: de_barzahlung
   de: "die Barzahlung"
+  ipa: diː ˈbaːɐtsaːlʊŋ
   en: "cash payment"
   gender: f
   pos: noun
@@ -83,6 +95,7 @@
 
 - id: de_kaufkraft
   de: "die Kaufkraft"
+  ipa: diː ˈkaʊfkʁaft
   en: "purchasing power"
   gender: f
   pos: noun
@@ -90,14 +103,17 @@
 
 - id: de_verbraucher
   de: "der Verbraucher"
+  ipa: deːɐ fɛʁˈbʁaʊxɐ
   en: "consumer"
   gender: mf
   fem: "die Verbraucherin"
+  fem_ipa: diː fɛɐˈbʁaʊxəʁɪn
   pos: noun
   tags: ["money"]
 
 - id: de_lastschrift
   de: "die Lastschrift"
+  ipa: diː ˈlastʃʁɪft
   en: "direct debit"
   gender: f
   pos: noun
@@ -105,6 +121,7 @@
 
 - id: de_bankueberweisung
   de: "die Banküberweisung"
+  ipa: diː ˈbaŋkyːbɐvaɪzʊŋ
   en: "bank transfer"
   gender: f
   pos: noun
@@ -112,6 +129,7 @@
 
 - id: de_dispokredit
   de: "der Dispokredit"
+  ipa: deːɐ ˈdɪspokʁediːt
   en: "overdraft"
   gender: m
   pos: noun
@@ -119,6 +137,7 @@
 
 - id: de_darlehen
   de: "das Darlehen"
+  ipa: das ˈdaːɐleːən
   en: "loan (from a bank)"
   gender: n
   pos: noun
@@ -126,6 +145,7 @@
 
 - id: de_sparkonto
   de: "das Sparkonto"
+  ipa: das ˈʃpaːɐkɔnto
   en: "savings account"
   gender: n
   pos: noun
@@ -133,12 +153,14 @@
 
 - id: de_zinsen
   de: "die Zinsen"
+  ipa: diː ˈtsɪnzən
   en: "interest (plural only)"
   pos: noun
   tags: ["money"]
 
 - id: de_zinssatz
   de: "der Zinssatz"
+  ipa: deːɐ ˈtsɪnszats
   en: "interest rate"
   gender: m
   pos: noun
@@ -146,6 +168,7 @@
 
 - id: de_ratenkredit
   de: "der Ratenkredit"
+  ipa: deːɐ ˈʁaːtənkʁediːt
   en: "instalment loan"
   gender: m
   pos: noun
@@ -153,6 +176,7 @@
 
 - id: de_insolvenz
   de: "die Insolvenz"
+  ipa: diː ɪnzɔlˈvɛnts
   en: "insolvency, bankruptcy"
   gender: f
   pos: noun
@@ -160,6 +184,7 @@
 
 - id: de_kreditwuerdigkeit
   de: "die Kreditwürdigkeit"
+  ipa: diː kʁeˈdiːtvʏʁdɪçkaɪt
   en: "creditworthiness, credit rating"
   gender: f
   pos: noun
@@ -167,6 +192,7 @@
 
 - id: de_kreditrahmen
   de: "der Kreditrahmen"
+  ipa: deːɐ kʁeˈdiːtʁaːmən
   en: "credit limit"
   gender: m
   pos: noun
@@ -174,6 +200,7 @@
 
 - id: de_geldanlage
   de: "die Geldanlage"
+  ipa: diː ˈgɛltanlaːgə
   en: "investment"
   gender: f
   pos: noun
@@ -181,6 +208,7 @@
 
 - id: de_fonds
   de: "der Fonds"
+  ipa: deːɐ fɔ̃ː
   en: "fund"
   gender: m
   pos: noun
@@ -188,14 +216,17 @@
 
 - id: de_anlageberater
   de: "der Anlageberater"
+  ipa: deːɐ ˈanlaːgəbəʁaːtɐ
   en: "investment adviser"
   gender: mf
   fem: "die Anlageberaterin"
+  fem_ipa: diː ˈanlaːgəbəʁaːtəʁɪn
   pos: noun
   tags: ["money"]
 
 - id: de_nachlass
   de: "der Nachlass"
+  ipa: deːɐ ˈnaːxlas
   en: "estate (of someone who died)"
   gender: m
   pos: noun
@@ -203,6 +234,7 @@
 
 - id: de_testament
   de: "das Testament"
+  ipa: das tɛstaˈmɛnt
   en: "will (testament)"
   gender: n
   pos: noun
@@ -210,6 +242,7 @@
 
 - id: de_spende
   de: "die Spende"
+  ipa: diː ˈʃpɛndə
   en: "donation"
   gender: f
   pos: noun
@@ -217,6 +250,7 @@
 
 - id: de_steuererklaerung
   de: "die Steuererklärung"
+  ipa: diː ˈʃtɔʏɐɛɐklɛːʁʊŋ
   en: "tax return"
   gender: f
   pos: noun
@@ -224,6 +258,7 @@
 
 - id: de_steuerrueckzahlung
   de: "die Steuerrückzahlung"
+  ipa: diː ˈʃtɔʏɐʁʏktsaːlʊŋ
   en: "tax refund"
   gender: f
   pos: noun
@@ -231,6 +266,7 @@
 
 - id: de_kontofuehrungsgebuehr
   de: "die Kontoführungsgebühr"
+  ipa: diː ˈkɔntofyːʁʊŋsgəbyːɐ
   en: "bank account fee"
   gender: f
   pos: noun
@@ -238,6 +274,7 @@
 
 - id: de_kontostand
   de: "der Kontostand"
+  ipa: deːɐ ˈkɔntostant
   en: "account balance"
   gender: m
   pos: noun
@@ -245,6 +282,7 @@
 
 - id: de_waehrung
   de: "die Währung"
+  ipa: diː ˈvɛːʁʊŋ
   en: "currency"
   gender: f
   pos: noun

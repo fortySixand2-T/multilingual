@@ -1,5 +1,6 @@
 - id: de_bewerbung
   de: "die Bewerbung"
+  ipa: diː bəˈvɛʁbʊŋ
   en: "job application"
   gender: f
   pos: noun
@@ -7,14 +8,17 @@
 
 - id: de_personalchef
   de: "der Personalchef"
+  ipa: deːɐ pɛʁzoˈnaːlʃɛf
   en: "head of HR, recruiter"
   gender: mf
   fem: "die Personalchefin"
+  fem_ipa: diː pɛʁzoˈnaːlʃɛfɪn
   pos: noun
   tags: ["work"]
 
 - id: de_einstellung
   de: "die Einstellung"
+  ipa: diː ˈaɪnʃtɛlʊŋ
   en: "hiring"
   gender: f
   pos: noun
@@ -22,6 +26,7 @@
 
 - id: de_ziel
   de: "das Ziel"
+  ipa: das tsiːl
   en: "goal, target"
   gender: n
   pos: noun
@@ -29,6 +34,7 @@
 
 - id: de_befoerderung
   de: "die Beförderung"
+  ipa: diː bəˈfœʁdəʁʊŋ
   en: "promotion"
   gender: f
   pos: noun
@@ -36,6 +42,7 @@
 
 - id: de_verantwortung
   de: "die Verantwortung"
+  ipa: diː fɛɐˈantvɔʁtʊŋ
   en: "responsibility"
   gender: f
   pos: noun
@@ -43,6 +50,7 @@
 
 - id: de_homeoffice
   de: "das Homeoffice"
+  ipa: das ˈhoːmɔfɪs
   en: "working from home"
   gender: n
   pos: noun
@@ -50,6 +58,7 @@
 
 - id: de_produktivitaet
   de: "die Produktivität"
+  ipa: diː pʁodʊktiviˈtɛːt
   en: "productivity"
   gender: f
   pos: noun
@@ -57,6 +66,7 @@
 
 - id: de_entlassung
   de: "die Entlassung"
+  ipa: diː ɛntˈlasʊŋ
   en: "dismissal, layoff"
   gender: f
   pos: noun
@@ -64,14 +74,17 @@
 
 - id: de_freiberufler
   de: "der Freiberufler"
+  ipa: deːɐ ˈfʁaɪbəʁuːflɐ
   en: "freelancer"
   gender: mf
   fem: "die Freiberuflerin"
+  fem_ipa: diː ˈfʁaɪbəʁuːfləʁɪn
   pos: noun
   tags: ["work"]
 
 - id: de_gewerkschaft
   de: "die Gewerkschaft"
+  ipa: diː gəˈvɛʁkʃaft
   en: "trade union"
   gender: f
   pos: noun
@@ -79,6 +92,7 @@
 
 - id: de_verguetung
   de: "die Vergütung"
+  ipa: diː fɛɐˈgyːtʊŋ
   en: "pay, remuneration"
   gender: f
   pos: noun
@@ -86,6 +100,7 @@
 
 - id: de_versetzung
   de: "die Versetzung"
+  ipa: diː fɛɐˈzɛtsʊŋ
   en: "job transfer"
   gender: f
   pos: noun
@@ -93,6 +108,7 @@
 
 - id: de_hierarchie
   de: "die Hierarchie"
+  ipa: diː hiʁaʁˈçiː
   en: "hierarchy"
   gender: f
   pos: noun
@@ -100,6 +116,7 @@
 
 - id: de_umschulung
   de: "die Umschulung"
+  ipa: diː ˈʊmʃuːlʊŋ
   en: "retraining"
   gender: f
   pos: noun
@@ -107,6 +124,7 @@
 
 - id: de_verhandlung
   de: "die Verhandlung"
+  ipa: diː fɛɐˈhandlʊŋ
   en: "negotiation"
   gender: f
   pos: noun
@@ -114,6 +132,7 @@
 
 - id: de_aufstieg
   de: "der Aufstieg"
+  ipa: deːɐ ˈaʊfʃtiːk
   en: "advancement, rise"
   gender: m
   pos: noun
@@ -121,6 +140,7 @@
 
 - id: de_kuendigung
   de: "die Kündigung"
+  ipa: diː ˈkʏndɪgʊŋ
   en: "resignation, notice"
   gender: f
   pos: noun
@@ -128,6 +148,7 @@
 
 - id: de_anschreiben
   de: "das Anschreiben"
+  ipa: das ˈanʃʁaɪbəm
   en: "cover letter"
   gender: n
   pos: noun
@@ -135,6 +156,7 @@
 
 - id: de_stellenangebot
   de: "das Stellenangebot"
+  ipa: das ˈʃtɛlənangəboːt
   en: "job offer, vacancy"
   gender: n
   pos: noun
@@ -142,6 +164,7 @@
 
 - id: de_stellenanzeige
   de: "die Stellenanzeige"
+  ipa: diː ˈʃtɛlənantsaɪgə
   en: "job advertisement"
   gender: f
   pos: noun
@@ -149,6 +172,7 @@
 
 - id: de_probezeit
   de: "die Probezeit"
+  ipa: diː ˈpʁoːbətsaɪt
   en: "probationary period"
   gender: f
   pos: noun
@@ -156,6 +180,7 @@
 
 - id: de_tarifvertrag
   de: "der Tarifvertrag"
+  ipa: deːɐ taˈʁiːffɐtʁaːk
   en: "collective agreement"
   gender: m
   pos: noun
@@ -163,18 +188,21 @@
 
 - id: de_ueberstunden
   de: "die Überstunden"
+  ipa: diː ˈyːbɐʃtʊndən
   en: "overtime (plural)"
   pos: noun
   tags: ["work"]
 
 - id: de_zusatzleistungen
   de: "die Zusatzleistungen"
+  ipa: diː ˈtsuːzatslaɪstʊŋən
   en: "benefits, perks (plural)"
   pos: noun
   tags: ["work"]
 
 - id: de_arbeitslosengeld
   de: "das Arbeitslosengeld"
+  ipa: das ˈaʁbaɪtsloːzəngɛlt
   en: "unemployment benefit"
   gender: n
   pos: noun
@@ -182,6 +210,7 @@
 
 - id: de_beitrag
   de: "der Beitrag"
+  ipa: deːɐ ˈbaɪtʁaːk
   en: "contribution"
   gender: m
   pos: noun
@@ -189,6 +218,7 @@
 
 - id: de_rente
   de: "die Rente"
+  ipa: diː ˈʁɛntə
   en: "pension, retirement"
   gender: f
   pos: noun
@@ -196,6 +226,7 @@
 
 - id: de_betriebszugehoerigkeit
   de: "die Betriebszugehörigkeit"
+  ipa: diː bəˈtʁiːpstsuːgəhøːʁɪçkaɪt
   en: "length of service"
   gender: f
   pos: noun
@@ -203,6 +234,7 @@
 
 - id: de_mentoring
   de: "das Mentoring"
+  ipa: das ˈmɛntəʁɪŋ
   en: "mentoring"
   gender: n
   pos: noun
@@ -210,6 +242,7 @@
 
 - id: de_netzwerken
   de: "das Netzwerken"
+  ipa: das ˈnɛtsvɛʁkən
   en: "networking"
   gender: n
   pos: noun
@@ -217,14 +250,17 @@
 
 - id: de_vorgesetzte
   de: "der Vorgesetzte"
+  ipa: deːɐ ˈfoːɐgəzɛtstə
   en: "supervisor, boss"
   gender: mf
   fem: "die Vorgesetzte"
+  fem_ipa: diː ˈfoːɐgəzɛtstə
   pos: noun
   tags: ["work"]
 
 - id: de_arbeitsprobe
   de: "die Arbeitsprobe"
+  ipa: diː ˈaʁbaɪtspʁoːbə
   en: "work sample, portfolio piece"
   gender: f
   pos: noun
@@ -232,6 +268,7 @@
 
 - id: de_absage
   de: "die Absage"
+  ipa: diː ˈapsaːgə
   en: "rejection (letter)"
   gender: f
   pos: noun
@@ -239,6 +276,7 @@
 
 - id: de_arbeitszeugnis
   de: "das Arbeitszeugnis"
+  ipa: das ˈaʁbaɪtstsɔʏknɪs
   en: "reference (from an employer)"
   gender: n
   pos: noun
@@ -246,6 +284,7 @@
 
 - id: de_einarbeitung
   de: "die Einarbeitung"
+  ipa: diː ˈaɪnʔaʁbaɪtʊŋ
   en: "induction, onboarding"
   gender: f
   pos: noun
@@ -253,6 +292,7 @@
 
 - id: de_elternzeit
   de: "die Elternzeit"
+  ipa: diː ˈɛltɐntsaɪt
   en: "parental leave"
   gender: f
   pos: noun
@@ -260,6 +300,7 @@
 
 - id: de_gleitzeit
   de: "die Gleitzeit"
+  ipa: diː ˈglaɪttsaɪt
   en: "flexitime"
   gender: f
   pos: noun

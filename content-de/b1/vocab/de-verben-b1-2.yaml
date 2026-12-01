@@ -1,107 +1,125 @@
 - id: de_sich_lohnen
   de: "sich lohnen"
+  ipa: zɪç ˈloːnən
   en: "to be worth it"
   pos: verb
   tags: ["verbs"]
 
 - id: de_reichen
   de: "reichen"
+  ipa: ˈʁaɪçən
   en: "to be enough"
   pos: verb
   tags: ["verbs"]
 
 - id: de_es_geht_um
   de: "es geht um"
+  ipa: ɛs geːt ʊm
   en: "it's about"
   pos: phrase
   tags: ["verbs"]
 
 - id: de_es_kommt_darauf_an
   de: "es kommt darauf an"
+  ipa: ɛs kɔmt daˈʁaʊf an
   en: "it depends"
   pos: phrase
   tags: ["verbs"]
 
 - id: de_existieren
   de: "existieren"
+  ipa: ɛksɪsˈtiːʁən
   en: "to exist"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ignorieren
   de: "ignorieren"
+  ipa: ɪgnoˈʁiːʁən
   en: "to ignore"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verhindern
   de: "verhindern"
+  ipa: fɛɐˈhɪndɐn
   en: "to prevent"
   pos: verb
   tags: ["verbs"]
 
 - id: de_aehneln
   de: "ähneln"
+  ipa: ˈɛːnəln
   en: "to resemble"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verschwinden
   de: "verschwinden"
+  ipa: fɛɐˈʃvɪndən
   en: "to disappear"
   pos: verb
   tags: ["verbs"]
 
 - id: de_entdecken
   de: "entdecken"
+  ipa: ɛntˈdɛkən
   en: "to discover"
   pos: verb
   tags: ["verbs"]
 
 - id: de_erblicken
   de: "erblicken"
+  ipa: ɛɐˈblɪkən
   en: "to catch sight of"
   pos: verb
   tags: ["verbs"]
 
 - id: de_wiedersehen
   de: "wiedersehen"
+  ipa: ˈviːdɐzeːən
   en: "to see again"
   pos: verb
   tags: ["verbs"]
 
 - id: de_abgeben
   de: "abgeben"
+  ipa: ˈapgeːbən
   en: "to hand in"
   pos: verb
   tags: ["verbs"]
 
 - id: de_retten
   de: "retten"
+  ipa: ˈʁɛtən
   en: "to save, to rescue"
   pos: verb
   tags: ["verbs"]
 
 - id: de_bitten
   de: "bitten"
+  ipa: ˈbɪtən
   en: "to ask (for), to request"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ziehen
   de: "ziehen"
+  ipa: ˈtsiːən
   en: "to pull"
   pos: verb
   tags: ["verbs"]
 
 - id: de_klopfen
   de: "klopfen"
+  ipa: ˈklɔpfən
   en: "to knock"
   pos: verb
   tags: ["verbs"]
 
 - id: de_schlagen
   de: "schlagen"
+  ipa: ʃlaːgŋ
   en: "to hit, to beat"
   pos: verb
   tags: ["verbs"]

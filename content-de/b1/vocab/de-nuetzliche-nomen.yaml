@@ -1,5 +1,6 @@
 - id: de_art
   de: "die Art"
+  ipa: diː aːɐt
   en: "way, manner, kind"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_sorte
   de: "die Sorte"
+  ipa: diː ˈzɔʁtə
   en: "sort, variety"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_fall
   de: "der Fall"
+  ipa: deːɐ fal
   en: "case"
   gender: m
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_teil
   de: "der Teil"
+  ipa: deːɐ taɪl
   en: "part"
   gender: m
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_rest
   de: "der Rest"
+  ipa: deːɐ ʁɛst
   en: "rest, remainder"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_reihe
   de: "die Reihe"
+  ipa: diː ˈʁaɪə
   en: "row, turn"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_punkt
   de: "der Punkt"
+  ipa: deːɐ pʊŋt
   en: "point, dot"
   gender: m
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_grund
   de: "der Grund"
+  ipa: deːɐ gʁʊnt
   en: "reason, ground"
   gender: m
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_anlass
   de: "der Anlass"
+  ipa: deːɐ ˈanlas
   en: "occasion"
   gender: m
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_eindruck
   de: "der Eindruck"
+  ipa: deːɐ ˈaɪndʁʊk
   en: "impression"
   gender: m
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_schlag
   de: "der Schlag"
+  ipa: deːɐ ʃlaːk
   en: "blow, stroke"
   gender: m
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_typ
   de: "der Typ"
+  ipa: deːɐ tyːp
   en: "type, guy"
   gender: m
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_runde
   de: "die Runde"
+  ipa: diː ˈʁʊndə
   en: "round"
   gender: f
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_rueckkehr
   de: "die Rückkehr"
+  ipa: diː ˈʁʏkkeːɐ
   en: "return"
   gender: f
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_angelegenheit
   de: "die Angelegenheit"
+  ipa: diː ˈangəleːgənhaɪt
   en: "matter, affair"
   gender: f
   pos: noun

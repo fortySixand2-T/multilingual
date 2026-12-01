@@ -1,5 +1,6 @@
 - id: de_portion
   de: "die Portion"
+  ipa: diː pɔʁˈtsjoːn
   en: "portion"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_naehrwert
   de: "der Nährwert"
+  ipa: deːɐ ˈnɛːɐveːɐt
   en: "nutritional value"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_kalorie
   de: "die Kalorie"
+  ipa: diː kaloˈʁiː
   en: "calorie"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_eiweiss
   de: "das Eiweiß"
+  ipa: das ˈaɪvaɪs
   en: "protein"
   gender: n
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_kohlenhydrat
   de: "das Kohlenhydrat"
+  ipa: das ˈkoːlənhydʁaːt
   en: "carbohydrate"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_fett
   de: "das Fett"
+  ipa: das fɛt
   en: "fat"
   gender: n
   pos: noun
@@ -42,12 +48,14 @@
 
 - id: de_ballaststoffe
   de: "die Ballaststoffe"
+  ipa: diː ˈbalastʃtɔfə
   en: "dietary fibre (plural only)"
   pos: noun
   tags: ["food"]
 
 - id: de_vitamin
   de: "das Vitamin"
+  ipa: das vitaˈmiːn
   en: "vitamin"
   gender: n
   pos: noun
@@ -55,6 +63,7 @@
 
 - id: de_nahrungsergaenzungsmittel
   de: "das Nahrungsergänzungsmittel"
+  ipa: das ˈnaːʁʊŋsɛɐgɛntsʊŋsmɪtəl
   en: "dietary supplement"
   gender: n
   pos: noun
@@ -62,6 +71,7 @@
 
 - id: de_diaet
   de: "die Diät"
+  ipa: diː diˈɛːt
   en: "diet (to lose weight)"
   gender: f
   pos: noun
@@ -69,12 +79,14 @@
 
 - id: de_naschen
   de: "naschen"
+  ipa: ˈnaʃən
   en: "to snack, to nibble (sweets)"
   pos: verb
   tags: ["food"]
 
 - id: de_verdauung
   de: "die Verdauung"
+  ipa: diː fɛɐˈdaʊʊŋ
   en: "digestion"
   gender: f
   pos: noun
@@ -82,6 +94,7 @@
 
 - id: de_unvertraeglichkeit
   de: "die Unverträglichkeit"
+  ipa: diː ˈʊnfɛɐtʁɛːklɪçkaɪt
   en: "intolerance (food)"
   gender: f
   pos: noun
@@ -89,6 +102,7 @@
 
 - id: de_mindesthaltbarkeitsdatum
   de: "das Mindesthaltbarkeitsdatum"
+  ipa: das ˈmɪndəsthaltbaːɐkaɪtsdaːtʊm
   en: "best-before date"
   gender: n
   pos: noun
@@ -96,6 +110,7 @@
 
 - id: de_herkunft
   de: "die Herkunft"
+  ipa: diː ˈheːɐkʊnft
   en: "origin"
   gender: f
   pos: noun
@@ -103,6 +118,7 @@
 
 - id: de_rueckverfolgbarkeit
   de: "die Rückverfolgbarkeit"
+  ipa: diː ˈʁʏkfɛɐfɔlkbaːɐkaɪt
   en: "traceability"
   gender: f
   pos: noun
@@ -110,24 +126,28 @@
 
 - id: de_tiefgekuehlt
   de: "tiefgekühlt"
+  ipa: ˈtiːfgəkyːlt
   en: "frozen"
   pos: adjective
   tags: ["food"]
 
 - id: de_verarbeitet
   de: "verarbeitet"
+  ipa: fɛɐˈʔaʁbaɪtət
   en: "processed"
   pos: adjective
   tags: ["food"]
 
 - id: de_wuerzen
   de: "würzen"
+  ipa: ˈvʏʁtsən
   en: "to season"
   pos: verb
   tags: ["food"]
 
 - id: de_koecheln
   de: "köcheln"
+  ipa: ˈkœçəln
   en: "to simmer"
   pos: verb
   tags: ["food"]
