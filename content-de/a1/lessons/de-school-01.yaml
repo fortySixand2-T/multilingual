@@ -1,0 +1,65 @@
+id: de-school-01
+title: "At school"
+grammar_point: "possessive mein / meine with school things"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_heft, de_kugelschreiber, de_bleistift, de_radiergummi, de_lineal, de_maeppchen, de_rucksack, de_blatt, de_papier, de_tafel, de_klasse, de_lehrer, de_schueler, de_hausaufgabe, de_lektion, de_wort, de_woerterbuch, de_schere, de_kleber, de_pause]
+pass_threshold: 8.0
+exercises:
+  - id: de-school-01.e1
+    type: match_pairs
+    pairs:
+      - ["das Heft", "notebook"]
+      - ["der Kugelschreiber", "pen (also: der Kuli)"]
+      - ["der Bleistift", "pencil"]
+      - ["das Lineal", "ruler"]
+      - ["das Mäppchen", "pencil case"]
+
+  - id: de-school-01.e2
+    type: match_pairs
+    pairs:
+      - ["das Blatt", "sheet (of paper); leaf"]
+      - ["die Tafel", "board"]
+      - ["die Klasse", "class, classroom"]
+      - ["die Hausaufgabe", "homework (usually plural: die Hausaufgaben)"]
+      - ["die Lektion", "lesson"]
+
+  - id: de-school-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Wörterbuch", "dictionary"]
+      - ["die Schere", "scissors"]
+      - ["der Kleber", "glue"]
+      - ["die Pause", "break, recess"]
+      - ["das Papier", "paper"]
+
+  - id: de-school-01.e4
+    type: mcq
+    prompt: "“Ich brauche einen ___.” (to rub out a pencil mistake)"
+    options: ["Radiergummi", "Bleistift", "Kleber"]
+    answer: "Radiergummi"
+    explain: "der Radiergummi = the eraser."
+
+  - id: de-school-01.e5
+    type: translate
+    prompt: "Translate: “my backpack”"
+    answer: "mein Rucksack"
+
+  - id: de-school-01.e6
+    type: word_bank
+    prompt: "Build: “my teacher” (female)"
+    tokens: ["meine", "Lehrerin", "mein", "Lehrer"]
+    answer: ["meine", "Lehrerin"]
+
+  - id: de-school-01.e7
+    type: listen_type
+    audio_ref: a1/audio/schueler-de.mp3
+    answer: "Schüler"
+    prompt: "Type the word you hear."
+
+  - id: de-school-01.e8
+    type: mcq
+    prompt: "“ein Wort” means…"
+    options: ["a word", "a note", "a desk"]
+    answer: "a word"
+    explain: "das Wort = the word; das Wörterbuch = the dictionary."

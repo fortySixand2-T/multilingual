@@ -1,0 +1,60 @@
+id: de-family-03
+title: "Family — review"
+grammar_point: "talking about your family"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_grossmutter, de_grossvater, de_onkel, de_tante, de_cousin, de_cousine, de_baby, de_eltern]
+pass_threshold: 8.0
+exercises:
+  - id: de-family-03.e1
+    type: mcq
+    prompt: "“mein Vater” = ?"
+    options: ["my father", "my mother", "my husband"]
+    answer: "my father"
+    explain: "der Vater = the father."
+
+  - id: de-family-03.e2
+    type: translate
+    prompt: "Translate: “my family”"
+    answer: "meine Familie"
+
+  - id: de-family-03.e3
+    type: word_bank
+    prompt: "Build: “I have a brother.”"
+    tokens: ["Ich", "habe", "einen", "Bruder", "ein", "Schwester"]
+    answer: ["Ich", "habe", "einen", "Bruder"]
+
+  - id: de-family-03.e4
+    type: match_pairs
+    pairs:
+      - ["der Vater", "father"]
+      - ["die Schwester", "sister"]
+      - ["das Kind", "child"]
+
+  - id: de-family-03.e5
+    type: mcq
+    prompt: "“die Ehefrau” means…"
+    options: ["wife", "daughter", "mother"]
+    answer: "wife"
+    explain: "die Ehefrau = the wife; der Ehemann = the husband."
+
+  - id: de-family-03.e6
+    type: match_pairs
+    pairs:
+      - ["der Großvater", "grandfather"]
+      - ["der Onkel", "uncle"]
+      - ["die Tante", "aunt"]
+      - ["der Cousin", "cousin (m)"]
+
+  - id: de-family-03.e7
+    type: match_pairs
+    pairs:
+      - ["die Cousine", "cousin (f)"]
+      - ["das Baby", "baby"]
+      - ["die Eltern", "parents (plural only)"]
+
+  - id: de-family-03.e8
+    type: word_bank
+    prompt: "Build: “My grandmother lives in Berlin.”"
+    tokens: ["Meine", "Großmutter", "wohnt", "in", "Berlin", "Mein"]
+    answer: ["Meine", "Großmutter", "wohnt", "in", "Berlin"]

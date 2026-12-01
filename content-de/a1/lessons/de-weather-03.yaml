@@ -1,0 +1,62 @@
+id: de-weather-03
+title: "Weather — review"
+grammar_point: "“Es ist …” for weather; verb second"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_sonnig, de_temperatur, de_grad, de_feucht, de_nebel, de_himmel, de_jahreszeit, de_regenschirm]
+pass_threshold: 8.0
+exercises:
+  - id: de-weather-03.e1
+    type: mcq
+    prompt: "“Im Winter ist es ___.”"
+    options: ["kalt", "warm", "sonnig"]
+    answer: "kalt"
+    explain: "Im Winter ist es kalt."
+
+  - id: de-weather-03.e2
+    type: translate
+    prompt: "Translate: “the sun”"
+    answer: "die Sonne"
+    accept: ["Sonne"]
+
+  - id: de-weather-03.e3
+    type: word_bank
+    prompt: "Build: “It's cold today.”"
+    tokens: ["Heute", "ist", "es", "kalt", "warm"]
+    answer: ["Heute", "ist", "es", "kalt"]
+
+  - id: de-weather-03.e4
+    type: match_pairs
+    pairs:
+      - ["die Sonne", "sun"]
+      - ["der Regen", "rain"]
+      - ["der Wetterbericht", "weather forecast"]
+
+  - id: de-weather-03.e5
+    type: mcq
+    prompt: "“der Wetterbericht” is the…"
+    options: ["forecast", "storm", "cloud"]
+    answer: "forecast"
+    explain: "der Wetterbericht = the weather forecast."
+
+  - id: de-weather-03.e6
+    type: match_pairs
+    pairs:
+      - ["die Temperatur", "temperature"]
+      - ["der Grad", "degree (20 Grad)"]
+      - ["feucht", "humid, damp"]
+      - ["der Nebel", "fog"]
+
+  - id: de-weather-03.e7
+    type: match_pairs
+    pairs:
+      - ["der Himmel", "sky"]
+      - ["die Jahreszeit", "season"]
+      - ["der Regenschirm", "umbrella"]
+      - ["sonnig", "sunny"]
+
+  - id: de-weather-03.e8
+    type: word_bank
+    prompt: "Build: “Tomorrow it will be sunny.”"
+    tokens: ["Morgen", "ist", "es", "sonnig", "kalt"]
+    answer: ["Morgen", "ist", "es", "sonnig"]

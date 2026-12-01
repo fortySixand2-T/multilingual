@@ -1,0 +1,39 @@
+id: de-corps-02
+title: "Head & hands"
+grammar_point: "more body parts"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_ohr, de_zahn, de_hals, de_schulter, de_finger]
+pass_threshold: 8.0
+exercises:
+  - id: de-corps-02.e1
+    type: mcq
+    prompt: "“Ich höre mit den ___.” (I hear with the…)"
+    options: ["Ohren", "Zähnen", "Fingern"]
+    answer: "Ohren"
+    explain: "das Ohr = the ear; plural die Ohren."
+
+  - id: de-corps-02.e2
+    type: translate
+    prompt: "Translate: “a tooth”"
+    answer: "ein Zahn"
+    accept: ["Zahn", "der Zahn"]
+
+  - id: de-corps-02.e3
+    type: listen_type
+    audio_ref: a1/audio/finger-de.mp3
+    answer: "Finger"
+    prompt: "Type the body part you hear."
+
+  - id: de-corps-02.e4
+    type: word_bank
+    prompt: "Build: “the neck”"
+    tokens: ["der", "Hals", "die"]
+    answer: ["der", "Hals"]
+
+  - id: de-corps-02.e5
+    type: match_pairs
+    pairs:
+      - ["das Ohr", "ear"]
+      - ["die Schulter", "shoulder"]
+      - ["der Finger", "finger"]

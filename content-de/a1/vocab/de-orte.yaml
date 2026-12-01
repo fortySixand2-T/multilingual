@@ -1,0 +1,139 @@
+- id: de_kino
+  de: "das Kino"
+  en: "cinema, movie theatre"
+  gender: n
+  pos: noun
+  tags: ["places"]
+
+- id: de_theater
+  de: "das Theater"
+  en: "theatre"
+  gender: n
+  pos: noun
+  tags: ["places"]
+
+- id: de_schwimmbad
+  de: "das Schwimmbad"
+  en: "swimming pool"
+  gender: n
+  pos: noun
+  tags: ["places"]
+
+- id: de_stadion
+  de: "das Stadion"
+  en: "stadium"
+  gender: n
+  pos: noun
+  tags: ["places"]
+
+- id: de_zoo
+  de: "der Zoo"
+  en: "zoo"
+  gender: m
+  pos: noun
+  tags: ["places"]
+
+- id: de_buchhandlung
+  de: "die Buchhandlung"
+  en: "bookshop"
+  gender: f
+  pos: noun
+  tags: ["places"]
+
+- id: de_metzgerei
+  de: "die Metzgerei"
+  en: "butcher's shop"
+  gender: f
+  pos: noun
+  tags: ["places"]
+
+- id: de_konditorei
+  de: "die Konditorei"
+  en: "pastry shop, café-bakery"
+  gender: f
+  pos: noun
+  tags: ["places"]
+
+- id: de_friseursalon
+  de: "der Friseursalon"
+  en: "hair salon"
+  gender: m
+  pos: noun
+  tags: ["places"]
+
+- id: de_kindergarten
+  de: "der Kindergarten"
+  en: "kindergarten, daycare"
+  gender: m
+  pos: noun
+  tags: ["places"]
+
+- id: de_universitaet
+  de: "die Universität"
+  en: "university"
+  gender: f
+  pos: noun
+  tags: ["places"]
+
+- id: de_supermarkt
+  de: "der Supermarkt"
+  en: "supermarket"
+  gender: m
+  pos: noun
+  tags: ["places"]
+
+- id: de_einkaufszentrum
+  de: "das Einkaufszentrum"
+  en: "shopping mall"
+  gender: n
+  pos: noun
+  tags: ["places"]
+
+- id: de_tankstelle
+  de: "die Tankstelle"
+  en: "gas station, petrol station"
+  gender: f
+  pos: noun
+  tags: ["places"]
+
+- id: de_arztpraxis
+  de: "die Arztpraxis"
+  en: "doctor's office"
+  gender: f
+  pos: noun
+  tags: ["places"]
+
+- id: de_campingplatz
+  de: "der Campingplatz"
+  en: "campsite, campground"
+  gender: m
+  pos: noun
+  tags: ["places"]
+
+- id: de_fitnessstudio
+  de: "das Fitnessstudio"
+  en: "gym"
+  gender: n
+  pos: noun
+  tags: ["places"]
+
+- id: de_kiosk
+  de: "der Kiosk"
+  en: "kiosk (newspapers, drinks, snacks)"
+  gender: m
+  pos: noun
+  tags: ["places"]
+
+- id: de_waschsalon
+  de: "der Waschsalon"
+  en: "laundromat"
+  gender: m
+  pos: noun
+  tags: ["places"]
+
+- id: de_spielplatz
+  de: "der Spielplatz"
+  en: "playground"
+  gender: m
+  pos: noun
+  tags: ["places"]

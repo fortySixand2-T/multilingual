@@ -1,0 +1,39 @@
+id: de-time-02
+title: "The rest of the week"
+grammar_point: "days of the week"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_mittwoch, de_donnerstag, de_freitag, de_samstag, de_sonntag]
+pass_threshold: 8.0
+exercises:
+  - id: de-time-02.e1
+    type: mcq
+    prompt: "Which is a weekend day?"
+    options: ["Sonntag", "Dienstag", "Donnerstag"]
+    answer: "Sonntag"
+    explain: "Samstag and Sonntag are the weekend (das Wochenende)."
+
+  - id: de-time-02.e2
+    type: translate
+    prompt: "Translate: “Friday”"
+    answer: "Freitag"
+    accept: ["der Freitag", "am Freitag"]
+
+  - id: de-time-02.e3
+    type: listen_type
+    audio_ref: a1/audio/samstag-de.mp3
+    answer: "Samstag"
+    prompt: "Type the day you hear."
+
+  - id: de-time-02.e4
+    type: word_bank
+    prompt: "Order: Thursday, Friday, Saturday."
+    tokens: ["Donnerstag", "Freitag", "Samstag", "Sonntag"]
+    answer: ["Donnerstag", "Freitag", "Samstag"]
+
+  - id: de-time-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Mittwoch", "Wednesday"]
+      - ["der Samstag", "Saturday"]
+      - ["der Sonntag", "Sunday"]

@@ -1,0 +1,74 @@
+id: de-verbs-02
+title: "More everyday verbs"
+grammar_point: "present tense: separable verbs (ankommen → der Zug kommt an), modal können"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_geben, de_finden, de_suchen, de_bleiben, de_wohnen, de_ankommen, de_anrufen, de_ausgehen, de_laufen, de_rennen, de_lernen, de_verstehen, de_kennen, de_arbeiten, de_heissen, de_koennen, de_warten, de_anfangen, de_aufhoeren, de_waehlen]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbs-02.e1
+    type: match_pairs
+    pairs:
+      - ["geben", "to give"]
+      - ["finden", "to find"]
+      - ["suchen", "to look for"]
+      - ["bleiben", "to stay"]
+      - ["ankommen", "to arrive"]
+
+  - id: de-verbs-02.e2
+    type: match_pairs
+    pairs:
+      - ["anrufen", "to call (on the phone)"]
+      - ["ausgehen", "to go out"]
+      - ["laufen", "to walk, to run"]
+      - ["rennen", "to run, to race"]
+      - ["warten", "to wait"]
+
+  - id: de-verbs-02.e3
+    type: match_pairs
+    pairs:
+      - ["lernen", "to learn"]
+      - ["verstehen", "to understand"]
+      - ["arbeiten", "to work"]
+      - ["anfangen", "to start, to begin"]
+      - ["wählen", "to choose; to vote"]
+
+  - id: de-verbs-02.e4
+    type: mcq
+    prompt: "“Ich ___ auf den Bus.” (I'm waiting for the bus)"
+    options: ["warte", "wartet", "warten"]
+    answer: "warte"
+    explain: "warten → ich warte, du wartest, er wartet."
+
+  - id: de-verbs-02.e5
+    type: mcq
+    prompt: "“Der Zug kommt um 8 Uhr ___.” (The train arrives at 8.)"
+    options: ["an", "auf", "aus"]
+    answer: "an"
+    explain: "ankommen is separable: the prefix an goes to the end of the sentence."
+
+  - id: de-verbs-02.e6
+    type: word_bank
+    prompt: "Build: “I don't understand.”"
+    tokens: ["Ich", "verstehe", "nicht", "kein", "versteht"]
+    answer: ["Ich", "verstehe", "nicht"]
+
+  - id: de-verbs-02.e7
+    type: translate
+    prompt: "Translate: “to look for”"
+    answer: "suchen"
+
+  - id: de-verbs-02.e8
+    type: listen_type
+    audio_ref: a1/audio/anfangen-de.mp3
+    answer: "anfangen"
+    prompt: "Type the verb you hear."
+
+  - id: de-verbs-02.e9
+    type: match_pairs
+    pairs:
+      - ["wohnen", "to live (somewhere)"]
+      - ["kennen", "to know (someone, something)"]
+      - ["heißen", "to be called"]
+      - ["können", "can, to be able to"]
+      - ["aufhören", "to stop, to finish"]

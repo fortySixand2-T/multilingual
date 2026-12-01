@@ -1,0 +1,76 @@
+- id: de_mann
+  de: "der Mann"
+  en: "man; husband"
+  gender: m
+  pos: noun
+  tags: ["people"]
+
+- id: de_frau
+  de: "die Frau"
+  en: "woman; wife; Mrs (Frau Weber)"
+  gender: f
+  pos: noun
+  tags: ["people"]
+
+- id: de_junge
+  de: "der Junge"
+  en: "boy"
+  gender: m
+  pos: noun
+  tags: ["people"]
+
+- id: de_leute
+  de: "die Leute"
+  en: "people (plural only)"
+  pos: noun
+  tags: ["people"]
+
+- id: de_person
+  de: "die Person"
+  en: "person"
+  gender: f
+  pos: noun
+  tags: ["people"]
+
+- id: de_mama
+  de: "die Mama"
+  en: "mum"
+  gender: f
+  pos: noun
+  tags: ["people"]
+
+- id: de_papa
+  de: "der Papa"
+  en: "dad"
+  gender: m
+  pos: noun
+  tags: ["people"]
+
+- id: de_arzt
+  de: "der Arzt"
+  en: "doctor"
+  gender: mf
+  fem: "die Ärztin"
+  pos: noun
+  tags: ["people"]
+
+- id: de_maedchen
+  de: "das Mädchen"
+  en: "girl"
+  gender: n
+  pos: noun
+  tags: ["people"]
+
+- id: de_name
+  de: "der Name"
+  en: "name"
+  gender: m
+  pos: noun
+  tags: ["people"]
+
+- id: de_alter
+  de: "das Alter"
+  en: "age"
+  gender: n
+  pos: noun
+  tags: ["people"]

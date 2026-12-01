@@ -1,0 +1,80 @@
+id: de-verbs-01
+title: "Everyday verbs"
+grammar_point: "present tense: sein, haben and regular verbs; vowel change (lesen → liest)"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_sein, de_haben, de_gehen, de_machen, de_sprechen, de_essen, de_trinken, de_kommen, de_nehmen, de_sehen, de_sagen, de_wollen, de_muessen, de_legen, de_oeffnen, de_schliessen, de_hoeren, de_schauen, de_lesen, de_schreiben]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbs-01.e1
+    type: match_pairs
+    pairs:
+      - ["sein", "to be"]
+      - ["haben", "to have"]
+      - ["gehen", "to go (on foot)"]
+      - ["machen", "to do, to make"]
+      - ["sprechen", "to speak"]
+
+  - id: de-verbs-01.e2
+    type: match_pairs
+    pairs:
+      - ["essen", "to eat"]
+      - ["trinken", "to drink"]
+      - ["kommen", "to come"]
+      - ["nehmen", "to take"]
+      - ["sehen", "to see"]
+
+  - id: de-verbs-01.e3
+    type: match_pairs
+    pairs:
+      - ["öffnen", "to open"]
+      - ["schließen", "to close"]
+      - ["hören", "to hear, to listen"]
+      - ["lesen", "to read"]
+      - ["schreiben", "to write"]
+
+  - id: de-verbs-01.e4
+    type: mcq
+    prompt: "“Ich ___ Student.”"
+    options: ["bin", "habe", "gehe"]
+    answer: "bin"
+    explain: "sein → ich bin. (haben → ich habe; gehen → ich gehe.)"
+
+  - id: de-verbs-01.e5
+    type: mcq
+    prompt: "“Wir ___ Kaffee.” (we drink)"
+    options: ["trinken", "trinkt", "trinkst"]
+    answer: "trinken"
+    explain: "wir takes the infinitive form: wir trinken. (ihr trinkt, du trinkst.)"
+
+  - id: de-verbs-01.e6
+    type: word_bank
+    prompt: "Build: “I want to read.”"
+    tokens: ["Ich", "will", "lesen", "lese"]
+    answer: ["Ich", "will", "lesen"]
+
+  - id: de-verbs-01.e7
+    type: translate
+    prompt: "Translate: “she reads” (lesen)"
+    answer: "sie liest"
+    accept: ["Sie liest"]
+
+  - id: de-verbs-01.e8
+    type: listen_type
+    audio_ref: a1/audio/schreiben-de.mp3
+    answer: "schreiben"
+    prompt: "Type the verb you hear."
+
+  - id: de-verbs-01.e9
+    type: match_pairs
+    pairs:
+      - ["sagen", "to say"]
+      - ["müssen", "to have to, must"]
+      - ["legen", "to put, to lay (down)"]
+
+  - id: de-verbs-01.e10
+    type: match_pairs
+    pairs:
+      - ["wollen", "to want"]
+      - ["schauen", "to look, to watch"]
+      - ["machen", "to do, to make"]

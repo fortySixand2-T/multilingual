@@ -1,0 +1,124 @@
+- id: de_familie
+  de: "die Familie"
+  en: "family"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_mutter
+  de: "die Mutter"
+  en: "mother"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_vater
+  de: "der Vater"
+  en: "father"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_bruder
+  de: "der Bruder"
+  en: "brother"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_schwester
+  de: "die Schwester"
+  en: "sister"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_sohn
+  de: "der Sohn"
+  en: "son"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_tochter
+  de: "die Tochter"
+  en: "daughter"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_kind
+  de: "das Kind"
+  en: "child"
+  gender: n
+  pos: noun
+  tags: ["family"]
+
+- id: de_ehemann
+  de: "der Ehemann"
+  en: "husband"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_ehefrau
+  de: "die Ehefrau"
+  en: "wife"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_grossmutter
+  de: "die Großmutter"
+  en: "grandmother"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_grossvater
+  de: "der Großvater"
+  en: "grandfather"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_onkel
+  de: "der Onkel"
+  en: "uncle"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_tante
+  de: "die Tante"
+  en: "aunt"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_cousin
+  de: "der Cousin"
+  en: "cousin (m)"
+  gender: m
+  pos: noun
+  tags: ["family"]
+
+- id: de_cousine
+  de: "die Cousine"
+  en: "cousin (f)"
+  gender: f
+  pos: noun
+  tags: ["family"]
+
+- id: de_baby
+  de: "das Baby"
+  en: "baby"
+  gender: n
+  pos: noun
+  tags: ["family"]
+
+- id: de_eltern
+  de: "die Eltern"
+  en: "parents (plural only)"
+  pos: noun
+  tags: ["family"]

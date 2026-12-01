@@ -1,0 +1,38 @@
+id: de-numbers-02
+title: "Numbers 6–10"
+grammar_point: "cardinal numbers"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_sechs, de_sieben, de_acht, de_neun, de_zehn]
+pass_threshold: 8.0
+exercises:
+  - id: de-numbers-02.e1
+    type: mcq
+    prompt: "“sieben” = ?"
+    options: ["six", "seven", "eight"]
+    answer: "seven"
+    explain: "sechs, sieben, acht = six, seven, eight."
+
+  - id: de-numbers-02.e2
+    type: translate
+    prompt: "Translate: “ten”"
+    answer: "zehn"
+
+  - id: de-numbers-02.e3
+    type: listen_type
+    audio_ref: a1/audio/acht-de.mp3
+    answer: "acht"
+    prompt: "Type the number you hear."
+
+  - id: de-numbers-02.e4
+    type: word_bank
+    prompt: "Order: six, seven, eight."
+    tokens: ["sechs", "sieben", "acht", "neun"]
+    answer: ["sechs", "sieben", "acht"]
+
+  - id: de-numbers-02.e5
+    type: match_pairs
+    pairs:
+      - ["sechs", "six"]
+      - ["neun", "nine"]
+      - ["zehn", "ten"]

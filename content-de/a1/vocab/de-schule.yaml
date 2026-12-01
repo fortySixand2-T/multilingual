@@ -1,0 +1,141 @@
+- id: de_heft
+  de: "das Heft"
+  en: "notebook"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_kugelschreiber
+  de: "der Kugelschreiber"
+  en: "pen (also: der Kuli)"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_bleistift
+  de: "der Bleistift"
+  en: "pencil"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_radiergummi
+  de: "der Radiergummi"
+  en: "eraser"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_lineal
+  de: "das Lineal"
+  en: "ruler"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_maeppchen
+  de: "das Mäppchen"
+  en: "pencil case"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_rucksack
+  de: "der Rucksack"
+  en: "backpack"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_blatt
+  de: "das Blatt"
+  en: "sheet (of paper); leaf"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_papier
+  de: "das Papier"
+  en: "paper"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_tafel
+  de: "die Tafel"
+  en: "board"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_klasse
+  de: "die Klasse"
+  en: "class, classroom"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_lehrer
+  de: "der Lehrer"
+  en: "teacher"
+  gender: mf
+  fem: "die Lehrerin"
+  pos: noun
+  tags: ["school"]
+
+- id: de_schueler
+  de: "der Schüler"
+  en: "pupil, student"
+  gender: mf
+  fem: "die Schülerin"
+  pos: noun
+  tags: ["school"]
+
+- id: de_hausaufgabe
+  de: "die Hausaufgabe"
+  en: "homework (usually plural: die Hausaufgaben)"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_lektion
+  de: "die Lektion"
+  en: "lesson"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_wort
+  de: "das Wort"
+  en: "word"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_woerterbuch
+  de: "das Wörterbuch"
+  en: "dictionary"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_schere
+  de: "die Schere"
+  en: "scissors"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_kleber
+  de: "der Kleber"
+  en: "glue"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_pause
+  de: "die Pause"
+  en: "break, recess"
+  gender: f
+  pos: noun
+  tags: ["school"]

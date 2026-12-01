@@ -1,0 +1,122 @@
+- id: de_restaurant
+  de: "das Restaurant"
+  en: "restaurant"
+  gender: n
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_speisekarte
+  de: "die Speisekarte"
+  en: "menu"
+  gender: f
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_tisch
+  de: "der Tisch"
+  en: "table"
+  gender: m
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_kellner
+  de: "der Kellner"
+  en: "waiter"
+  gender: mf
+  fem: "die Kellnerin"
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_gericht
+  de: "das Gericht"
+  en: "dish"
+  gender: n
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_vorspeise
+  de: "die Vorspeise"
+  en: "starter"
+  gender: f
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_nachtisch
+  de: "der Nachtisch"
+  en: "dessert"
+  gender: m
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_getraenk
+  de: "das Getränk"
+  en: "drink"
+  gender: n
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_reservierung
+  de: "die Reservierung"
+  en: "reservation"
+  gender: f
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_bestellen
+  de: "bestellen"
+  en: "to order"
+  pos: verb
+  tags: ["restaurant"]
+
+- id: de_gabel
+  de: "die Gabel"
+  en: "fork"
+  gender: f
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_serviette
+  de: "die Serviette"
+  en: "napkin"
+  gender: f
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_tagesgericht
+  de: "das Tagesgericht"
+  en: "dish of the day"
+  gender: n
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_tischdecke
+  de: "die Tischdecke"
+  en: "tablecloth"
+  gender: f
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_messer
+  de: "das Messer"
+  en: "knife"
+  gender: n
+  pos: noun
+  tags: ["restaurant"]
+
+- id: de_guten_appetit
+  de: "Guten Appetit"
+  en: "enjoy your meal"
+  pos: phrase
+  tags: ["restaurant"]
+
+- id: de_lecker
+  de: "lecker"
+  en: "delicious, tasty"
+  pos: adjective
+  tags: ["restaurant"]
+
+- id: de_vegetarisch
+  de: "vegetarisch"
+  en: "vegetarian"
+  pos: adjective
+  tags: ["restaurant"]

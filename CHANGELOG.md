@@ -1138,3 +1138,7 @@
 - [2026-11-30] Created: tests/test_build_vocab_ipa_de.py, tests/test_lexicon_de.py — German IPA builder and lexicon tests (neuter gender, separable verb, unknown word refused)
 - [2026-11-30] Modified: app/lang/__init__.py — de pack reads its lexicon tables; Lexis require_known_word + wordfreq credit
 - [2026-11-30] Modified: app/content/data/NOTICE.md — German tables' sources and changes
+- [2026-11-30] Created: content-de/a1/vocab/de-*.yaml — German A1 bank: 23 decks, 461 cards mirroring French A1 topics and sizes (de_ ids, der/die/das genders)
+- [2026-11-30] Created: content-de/a1/lessons/de-*.yaml — 52 German A1 lessons / 331 exercises mirroring the French A1 sequence and exercise types
+- [2026-11-30] Created: content-de/a1/path.yaml — 24 German A1 units (de-a1.u1–u24), same titles, icons and unlock chain as French
+- [2026-11-30] Created: content-de/a1/audio/*.mp3 — TTS clips (voice Anna) for every German A1 card, feminine form and listen_type answer

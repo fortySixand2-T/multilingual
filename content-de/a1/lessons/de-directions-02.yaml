@@ -1,0 +1,38 @@
+id: de-directions-02
+title: "Places in town"
+grammar_point: "es gibt + accusative: es gibt einen / eine / ein"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_krankenhaus, de_bank, de_hier, de_da_drueben, de_weit]
+pass_threshold: 8.0
+exercises:
+  - id: de-directions-02.e1
+    type: mcq
+    prompt: "“Gibt es hier ein ___?” (I am sick.)"
+    options: ["Krankenhaus", "Bank", "Straße"]
+    answer: "Krankenhaus"
+    explain: "das Krankenhaus is neuter → ein Krankenhaus; a feminine noun takes eine (eine Bank)."
+
+  - id: de-directions-02.e2
+    type: translate
+    prompt: "Translate: “here”"
+    answer: "hier"
+
+  - id: de-directions-02.e3
+    type: listen_type
+    audio_ref: a1/audio/bank-de.mp3
+    answer: "Bank"
+    prompt: "Type the word you hear."
+
+  - id: de-directions-02.e4
+    type: word_bank
+    prompt: "Build: “It's far from here.”"
+    tokens: ["Es", "ist", "weit", "von", "hier", "nah"]
+    answer: ["Es", "ist", "weit", "von", "hier"]
+
+  - id: de-directions-02.e5
+    type: match_pairs
+    pairs:
+      - ["hier", "here"]
+      - ["da drüben", "over there"]
+      - ["weit", "far"]

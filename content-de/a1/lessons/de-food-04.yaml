@@ -1,0 +1,64 @@
+id: de-food-04
+title: "Ordering a meal"
+grammar_point: "accusative after möchte / esse: einen, eine, ein"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_brot, de_kaese, de_fleisch, de_gemuese, de_ei, de_fisch, de_haehnchen, de_reis, de_suppe, de_apfel, de_wein, de_bier, de_reservierung, de_hundert]
+pass_threshold: 8.0
+exercises:
+  - id: de-food-04.e1
+    type: match_pairs
+    pairs:
+      - ["das Brot", "bread"]
+      - ["der Käse", "cheese"]
+      - ["das Fleisch", "meat"]
+      - ["das Gemüse", "vegetables"]
+      - ["das Ei", "egg"]
+
+  - id: de-food-04.e2
+    type: match_pairs
+    pairs:
+      - ["der Fisch", "fish"]
+      - ["das Hähnchen", "chicken (to eat)"]
+      - ["der Reis", "rice"]
+      - ["die Suppe", "soup"]
+      - ["der Apfel", "apple"]
+
+  - id: de-food-04.e3
+    type: mcq
+    prompt: "“Ich möchte ___ Apfel.”"
+    options: ["einen", "eine", "ein"]
+    answer: "einen"
+    explain: "der Apfel is masculine, and the thing you want is in the accusative: der → einen."
+
+  - id: de-food-04.e4
+    type: mcq
+    prompt: "“Ich esse ___ Suppe.”"
+    options: ["eine", "einen", "ein"]
+    answer: "eine"
+    explain: "die Suppe is feminine: eine stays eine in the accusative."
+
+  - id: de-food-04.e5
+    type: word_bank
+    prompt: "Build: “I would like a reservation.”"
+    tokens: ["Ich", "möchte", "eine", "Reservierung", "einen"]
+    answer: ["Ich", "möchte", "eine", "Reservierung"]
+
+  - id: de-food-04.e6
+    type: mcq
+    prompt: "“___ Gramm Käse, bitte.” (100)"
+    options: ["Hundert", "Fünf", "Sechs"]
+    answer: "Hundert"
+    explain: "hundert = 100."
+
+  - id: de-food-04.e7
+    type: translate
+    prompt: "Translate: “a glass of wine”"
+    answer: "ein Glas Wein"
+    accept: ["ein Glas Wein, bitte"]
+
+  - id: de-food-04.e8
+    type: listen_type
+    audio_ref: a1/audio/bier-de.mp3
+    answer: "Bier"
+    prompt: "Type the drink you hear."

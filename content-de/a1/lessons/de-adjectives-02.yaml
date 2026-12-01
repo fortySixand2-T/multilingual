@@ -1,0 +1,66 @@
+id: de-adjectives-02
+title: "More describing words"
+grammar_point: "adjective endings after der / die / das: der nächste Bus"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [de_wichtig, de_moeglich, de_richtig, de_falsch, de_allein, de_andere, de_erste, de_letzte, de_naechste, de_frei, de_beschaeftigt, de_fertig, de_leicht, de_schwer, de_hoch]
+pass_threshold: 8.0
+exercises:
+  - id: de-adjectives-02.e1
+    type: match_pairs
+    pairs:
+      - ["wichtig", "important"]
+      - ["möglich", "possible"]
+      - ["richtig", "right, correct"]
+      - ["falsch", "wrong, false"]
+      - ["allein", "alone"]
+
+  - id: de-adjectives-02.e2
+    type: match_pairs
+    pairs:
+      - ["erste", "first"]
+      - ["letzte", "last"]
+      - ["nächste", "next"]
+      - ["frei", "free, available"]
+      - ["beschäftigt", "busy"]
+
+  - id: de-adjectives-02.e3
+    type: match_pairs
+    pairs:
+      - ["leicht", "light (not heavy); easy"]
+      - ["schwer", "heavy; hard"]
+      - ["hoch", "high"]
+      - ["fertig", "ready, finished"]
+      - ["andere", "other"]
+
+  - id: de-adjectives-02.e4
+    type: mcq
+    prompt: "“die ___ Woche” (next week)"
+    options: ["nächste", "nächsten", "nächster"]
+    answer: "nächste"
+    explain: "After die (nominative) the adjective ends in -e: die nächste Woche."
+
+  - id: de-adjectives-02.e5
+    type: mcq
+    prompt: "The opposite of “leicht” (light) is…"
+    options: ["schwer", "hoch", "frei"]
+    answer: "schwer"
+    explain: "leicht = light, schwer = heavy. Both also mean easy / hard."
+
+  - id: de-adjectives-02.e6
+    type: word_bank
+    prompt: "Build: “I am ready.”"
+    tokens: ["Ich", "bin", "fertig", "fertige"]
+    answer: ["Ich", "bin", "fertig"]
+
+  - id: de-adjectives-02.e7
+    type: translate
+    prompt: "Translate: “it's heavy”"
+    answer: "es ist schwer"
+    accept: ["Es ist schwer", "das ist schwer"]
+
+  - id: de-adjectives-02.e8
+    type: listen_type
+    audio_ref: a1/audio/beschaeftigt-de.mp3
+    answer: "beschäftigt"
+    prompt: "Type the adjective you hear."

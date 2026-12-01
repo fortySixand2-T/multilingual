@@ -1,0 +1,90 @@
+- id: de_gesicht
+  de: "das Gesicht"
+  en: "face"
+  gender: n
+  pos: noun
+  tags: ["body"]
+
+- id: de_haar
+  de: "das Haar"
+  en: "hair"
+  gender: n
+  pos: noun
+  tags: ["body"]
+
+- id: de_auge
+  de: "das Auge"
+  en: "eye"
+  gender: n
+  pos: noun
+  tags: ["body"]
+
+- id: de_mund
+  de: "der Mund"
+  en: "mouth"
+  gender: m
+  pos: noun
+  tags: ["body"]
+
+- id: de_nase
+  de: "die Nase"
+  en: "nose"
+  gender: f
+  pos: noun
+  tags: ["body"]
+
+- id: de_ohr
+  de: "das Ohr"
+  en: "ear"
+  gender: n
+  pos: noun
+  tags: ["body"]
+
+- id: de_zahn
+  de: "der Zahn"
+  en: "tooth"
+  gender: m
+  pos: noun
+  tags: ["body"]
+
+- id: de_hals
+  de: "der Hals"
+  en: "neck; throat"
+  gender: m
+  pos: noun
+  tags: ["body"]
+
+- id: de_schulter
+  de: "die Schulter"
+  en: "shoulder"
+  gender: f
+  pos: noun
+  tags: ["body"]
+
+- id: de_finger
+  de: "der Finger"
+  en: "finger"
+  gender: m
+  pos: noun
+  tags: ["body"]
+
+- id: de_knie
+  de: "das Knie"
+  en: "knee"
+  gender: n
+  pos: noun
+  tags: ["body"]
+
+- id: de_herz
+  de: "das Herz"
+  en: "heart"
+  gender: n
+  pos: noun
+  tags: ["body"]
+
+- id: de_haut
+  de: "die Haut"
+  en: "skin"
+  gender: f
+  pos: noun
+  tags: ["body"]

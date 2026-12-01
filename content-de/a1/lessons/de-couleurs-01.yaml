@@ -1,0 +1,38 @@
+id: de-couleurs-01
+title: "Basic colours"
+grammar_point: "colours after sein: no ending (Das Auto ist rot)"
+grammar_category: "Adjectives & comparison"
+est_minutes: 5
+new_vocab: [de_rot, de_blau, de_gruen, de_gelb, de_schwarz]
+pass_threshold: 8.0
+exercises:
+  - id: de-couleurs-01.e1
+    type: mcq
+    prompt: "“Das Blut ist ___.” (blood is…)"
+    options: ["rot", "blau", "grün"]
+    answer: "rot"
+    explain: "rot = red."
+
+  - id: de-couleurs-01.e2
+    type: translate
+    prompt: "Translate: “blue”"
+    answer: "blau"
+
+  - id: de-couleurs-01.e3
+    type: listen_type
+    audio_ref: a1/audio/gruen-de.mp3
+    answer: "grün"
+    prompt: "Type the colour you hear."
+
+  - id: de-couleurs-01.e4
+    type: word_bank
+    prompt: "Build: “The sun is yellow.”"
+    tokens: ["Die", "Sonne", "ist", "gelb", "grün"]
+    answer: ["Die", "Sonne", "ist", "gelb"]
+
+  - id: de-couleurs-01.e5
+    type: match_pairs
+    pairs:
+      - ["rot", "red"]
+      - ["blau", "blue"]
+      - ["schwarz", "black"]

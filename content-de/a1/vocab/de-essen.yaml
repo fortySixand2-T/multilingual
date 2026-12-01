@@ -1,0 +1,125 @@
+- id: de_brot
+  de: "das Brot"
+  en: "bread"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_kaese
+  de: "der Käse"
+  en: "cheese"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_apfel
+  de: "der Apfel"
+  en: "apple"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_haehnchen
+  de: "das Hähnchen"
+  en: "chicken (to eat)"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_fisch
+  de: "der Fisch"
+  en: "fish"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_gemuese
+  de: "das Gemüse"
+  en: "vegetables"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_fleisch
+  de: "das Fleisch"
+  en: "meat"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_ei
+  de: "das Ei"
+  en: "egg"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_reis
+  de: "der Reis"
+  en: "rice"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_suppe
+  de: "die Suppe"
+  en: "soup"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_butter
+  de: "die Butter"
+  en: "butter"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_salz
+  de: "das Salz"
+  en: "salt"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_pfeffer
+  de: "der Pfeffer"
+  en: "pepper"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_salat
+  de: "der Salat"
+  en: "salad; lettuce"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_obst
+  de: "das Obst"
+  en: "fruit"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_banane
+  de: "die Banane"
+  en: "banana"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_tomate
+  de: "die Tomate"
+  en: "tomato"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_kuchen
+  de: "der Kuchen"
+  en: "cake"
+  gender: m
+  pos: noun
+  tags: ["food"]

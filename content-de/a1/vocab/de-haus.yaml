@@ -1,0 +1,139 @@
+- id: de_stuhl
+  de: "der Stuhl"
+  en: "chair"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_kleiderschrank
+  de: "der Kleiderschrank"
+  en: "wardrobe"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_schublade
+  de: "die Schublade"
+  en: "drawer"
+  gender: f
+  pos: noun
+  tags: ["house"]
+
+- id: de_regal
+  de: "das Regal"
+  en: "shelf"
+  gender: n
+  pos: noun
+  tags: ["house"]
+
+- id: de_teppich
+  de: "der Teppich"
+  en: "rug, carpet"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_vorhang
+  de: "der Vorhang"
+  en: "curtain"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_kissen
+  de: "das Kissen"
+  en: "pillow, cushion"
+  gender: n
+  pos: noun
+  tags: ["house"]
+
+- id: de_decke
+  de: "die Decke"
+  en: "blanket; ceiling"
+  gender: f
+  pos: noun
+  tags: ["house"]
+
+- id: de_bettlaken
+  de: "das Bettlaken"
+  en: "bed sheet"
+  gender: n
+  pos: noun
+  tags: ["house"]
+
+- id: de_spiegel
+  de: "der Spiegel"
+  en: "mirror"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_lampe
+  de: "die Lampe"
+  en: "lamp"
+  gender: f
+  pos: noun
+  tags: ["house"]
+
+- id: de_dusche
+  de: "die Dusche"
+  en: "shower"
+  gender: f
+  pos: noun
+  tags: ["house"]
+
+- id: de_badewanne
+  de: "die Badewanne"
+  en: "bathtub"
+  gender: f
+  pos: noun
+  tags: ["house"]
+
+- id: de_spuele
+  de: "die Spüle"
+  en: "kitchen sink"
+  gender: f
+  pos: noun
+  tags: ["house"]
+
+- id: de_kuehlschrank
+  de: "der Kühlschrank"
+  en: "fridge"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_schrank
+  de: "der Schrank"
+  en: "cupboard, closet"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_balkon
+  de: "der Balkon"
+  en: "balcony"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_garage
+  de: "die Garage"
+  en: "garage"
+  gender: f
+  pos: noun
+  tags: ["house"]
+
+- id: de_keller
+  de: "der Keller"
+  en: "cellar, basement"
+  gender: m
+  pos: noun
+  tags: ["house"]
+
+- id: de_toilette
+  de: "die Toilette"
+  en: "toilet, washroom"
+  gender: f
+  pos: noun
+  tags: ["house"]
