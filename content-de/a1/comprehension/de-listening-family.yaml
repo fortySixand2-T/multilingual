@@ -1,0 +1,37 @@
+id: de-listen-family
+level: a1
+skill: listening
+title: "Meine Familie"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-family.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  In meiner Familie sind wir vier. Ich habe einen Bruder und eine Schwester. Mein Vater ist
+  Koch, und meine Mutter ist Lehrerin. Wir wohnen nah am Meer.
+questions:
+  - id: de-listen-family.q1
+    prompt: "Wie viele Personen sind in der Familie?"
+    options:
+      - "Vier"
+      - "Drei"
+      - "Fünf"
+    answer: "Vier"
+    explain: "« In meiner Familie sind wir vier. »"
+  - id: de-listen-family.q2
+    prompt: "Was ist der Vater von Beruf?"
+    options:
+      - "Koch"
+      - "Lehrer"
+      - "Arzt"
+    answer: "Koch"
+    explain: "« Mein Vater ist Koch »"
+  - id: de-listen-family.q3
+    prompt: "Wo wohnen sie?"
+    options:
+      - "Nah am Meer"
+      - "In den Bergen"
+      - "In der Stadt"
+    answer: "Nah am Meer"
+    explain: "« Wir wohnen nah am Meer. »"

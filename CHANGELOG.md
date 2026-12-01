@@ -1148,3 +1148,5 @@
 - [2026-11-30] Modified: app/content/enrich.py — My deck lookup returns German nouns capitalised (Hund, not hund)
 - [2026-11-30] Modified: tests/test_lexicon_de.py — noun-only capitalisation test
 - [2026-11-30] Created: content-de/a1/comprehension/de-read-a1-*.yaml, de-reading-*.yaml — 28 German A1 reading sets (twins of the French a1 reading sets), covering every card of the adjektive/adverbien/berufe/familie/farben/haus/koerper/laender/menschen/orte/schule/tiere/verben decks
+- [2026-11-30] Created: content-de/a1/comprehension/de-listen*.yaml — 18 German A1 listening sets, one per French set; cover every card of the greetings, café, shopping, food, restaurant, directions, weather, numbers, time and days decks
+- [2026-11-30] Created: content-de/a1/audio/de-listen-*.mp3, de-greet-de.mp3 — TTS (voice Anna) of the 18 listening scripts

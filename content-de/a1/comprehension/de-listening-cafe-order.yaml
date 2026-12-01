@@ -1,0 +1,30 @@
+id: de-listen-cafe-order
+level: a1
+skill: listening
+title: "An der Theke im Café"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-cafe-order.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Guten Morgen! Ich möchte einen Kaffee und ein Brötchen, bitte. Gern. Noch etwas? Ja, einen
+  Tee mit Zitrone. Keinen Saft? Nein, danke. Zahlen Sie mit Karte oder bar? Mit Karte, bitte.
+  Ich habe kein Geld dabei.
+questions:
+  - id: de-listen-cafe-order.q1
+    prompt: "Was bestellt die Person zuerst?"
+    options:
+      - "Einen Kaffee und ein Brötchen"
+      - "Einen Saft und einen Kuchen"
+      - "Ein Wasser"
+    answer: "Einen Kaffee und ein Brötchen"
+    explain: "« Ich möchte einen Kaffee und ein Brötchen, bitte. »"
+  - id: de-listen-cafe-order.q2
+    prompt: "Wie bezahlt sie?"
+    options:
+      - "Mit Karte"
+      - "Bar"
+      - "Gar nicht"
+    answer: "Mit Karte"
+    explain: "« Mit Karte, bitte. Ich habe kein Geld dabei. »"

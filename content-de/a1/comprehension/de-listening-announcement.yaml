@@ -1,0 +1,37 @@
+id: de-listen-announcement
+level: a1
+skill: listening
+title: "Eine Durchsage am Bahnhof"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-announcement.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Meine Damen und Herren, bitte Achtung. Der Zug nach Hamburg fährt um fünfzehn Uhr von Gleis
+  drei. Der Zug hat zehn Minuten Verspätung. Vielen Dank für Ihre Geduld.
+questions:
+  - id: de-listen-announcement.q1
+    prompt: "Wohin fährt der Zug?"
+    options:
+      - "Nach Hamburg"
+      - "Nach Berlin"
+      - "Nach München"
+    answer: "Nach Hamburg"
+    explain: "« Der Zug nach Hamburg fährt um fünfzehn Uhr »"
+  - id: de-listen-announcement.q2
+    prompt: "Von welchem Gleis fährt er?"
+    options:
+      - "Gleis drei"
+      - "Gleis fünf"
+      - "Gleis zehn"
+    answer: "Gleis drei"
+    explain: "« von Gleis drei »"
+  - id: de-listen-announcement.q3
+    prompt: "Was ist das Problem?"
+    options:
+      - "Der Zug hat Verspätung"
+      - "Der Zug fährt nicht"
+      - "Das Gleis ist neu"
+    answer: "Der Zug hat Verspätung"
+    explain: "« Der Zug hat zehn Minuten Verspätung. »"
