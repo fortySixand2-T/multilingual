@@ -1,0 +1,38 @@
+id: de-listen-a1-la-liste-des-courses
+level: a1
+skill: listening
+title: "Die Einkaufsliste"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-a1-la-liste-des-courses.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Was kaufen wir? Brot, Butter und sechs Eier. Und für den Salat? Eine Tomate und eine
+  Zitrone. Salz und Pfeffer auch. Und Käse? Ja, ein Stück Käse. Nehmen wir Obst? Ja, Äpfel und
+  eine Banane für die Kinder. Und einen Kuchen für Sonntag. Fleisch nicht, das ist zu teuer.
+questions:
+  - id: de-listen-a1-la-liste-des-courses.q1
+    prompt: "Wie viele Eier kaufen sie?"
+    options:
+      - "Sechs"
+      - "Zehn"
+      - "Zwei"
+    answer: "Sechs"
+    explain: "« Brot, Butter und sechs Eier. »"
+  - id: de-listen-a1-la-liste-des-courses.q2
+    prompt: "Was nehmen sie für den Salat?"
+    options:
+      - "Eine Tomate und eine Zitrone"
+      - "Käse und Brot"
+      - "Äpfel und Bananen"
+    answer: "Eine Tomate und eine Zitrone"
+    explain: "« Eine Tomate und eine Zitrone. »"
+  - id: de-listen-a1-la-liste-des-courses.q3
+    prompt: "Für wen ist die Banane?"
+    options:
+      - "Für die Kinder"
+      - "Für die Mutter"
+      - "Für den Nachbarn"
+    answer: "Für die Kinder"
+    explain: "« eine Banane für die Kinder »"

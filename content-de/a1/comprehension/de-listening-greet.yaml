@@ -1,0 +1,27 @@
+id: de-listen-greet-01
+level: a1
+skill: listening
+title: "Ein Gruß"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-greet-de.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Guten Tag, Frau Weber. Wie geht es Ihnen heute?
+questions:
+  - id: de-listen-greet-01.q1
+    prompt: "Welcher Gruß wird benutzt?"
+    options:
+      - "Guten Tag"
+      - "Guten Abend"
+      - "Hallo"
+    answer: "Guten Tag"
+    explain: "Die Person beginnt mit « Guten Tag »."
+  - id: de-listen-greet-01.q2
+    prompt: "Ist das formell oder informell?"
+    options:
+      - "Formell"
+      - "Informell"
+    answer: "Formell"
+    explain: "« Frau Weber » und « Wie geht es Ihnen » sind formell."

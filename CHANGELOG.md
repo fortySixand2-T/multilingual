@@ -1144,3 +1144,5 @@
 - [2026-11-30] Created: content-de/a1/audio/*.mp3 — TTS clips (voice Anna) for every German A1 card, feminine form and listen_type answer
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — CHECKED table of hand-verified IPA for 19 course words the rules got wrong (countries in -ien, foreign stress, -in feminines)
 - [2026-11-30] Modified: content-de/a1/vocab/*.yaml — ipa / fem_ipa written for all 461 German A1 cards
+- [2026-11-30] Created: content-de/a1/comprehension/de-listen*.yaml — 18 German A1 listening sets, one per French set; cover every card of the greetings, café, shopping, food, restaurant, directions, weather, numbers, time and days decks
+- [2026-11-30] Created: content-de/a1/audio/de-listen-*.mp3, de-greet-de.mp3 — TTS (voice Anna) of the 18 listening scripts

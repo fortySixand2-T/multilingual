@@ -1,0 +1,37 @@
+id: de-listen-intro
+level: a1
+skill: listening
+title: "Ich stelle mich vor"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-intro.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Hallo, ich heiße Lena. Ich bin zwanzig Jahre alt und wohne in Leipzig. Ich bin
+  Krankenpflegerin. Ich mag Musik und Kino. Am Abend lerne ich Spanisch. Tschüss und bis bald!
+questions:
+  - id: de-listen-intro.q1
+    prompt: "Wo wohnt Lena?"
+    options:
+      - "In Leipzig"
+      - "In Berlin"
+      - "In Hamburg"
+    answer: "In Leipzig"
+    explain: "« wohne in Leipzig »"
+  - id: de-listen-intro.q2
+    prompt: "Was ist sie von Beruf?"
+    options:
+      - "Krankenpflegerin"
+      - "Lehrerin"
+      - "Köchin"
+    answer: "Krankenpflegerin"
+    explain: "« Ich bin Krankenpflegerin. »"
+  - id: de-listen-intro.q3
+    prompt: "Welche Sprache lernt sie?"
+    options:
+      - "Spanisch"
+      - "Englisch"
+      - "Französisch"
+    answer: "Spanisch"
+    explain: "« Am Abend lerne ich Spanisch. »"

@@ -1,0 +1,37 @@
+id: de-listen-time
+level: a1
+skill: listening
+title: "Wir verabreden uns"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-time.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Hallo! Sehen wir uns morgen? Morgen ist Freitag, oder? Ja. Am Samstag habe ich keine Zeit.
+  Gut. Treffen wir uns um halb elf im Café am Bahnhof? Bring bitte dein Buch mit. Bis morgen!
+questions:
+  - id: de-listen-time.q1
+    prompt: "Wann sehen sie sich?"
+    options:
+      - "Morgen"
+      - "Heute"
+      - "Am Samstag"
+    answer: "Morgen"
+    explain: "« Sehen wir uns morgen? »"
+  - id: de-listen-time.q2
+    prompt: "Um wie viel Uhr?"
+    options:
+      - "Um halb elf"
+      - "Um elf Uhr"
+      - "Um zehn Uhr"
+    answer: "Um halb elf"
+    explain: "« um halb elf »"
+  - id: de-listen-time.q3
+    prompt: "Was soll die Person mitbringen?"
+    options:
+      - "Ihr Buch"
+      - "Ihre Tasche"
+      - "Einen Kaffee"
+    answer: "Ihr Buch"
+    explain: "« Bring bitte dein Buch mit. »"

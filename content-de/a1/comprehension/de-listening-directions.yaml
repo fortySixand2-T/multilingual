@@ -1,0 +1,39 @@
+id: de-listen-directions
+level: a1
+skill: listening
+title: "Der Weg zum Bahnhof"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-directions.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Zum Bahnhof gehen Sie geradeaus bis zur Ampel. Dann nehmen Sie die zweite Straße links.
+  Schließlich sehen Sie den Bahnhof rechts, neben der Bank, an der Ecke. Das ist nicht weit,
+  nur fünf Minuten zu Fuß. Und das Krankenhaus? Das ist da drüben, hinter der Brücke, am
+  Platz. Es ist ganz nah.
+questions:
+  - id: de-listen-directions.q1
+    prompt: "Welche Straße nimmt man links?"
+    options:
+      - "Die zweite Straße"
+      - "Die erste Straße"
+      - "Die dritte Straße"
+    answer: "Die zweite Straße"
+    explain: "« Dann nehmen Sie die zweite Straße links. »"
+  - id: de-listen-directions.q2
+    prompt: "Was ist neben dem Bahnhof?"
+    options:
+      - "Die Bank"
+      - "Das Krankenhaus"
+      - "Die Brücke"
+    answer: "Die Bank"
+    explain: "« Schließlich sehen Sie den Bahnhof rechts, neben der Bank »"
+  - id: de-listen-directions.q3
+    prompt: "Wie lange geht man zu Fuß?"
+    options:
+      - "Fünf Minuten"
+      - "Zehn Minuten"
+      - "Eine Stunde"
+    answer: "Fünf Minuten"
+    explain: "« nur fünf Minuten zu Fuß »"
