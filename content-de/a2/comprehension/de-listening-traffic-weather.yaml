@@ -1,0 +1,39 @@
+id: de-listen-a2-traffic-weather
+level: a2
+skill: listening
+title: "Wetter und Verkehr"
+time_limit_seconds: 100
+audio_ref: a2/audio/de-listen-a2-traffic-weather.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Hier sind die Nachrichten. Heute Morgen gibt es viel Verkehr auf der Autobahn A7
+  wegen eines Unfalls mit einem Lastwagen. Wir empfehlen Ihnen, wenn möglich die S-Bahn
+  zu nehmen. Zum Wetter: Es regnet den ganzen Tag, also nehmen Sie einen Regenschirm
+  mit. Einen schönen Tag!
+questions:
+  - id: de-listen-a2-traffic-weather.q1
+    prompt: "Warum gibt es viel Verkehr?"
+    options:
+      - "Wegen eines Unfalls"
+      - "Wegen eines Festes"
+      - "Wegen des Schnees"
+    answer: "Wegen eines Unfalls"
+    explain: "« wegen eines Unfalls mit einem Lastwagen »"
+  - id: de-listen-a2-traffic-weather.q2
+    prompt: "Was soll man nehmen?"
+    options:
+      - "Die S-Bahn"
+      - "Das Auto"
+      - "Das Fahrrad"
+    answer: "Die S-Bahn"
+    explain: "« Wir empfehlen Ihnen, wenn möglich die S-Bahn zu nehmen. »"
+  - id: de-listen-a2-traffic-weather.q3
+    prompt: "Wie wird das Wetter?"
+    options:
+      - "Es regnet den ganzen Tag"
+      - "Es ist sonnig"
+      - "Es schneit"
+    answer: "Es regnet den ganzen Tag"
+    explain: "« Es regnet den ganzen Tag »"

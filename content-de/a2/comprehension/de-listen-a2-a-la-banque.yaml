@@ -1,0 +1,45 @@
+id: de-listen-a2-a-la-banque
+level: a2
+skill: listening
+title: "In der Bank"
+time_limit_seconds: 110
+audio_ref: a2/audio/de-listen-a2-a-la-banque.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Guten Tag, ich möchte ein Konto eröffnen. Sehr gern. Hier ist Ihre Bankkarte.
+  Sie können am Geldautomaten Bargeld abheben oder hier am Schalter. Kann ich auch
+  eine Überweisung machen? Ja, natürlich, auch online. Leider habe ich gestern mein
+  Portemonnaie verloren: Es waren nur eine Münze und mein Ausweis drin. Kein Problem,
+  die Versicherung hilft Ihnen. Und wenn ich einmal Geld leihen muss? Die Bank kann
+  Ihnen Geld leihen, aber Sie müssen es später zurückzahlen. Machen Sie nicht zu viele
+  Schulden! Man sollte sparen und nicht alles ausgeben. Das Konto hat eine Gebühr von
+  fünf Euro im Monat, aber junge Leute bekommen einen Rabatt. Und die Zinsen? Die sind
+  klein, und man zahlt Steuer darauf. Wie viel kostet das Konto im Jahr? Ungefähr
+  sechzig Euro. So wird man nicht schnell reich, aber auch nicht arm.
+questions:
+  - id: de-listen-a2-a-la-banque.q1
+    prompt: "Wo kann man Bargeld abheben?"
+    options:
+      - "Am Geldautomaten oder am Schalter"
+      - "Nur am Schalter"
+      - "Nur online"
+    answer: "Am Geldautomaten oder am Schalter"
+    explain: "« Sie können am Geldautomaten Bargeld abheben oder hier am Schalter. »"
+  - id: de-listen-a2-a-la-banque.q2
+    prompt: "Was hat der Kunde verloren?"
+    options:
+      - "Sein Portemonnaie"
+      - "Seine Bankkarte"
+      - "Sein Handy"
+    answer: "Sein Portemonnaie"
+    explain: "« Leider habe ich gestern mein Portemonnaie verloren »"
+  - id: de-listen-a2-a-la-banque.q3
+    prompt: "Welchen Rat gibt die Angestellte?"
+    options:
+      - "Man sollte sparen und nicht alles ausgeben"
+      - "Man sollte jeden Monat Geld leihen"
+      - "Man muss keine Gebühr bezahlen"
+    answer: "Man sollte sparen und nicht alles ausgeben"
+    explain: "« Man sollte sparen und nicht alles ausgeben. »"

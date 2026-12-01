@@ -1,0 +1,45 @@
+id: de-listen-a2-past-holiday
+level: a2
+skill: listening
+title: "Mein letzter Urlaub"
+time_limit_seconds: 110
+audio_ref: a2/audio/de-listen-a2-past-holiday.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.5
+script: |
+  Letzten Sommer habe ich mit Freunden Urlaub an der Ostsee gemacht. Die Reise mit dem
+  Auto war lang, aber schön. Wir haben ein kleines Haus in der Nähe vom Strand
+  gemietet. Das Wetter war die ganze Woche sehr gut. Wir sind viel geschwommen, haben
+  frischen Fisch gegessen und mehrere Dörfer besichtigt. Mit dem Reiseführer haben wir
+  eine schöne Route am Meer gefunden, und abends haben wir immer einen Spaziergang
+  gemacht. An einem Regentag waren wir im Museum. Einmal
+  sind wir mit dem Schiff nach Dänemark gefahren: An der Grenze hat der Zoll nicht
+  kontrolliert, aber ich hatte meinen Reisepass dabei. Dort habe ich ein kleines
+  Andenken gekauft. Der Aufenthalt war leider zu kurz! Nächstes Jahr fliege ich weiter
+  weg: Ich packe schon jetzt in Gedanken meinen Koffer und suche ein Hotel.
+questions:
+  - id: de-listen-a2-past-holiday.q1
+    prompt: "Wo hat die Person letzten Sommer Urlaub gemacht?"
+    options:
+      - "An der Ostsee"
+      - "In den Bergen"
+      - "In Berlin"
+    answer: "An der Ostsee"
+    explain: "« Letzten Sommer habe ich mit Freunden Urlaub an der Ostsee gemacht. »"
+  - id: de-listen-a2-past-holiday.q2
+    prompt: "Wo haben sie gewohnt?"
+    options:
+      - "In einem kleinen Haus in der Nähe vom Strand"
+      - "In einem Hotel"
+      - "Auf einem Campingplatz"
+    answer: "In einem kleinen Haus in der Nähe vom Strand"
+    explain: "« Wir haben ein kleines Haus in der Nähe vom Strand gemietet. »"
+  - id: de-listen-a2-past-holiday.q3
+    prompt: "Wie war das Wetter?"
+    options:
+      - "Die ganze Woche sehr gut"
+      - "Es hat jeden Tag geregnet"
+      - "Es war sehr kalt"
+    answer: "Die ganze Woche sehr gut"
+    explain: "« Das Wetter war die ganze Woche sehr gut. »"

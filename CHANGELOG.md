@@ -1167,3 +1167,5 @@
 - [2026-11-30] Created: content-de/b1/writing/de-section-a-{bank-error,cover-letter,remote-request,rental-issue}.yaml — German B1 Section A writing tasks (80–150 words)
 - [2026-11-30] Created: content-de/b1/writing/de-section-b-{education,environment,immigration,social-media}.yaml — German B1 Section B writing tasks (180–300 words)
 - [2026-11-30] Modified: content-de/b1/speaking — phone line "Ich höre Sie schlecht"
+- [2026-11-30] Created: content-de/a2/comprehension/de-listen-a2-{a-la-banque,a-la-gare,au-telephone-et-a-la-poste,chez-le-garagiste,probleme-d-ordinateur,un-accident-dans-la-rue}.yaml, de-listening-{directions-transport,doctor,interview,past-holiday,radio-ad,recipe,restaurant,traffic-weather,voicemail-travel,weekend-plans}.yaml — German A2 listening: 16 sets mirroring French A2, covering every card in the Geld, Kommunikation, Verkehr, Reisen, Kochen, Stadt, Notfälle, Feste and Freizeit decks
+- [2026-11-30] Created: content-de/a2/audio/de-listen-a2-*.mp3 — TTS audio (voice Anna) for the 16 German A2 listening sets
