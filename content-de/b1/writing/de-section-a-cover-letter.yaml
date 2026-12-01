@@ -1,0 +1,12 @@
+id: de-write-b1-cover-letter
+level: b1
+section: A
+title: "Eine kurze Bewerbung"
+min_words: 80
+max_words: 150
+prompt: |
+  Sie haben eine Stellenanzeige gesehen, die Sie interessiert. Schreiben Sie eine
+  kurze Bewerbung per E-Mail an die Personalabteilung: Stellen Sie sich vor,
+  erklären Sie, warum Sie die Stelle interessiert, erzählen Sie von einer
+  nützlichen Erfahrung, und bitten Sie um ein Vorstellungsgespräch.
+target_vocab: [de_bewerbung, de_ziel, de_verantwortung, de_einstellung]

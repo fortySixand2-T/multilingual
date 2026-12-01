@@ -1,0 +1,12 @@
+id: de-write-b1-environment
+level: b1
+section: B
+title: "Der Einzelne und der Planet"
+min_words: 180
+max_words: 300
+prompt: |
+  Manche Menschen glauben, dass das Verhalten des Einzelnen (Mülltrennung,
+  Pfandflaschen, weniger Verschwendung) an den großen Umweltproblemen nichts
+  ändert. Stimmen Sie zu? Sagen Sie Ihre Meinung in einem argumentierenden Text
+  und begründen Sie sie mit konkreten Beispielen aus Ihrem Alltag.
+target_vocab: [de_umwelt, de_verschmutzung, de_recycling, de_verschwendung, de_buerger]

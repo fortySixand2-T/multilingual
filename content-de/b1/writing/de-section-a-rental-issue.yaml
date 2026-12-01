@@ -1,0 +1,12 @@
+id: de-write-b1-rental-issue
+level: b1
+section: A
+title: "Ein Problem in der Wohnung"
+min_words: 80
+max_words: 150
+prompt: |
+  Seit Ihrem Einzug funktioniert die Heizung in Ihrer Wohnung nicht richtig.
+  Schreiben Sie eine E-Mail an Ihren Vermieter: Beschreiben Sie das Problem,
+  erinnern Sie daran, dass die Heizkosten laut Mietvertrag in den Nebenkosten
+  enthalten sind, und bitten Sie um eine schnelle Lösung.
+target_vocab: [de_unterkunft, de_heizung, de_vermieter, de_mietvertrag, de_nebenkosten]
