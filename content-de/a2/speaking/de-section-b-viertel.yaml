@@ -8,7 +8,7 @@ prompt: |
 points:
   - "die Verkehrsmittel und die Geschäfte"
   - "die Mieten im Viertel"
-  - "Ruhe oder Leben auf der Straße"
+  - "Ruhe oder Trubel"
   - "Nachbarn sein"
 openers:
   - de: "Hallo! Ich suche eine neue Wohnung, aber ich weiß nicht, in welchem Viertel. Hast du eine Idee?"

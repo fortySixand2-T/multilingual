@@ -1154,3 +1154,4 @@
 - [2026-11-30] Modified: scripts/check_content.py — German A1 comprehension coverage floor set to 100%
 - [2026-11-30] Created: content-de/a2/speaking/de-section-{a,b}-*.yaml — six German A2 speaking topics (A: bibliothek, wohnung, reise; B: markt, viertel, verkehrsmittel), twins of the French A2 topics
 - [2026-11-30] Created: content-de/a2/writing/de-section-{a,b}-*.yaml — eight German A2 writing tasks (doctor, hotel, landlord, weekend, healthy-eating, public-transport, remote-work, travel) with de_ target_vocab ids from the A2 bank
+- [2026-11-30] Modified: content-de/a2/speaking — "Ruhe oder Trubel" for le calme ou l'animation
