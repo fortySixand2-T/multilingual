@@ -156,6 +156,8 @@ class Lexis:
     regular: Callable[[str, tuple[str, ...]], bool] = _french_regular
     # Whether forms.tidy_forms applies its French agreement and elision fixes.
     tidy_forms: bool = True
+    # Whether a noun's headword is capitalised (German Hund, not hund).
+    capitalize_nouns: bool = False
     # Whether a word the lexicon lacks is refused rather than glossed by the model (a
     # French word typed into the Spanish deck). Off for French: Lexique misses real words.
     require_known_word: bool = False
@@ -540,6 +542,7 @@ PACKS: dict[str, LanguagePack] = {
             impersonal_subject="es",
             regular=_german_regular,
             tidy_forms=False,
+            capitalize_nouns=True,
             # Wiktionary's German entries are many; only a word it has is a word.
             require_known_word=True,
             credit=("word frequency", "wordfreq", "https://github.com/rspeer/wordfreq"),

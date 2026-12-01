@@ -1144,3 +1144,6 @@
 - [2026-11-30] Created: content-de/a1/audio/*.mp3 — TTS clips (voice Anna) for every German A1 card, feminine form and listen_type answer
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — CHECKED table of hand-verified IPA for 19 course words the rules got wrong (countries in -ien, foreign stress, -in feminines)
 - [2026-11-30] Modified: content-de/a1/vocab/*.yaml — ipa / fem_ipa written for all 461 German A1 cards
+- [2026-11-30] Modified: app/lang/__init__.py — Lexis.capitalize_nouns (German on): a noun's headword is capitalised
+- [2026-11-30] Modified: app/content/enrich.py — My deck lookup returns German nouns capitalised (Hund, not hund)
+- [2026-11-30] Modified: tests/test_lexicon_de.py — noun-only capitalisation test

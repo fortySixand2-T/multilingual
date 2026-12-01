@@ -79,3 +79,13 @@ def test_german_refuses_a_word_the_lexicon_does_not_know(german, monkeypatch):
 
     assert enrich("fromage") is None and enrich("bonjour") is None
     assert enrich("haus").en == "house"
+
+
+def test_german_lookup_capitalises_a_noun_and_only_a_noun(german):
+    def enrich(word):
+        return asyncio.run(E.enrich(None, word))[0]
+
+    assert enrich("hund").fr == "Hund"
+    assert enrich("das mädchen").fr == "Mädchen"
+    assert enrich("essen").fr == "essen"  # the verb, not das Essen
+    assert enrich("schnell").fr == "schnell"

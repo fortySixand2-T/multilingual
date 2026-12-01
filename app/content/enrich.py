@@ -296,6 +296,8 @@ async def enrich(
     gender, gender_source = resolve_gender(
         fr, pos, entry.get("gender", ""), table=table, guess_source=source
     )
+    if pos == "noun" and current_pack().lexis.capitalize_nouns:
+        fr = fr[:1].upper() + fr[1:]
     return (
         Enrichment(
             fr=fr,
