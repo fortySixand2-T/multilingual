@@ -1,9 +1,10 @@
 """Isolated-word intelligibility: each word synthesized alone (as My deck plays it),
 transcribed by faster-whisper small; exact-match rate per voice.
-Usage: python word_voices.py <words.txt> <voice.onnx>..."""
+Usage: [BENCH_LANG=de] python word_voices.py <words.txt> <voice.onnx>...   (default: es)"""
 
 import io
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -16,7 +17,7 @@ from piper import PiperVoice
 
 def norm(t):
     t = unicodedata.normalize("NFKD", t.lower())
-    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = "".join(c for c in t if not unicodedata.combining(c)).replace("ß", "ss")
     return " ".join(re.findall(r"[a-z]+", t))
 
 
@@ -30,7 +31,9 @@ for v in sys.argv[2:]:
         buf = io.BytesIO()
         with wave.open(buf, "wb") as f:
             voice.synthesize_wav(w, f)
-        segs, _ = stt.transcribe(io.BytesIO(buf.getvalue()), language="es", vad_filter=True)
+        segs, _ = stt.transcribe(
+            io.BytesIO(buf.getvalue()), language=os.environ.get("BENCH_LANG", "es"), vad_filter=True
+        )
         got = " ".join(s.text for s in segs)
         if norm(w).split()[-1] not in norm(got).split():
             misses.append((w, got.strip()))

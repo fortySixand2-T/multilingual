@@ -1,3 +1,38 @@
+# German voice tests — 2026-11-30
+
+Same method as the Spanish tests below (Whisper `small`, CPU int8, is the listener),
+run with `BENCH_LANG=de`: `compare_voices.py` on its 10 German lines + 2 lines of
+isolated words, `word_voices.py` on `words-de.txt` (80 common words, nouns with
+their article, as My deck plays them; no German course existed yet).
+
+| voice | sentences | 10 words in 2 lines | 80 isolated words | real-time factor (M-series CPU) |
+|---|---|---|---|---|
+| **de_DE-thorsten-medium** (deployed) | 0.949 | **1.00** | **68/80** | 0.042 |
+| de_DE-thorsten-high | 0.973 | 1.00 | 52/80 | 0.280 |
+| de_DE-pavoque-low | 0.989 | 0.50 | — | 0.021 |
+| de_DE-karlsson-low | 0.962 | 0.60 | — | 0.031 |
+| de_DE-kerstin-low | 0.955 | 0.10 | 22/80 | 0.025 |
+| de_DE-ramona-low | 0.904 | 0.10 | — | 0.025 |
+
+thorsten-medium's sentence misses are numerals Whisper writes as digits ("halb 10",
+"8 Uhr") and Schirm→"Scher"; real word errors are rarer than thorsten-high's
+(Kopfschmerzen→"Kopfschwärzen"). The low voices garble isolated words
+(Schlüssel→"Schossel", Urlaub→"Blulob"; kerstin heard 22/80), so the rest were
+not run on the 80 words.
+
+### Recommendation
+**thorsten-medium for both** sentences and words (`piper_voice` =
+`piper_word_voice`): it hears best on isolated words, unlike French and Spanish
+there is no clearer word voice to split off, and it costs no extra image size.
+thorsten-high is 7× slower to synthesize and worse on words. A native listen is
+still owed.
+
+Reproduce (voices from `https://huggingface.co/rhasspy/piper-voices/…/de/de_DE/`):
+```sh
+BENCH_LANG=de ESPEAK_DATA_PATH=~/.cache/esd piperenv/bin/python bench/voices/compare_voices.py <voices_dir> <out_dir>
+BENCH_LANG=de ESPEAK_DATA_PATH=~/.cache/esd piperenv/bin/python bench/voices/word_voices.py bench/voices/words-de.txt <voice.onnx>...
+```
+
 # Spanish voice + STT tests — 2026-11-29
 
 How intelligible each candidate Piper Spanish voice is to the deployed STT

@@ -1,0 +1,80 @@
+der Tisch
+die Frau
+das Kind
+der Schlüssel
+die Straße
+das Brötchen
+der Bahnhof
+die Wohnung
+das Fenster
+der Kühlschrank
+die Küche
+das Mädchen
+der Geburtstag
+die Rechnung
+das Wetter
+der Urlaub
+die Zeitung
+das Frühstück
+der Arzt
+die Schule
+das Gemüse
+der Freund
+die Stadt
+das Geld
+der Montag
+die Woche
+das Jahr
+der Apfel
+die Tür
+das Auto
+der Löffel
+die Gabel
+das Messer
+der Stuhl
+die Tasche
+das Buch
+der Regenschirm
+die Erfahrung
+das Gespräch
+der Feierabend
+die Möglichkeit
+das Verhältnis
+der Zug
+die Brücke
+das Gebäude
+der Nachbar
+die Ärztin
+das Rathaus
+der Schmetterling
+die Gesellschaft
+arbeiten
+schlafen
+aufstehen
+einkaufen
+fahren
+sprechen
+lesen
+schreiben
+verstehen
+antworten
+sich freuen
+anrufen
+bezahlen
+mitbringen
+vergessen
+schön
+groß
+klein
+müde
+teuer
+billig
+schnell
+langsam
+glücklich
+früh
+spät
+heute
+morgen
+vielleicht
+natürlich
