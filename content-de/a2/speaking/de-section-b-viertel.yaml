@@ -1,0 +1,23 @@
+id: de-speak-a2-b-viertel
+level: a2
+section: B
+title: "Einen Freund überzeugen, in Ihre Nähe zu ziehen"
+prompt: |
+  Ein Freund sucht eine Wohnung. Überzeugen Sie ihn, lieber in Ihr Viertel zu
+  ziehen als woandershin.
+points:
+  - "die Verkehrsmittel und die Geschäfte"
+  - "die Mieten im Viertel"
+  - "Ruhe oder Leben auf der Straße"
+  - "Nachbarn sein"
+openers:
+  - de: "Hallo! Ich suche eine neue Wohnung, aber ich weiß nicht, in welchem Viertel. Hast du eine Idee?"
+    en: "Hi! I'm looking for a new flat, but I don't know which neighbourhood. Any ideas?"
+  - de: "Hallo! Dein Viertel? Ich weiß nicht, ich wohne lieber in der Nähe von meiner Arbeit. Warum bei dir?"
+    en: "Hi! Your neighbourhood? I don't know, I'd rather live near work. Why near you?"
+  - de: "Hallo! Ich muss nächsten Monat umziehen. Meinst du, dein Viertel passt zu mir?"
+    en: "Hi! I have to move next month. Do you think your neighbourhood would suit me?"
+  - de: "Dein Viertel? Das ist ein bisschen weit weg vom Zentrum, oder? Warum gefällt es dir?"
+    en: "Your neighbourhood? It's a bit far from the centre, isn't it? Why do you like it?"
+  - de: "Na? Ich kann mich zwischen zwei Vierteln nicht entscheiden. Kannst du mir helfen?"
+    en: "Hey! I can't decide between two neighbourhoods. Can you help me?"

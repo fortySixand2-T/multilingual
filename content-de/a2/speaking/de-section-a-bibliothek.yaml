@@ -1,0 +1,23 @@
+id: de-speak-a2-a-bibliothek
+level: a2
+section: A
+title: "Sich in der Stadtbibliothek anmelden"
+prompt: |
+  Sie möchten sich in der Stadtbibliothek anmelden. Stellen Sie an der Information
+  Fragen zu den Bedingungen für die Anmeldung und zur Ausleihe.
+points:
+  - "die nötigen Unterlagen"
+  - "der Preis für den Bibliotheksausweis"
+  - "wie viele Bücher man ausleihen kann"
+  - "die Öffnungszeiten"
+openers:
+  - de: "Guten Tag, willkommen in der Stadtbibliothek! Kann ich Ihnen weiterhelfen?"
+    en: "Good day, welcome to the city library! Can I help you?"
+  - de: "Hallo! Information der Stadtbibliothek. Was kann ich für Sie tun?"
+    en: "Hello! City library information desk. What can I do for you?"
+  - de: "Guten Tag! Möchten Sie sich anmelden oder sich nur informieren? Fragen Sie ruhig."
+    en: "Good day! Would you like to sign up, or just find out more? Go ahead and ask."
+  - de: "Guten Tag, sind Sie zum ersten Mal hier? Was möchten Sie wissen?"
+    en: "Good day, is this your first time here? What would you like to know?"
+  - de: "Guten Abend! Wir schließen in einer Stunde, aber ich habe noch Zeit für Ihre Fragen."
+    en: "Good evening! We close in an hour, but I still have time for your questions."

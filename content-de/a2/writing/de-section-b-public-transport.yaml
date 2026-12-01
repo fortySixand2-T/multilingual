@@ -1,0 +1,11 @@
+id: de-write-a2-public-transport
+level: a2
+section: B
+title: "Öffentliche Verkehrsmittel"
+min_words: 160
+max_words: 260
+prompt: |
+  In manchen Städten sollen die Menschen lieber Bus und Bahn nehmen als das Auto.
+  Finden Sie das eine gute Idee? Sagen Sie Ihre Meinung und begründen Sie sie mit
+  konkreten Beispielen aus Ihrer Erfahrung oder aus Ihrer Stadt.
+target_vocab: [de_bus, de_u_bahn, de_auto, de_zug, de_verkehr]
