@@ -1,0 +1,75 @@
+id: de-verbes-b1-02
+title: "Procedures & recounting"
+grammar_point: "reflexive verbs with prepositions: sich kümmern um, sich gewöhnen an, sich beschweren über"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 9
+new_vocab: [de_sich_registrieren, de_sich_erkundigen, de_sich_beschweren, de_zurechtkommen, de_sich_kuemmern, de_feststellen, de_sich_gewoehnen, de_nachdenken, de_misstrauen, de_sich_entschuldigen, de_sich_ummelden, de_erledigen, de_ausfuellen, de_beifuegen, de_mieten, de_erzaehlen, de_beschreiben, de_vergleichen, de_bemerken, de_beraten]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbes-b1-02.e1
+    type: match_pairs
+    pairs:
+      - ["sich registrieren", "to register"]
+      - ["sich erkundigen", "to enquire, to find out"]
+      - ["sich beschweren", "to complain"]
+      - ["zurechtkommen", "to cope, to get by"]
+      - ["sich kümmern um", "to take care of"]
+
+  - id: de-verbes-b1-02.e2
+    type: match_pairs
+    pairs:
+      - ["feststellen", "to realise, to notice"]
+      - ["nachdenken über", "to think about, to reflect on"]
+      - ["misstrauen", "to distrust"]
+      - ["sich entschuldigen", "to apologise"]
+      - ["erledigen", "to deal with, to get done"]
+
+  - id: de-verbes-b1-02.e3
+    type: match_pairs
+    pairs:
+      - ["ausfüllen", "to fill in"]
+      - ["beifügen", "to attach, to enclose"]
+      - ["mieten", "to rent"]
+      - ["erzählen", "to tell"]
+      - ["beschreiben", "to describe"]
+
+  - id: de-verbes-b1-02.e4
+    type: match_pairs
+    pairs:
+      - ["bemerken", "to notice"]
+      - ["beraten", "to advise"]
+      - ["sich gewöhnen an", "to get used to"]
+      - ["sich ummelden", "to register a change of address"]
+      - ["vergleichen", "to compare"]
+
+  - id: de-verbes-b1-02.e5
+    type: mcq
+    prompt: "“Ich habe mich an das Wetter ___.”"
+    options: ["gewöhnt", "gewohnt", "gewöhnen"]
+    answer: "gewöhnt"
+    explain: "sich gewöhnen an + accusative: Ich habe mich daran gewöhnt."
+
+  - id: de-verbes-b1-02.e6
+    type: mcq
+    prompt: "“Nach dem Umzug müssen Sie sich innerhalb von zwei Wochen ___.”"
+    options: ["ummelden", "beschweren", "entschuldigen"]
+    answer: "ummelden"
+    explain: "sich ummelden = to register your new address at the Bürgeramt."
+
+  - id: de-verbes-b1-02.e7
+    type: word_bank
+    prompt: "Build: “I'll take care of it.”"
+    tokens: ["Ich", "kümmere", "mich", "darum", "dich", "daran"]
+    answer: ["Ich", "kümmere", "mich", "darum"]
+
+  - id: de-verbes-b1-02.e8
+    type: translate
+    prompt: "Translate: “I would like to complain.”"
+    answer: "Ich möchte mich beschweren."
+    accept: ["Ich will mich beschweren.", "Ich würde mich gern beschweren."]
+
+  - id: de-verbes-b1-02.e9
+    type: listen_type
+    audio_ref: b1/audio/vergleichen-de.mp3
+    answer: "vergleichen"
+    prompt: "Type the word you hear."

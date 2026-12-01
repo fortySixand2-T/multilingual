@@ -1,0 +1,78 @@
+id: de-logement-b1-04
+title: "Problems with your apartment"
+grammar_point: "Passiv with modal verbs: Das Rohr muss repariert werden"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [de_untermiete, de_uebergabeprotokoll, de_mietminderung, de_hausmeister, de_hausverwaltung, de_renovierung, de_daemmung, de_feuchtigkeit, de_schimmel, de_wasserschaden, de_rohr, de_strom, de_klimaanlage, de_thermostat, de_dachboden, de_abstellraum, de_zwangsraeumung, de_mieterverein]
+pass_threshold: 8.0
+exercises:
+  - id: de-logement-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["das Übergabeprotokoll", "handover report (move-in inspection)"]
+      - ["die Renovierung", "renovation"]
+      - ["der Strom", "electricity"]
+      - ["die Klimaanlage", "air conditioning"]
+      - ["der Thermostat", "thermostat"]
+
+  - id: de-logement-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["der Abstellraum", "storage room"]
+      - ["der Mieterverein", "tenants' association"]
+      - ["die Untermiete", "subletting"]
+      - ["die Mietminderung", "rent reduction"]
+      - ["der Hausmeister", "caretaker, superintendent"]
+
+  - id: de-logement-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Hausverwaltung", "property management"]
+      - ["die Dämmung", "insulation"]
+      - ["die Feuchtigkeit", "damp, humidity"]
+      - ["der Schimmel", "mould"]
+      - ["der Wasserschaden", "water damage"]
+
+  - id: de-logement-b1-04.e4
+    type: mcq
+    prompt: "“Im Bad ist Schimmel. Das muss sofort beseitigt ___.”"
+    options: ["werden", "wird", "worden"]
+    answer: "werden"
+    explain: "Modal verb + Passiv: muss … beseitigt werden = must be removed."
+
+  - id: de-logement-b1-04.e5
+    type: mcq
+    prompt: "“Wegen des Wasserschadens haben wir Anspruch auf eine ___.”"
+    options: ["Mietminderung", "Untermiete", "Zwangsräumung"]
+    answer: "Mietminderung"
+    explain: "die Mietminderung = a rent reduction, a tenant's right while a defect is not fixed."
+
+  - id: de-logement-b1-04.e6
+    type: word_bank
+    prompt: "Build: “The pipe must be repaired.”"
+    tokens: ["Das", "Rohr", "muss", "repariert", "werden", "wird", "Rohre"]
+    answer: ["Das", "Rohr", "muss", "repariert", "werden"]
+
+  - id: de-logement-b1-04.e7
+    type: translate
+    prompt: "Translate: “Please call the caretaker.”"
+    answer: "Rufen Sie bitte den Hausmeister an."
+    accept: ["Bitte rufen Sie den Hausmeister an.", "Ruf bitte den Hausmeister an."]
+
+  - id: de-logement-b1-04.e8
+    type: listen_type
+    audio_ref: b1/audio/feuchtigkeit-de.mp3
+    answer: "Feuchtigkeit"
+    prompt: "Type the word you hear."
+
+  - id: de-logement-b1-04.e9
+    type: match_pairs
+    pairs:
+      - ["das Rohr", "pipe"]
+
+  - id: de-logement-b1-04.e10
+    type: mcq
+    prompt: "“Die Heizung ist kaputt. Ich melde das der ___.”"
+    options: ["Hausverwaltung", "Dachboden", "Dämmung"]
+    answer: "Hausverwaltung"
+    explain: "die Hausverwaltung = the property management company."

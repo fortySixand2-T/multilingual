@@ -1,0 +1,73 @@
+id: de-food-b1-01
+title: "Nutrition & labels"
+grammar_point: "adjective endings without an article: frisches Gemüse, verarbeitete Lebensmittel"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_portion, de_naehrwert, de_kalorie, de_eiweiss, de_kohlenhydrat, de_fett, de_ballaststoffe, de_vitamin, de_nahrungsergaenzungsmittel, de_diaet, de_naschen, de_verdauung, de_unvertraeglichkeit, de_mindesthaltbarkeitsdatum, de_herkunft, de_rueckverfolgbarkeit, de_tiefgekuehlt, de_verarbeitet, de_wuerzen, de_koecheln]
+pass_threshold: 8.0
+exercises:
+  - id: de-food-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Portion", "portion"]
+      - ["der Nährwert", "nutritional value"]
+      - ["die Kalorie", "calorie"]
+      - ["das Kohlenhydrat", "carbohydrate"]
+      - ["die Ballaststoffe", "dietary fibre (plural only)"]
+
+  - id: de-food-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["das Vitamin", "vitamin"]
+      - ["das Nahrungsergänzungsmittel", "dietary supplement"]
+      - ["die Diät", "diet (to lose weight)"]
+      - ["naschen", "to snack, to nibble (sweets)"]
+      - ["die Unverträglichkeit", "intolerance (food)"]
+
+  - id: de-food-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Herkunft", "origin"]
+      - ["die Rückverfolgbarkeit", "traceability"]
+      - ["tiefgekühlt", "frozen"]
+      - ["würzen", "to season"]
+      - ["das Eiweiß", "protein"]
+
+  - id: de-food-b1-01.e4
+    type: mcq
+    prompt: "“Ich kaufe nur ___ Gemüse aus der Region.”"
+    options: ["frisches", "frischer", "frische"]
+    answer: "frisches"
+    explain: "No article + neuter noun (das Gemüse) → strong ending -es: frisches Gemüse."
+
+  - id: de-food-b1-01.e5
+    type: mcq
+    prompt: "“Achten Sie auf das ___ auf der Packung.”"
+    options: ["Mindesthaltbarkeitsdatum", "Eiweiß", "Fett"]
+    answer: "Mindesthaltbarkeitsdatum"
+    explain: "das Mindesthaltbarkeitsdatum = the best-before date."
+
+  - id: de-food-b1-01.e6
+    type: word_bank
+    prompt: "Build: “Processed foods contain a lot of fat.”"
+    tokens: ["Verarbeitete", "Lebensmittel", "enthalten", "viel", "Fett", "Verarbeitetes", "viele"]
+    answer: ["Verarbeitete", "Lebensmittel", "enthalten", "viel", "Fett"]
+
+  - id: de-food-b1-01.e7
+    type: translate
+    prompt: "Translate: “Let the soup simmer for ten minutes.”"
+    answer: "Lassen Sie die Suppe zehn Minuten köcheln."
+    accept: ["Lass die Suppe zehn Minuten köcheln."]
+
+  - id: de-food-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/verdauung-de.mp3
+    answer: "Verdauung"
+    prompt: "Type the word you hear."
+
+  - id: de-food-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["das Fett", "fat"]
+      - ["die Verdauung", "digestion"]
+      - ["das Mindesthaltbarkeitsdatum", "best-before date"]

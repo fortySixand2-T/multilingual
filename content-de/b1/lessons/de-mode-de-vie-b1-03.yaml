@@ -1,0 +1,53 @@
+id: de-mode-de-vie-b1-03
+title: "Staying in shape — review"
+grammar_point: "n-Deklination: der Wille → den Willen, mit dem Willen"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_anstrengung, de_wille, de_fitness, de_vorbeugung, de_selbstverwirklichung, de_bewegung, de_ueberlastung, de_hygiene, de_vitalitaet, de_bewegungsmangel]
+pass_threshold: 8.0
+exercises:
+  - id: de-mode-de-vie-b1-03.e1
+    type: mcq
+    prompt: "“Mit etwas gutem ___ schaffen Sie das.”"
+    options: ["Willen", "Wille", "Willens"]
+    answer: "Willen"
+    explain: "der Wille is an n-noun: after mit (dative) → dem Willen."
+
+  - id: de-mode-de-vie-b1-03.e2
+    type: translate
+    prompt: "Translate: “Lack of exercise is unhealthy.”"
+    answer: "Bewegungsmangel ist ungesund."
+    accept: ["Der Bewegungsmangel ist ungesund."]
+
+  - id: de-mode-de-vie-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/vorbeugung-de.mp3
+    answer: "Vorbeugung"
+    prompt: "Type the word you hear."
+
+  - id: de-mode-de-vie-b1-03.e4
+    type: word_bank
+    prompt: "Build: “I need more exercise.”"
+    tokens: ["Ich", "brauche", "mehr", "Bewegung", "viel", "Bewegungen"]
+    answer: ["Ich", "brauche", "mehr", "Bewegung"]
+
+  - id: de-mode-de-vie-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Anstrengung", "effort"]
+      - ["die Selbstverwirklichung", "self-fulfilment"]
+      - ["die Vitalität", "vitality"]
+
+  - id: de-mode-de-vie-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["der Wille", "will, willpower"]
+      - ["die Fitness", "fitness, being in shape"]
+      - ["die Vorbeugung", "prevention"]
+
+  - id: de-mode-de-vie-b1-03.e7
+    type: mcq
+    prompt: "“Zu viele Überstunden führen zu ___.”"
+    options: ["Überlastung", "Hygiene", "Fitness"]
+    answer: "Überlastung"
+    explain: "die Überlastung = overload, overwork."

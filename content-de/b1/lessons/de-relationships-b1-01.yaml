@@ -1,0 +1,72 @@
+id: de-relationships-b1-01
+title: "Relationships"
+grammar_point: "reflexive verbs and the n-Deklination: sich trennen; der Nachbar → den Nachbarn"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_paar, de_freundschaft, de_vertrauen, de_streit, de_trennung, de_versoehnung, de_scheidung, de_verlobung, de_ledig, de_partner, de_schwiegereltern, de_verhaeltnis, de_respekt, de_eifersucht, de_unterstuetzung, de_vertrautheit, de_missverstaendnis, de_sich_trennen, de_begegnung, de_nachbar]
+pass_threshold: 8.0
+exercises:
+  - id: de-relationships-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["das Paar", "couple"]
+      - ["die Freundschaft", "friendship"]
+      - ["das Vertrauen", "trust"]
+      - ["der Streit", "argument, quarrel"]
+      - ["die Trennung", "break-up, separation"]
+
+  - id: de-relationships-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Versöhnung", "reconciliation"]
+      - ["die Scheidung", "divorce"]
+      - ["die Verlobung", "engagement"]
+      - ["der Partner", "partner, spouse"]
+      - ["die Schwiegereltern", "in-laws (plural only)"]
+
+  - id: de-relationships-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Verhältnis", "relationship, terms"]
+      - ["der Respekt", "respect"]
+      - ["die Unterstützung", "support"]
+      - ["die Vertrautheit", "closeness, intimacy"]
+      - ["die Begegnung", "encounter, meeting"]
+
+  - id: de-relationships-b1-01.e4
+    type: mcq
+    prompt: "“Nach zehn Jahren haben sie ___ getrennt.”"
+    options: ["sich", "ihnen", "uns"]
+    answer: "sich"
+    explain: "sich trennen is reflexive: sie haben sich getrennt."
+
+  - id: de-relationships-b1-01.e5
+    type: mcq
+    prompt: "“Ich habe meinen ___ lange nicht gesehen.” (my neighbour)"
+    options: ["Nachbarn", "Nachbar", "Nachbars"]
+    answer: "Nachbarn"
+    explain: "n-Deklination: der Nachbar → den Nachbarn (accusative)."
+
+  - id: de-relationships-b1-01.e6
+    type: word_bank
+    prompt: "Build: “That was a misunderstanding.”"
+    tokens: ["Das", "war", "ein", "Missverständnis", "eine", "ist"]
+    answer: ["Das", "war", "ein", "Missverständnis"]
+
+  - id: de-relationships-b1-01.e7
+    type: translate
+    prompt: "Translate: “I am single.”"
+    answer: "Ich bin ledig."
+    accept: ["Ich bin Single."]
+
+  - id: de-relationships-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/eifersucht-de.mp3
+    answer: "Eifersucht"
+    prompt: "Type the word you hear."
+
+  - id: de-relationships-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["ledig", "single (not married)"]
+      - ["die Eifersucht", "jealousy"]

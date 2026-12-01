@@ -1,0 +1,78 @@
+id: de-mobility-b1-01
+title: "Driving & getting around"
+grammar_point: "rules with man muss / man darf nicht + infinitive"
+grammar_category: "Sentence structures"
+est_minutes: 9
+new_vocab: [de_parkhaus, de_autobahn, de_maut, de_verkehrsschild, de_tempolimit, de_helm, de_umleitung, de_baustelle, de_anschluss, de_shuttlebus, de_arbeitsweg, de_monatsticket, de_ladesaeule, de_elektrisch, de_reifen, de_reparatur, de_kfz_versicherung, de_autofahrer, de_carsharing, de_e_roller]
+pass_threshold: 8.0
+exercises:
+  - id: de-mobility-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Helm", "helmet"]
+      - ["der Anschluss", "connection (train, bus)"]
+      - ["der Shuttlebus", "shuttle bus"]
+      - ["das Monatsticket", "monthly pass"]
+      - ["elektrisch", "electric"]
+
+  - id: de-mobility-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Reparatur", "repair"]
+      - ["die Kfz-Versicherung", "car insurance"]
+      - ["der Autofahrer", "driver"]
+      - ["das Carsharing", "car sharing"]
+      - ["der E-Roller", "e-scooter"]
+
+  - id: de-mobility-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Parkhaus", "multi-storey car park"]
+      - ["die Autobahn", "motorway"]
+      - ["die Maut", "toll"]
+      - ["das Verkehrsschild", "road sign"]
+      - ["das Tempolimit", "speed limit"]
+
+  - id: de-mobility-b1-01.e4
+    type: mcq
+    prompt: "“Hier ___ man nicht parken — das Schild ist klar.”"
+    options: ["darf", "muss", "kann"]
+    answer: "darf"
+    explain: "man darf nicht = it is not allowed; man muss nicht = you don't have to."
+
+  - id: de-mobility-b1-01.e5
+    type: mcq
+    prompt: "“Wegen der ___ gibt es eine Umleitung.”"
+    options: ["Baustelle", "Maut", "Ladesäule"]
+    answer: "Baustelle"
+    explain: "die Baustelle = roadworks; die Umleitung = the diversion."
+
+  - id: de-mobility-b1-01.e6
+    type: word_bank
+    prompt: "Build: “On the motorway you must drive carefully.”"
+    tokens: ["Auf", "der", "Autobahn", "muss", "man", "vorsichtig", "fahren", "darf", "Autobahnen"]
+    answer: ["Auf", "der", "Autobahn", "muss", "man", "vorsichtig", "fahren"]
+
+  - id: de-mobility-b1-01.e7
+    type: translate
+    prompt: "Translate: “My commute takes forty minutes.”"
+    answer: "Mein Arbeitsweg dauert vierzig Minuten."
+
+  - id: de-mobility-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/reifen-de.mp3
+    answer: "Reifen"
+    prompt: "Type the word you hear."
+
+  - id: de-mobility-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["die Umleitung", "diversion, detour"]
+      - ["die Baustelle", "roadworks, building site"]
+
+  - id: de-mobility-b1-01.e10
+    type: mcq
+    prompt: "“Auf vielen deutschen Autobahnen gibt es kein ___.”"
+    options: ["Tempolimit", "Verkehrsschild", "Parkhaus"]
+    answer: "Tempolimit"
+    explain: "das Tempolimit = the speed limit; many stretches have only a recommended speed."

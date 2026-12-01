@@ -1,0 +1,46 @@
+id: de-immigration-b1-03
+title: "Administrative steps (review)"
+grammar_point: "review: immigration and citizenship"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_behoerdengang, de_formular, de_behoerde, de_einbuergerung, de_fluechtling, de_aufnahme, de_anmeldung, de_antrag, de_patenschaft, de_aufenthaltsstatus]
+pass_threshold: 8.0
+exercises:
+  - id: de-immigration-b1-03.e1
+    type: mcq
+    prompt: "“Für die ___ müssen Sie einen Test bestehen.”"
+    options: ["Einbürgerung", "Patenschaft", "Aufnahme"]
+    answer: "Einbürgerung"
+    explain: "die Einbürgerung = naturalisation, becoming a citizen."
+
+  - id: de-immigration-b1-03.e2
+    type: translate
+    prompt: "Translate: “Please fill in the form.”"
+    answer: "Bitte füllen Sie das Formular aus."
+    accept: ["Füllen Sie bitte das Formular aus."]
+
+  - id: de-immigration-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/anmeldung-de.mp3
+    answer: "Anmeldung"
+    prompt: "Type the word you hear."
+
+  - id: de-immigration-b1-03.e4
+    type: word_bank
+    prompt: "Build: “I have submitted an application.”"
+    tokens: ["Ich", "habe", "einen", "Antrag", "gestellt", "ein", "gemacht"]
+    answer: ["Ich", "habe", "einen", "Antrag", "gestellt"]
+
+  - id: de-immigration-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Behörde", "authority, government office"]
+      - ["der Behördengang", "official procedure (trip to an office)"]
+      - ["das Formular", "form"]
+
+  - id: de-immigration-b1-03.e6
+    type: mcq
+    prompt: "“Heute habe ich einen ___: Ich muss zum Bürgeramt.”"
+    options: ["Behördengang", "Flüchtling", "Aufenthaltsstatus"]
+    answer: "Behördengang"
+    explain: "der Behördengang = a trip to a government office."

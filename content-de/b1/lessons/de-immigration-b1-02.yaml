@@ -1,0 +1,38 @@
+id: de-immigration-b1-02
+title: "Permits and integration"
+grammar_point: "relative clauses with a preposition: das Land, in dem ich lebe"
+grammar_category: "Pronouns"
+est_minutes: 6
+new_vocab: [de_staatsangehoerigkeit, de_visum, de_arbeitserlaubnis, de_integration]
+pass_threshold: 8.0
+exercises:
+  - id: de-immigration-b1-02.e1
+    type: mcq
+    prompt: "“Das ist das Land, in ___ ich jetzt lebe.”"
+    options: ["dem", "der", "den"]
+    answer: "dem"
+    explain: "das Land (n) after in (where?) → dative: in dem (or simply wo)."
+
+  - id: de-immigration-b1-02.e2
+    type: translate
+    prompt: "Translate: “I need a visa.”"
+    answer: "Ich brauche ein Visum."
+
+  - id: de-immigration-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/arbeitserlaubnis-de.mp3
+    answer: "Arbeitserlaubnis"
+    prompt: "Type the word you hear."
+
+  - id: de-immigration-b1-02.e4
+    type: word_bank
+    prompt: "Build: “Integration takes time.”"
+    tokens: ["Integration", "braucht", "Zeit", "brauchen", "Zeiten"]
+    answer: ["Integration", "braucht", "Zeit"]
+
+  - id: de-immigration-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Staatsangehörigkeit", "nationality"]
+      - ["das Visum", "visa"]
+      - ["die Arbeitserlaubnis", "work permit"]

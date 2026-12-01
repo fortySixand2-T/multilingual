@@ -1,0 +1,39 @@
+id: de-projets-b1-02
+title: "Ambitions & challenges"
+grammar_point: "Futur I for predictions: Das wird ein Erfolg"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_ehrgeiz, de_erfolg, de_misserfolg, de_herausforderung]
+pass_threshold: 8.0
+exercises:
+  - id: de-projets-b1-02.e1
+    type: mcq
+    prompt: "“Alle sind zufrieden — das Projekt wird ein großer ___.”"
+    options: ["Erfolg", "Misserfolg", "Ehrgeiz"]
+    answer: "Erfolg"
+    explain: "der Erfolg = success; der Misserfolg = failure."
+
+  - id: de-projets-b1-02.e2
+    type: translate
+    prompt: "Translate: “That will be a big challenge.”"
+    answer: "Das wird eine große Herausforderung."
+    accept: ["Das wird eine große Herausforderung sein."]
+
+  - id: de-projets-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/ehrgeiz-de.mp3
+    answer: "Ehrgeiz"
+    prompt: "Type the word you hear."
+
+  - id: de-projets-b1-02.e4
+    type: word_bank
+    prompt: "Build: “A failure is not the end.”"
+    tokens: ["Ein", "Misserfolg", "ist", "nicht", "das", "Ende", "kein", "Eine"]
+    answer: ["Ein", "Misserfolg", "ist", "nicht", "das", "Ende"]
+
+  - id: de-projets-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Ehrgeiz", "ambition"]
+      - ["der Erfolg", "success"]
+      - ["der Misserfolg", "failure"]

@@ -1,0 +1,143 @@
+- id: de_ratschlag
+  de: "der Ratschlag"
+  ipa: deːɐ ˈʁaːtʃlaːk
+  en: "piece of advice"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_loesung
+  de: "die Lösung"
+  ipa: diː ˈløːzʊŋ
+  en: "solution"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_problem
+  de: "das Problem"
+  ipa: das pʁoˈbleːm
+  en: "problem"
+  gender: n
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vorschlag
+  de: "der Vorschlag"
+  ipa: deːɐ ˈfoːɐʃlaːk
+  en: "suggestion, proposal"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_wahl
+  de: "die Wahl"
+  ipa: diː vaːl
+  en: "choice"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_folge
+  de: "die Folge"
+  ipa: diː ˈfɔlgə
+  en: "consequence"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_risiko
+  de: "das Risiko"
+  ipa: das ˈʁɪziko
+  en: "risk"
+  gender: n
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vorsicht
+  de: "die Vorsicht"
+  ipa: diː ˈfoːɐzɪçt
+  en: "caution"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vorteil
+  de: "der Vorteil"
+  ipa: deːɐ ˈfɔʁtaɪl
+  en: "advantage"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_nachteil
+  de: "der Nachteil"
+  ipa: deːɐ ˈnaːxtaɪl
+  en: "disadvantage"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vermutung
+  de: "die Vermutung"
+  ipa: diː fɛɐˈmuːtʊŋ
+  en: "assumption, hypothesis"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_fehler
+  de: "der Fehler"
+  ipa: deːɐ ˈfeːlɐ
+  en: "mistake, error"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_empfehlung
+  de: "die Empfehlung"
+  ipa: diː ɛmˈpfeːlʊŋ
+  en: "recommendation"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_alternative
+  de: "die Alternative"
+  ipa: diː altɛʁnaˈtiːvə
+  en: "alternative"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_vorsichtsmassnahme
+  de: "die Vorsichtsmaßnahme"
+  ipa: diː ˈfoːɐzɪçtsmaːsnaːmə
+  en: "precaution"
+  gender: f
+  pos: noun
+  tags: ["advice"]
+
+- id: de_zweifel
+  de: "der Zweifel"
+  ipa: deːɐ ˈtsvaɪfəl
+  en: "doubt"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_kompromiss
+  de: "der Kompromiss"
+  ipa: deːɐ kɔmpʁoˈmɪs
+  en: "compromise"
+  gender: m
+  pos: noun
+  tags: ["advice"]
+
+- id: de_bilanz
+  de: "die Bilanz"
+  ipa: diː biˈlants
+  en: "assessment, results (taking stock)"
+  gender: f
+  pos: noun
+  tags: ["advice"]
