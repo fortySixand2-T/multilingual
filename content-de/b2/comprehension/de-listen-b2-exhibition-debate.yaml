@@ -1,0 +1,58 @@
+id: de-listen-b2-exhibition-debate
+level: b2
+skill: listening
+title: "Eine Ausstellung, die stört"
+time_limit_seconds: 240
+audio_ref: b2/audio/de-listen-b2-exhibition-debate.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Kultur und Gesellschaft. Bei uns ist der Kurator Lukas Roth. Herr Roth, Ihre
+  Ausstellung sorgt seit der Vernissage für Streit. Sie sollte stören, allerdings
+  nicht auf diese Weise. Wir zeigen eine zeitgenössische Skulptur direkt neben der
+  Malerei des siebzehnten Jahrhunderts. Ein Teil der Besucher sieht darin eine
+  Beleidigung unseres Erbes; andere die bestmögliche Inszenierung einer lebendigen
+  Tradition. Ist das ein Meisterwerk? Das zu beurteilen ist nicht meine Aufgabe.
+  Mich interessiert der Moment, in dem jemand stehen bleibt. Jede Schöpfung braucht
+  diesen Moment. Ein Aktivist hat uns aufgefordert, ein Werk abzuhängen. Seine
+  Beweggründe hat er nicht erklärt. Wir haben abgelehnt. Die Kunstfreiheit ist nur
+  etwas wert, wenn sie auch schützt, was missfällt. Und die kulturelle Identität?
+  Man beruft sich meist auf sie, um die Diskussion zu beenden. Auch Brauchtum ist
+  kein Museum, es verändert sich ständig. Das Zeugnis eines älteren Besuchers hat
+  mich berührt: Er verstand das Werk nicht, aber er wollte unbedingt, dass seine
+  Enkelin es sieht. Das ist ein Vermächtnis, das die Generationen verbindet. Auch
+  das gehört zum Gemeinsinn. Unsere Übertragung im Netz beginnt nächste Woche.
+questions:
+  - id: de-listen-b2-exhibition-debate.q1
+    prompt: "Wie beschreibt Herr Roth die Reaktion des Publikums?"
+    options:
+      - "Alle Besucher finden die Ausstellung langweilig"
+      - "Die einen sehen eine Beleidigung, die anderen eine lebendige Tradition"
+      - "Das Publikum hält die Skulptur für ein Meisterwerk"
+    answer: "Die einen sehen eine Beleidigung, die anderen eine lebendige Tradition"
+    explain: "« Ein Teil der Besucher sieht darin eine Beleidigung unseres Erbes; andere die bestmögliche Inszenierung einer lebendigen Tradition »."
+  - id: de-listen-b2-exhibition-debate.q2
+    prompt: "Warum hat er abgelehnt, ein Werk abzuhängen?"
+    options:
+      - "Die Kunstfreiheit muss auch schützen, was missfällt"
+      - "Der Aktivist hat seine Beweggründe nicht erklärt"
+      - "Das Werk gehört nicht dem Museum"
+    answer: "Die Kunstfreiheit muss auch schützen, was missfällt"
+    explain: "« Die Kunstfreiheit ist nur etwas wert, wenn sie auch schützt, was missfällt »."
+  - id: de-listen-b2-exhibition-debate.q3
+    prompt: "Was sagt er über die kulturelle Identität?"
+    options:
+      - "Sie ist das wichtigste Thema der Ausstellung"
+      - "Sie verändert sich nie"
+      - "Man beruft sich meist auf sie, um die Diskussion zu beenden"
+    answer: "Man beruft sich meist auf sie, um die Diskussion zu beenden"
+    explain: "« Man beruft sich meist auf sie, um die Diskussion zu beenden »."
+  - id: de-listen-b2-exhibition-debate.q4
+    prompt: "Warum hat ihn das Zeugnis des älteren Besuchers berührt?"
+    options:
+      - "Er wollte, dass seine Enkelin das Werk sieht, obwohl er es nicht verstand"
+      - "Er hat das Werk sofort verstanden"
+      - "Er hat sich über die Malerei beschwert"
+    answer: "Er wollte, dass seine Enkelin das Werk sieht, obwohl er es nicht verstand"
+    explain: "« Er verstand das Werk nicht, aber er wollte unbedingt, dass seine Enkelin es sieht »."

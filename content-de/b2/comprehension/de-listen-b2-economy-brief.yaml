@@ -1,0 +1,61 @@
+id: de-listen-b2-economy-brief
+level: b2
+skill: listening
+title: "Inflation, Schulden: Worüber reden wir eigentlich?"
+time_limit_seconds: 240
+audio_ref: b2/audio/de-listen-b2-economy-brief.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Wirtschaftskommentar. Bei uns ist der Ökonom Peter Hartmann. Herr Hartmann, die
+  Inflation geht endlich zurück. Sie geht zurück, aber der Schaden ist angerichtet.
+  Wenn die Zentralbank den Leitzins erhöht, um sie zu bremsen, bremst sie auch die
+  Investitionen und treibt die Wirtschaft manchmal in die Rezession. Eine bittere
+  Medizin. Und die Staatsschulden? Darüber wird schlecht geredet. Ein Defizit ist keine
+  moralische Verfehlung: Alles hängt davon ab, was es finanziert. Kredite für eine
+  nützliche Brücke sind etwas anderes als Kredite für ein Wahlversprechen. Das ist die
+  eigentliche Streitfrage hinter der Schuldenbremse. Und die Unternehmen? Die Lage ist
+  gemischt. Ein Konzern meldet einen Gewinn wie nie, eine ganze Branche einen Rückgang
+  beim Umsatz, und eine große Unternehmensgruppe kündigt Stellenabbau an. Insbesondere
+  die Herstellung von Autos leidet, während die Dienstleistung wächst. Der Anstieg einer
+  Aktie ist übrigens kein Bericht über die Produktqualität. Wer nur auf eine Kennzahl
+  schaut, sieht nicht, dass auch die Quote der Firmenpleiten steigt. Ein letztes Wort
+  zum Außenhandel? Der Freihandel hat die Preise gesenkt; die Rückkehr der Strafzölle
+  treibt sie wieder nach oben. Auf dem Weltmarkt hängt unser Export von Märkten ab, die
+  wir nicht kontrollieren, und der Anteil Chinas an unseren Importen ist hoch. Jeder
+  Mitgliedstaat der EU kämpft für sich; gleichwohl hilft nur eine gemeinsame Antwort.
+  Eine gezielte Subvention ist mehr wert als eine Rede über Souveränität.
+questions:
+  - id: de-listen-b2-economy-brief.q1
+    prompt: "Welche Nebenwirkung hat laut Herrn Hartmann eine Erhöhung des Leitzinses?"
+    options:
+      - "Sie lässt die Inflation weiter steigen"
+      - "Sie bremst die Investitionen und treibt die Wirtschaft manchmal in die Rezession"
+      - "Sie senkt die Staatsschulden"
+    answer: "Sie bremst die Investitionen und treibt die Wirtschaft manchmal in die Rezession"
+    explain: "« bremst sie auch die Investitionen und treibt die Wirtschaft manchmal in die Rezession »."
+  - id: de-listen-b2-economy-brief.q2
+    prompt: "Wie sollte man ein Defizit beurteilen?"
+    options:
+      - "Als moralische Verfehlung"
+      - "Nach seinem absoluten Betrag"
+      - "Danach, was es finanziert"
+    answer: "Danach, was es finanziert"
+    explain: "« Ein Defizit ist keine moralische Verfehlung: Alles hängt davon ab, was es finanziert »."
+  - id: de-listen-b2-economy-brief.q3
+    prompt: "Was sagt er über den Anstieg einer Aktie?"
+    options:
+      - "Er sagt nichts über die Produktqualität aus"
+      - "Er beweist, dass ein Konzern gute Produkte herstellt"
+      - "Er ist die wichtigste Kennzahl"
+    answer: "Er sagt nichts über die Produktqualität aus"
+    explain: "« Der Anstieg einer Aktie ist übrigens kein Bericht über die Produktqualität »."
+  - id: de-listen-b2-economy-brief.q4
+    prompt: "Was sagt er über den Außenhandel?"
+    options:
+      - "Strafzölle senken die Preise"
+      - "Der Freihandel hat die Preise gesenkt, die Strafzölle treiben sie wieder nach oben"
+      - "Der Export hängt nur von Deutschland selbst ab"
+    answer: "Der Freihandel hat die Preise gesenkt, die Strafzölle treiben sie wieder nach oben"
+    explain: "« Der Freihandel hat die Preise gesenkt; die Rückkehr der Strafzölle treibt sie wieder nach oben »."
