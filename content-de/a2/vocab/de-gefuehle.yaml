@@ -1,35 +1,41 @@
 - id: de_zufrieden
   de: "zufrieden"
+  ipa: tsuˈfʁiːdən
   en: "content, satisfied"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_traurig
   de: "traurig"
+  ipa: ˈtʁaʊʁɪç
   en: "sad"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_muede
   de: "müde"
+  ipa: ˈmyːdə
   en: "tired"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_gluecklich
   de: "glücklich"
+  ipa: ˈglʏklɪç
   en: "happy"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_wuetend
   de: "wütend"
+  ipa: ˈvyːtənt
   en: "angry"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_angst
   de: "die Angst"
+  ipa: diː aŋst
   en: "fear"
   gender: f
   pos: noun
@@ -37,72 +43,84 @@
 
 - id: de_moegen
   de: "mögen"
+  ipa: ˈmøːgən
   en: "to like"
   pos: verb
   tags: ["feelings"]
 
 - id: de_hassen
   de: "hassen"
+  ipa: ˈhasən
   en: "to hate"
   pos: verb
   tags: ["feelings"]
 
 - id: de_denken
   de: "denken"
+  ipa: ˈdɛŋkən
   en: "to think"
   pos: verb
   tags: ["feelings"]
 
 - id: de_hoffen
   de: "hoffen"
+  ipa: ˈhɔfən
   en: "to hope"
   pos: verb
   tags: ["feelings"]
 
 - id: de_besorgt
   de: "besorgt"
+  ipa: bəˈzɔʁkt
   en: "worried"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_ueberrascht
   de: "überrascht"
+  ipa: yːbɐˈʁaʃt
   en: "surprised"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_gelangweilt
   de: "gelangweilt"
+  ipa: gəˈlaŋvaɪlt
   en: "bored"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_stolz
   de: "stolz"
+  ipa: ʃtɔlts
   en: "proud"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_eifersuechtig
   de: "eifersüchtig"
+  ipa: ˈaɪfɐzʏçtɪç
   en: "jealous"
   pos: adjective
   tags: ["feelings"]
 
 - id: de_lachen
   de: "lachen"
+  ipa: ˈlaxən
   en: "to laugh"
   pos: verb
   tags: ["feelings"]
 
 - id: de_weinen
   de: "weinen"
+  ipa: ˈvaɪnən
   en: "to cry"
   pos: verb
   tags: ["feelings"]
 
 - id: de_laecheln
   de: "lächeln"
+  ipa: ˈlɛçəln
   en: "to smile"
   pos: verb
   tags: ["feelings"]

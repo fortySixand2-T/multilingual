@@ -1,11 +1,13 @@
 - id: de_kochen
   de: "kochen"
+  ipa: ˈkɔxən
   en: "to cook"
   pos: verb
   tags: ["cooking"]
 
 - id: de_rezept
   de: "das Rezept"
+  ipa: das ʁeˈtsɛpt
   en: "recipe"
   gender: n
   pos: noun
@@ -13,6 +15,7 @@
 
 - id: de_topf
   de: "der Topf"
+  ipa: deːɐ tɔpf
   en: "pot, saucepan"
   gender: m
   pos: noun
@@ -20,6 +23,7 @@
 
 - id: de_backofen
   de: "der Backofen"
+  ipa: deːɐ ˈbakoːfən
   en: "oven"
   gender: m
   pos: noun
@@ -27,6 +31,7 @@
 
 - id: de_schneidebrett
   de: "das Schneidebrett"
+  ipa: das ˈʃnaɪdəbʁɛt
   en: "chopping board"
   gender: n
   pos: noun
@@ -34,6 +39,7 @@
 
 - id: de_teller
   de: "der Teller"
+  ipa: deːɐ ˈtɛlɐ
   en: "plate"
   gender: m
   pos: noun
@@ -41,6 +47,7 @@
 
 - id: de_glas
   de: "das Glas"
+  ipa: das glaːs
   en: "glass"
   gender: n
   pos: noun
@@ -48,6 +55,7 @@
 
 - id: de_loeffel
   de: "der Löffel"
+  ipa: deːɐ ˈlœfəl
   en: "spoon"
   gender: m
   pos: noun
@@ -55,42 +63,49 @@
 
 - id: de_hinzufuegen
   de: "hinzufügen"
+  ipa: hɪnˈtsuːfyːgən
   en: "to add"
   pos: verb
   tags: ["cooking"]
 
 - id: de_mischen
   de: "mischen"
+  ipa: ˈmɪʃən
   en: "to mix"
   pos: verb
   tags: ["cooking"]
 
 - id: de_schneiden
   de: "schneiden"
+  ipa: ˈʃnaɪdən
   en: "to cut"
   pos: verb
   tags: ["cooking"]
 
 - id: de_schaelen
   de: "schälen"
+  ipa: ˈʃɛːlən
   en: "to peel"
   pos: verb
   tags: ["cooking"]
 
 - id: de_backen
   de: "backen"
+  ipa: ˈbakən
   en: "to bake"
   pos: verb
   tags: ["cooking"]
 
 - id: de_braten
   de: "braten"
+  ipa: ˈbʁaːtən
   en: "to fry, to roast"
   pos: verb
   tags: ["cooking"]
 
 - id: de_pfanne
   de: "die Pfanne"
+  ipa: diː ˈpfanə
   en: "frying pan"
   gender: f
   pos: noun
@@ -98,6 +113,7 @@
 
 - id: de_zutat
   de: "die Zutat"
+  ipa: diː ˈtsuːtaːt
   en: "ingredient"
   gender: f
   pos: noun
@@ -105,12 +121,14 @@
 
 - id: de_salzen
   de: "salzen"
+  ipa: ˈzaltsən
   en: "to salt"
   pos: verb
   tags: ["cooking"]
 
 - id: de_probieren
   de: "probieren"
+  ipa: pʁoˈbiːʁən
   en: "to taste, to try"
   pos: verb
   tags: ["cooking"]

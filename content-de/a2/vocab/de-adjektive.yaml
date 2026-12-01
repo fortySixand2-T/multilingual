@@ -1,53 +1,62 @@
 - id: de_sicher
   de: "sicher"
+  ipa: ˈzɪçɐ
   en: "sure; safe"
   pos: adjective
   tags: ["adjectives"]
 
 - id: de_gerecht
   de: "gerecht"
+  ipa: gəˈʁɛçt
   en: "fair, just"
   pos: adjective
   tags: ["adjectives"]
 
 - id: de_verrueckt
   de: "verrückt"
+  ipa: fɛɐˈʁʏkt
   en: "crazy"
   pos: adjective
   tags: ["adjectives"]
 
 - id: de_hart
   de: "hart"
+  ipa: haʁt
   en: "hard"
   pos: adjective
   tags: ["adjectives"]
 
 - id: de_bequem
   de: "bequem"
+  ipa: bəˈkveːm
   en: "comfortable"
   pos: adjective
   tags: ["adjectives"]
 
 - id: de_aehnlich
   de: "ähnlich"
+  ipa: ˈɛːnlɪç
   en: "similar"
   pos: adjective
   tags: ["adjectives"]
 
 - id: de_gleich
   de: "gleich"
+  ipa: glaɪç
   en: "the same, equal"
   pos: adjective
   tags: ["adjectives"]
 
 - id: de_beste
   de: "beste"
+  ipa: ˈbɛstə
   en: "best"
   pos: adjective
   tags: ["adjectives"]
 
 - id: de_niedrig
   de: "niedrig"
+  ipa: ˈniːdʁɪç
   en: "low"
   pos: adjective
   tags: ["adjectives"]

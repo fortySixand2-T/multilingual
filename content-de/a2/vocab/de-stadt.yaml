@@ -1,5 +1,6 @@
 - id: de_post
   de: "die Post"
+  ipa: diː pɔst
   en: "post office"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_rathaus
   de: "das Rathaus"
+  ipa: das ˈʁaːthaʊs
   en: "town hall"
   gender: n
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_bibliothek
   de: "die Bibliothek"
+  ipa: diː bibljoˈteːk
   en: "library"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_polizeiwache
   de: "die Polizeiwache"
+  ipa: diː poliˈtsaɪvaxə
   en: "police station"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_markt
   de: "der Markt"
+  ipa: deːɐ maʁkt
   en: "market"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_kirche
   de: "die Kirche"
+  ipa: diː ˈkɪʁçə
   en: "church"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_museum
   de: "das Museum"
+  ipa: das muˈzeːʊm
   en: "museum"
   gender: n
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_park
   de: "der Park"
+  ipa: deːɐ paʁk
   en: "park"
   gender: m
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_schule
   de: "die Schule"
+  ipa: diː ˈʃuːlə
   en: "school"
   gender: f
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_innenstadt
   de: "die Innenstadt"
+  ipa: diː ˈɪnənʃtat
   en: "city centre"
   gender: f
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_viertel
   de: "das Viertel"
+  ipa: das ˈfɪʁtəl
   en: "neighbourhood, quarter"
   gender: n
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_baeckerei
   de: "die Bäckerei"
+  ipa: diː bɛkəˈʁaɪ
   en: "bakery"
   gender: f
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_drogerie
   de: "die Drogerie"
+  ipa: diː dʁogəˈʁiː
   en: "chemist's (toiletries)"
   gender: f
   pos: noun

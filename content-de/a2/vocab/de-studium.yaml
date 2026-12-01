@@ -1,5 +1,6 @@
 - id: de_kurs
   de: "der Kurs"
+  ipa: deːɐ kʊʁs
   en: "course, class"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_note
   de: "die Note"
+  ipa: diː ˈnoːtə
   en: "grade, mark"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_zeugnis
   de: "das Zeugnis"
+  ipa: das ˈtsɔʏknɪs
   en: "school report"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_semester
   de: "das Semester"
+  ipa: das zeˈmɛstɐ
   en: "semester, term"
   gender: n
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_schulanfang
   de: "der Schulanfang"
+  ipa: deːɐ ˈʃuːlanfaŋ
   en: "start of the school year"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_mensa
   de: "die Mensa"
+  ipa: diː ˈmɛnza
   en: "canteen (school, university)"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_stundenplan
   de: "der Stundenplan"
+  ipa: deːɐ ˈʃtʊndənplaːn
   en: "timetable (school)"
   gender: m
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_stipendium
   de: "das Stipendium"
+  ipa: das ʃtiˈpɛndiʊm
   en: "scholarship"
   gender: n
   pos: noun
@@ -56,42 +64,49 @@
 
 - id: de_auswendig_lernen
   de: "auswendig lernen"
+  ipa: ˈaʊsvɛndɪç ˈlɛʁnən
   en: "to learn by heart"
   pos: verb
   tags: ["studies"]
 
 - id: de_wiederholen
   de: "wiederholen"
+  ipa: viːdɐˈhoːlən
   en: "to revise, to go over"
   pos: verb
   tags: ["studies"]
 
 - id: de_sitzen_bleiben
   de: "sitzen bleiben"
+  ipa: ˈzɪtsən ˈblaɪbən
   en: "to repeat a year"
   pos: verb
   tags: ["studies"]
 
 - id: de_bestehen
   de: "bestehen"
+  ipa: bəˈʃteːən
   en: "to pass (an exam)"
   pos: verb
   tags: ["studies"]
 
 - id: de_durchfallen
   de: "durchfallen"
+  ipa: ˈdʊʁçfalən
   en: "to fail (an exam)"
   pos: verb
   tags: ["studies"]
 
 - id: de_sich_anmelden
   de: "sich anmelden"
+  ipa: zɪç ˈanmɛldən
   en: "to enrol, to register"
   pos: verb
   tags: ["studies"]
 
 - id: de_referat
   de: "das Referat"
+  ipa: das ʁefeˈʁaːt
   en: "presentation (in class)"
   gender: n
   pos: noun
@@ -99,14 +114,17 @@
 
 - id: de_mitschueler
   de: "der Mitschüler"
+  ipa: deːɐ ˈmɪtʃyːlɐ
   en: "classmate"
   gender: mf
   fem: "die Mitschülerin"
+  fem_ipa: diː ˈmɪtʃyːləʁɪn
   pos: noun
   tags: ["studies"]
 
 - id: de_vorlesung
   de: "die Vorlesung"
+  ipa: diː ˈfoːɐleːzʊŋ
   en: "lecture"
   gender: f
   pos: noun
@@ -114,6 +132,7 @@
 
 - id: de_labor
   de: "das Labor"
+  ipa: das laˈboːɐ
   en: "lab"
   gender: n
   pos: noun
@@ -121,14 +140,17 @@
 
 - id: de_nachhilfelehrer
   de: "der Nachhilfelehrer"
+  ipa: deːɐ ˈnaːxhɪlfəleːʁɐ
   en: "tutor"
   gender: mf
   fem: "die Nachhilfelehrerin"
+  fem_ipa: diː ˈnaːxhɪlfəleːʁəʁɪn
   pos: noun
   tags: ["studies"]
 
 - id: de_schliessfach
   de: "das Schließfach"
+  ipa: das ˈʃliːsfax
   en: "locker"
   gender: n
   pos: noun

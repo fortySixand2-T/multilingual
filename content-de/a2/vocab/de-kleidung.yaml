@@ -1,5 +1,6 @@
 - id: de_kleidung
   de: "die Kleidung"
+  ipa: diː ˈklaɪdʊŋ
   en: "clothes, clothing"
   gender: f
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_mantel
   de: "der Mantel"
+  ipa: deːɐ ˈmantəl
   en: "coat"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_hemd
   de: "das Hemd"
+  ipa: das hɛmt
   en: "shirt"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_hose
   de: "die Hose"
+  ipa: diː ˈhoːzə
   en: "trousers"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_kleid
   de: "das Kleid"
+  ipa: das klaɪt
   en: "dress"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_schuh
   de: "der Schuh"
+  ipa: deːɐ ʃuː
   en: "shoe"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_rock
   de: "der Rock"
+  ipa: deːɐ ʁɔk
   en: "skirt"
   gender: m
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_jacke
   de: "die Jacke"
+  ipa: diː ˈjakə
   en: "jacket"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_hut
   de: "der Hut"
+  ipa: deːɐ huːt
   en: "hat"
   gender: m
   pos: noun
@@ -63,12 +72,14 @@
 
 - id: de_tragen
   de: "tragen"
+  ipa: ˈtʁaːgən
   en: "to wear; to carry"
   pos: verb
   tags: ["clothes"]
 
 - id: de_pullover
   de: "der Pullover"
+  ipa: deːɐ pʊˈloːvɐ
   en: "jumper, sweater"
   gender: m
   pos: noun
@@ -76,6 +87,7 @@
 
 - id: de_muetze
   de: "die Mütze"
+  ipa: diː ˈmʏtsə
   en: "woolly hat, cap"
   gender: f
   pos: noun
@@ -83,6 +95,7 @@
 
 - id: de_socke
   de: "die Socke"
+  ipa: diː ˈzɔkə
   en: "sock"
   gender: f
   pos: noun
@@ -90,6 +103,7 @@
 
 - id: de_handschuh
   de: "der Handschuh"
+  ipa: deːɐ ˈhantʃuː
   en: "glove"
   gender: m
   pos: noun
@@ -97,6 +111,7 @@
 
 - id: de_schal
   de: "der Schal"
+  ipa: deːɐ ʃaːl
   en: "scarf"
   gender: m
   pos: noun
@@ -104,6 +119,7 @@
 
 - id: de_guertel
   de: "der Gürtel"
+  ipa: deːɐ ˈgʏʁtəl
   en: "belt"
   gender: m
   pos: noun
@@ -111,6 +127,7 @@
 
 - id: de_krawatte
   de: "die Krawatte"
+  ipa: diː kʁaˈvatə
   en: "tie"
   gender: f
   pos: noun
@@ -118,6 +135,7 @@
 
 - id: de_farbe
   de: "die Farbe"
+  ipa: diː ˈfaʁbə
   en: "colour"
   gender: f
   pos: noun

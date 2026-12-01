@@ -1,5 +1,6 @@
 - id: de_unfall
   de: "der Unfall"
+  ipa: deːɐ ˈʊnfal
   en: "accident"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_krankenwagen
   de: "der Krankenwagen"
+  ipa: deːɐ ˈkʁaŋkənvaːgən
   en: "ambulance"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_verletzung
   de: "die Verletzung"
+  ipa: diː fɛɐˈlɛtsʊŋ
   en: "injury"
   gender: f
   pos: noun
@@ -21,12 +24,14 @@
 
 - id: de_verletzt
   de: "verletzt"
+  ipa: fɐˈlɛtst
   en: "injured"
   pos: adjective
   tags: ["emergencies"]
 
 - id: de_hilfe
   de: "die Hilfe"
+  ipa: diː ˈhɪlfə
   en: "help"
   gender: f
   pos: noun
@@ -34,6 +39,7 @@
 
 - id: de_polizei
   de: "die Polizei"
+  ipa: diː poliˈtsaɪ
   en: "police"
   gender: f
   pos: noun
@@ -41,14 +47,17 @@
 
 - id: de_dieb
   de: "der Dieb"
+  ipa: deːɐ diːp
   en: "thief"
   gender: mf
   fem: "die Diebin"
+  fem_ipa: diː ˈdiːbɪn
   pos: noun
   tags: ["emergencies"]
 
 - id: de_diebstahl
   de: "der Diebstahl"
+  ipa: deːɐ ˈdiːpʃtaːl
   en: "theft"
   gender: m
   pos: noun
@@ -56,6 +65,7 @@
 
 - id: de_brand
   de: "der Brand"
+  ipa: deːɐ bʁant
   en: "fire (blaze)"
   gender: m
   pos: noun
@@ -63,6 +73,7 @@
 
 - id: de_alarm
   de: "der Alarm"
+  ipa: deːɐ aˈlaʁm
   en: "alarm"
   gender: m
   pos: noun
@@ -70,6 +81,7 @@
 
 - id: de_gefahr
   de: "die Gefahr"
+  ipa: diː gəˈfaːɐ
   en: "danger"
   gender: f
   pos: noun
@@ -77,32 +89,38 @@
 
 - id: de_helfen
   de: "helfen"
+  ipa: ˈhɛlfən
   en: "to help"
   pos: verb
   tags: ["emergencies"]
 
 - id: de_rufen
   de: "rufen"
+  ipa: ˈʁuːfən
   en: "to call, to shout"
   pos: verb
   tags: ["emergencies"]
 
 - id: de_warnen
   de: "warnen"
+  ipa: ˈvaʁnən
   en: "to warn"
   pos: verb
   tags: ["emergencies"]
 
 - id: de_zeuge
   de: "der Zeuge"
+  ipa: deːɐ ˈtsɔʏgə
   en: "witness"
   gender: mf
   fem: "die Zeugin"
+  fem_ipa: diː ˈtsɔʏgɪn
   pos: noun
   tags: ["emergencies"]
 
 - id: de_anzeige
   de: "die Anzeige"
+  ipa: diː ˈantsaɪgə
   en: "police report, complaint"
   gender: f
   pos: noun
@@ -110,6 +128,7 @@
 
 - id: de_panne
   de: "die Panne"
+  ipa: diː ˈpanə
   en: "breakdown"
   gender: f
   pos: noun
@@ -117,6 +136,7 @@
 
 - id: de_abschleppdienst
   de: "der Abschleppdienst"
+  ipa: deːɐ ˈapʃlɛpdiːnst
   en: "towing service"
   gender: m
   pos: noun
@@ -124,6 +144,7 @@
 
 - id: de_erste_hilfe
   de: "die Erste Hilfe"
+  ipa: diː ˈeːɐstə ˈhɪlfə
   en: "first aid"
   gender: f
   pos: noun
@@ -131,6 +152,7 @@
 
 - id: de_feuerloescher
   de: "der Feuerlöscher"
+  ipa: deːɐ ˈfɔʏɐlœʃɐ
   en: "fire extinguisher"
   gender: m
   pos: noun

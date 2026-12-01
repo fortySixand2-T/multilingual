@@ -1,41 +1,48 @@
 - id: de_aufstehen
   de: "aufstehen"
+  ipa: ˈaʊfʃteːən
   en: "to get up"
   pos: verb
   tags: ["routine"]
 
 - id: de_sich_waschen
   de: "sich waschen"
+  ipa: zɪç ˈvaʃən
   en: "to wash (oneself)"
   pos: verb
   tags: ["routine"]
 
 - id: de_schlafen_gehen
   de: "schlafen gehen"
+  ipa: ˈʃlaːfən ˈgeːən
   en: "to go to bed"
   pos: verb
   tags: ["routine"]
 
 - id: de_aufwachen
   de: "aufwachen"
+  ipa: ˈaʊfvaxən
   en: "to wake up"
   pos: verb
   tags: ["routine"]
 
 - id: de_sich_anziehen
   de: "sich anziehen"
+  ipa: zɪç ˈantsiːən
   en: "to get dressed"
   pos: verb
   tags: ["routine"]
 
 - id: de_schlafen
   de: "schlafen"
+  ipa: ˈʃlaːfən
   en: "to sleep"
   pos: verb
   tags: ["routine"]
 
 - id: de_vormittag
   de: "der Vormittag"
+  ipa: deːɐ ˈfoːɐmɪtaːk
   en: "morning (before noon)"
   gender: m
   pos: noun
@@ -43,6 +50,7 @@
 
 - id: de_nachmittag
   de: "der Nachmittag"
+  ipa: deːɐ ˈnaːxmɪtaːk
   en: "afternoon"
   gender: m
   pos: noun
@@ -50,30 +58,35 @@
 
 - id: de_frueh
   de: "früh"
+  ipa: fʁyː
   en: "early"
   pos: adverb
   tags: ["routine"]
 
 - id: de_spaet
   de: "spät"
+  ipa: ʃpɛːt
   en: "late"
   pos: adverb
   tags: ["routine"]
 
 - id: de_zaehne_putzen
   de: "sich die Zähne putzen"
+  ipa: zɪç diː ˈtsɛːnə ˈpʊtsən
   en: "to brush one's teeth"
   pos: verb
   tags: ["routine"]
 
 - id: de_duschen
   de: "duschen"
+  ipa: ˈduːʃən
   en: "to shower"
   pos: verb
   tags: ["routine"]
 
 - id: de_fruehstueck
   de: "das Frühstück"
+  ipa: das ˈfʁyːʃtʏk
   en: "breakfast"
   gender: n
   pos: noun
@@ -81,6 +94,7 @@
 
 - id: de_mittagessen
   de: "das Mittagessen"
+  ipa: das ˈmɪtakɛsən
   en: "lunch"
   gender: n
   pos: noun
@@ -88,6 +102,7 @@
 
 - id: de_abendessen
   de: "das Abendessen"
+  ipa: das ˈaːbəntɛsən
   en: "dinner, supper"
   gender: n
   pos: noun
@@ -95,18 +110,21 @@
 
 - id: de_sich_ausruhen
   de: "sich ausruhen"
+  ipa: zɪç ˈaʊsʁuːən
   en: "to rest"
   pos: verb
   tags: ["routine"]
 
 - id: de_sich_beeilen
   de: "sich beeilen"
+  ipa: zɪç bəˈaɪlən
   en: "to hurry"
   pos: verb
   tags: ["routine"]
 
 - id: de_gewohnheit
   de: "die Gewohnheit"
+  ipa: diː gəˈvoːnhaɪt
   en: "habit"
   gender: f
   pos: noun

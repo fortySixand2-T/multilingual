@@ -1,5 +1,6 @@
 - id: de_computer
   de: "der Computer"
+  ipa: deːɐ kɔmˈpjuːtɐ
   en: "computer"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_handy
   de: "das Handy"
+  ipa: das ˈhɛndi
   en: "mobile phone"
   gender: n
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_internet
   de: "das Internet"
+  ipa: das ˈɪntɐnɛt
   en: "internet"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_e_mail
   de: "die E-Mail"
+  ipa: diː ˈiːmeːl
   en: "email"
   gender: f
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_webseite
   de: "die Webseite"
+  ipa: diː ˈvɛpzaɪtə
   en: "website"
   gender: f
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_passwort
   de: "das Passwort"
+  ipa: das ˈpasvɔʁt
   en: "password"
   gender: n
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_bildschirm
   de: "der Bildschirm"
+  ipa: deːɐ ˈbɪltʃɪʁm
   en: "screen"
   gender: m
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_tastatur
   de: "die Tastatur"
+  ipa: diː tastaˈtuːɐ
   en: "keyboard"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_maus
   de: "die Maus"
+  ipa: diː maʊs
   en: "mouse"
   gender: f
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_datei
   de: "die Datei"
+  ipa: diː daˈtaɪ
   en: "file"
   gender: f
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_netzwerk
   de: "das Netzwerk"
+  ipa: das ˈnɛtsvɛʁk
   en: "network"
   gender: n
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_app
   de: "die App"
+  ipa: diː ɛp
   en: "app"
   gender: f
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_herunterladen
   de: "herunterladen"
+  ipa: hɛˈʁʊntɐlaːdən
   en: "to download"
   pos: verb
   tags: ["tech"]

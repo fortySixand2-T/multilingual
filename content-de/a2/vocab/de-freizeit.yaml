@@ -1,5 +1,6 @@
 - id: de_hobby
   de: "das Hobby"
+  ipa: das ˈhɔbi
   en: "hobby"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_sport
   de: "der Sport"
+  ipa: deːɐ ʃpɔʁt
   en: "sport"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_musik
   de: "die Musik"
+  ipa: diː muˈziːk
   en: "music"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_film
   de: "der Film"
+  ipa: deːɐ fɪlm
   en: "film"
   gender: m
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_buch
   de: "das Buch"
+  ipa: das buːx
   en: "book"
   gender: n
   pos: noun
@@ -35,30 +40,35 @@
 
 - id: de_spielen
   de: "spielen"
+  ipa: ˈʃpiːlən
   en: "to play"
   pos: verb
   tags: ["hobbies"]
 
 - id: de_schwimmen
   de: "schwimmen"
+  ipa: ˈʃvɪmən
   en: "to swim"
   pos: verb
   tags: ["hobbies"]
 
 - id: de_tanzen
   de: "tanzen"
+  ipa: ˈtantsən
   en: "to dance"
   pos: verb
   tags: ["hobbies"]
 
 - id: de_singen
   de: "singen"
+  ipa: ˈzɪŋən
   en: "to sing"
   pos: verb
   tags: ["hobbies"]
 
 - id: de_spaziergang
   de: "der Spaziergang"
+  ipa: deːɐ ʃpaˈtsiːɐgaŋ
   en: "walk, stroll"
   gender: m
   pos: noun
@@ -66,30 +76,35 @@
 
 - id: de_malen
   de: "malen"
+  ipa: ˈmaːlən
   en: "to paint"
   pos: verb
   tags: ["hobbies"]
 
 - id: de_zeichnen
   de: "zeichnen"
+  ipa: ˈtsaɪçnən
   en: "to draw"
   pos: verb
   tags: ["hobbies"]
 
 - id: de_reisen
   de: "reisen"
+  ipa: ˈʁaɪzən
   en: "to travel"
   pos: verb
   tags: ["hobbies"]
 
 - id: de_gaertnern
   de: "gärtnern"
+  ipa: ˈgɛʁtnɐn
   en: "to garden"
   pos: verb
   tags: ["hobbies"]
 
 - id: de_fotografie
   de: "die Fotografie"
+  ipa: diː fotogʁaˈfiː
   en: "photography"
   gender: f
   pos: noun
@@ -97,6 +112,7 @@
 
 - id: de_brettspiel
   de: "das Brettspiel"
+  ipa: das ˈbʁɛtʃpiːl
   en: "board game"
   gender: n
   pos: noun
@@ -104,6 +120,7 @@
 
 - id: de_mannschaft
   de: "die Mannschaft"
+  ipa: diː ˈmanʃaft
   en: "team"
   gender: f
   pos: noun
@@ -111,6 +128,7 @@
 
 - id: de_konzert
   de: "das Konzert"
+  ipa: das kɔnˈtsɛɐt
   en: "concert"
   gender: n
   pos: noun

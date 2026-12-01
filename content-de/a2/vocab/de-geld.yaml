@@ -1,5 +1,6 @@
 - id: de_portemonnaie
   de: "das Portemonnaie"
+  ipa: das pɔʁtmoˈneː
   en: "wallet, purse"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_muenze
   de: "die Münze"
+  ipa: diː ˈmʏntsə
   en: "coin"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_konto
   de: "das Konto"
+  ipa: das ˈkɔnto
   en: "bank account"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_schalter
   de: "der Schalter"
+  ipa: deːɐ ˈʃaltɐ
   en: "counter (bank, post office)"
   gender: m
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_geldautomat
   de: "der Geldautomat"
+  ipa: deːɐ ˈgɛltaʊtomaːt
   en: "cash machine, ATM"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_bankkarte
   de: "die Bankkarte"
+  ipa: diː ˈbaŋkkaʁtə
   en: "bank card"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_ueberweisung
   de: "die Überweisung"
+  ipa: diː yːbɐˈvaɪzʊŋ
   en: "bank transfer"
   gender: f
   pos: noun
@@ -49,36 +56,42 @@
 
 - id: de_kosten
   de: "kosten"
+  ipa: ˈkɔstən
   en: "to cost"
   pos: verb
   tags: ["money"]
 
 - id: de_ausgeben
   de: "ausgeben"
+  ipa: ˈaʊsgeːbən
   en: "to spend"
   pos: verb
   tags: ["money"]
 
 - id: de_sparen
   de: "sparen"
+  ipa: ˈʃpaːʁən
   en: "to save (money)"
   pos: verb
   tags: ["money"]
 
 - id: de_leihen
   de: "leihen"
+  ipa: ˈlaɪən
   en: "to lend; to borrow"
   pos: verb
   tags: ["money"]
 
 - id: de_zurueckzahlen
   de: "zurückzahlen"
+  ipa: tsuˈʁʏktsaːlən
   en: "to pay back"
   pos: verb
   tags: ["money"]
 
 - id: de_steuer
   de: "die Steuer"
+  ipa: diː ˈʃtɔʏɐ
   en: "tax"
   gender: f
   pos: noun
@@ -86,6 +99,7 @@
 
 - id: de_gebuehr
   de: "die Gebühr"
+  ipa: diː gəˈbyːɐ
   en: "fee, charge"
   gender: f
   pos: noun
@@ -93,6 +107,7 @@
 
 - id: de_rabatt
   de: "der Rabatt"
+  ipa: deːɐ ʁaˈbat
   en: "discount"
   gender: m
   pos: noun
@@ -100,6 +115,7 @@
 
 - id: de_versicherung
   de: "die Versicherung"
+  ipa: diː fɛɐˈzɪçəʁʊŋ
   en: "insurance"
   gender: f
   pos: noun
@@ -107,6 +123,7 @@
 
 - id: de_bargeld
   de: "das Bargeld"
+  ipa: das ˈbaːɐgɛlt
   en: "cash"
   gender: n
   pos: noun
@@ -114,18 +131,21 @@
 
 - id: de_schulden
   de: "die Schulden"
+  ipa: diː ˈʃʊldən
   en: "debts (plural only)"
   pos: noun
   tags: ["money"]
 
 - id: de_reich
   de: "reich"
+  ipa: ʁaɪç
   en: "rich"
   pos: adjective
   tags: ["money"]
 
 - id: de_arm
   de: "arm"
+  ipa: aʁm
   en: "poor"
   pos: adjective
   tags: ["money"]

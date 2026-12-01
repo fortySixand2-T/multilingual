@@ -1,5 +1,6 @@
 - id: de_berg
   de: "der Berg"
+  ipa: deːɐ bɛʁk
   en: "mountain"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_fluss
   de: "der Fluss"
+  ipa: deːɐ flʊs
   en: "river"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_see
   de: "der See"
+  ipa: deːɐ zeː
   en: "lake"
   gender: m
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_meer
   de: "das Meer"
+  ipa: das meːɐ
   en: "sea"
   gender: n
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_wald
   de: "der Wald"
+  ipa: deːɐ valt
   en: "forest, woods"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_baum
   de: "der Baum"
+  ipa: deːɐ baʊm
   en: "tree"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_blume
   de: "die Blume"
+  ipa: diː ˈbluːmə
   en: "flower"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_gras
   de: "das Gras"
+  ipa: das gʁaːs
   en: "grass"
   gender: n
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_ast
   de: "der Ast"
+  ipa: deːɐ ast
   en: "branch"
   gender: m
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_insel
   de: "die Insel"
+  ipa: diː ˈɪnzəl
   en: "island"
   gender: f
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_huegel
   de: "der Hügel"
+  ipa: deːɐ ˈhyːgəl
   en: "hill"
   gender: m
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_feld
   de: "das Feld"
+  ipa: das fɛlt
   en: "field"
   gender: n
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_sand
   de: "der Sand"
+  ipa: deːɐ zant
   en: "sand"
   gender: m
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_stein
   de: "der Stein"
+  ipa: deːɐ ʃtaɪn
   en: "stone"
   gender: m
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_stern
   de: "der Stern"
+  ipa: deːɐ ʃtɛʁn
   en: "star"
   gender: m
   pos: noun
@@ -105,6 +120,7 @@
 
 - id: de_mond
   de: "der Mond"
+  ipa: deːɐ moːnt
   en: "moon"
   gender: m
   pos: noun
@@ -112,6 +128,7 @@
 
 - id: de_wanderweg
   de: "der Wanderweg"
+  ipa: deːɐ ˈvandɐveːk
   en: "hiking trail"
   gender: m
   pos: noun
@@ -119,6 +136,7 @@
 
 - id: de_wanderung
   de: "die Wanderung"
+  ipa: diː ˈvandəʁʊŋ
   en: "hike"
   gender: f
   pos: noun
@@ -126,6 +144,7 @@
 
 - id: de_land
   de: "das Land"
+  ipa: das lant
   en: "countryside; country"
   gender: n
   pos: noun
@@ -133,6 +152,7 @@
 
 - id: de_tal
   de: "das Tal"
+  ipa: das taːl
   en: "valley"
   gender: n
   pos: noun

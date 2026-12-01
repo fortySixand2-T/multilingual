@@ -1,5 +1,6 @@
 - id: de_haus
   de: "das Haus"
+  ipa: das haʊs
   en: "house"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_wohnung
   de: "die Wohnung"
+  ipa: diː ˈvoːnʊŋ
   en: "flat, apartment"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_zimmer
   de: "das Zimmer"
+  ipa: das ˈtsɪmɐ
   en: "room"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_wohnzimmer
   de: "das Wohnzimmer"
+  ipa: das ˈvoːntsɪmɐ
   en: "living room"
   gender: n
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_badezimmer
   de: "das Badezimmer"
+  ipa: das ˈbaːdətsɪmɐ
   en: "bathroom"
   gender: n
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_garten
   de: "der Garten"
+  ipa: deːɐ ˈgaʁtən
   en: "garden"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_tuer
   de: "die Tür"
+  ipa: diː tyːɐ
   en: "door"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_fenster
   de: "das Fenster"
+  ipa: das ˈfɛnstɐ
   en: "window"
   gender: n
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_miete
   de: "die Miete"
+  ipa: diː ˈmiːtə
   en: "rent"
   gender: f
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_moebelstueck
   de: "das Möbelstück"
+  ipa: das ˈmøːbəlʃtʏk
   en: "piece of furniture"
   gender: n
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_kueche
   de: "die Küche"
+  ipa: diː ˈkʏçə
   en: "kitchen"
   gender: f
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_treppe
   de: "die Treppe"
+  ipa: diː ˈtʁɛpə
   en: "stairs"
   gender: f
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_dach
   de: "das Dach"
+  ipa: das dax
   en: "roof"
   gender: n
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_wand
   de: "die Wand"
+  ipa: diː vant
   en: "wall"
   gender: f
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_schluessel
   de: "der Schlüssel"
+  ipa: deːɐ ˈʃlʏsəl
   en: "key"
   gender: m
   pos: noun
@@ -105,6 +120,7 @@
 
 - id: de_bett
   de: "das Bett"
+  ipa: das bɛt
   en: "bed"
   gender: n
   pos: noun
@@ -112,6 +128,7 @@
 
 - id: de_sofa
   de: "das Sofa"
+  ipa: das ˈzoːfa
   en: "sofa"
   gender: n
   pos: noun
@@ -119,6 +136,7 @@
 
 - id: de_stockwerk
   de: "das Stockwerk"
+  ipa: das ˈʃtɔkvɛʁk
   en: "floor, storey"
   gender: n
   pos: noun

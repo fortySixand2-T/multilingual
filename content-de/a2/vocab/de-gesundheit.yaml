@@ -1,5 +1,6 @@
 - id: de_gesundheit
   de: "die Gesundheit"
+  ipa: diː gəˈzʊnthaɪt
   en: "health"
   gender: f
   pos: noun
@@ -7,20 +8,24 @@
 
 - id: de_hausarzt
   de: "der Hausarzt"
+  ipa: deːɐ ˈhaʊsaʁtst
   en: "family doctor"
   gender: mf
   fem: "die Hausärztin"
+  fem_ipa: diː ˈhaʊsɛʁtstɪn
   pos: noun
   tags: ["health"]
 
 - id: de_krank
   de: "krank"
+  ipa: kʁaŋk
   en: "sick, ill"
   pos: adjective
   tags: ["health"]
 
 - id: de_kopf
   de: "der Kopf"
+  ipa: deːɐ kɔpf
   en: "head"
   gender: m
   pos: noun
@@ -28,6 +33,7 @@
 
 - id: de_bauch
   de: "der Bauch"
+  ipa: deːɐ baʊx
   en: "belly, tummy"
   gender: m
   pos: noun
@@ -35,6 +41,7 @@
 
 - id: de_hand
   de: "die Hand"
+  ipa: diː hant
   en: "hand"
   gender: f
   pos: noun
@@ -42,6 +49,7 @@
 
 - id: de_bein
   de: "das Bein"
+  ipa: das baɪn
   en: "leg"
   gender: n
   pos: noun
@@ -49,6 +57,7 @@
 
 - id: de_medikament
   de: "das Medikament"
+  ipa: das medikaˈmɛnt
   en: "medicine, medication"
   gender: n
   pos: noun
@@ -56,6 +65,7 @@
 
 - id: de_termin
   de: "der Termin"
+  ipa: deːɐ tɛʁˈmiːn
   en: "appointment"
   gender: m
   pos: noun
@@ -63,12 +73,14 @@
 
 - id: de_wehtun
   de: "wehtun"
+  ipa: ˈveːtuːn
   en: "to hurt"
   pos: verb
   tags: ["health"]
 
 - id: de_fieber
   de: "das Fieber"
+  ipa: das ˈfiːbɐ
   en: "fever"
   gender: n
   pos: noun
@@ -76,6 +88,7 @@
 
 - id: de_erkaeltung
   de: "die Erkältung"
+  ipa: diː ɛʁˈkɛltʊŋ
   en: "a cold"
   gender: f
   pos: noun
@@ -83,6 +96,7 @@
 
 - id: de_husten
   de: "der Husten"
+  ipa: deːɐ ˈhuːstən
   en: "cough"
   gender: m
   pos: noun
@@ -90,6 +104,7 @@
 
 - id: de_apotheke
   de: "die Apotheke"
+  ipa: diː apoˈteːkə
   en: "pharmacy"
   gender: f
   pos: noun
@@ -97,6 +112,7 @@
 
 - id: de_rezept_arzt
   de: "das Rezept"
+  ipa: das ʁeˈtsɛpt
   en: "prescription"
   gender: n
   pos: noun
@@ -104,6 +120,7 @@
 
 - id: de_ruecken
   de: "der Rücken"
+  ipa: deːɐ ˈʁʏkən
   en: "back"
   gender: m
   pos: noun
@@ -111,6 +128,7 @@
 
 - id: de_arm_koerper
   de: "der Arm"
+  ipa: deːɐ aʁm
   en: "arm"
   gender: m
   pos: noun
@@ -118,6 +136,7 @@
 
 - id: de_fuss
   de: "der Fuß"
+  ipa: deːɐ fuːs
   en: "foot"
   gender: m
   pos: noun
@@ -125,12 +144,14 @@
 
 - id: de_halsschmerzen
   de: "die Halsschmerzen"
+  ipa: diː ˈhalsʃmɛɐtsən
   en: "sore throat (plural only)"
   pos: noun
   tags: ["health"]
 
 - id: de_magen
   de: "der Magen"
+  ipa: deːɐ ˈmaːgən
   en: "stomach"
   gender: m
   pos: noun
@@ -138,6 +159,7 @@
 
 - id: de_lunge
   de: "die Lunge"
+  ipa: diː ˈlʊŋə
   en: "lung"
   gender: f
   pos: noun
@@ -145,6 +167,7 @@
 
 - id: de_knoechel
   de: "der Knöchel"
+  ipa: deːɐ ˈknœçəl
   en: "ankle"
   gender: m
   pos: noun
@@ -152,6 +175,7 @@
 
 - id: de_handgelenk
   de: "das Handgelenk"
+  ipa: das ˈhantgəlɛŋk
   en: "wrist"
   gender: n
   pos: noun
@@ -159,6 +183,7 @@
 
 - id: de_zeh
   de: "der Zeh"
+  ipa: deːɐ tseː
   en: "toe"
   gender: m
   pos: noun
@@ -166,6 +191,7 @@
 
 - id: de_grippe
   de: "die Grippe"
+  ipa: diː ˈgʁɪpə
   en: "flu"
   gender: f
   pos: noun
@@ -173,6 +199,7 @@
 
 - id: de_migraene
   de: "die Migräne"
+  ipa: diː miˈgʁɛːnə
   en: "migraine"
   gender: f
   pos: noun
@@ -180,30 +207,35 @@
 
 - id: de_sich_uebergeben
   de: "sich übergeben"
+  ipa: zɪç yːbɐˈgeːbən
   en: "to vomit"
   pos: verb
   tags: ["health"]
 
 - id: de_husten_verb
   de: "husten"
+  ipa: ˈhuːstən
   en: "to cough"
   pos: verb
   tags: ["health"]
 
 - id: de_niesen
   de: "niesen"
+  ipa: ˈniːzən
   en: "to sneeze"
   pos: verb
   tags: ["health"]
 
 - id: de_bluten
   de: "bluten"
+  ipa: ˈbluːtən
   en: "to bleed"
   pos: verb
   tags: ["health"]
 
 - id: de_pflaster
   de: "das Pflaster"
+  ipa: das ˈpflastɐ
   en: "plaster, bandage"
   gender: n
   pos: noun
@@ -211,6 +243,7 @@
 
 - id: de_hustensaft
   de: "der Hustensaft"
+  ipa: deːɐ ˈhuːstənzaft
   en: "cough syrup"
   gender: m
   pos: noun
@@ -218,6 +251,7 @@
 
 - id: de_tablette
   de: "die Tablette"
+  ipa: diː taˈblɛtə
   en: "tablet, pill"
   gender: f
   pos: noun
@@ -225,6 +259,7 @@
 
 - id: de_spritze
   de: "die Spritze"
+  ipa: diː ˈʃpʁɪtsə
   en: "injection, shot"
   gender: f
   pos: noun
@@ -232,6 +267,7 @@
 
 - id: de_thermometer
   de: "das Thermometer"
+  ipa: das tɛʁmoˈmeːtɐ
   en: "thermometer"
   gender: n
   pos: noun
