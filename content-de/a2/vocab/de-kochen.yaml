@@ -1,0 +1,116 @@
+- id: de_kochen
+  de: "kochen"
+  en: "to cook"
+  pos: verb
+  tags: ["cooking"]
+
+- id: de_rezept
+  de: "das Rezept"
+  en: "recipe"
+  gender: n
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_topf
+  de: "der Topf"
+  en: "pot, saucepan"
+  gender: m
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_backofen
+  de: "der Backofen"
+  en: "oven"
+  gender: m
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_schneidebrett
+  de: "das Schneidebrett"
+  en: "chopping board"
+  gender: n
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_teller
+  de: "der Teller"
+  en: "plate"
+  gender: m
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_glas
+  de: "das Glas"
+  en: "glass"
+  gender: n
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_loeffel
+  de: "der Löffel"
+  en: "spoon"
+  gender: m
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_hinzufuegen
+  de: "hinzufügen"
+  en: "to add"
+  pos: verb
+  tags: ["cooking"]
+
+- id: de_mischen
+  de: "mischen"
+  en: "to mix"
+  pos: verb
+  tags: ["cooking"]
+
+- id: de_schneiden
+  de: "schneiden"
+  en: "to cut"
+  pos: verb
+  tags: ["cooking"]
+
+- id: de_schaelen
+  de: "schälen"
+  en: "to peel"
+  pos: verb
+  tags: ["cooking"]
+
+- id: de_backen
+  de: "backen"
+  en: "to bake"
+  pos: verb
+  tags: ["cooking"]
+
+- id: de_braten
+  de: "braten"
+  en: "to fry, to roast"
+  pos: verb
+  tags: ["cooking"]
+
+- id: de_pfanne
+  de: "die Pfanne"
+  en: "frying pan"
+  gender: f
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_zutat
+  de: "die Zutat"
+  en: "ingredient"
+  gender: f
+  pos: noun
+  tags: ["cooking"]
+
+- id: de_salzen
+  de: "salzen"
+  en: "to salt"
+  pos: verb
+  tags: ["cooking"]
+
+- id: de_probieren
+  de: "probieren"
+  en: "to taste, to try"
+  pos: verb
+  tags: ["cooking"]

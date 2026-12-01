@@ -1,0 +1,135 @@
+- id: de_kurs
+  de: "der Kurs"
+  en: "course, class"
+  gender: m
+  pos: noun
+  tags: ["studies"]
+
+- id: de_note
+  de: "die Note"
+  en: "grade, mark"
+  gender: f
+  pos: noun
+  tags: ["studies"]
+
+- id: de_zeugnis
+  de: "das Zeugnis"
+  en: "school report"
+  gender: n
+  pos: noun
+  tags: ["studies"]
+
+- id: de_semester
+  de: "das Semester"
+  en: "semester, term"
+  gender: n
+  pos: noun
+  tags: ["studies"]
+
+- id: de_schulanfang
+  de: "der Schulanfang"
+  en: "start of the school year"
+  gender: m
+  pos: noun
+  tags: ["studies"]
+
+- id: de_mensa
+  de: "die Mensa"
+  en: "canteen (school, university)"
+  gender: f
+  pos: noun
+  tags: ["studies"]
+
+- id: de_stundenplan
+  de: "der Stundenplan"
+  en: "timetable (school)"
+  gender: m
+  pos: noun
+  tags: ["studies"]
+
+- id: de_stipendium
+  de: "das Stipendium"
+  en: "scholarship"
+  gender: n
+  pos: noun
+  tags: ["studies"]
+
+- id: de_auswendig_lernen
+  de: "auswendig lernen"
+  en: "to learn by heart"
+  pos: verb
+  tags: ["studies"]
+
+- id: de_wiederholen
+  de: "wiederholen"
+  en: "to revise, to go over"
+  pos: verb
+  tags: ["studies"]
+
+- id: de_sitzen_bleiben
+  de: "sitzen bleiben"
+  en: "to repeat a year"
+  pos: verb
+  tags: ["studies"]
+
+- id: de_bestehen
+  de: "bestehen"
+  en: "to pass (an exam)"
+  pos: verb
+  tags: ["studies"]
+
+- id: de_durchfallen
+  de: "durchfallen"
+  en: "to fail (an exam)"
+  pos: verb
+  tags: ["studies"]
+
+- id: de_sich_anmelden
+  de: "sich anmelden"
+  en: "to enrol, to register"
+  pos: verb
+  tags: ["studies"]
+
+- id: de_referat
+  de: "das Referat"
+  en: "presentation (in class)"
+  gender: n
+  pos: noun
+  tags: ["studies"]
+
+- id: de_mitschueler
+  de: "der Mitschüler"
+  en: "classmate"
+  gender: mf
+  fem: "die Mitschülerin"
+  pos: noun
+  tags: ["studies"]
+
+- id: de_vorlesung
+  de: "die Vorlesung"
+  en: "lecture"
+  gender: f
+  pos: noun
+  tags: ["studies"]
+
+- id: de_labor
+  de: "das Labor"
+  en: "lab"
+  gender: n
+  pos: noun
+  tags: ["studies"]
+
+- id: de_nachhilfelehrer
+  de: "der Nachhilfelehrer"
+  en: "tutor"
+  gender: mf
+  fem: "die Nachhilfelehrerin"
+  pos: noun
+  tags: ["studies"]
+
+- id: de_schliessfach
+  de: "das Schließfach"
+  en: "locker"
+  gender: n
+  pos: noun
+  tags: ["studies"]

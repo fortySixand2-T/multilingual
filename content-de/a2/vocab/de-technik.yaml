@@ -1,0 +1,89 @@
+- id: de_computer
+  de: "der Computer"
+  en: "computer"
+  gender: m
+  pos: noun
+  tags: ["tech"]
+
+- id: de_handy
+  de: "das Handy"
+  en: "mobile phone"
+  gender: n
+  pos: noun
+  tags: ["tech"]
+
+- id: de_internet
+  de: "das Internet"
+  en: "internet"
+  gender: n
+  pos: noun
+  tags: ["tech"]
+
+- id: de_e_mail
+  de: "die E-Mail"
+  en: "email"
+  gender: f
+  pos: noun
+  tags: ["tech"]
+
+- id: de_webseite
+  de: "die Webseite"
+  en: "website"
+  gender: f
+  pos: noun
+  tags: ["tech"]
+
+- id: de_passwort
+  de: "das Passwort"
+  en: "password"
+  gender: n
+  pos: noun
+  tags: ["tech"]
+
+- id: de_bildschirm
+  de: "der Bildschirm"
+  en: "screen"
+  gender: m
+  pos: noun
+  tags: ["tech"]
+
+- id: de_tastatur
+  de: "die Tastatur"
+  en: "keyboard"
+  gender: f
+  pos: noun
+  tags: ["tech"]
+
+- id: de_maus
+  de: "die Maus"
+  en: "mouse"
+  gender: f
+  pos: noun
+  tags: ["tech"]
+
+- id: de_datei
+  de: "die Datei"
+  en: "file"
+  gender: f
+  pos: noun
+  tags: ["tech"]
+
+- id: de_netzwerk
+  de: "das Netzwerk"
+  en: "network"
+  gender: n
+  pos: noun
+  tags: ["tech"]
+
+- id: de_app
+  de: "die App"
+  en: "app"
+  gender: f
+  pos: noun
+  tags: ["tech"]
+
+- id: de_herunterladen
+  de: "herunterladen"
+  en: "to download"
+  pos: verb
+  tags: ["tech"]

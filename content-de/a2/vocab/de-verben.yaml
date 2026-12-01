@@ -1,0 +1,233 @@
+- id: de_zurueckkommen
+  de: "zurückkommen"
+  en: "to come back"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_umziehen
+  de: "umziehen"
+  en: "to move (house)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_fallen
+  de: "fallen"
+  en: "to fall"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_werden
+  de: "werden"
+  en: "to become"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sterben
+  de: "sterben"
+  en: "to die"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_folgen
+  de: "folgen"
+  en: "to follow"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_passieren
+  de: "passieren"
+  en: "to happen"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_fliegen
+  de: "fliegen"
+  en: "to fly"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verlassen
+  de: "verlassen"
+  en: "to leave (a place, a person)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zurueckgeben
+  de: "zurückgeben"
+  en: "to give back"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_schicken
+  de: "schicken"
+  en: "to send"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_schenken
+  de: "schenken"
+  en: "to give (as a present)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bringen
+  de: "bringen"
+  en: "to bring"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bekommen
+  de: "bekommen"
+  en: "to receive, to get"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zeigen
+  de: "zeigen"
+  en: "to show"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_stellen
+  de: "stellen"
+  en: "to put (upright)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_lassen
+  de: "lassen"
+  en: "to leave; to let"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_behalten
+  de: "behalten"
+  en: "to keep"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_wegwerfen
+  de: "wegwerfen"
+  en: "to throw away"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verkaufen
+  de: "verkaufen"
+  en: "to sell"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_brauchen
+  de: "brauchen"
+  en: "to need"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_scheinen
+  de: "scheinen"
+  en: "to seem; to shine"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_gefallen
+  de: "gefallen"
+  en: "to please (das gefällt mir = I like it)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_glauben
+  de: "glauben"
+  en: "to believe"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zaehlen
+  de: "zählen"
+  en: "to count"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_merken
+  de: "merken"
+  en: "to notice"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_leben_verb
+  de: "leben"
+  en: "to live"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_aendern
+  de: "ändern"
+  en: "to change"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_vorbereiten
+  de: "vorbereiten"
+  en: "to prepare"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_setzen
+  de: "sich setzen"
+  en: "to sit down"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_bewegen
+  de: "sich bewegen"
+  en: "to move"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_schieben
+  de: "schieben"
+  en: "to push"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_beruehren
+  de: "berühren"
+  en: "to touch"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_abbiegen
+  de: "abbiegen"
+  en: "to turn (left, right)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verstecken
+  de: "verstecken"
+  en: "to hide"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_servieren
+  de: "servieren"
+  en: "to serve"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_weitermachen
+  de: "weitermachen"
+  en: "to carry on"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_wiederfinden
+  de: "wiederfinden"
+  en: "to find again"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_treffen
+  de: "treffen"
+  en: "to meet"
+  pos: verb
+  tags: ["verbs"]

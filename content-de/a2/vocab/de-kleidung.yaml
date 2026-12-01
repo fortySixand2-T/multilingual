@@ -1,0 +1,124 @@
+- id: de_kleidung
+  de: "die Kleidung"
+  en: "clothes, clothing"
+  gender: f
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_mantel
+  de: "der Mantel"
+  en: "coat"
+  gender: m
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_hemd
+  de: "das Hemd"
+  en: "shirt"
+  gender: n
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_hose
+  de: "die Hose"
+  en: "trousers"
+  gender: f
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_kleid
+  de: "das Kleid"
+  en: "dress"
+  gender: n
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_schuh
+  de: "der Schuh"
+  en: "shoe"
+  gender: m
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_rock
+  de: "der Rock"
+  en: "skirt"
+  gender: m
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_jacke
+  de: "die Jacke"
+  en: "jacket"
+  gender: f
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_hut
+  de: "der Hut"
+  en: "hat"
+  gender: m
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_tragen
+  de: "tragen"
+  en: "to wear; to carry"
+  pos: verb
+  tags: ["clothes"]
+
+- id: de_pullover
+  de: "der Pullover"
+  en: "jumper, sweater"
+  gender: m
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_muetze
+  de: "die Mütze"
+  en: "woolly hat, cap"
+  gender: f
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_socke
+  de: "die Socke"
+  en: "sock"
+  gender: f
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_handschuh
+  de: "der Handschuh"
+  en: "glove"
+  gender: m
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_schal
+  de: "der Schal"
+  en: "scarf"
+  gender: m
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_guertel
+  de: "der Gürtel"
+  en: "belt"
+  gender: m
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_krawatte
+  de: "die Krawatte"
+  en: "tie"
+  gender: f
+  pos: noun
+  tags: ["clothes"]
+
+- id: de_farbe
+  de: "die Farbe"
+  en: "colour"
+  gender: f
+  pos: noun
+  tags: ["clothes"]

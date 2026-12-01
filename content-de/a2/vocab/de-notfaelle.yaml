@@ -1,0 +1,137 @@
+- id: de_unfall
+  de: "der Unfall"
+  en: "accident"
+  gender: m
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_krankenwagen
+  de: "der Krankenwagen"
+  en: "ambulance"
+  gender: m
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_verletzung
+  de: "die Verletzung"
+  en: "injury"
+  gender: f
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_verletzt
+  de: "verletzt"
+  en: "injured"
+  pos: adjective
+  tags: ["emergencies"]
+
+- id: de_hilfe
+  de: "die Hilfe"
+  en: "help"
+  gender: f
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_polizei
+  de: "die Polizei"
+  en: "police"
+  gender: f
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_dieb
+  de: "der Dieb"
+  en: "thief"
+  gender: mf
+  fem: "die Diebin"
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_diebstahl
+  de: "der Diebstahl"
+  en: "theft"
+  gender: m
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_brand
+  de: "der Brand"
+  en: "fire (blaze)"
+  gender: m
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_alarm
+  de: "der Alarm"
+  en: "alarm"
+  gender: m
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_gefahr
+  de: "die Gefahr"
+  en: "danger"
+  gender: f
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_helfen
+  de: "helfen"
+  en: "to help"
+  pos: verb
+  tags: ["emergencies"]
+
+- id: de_rufen
+  de: "rufen"
+  en: "to call, to shout"
+  pos: verb
+  tags: ["emergencies"]
+
+- id: de_warnen
+  de: "warnen"
+  en: "to warn"
+  pos: verb
+  tags: ["emergencies"]
+
+- id: de_zeuge
+  de: "der Zeuge"
+  en: "witness"
+  gender: mf
+  fem: "die Zeugin"
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_anzeige
+  de: "die Anzeige"
+  en: "police report, complaint"
+  gender: f
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_panne
+  de: "die Panne"
+  en: "breakdown"
+  gender: f
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_abschleppdienst
+  de: "der Abschleppdienst"
+  en: "towing service"
+  gender: m
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_erste_hilfe
+  de: "die Erste Hilfe"
+  en: "first aid"
+  gender: f
+  pos: noun
+  tags: ["emergencies"]
+
+- id: de_feuerloescher
+  de: "der Feuerlöscher"
+  en: "fire extinguisher"
+  gender: m
+  pos: noun
+  tags: ["emergencies"]

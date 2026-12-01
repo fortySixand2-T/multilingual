@@ -1,0 +1,140 @@
+- id: de_fussball
+  de: "der Fußball"
+  en: "football, soccer"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_eishockey
+  de: "das Eishockey"
+  en: "ice hockey"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_basketball
+  de: "der Basketball"
+  en: "basketball"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_tennis
+  de: "das Tennis"
+  en: "tennis"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_schwimmen_sport
+  de: "das Schwimmen"
+  en: "swimming"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_joggen
+  de: "das Joggen"
+  en: "jogging, running"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_skifahren
+  de: "das Skifahren"
+  en: "skiing"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_schlittschuh
+  de: "der Schlittschuh"
+  en: "ice skate"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_eisbahn
+  de: "die Eisbahn"
+  en: "ice rink"
+  gender: f
+  pos: noun
+  tags: ["sports"]
+
+- id: de_spiel
+  de: "das Spiel"
+  en: "game, match"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_training
+  de: "das Training"
+  en: "training"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_trainer
+  de: "der Trainer"
+  en: "coach"
+  gender: mf
+  fem: "die Trainerin"
+  pos: noun
+  tags: ["sports"]
+
+- id: de_spieler
+  de: "der Spieler"
+  en: "player"
+  gender: mf
+  fem: "die Spielerin"
+  pos: noun
+  tags: ["sports"]
+
+- id: de_ball
+  de: "der Ball"
+  en: "ball"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_schlaeger
+  de: "der Schläger"
+  en: "racket, bat"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_verlieren
+  de: "verlieren"
+  en: "to lose"
+  pos: verb
+  tags: ["sports"]
+
+- id: de_aufwaermen
+  de: "das Aufwärmen"
+  en: "warm-up"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_turnen
+  de: "das Turnen"
+  en: "gymnastics"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_marathon
+  de: "der Marathon"
+  en: "marathon"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_spielfeld
+  de: "das Spielfeld"
+  en: "pitch, playing field"
+  gender: n
+  pos: noun
+  tags: ["sports"]

@@ -1,0 +1,117 @@
+- id: de_hobby
+  de: "das Hobby"
+  en: "hobby"
+  gender: n
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_sport
+  de: "der Sport"
+  en: "sport"
+  gender: m
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_musik
+  de: "die Musik"
+  en: "music"
+  gender: f
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_film
+  de: "der Film"
+  en: "film"
+  gender: m
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_buch
+  de: "das Buch"
+  en: "book"
+  gender: n
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_spielen
+  de: "spielen"
+  en: "to play"
+  pos: verb
+  tags: ["hobbies"]
+
+- id: de_schwimmen
+  de: "schwimmen"
+  en: "to swim"
+  pos: verb
+  tags: ["hobbies"]
+
+- id: de_tanzen
+  de: "tanzen"
+  en: "to dance"
+  pos: verb
+  tags: ["hobbies"]
+
+- id: de_singen
+  de: "singen"
+  en: "to sing"
+  pos: verb
+  tags: ["hobbies"]
+
+- id: de_spaziergang
+  de: "der Spaziergang"
+  en: "walk, stroll"
+  gender: m
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_malen
+  de: "malen"
+  en: "to paint"
+  pos: verb
+  tags: ["hobbies"]
+
+- id: de_zeichnen
+  de: "zeichnen"
+  en: "to draw"
+  pos: verb
+  tags: ["hobbies"]
+
+- id: de_reisen
+  de: "reisen"
+  en: "to travel"
+  pos: verb
+  tags: ["hobbies"]
+
+- id: de_gaertnern
+  de: "gärtnern"
+  en: "to garden"
+  pos: verb
+  tags: ["hobbies"]
+
+- id: de_fotografie
+  de: "die Fotografie"
+  en: "photography"
+  gender: f
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_brettspiel
+  de: "das Brettspiel"
+  en: "board game"
+  gender: n
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_mannschaft
+  de: "die Mannschaft"
+  en: "team"
+  gender: f
+  pos: noun
+  tags: ["hobbies"]
+
+- id: de_konzert
+  de: "das Konzert"
+  en: "concert"
+  gender: n
+  pos: noun
+  tags: ["hobbies"]

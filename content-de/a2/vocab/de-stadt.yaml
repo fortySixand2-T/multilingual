@@ -1,0 +1,90 @@
+- id: de_post
+  de: "die Post"
+  en: "post office"
+  gender: f
+  pos: noun
+  tags: ["services"]
+
+- id: de_rathaus
+  de: "das Rathaus"
+  en: "town hall"
+  gender: n
+  pos: noun
+  tags: ["services"]
+
+- id: de_bibliothek
+  de: "die Bibliothek"
+  en: "library"
+  gender: f
+  pos: noun
+  tags: ["services"]
+
+- id: de_polizeiwache
+  de: "die Polizeiwache"
+  en: "police station"
+  gender: f
+  pos: noun
+  tags: ["services"]
+
+- id: de_markt
+  de: "der Markt"
+  en: "market"
+  gender: m
+  pos: noun
+  tags: ["services"]
+
+- id: de_kirche
+  de: "die Kirche"
+  en: "church"
+  gender: f
+  pos: noun
+  tags: ["services"]
+
+- id: de_museum
+  de: "das Museum"
+  en: "museum"
+  gender: n
+  pos: noun
+  tags: ["services"]
+
+- id: de_park
+  de: "der Park"
+  en: "park"
+  gender: m
+  pos: noun
+  tags: ["services"]
+
+- id: de_schule
+  de: "die Schule"
+  en: "school"
+  gender: f
+  pos: noun
+  tags: ["services"]
+
+- id: de_innenstadt
+  de: "die Innenstadt"
+  en: "city centre"
+  gender: f
+  pos: noun
+  tags: ["services"]
+
+- id: de_viertel
+  de: "das Viertel"
+  en: "neighbourhood, quarter"
+  gender: n
+  pos: noun
+  tags: ["services"]
+
+- id: de_baeckerei
+  de: "die Bäckerei"
+  en: "bakery"
+  gender: f
+  pos: noun
+  tags: ["services"]
+
+- id: de_drogerie
+  de: "die Drogerie"
+  en: "chemist's (toiletries)"
+  gender: f
+  pos: noun
+  tags: ["services"]

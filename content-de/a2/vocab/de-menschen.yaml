@@ -1,0 +1,125 @@
+- id: de_schlank
+  de: "schlank"
+  en: "slim"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_dick
+  de: "dick"
+  en: "fat, thick"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_glatze
+  de: "die Glatze"
+  en: "bald head"
+  gender: f
+  pos: noun
+  tags: ["people"]
+
+- id: de_bart
+  de: "der Bart"
+  en: "beard"
+  gender: m
+  pos: noun
+  tags: ["people"]
+
+- id: de_brille
+  de: "die Brille"
+  en: "glasses"
+  gender: f
+  pos: noun
+  tags: ["people"]
+
+- id: de_nett
+  de: "nett"
+  en: "kind, nice"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_hoeflich
+  de: "höflich"
+  en: "polite"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_schuechtern
+  de: "schüchtern"
+  en: "shy"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_gespraechig
+  de: "gesprächig"
+  en: "talkative"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_lustig
+  de: "lustig"
+  en: "funny"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_ernst
+  de: "ernst"
+  en: "serious"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_faul
+  de: "faul"
+  en: "lazy"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_mutig
+  de: "mutig"
+  en: "brave"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_grosszuegig
+  de: "großzügig"
+  en: "generous"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_ehrlich
+  de: "ehrlich"
+  en: "honest"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_geduldig
+  de: "geduldig"
+  en: "patient"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_neugierig
+  de: "neugierig"
+  en: "curious"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_freundlich
+  de: "freundlich"
+  en: "friendly"
+  pos: adjective
+  tags: ["people"]
+
+- id: de_freund
+  de: "der Freund"
+  en: "friend; boyfriend"
+  gender: mf
+  fem: "die Freundin"
+  pos: noun
+  tags: ["people"]
+
+- id: de_kumpel
+  de: "der Kumpel"
+  en: "buddy, mate"
+  gender: m
+  pos: noun
+  tags: ["people"]

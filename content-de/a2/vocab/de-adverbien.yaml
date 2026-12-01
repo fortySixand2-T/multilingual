@@ -1,0 +1,59 @@
+- id: de_seit
+  de: "seit"
+  en: "since; for (time)"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_also
+  de: "also"
+  en: "so, therefore"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_so
+  de: "so"
+  en: "so; as (so … wie = as … as)"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_sogar
+  de: "sogar"
+  en: "even"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_deshalb
+  de: "deshalb"
+  en: "that's why, therefore"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_weniger
+  de: "weniger"
+  en: "less"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_lieber
+  de: "lieber"
+  en: "rather (preferably)"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_woanders
+  de: "woanders"
+  en: "elsewhere"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_unterwegs
+  de: "unterwegs"
+  en: "on the way, out and about"
+  pos: adverb
+  tags: ["adverbs"]
+
+- id: de_ungefaehr
+  de: "ungefähr"
+  en: "about, approximately"
+  pos: adverb
+  tags: ["adverbs"]

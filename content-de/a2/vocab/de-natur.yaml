@@ -1,0 +1,139 @@
+- id: de_berg
+  de: "der Berg"
+  en: "mountain"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_fluss
+  de: "der Fluss"
+  en: "river"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_see
+  de: "der See"
+  en: "lake"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_meer
+  de: "das Meer"
+  en: "sea"
+  gender: n
+  pos: noun
+  tags: ["nature"]
+
+- id: de_wald
+  de: "der Wald"
+  en: "forest, woods"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_baum
+  de: "der Baum"
+  en: "tree"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_blume
+  de: "die Blume"
+  en: "flower"
+  gender: f
+  pos: noun
+  tags: ["nature"]
+
+- id: de_gras
+  de: "das Gras"
+  en: "grass"
+  gender: n
+  pos: noun
+  tags: ["nature"]
+
+- id: de_ast
+  de: "der Ast"
+  en: "branch"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_insel
+  de: "die Insel"
+  en: "island"
+  gender: f
+  pos: noun
+  tags: ["nature"]
+
+- id: de_huegel
+  de: "der Hügel"
+  en: "hill"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_feld
+  de: "das Feld"
+  en: "field"
+  gender: n
+  pos: noun
+  tags: ["nature"]
+
+- id: de_sand
+  de: "der Sand"
+  en: "sand"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_stein
+  de: "der Stein"
+  en: "stone"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_stern
+  de: "der Stern"
+  en: "star"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_mond
+  de: "der Mond"
+  en: "moon"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_wanderweg
+  de: "der Wanderweg"
+  en: "hiking trail"
+  gender: m
+  pos: noun
+  tags: ["nature"]
+
+- id: de_wanderung
+  de: "die Wanderung"
+  en: "hike"
+  gender: f
+  pos: noun
+  tags: ["nature"]
+
+- id: de_land
+  de: "das Land"
+  en: "countryside; country"
+  gender: n
+  pos: noun
+  tags: ["nature"]
+
+- id: de_tal
+  de: "das Tal"
+  en: "valley"
+  gender: n
+  pos: noun
+  tags: ["nature"]

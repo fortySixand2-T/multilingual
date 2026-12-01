@@ -1,0 +1,137 @@
+- id: de_schreien
+  de: "schreien"
+  en: "to shout, to scream"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_kaputtmachen
+  de: "kaputtmachen"
+  en: "to break"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ueberqueren
+  de: "überqueren"
+  en: "to cross"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_kuessen
+  de: "küssen"
+  en: "to kiss"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_umarmen
+  de: "umarmen"
+  en: "to hug"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_traeumen
+  de: "träumen"
+  en: "to dream"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ueben
+  de: "üben"
+  en: "to practise"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_vorstellen
+  de: "vorstellen"
+  en: "to introduce"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_stehlen
+  de: "stehlen"
+  en: "to steal"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_mitnehmen
+  de: "mitnehmen"
+  en: "to take along"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_abholen
+  de: "abholen"
+  en: "to pick up, to collect"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zurueckbringen
+  de: "zurückbringen"
+  en: "to bring back"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_ausziehen
+  de: "ausziehen"
+  en: "to take off (clothes)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_halten
+  de: "halten"
+  en: "to hold; to stop"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_loslassen
+  de: "loslassen"
+  en: "to let go"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_druecken
+  de: "drücken"
+  en: "to press, to squeeze"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_rutschen
+  de: "rutschen"
+  en: "to slip, to slide"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_freuen
+  de: "sich freuen"
+  en: "to be glad"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_sorgen_machen
+  de: "sich Sorgen machen"
+  en: "to worry"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_verlieben
+  de: "sich verlieben"
+  en: "to fall in love"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_interessieren
+  de: "sich interessieren für"
+  en: "to be interested in"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_erinnern
+  de: "sich erinnern an"
+  en: "to remember"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_streiten
+  de: "sich streiten"
+  en: "to argue, to quarrel"
+  pos: verb
+  tags: ["verbs"]

@@ -1,0 +1,131 @@
+- id: de_portemonnaie
+  de: "das Portemonnaie"
+  en: "wallet, purse"
+  gender: n
+  pos: noun
+  tags: ["money"]
+
+- id: de_muenze
+  de: "die Münze"
+  en: "coin"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_konto
+  de: "das Konto"
+  en: "bank account"
+  gender: n
+  pos: noun
+  tags: ["money"]
+
+- id: de_schalter
+  de: "der Schalter"
+  en: "counter (bank, post office)"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_geldautomat
+  de: "der Geldautomat"
+  en: "cash machine, ATM"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_bankkarte
+  de: "die Bankkarte"
+  en: "bank card"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_ueberweisung
+  de: "die Überweisung"
+  en: "bank transfer"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_kosten
+  de: "kosten"
+  en: "to cost"
+  pos: verb
+  tags: ["money"]
+
+- id: de_ausgeben
+  de: "ausgeben"
+  en: "to spend"
+  pos: verb
+  tags: ["money"]
+
+- id: de_sparen
+  de: "sparen"
+  en: "to save (money)"
+  pos: verb
+  tags: ["money"]
+
+- id: de_leihen
+  de: "leihen"
+  en: "to lend; to borrow"
+  pos: verb
+  tags: ["money"]
+
+- id: de_zurueckzahlen
+  de: "zurückzahlen"
+  en: "to pay back"
+  pos: verb
+  tags: ["money"]
+
+- id: de_steuer
+  de: "die Steuer"
+  en: "tax"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_gebuehr
+  de: "die Gebühr"
+  en: "fee, charge"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_rabatt
+  de: "der Rabatt"
+  en: "discount"
+  gender: m
+  pos: noun
+  tags: ["money"]
+
+- id: de_versicherung
+  de: "die Versicherung"
+  en: "insurance"
+  gender: f
+  pos: noun
+  tags: ["money"]
+
+- id: de_bargeld
+  de: "das Bargeld"
+  en: "cash"
+  gender: n
+  pos: noun
+  tags: ["money"]
+
+- id: de_schulden
+  de: "die Schulden"
+  en: "debts (plural only)"
+  pos: noun
+  tags: ["money"]
+
+- id: de_reich
+  de: "reich"
+  en: "rich"
+  pos: adjective
+  tags: ["money"]
+
+- id: de_arm
+  de: "arm"
+  en: "poor"
+  pos: adjective
+  tags: ["money"]

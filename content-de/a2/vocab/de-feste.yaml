@@ -1,0 +1,133 @@
+- id: de_fest
+  de: "das Fest"
+  en: "party, festival"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_geburtstag
+  de: "der Geburtstag"
+  en: "birthday"
+  gender: m
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_geschenk
+  de: "das Geschenk"
+  en: "present, gift"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_einladung
+  de: "die Einladung"
+  en: "invitation"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_weihnachten
+  de: "Weihnachten"
+  en: "Christmas"
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_ostern
+  de: "Ostern"
+  en: "Easter"
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_silvester
+  de: "Silvester"
+  en: "New Year's Eve"
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_valentinstag
+  de: "der Valentinstag"
+  en: "Valentine's Day"
+  gender: m
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_erntedankfest
+  de: "das Erntedankfest"
+  en: "harvest festival, Thanksgiving"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_karneval
+  de: "der Karneval"
+  en: "carnival"
+  gender: m
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_hochzeit
+  de: "die Hochzeit"
+  en: "wedding"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_taufe
+  de: "die Taufe"
+  en: "christening"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_feuerwerk
+  de: "das Feuerwerk"
+  en: "fireworks"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_dekoration
+  de: "die Dekoration"
+  en: "decoration"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_kerze
+  de: "die Kerze"
+  en: "candle"
+  gender: f
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_wuenschen
+  de: "wünschen"
+  en: "to wish"
+  pos: verb
+  tags: ["celebrations"]
+
+- id: de_feiern
+  de: "feiern"
+  en: "to celebrate"
+  pos: verb
+  tags: ["celebrations"]
+
+- id: de_einladen
+  de: "einladen"
+  en: "to invite"
+  pos: verb
+  tags: ["celebrations"]
+
+- id: de_festumzug
+  de: "der Festumzug"
+  en: "parade"
+  gender: m
+  pos: noun
+  tags: ["celebrations"]
+
+- id: de_kostuem
+  de: "das Kostüm"
+  en: "costume"
+  gender: n
+  pos: noun
+  tags: ["celebrations"]

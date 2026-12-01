@@ -1,0 +1,53 @@
+- id: de_sicher
+  de: "sicher"
+  en: "sure; safe"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_gerecht
+  de: "gerecht"
+  en: "fair, just"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_verrueckt
+  de: "verrückt"
+  en: "crazy"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_hart
+  de: "hart"
+  en: "hard"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_bequem
+  de: "bequem"
+  en: "comfortable"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_aehnlich
+  de: "ähnlich"
+  en: "similar"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_gleich
+  de: "gleich"
+  en: "the same, equal"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_beste
+  de: "beste"
+  en: "best"
+  pos: adjective
+  tags: ["adjectives"]
+
+- id: de_niedrig
+  de: "niedrig"
+  en: "low"
+  pos: adjective
+  tags: ["adjectives"]

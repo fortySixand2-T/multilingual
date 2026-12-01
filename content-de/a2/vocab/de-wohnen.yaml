@@ -1,0 +1,125 @@
+- id: de_haus
+  de: "das Haus"
+  en: "house"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_wohnung
+  de: "die Wohnung"
+  en: "flat, apartment"
+  gender: f
+  pos: noun
+  tags: ["home"]
+
+- id: de_zimmer
+  de: "das Zimmer"
+  en: "room"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_wohnzimmer
+  de: "das Wohnzimmer"
+  en: "living room"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_badezimmer
+  de: "das Badezimmer"
+  en: "bathroom"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_garten
+  de: "der Garten"
+  en: "garden"
+  gender: m
+  pos: noun
+  tags: ["home"]
+
+- id: de_tuer
+  de: "die Tür"
+  en: "door"
+  gender: f
+  pos: noun
+  tags: ["home"]
+
+- id: de_fenster
+  de: "das Fenster"
+  en: "window"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_miete
+  de: "die Miete"
+  en: "rent"
+  gender: f
+  pos: noun
+  tags: ["home"]
+
+- id: de_moebelstueck
+  de: "das Möbelstück"
+  en: "piece of furniture"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_kueche
+  de: "die Küche"
+  en: "kitchen"
+  gender: f
+  pos: noun
+  tags: ["home"]
+
+- id: de_treppe
+  de: "die Treppe"
+  en: "stairs"
+  gender: f
+  pos: noun
+  tags: ["home"]
+
+- id: de_dach
+  de: "das Dach"
+  en: "roof"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_wand
+  de: "die Wand"
+  en: "wall"
+  gender: f
+  pos: noun
+  tags: ["home"]
+
+- id: de_schluessel
+  de: "der Schlüssel"
+  en: "key"
+  gender: m
+  pos: noun
+  tags: ["home"]
+
+- id: de_bett
+  de: "das Bett"
+  en: "bed"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_sofa
+  de: "das Sofa"
+  en: "sofa"
+  gender: n
+  pos: noun
+  tags: ["home"]
+
+- id: de_stockwerk
+  de: "das Stockwerk"
+  en: "floor, storey"
+  gender: n
+  pos: noun
+  tags: ["home"]

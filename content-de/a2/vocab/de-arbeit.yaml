@@ -1,0 +1,244 @@
+- id: de_arbeit
+  de: "die Arbeit"
+  en: "work"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_buero
+  de: "das Büro"
+  en: "office"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_kollege
+  de: "der Kollege"
+  en: "colleague"
+  gender: mf
+  fem: "die Kollegin"
+  pos: noun
+  tags: ["work"]
+
+- id: de_besprechung
+  de: "die Besprechung"
+  en: "meeting"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_chef
+  de: "der Chef"
+  en: "boss"
+  gender: mf
+  fem: "die Chefin"
+  pos: noun
+  tags: ["work"]
+
+- id: de_firma
+  de: "die Firma"
+  en: "company, firm"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_gehalt
+  de: "das Gehalt"
+  en: "salary"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_stelle
+  de: "die Stelle"
+  en: "job, position"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeit_suchen
+  de: "Arbeit suchen"
+  en: "to look for work"
+  pos: phrase
+  tags: ["work"]
+
+- id: de_verdienen
+  de: "verdienen"
+  en: "to earn"
+  pos: verb
+  tags: ["work"]
+
+- id: de_vorstellungsgespraech
+  de: "das Vorstellungsgespräch"
+  en: "job interview"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_vertrag
+  de: "der Vertrag"
+  en: "contract"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_erfahrung
+  de: "die Erfahrung"
+  en: "experience"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_faehigkeit
+  de: "die Fähigkeit"
+  en: "skill, ability"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_karriere
+  de: "die Karriere"
+  en: "career"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_abschluss
+  de: "der Abschluss"
+  en: "degree, qualification"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_praktikum
+  de: "das Praktikum"
+  en: "internship"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitslosigkeit
+  de: "die Arbeitslosigkeit"
+  en: "unemployment"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_lebenslauf
+  de: "der Lebenslauf"
+  en: "CV, résumé"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_mitarbeiter
+  de: "der Mitarbeiter"
+  en: "employee"
+  gender: mf
+  fem: "die Mitarbeiterin"
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitgeber
+  de: "der Arbeitgeber"
+  en: "employer"
+  gender: mf
+  fem: "die Arbeitgeberin"
+  pos: noun
+  tags: ["work"]
+
+- id: de_aufgabe
+  de: "die Aufgabe"
+  en: "task"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_mittagspause
+  de: "die Mittagspause"
+  en: "lunch break"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_krankschreibung
+  de: "die Krankschreibung"
+  en: "sick note, sick leave"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_mindestlohn
+  de: "der Mindestlohn"
+  en: "minimum wage"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_lohn
+  de: "der Lohn"
+  en: "wage, pay"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_vollzeit
+  de: "die Vollzeit"
+  en: "full time"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_teilzeit
+  de: "die Teilzeit"
+  en: "part time"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_schicht
+  de: "die Schicht"
+  en: "shift (work)"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_sich_bewerben
+  de: "sich bewerben"
+  en: "to apply (for a job)"
+  pos: verb
+  tags: ["work"]
+
+- id: de_einstellen
+  de: "einstellen"
+  en: "to hire, to take on"
+  pos: verb
+  tags: ["work"]
+
+- id: de_kuendigen
+  de: "kündigen"
+  en: "to quit, to give notice"
+  pos: verb
+  tags: ["work"]
+
+- id: de_teamleiter
+  de: "der Teamleiter"
+  en: "team leader"
+  gender: mf
+  fem: "die Teamleiterin"
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitssicherheit
+  de: "die Arbeitssicherheit"
+  en: "workplace safety"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_werkzeug
+  de: "das Werkzeug"
+  en: "tool"
+  gender: n
+  pos: noun
+  tags: ["work"]

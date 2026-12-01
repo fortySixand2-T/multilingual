@@ -1,0 +1,239 @@
+- id: de_bus
+  de: "der Bus"
+  en: "bus"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_u_bahn
+  de: "die U-Bahn"
+  en: "underground, subway"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_auto
+  de: "das Auto"
+  en: "car"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_fahrrad
+  de: "das Fahrrad"
+  en: "bicycle"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_flugzeug
+  de: "das Flugzeug"
+  en: "plane"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_fahrkarte
+  de: "die Fahrkarte"
+  en: "ticket"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_s_bahn
+  de: "die S-Bahn"
+  en: "suburban train"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_haltestelle
+  de: "die Haltestelle"
+  en: "stop (bus, tram)"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_fahren
+  de: "fahren"
+  en: "to drive, to go (by vehicle)"
+  pos: verb
+  tags: ["transport"]
+
+- id: de_verkehr
+  de: "der Verkehr"
+  en: "traffic"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_zug
+  de: "der Zug"
+  en: "train"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_taxi
+  de: "das Taxi"
+  en: "taxi"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_schiff
+  de: "das Schiff"
+  en: "ship, boat"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_bahnsteig
+  de: "der Bahnsteig"
+  en: "platform"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_fahrplan
+  de: "der Fahrplan"
+  en: "timetable"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_verspaetung
+  de: "die Verspätung"
+  en: "delay"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_benzin
+  de: "das Benzin"
+  en: "petrol, fuel"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_fuehrerschein
+  de: "der Führerschein"
+  en: "driving licence"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_strassenbahn
+  de: "die Straßenbahn"
+  en: "tram"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_lastwagen
+  de: "der Lastwagen"
+  en: "lorry, truck"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_motorrad
+  de: "das Motorrad"
+  en: "motorbike"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_sitz
+  de: "der Sitz"
+  en: "seat"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_kofferraum
+  de: "der Kofferraum"
+  en: "boot (of a car)"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_motor
+  de: "der Motor"
+  en: "engine"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_bremse
+  de: "die Bremse"
+  en: "brake"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_lenkrad
+  de: "das Lenkrad"
+  en: "steering wheel"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_scheinwerfer
+  de: "der Scheinwerfer"
+  en: "headlight"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_rad
+  de: "das Rad"
+  en: "wheel"
+  gender: n
+  pos: noun
+  tags: ["transport"]
+
+- id: de_tank
+  de: "der Tank"
+  en: "tank (fuel)"
+  gender: m
+  pos: noun
+  tags: ["transport"]
+
+- id: de_rueckfahrkarte
+  de: "die Rückfahrkarte"
+  en: "return ticket"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_einfache_fahrt
+  de: "die einfache Fahrt"
+  en: "single (one-way) journey"
+  gender: f
+  pos: noun
+  tags: ["transport"]
+
+- id: de_entwerten
+  de: "entwerten"
+  en: "to validate (a ticket)"
+  pos: verb
+  tags: ["transport"]
+
+- id: de_einsteigen
+  de: "einsteigen"
+  en: "to get on, to board"
+  pos: verb
+  tags: ["transport"]
+
+- id: de_aussteigen
+  de: "aussteigen"
+  en: "to get off"
+  pos: verb
+  tags: ["transport"]
+
+- id: de_verpassen
+  de: "verpassen"
+  en: "to miss (a bus, a train)"
+  pos: verb
+  tags: ["transport"]

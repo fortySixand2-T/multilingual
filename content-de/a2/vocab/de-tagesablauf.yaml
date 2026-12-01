@@ -1,0 +1,113 @@
+- id: de_aufstehen
+  de: "aufstehen"
+  en: "to get up"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_sich_waschen
+  de: "sich waschen"
+  en: "to wash (oneself)"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_schlafen_gehen
+  de: "schlafen gehen"
+  en: "to go to bed"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_aufwachen
+  de: "aufwachen"
+  en: "to wake up"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_sich_anziehen
+  de: "sich anziehen"
+  en: "to get dressed"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_schlafen
+  de: "schlafen"
+  en: "to sleep"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_vormittag
+  de: "der Vormittag"
+  en: "morning (before noon)"
+  gender: m
+  pos: noun
+  tags: ["routine"]
+
+- id: de_nachmittag
+  de: "der Nachmittag"
+  en: "afternoon"
+  gender: m
+  pos: noun
+  tags: ["routine"]
+
+- id: de_frueh
+  de: "früh"
+  en: "early"
+  pos: adverb
+  tags: ["routine"]
+
+- id: de_spaet
+  de: "spät"
+  en: "late"
+  pos: adverb
+  tags: ["routine"]
+
+- id: de_zaehne_putzen
+  de: "sich die Zähne putzen"
+  en: "to brush one's teeth"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_duschen
+  de: "duschen"
+  en: "to shower"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_fruehstueck
+  de: "das Frühstück"
+  en: "breakfast"
+  gender: n
+  pos: noun
+  tags: ["routine"]
+
+- id: de_mittagessen
+  de: "das Mittagessen"
+  en: "lunch"
+  gender: n
+  pos: noun
+  tags: ["routine"]
+
+- id: de_abendessen
+  de: "das Abendessen"
+  en: "dinner, supper"
+  gender: n
+  pos: noun
+  tags: ["routine"]
+
+- id: de_sich_ausruhen
+  de: "sich ausruhen"
+  en: "to rest"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_sich_beeilen
+  de: "sich beeilen"
+  en: "to hurry"
+  pos: verb
+  tags: ["routine"]
+
+- id: de_gewohnheit
+  de: "die Gewohnheit"
+  en: "habit"
+  gender: f
+  pos: noun
+  tags: ["routine"]

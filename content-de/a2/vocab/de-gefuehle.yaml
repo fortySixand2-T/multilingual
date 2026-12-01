@@ -1,0 +1,108 @@
+- id: de_zufrieden
+  de: "zufrieden"
+  en: "content, satisfied"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_traurig
+  de: "traurig"
+  en: "sad"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_muede
+  de: "müde"
+  en: "tired"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_gluecklich
+  de: "glücklich"
+  en: "happy"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_wuetend
+  de: "wütend"
+  en: "angry"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_angst
+  de: "die Angst"
+  en: "fear"
+  gender: f
+  pos: noun
+  tags: ["feelings"]
+
+- id: de_moegen
+  de: "mögen"
+  en: "to like"
+  pos: verb
+  tags: ["feelings"]
+
+- id: de_hassen
+  de: "hassen"
+  en: "to hate"
+  pos: verb
+  tags: ["feelings"]
+
+- id: de_denken
+  de: "denken"
+  en: "to think"
+  pos: verb
+  tags: ["feelings"]
+
+- id: de_hoffen
+  de: "hoffen"
+  en: "to hope"
+  pos: verb
+  tags: ["feelings"]
+
+- id: de_besorgt
+  de: "besorgt"
+  en: "worried"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_ueberrascht
+  de: "überrascht"
+  en: "surprised"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_gelangweilt
+  de: "gelangweilt"
+  en: "bored"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_stolz
+  de: "stolz"
+  en: "proud"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_eifersuechtig
+  de: "eifersüchtig"
+  en: "jealous"
+  pos: adjective
+  tags: ["feelings"]
+
+- id: de_lachen
+  de: "lachen"
+  en: "to laugh"
+  pos: verb
+  tags: ["feelings"]
+
+- id: de_weinen
+  de: "weinen"
+  en: "to cry"
+  pos: verb
+  tags: ["feelings"]
+
+- id: de_laecheln
+  de: "lächeln"
+  en: "to smile"
+  pos: verb
+  tags: ["feelings"]
