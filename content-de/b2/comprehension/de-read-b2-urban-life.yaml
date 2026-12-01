@@ -1,0 +1,74 @@
+id: de-read-b2-urban-life
+level: b2
+skill: reading
+title: "Wie wird die Stadt von morgen aussehen?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Wer in München, Hamburg oder Frankfurt eine Wohnung sucht, braucht Geduld und ein
+  gutes Einkommen. Die Mieten in den Metropolen sind in den letzten fünfzehn Jahren
+  stärker gestiegen als die Löhne. Lange hielt die Zentralbank den Leitzins nahe
+  null; Kapital suchte sichere Anlagen und fand sie in Beton. Manche Ökonomen
+  warnten vor einer Immobilienblase, und tatsächlich trieb die Spekulation die Preise
+  in einigen Vierteln weit über das hinaus, was Einheimische bezahlen können.
+
+  Die Folgen sind bekannt. Gentrifizierung verdrängt alteingesessene Bewohner aus
+  Vierteln, die durch Sanierung schick geworden sind. Junge Familien ziehen ins
+  Umland und pendeln, was das Straßennetz belastet und die Zersiedelung der
+  Landschaft vorantreibt. Zwischen Alt und Jung entsteht ein Generationenkonflikt:
+  Ältere wohnen günstig in großen Wohnungen mit alten Verträgen, Jüngere zahlen für
+  ein Zimmer fast genauso viel.
+
+  Die Stadtplanung sucht nach Antworten. Eine maßvolle Verdichtung, etwa durch
+  Aufstockung von Gebäuden oder die Bebauung von Parkplätzen, schont Flächen am
+  Stadtrand. Der soziale Wohnungsbau, jahrzehntelang vernachlässigt, soll wieder
+  wachsen. Gleichzeitig muss die Stadtentwicklung den Klimawandel einplanen:
+  Dicht bebaute Viertel werden im Sommer zur Hitzeinsel, wenn Bäume und
+  Grünflächen fehlen.
+
+  Die Stadt von morgen wird nicht allein am Reißbrett entstehen. Sie braucht eine
+  Infrastruktur, die Mobilität ohne eigenes Auto ermöglicht, und Orte der
+  Begegnung jenseits der Konsumgesellschaft: Bibliotheken, Parks, Nachbarschaftsgärten.
+  Ob die Städte dem Individualismus ihrer Bewohner etwas Gemeinsames entgegensetzen
+  können, wird sich in den Erdgeschossen entscheiden, nicht in den Penthäusern.
+questions:
+  - id: de-read-b2-urban-life.q1
+    prompt: "Warum floss laut Text so viel Kapital in Immobilien?"
+    options:
+      - "Weil der Leitzins lange nahe null lag"
+      - "Weil die Löhne stark gestiegen sind"
+      - "Weil der Staat Immobilien verschenkt hat"
+    answer: "Weil der Leitzins lange nahe null lag"
+    explain: "« Lange hielt die Zentralbank den Leitzins nahe null; Kapital suchte sichere Anlagen und fand sie in Beton »."
+  - id: de-read-b2-urban-life.q2
+    prompt: "Welche Folge hat der Umzug junger Familien ins Umland?"
+    options:
+      - "Die Innenstädte werden billiger."
+      - "Das Straßennetz wird belastet und die Zersiedelung nimmt zu."
+      - "Die Gentrifizierung hört auf."
+    answer: "Das Straßennetz wird belastet und die Zersiedelung nimmt zu."
+    explain: "« was das Straßennetz belastet und die Zersiedelung der Landschaft vorantreibt »."
+  - id: de-read-b2-urban-life.q3
+    prompt: "Worin besteht der Generationenkonflikt laut Text?"
+    options:
+      - "Ältere zahlen mehr Miete als Jüngere."
+      - "Jüngere wollen nicht mehr in der Stadt wohnen."
+      - "Ältere wohnen günstig in großen Wohnungen, Jüngere zahlen viel für wenig Platz."
+    answer: "Ältere wohnen günstig in großen Wohnungen, Jüngere zahlen viel für wenig Platz."
+    explain: "« Ältere wohnen günstig in großen Wohnungen mit alten Verträgen, Jüngere zahlen für ein Zimmer fast genauso viel »."
+  - id: de-read-b2-urban-life.q4
+    prompt: "Wann werden dicht bebaute Viertel zur Hitzeinsel?"
+    options:
+      - "Wenn zu viele Radwege gebaut werden"
+      - "Wenn Bäume und Grünflächen fehlen"
+      - "Wenn der Nahverkehr ausfällt"
+    answer: "Wenn Bäume und Grünflächen fehlen"
+    explain: "« Dicht bebaute Viertel werden im Sommer zur Hitzeinsel, wenn Bäume und Grünflächen fehlen »."
+  - id: de-read-b2-urban-life.q5
+    prompt: "Was braucht die Stadt von morgen laut Autor?"
+    options:
+      - "Mehr Penthäuser und Einkaufszentren"
+      - "Breitere Straßen für den Autoverkehr"
+      - "Mobilität ohne eigenes Auto und Orte der Begegnung jenseits des Konsums"
+    answer: "Mobilität ohne eigenes Auto und Orte der Begegnung jenseits des Konsums"
+    explain: "« eine Infrastruktur, die Mobilität ohne eigenes Auto ermöglicht, und Orte der Begegnung jenseits der Konsumgesellschaft »."

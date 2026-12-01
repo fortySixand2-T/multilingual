@@ -1,0 +1,62 @@
+id: de-read-b2-centre-ville-sans-voitures
+level: b2
+skill: reading
+title: "Gastbeitrag: Eine Innenstadt ohne Autos"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Vor drei Jahren hat unser Stadtrat beschlossen, die Altstadt für den
+  Durchgangsverkehr zu sperren. Aus der früheren Hauptstraße wurde eine
+  Fußgängerzone, entlang des Rings entstand ein durchgehender Radweg. Neue Ideen
+  stoßen auf Widerstand, das war auch diesmal so: Die Händler fürchteten um ihre
+  Kundschaft, die Pendler um ihre Parkplätze.
+
+  Heute zeigen die Zahlen ein anderes Bild. Die Verkehrsbelastung in der Innenstadt
+  ist um ein Drittel gesunken, die Luft ist messbar besser, und die Umsätze der
+  Geschäfte sind nicht gefallen, sondern leicht gestiegen. Wer zu Fuß kommt, bleibt
+  länger und kauft öfter. Viele Familien in der Altstadt verzichten auf ein eigenes
+  Auto, und eine Befragung zeigt, dass sie im Alltag gut auskommen ohne Wagen vor der
+  Tür.
+
+  Ich will die Probleme nicht verschweigen. Für Menschen aus dem Umland, die im
+  Berufsverkehr auf das Auto angewiesen sind, ist es schwieriger geworden. Mobilität
+  darf aber kein Privileg derer sein, die im Zentrum wohnen. Deshalb muss der
+  öffentliche Nahverkehr dichter getaktet und günstiger werden; erst dann kann man
+  von Pendlern verlangen, das Auto am Stadtrand stehen zu lassen.
+
+  Ich befürworte deshalb, das Modell auf die angrenzenden Viertel auszuweiten. Zu den
+  Einwänden der Händler werde ich gern öffentlich Stellung nehmen – aber auf der
+  Grundlage von Zahlen, nicht von Gefühlen.
+questions:
+  - id: de-read-b2-centre-ville-sans-voitures.q1
+    prompt: "Wie reagierten die Händler zunächst auf die Sperrung der Altstadt?"
+    options:
+      - "Sie fürchteten um ihre Kundschaft."
+      - "Sie forderten einen neuen Radweg."
+      - "Sie begrüßten die Fußgängerzone sofort."
+    answer: "Sie fürchteten um ihre Kundschaft."
+    explain: "« Die Händler fürchteten um ihre Kundschaft »."
+  - id: de-read-b2-centre-ville-sans-voitures.q2
+    prompt: "Was ist mit den Umsätzen der Geschäfte geschehen?"
+    options:
+      - "Sie sind um ein Drittel gesunken."
+      - "Sie sind leicht gestiegen."
+      - "Sie sind unverändert geblieben."
+    answer: "Sie sind leicht gestiegen."
+    explain: "« die Umsätze der Geschäfte sind nicht gefallen, sondern leicht gestiegen »."
+  - id: de-read-b2-centre-ville-sans-voitures.q3
+    prompt: "Welche Bedingung nennt die Autorin, bevor man von Pendlern Verzicht verlangen kann?"
+    options:
+      - "Mehr Parkplätze im Zentrum"
+      - "Eine Befragung der Familien in der Altstadt"
+      - "Ein dichter getakteter und günstigerer öffentlicher Nahverkehr"
+    answer: "Ein dichter getakteter und günstigerer öffentlicher Nahverkehr"
+    explain: "« muss der öffentliche Nahverkehr dichter getaktet und günstiger werden; erst dann kann man von Pendlern verlangen »."
+  - id: de-read-b2-centre-ville-sans-voitures.q4
+    prompt: "Wie will die Autorin auf die Einwände der Händler antworten?"
+    options:
+      - "Gar nicht, die Entscheidung ist gefallen"
+      - "Öffentlich und auf der Grundlage von Zahlen"
+      - "Mit einem Volksentscheid über die Altstadt"
+    answer: "Öffentlich und auf der Grundlage von Zahlen"
+    explain: "« werde ich gern öffentlich Stellung nehmen – aber auf der Grundlage von Zahlen, nicht von Gefühlen »."

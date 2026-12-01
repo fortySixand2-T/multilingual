@@ -1,0 +1,75 @@
+id: de-read-b2-mental-health
+level: b2
+skill: reading
+title: "Über psychische Gesundheit sprechen, aber mit welchen Worten?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Noch vor zwanzig Jahren sprach kaum jemand am Arbeitsplatz über eine Depression.
+  Heute erzählen Fußballprofis in Talkshows von ihrem Burn-out, und Influencerinnen
+  berichten offen über ihre Angststörung. Diese Offenheit ist ein Fortschritt: Sie
+  nimmt Betroffenen die Scham und senkt die Schwelle, sich Hilfe zu holen.
+
+  Doch die neue Sprache hat auch Nebenwirkungen. Begriffe aus der Klinik wandern in
+  den Alltag und verlieren dabei ihre Bedeutung. Wer vor einer Präsentation nervös
+  ist, hat noch keine Phobie; wer einen schlechten Tag hatte, ist nicht gleich
+  „traumatisiert“. Ein Trauma ist etwas anderes als eine unangenehme Erinnerung, und
+  eine echte Störung lässt sich nicht im Selbsttest auf dem Handy erkennen. Ein
+  Psychologe aus Leipzig warnt: Wenn alles krank ist, wird die Wahrnehmung schwerer
+  Fälle verwässert.
+
+  Hinzu kommt, dass die Versorgung mit dem Interesse nicht Schritt hält. Auf einen
+  Therapieplatz warten Patienten in Deutschland oft ein halbes Jahr. In dieser Zeit
+  kann sich die mentale Belastung verschärfen, besonders bei Jugendlichen, deren
+  Selbstwertgefühl ohnehin fragil ist. Eine Therapie ersetzt keine App, und
+  Achtsamkeit, so nützlich sie sein mag, ist kein Heilmittel für jede Krise.
+
+  Was hilft also? Fachleute empfehlen, zwischen Gefühl und Diagnose zu unterscheiden.
+  Jede Emotion ist zunächst normal, auch Traurigkeit und Wut. Problematisch wird es,
+  wenn ein Verhalten den Alltag dauerhaft einschränkt. Auch unser Bewusstsein, so die
+  Psychologin, kennt nicht alles, was im Unterbewusstsein wirkt: Verdrängung kann
+  lange funktionieren und später Symptome hervorrufen, die niemand erwartet hätte.
+  Für Freunde und Kollegen zählt deshalb vor allem Empathie: zuhören, ohne sofort zu
+  urteilen, und versuchen, die Lage des anderen nachvollziehen zu können. Resilienz
+  und Bewältigung entstehen selten allein, sondern im Gespräch.
+questions:
+  - id: de-read-b2-mental-health.q1
+    prompt: "Warum ist die neue Offenheit laut Text ein Fortschritt?"
+    options:
+      - "Weil sie Betroffenen die Scham nimmt und die Schwelle senkt, Hilfe zu holen"
+      - "Weil sie die Wartezeiten verkürzt"
+      - "Weil sie Therapien überflüssig macht"
+    answer: "Weil sie Betroffenen die Scham nimmt und die Schwelle senkt, Hilfe zu holen"
+    explain: "« Sie nimmt Betroffenen die Scham und senkt die Schwelle, sich Hilfe zu holen »."
+  - id: de-read-b2-mental-health.q2
+    prompt: "Welche Nebenwirkung der neuen Sprache beschreibt der Text?"
+    options:
+      - "Niemand spricht mehr über Gefühle."
+      - "Klinische Begriffe verlieren im Alltag ihre Bedeutung."
+      - "Die Medien berichten weniger über Krankheiten."
+    answer: "Klinische Begriffe verlieren im Alltag ihre Bedeutung."
+    explain: "« Begriffe aus der Klinik wandern in den Alltag und verlieren dabei ihre Bedeutung »."
+  - id: de-read-b2-mental-health.q3
+    prompt: "Wovor warnt der Psychologe aus Leipzig?"
+    options:
+      - "Vor zu wenigen Selbsttests"
+      - "Vor zu vielen Psychologen"
+      - "Davor, dass schwere Fälle schlechter wahrgenommen werden, wenn alles als krank gilt"
+    answer: "Davor, dass schwere Fälle schlechter wahrgenommen werden, wenn alles als krank gilt"
+    explain: "« Wenn alles krank ist, wird die Wahrnehmung schwerer Fälle verwässert »."
+  - id: de-read-b2-mental-health.q4
+    prompt: "Was sagt der Text über die Versorgung?"
+    options:
+      - "Sie hält mit dem Interesse nicht Schritt; man wartet oft ein halbes Jahr."
+      - "Sie ist in Deutschland vorbildlich schnell."
+      - "Sie wird vollständig durch Apps ersetzt."
+    answer: "Sie hält mit dem Interesse nicht Schritt; man wartet oft ein halbes Jahr."
+    explain: "« Auf einen Therapieplatz warten Patienten in Deutschland oft ein halbes Jahr »."
+  - id: de-read-b2-mental-health.q5
+    prompt: "Was zählt laut Text für Freunde und Kollegen vor allem?"
+    options:
+      - "Schnell eine Diagnose zu stellen"
+      - "Empathie: zuhören, ohne sofort zu urteilen"
+      - "Das Thema zu vermeiden"
+    answer: "Empathie: zuhören, ohne sofort zu urteilen"
+    explain: "« Für Freunde und Kollegen zählt deshalb vor allem Empathie: zuhören, ohne sofort zu urteilen »."
