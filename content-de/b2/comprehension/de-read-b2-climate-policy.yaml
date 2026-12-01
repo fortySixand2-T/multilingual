@@ -1,0 +1,75 @@
+id: de-read-b2-climate-policy
+level: b2
+skill: reading
+title: "Das Klima retten: Wer trägt die Verantwortung?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Wer ist für den Klimawandel verantwortlich – der Einzelne oder das System? Die
+  Frage spaltet die deutsche Debatte seit Jahren. Auf der einen Seite stehen
+  Ratgeber, die erklären, wie man den eigenen CO2-Fußabdruck verkleinert: seltener
+  fliegen, Ökostrom beziehen, eine Fahrgemeinschaft bilden, statt allein zur Arbeit
+  zu fahren. Auf der anderen Seite steht der Hinweis, dass ein großer Teil der
+  Emissionen von wenigen Verursachern stammt: Kraftwerken, Stahlwerken,
+  Zementfabriken.
+
+  Beide Perspektiven haben ihre Berechtigung. Der Überkonsum in reichen Ländern ist
+  real. Doch was kann ein Haushalt wirklich beitragen zur Eindämmung eines Problems
+  dieser Größe? Ein einziges Kohlekraftwerk stößt in einem Jahr mehr Treibhausgas
+  aus als eine Kleinstadt in Jahrzehnten. Der Kohleausstieg, den Deutschland bis
+  spätestens 2038 vollziehen will, verdeutlicht diese Größenordnung besser als jede
+  Mülltrennung.
+
+  Ohne den raschen Ausbau der erneuerbaren Energien bleibt das Ziel der
+  Klimaneutralität bis 2045 jedoch Theorie. Windrad und Solardach, Wasserkraft und
+  Erdwärme müssen fossile Brennstoffe ersetzen, und zwar schneller als bisher. Wer
+  zögert, riskiert, dass sich die Folgen verschärfen: Jede Naturkatastrophe, ob
+  Hitzesommer oder Hochwasser, kann Milliardenkosten nach sich ziehen.
+
+  Ein junger Aktivist fasst die Ungeduld seiner Generation so zusammen: Die
+  Zeit für kleine Schritte sei vorbei. Manche Stimmen aus dem Aktivismus wollen deshalb das ganze Wirtschaftsmodell
+  infrage stellen. Andere halten das für unrealistisch und wollen vor allem die
+  Folgen abmildern, mit Deichen, Hitzeschutzplänen und Grünflächen. Die Wahrheit
+  liegt vermutlich dazwischen: Zukunftsfähigkeit entsteht weder durch Verzicht
+  allein noch durch Technik allein, sondern durch klare Regeln, die für alle gelten.
+questions:
+  - id: de-read-b2-climate-policy.q1
+    prompt: "Welche zwei Sichtweisen stellt der Text gegenüber?"
+    options:
+      - "Verantwortung des Einzelnen und Verantwortung weniger großer Verursacher"
+      - "Kohle gegen Atomkraft"
+      - "Stadt gegen Land"
+    answer: "Verantwortung des Einzelnen und Verantwortung weniger großer Verursacher"
+    explain: "« Wer ist für den Klimawandel verantwortlich – der Einzelne oder das System? »"
+  - id: de-read-b2-climate-policy.q2
+    prompt: "Wozu dient im Text das Beispiel des Kohlekraftwerks?"
+    options:
+      - "Es soll zeigen, dass Mülltrennung überflüssig ist."
+      - "Es soll die Größenordnung der industriellen Emissionen verdeutlichen."
+      - "Es soll beweisen, dass der Kohleausstieg zu früh kommt."
+    answer: "Es soll die Größenordnung der industriellen Emissionen verdeutlichen."
+    explain: "« Ein einziges Kohlekraftwerk stößt in einem Jahr mehr Treibhausgas aus als eine Kleinstadt in Jahrzehnten »."
+  - id: de-read-b2-climate-policy.q3
+    prompt: "Was ist laut Text die Voraussetzung für Klimaneutralität bis 2045?"
+    options:
+      - "Ein Verbot aller Flugreisen"
+      - "Mehr Kohlekraftwerke als Reserve"
+      - "Der rasche Ausbau der erneuerbaren Energien"
+    answer: "Der rasche Ausbau der erneuerbaren Energien"
+    explain: "« Ohne den raschen Ausbau der erneuerbaren Energien bleibt das Ziel der Klimaneutralität bis 2045 jedoch Theorie »."
+  - id: de-read-b2-climate-policy.q4
+    prompt: "Was droht nach Ansicht des Autors, wenn man zögert?"
+    options:
+      - "Die Strompreise sinken zu stark."
+      - "Die Folgen verschärfen sich und verursachen Milliardenkosten."
+      - "Der Aktivismus verliert an Bedeutung."
+    answer: "Die Folgen verschärfen sich und verursachen Milliardenkosten."
+    explain: "« Wer zögert, riskiert, dass sich die Folgen verschärfen »."
+  - id: de-read-b2-climate-policy.q5
+    prompt: "Welche Schlussfolgerung zieht der Autor?"
+    options:
+      - "Nur Technik kann das Klima retten."
+      - "Nur der Verzicht des Einzelnen hilft."
+      - "Es braucht klare Regeln, die für alle gelten."
+    answer: "Es braucht klare Regeln, die für alle gelten."
+    explain: "« Zukunftsfähigkeit entsteht weder durch Verzicht allein noch durch Technik allein, sondern durch klare Regeln, die für alle gelten »."

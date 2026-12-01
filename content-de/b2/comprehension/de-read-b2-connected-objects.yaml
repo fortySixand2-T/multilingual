@@ -1,0 +1,70 @@
+id: de-read-b2-connected-objects
+level: b2
+skill: reading
+title: "Weiß das vernetzte Gerät zu viel?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Der Saugroboter kartiert die Wohnung, die Smartwatch zählt den Puls, der Fernseher
+  registriert, welche Sendungen man wie lange schaut. In deutschen Haushalten stehen
+  inzwischen im Durchschnitt mehr als zehn vernetzte Geräte, und die meisten Nutzer
+  ahnen kaum, welche Daten sie dabei preisgeben.
+
+  Verbraucherschützer warnen seit Langem. Jedes Gerät, das mit dem Internet verbunden
+  ist, sammelt Informationen, und erst die Kombination macht sie wertvoll: Aus dem
+  Stromverbrauch, den Einstellungen der Heizung und den Uhrzeiten, zu denen die
+  Haustür geöffnet wird, lässt sich ein erstaunlich genaues Bild eines Alltags
+  zeichnen. Man darf sich wundern, wie bereitwillig viele Menschen diese Form der
+  Überwachung billigen, solange sie bequem ist.
+
+  Hinzu kommt die Cybersicherheit. Billige Geräte erhalten oft keine Updates, ihre
+  Software bleibt jahrelang verwundbar. Fachleute vermuten, dass viele Angriffe auf
+  Unternehmen über schlecht gesicherte Kameras und Router aus Privathaushalten
+  laufen. Der Schaden trifft dann nicht nur den Besitzer, sondern auch Dritte.
+
+  Die europäische Datenschutz-Grundverordnung schützt die Privatsphäre zwar auf dem
+  Papier, doch kaum jemand liest die Bedingungen, denen er beim Einrichten zustimmt.
+  Was also tun? Kluge Käufer achten auf drei Dinge: wie lange der Hersteller Updates
+  garantiert, ob sich die Datensammlung abschalten lässt und wo die Daten
+  gespeichert werden. Das kostet ein paar Minuten, kann aber viel Ärger ersparen.
+questions:
+  - id: de-read-b2-connected-objects.q1
+    prompt: "Was wissen die meisten Nutzer laut Text über ihre Daten?"
+    options:
+      - "Sie wissen genau, welche Daten gesammelt werden."
+      - "Sie ahnen kaum, welche Daten sie preisgeben."
+      - "Sie haben die Datensammlung meist abgeschaltet."
+    answer: "Sie ahnen kaum, welche Daten sie preisgeben."
+    explain: "« die meisten Nutzer ahnen kaum, welche Daten sie dabei preisgeben »."
+  - id: de-read-b2-connected-objects.q2
+    prompt: "Warum sind die gesammelten Informationen besonders wertvoll?"
+    options:
+      - "Weil sie sehr teuer verkauft werden"
+      - "Weil jedes Gerät allein schon alles verrät"
+      - "Weil ihre Kombination ein genaues Bild des Alltags ergibt"
+    answer: "Weil ihre Kombination ein genaues Bild des Alltags ergibt"
+    explain: "« erst die Kombination macht sie wertvoll »."
+  - id: de-read-b2-connected-objects.q3
+    prompt: "Worüber wundert sich der Autor?"
+    options:
+      - "Dass viele Menschen die Überwachung billigen, solange sie bequem ist"
+      - "Dass die Geräte so teuer sind"
+      - "Dass die Verbraucherschützer schweigen"
+    answer: "Dass viele Menschen die Überwachung billigen, solange sie bequem ist"
+    explain: "« Man darf sich wundern, wie bereitwillig viele Menschen diese Form der Überwachung billigen, solange sie bequem ist »."
+  - id: de-read-b2-connected-objects.q4
+    prompt: "Warum sind billige Geräte ein Sicherheitsrisiko?"
+    options:
+      - "Weil sie zu viel Strom verbrauchen"
+      - "Weil sie oft keine Updates bekommen und verwundbar bleiben"
+      - "Weil sie nicht mit dem Internet verbunden sind"
+    answer: "Weil sie oft keine Updates bekommen und verwundbar bleiben"
+    explain: "« Billige Geräte erhalten oft keine Updates, ihre Software bleibt jahrelang verwundbar »."
+  - id: de-read-b2-connected-objects.q5
+    prompt: "Was empfiehlt der Text beim Kauf?"
+    options:
+      - "Nur Geräte aus Europa zu kaufen"
+      - "Auf Updates, abschaltbare Datensammlung und Speicherort zu achten"
+      - "Die Bedingungen nicht zu lesen, weil sie zu lang sind"
+    answer: "Auf Updates, abschaltbare Datensammlung und Speicherort zu achten"
+    explain: "« Kluge Käufer achten auf drei Dinge »."

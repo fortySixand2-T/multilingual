@@ -1,0 +1,76 @@
+id: de-read-b2-food-system
+level: b2
+skill: reading
+title: "Die Welt ernähren, ohne den Planeten zu zerstören"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Die Landwirtschaft steht vor einem Dilemma: Sie soll mehr Menschen ernähren und
+  zugleich weniger Schaden anrichten. Lange galt die Formel, höhere Erträge seien nur
+  mit mehr Dünger und mehr Pestiziden zu haben. Heute sind die Kosten dieser Formel
+  sichtbar. Das Artensterben auf den Feldern ist dramatisch, in manchen Regionen
+  Norddeutschlands ist das Grundwasser so stark mit Nitrat belastet, dass die
+  Versorgung mit Trinkwasser teurer wird. Im Einzugsgebiet mancher Flüsse müssen die
+  Wasserwerke tiefer bohren als früher.
+
+  Gleichzeitig spüren die Betriebe den Klimawandel unmittelbar. Auf eine Dürre im
+  Frühjahr folgt eine Überschwemmung im Sommer, und beides kann eine ganze Ernte
+  vernichten. Weltweit kommt die Abholzung von Wäldern für Soja und Weideland hinzu;
+  auch deutsches Tierfutter stammt teilweise von solchen Flächen. Studien
+  veranschaulichen, wie eng diese Probleme zusammenhängen: Ein entwässertes
+  Feuchtgebiet speichert kein CO2 mehr, ein gerodeter Wald keinen Regen. Und weit im
+  Norden setzt tauender Permafrost zusätzlich Methan frei, das die Erwärmung weiter
+  antreibt.
+
+  Es gibt Gegenmodelle. Eine Versuchsreihe der Universität Göttingen brachte eine
+  überraschende Entdeckung: Felder mit breiten Blühstreifen lieferten nach einigen
+  Jahren kaum weniger Ertrag als konventionelle Flächen. Höfe, die Hecken pflanzen und Blühstreifen anlegen,
+  profitieren von mehr Bestäubern und gesünderen Böden. Schutzgebiete am Rand der
+  Felder, Aufforstung an Bachläufen und die Kompostierung von Ernteresten sind
+  Beispiele für Ressourcenschonung, die sich auch wirtschaftlich rechnet.
+
+  Ein großer Hebel liegt allerdings nicht auf dem Acker, sondern im Kühlschrank. Ein
+  Drittel aller Lebensmittel landet im Müll, ein Teil davon noch immer auf der
+  Mülldeponie statt in der Biogasanlage. Mehr Wiederverwertung, ein Pfand auf
+  Mehrwegbehälter auch beim Lieferdienst und weniger Verschwendung führen zu einer Entlastung, die keine Technik ersetzen kann.
+questions:
+  - id: de-read-b2-food-system.q1
+    prompt: "Welches Dilemma beschreibt der Text?"
+    options:
+      - "Die Landwirtschaft soll mehr Menschen ernähren und weniger Schaden anrichten."
+      - "Die Landwirte wollen weniger arbeiten und mehr verdienen."
+      - "Die Verbraucher wollen billigere und gesündere Lebensmittel."
+    answer: "Die Landwirtschaft soll mehr Menschen ernähren und weniger Schaden anrichten."
+    explain: "« Sie soll mehr Menschen ernähren und zugleich weniger Schaden anrichten »."
+  - id: de-read-b2-food-system.q2
+    prompt: "Warum wird das Trinkwasser in manchen Regionen teurer?"
+    options:
+      - "Weil es zu wenig regnet"
+      - "Weil das Grundwasser stark mit Nitrat belastet ist"
+      - "Weil die Wasserwerke privatisiert wurden"
+    answer: "Weil das Grundwasser stark mit Nitrat belastet ist"
+    explain: "« ist das Grundwasser so stark mit Nitrat belastet, dass die Versorgung mit Trinkwasser teurer wird »."
+  - id: de-read-b2-food-system.q3
+    prompt: "Was zeigen die Studien laut Text?"
+    options:
+      - "Dass Wälder für die Landwirtschaft unwichtig sind"
+      - "Dass Feuchtgebiete mehr CO2 ausstoßen als Wälder"
+      - "Wie eng die verschiedenen Umweltprobleme zusammenhängen"
+    answer: "Wie eng die verschiedenen Umweltprobleme zusammenhängen"
+    explain: "« Studien veranschaulichen, wie eng diese Probleme zusammenhängen »."
+  - id: de-read-b2-food-system.q4
+    prompt: "Welchen Vorteil haben Höfe, die Hecken und Blühstreifen anlegen?"
+    options:
+      - "Sie bekommen höhere Subventionen."
+      - "Sie profitieren von mehr Bestäubern und gesünderen Böden."
+      - "Sie brauchen keine Ernte mehr."
+    answer: "Sie profitieren von mehr Bestäubern und gesünderen Böden."
+    explain: "« profitieren von mehr Bestäubern und gesünderen Böden »."
+  - id: de-read-b2-food-system.q5
+    prompt: "Wo liegt laut Autor ein großer Hebel?"
+    options:
+      - "In neuen Maschinen für den Acker"
+      - "In mehr Pestiziden"
+      - "In weniger Lebensmittelverschwendung"
+    answer: "In weniger Lebensmittelverschwendung"
+    explain: "« Ein großer Hebel liegt allerdings nicht auf dem Acker, sondern im Kühlschrank »."

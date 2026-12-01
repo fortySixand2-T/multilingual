@@ -1,0 +1,78 @@
+id: de-read-b2-school-dropout
+level: b2
+skill: reading
+title: "Schulabbruch: Wer trägt die Schuld?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Jedes Jahr verlassen in Deutschland rund 50.000 Jugendliche die Schule ohne
+  Abschluss. Hinter dieser Zahl stehen sehr unterschiedliche Geschichten, doch der
+  Schulabbruch beginnt selten an einem einzigen Tag. Meist kündigt er sich über
+  Jahre an: Die Anwesenheit im Unterricht wird unregelmäßiger, die Noten sinken, und
+  irgendwann hat der Schüler das Gefühl, ohnehin nichts mehr zu verpassen.
+
+  Wer ist verantwortlich? Die Familie, sagen die einen, weil manche Eltern sich kaum
+  um die Schule ihrer Kinder kümmern. Das System, sagen die anderen. Nirgendwo in
+  Europa hängt der Bildungserfolg so stark von der Herkunft ab wie in Deutschland.
+  Die frühe Aufteilung auf verschiedene Schulformen nach der vierten Klasse
+  verhindert eine soziale Durchmischung, und das Elitedenken mancher Gymnasien
+  passt zu einer Leistungsgesellschaft, die Exzellenz feiert und Scheitern
+  bestraft.
+
+  Auch der Unterricht selbst steht in der Kritik. Ein überfüllter Lehrplan lässt
+  wenig Raum für Fragen; die Wissensvermittlung folgt oft dem Takt der nächsten
+  Klassenarbeit. Eine Leistungsbewertung, die nur Fehler zählt, entmutigt gerade
+  jene, die ohnehin zweifeln. Dass manche Jugendliche sich als Autodidakten im
+  Internet erstaunliche Fähigkeiten aneignen, in der Schule aber scheitern, sagt
+  viel über die Schule.
+
+  Lösungen gibt es. Schulen mit enger Betreuung, Sozialarbeitern und persönlicher
+  Begleitung beim Übergang in den Beruf verlieren deutlich weniger Schüler. Ein
+  Tutorium durch ältere Mitschüler kann Wunder wirken. Das Problem ist die
+  Finanzierung: Solche Programme laufen oft nur als befristete Projekte.
+
+  An den Hochschulen wiederholt sich das Muster übrigens: Der Studienabbruch trifft
+  besonders Studierende, deren Eltern nicht studiert haben. Man könnte es so
+  zusammenfassen: Schuld ist selten der Einzelne, aber das System lässt den
+  Einzelnen oft allein.
+questions:
+  - id: de-read-b2-school-dropout.q1
+    prompt: "Wie entsteht ein Schulabbruch laut Text meistens?"
+    options:
+      - "Plötzlich, an einem einzigen Tag"
+      - "Schrittweise über Jahre"
+      - "Durch eine Entscheidung der Lehrer"
+    answer: "Schrittweise über Jahre"
+    explain: "« Meist kündigt er sich über Jahre an »."
+  - id: de-read-b2-school-dropout.q2
+    prompt: "Was ist laut Text in Deutschland besonders ausgeprägt?"
+    options:
+      - "Die Abhängigkeit des Bildungserfolgs von der Herkunft"
+      - "Die Zahl der Gymnasien"
+      - "Die soziale Durchmischung an Schulen"
+    answer: "Die Abhängigkeit des Bildungserfolgs von der Herkunft"
+    explain: "« Nirgendwo in Europa hängt der Bildungserfolg so stark von der Herkunft ab wie in Deutschland »."
+  - id: de-read-b2-school-dropout.q3
+    prompt: "Was kritisiert der Text an einer Leistungsbewertung, die nur Fehler zählt?"
+    options:
+      - "Sie ist zu großzügig."
+      - "Sie ist zu kompliziert für Lehrer."
+      - "Sie entmutigt gerade jene, die ohnehin zweifeln."
+    answer: "Sie entmutigt gerade jene, die ohnehin zweifeln."
+    explain: "« Eine Leistungsbewertung, die nur Fehler zählt, entmutigt gerade jene, die ohnehin zweifeln »."
+  - id: de-read-b2-school-dropout.q4
+    prompt: "Welches Problem haben die erfolgreichen Programme?"
+    options:
+      - "Sie laufen oft nur als befristete Projekte."
+      - "Niemand möchte daran teilnehmen."
+      - "Sie haben keine Wirkung."
+    answer: "Sie laufen oft nur als befristete Projekte."
+    explain: "« Das Problem ist die Finanzierung: Solche Programme laufen oft nur als befristete Projekte »."
+  - id: de-read-b2-school-dropout.q5
+    prompt: "Wie fasst der Autor seine Position zusammen?"
+    options:
+      - "Schuld ist immer der Einzelne."
+      - "Schuld ist selten der Einzelne, aber das System lässt ihn oft allein."
+      - "Schuld sind allein die Eltern."
+    answer: "Schuld ist selten der Einzelne, aber das System lässt ihn oft allein."
+    explain: "« Schuld ist selten der Einzelne, aber das System lässt den Einzelnen oft allein »."

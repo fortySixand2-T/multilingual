@@ -1,0 +1,60 @@
+id: de-read-b2-semaine-de-quatre-jours
+level: b2
+skill: reading
+title: "Die Viertagewoche auf dem Prüfstand"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Ein halbes Jahr lang haben rund 45 deutsche Unternehmen in einem Pilotprojekt die
+  Viertagewoche getestet: vier Arbeitstage, voller Lohn, und das Versprechen, die
+  gleiche Leistung in weniger Zeit zu erbringen. Die meisten Betriebe wollen das
+  Modell nach Ende der Testphase beibehalten.
+
+  Die Befragungen der Beschäftigten zeigen weniger Stress, besseren Schlaf und mehr
+  Zeit für Familie und Ehrenamt. Gerade Eltern sagen, sie könnten Beruf und Familie
+  endlich vereinbaren, ohne ständig ein schlechtes Gewissen zu haben. Auch die
+  Fehlzeiten gingen in vielen Betrieben zurück.
+
+  Die Bilanz ist dennoch nicht ungeteilt positiv. In der Pflege, im Einzelhandel oder
+  in Schichtbetrieben lässt sich die Arbeitszeit nicht einfach verdichten. Manche
+  Teams berichteten, dass sie an vier Tagen so viel leisten müssten, dass der
+  gewonnene freie Tag zur Erholung gebraucht werde. Arbeitgeberverbände warnen
+  zudem, dass sich ein Land mit Fachkräftemangel kürzere Arbeitszeiten nicht
+  leisten könne.
+
+  Die Initiatoren wollen nun die Politik überzeugen von einer gesetzlichen
+  Förderung weiterer Versuche. Ob das Modell für die ganze Wirtschaft taugt, bleibt
+  offen; für viele Büros scheint es jedoch mehr als ein Experiment zu sein.
+questions:
+  - id: de-read-b2-semaine-de-quatre-jours.q1
+    prompt: "Was wollen die meisten teilnehmenden Betriebe nach der Testphase tun?"
+    options:
+      - "Zur Fünftagewoche zurückkehren"
+      - "Das Modell beibehalten"
+      - "Die Löhne senken"
+    answer: "Das Modell beibehalten"
+    explain: "« Die meisten Betriebe wollen das Modell nach Ende der Testphase beibehalten »."
+  - id: de-read-b2-semaine-de-quatre-jours.q2
+    prompt: "Was berichten vor allem Eltern?"
+    options:
+      - "Dass sie Beruf und Familie endlich vereinbaren können"
+      - "Dass sie mehr Überstunden machen"
+      - "Dass sie weniger verdienen"
+    answer: "Dass sie Beruf und Familie endlich vereinbaren können"
+    explain: "« Gerade Eltern sagen, sie könnten Beruf und Familie endlich vereinbaren »."
+  - id: de-read-b2-semaine-de-quatre-jours.q3
+    prompt: "Welches Problem nennen manche Teams?"
+    options:
+      - "Sie haben an vier Tagen zu wenig zu tun."
+      - "Sie verlieren ihren Lohnausgleich."
+      - "Der freie Tag wird zur Erholung von der verdichteten Arbeit gebraucht."
+    answer: "Der freie Tag wird zur Erholung von der verdichteten Arbeit gebraucht."
+    explain: "« dass der gewonnene freie Tag zur Erholung gebraucht werde »."
+  - id: de-read-b2-semaine-de-quatre-jours.q4
+    prompt: "Welches Argument bringen die Arbeitgeberverbände vor?"
+    options:
+      - "Ein Land mit Fachkräftemangel könne sich kürzere Arbeitszeiten nicht leisten."
+      - "Die Beschäftigten seien gestresster als vorher."
+      - "Die Pilotprojekte seien zu kurz gewesen."
+    answer: "Ein Land mit Fachkräftemangel könne sich kürzere Arbeitszeiten nicht leisten."
+    explain: "« dass sich ein Land mit Fachkräftemangel kürzere Arbeitszeiten nicht leisten könne »."

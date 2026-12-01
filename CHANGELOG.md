@@ -1197,3 +1197,4 @@
 - [2026-11-30] Modified: content-de/b2/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 143 hand-checked B2 IPA entries (Latin/French stress, loans, -in feminines, mis-split compounds, garbled Wiktionary rows)
 - [2026-11-30] Created: content-de/b2/audio/*.mp3 (604 files) — TTS of the 535 B2 cards, their feminine forms and the listen_type answers
+- [2026-11-30] Created: content-de/b2/comprehension/de-read-b2-*.yaml (20 files) — German B2 reading sets mirroring the 20 French B2 sets one-for-one (same question counts, time limits, thresholds), re-set in Germany; passages cover every card of the volkswirtschaft, bildungspolitik, unternehmen, klima-energie, geschichte, justiz, migration, psychologie, wissenschaft, gesellschaft, verben-b2 and stadtentwicklung decks (321/321)

@@ -1,0 +1,78 @@
+id: de-read-b2-collective-memory
+level: b2
+skill: reading
+title: "Wem gehört die Erinnerung?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Die deutsche Erinnerungskultur gilt international oft als vorbildlich. Das
+  Gedenken an die Opfer des Nationalsozialismus ist fest im öffentlichen Leben
+  verankert, von den Stolpersteinen vor Wohnhäusern bis zu den großen Gedenkstätten.
+  Über andere Kapitel der eigenen Geschichte wurde dagegen lange geschwiegen.
+
+  Das gilt vor allem für die Kolonialisierung. Im Kaiserreich erwarb Deutschland
+  Gebiete in Afrika und im Pazifik; die Eroberung des heutigen Namibia ging mit
+  brutaler Gewalt gegen die Herero und Nama einher. Erst 2021 musste die
+  Bundesregierung offiziell einräumen, dass es sich um einen Völkermord handelte. Ein
+  Abkommen mit Namibia sieht Hilfen in Milliardenhöhe vor. Viele, deren Vorfahren
+  damals ermordet wurden, kritisieren jedoch, dass man ihnen ein direktes
+  Mitspracherecht vorenthalten habe. Andere bedauern, dass das Wort
+  „Entschädigung“ bewusst vermieden wurde.
+
+  Bis heute leugnen manche das Ausmaß der Verbrechen oder bestreiten, dass der
+  Begriff Völkermord zutrifft. Historiker sprechen von Geschichtsrevisionismus.
+  Eine Gesellschaft, so ihr Einwand, muss sich befassen mit allem, was in ihrem Namen
+  geschehen ist, nicht nur mit den Kapiteln, die in das eigene Geschichtsbild passen.
+
+  Eng damit verbunden ist die Entkolonialisierung der Museen. In deutschen Sammlungen
+  liegen Tausende Objekte, die Soldaten und Händler mitgebracht haben. Viele davon
+  zeugen von Raub und Gewalt. Sie sind nicht bloß Überbleibsel einer vergangenen
+  Epoche, sondern gehören oft den Nachkommen der Ureinwohner, denen sie genommen
+  wurden. Die Archive sind lückenhaft, die Herkunft vieler Stücke ist unklar.
+
+  Erinnerung lässt sich nicht auf eine Zeitleiste großer Daten reduzieren, vom Ende
+  der Monarchie über die Revolution von 1918 bis zur ersten Republik. Und über das
+  Gedenken entscheidet auch kein Volksentscheid. Seit Jahrtausenden erzählen die
+  Sieger die Geschichte; die Frage ist, ob die Erben der Besiegten endlich mitreden
+  dürfen.
+questions:
+  - id: de-read-b2-collective-memory.q1
+    prompt: "Welches Kapitel der deutschen Geschichte wurde laut Text lange verschwiegen?"
+    options:
+      - "Die Kolonialzeit im Kaiserreich"
+      - "Der Nationalsozialismus"
+      - "Die Revolution von 1918"
+    answer: "Die Kolonialzeit im Kaiserreich"
+    explain: "« Das gilt vor allem für die Kolonialisierung »."
+  - id: de-read-b2-collective-memory.q2
+    prompt: "Was kritisieren viele Nachkommen der Opfer am Abkommen mit Namibia?"
+    options:
+      - "Dass die Hilfen zu hoch sind"
+      - "Dass man ihnen ein direktes Mitspracherecht vorenthalten habe"
+      - "Dass der Völkermord nicht erwähnt wird"
+    answer: "Dass man ihnen ein direktes Mitspracherecht vorenthalten habe"
+    explain: "« kritisieren jedoch, dass man ihnen ein direktes Mitspracherecht vorenthalten habe »."
+  - id: de-read-b2-collective-memory.q3
+    prompt: "Was verstehen die Historiker im Text unter Geschichtsrevisionismus?"
+    options:
+      - "Die Öffnung der Archive für alle"
+      - "Die Rückgabe von Museumsobjekten"
+      - "Das Leugnen oder Kleinreden belegter Verbrechen"
+    answer: "Das Leugnen oder Kleinreden belegter Verbrechen"
+    explain: "« Bis heute leugnen manche das Ausmaß der Verbrechen oder bestreiten, dass der Begriff Völkermord zutrifft »."
+  - id: de-read-b2-collective-memory.q4
+    prompt: "Wie beschreibt der Text viele Objekte in deutschen Museen?"
+    options:
+      - "Als Geschenke befreundeter Herrscher"
+      - "Als Zeugnisse von Raub und Gewalt, die oft anderen gehören"
+      - "Als wertlose Überbleibsel ohne Bedeutung"
+    answer: "Als Zeugnisse von Raub und Gewalt, die oft anderen gehören"
+    explain: "« Viele davon zeugen von Raub und Gewalt »."
+  - id: de-read-b2-collective-memory.q5
+    prompt: "Welche Frage stellt der Autor am Ende?"
+    options:
+      - "Ob man die Museen schließen sollte"
+      - "Ob ein Volksentscheid über das Gedenken sinnvoll wäre"
+      - "Ob die Erben der Besiegten endlich mitreden dürfen"
+    answer: "Ob die Erben der Besiegten endlich mitreden dürfen"
+    explain: "« die Frage ist, ob die Erben der Besiegten endlich mitreden dürfen »."
