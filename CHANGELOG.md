@@ -1166,3 +1166,4 @@
 - [2026-11-30] Created: content-de/b1/speaking/de-section-b-{flugreisen,ehrenamt,bildschirme}.yaml — German B1 Section B speaking topics (air travel, compulsory social year, children and screens)
 - [2026-11-30] Created: content-de/b1/writing/de-section-a-{bank-error,cover-letter,remote-request,rental-issue}.yaml — German B1 Section A writing tasks (80–150 words)
 - [2026-11-30] Created: content-de/b1/writing/de-section-b-{education,environment,immigration,social-media}.yaml — German B1 Section B writing tasks (180–300 words)
+- [2026-11-30] Modified: content-de/b1/speaking — phone line "Ich höre Sie schlecht"
