@@ -1,0 +1,332 @@
+# 50 common A1 words for scripts/build_vocab_ipa_de.py (tests/test_build_vocab_ipa_de.py).
+
+- id: de_fx_hund
+  de: der Hund
+  en: "dog"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_katze
+  de: die Katze
+  en: "cat"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_maedchen
+  de: das Mädchen
+  en: "girl"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_strasse
+  de: die Straße
+  en: "street"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_kaese
+  de: der Käse
+  en: "cheese"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_bahnhof
+  de: der Bahnhof
+  en: "train station"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_jahreszeit
+  de: die Jahreszeit
+  en: "season"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_haus
+  de: das Haus
+  en: "house"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_hausaufgabe
+  de: die Hausaufgabe
+  en: "homework"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_kuehlschrank
+  de: der Kühlschrank
+  en: "fridge"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_fruehstueck
+  de: das Frühstück
+  en: "breakfast"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_geburtstag
+  de: der Geburtstag
+  en: "birthday"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_tuer
+  de: die Tür
+  en: "door"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_uhr
+  de: die Uhr
+  en: "clock"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_jahr
+  de: das Jahr
+  en: "year"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_bruder
+  de: der Bruder
+  en: "brother"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_mutter
+  de: die Mutter
+  en: "mother"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_leute
+  de: die Leute
+  en: "people"
+  pos: noun
+  tags: [fixture]
+
+- id: de_fx_tag
+  de: der Tag
+  en: "day"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_weg
+  de: der Weg
+  en: "way"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_brot
+  de: das Brot
+  en: "bread"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_milch
+  de: die Milch
+  en: "milk"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_apfel
+  de: der Apfel
+  en: "apple"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_wasser
+  de: das Wasser
+  en: "water"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_schule
+  de: die Schule
+  en: "school"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_zug
+  de: der Zug
+  en: "train"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_auto
+  de: das Auto
+  en: "car"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_joghurt
+  de: der Joghurt
+  en: "yogurt"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_fahrrad
+  de: das Fahrrad
+  en: "bicycle"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_baeckerei
+  de: die Bäckerei
+  en: "bakery"
+  pos: noun
+  gender: f
+  tags: [fixture]
+
+- id: de_fx_wetter
+  de: das Wetter
+  en: "weather"
+  pos: noun
+  gender: n
+  tags: [fixture]
+
+- id: de_fx_sommer
+  de: der Sommer
+  en: "summer"
+  pos: noun
+  gender: m
+  tags: [fixture]
+
+- id: de_fx_aufstehen
+  de: aufstehen
+  en: "to get up"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_sich_waschen
+  de: sich waschen
+  en: "to wash (oneself)"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_sich_freuen
+  de: sich freuen
+  en: "to be glad"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_anziehen
+  de: anziehen
+  en: "to put on"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_fernsehen
+  de: fernsehen
+  en: "to watch TV"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_einkaufen
+  de: einkaufen
+  en: "to go shopping"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_essen
+  de: essen
+  en: "to eat"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_trinken
+  de: trinken
+  en: "to drink"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_wohnen
+  de: wohnen
+  en: "to live"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_heissen
+  de: heißen
+  en: "to be called"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_sprechen
+  de: sprechen
+  en: "to speak"
+  pos: verb
+  tags: [fixture]
+
+- id: de_fx_gut
+  de: gut
+  en: "good"
+  pos: adjective
+  tags: [fixture]
+
+- id: de_fx_schoen
+  de: schön
+  en: "beautiful"
+  pos: adjective
+  tags: [fixture]
+
+- id: de_fx_gross
+  de: groß
+  en: "big"
+  pos: adjective
+  tags: [fixture]
+
+- id: de_fx_klein
+  de: klein
+  en: "small"
+  pos: adjective
+  tags: [fixture]
+
+- id: de_fx_heute
+  de: heute
+  en: "today"
+  pos: adverb
+  tags: [fixture]
+
+- id: de_fx_vielleicht
+  de: vielleicht
+  en: "perhaps"
+  pos: adverb
+  tags: [fixture]
+
+- id: de_fx_zwanzig
+  de: zwanzig
+  en: "twenty"
+  pos: number
+  tags: [fixture]

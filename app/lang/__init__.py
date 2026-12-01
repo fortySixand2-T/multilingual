@@ -417,12 +417,18 @@ PACKS: dict[str, LanguagePack] = {
             "A": "Mündlicher Ausdruck — Teil A: Informationen erfragen",
             "B": "Mündlicher Ausdruck — Teil B: eine Meinung vertreten",
         },
-        # No German lexicon tables yet (wave 1, slice B): lookup and word extras are off.
-        lexicon_dir=None,
+        # Wiktionary + wordfreq tables built by scripts/build_lexicon_de.py: lowercase
+        # keys (lookup lowercases), so der Hund is found as "hund".
+        lexicon_dir="app/content/data",
         readiness_counts_diplomas=True,
         # The German Lexis (cases, separable verbs, gender endings) is slice A's job;
         # until then only the genders differ from the defaults.
-        lexis=Lexis(genders=("m", "f", "n")),
+        lexis=Lexis(
+            genders=("m", "f", "n"),
+            # Wiktionary's German entries are many; only a word it has is a word.
+            require_known_word=True,
+            credit=("word frequency", "wordfreq", "https://github.com/rspeer/wordfreq"),
+        ),
     ),
 }
 
