@@ -330,6 +330,31 @@ def rules(word: str) -> str:
 
 # --- a card's word -------------------------------------------------------------------
 
+# Hand-checked IPA for course words Wiktionary's table lacks and the rules get wrong
+# (foreign stress: Italien, Reservierung; -ien as /iən/; feminines in -in whose
+# masculine stress the rules can't see). A word here counts as checked, not "rules".
+CHECKED = {
+    "Friseurin": "fʁiˈzøːʁɪn",
+    "Briefträgerin": "ˈbʁiːftʁɛːgəʁɪn",
+    "Elektrikerin": "eˈlɛktʁɪkəʁɪn",
+    "Kassiererin": "kaˈsiːʁəʁɪn",
+    "Musikerin": "ˈmuːzikəʁɪn",
+    "Verkäuferin": "fɛɐˈkɔʏfəʁɪn",
+    "Ärztin": "ˈɛːɐtstɪn",
+    "Kanada": "ˈkanada",
+    "Österreich": "ˈøːstəʁaɪç",
+    "Belgien": "ˈbɛlgiən",
+    "Marokko": "maˈʁɔko",
+    "USA": "uːʔɛsˈʔaː",
+    "Mexiko": "ˈmɛksiko",
+    "Brasilien": "bʁaˈziːliən",
+    "China": "ˈçiːna",
+    "Indien": "ˈɪndiən",
+    "Spanien": "ˈʃpaːniən",
+    "Italien": "iˈtaːliən",
+    "Reservierung": "ʁezɛʁˈviːʁʊŋ",
+}
+
 
 def word_ipa(word: str) -> tuple[str, str]:
     """(IPA, how it was found: "wiktionary" | "compound" | "rules") for one word."""
@@ -338,6 +363,8 @@ def word_ipa(word: str) -> tuple[str, str]:
         return "", "wiktionary"
     if ipa := known(word):
         return ipa, "wiktionary"
+    if ipa := CHECKED.get(word):
+        return ipa, "checked"
     if ipa := compound(word.lower()):
         return ipa, "compound"
     return rules(word), "rules"
@@ -391,7 +418,7 @@ def write(root: Path = CONTENT_ROOT) -> int:
 def report(root: Path = CONTENT_ROOT) -> dict[str, int]:
     """Print every spelling -> IPA, then the words only the rules could transcribe, to
     stderr. Returns how many words each step resolved."""
-    counts = {"wiktionary": 0, "compound": 0, "rules": 0}
+    counts = {"wiktionary": 0, "checked": 0, "compound": 0, "rules": 0}
     unresolved: list[str] = []
     for _, card in bank(root):
         for field in ("de", "fem"):

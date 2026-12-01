@@ -1,77 +1,90 @@
 - id: de_rot
   de: "rot"
+  ipa: ʁoːt
   en: "red"
   pos: adjective
   tags: ["colours"]
 
 - id: de_blau
   de: "blau"
+  ipa: blaʊ
   en: "blue"
   pos: adjective
   tags: ["colours"]
 
 - id: de_gruen
   de: "grün"
+  ipa: gʁyːn
   en: "green"
   pos: adjective
   tags: ["colours"]
 
 - id: de_gelb
   de: "gelb"
+  ipa: gɛlp
   en: "yellow"
   pos: adjective
   tags: ["colours"]
 
 - id: de_schwarz
   de: "schwarz"
+  ipa: ʃvaʁts
   en: "black"
   pos: adjective
   tags: ["colours"]
 
 - id: de_weiss
   de: "weiß"
+  ipa: vaɪs
   en: "white"
   pos: adjective
   tags: ["colours"]
 
 - id: de_grau
   de: "grau"
+  ipa: gʁaʊ
   en: "grey"
   pos: adjective
   tags: ["colours"]
 
 - id: de_rosa
   de: "rosa"
+  ipa: ˈʁoːza
   en: "pink"
   pos: adjective
   tags: ["colours"]
 
 - id: de_orange
   de: "orange"
+  ipa: oʁãːʃ
   en: "orange"
   pos: adjective
   tags: ["colours"]
 
 - id: de_braun
   de: "braun"
+  ipa: bʁaʊn
   en: "brown"
   pos: adjective
   tags: ["colours"]
 
 - id: de_lila
   de: "lila"
+  ipa: ˈliːla
   en: "purple"
   pos: adjective
   tags: ["colours"]
 
 - id: de_hell
   de: "hell"
+  ipa: hɛl
   en: "light (colour); bright"
   pos: adjective
   tags: ["colours"]
 
 - id: de_dunkel
   de: "dunkel"
+  ipa: ˈdʊŋkəl
   en: "dark"
   pos: adjective
   tags: ["colours"]

@@ -1,5 +1,6 @@
 - id: de_mann
   de: "der Mann"
+  ipa: deːɐ man
   en: "man; husband"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_frau
   de: "die Frau"
+  ipa: diː fʁaʊ
   en: "woman; wife; Mrs (Frau Weber)"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_junge
   de: "der Junge"
+  ipa: deːɐ ˈjʊŋə
   en: "boy"
   gender: m
   pos: noun
@@ -21,12 +24,14 @@
 
 - id: de_leute
   de: "die Leute"
+  ipa: diː ˈlɔʏtə
   en: "people (plural only)"
   pos: noun
   tags: ["people"]
 
 - id: de_person
   de: "die Person"
+  ipa: diː pɛʁˈzoːn
   en: "person"
   gender: f
   pos: noun
@@ -34,6 +39,7 @@
 
 - id: de_mama
   de: "die Mama"
+  ipa: diː ˈmama
   en: "mum"
   gender: f
   pos: noun
@@ -41,6 +47,7 @@
 
 - id: de_papa
   de: "der Papa"
+  ipa: deːɐ ˈpapa
   en: "dad"
   gender: m
   pos: noun
@@ -48,14 +55,17 @@
 
 - id: de_arzt
   de: "der Arzt"
+  ipa: deːɐ aːɐtst
   en: "doctor"
   gender: mf
   fem: "die Ärztin"
+  fem_ipa: diː ˈɛːɐtstɪn
   pos: noun
   tags: ["people"]
 
 - id: de_maedchen
   de: "das Mädchen"
+  ipa: das ˈmɛːtçən
   en: "girl"
   gender: n
   pos: noun
@@ -63,6 +73,7 @@
 
 - id: de_name
   de: "der Name"
+  ipa: deːɐ ˈnaːmə
   en: "name"
   gender: m
   pos: noun
@@ -70,6 +81,7 @@
 
 - id: de_alter
   de: "das Alter"
+  ipa: das ˈaltɐ
   en: "age"
   gender: n
   pos: noun

@@ -1,5 +1,6 @@
 - id: de_geschaeft
   de: "das Geschäft"
+  ipa: das gəˈʃeːft
   en: "shop, store"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_preis
   de: "der Preis"
+  ipa: deːɐ pʁaɪs
   en: "price"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_geld
   de: "das Geld"
+  ipa: das gɛlt
   en: "money"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_karte
   de: "die Karte"
+  ipa: diː ˈkaʁtə
   en: "card (payment)"
   gender: f
   pos: noun
@@ -28,18 +32,21 @@
 
 - id: de_kaufen
   de: "kaufen"
+  ipa: ˈkaʊfən
   en: "to buy"
   pos: verb
   tags: ["shopping"]
 
 - id: de_teuer
   de: "teuer"
+  ipa: tɔʏɐ
   en: "expensive"
   pos: adjective
   tags: ["shopping"]
 
 - id: de_angebot
   de: "das Angebot"
+  ipa: das ˈangəboːt
   en: "special offer, sale"
   gender: n
   pos: noun
@@ -47,6 +54,7 @@
 
 - id: de_groesse
   de: "die Größe"
+  ipa: diː ˈgʁøːsə
   en: "size"
   gender: f
   pos: noun
@@ -54,6 +62,7 @@
 
 - id: de_kasse
   de: "die Kasse"
+  ipa: diː ˈkasə
   en: "checkout, till"
   gender: f
   pos: noun
@@ -61,6 +70,7 @@
 
 - id: de_euro
   de: "der Euro"
+  ipa: deːɐ ˈɔʏʁo
   en: "euro"
   gender: m
   pos: noun
@@ -68,34 +78,41 @@
 
 - id: de_verkaeufer
   de: "der Verkäufer"
+  ipa: deːɐ fɛɐˈkɔʏfɐ
   en: "salesperson"
   gender: mf
   fem: "die Verkäuferin"
+  fem_ipa: diː fɛɐˈkɔʏfəʁɪn
   pos: noun
   tags: ["shopping"]
 
 - id: de_kunde
   de: "der Kunde"
+  ipa: deːɐ ˈkʊndə
   en: "customer"
   gender: mf
   fem: "die Kundin"
+  fem_ipa: diː ˈkʊndɪn
   pos: noun
   tags: ["shopping"]
 
 - id: de_bezahlen
   de: "bezahlen"
+  ipa: bəˈtsaːlən
   en: "to pay"
   pos: verb
   tags: ["shopping"]
 
 - id: de_kostenlos
   de: "kostenlos"
+  ipa: ˈkɔstənloːs
   en: "free (of charge)"
   pos: adjective
   tags: ["shopping"]
 
 - id: de_kleingeld
   de: "das Kleingeld"
+  ipa: das ˈklaɪngɛlt
   en: "change (coins)"
   gender: n
   pos: noun
@@ -103,6 +120,7 @@
 
 - id: de_quittung
   de: "die Quittung"
+  ipa: diː ˈkvɪtʊŋ
   en: "receipt"
   gender: f
   pos: noun
@@ -110,6 +128,7 @@
 
 - id: de_korb
   de: "der Korb"
+  ipa: deːɐ kɔʁp
   en: "basket"
   gender: m
   pos: noun
@@ -117,6 +136,7 @@
 
 - id: de_anprobieren
   de: "anprobieren"
+  ipa: ˈanpʁobiːɐn
   en: "to try on"
   pos: verb
   tags: ["shopping"]

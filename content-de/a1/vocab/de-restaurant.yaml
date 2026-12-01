@@ -1,5 +1,6 @@
 - id: de_restaurant
   de: "das Restaurant"
+  ipa: das ʁɛstoˈʁãː
   en: "restaurant"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_speisekarte
   de: "die Speisekarte"
+  ipa: diː ˈʃpaɪzəkaʁtə
   en: "menu"
   gender: f
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_tisch
   de: "der Tisch"
+  ipa: deːɐ tɪʃ
   en: "table"
   gender: m
   pos: noun
@@ -21,14 +24,17 @@
 
 - id: de_kellner
   de: "der Kellner"
+  ipa: deːɐ ˈkɛlnɐ
   en: "waiter"
   gender: mf
   fem: "die Kellnerin"
+  fem_ipa: diː ˈkɛlnəʁɪn
   pos: noun
   tags: ["restaurant"]
 
 - id: de_gericht
   de: "das Gericht"
+  ipa: das gəˈʁɪçt
   en: "dish"
   gender: n
   pos: noun
@@ -36,6 +42,7 @@
 
 - id: de_vorspeise
   de: "die Vorspeise"
+  ipa: diː ˈfoːɐʃpaɪzə
   en: "starter"
   gender: f
   pos: noun
@@ -43,6 +50,7 @@
 
 - id: de_nachtisch
   de: "der Nachtisch"
+  ipa: deːɐ ˈnaːxtɪʃ
   en: "dessert"
   gender: m
   pos: noun
@@ -50,6 +58,7 @@
 
 - id: de_getraenk
   de: "das Getränk"
+  ipa: das gəˈtʁɛŋk
   en: "drink"
   gender: n
   pos: noun
@@ -57,6 +66,7 @@
 
 - id: de_reservierung
   de: "die Reservierung"
+  ipa: diː ʁezɛʁˈviːʁʊŋ
   en: "reservation"
   gender: f
   pos: noun
@@ -64,12 +74,14 @@
 
 - id: de_bestellen
   de: "bestellen"
+  ipa: bəˈʃtɛlən
   en: "to order"
   pos: verb
   tags: ["restaurant"]
 
 - id: de_gabel
   de: "die Gabel"
+  ipa: diː ˈgaːbəl
   en: "fork"
   gender: f
   pos: noun
@@ -77,6 +89,7 @@
 
 - id: de_serviette
   de: "die Serviette"
+  ipa: diː zɛʁˈviɛtə
   en: "napkin"
   gender: f
   pos: noun
@@ -84,6 +97,7 @@
 
 - id: de_tagesgericht
   de: "das Tagesgericht"
+  ipa: das ˈtaːgəsgəʁɪçt
   en: "dish of the day"
   gender: n
   pos: noun
@@ -91,6 +105,7 @@
 
 - id: de_tischdecke
   de: "die Tischdecke"
+  ipa: diː ˈtɪʃdɛkə
   en: "tablecloth"
   gender: f
   pos: noun
@@ -98,6 +113,7 @@
 
 - id: de_messer
   de: "das Messer"
+  ipa: das ˈmɛsɐ
   en: "knife"
   gender: n
   pos: noun
@@ -105,18 +121,21 @@
 
 - id: de_guten_appetit
   de: "Guten Appetit"
+  ipa: ˈguːtən apəˈtiːt
   en: "enjoy your meal"
   pos: phrase
   tags: ["restaurant"]
 
 - id: de_lecker
   de: "lecker"
+  ipa: ˈlɛkɐ
   en: "delicious, tasty"
   pos: adjective
   tags: ["restaurant"]
 
 - id: de_vegetarisch
   de: "vegetarisch"
+  ipa: veːgeˈtaːʁɪʃ
   en: "vegetarian"
   pos: adjective
   tags: ["restaurant"]

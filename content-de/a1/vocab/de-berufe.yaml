@@ -1,159 +1,199 @@
 - id: de_krankenpfleger
   de: "der Krankenpfleger"
+  ipa: deːɐ ˈkʁaŋkənpfleːgɐ
   en: "nurse"
   gender: mf
   fem: "die Krankenpflegerin"
+  fem_ipa: diː ˈkʁaŋkənpfleːgəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_polizist
   de: "der Polizist"
+  ipa: deːɐ poliˈtsɪst
   en: "police officer"
   gender: mf
   fem: "die Polizistin"
+  fem_ipa: diː poliˈtsɪstɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_feuerwehrmann
   de: "der Feuerwehrmann"
+  ipa: deːɐ ˈfɔʏɐveːɐman
   en: "firefighter"
   gender: mf
   fem: "die Feuerwehrfrau"
+  fem_ipa: diː ˈfɔʏɐveːɐfʁaʊ
   pos: noun
   tags: ["jobs"]
 
 - id: de_baecker
   de: "der Bäcker"
+  ipa: deːɐ ˈbɛkɐ
   en: "baker"
   gender: mf
   fem: "die Bäckerin"
+  fem_ipa: diː ˈbɛkəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_koch
   de: "der Koch"
+  ipa: deːɐ kɔx
   en: "cook"
   gender: mf
   fem: "die Köchin"
+  fem_ipa: diː ˈkœçɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_friseur
   de: "der Friseur"
+  ipa: deːɐ fʁiˈzøːɐ
   en: "hairdresser"
   gender: mf
   fem: "die Friseurin"
+  fem_ipa: diː fʁiˈzøːʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_brieftraeger
   de: "der Briefträger"
+  ipa: deːɐ ˈbʁiːftʁɛːgɐ
   en: "mail carrier"
   gender: mf
   fem: "die Briefträgerin"
+  fem_ipa: diː ˈbʁiːftʁɛːgəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_fahrer
   de: "der Fahrer"
+  ipa: deːɐ ˈfaːʁɐ
   en: "driver"
   gender: mf
   fem: "die Fahrerin"
+  fem_ipa: diː ˈfaːʁəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_mechaniker
   de: "der Mechaniker"
+  ipa: deːɐ meˈçaːnikɐ
   en: "mechanic"
   gender: mf
   fem: "die Mechanikerin"
+  fem_ipa: diː meˈçaːnikɐʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_elektriker
   de: "der Elektriker"
+  ipa: deːɐ eˈlɛktʁɪkɐ
   en: "electrician"
   gender: mf
   fem: "die Elektrikerin"
+  fem_ipa: diː eˈlɛktʁɪkəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_klempner
   de: "der Klempner"
+  ipa: deːɐ ˈklɛmpnɐ
   en: "plumber"
   gender: mf
   fem: "die Klempnerin"
+  fem_ipa: diː ˈklɛmpnəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_anwalt
   de: "der Anwalt"
+  ipa: deːɐ ˈanvalt
   en: "lawyer"
   gender: mf
   fem: "die Anwältin"
+  fem_ipa: diː ˈanvɛltɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_ingenieur
   de: "der Ingenieur"
+  ipa: deːɐ ɪnʒeˈnjøːɐ
   en: "engineer"
   gender: mf
   fem: "die Ingenieurin"
+  fem_ipa: diː ɪnʒenˈjøːʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_kassierer
   de: "der Kassierer"
+  ipa: deːɐ kaˈsiːʁɐ
   en: "cashier"
   gender: mf
   fem: "die Kassiererin"
+  fem_ipa: diː kaˈsiːʁəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_gaertner
   de: "der Gärtner"
+  ipa: deːɐ ˈgɛʁtnɐ
   en: "gardener"
   gender: mf
   fem: "die Gärtnerin"
+  fem_ipa: diː ˈgɛʁtnəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_apotheker
   de: "der Apotheker"
+  ipa: deːɐ apoˈteːkɐ
   en: "pharmacist"
   gender: mf
   fem: "die Apothekerin"
+  fem_ipa: diː apoˈteːkəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_uebersetzer
   de: "der Übersetzer"
+  ipa: deːɐ yːbɐˈzɛtsɐ
   en: "translator"
   gender: mf
   fem: "die Übersetzerin"
+  fem_ipa: diː yːbɐˈzɛtsɐʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_musiker
   de: "der Musiker"
+  ipa: deːɐ ˈmuːzikɐ
   en: "musician"
   gender: mf
   fem: "die Musikerin"
+  fem_ipa: diː ˈmuːzikəʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_schauspieler
   de: "der Schauspieler"
+  ipa: deːɐ ˈʃaʊʃpiːlɐ
   en: "actor"
   gender: mf
   fem: "die Schauspielerin"
+  fem_ipa: diː ˈʃaʊʃpiːləʁɪn
   pos: noun
   tags: ["jobs"]
 
 - id: de_direktor
   de: "der Direktor"
+  ipa: deːɐ diˈʁɛktoːɐ
   en: "director, manager"
   gender: mf
   fem: "die Direktorin"
+  fem_ipa: diː diʁɛkˈtoːʁɪn
   pos: noun
   tags: ["jobs"]

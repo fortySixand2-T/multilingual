@@ -1142,3 +1142,5 @@
 - [2026-11-30] Created: content-de/a1/lessons/de-*.yaml — 52 German A1 lessons / 331 exercises mirroring the French A1 sequence and exercise types
 - [2026-11-30] Created: content-de/a1/path.yaml — 24 German A1 units (de-a1.u1–u24), same titles, icons and unlock chain as French
 - [2026-11-30] Created: content-de/a1/audio/*.mp3 — TTS clips (voice Anna) for every German A1 card, feminine form and listen_type answer
+- [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — CHECKED table of hand-verified IPA for 19 course words the rules got wrong (countries in -ien, foreign stress, -in feminines)
+- [2026-11-30] Modified: content-de/a1/vocab/*.yaml — ipa / fem_ipa written for all 461 German A1 cards

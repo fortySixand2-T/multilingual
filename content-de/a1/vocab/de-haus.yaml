@@ -1,5 +1,6 @@
 - id: de_stuhl
   de: "der Stuhl"
+  ipa: deːɐ ʃtuːl
   en: "chair"
   gender: m
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_kleiderschrank
   de: "der Kleiderschrank"
+  ipa: deːɐ ˈklaɪdɐʃʁaŋk
   en: "wardrobe"
   gender: m
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_schublade
   de: "die Schublade"
+  ipa: diː ˈʃuːplaːdə
   en: "drawer"
   gender: f
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_regal
   de: "das Regal"
+  ipa: das ʁeˈgaːl
   en: "shelf"
   gender: n
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_teppich
   de: "der Teppich"
+  ipa: deːɐ ˈtɛpɪç
   en: "rug, carpet"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_vorhang
   de: "der Vorhang"
+  ipa: deːɐ ˈfoːɐhaŋ
   en: "curtain"
   gender: m
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_kissen
   de: "das Kissen"
+  ipa: das ˈkɪsən
   en: "pillow, cushion"
   gender: n
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_decke
   de: "die Decke"
+  ipa: diː ˈdɛkə
   en: "blanket; ceiling"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_bettlaken
   de: "das Bettlaken"
+  ipa: das ˈbɛtlaːkən
   en: "bed sheet"
   gender: n
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_spiegel
   de: "der Spiegel"
+  ipa: deːɐ ˈʃpiːgəl
   en: "mirror"
   gender: m
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_lampe
   de: "die Lampe"
+  ipa: diː ˈlampə
   en: "lamp"
   gender: f
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_dusche
   de: "die Dusche"
+  ipa: diː ˈduːʃə
   en: "shower"
   gender: f
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_badewanne
   de: "die Badewanne"
+  ipa: diː ˈbaːdəvanə
   en: "bathtub"
   gender: f
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_spuele
   de: "die Spüle"
+  ipa: diː ˈʃpyːlə
   en: "kitchen sink"
   gender: f
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_kuehlschrank
   de: "der Kühlschrank"
+  ipa: deːɐ ˈkyːlʃʁaŋk
   en: "fridge"
   gender: m
   pos: noun
@@ -105,6 +120,7 @@
 
 - id: de_schrank
   de: "der Schrank"
+  ipa: deːɐ ʃʁaŋk
   en: "cupboard, closet"
   gender: m
   pos: noun
@@ -112,6 +128,7 @@
 
 - id: de_balkon
   de: "der Balkon"
+  ipa: deːɐ balˈkɔŋ
   en: "balcony"
   gender: m
   pos: noun
@@ -119,6 +136,7 @@
 
 - id: de_garage
   de: "die Garage"
+  ipa: diː gaˈʁaːʒə
   en: "garage"
   gender: f
   pos: noun
@@ -126,6 +144,7 @@
 
 - id: de_keller
   de: "der Keller"
+  ipa: deːɐ ˈkɛlɐ
   en: "cellar, basement"
   gender: m
   pos: noun
@@ -133,6 +152,7 @@
 
 - id: de_toilette
   de: "die Toilette"
+  ipa: diː toaˈlɛtə
   en: "toilet, washroom"
   gender: f
   pos: noun

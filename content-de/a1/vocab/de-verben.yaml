@@ -1,239 +1,279 @@
 - id: de_sein
   de: "sein"
+  ipa: zaɪn
   en: "to be"
   pos: verb
   tags: ["verbs"]
 
 - id: de_haben
   de: "haben"
+  ipa: ˈhaːbən
   en: "to have"
   pos: verb
   tags: ["verbs"]
 
 - id: de_gehen
   de: "gehen"
+  ipa: ˈgeːən
   en: "to go (on foot)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_machen
   de: "machen"
+  ipa: ˈmaxən
   en: "to do, to make"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sprechen
   de: "sprechen"
+  ipa: ˈʃpʁɛçən
   en: "to speak"
   pos: verb
   tags: ["verbs"]
 
 - id: de_essen
   de: "essen"
+  ipa: ˈɛsən
   en: "to eat"
   pos: verb
   tags: ["verbs"]
 
 - id: de_trinken
   de: "trinken"
+  ipa: ˈtʁɪŋkən
   en: "to drink"
   pos: verb
   tags: ["verbs"]
 
 - id: de_kommen
   de: "kommen"
+  ipa: ˈkɔmən
   en: "to come"
   pos: verb
   tags: ["verbs"]
 
 - id: de_nehmen
   de: "nehmen"
+  ipa: -mː
   en: "to take"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sehen
   de: "sehen"
+  ipa: zeːn
   en: "to see"
   pos: verb
   tags: ["verbs"]
 
 - id: de_sagen
   de: "sagen"
+  ipa: zaːgŋ
   en: "to say"
   pos: verb
   tags: ["verbs"]
 
 - id: de_wollen
   de: "wollen"
+  ipa: ˈvɔlən
   en: "to want"
   pos: verb
   tags: ["verbs"]
 
 - id: de_muessen
   de: "müssen"
+  ipa: ˈmʏsən
   en: "to have to, must"
   pos: verb
   tags: ["verbs"]
 
 - id: de_legen
   de: "legen"
+  ipa: ˈleːgən
   en: "to put, to lay (down)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_oeffnen
   de: "öffnen"
+  ipa: ˈœfnən
   en: "to open"
   pos: verb
   tags: ["verbs"]
 
 - id: de_schliessen
   de: "schließen"
+  ipa: ˈʃliːsən
   en: "to close"
   pos: verb
   tags: ["verbs"]
 
 - id: de_hoeren
   de: "hören"
+  ipa: ˈhøːʁən
   en: "to hear, to listen"
   pos: verb
   tags: ["verbs"]
 
 - id: de_schauen
   de: "schauen"
+  ipa: ˈʃaʊən
   en: "to look, to watch"
   pos: verb
   tags: ["verbs"]
 
 - id: de_lesen
   de: "lesen"
+  ipa: ˈleːzən
   en: "to read"
   pos: verb
   tags: ["verbs"]
 
 - id: de_schreiben
   de: "schreiben"
+  ipa: ˈʃʁaɪbən
   en: "to write"
   pos: verb
   tags: ["verbs"]
 
 - id: de_geben
   de: "geben"
+  ipa: ˈgeːbəm
   en: "to give"
   pos: verb
   tags: ["verbs"]
 
 - id: de_finden
   de: "finden"
+  ipa: ˈfɪndən
   en: "to find"
   pos: verb
   tags: ["verbs"]
 
 - id: de_suchen
   de: "suchen"
+  ipa: ˈzuːxən
   en: "to look for"
   pos: verb
   tags: ["verbs"]
 
 - id: de_bleiben
   de: "bleiben"
+  ipa: ˈblaɪbən
   en: "to stay"
   pos: verb
   tags: ["verbs"]
 
 - id: de_wohnen
   de: "wohnen"
+  ipa: ˈvoːnən
   en: "to live (somewhere)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ankommen
   de: "ankommen"
+  ipa: ˈankɔmən
   en: "to arrive"
   pos: verb
   tags: ["verbs"]
 
 - id: de_anrufen
   de: "anrufen"
+  ipa: ˈanʁuːfɱ
   en: "to call (on the phone)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_ausgehen
   de: "ausgehen"
+  ipa: ˈaʊsgeːən
   en: "to go out"
   pos: verb
   tags: ["verbs"]
 
 - id: de_laufen
   de: "laufen"
+  ipa: ˈlaʊfən
   en: "to walk, to run"
   pos: verb
   tags: ["verbs"]
 
 - id: de_rennen
   de: "rennen"
+  ipa: ˈʁɛnən
   en: "to run, to race"
   pos: verb
   tags: ["verbs"]
 
 - id: de_lernen
   de: "lernen"
+  ipa: ˈlɛʁnən
   en: "to learn"
   pos: verb
   tags: ["verbs"]
 
 - id: de_verstehen
   de: "verstehen"
+  ipa: fɐˈʃteːən
   en: "to understand"
   pos: verb
   tags: ["verbs"]
 
 - id: de_kennen
   de: "kennen"
+  ipa: ˈkɛnən
   en: "to know (someone, something)"
   pos: verb
   tags: ["verbs"]
 
 - id: de_arbeiten
   de: "arbeiten"
+  ipa: ˈaʁbaɪtən
   en: "to work"
   pos: verb
   tags: ["verbs"]
 
 - id: de_heissen
   de: "heißen"
+  ipa: ˈhaɪsən
   en: "to be called"
   pos: verb
   tags: ["verbs"]
 
 - id: de_koennen
   de: "können"
+  ipa: ˈkœnən
   en: "can, to be able to"
   pos: verb
   tags: ["verbs"]
 
 - id: de_warten
   de: "warten"
+  ipa: ˈvaʁtən
   en: "to wait"
   pos: verb
   tags: ["verbs"]
 
 - id: de_anfangen
   de: "anfangen"
+  ipa: ˈanfaŋən
   en: "to start, to begin"
   pos: verb
   tags: ["verbs"]
 
 - id: de_aufhoeren
   de: "aufhören"
+  ipa: ˈaʊfhøːʁən
   en: "to stop, to finish"
   pos: verb
   tags: ["verbs"]
 
 - id: de_waehlen
   de: "wählen"
+  ipa: ˈvɛːlən
   en: "to choose; to vote"
   pos: verb
   tags: ["verbs"]

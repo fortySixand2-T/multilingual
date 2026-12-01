@@ -1,5 +1,6 @@
 - id: de_kanada
   de: "Kanada"
+  ipa: ˈkanada
   en: "Canada"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_oesterreich
   de: "Österreich"
+  ipa: ˈøːstəʁaɪç
   en: "Austria"
   gender: n
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_frankreich
   de: "Frankreich"
+  ipa: ˈfʁaŋkʁaɪç
   en: "France"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_belgien
   de: "Belgien"
+  ipa: ˈbɛlgiən
   en: "Belgium"
   gender: n
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_schweiz
   de: "die Schweiz"
+  ipa: diː ʃvaɪts
   en: "Switzerland"
   gender: f
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_marokko
   de: "Marokko"
+  ipa: maˈʁɔko
   en: "Morocco"
   gender: n
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_tuerkei
   de: "die Türkei"
+  ipa: diː tʏʁˈkaɪ
   en: "Turkey"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_polen
   de: "Polen"
+  ipa: ˈpoːlən
   en: "Poland"
   gender: n
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_griechenland
   de: "Griechenland"
+  ipa: ˈgʁiːçənlant
   en: "Greece"
   gender: n
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_russland
   de: "Russland"
+  ipa: ˈʁʊslant
   en: "Russia"
   gender: n
   pos: noun
@@ -70,12 +80,14 @@
 
 - id: de_usa
   de: "die USA"
+  ipa: diː uːʔɛsˈʔaː
   en: "the United States (plural: in den USA)"
   pos: noun
   tags: ["countries"]
 
 - id: de_mexiko
   de: "Mexiko"
+  ipa: ˈmɛksiko
   en: "Mexico"
   gender: n
   pos: noun
@@ -83,6 +95,7 @@
 
 - id: de_brasilien
   de: "Brasilien"
+  ipa: bʁaˈziːliən
   en: "Brazil"
   gender: n
   pos: noun
@@ -90,6 +103,7 @@
 
 - id: de_china
   de: "China"
+  ipa: ˈçiːna
   en: "China"
   gender: n
   pos: noun
@@ -97,6 +111,7 @@
 
 - id: de_japan
   de: "Japan"
+  ipa: ˈjaːpan
   en: "Japan"
   gender: n
   pos: noun
@@ -104,6 +119,7 @@
 
 - id: de_indien
   de: "Indien"
+  ipa: ˈɪndiən
   en: "India"
   gender: n
   pos: noun
@@ -111,6 +127,7 @@
 
 - id: de_deutschland
   de: "Deutschland"
+  ipa: ˈdɔʏtʃlant
   en: "Germany"
   gender: n
   pos: noun
@@ -118,6 +135,7 @@
 
 - id: de_spanien
   de: "Spanien"
+  ipa: ˈʃpaːniən
   en: "Spain"
   gender: n
   pos: noun
@@ -125,6 +143,7 @@
 
 - id: de_italien
   de: "Italien"
+  ipa: iˈtaːliən
   en: "Italy"
   gender: n
   pos: noun
@@ -132,6 +151,7 @@
 
 - id: de_england
   de: "England"
+  ipa: ˈɛŋlant
   en: "England"
   gender: n
   pos: noun

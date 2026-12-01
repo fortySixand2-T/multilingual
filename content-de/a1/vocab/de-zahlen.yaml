@@ -1,131 +1,153 @@
 - id: de_eins
   de: "eins"
+  ipa: aɪns
   en: "one"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_zwei
   de: "zwei"
+  ipa: tsvaɪ
   en: "two"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_drei
   de: "drei"
+  ipa: dʁaɪ
   en: "three"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_vier
   de: "vier"
+  ipa: fiːɐ
   en: "four"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_fuenf
   de: "fünf"
+  ipa: fʏnf
   en: "five"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_sechs
   de: "sechs"
+  ipa: zɛks
   en: "six"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_sieben
   de: "sieben"
+  ipa: ˈziːbəm
   en: "seven"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_acht
   de: "acht"
+  ipa: axt
   en: "eight"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_neun
   de: "neun"
+  ipa: nɔʏn
   en: "nine"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_zehn
   de: "zehn"
+  ipa: tseːn
   en: "ten"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_elf
   de: "elf"
+  ipa: ɛlf
   en: "eleven"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_zwoelf
   de: "zwölf"
+  ipa: tsvœlf
   en: "twelve"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_zwanzig
   de: "zwanzig"
+  ipa: ˈtsvantsɪç
   en: "twenty"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_hundert
   de: "hundert"
+  ipa: ˈhʊndɐt
   en: "a hundred"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_dreizehn
   de: "dreizehn"
+  ipa: ˈdʁaɪtseːn
   en: "thirteen"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_vierzehn
   de: "vierzehn"
+  ipa: ˈfɪə-
   en: "fourteen"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_fuenfzehn
   de: "fünfzehn"
+  ipa: ˈfʏnftseːn
   en: "fifteen"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_sechzehn
   de: "sechzehn"
+  ipa: ˈzɛçtsɛn
   en: "sixteen"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_dreissig
   de: "dreißig"
+  ipa: ˈdʁaɪsɪç
   en: "thirty"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_vierzig
   de: "vierzig"
+  ipa: ˈfɪɐtsɪç
   en: "forty"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_fuenfzig
   de: "fünfzig"
+  ipa: ˈfʏnftsɪç
   en: "fifty"
   pos: numeral
   tags: ["numbers"]
 
 - id: de_tausend
   de: "tausend"
+  ipa: ˈtaʊzənt
   en: "a thousand"
   pos: numeral
   tags: ["numbers"]

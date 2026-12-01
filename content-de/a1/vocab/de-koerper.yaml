@@ -1,5 +1,6 @@
 - id: de_gesicht
   de: "das Gesicht"
+  ipa: das gəˈzɪçt
   en: "face"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_haar
   de: "das Haar"
+  ipa: das haːɐ
   en: "hair"
   gender: n
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_auge
   de: "das Auge"
+  ipa: das ˈaʊgə
   en: "eye"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_mund
   de: "der Mund"
+  ipa: deːɐ mʊnt
   en: "mouth"
   gender: m
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_nase
   de: "die Nase"
+  ipa: diː ˈnaːzə
   en: "nose"
   gender: f
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_ohr
   de: "das Ohr"
+  ipa: das oːɐ
   en: "ear"
   gender: n
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_zahn
   de: "der Zahn"
+  ipa: deːɐ tsaːn
   en: "tooth"
   gender: m
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_hals
   de: "der Hals"
+  ipa: deːɐ hals
   en: "neck; throat"
   gender: m
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_schulter
   de: "die Schulter"
+  ipa: diː ˈʃʊltɐ
   en: "shoulder"
   gender: f
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_finger
   de: "der Finger"
+  ipa: deːɐ ˈfɪŋɐ
   en: "finger"
   gender: m
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_knie
   de: "das Knie"
+  ipa: das kniː
   en: "knee"
   gender: n
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_herz
   de: "das Herz"
+  ipa: das hɛʁts
   en: "heart"
   gender: n
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_haut
   de: "die Haut"
+  ipa: diː haʊt
   en: "skin"
   gender: f
   pos: noun

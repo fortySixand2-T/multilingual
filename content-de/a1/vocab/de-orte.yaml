@@ -1,5 +1,6 @@
 - id: de_kino
   de: "das Kino"
+  ipa: das ˈkiːnoː
   en: "cinema, movie theatre"
   gender: n
   pos: noun
@@ -7,6 +8,7 @@
 
 - id: de_theater
   de: "das Theater"
+  ipa: das teˈaːtɐ
   en: "theatre"
   gender: n
   pos: noun
@@ -14,6 +16,7 @@
 
 - id: de_schwimmbad
   de: "das Schwimmbad"
+  ipa: das ˈʃvɪmbaːt
   en: "swimming pool"
   gender: n
   pos: noun
@@ -21,6 +24,7 @@
 
 - id: de_stadion
   de: "das Stadion"
+  ipa: das ˈʃtaːdiɔn
   en: "stadium"
   gender: n
   pos: noun
@@ -28,6 +32,7 @@
 
 - id: de_zoo
   de: "der Zoo"
+  ipa: deːɐ tsoː
   en: "zoo"
   gender: m
   pos: noun
@@ -35,6 +40,7 @@
 
 - id: de_buchhandlung
   de: "die Buchhandlung"
+  ipa: diː ˈbuːxhandlʊŋ
   en: "bookshop"
   gender: f
   pos: noun
@@ -42,6 +48,7 @@
 
 - id: de_metzgerei
   de: "die Metzgerei"
+  ipa: diː mɛtsgəˈʁaɪ
   en: "butcher's shop"
   gender: f
   pos: noun
@@ -49,6 +56,7 @@
 
 - id: de_konditorei
   de: "die Konditorei"
+  ipa: diː kɔnditoˈʁaɪ
   en: "pastry shop, café-bakery"
   gender: f
   pos: noun
@@ -56,6 +64,7 @@
 
 - id: de_friseursalon
   de: "der Friseursalon"
+  ipa: deːɐ fʁiˈzøːɐzalõː
   en: "hair salon"
   gender: m
   pos: noun
@@ -63,6 +72,7 @@
 
 - id: de_kindergarten
   de: "der Kindergarten"
+  ipa: deːɐ ˈkɪndɐgaʁtən
   en: "kindergarten, daycare"
   gender: m
   pos: noun
@@ -70,6 +80,7 @@
 
 - id: de_universitaet
   de: "die Universität"
+  ipa: diː univɛʁziˈtɛːt
   en: "university"
   gender: f
   pos: noun
@@ -77,6 +88,7 @@
 
 - id: de_supermarkt
   de: "der Supermarkt"
+  ipa: deːɐ ˈzuːpɐmaʁkt
   en: "supermarket"
   gender: m
   pos: noun
@@ -84,6 +96,7 @@
 
 - id: de_einkaufszentrum
   de: "das Einkaufszentrum"
+  ipa: das ˈaɪnkaʊfstsɛntʁʊm
   en: "shopping mall"
   gender: n
   pos: noun
@@ -91,6 +104,7 @@
 
 - id: de_tankstelle
   de: "die Tankstelle"
+  ipa: diː ˈtaŋkʃtɛlə
   en: "gas station, petrol station"
   gender: f
   pos: noun
@@ -98,6 +112,7 @@
 
 - id: de_arztpraxis
   de: "die Arztpraxis"
+  ipa: diː ˈaːɐtstpʁaksɪs
   en: "doctor's office"
   gender: f
   pos: noun
@@ -105,6 +120,7 @@
 
 - id: de_campingplatz
   de: "der Campingplatz"
+  ipa: deːɐ ˈkɛmpɪŋplats
   en: "campsite, campground"
   gender: m
   pos: noun
@@ -112,6 +128,7 @@
 
 - id: de_fitnessstudio
   de: "das Fitnessstudio"
+  ipa: das ˈfɪtnəsʃtuːdio
   en: "gym"
   gender: n
   pos: noun
@@ -119,6 +136,7 @@
 
 - id: de_kiosk
   de: "der Kiosk"
+  ipa: deːɐ ˈkiːɔsk
   en: "kiosk (newspapers, drinks, snacks)"
   gender: m
   pos: noun
@@ -126,6 +144,7 @@
 
 - id: de_waschsalon
   de: "der Waschsalon"
+  ipa: deːɐ ˈvaʃzalɔŋ
   en: "laundromat"
   gender: m
   pos: noun
@@ -133,6 +152,7 @@
 
 - id: de_spielplatz
   de: "der Spielplatz"
+  ipa: deːɐ ˈʃpiːlplats
   en: "playground"
   gender: m
   pos: noun
