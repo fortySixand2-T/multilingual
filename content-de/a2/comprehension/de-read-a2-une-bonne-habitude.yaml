@@ -1,0 +1,42 @@
+id: de-read-a2-une-bonne-habitude
+level: a2
+skill: reading
+title: "Eine gute Gewohnheit"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Für einen guten Start in den Tag soll man früh aufstehen. Man soll nicht zu spät
+  schlafen gehen und nicht erst mittags aufwachen. Nach dem Aufstehen soll man sich
+  waschen oder duschen; danach soll man sich die Zähne putzen. Dann muss man sich
+  anziehen und sich beeilen, denn der Bus wartet nicht. Auch das Frühstück ist wichtig:
+  So hat man am Vormittag viel Energie und bis zum Mittagessen keinen Hunger. Mein Bruder
+  hasst den Morgen: Er will lieber schlafen. Er ist oft müde, gelangweilt und besorgt.
+  Ich bin stolz auf meine neue Gewohnheit. Man kann seine Gewohnheiten ändern! Meine
+  Schwester ist eifersüchtig. Sie hat Angst, zu spät zu kommen. Wenn sie überrascht ist,
+  lacht sie gern; wenn sie traurig ist, fängt sie an zu weinen. Aber heute Morgen lächelt
+  sie.
+questions:
+  - id: de-read-a2-une-bonne-habitude.q1
+    prompt: "Was soll man nach dem Waschen oder Duschen machen?"
+    options:
+      - "Frühstücken"
+      - "Sich die Zähne putzen"
+      - "Wieder schlafen gehen"
+    answer: "Sich die Zähne putzen"
+    explain: "« danach soll man sich die Zähne putzen »"
+  - id: de-read-a2-une-bonne-habitude.q2
+    prompt: "Was macht der Bruder am Morgen lieber?"
+    options:
+      - "Schlafen"
+      - "Duschen"
+      - "Frühstücken"
+    answer: "Schlafen"
+    explain: "« Mein Bruder hasst den Morgen: Er will lieber schlafen. »"
+  - id: de-read-a2-une-bonne-habitude.q3
+    prompt: "Was macht die Schwester, wenn sie traurig ist?"
+    options:
+      - "Sie lacht."
+      - "Sie lächelt."
+      - "Sie fängt an zu weinen."
+    answer: "Sie fängt an zu weinen."
+    explain: "« wenn sie traurig ist, fängt sie an zu weinen »"

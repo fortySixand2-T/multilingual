@@ -1,0 +1,39 @@
+id: de-read-a2-les-petits-problemes
+level: a2
+skill: reading
+title: "Kleine Probleme im Winter"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Im Winter haben viele Leute die Grippe. Man fängt an zu husten und zu niesen. Ein
+  Hustensaft hilft ein bisschen. Wenn Ihnen sehr heiß ist, nehmen Sie ein Thermometer:
+  Vielleicht haben Sie Fieber. Meine Schwester hat oft Migräne, dann nimmt sie eine
+  Tablette. Mein Bruder ist auf dem Eis hingefallen: Sein Knöchel und sein Handgelenk
+  tun weh, und sein Zeh blutet ein bisschen. Wir kleben ein Pflaster darauf. In der
+  Praxis gibt ihm die Ärztin eine Spritze. Danach soll er sich ausruhen. Sie sagt: „Wer
+  sich übergeben muss, soll sofort wiederkommen.“
+questions:
+  - id: de-read-a2-les-petits-problemes.q1
+    prompt: "Was hilft ein bisschen gegen den Husten?"
+    options:
+      - "Ein Pflaster"
+      - "Ein Hustensaft"
+      - "Ein Thermometer"
+    answer: "Ein Hustensaft"
+    explain: "« Ein Hustensaft hilft ein bisschen. »"
+  - id: de-read-a2-les-petits-problemes.q2
+    prompt: "Was ist mit dem Bruder passiert?"
+    options:
+      - "Er ist auf dem Eis hingefallen."
+      - "Er hat Migräne."
+      - "Er hat die Grippe."
+    answer: "Er ist auf dem Eis hingefallen."
+    explain: "« Mein Bruder ist auf dem Eis hingefallen »"
+  - id: de-read-a2-les-petits-problemes.q3
+    prompt: "Was nimmt die Schwester bei Migräne?"
+    options:
+      - "Einen Hustensaft"
+      - "Eine Spritze"
+      - "Eine Tablette"
+    answer: "Eine Tablette"
+    explain: "« Meine Schwester hat oft Migräne, dann nimmt sie eine Tablette. »"

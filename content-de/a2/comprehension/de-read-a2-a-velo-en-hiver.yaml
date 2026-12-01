@@ -1,0 +1,41 @@
+id: de-read-a2-a-velo-en-hiver
+level: a2
+skill: reading
+title: "Mit dem Fahrrad im Winter"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Mein Sohn Jonas fährt jeden Tag mit dem Fahrrad zur Schule. Hier sind meine Tipps
+  für ihn. Die große Straße sollst du nicht auf dem Fahrrad überqueren: Steig ab und
+  schieb das Fahrrad an der Ampel hinüber. Du darfst den Lenker nie mit beiden Händen
+  loslassen. Im Winter ist der Radweg gefährlich, denn man kann auf dem Eis rutschen.
+  Halte immer genug Abstand zu den Autos. Wenn du abbiegen willst, zeig es mit dem Arm.
+  Drück die Bremse langsam, nicht zu stark. Wenn du fällst, ruf mich sofort an: Du
+  sollst immer dein Handy mitnehmen. In der Schule kannst du die Jacke ausziehen und den
+  Helm in deine Tasche stecken. Schließ das Fahrrad gut ab, sonst kann es jemand
+  stehlen. Und wirf es nicht auf den Boden, sonst kannst du es kaputtmachen!
+questions:
+  - id: de-read-a2-a-velo-en-hiver.q1
+    prompt: "Was soll Jonas an der großen Straße machen?"
+    options:
+      - "Schnell über die Straße fahren"
+      - "Absteigen und das Fahrrad schieben"
+      - "Mit einer Hand fahren"
+    answer: "Absteigen und das Fahrrad schieben"
+    explain: "« Steig ab und schieb das Fahrrad an der Ampel hinüber. »"
+  - id: de-read-a2-a-velo-en-hiver.q2
+    prompt: "Warum ist der Radweg im Winter gefährlich?"
+    options:
+      - "Es gibt zu viele Autos."
+      - "Es ist zu dunkel."
+      - "Man kann auf dem Eis rutschen."
+    answer: "Man kann auf dem Eis rutschen."
+    explain: "« Im Winter ist der Radweg gefährlich, denn man kann auf dem Eis rutschen. »"
+  - id: de-read-a2-a-velo-en-hiver.q3
+    prompt: "Was soll Jonas immer mitnehmen?"
+    options:
+      - "Seine Jacke"
+      - "Sein Handy"
+      - "Eine Tasche"
+    answer: "Sein Handy"
+    explain: "« Du sollst immer dein Handy mitnehmen. »"

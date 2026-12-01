@@ -1162,3 +1162,5 @@
 - [2026-11-30] Modified: content-de/a2/vocab/*.yaml — ipa / fem_ipa written by build_vocab_ipa_de.py
 - [2026-11-30] Modified: scripts/build_vocab_ipa_de.py — 48 hand-checked IPA entries (A2 loans, garbled Wiktionary rows); CHECKED now wins over Wiktionary
 - [2026-11-30] Modified: content-de/a1/vocab/{de-familie,de-verben,de-wegbeschreibung,de-zahlen}.yaml — fixed garbled IPA (Cousin, nehmen, sagen, Süden, vierzehn)
+- [2026-11-30] Created: content-de/a2/comprehension/de-read-a2-*.yaml (20 files) — German A2 reading sets mirroring the French read-a2-* sets one-for-one, re-authored for Germany
+- [2026-11-30] Created: content-de/a2/comprehension/de-reading-*.yaml (9 files) — German A2 reading sets (blog, complaint, hotel e-mail, forum, itinerary, job ad, news, recipe, review); with the 20 above they cover all 336 cards of the 16 assigned A2 decks
