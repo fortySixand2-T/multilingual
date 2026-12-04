@@ -318,6 +318,30 @@ def check_comprehension_covers_vocab(level, bundle, report):
         )
 
 
+# a preposition in a verb pattern, and the forms it takes in a sentence
+PREPOSITION_FORMS = {
+    "à": {"à", "au", "aux"},
+    "de": {"de", "d", "du", "des"},
+    **{p: {p} for p in ("par", "dans", "en", "sur", "pour", "avec", "contre")},
+}
+
+
+def check_verb_patterns(level, bundle, report):
+    """Each pattern starts with its verb (or its pronominal form: s'agir de), and its
+    example uses one of the pattern's prepositions — "dire à qqn de + inf." may show
+    only its de ("il m'a dit de rester")."""
+    for vid, w in bundle.vocab.items():
+        verb = norm(w.fr)
+        for pat in w.patterns:
+            fr = re.sub(r"\(.*?\)", "", pat.fr).lower()  # "(il faut)" is a note
+            if not norm(fr).startswith((verb, f"se {verb}", f"s'{verb}")):
+                report(f"{level}/{vid}: pattern {pat.fr!r} does not start with {w.fr!r}")
+            preps = {t for t in re.findall(r"\w+", fr) if t in PREPOSITION_FORMS}
+            used = set(re.findall(r"\w+", pat.ex.lower()))
+            if preps and not any(PREPOSITION_FORMS[p] & used for p in preps):
+                report(f"{level}/{vid}: example {pat.ex!r} uses none of {sorted(preps)}")
+
+
 RULES = [
     check_exercise_shapes,
     check_vocab_fields,
@@ -330,6 +354,7 @@ RULES = [
     check_unit_icons_exist,
     check_comprehension_covers_vocab,
     check_explain_quotes_are_real,
+    check_verb_patterns,
 ]
 
 

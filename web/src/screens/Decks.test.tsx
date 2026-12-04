@@ -33,7 +33,16 @@ describe("Vocabulary decks", () => {
       cards: [
         { id: "maison", fr: "maison", en: "house", level: "a2", pos: "noun", tags: ["house"] },
         { id: "grand", fr: "grand", en: "big", level: "a2", pos: "adjective", tags: ["house"] },
-        { id: "habiter", fr: "habiter", en: "to live", level: "a2", pos: "verb", verb_group: "regular", tags: ["house"] },
+        {
+          id: "habiter",
+          fr: "habiter",
+          en: "to live",
+          level: "a2",
+          pos: "verb",
+          verb_group: "regular",
+          tags: ["house"],
+          patterns: [{ fr: "habiter à + ville", en: "to live in", ex: "J'habite à Laval.", ex_en: "I live in Laval." }],
+        },
         { id: "se_lever", fr: "se lever", en: "to get up", level: "a2", pos: "verb", verb_group: "regular", tags: ["routine"] },
         { id: "souvent", fr: "souvent", en: "often", level: "a2", pos: "adverb", tags: ["time"] },
       ],
@@ -51,6 +60,7 @@ describe("Vocabulary decks", () => {
     expect(await tile("regular verbs")).toHaveTextContent("1 cards");
     expect(await tile("pronominal verbs")).toHaveAttribute("href", "/vocab/a2/kind/pronominal");
     expect(await tile("other words")).toHaveTextContent("1 cards");
+    expect(await tile("verbs + preposition")).toHaveAttribute("href", "/vocab/a2/kind/preposition");
     expect(screen.queryByText("irregular verbs")).not.toBeInTheDocument(); // none at this level
     expect(await tile("★ All words")).toHaveTextContent("5 cards");
   });

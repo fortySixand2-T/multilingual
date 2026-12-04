@@ -5,7 +5,8 @@ import VocabWord from "../VocabWord";
 import WordDetail from "./WordDetail";
 import Conjugation from "../Conjugation";
 import { shuffled } from "../shuffle";
-import { deckKind, DeckKind, KIND_LABELS } from "../deckKind";
+import { deckKind, inDeck, KIND_LABELS, KindDeck } from "../deckKind";
+import VerbPatterns from "../VerbPatterns";
 
 // Flashcard study for one deck: show French (+ pronunciation), flip to the meaning,
 // mark known / still-learning. "Known" is persisted per user; "Still learning" resets
@@ -13,7 +14,7 @@ import { deckKind, DeckKind, KIND_LABELS } from "../deckKind";
 export default function Deck() {
   const { level = "", tag = "", kind = "", topic = "" } = useParams();
   const label = kind
-    ? KIND_LABELS[kind as Exclude<DeckKind, "noun">] ?? kind
+    ? KIND_LABELS[kind as KindDeck] ?? kind
     : topic
       ? `TCF · ${topic}`
       : tag === "all"
@@ -35,7 +36,7 @@ export default function Deck() {
         // a theme deck holds its nouns (other words have their own word-type decks);
         // "all" keeps everything
         const picked = kind
-          ? r.cards.filter((c) => deckKind(c) === kind)
+          ? r.cards.filter((c) => inDeck(c, kind))
           : topic
             ? r.cards.filter((c) => c.tcf_decks?.some((d) => d.level === level && d.topic === topic))
             : tag === "all"
@@ -106,9 +107,14 @@ export default function Deck() {
           {idx + 1} / {deck.length} · {label}{isKnown ? " · ✓ known" : ""}
         </div>
         <VocabWord card={card} />
+        {/* a verb shows how it links to what follows straight away: essayer de + inf. */}
+        {!!card.patterns?.length && (
+          <div style={{ fontSize: 18 }}>{card.patterns.map((p) => p.fr).join(" · ")}</div>
+        )}
         {flipped ? (
           <>
             <div style={{ fontSize: 20 }} className="muted">{card.en}</div>
+            {!!card.patterns?.length && <VerbPatterns patterns={card.patterns} />}
             {card.conjugation && <Conjugation rows={card.conjugation} />}
           </>
         ) : (

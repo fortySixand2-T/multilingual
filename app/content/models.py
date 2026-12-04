@@ -137,6 +137,17 @@ class Lesson(BaseModel):
         return self
 
 
+class VerbPattern(BaseModel):
+    """How a verb links to what follows: "essayer de + inf.", "demander qqch à qqn",
+    "chercher qqch" (no « pour »). Authored per level in `verb_patterns.yaml`."""
+
+    model_config = _Strict
+    fr: str  # starts with the verb itself
+    en: str
+    ex: str  # an example sentence…
+    ex_en: str  # …and its translation
+
+
 class Vocab(BaseModel):
     model_config = _Strict
     id: str  # this IS the FSRS card key
@@ -156,6 +167,8 @@ class Vocab(BaseModel):
     # Piper, disagreements hand-reviewed) — never hand-typed per card.
     ipa: str = ""
     fem_ipa: str = ""
+    # A verb's constructions (with its preposition, or none), from verb_patterns.yaml
+    patterns: list[VerbPattern] = []
 
     @model_validator(mode="after")
     def _fem_matches_gender(self) -> "Vocab":

@@ -1,13 +1,14 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api, VocabCard } from "../api";
-import { deckKind, KIND_LABELS } from "../deckKind";
+import { deckKind, inDeck, KIND_LABELS, KindDeck } from "../deckKind";
 
 // Vocabulary across every level. Each level has an "All words" deck, its nouns by
 // theme, then adjectives, regular / irregular / pronominal verbs (each card with its
-// present tense) and other words. The TCF topic decks (words picked from each TCF
+// present tense), verbs + preposition (essayer de, demander qqch à qqn) and other
+// words. The TCF topic decks (words picked from each TCF
 // reading set) follow.
-const KINDS = ["adjective", "regular", "irregular", "pronominal", "other"] as const;
+const KINDS = Object.keys(KIND_LABELS) as KindDeck[];
 
 function Tile({ to, title, count, dashed }: { to: string; title: string; count: number; dashed?: boolean }) {
   return (
@@ -53,13 +54,9 @@ export default function Decks() {
       </p>
 
       {[...levels].map(([level, words]) => {
-        const kinds = new Map<string, number>();
+        const kinds = new Map(KINDS.map((k) => [k, words.filter((c) => inDeck(c, k)).length]));
         const themes = new Map<string, number>();
-        for (const c of words) {
-          const kind = deckKind(c);
-          count(kinds, kind);
-          if (kind === "noun") for (const t of c.tags ?? []) count(themes, t);
-        }
+        for (const c of words) if (deckKind(c) === "noun") for (const t of c.tags ?? []) count(themes, t);
         return (
           <section key={level} style={{ marginTop: 20 }}>
             <h3 style={{ textTransform: "uppercase", margin: "0 0 8px" }}>{level}</h3>

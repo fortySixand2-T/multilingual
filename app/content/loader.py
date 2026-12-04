@@ -38,6 +38,13 @@ def load_level_vocab(content_root: str | FsPath, level: str) -> dict[str, Vocab]
             if v.id in vocab:
                 raise ContentError(f"duplicate vocab id {v.id!r} ({f.name})")
             vocab[v.id] = v
+    # verb id -> its constructions, kept in one reviewable file per level
+    patterns_file = FsPath(content_root) / level / "verb_patterns.yaml"
+    patterns = _read_yaml(patterns_file) if patterns_file.is_file() else {}
+    for vid, rows in (patterns or {}).items():
+        if vocab.get(vid) is None or vocab[vid].pos != "verb":
+            raise ContentError(f"verb_patterns.yaml: {vid!r} is not a verb in {level}'s vocab")
+        vocab[vid] = Vocab.model_validate({**vocab[vid].model_dump(), "patterns": rows})
     return vocab
 
 

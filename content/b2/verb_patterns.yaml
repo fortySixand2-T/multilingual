@@ -1,0 +1,29 @@
+# How each verb links to what follows: its preposition, or none. Each pattern starts
+# with the verb; qqn = quelqu'un (someone), qqch = quelque chose (something),
+# inf. = an infinitive. Shown on the verb's flashcard and in the "verbs + preposition"
+# deck. Verbs whose headword already carries it (renoncer à, bénéficier de…) need none.
+# Checked by scripts/check_content.py.
+
+s_etonner:
+  - { fr: "s'étonner de qqch / de + inf.", en: "to be surprised at (something / doing)", ex: "Je m'étonne de son silence.", ex_en: "I'm surprised at his silence." }
+exiger:
+  - { fr: "exiger qqch de qqn", en: "to demand something of someone", ex: "L'employeur exige beaucoup de ses employés.", ex_en: "The employer demands a lot of his staff." }
+redouter:
+  - { fr: "redouter de + inf.", en: "to dread (doing)", ex: "Elle redoute de perdre son emploi.", ex_en: "She dreads losing her job." }
+douter:
+  - { fr: "douter de qqch / qqn", en: "to doubt something / someone", ex: "Je doute de sa sincérité.", ex_en: "I doubt his sincerity." }
+craindre:
+  - { fr: "craindre de + inf.", en: "to fear (doing)", ex: "Les habitants craignent de devoir partir.", ex_en: "The residents fear they will have to leave." }
+regretter:
+  - { fr: "regretter de + inf.", en: "to regret (doing)", ex: "Je regrette de ne pas avoir appris l'anglais plus tôt.", ex_en: "I regret not learning English sooner." }
+envisager:
+  - { fr: "envisager de + inf.", en: "to consider (doing)", ex: "La ville envisage de fermer la rue aux voitures.", ex_en: "The city is considering closing the street to cars." }
+reprocher:
+  - { fr: "reprocher qqch à qqn", en: "to blame someone for something", ex: "On reproche au gouvernement son inaction.", ex_en: "The government is criticised for its inaction." }
+  - { fr: "reprocher à qqn de + inf.", en: "to criticise someone for (doing)", ex: "Elle lui reproche d'être toujours en retard.", ex_en: "She criticises him for always being late." }
+se_rejouir:
+  - { fr: "se réjouir de qqch / de + inf.", en: "to be delighted about (something / doing)", ex: "Nous nous réjouissons de cette décision.", ex_en: "We are delighted with this decision." }
+importer:
+  - { fr: "importer de + inf. (il importe de)", en: "to be important to (do)", ex: "Il importe de réduire nos déchets.", ex_en: "It is important to reduce our waste." }
+prendre_position:
+  - { fr: "prendre position sur / contre qqch", en: "to take a stand on / against something", ex: "Le maire a pris position contre le projet.", ex_en: "The mayor took a stand against the project." }

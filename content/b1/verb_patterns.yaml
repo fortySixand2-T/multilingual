@@ -1,0 +1,57 @@
+# How each verb links to what follows: its preposition, or none. Each pattern starts
+# with the verb; qqn = quelqu'un (someone), qqch = quelque chose (something),
+# inf. = an infinitive. Shown on the verb's flashcard and in the "verbs + preposition"
+# deck. Verbs whose headword already carries it (commencer à, essayer de…) need none.
+# Checked by scripts/check_content.py.
+
+se_disputer:
+  - { fr: "se disputer avec qqn", en: "to argue with someone", ex: "Il se dispute souvent avec son frère.", ex_en: "He often argues with his brother." }
+signaler:
+  - { fr: "signaler qqch à qqn", en: "to report something to someone", ex: "J'ai signalé la fuite d'eau au propriétaire.", ex_en: "I reported the water leak to the landlord." }
+partager:
+  - { fr: "partager qqch avec qqn", en: "to share something with someone", ex: "Je partage un appartement avec deux amis.", ex_en: "I share a flat with two friends." }
+valoir:
+  - { fr: "valoir mieux + inf. (il vaut mieux)", en: "to be better to (do) — no preposition", ex: "Il vaut mieux réserver à l'avance.", ex_en: "It's better to book in advance." }
+suffire:
+  - { fr: "suffire de + inf. (il suffit de)", en: "to only need to (do)", ex: "Il suffit de remplir ce formulaire.", ex_en: "You only need to fill in this form." }
+agir:
+  - { fr: "s'agir de qqch (il s'agit de)", en: "to be about something", ex: "Dans ce texte, il s'agit du logement.", ex_en: "This text is about housing." }
+empecher:
+  - { fr: "empêcher qqn de + inf.", en: "to prevent someone from (doing)", ex: "Le bruit m'empêche de dormir.", ex_en: "The noise stops me from sleeping." }
+ressembler:
+  - { fr: "ressembler à qqn", en: "to look like someone", ex: "Tu ressembles à ton père.", ex_en: "You look like your father." }
+remettre:
+  - { fr: "remettre qqch à qqn", en: "to hand something to someone", ex: "Remettez votre dossier à l'accueil.", ex_en: "Hand in your file at reception." }
+prier:
+  - { fr: "prier qqn de + inf.", en: "to ask someone (formally) to (do)", ex: "Je vous prie de patienter.", ex_en: "Please wait." }
+s_inscrire:
+  - { fr: "s'inscrire à qqch", en: "to sign up for something", ex: "Je me suis inscrit à un cours de français.", ex_en: "I signed up for a French class." }
+se_renseigner:
+  - { fr: "se renseigner sur qqch", en: "to find out about something", ex: "Je me renseigne sur les frais de scolarité.", ex_en: "I'm finding out about tuition fees." }
+se_plaindre:
+  - { fr: "se plaindre de qqch / à qqn", en: "to complain about something / to someone", ex: "Les locataires se plaignent du bruit au concierge.", ex_en: "The tenants complain to the superintendent about the noise." }
+se_debrouiller:
+  - { fr: "se débrouiller pour + inf.", en: "to manage to (do), find a way to", ex: "Débrouille-toi pour arriver à l'heure.", ex_en: "Find a way to be on time." }
+se_rendre_compte:
+  - { fr: "se rendre compte de qqch", en: "to realise something", ex: "Je ne me rendais pas compte de la distance.", ex_en: "I didn't realise how far it was." }
+s_excuser:
+  - { fr: "s'excuser de + inf. / pour qqch", en: "to apologise for (doing / something)", ex: "Je m'excuse pour le retard.", ex_en: "I'm sorry for the delay." }
+louer:
+  - { fr: "louer qqch à qqn", en: "to rent something to / from someone", ex: "Nous louons l'appartement à un couple.", ex_en: "We're renting the flat to a couple." }
+manquer:
+  - { fr: "manquer à qqn", en: "to be missed by someone — « tu me manques » = I miss you", ex: "Sa famille manque beaucoup à Paul.", ex_en: "Paul misses his family a lot." }
+  - { fr: "manquer de qqch", en: "to lack something", ex: "On manque de temps.", ex_en: "We're short of time." }
+prevoir:
+  - { fr: "prévoir de + inf.", en: "to plan to (do)", ex: "Nous prévoyons de déménager en juillet.", ex_en: "We're planning to move in July." }
+raconter:
+  - { fr: "raconter qqch à qqn", en: "to tell someone something", ex: "Raconte ton voyage à tes amis !", ex_en: "Tell your friends about your trip!" }
+conseiller:
+  - { fr: "conseiller à qqn de + inf.", en: "to advise someone to (do)", ex: "Je te conseille de partir tôt.", ex_en: "I advise you to leave early." }
+recommander:
+  - { fr: "recommander à qqn de + inf.", en: "to recommend that someone (do)", ex: "Le médecin recommande aux patients de boire de l'eau.", ex_en: "The doctor recommends that patients drink water." }
+preferer:
+  - { fr: "préférer + inf.", en: "to prefer (doing) — no preposition", ex: "Je préfère travailler le matin.", ex_en: "I prefer working in the morning." }
+comparer:
+  - { fr: "comparer qqch à / avec qqch", en: "to compare something with something", ex: "On compare les prix avec ceux du marché.", ex_en: "We compare the prices with the market's." }
+remplacer:
+  - { fr: "remplacer qqch par qqch", en: "to replace something with something", ex: "J'ai remplacé la vieille fenêtre par une neuve.", ex_en: "I replaced the old window with a new one." }

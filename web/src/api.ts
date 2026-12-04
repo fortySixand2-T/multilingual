@@ -412,6 +412,9 @@ export type Readiness = {
   target_clb: number;
 };
 
+// How a verb links to what follows (its preposition, or none), with an example.
+export type VerbPattern = { fr: string; en: string; ex: string; ex_en: string };
+
 export type VocabCard = {
   id: string;
   fr: string;
@@ -429,6 +432,7 @@ export type VocabCard = {
   in_review?: boolean;
   verb_group?: "regular" | "irregular"; // verbs only
   conjugation?: [string, string][]; // verbs only: present tense, [subject, verb] rows
+  patterns?: VerbPattern[]; // verbs only: "essayer de + inf.", "demander qqch à qqn"…
   tcf_decks?: { level: string; topic: string }[]; // TCF reading sets that picked this word
 };
 
