@@ -834,3 +834,11 @@
 - [2026-12-04] Modified: web/src/screens/Decks.tsx — each level: All words, nouns by theme, then adjectives, regular / irregular / pronominal verbs and other words; TCF topics after the levels
 - [2026-12-04] Modified: web/src/screens/Deck.tsx, web/src/App.tsx — /vocab/:level/kind/:kind decks; theme decks hold nouns only; old /verbs/ links still work
 - [2026-12-04] Modified: web/src/screens/Deck.test.tsx, web/src/screens/Decks.test.tsx — word-type decks, pronominal deck, level layout
+- [2026-12-04] Created: content/{a1,a2,b1,b2}/verb_patterns.yaml — 117 verbs with their constructions (essayer de + inf., demander qqch à qqn, chercher qqch — no « pour »…), each with an example
+- [2026-12-04] Modified: app/content/models.py, app/content/loader.py — Vocab.patterns (VerbPattern), attached from each level's verb_patterns.yaml
+- [2026-12-04] Modified: scripts/check_content.py — a pattern starts with its verb and its example uses one of its prepositions
+- [2026-12-04] Created: tests/test_verb_patterns.py — loader and check rules; Modified: tests/test_content_sync.py — /content/vocab serves patterns
+- [2026-12-04] Created: web/src/VerbPatterns.tsx — a verb's patterns with meaning and example on the back of its card
+- [2026-12-04] Modified: web/src/api.ts, web/src/deckKind.ts — VerbPattern; a "verbs + preposition" deck
+- [2026-12-04] Modified: web/src/screens/Deck.tsx, web/src/screens/Decks.tsx — patterns on the card front; the new deck after the verb decks
+- [2026-12-04] Modified: web/src/screens/Deck.test.tsx, web/src/screens/Decks.test.tsx — patterns on the card and the preposition deck
