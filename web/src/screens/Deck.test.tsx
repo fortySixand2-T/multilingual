@@ -27,12 +27,13 @@ const cards = [
   { id: "salut", fr: "salut", en: "hi", tags: ["greeting"] },
 ];
 
-const renderDeck = (path = "/vocab/a1/greeting") =>
+const renderDeck = (path = "/vocab/a1/all") =>
   render(
     <MemoryRouter initialEntries={[path]}>
       <Routes>
         <Route path="/vocab/:level/:tag" element={<Deck />} />
-        <Route path="/vocab/:level/verbs/:group" element={<Deck />} />
+        <Route path="/vocab/:level/kind/:kind" element={<Deck />} />
+        <Route path="/vocab/:level/verbs/:kind" element={<Deck />} />
         <Route path="/vocab/:level/tcf/:topic" element={<Deck />} />
       </Routes>
     </MemoryRouter>,
@@ -140,7 +141,7 @@ describe("Deck flashcards", () => {
     };
     const parler = { ...aller, id: "parler", fr: "parler", en: "to speak", verb_group: "regular" };
     vi.mocked(api.vocab).mockResolvedValue({ cards: [aller, parler] } as never);
-    renderDeck("/vocab/a1/verbs/irregular");
+    renderDeck("/vocab/a1/kind/irregular");
 
     expect(await screen.findByText("aller")).toBeInTheDocument();
     expect(screen.getByText(/1 \/ 1 · irregular verbs/)).toBeInTheDocument();
@@ -166,7 +167,7 @@ describe("Deck flashcards", () => {
     expect(api.vocab).toHaveBeenCalledWith(); // every level, not just b1
   });
 
-  it("a theme deck leaves its verbs to the Verbs decks", async () => {
+  it("a theme deck holds only its nouns", async () => {
     vi.mocked(api.vocab).mockResolvedValue({
       cards: [
         { id: "maison", fr: "maison", en: "house", pos: "noun", tags: ["house"] },
@@ -187,5 +188,29 @@ describe("Deck flashcards", () => {
     } as never);
     renderDeck("/vocab/a1/all");
     expect(await screen.findByText(/1 \/ 2 · all words/)).toBeInTheDocument();
+  });
+
+  it("pronominal verbs have their own deck, apart from regular and irregular", async () => {
+    vi.mocked(api.vocab).mockResolvedValue({
+      cards: [
+        { id: "se_lever", fr: "se lever", en: "to get up", pos: "verb", verb_group: "regular" },
+        { id: "s_inscrire", fr: "s'inscrire", en: "to enrol", pos: "verb", verb_group: "irregular" },
+        { id: "lever", fr: "lever", en: "to lift", pos: "verb", verb_group: "regular" },
+      ],
+    } as never);
+    renderDeck("/vocab/a2/kind/pronominal");
+    expect(await screen.findByText(/1 \/ 2 · pronominal verbs/)).toBeInTheDocument();
+  });
+
+  it("the old verbs link still opens its deck, without the pronominal verbs", async () => {
+    vi.mocked(api.vocab).mockResolvedValue({
+      cards: [
+        { id: "se_lever", fr: "se lever", en: "to get up", pos: "verb", verb_group: "regular" },
+        { id: "lever", fr: "lever", en: "to lift", pos: "verb", verb_group: "regular" },
+      ],
+    } as never);
+    renderDeck("/vocab/a2/verbs/regular");
+    expect(await screen.findByText("lever")).toBeInTheDocument();
+    expect(screen.getByText(/1 \/ 1 · regular verbs/)).toBeInTheDocument();
   });
 });
