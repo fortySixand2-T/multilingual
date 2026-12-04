@@ -1,11 +1,30 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api, VocabCard } from "../api";
+import { deckKind, KIND_LABELS } from "../deckKind";
 
-// Vocabulary across every level: verb decks first (regular / irregular per level,
-// each card with its present tense), TCF topic decks (words picked from each TCF
-// reading set), then themed decks (by tag, without the verbs), with an "All words"
-// deck per level for one big study session.
+// Vocabulary across every level. Each level has an "All words" deck, its nouns by
+// theme, then adjectives, regular / irregular / pronominal verbs (each card with its
+// present tense) and other words. The TCF topic decks (words picked from each TCF
+// reading set) follow.
+const KINDS = ["adjective", "regular", "irregular", "pronominal", "other"] as const;
+
+function Tile({ to, title, count, dashed }: { to: string; title: string; count: number; dashed?: boolean }) {
+  return (
+    <Link
+      to={to}
+      className="card"
+      style={{ flex: "1 1 140px", textDecoration: "none", borderStyle: dashed ? "dashed" : undefined }}
+    >
+      <div style={{ fontWeight: 700, textTransform: "capitalize" }}>{title}</div>
+      <div className="muted" style={{ fontSize: 13 }}>{count} cards</div>
+    </Link>
+  );
+}
+
+const row = { display: "flex", flexWrap: "wrap", gap: 12, marginBottom: 12 } as const;
+const subhead = { margin: "8px 0 6px", fontSize: 14 } as const;
+
 export default function Decks() {
   const [cards, setCards] = useState<VocabCard[] | null>(null);
   const [error, setError] = useState("");
@@ -17,117 +36,73 @@ export default function Decks() {
   if (error) return <div className="card center">Couldn't load vocabulary: {error}</div>;
   if (!cards) return <div className="muted">Loading…</div>;
 
-  // level -> { total, tag -> count }, preserving the order levels first appear
-  const levels: { level: string; total: number; tags: [string, number][] }[] = [];
-  for (const c of cards) {
-    const lvl = c.level ?? "?";
-    let entry = levels.find((l) => l.level === lvl);
-    if (!entry) {
-      entry = { level: lvl, total: 0, tags: [] };
-      levels.push(entry);
-    }
-    entry.total += 1;
-    if (c.verb_group) continue; // verbs live in the Verbs decks, not in the themes
-    for (const t of c.tags ?? []) {
-      const tc = entry.tags.find((x) => x[0] === t);
-      if (tc) tc[1] += 1;
-      else entry.tags.push([t, 1]);
-    }
-  }
-  for (const l of levels) l.tags.sort((a, b) => a[0].localeCompare(b[0]));
-  const verbs = (level: string, group: string) =>
-    cards.filter((c) => c.level === level && c.verb_group === group).length;
+  const count = (m: Map<string, number>, key: string) => m.set(key, (m.get(key) ?? 0) + 1);
+  // level -> its cards, preserving the order levels first appear
+  const levels = new Map<string, VocabCard[]>();
+  for (const c of cards) levels.set(c.level ?? "?", [...(levels.get(c.level ?? "?") ?? []), c]);
   // "level/topic" -> word count, for each TCF reading set's deck
   const tcf = new Map<string, number>();
-  for (const c of cards)
-    for (const d of c.tcf_decks ?? []) tcf.set(`${d.level}/${d.topic}`, (tcf.get(`${d.level}/${d.topic}`) ?? 0) + 1);
-  const tcfDecks = [...tcf].sort((a, b) => a[0].localeCompare(b[0]));
+  for (const c of cards) for (const d of c.tcf_decks ?? []) count(tcf, `${d.level}/${d.topic}`);
 
   return (
     <div>
       <h2 style={{ marginBottom: 4 }}>Vocabulary</h2>
       <p className="muted" style={{ marginTop: 0 }}>
-        Flip through a theme to memorize — {cards.length} words across {levels.length} levels.
+        Flip through a deck to memorize — {cards.length} words across {levels.size} levels. Flip a
+        verb for its present tense.
       </p>
 
-      <section style={{ marginTop: 20 }}>
-        <h3 style={{ margin: "0 0 4px" }}>Verbs</h3>
-        <p className="muted" style={{ marginTop: 0, fontSize: 14 }}>
-          Regular and irregular verbs by level — flip a card for its present tense.
-        </p>
-        {levels.map(({ level }) => (
-          <div key={level} style={{ display: "flex", flexWrap: "wrap", gap: 12, marginBottom: 12 }}>
-            {(["regular", "irregular"] as const).map((group) => (
-              <Link
-                key={group}
-                to={`/vocab/${level}/verbs/${group}`}
-                className="card"
-                style={{ flex: "1 1 140px", textDecoration: "none" }}
-              >
-                <div style={{ fontWeight: 700 }}>
-                  <span style={{ textTransform: "uppercase" }}>{level}</span> · {group} verbs
-                </div>
-                <div className="muted" style={{ fontSize: 13 }}>{verbs(level, group)} cards</div>
-              </Link>
-            ))}
-          </div>
-        ))}
-      </section>
+      {[...levels].map(([level, words]) => {
+        const kinds = new Map<string, number>();
+        const themes = new Map<string, number>();
+        for (const c of words) {
+          const kind = deckKind(c);
+          count(kinds, kind);
+          if (kind === "noun") for (const t of c.tags ?? []) count(themes, t);
+        }
+        return (
+          <section key={level} style={{ marginTop: 20 }}>
+            <h3 style={{ textTransform: "uppercase", margin: "0 0 8px" }}>{level}</h3>
+            <div style={row}>
+              <Tile to={`/vocab/${level}/all`} title="★ All words" count={words.length} dashed />
+            </div>
+            <h4 style={subhead}>Nouns by theme</h4>
+            <div style={row}>
+              {[...themes].sort((a, b) => a[0].localeCompare(b[0])).map(([tag, n]) => (
+                <Tile key={tag} to={`/vocab/${level}/${encodeURIComponent(tag)}`} title={tag} count={n} />
+              ))}
+            </div>
+            <h4 style={subhead}>Adjectives, verbs and other words</h4>
+            <div style={row}>
+              {KINDS.filter((k) => kinds.get(k)).map((k) => (
+                <Tile key={k} to={`/vocab/${level}/kind/${k}`} title={KIND_LABELS[k]} count={kinds.get(k)!} />
+              ))}
+            </div>
+          </section>
+        );
+      })}
 
-      {tcfDecks.length > 0 && (
+      {tcf.size > 0 && (
         <section style={{ marginTop: 20 }}>
           <h3 style={{ margin: "0 0 4px" }}>TCF topics</h3>
           <p className="muted" style={{ marginTop: 0, fontSize: 14 }}>
             The key words of each TCF reading set — learn them before or after you read.
           </p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-            {tcfDecks.map(([key, count]) => {
+          <div style={row}>
+            {[...tcf].sort((a, b) => a[0].localeCompare(b[0])).map(([key, n]) => {
               const [level, topic] = key.split("/");
               return (
-                <Link
+                <Tile
                   key={key}
                   to={`/vocab/${level}/tcf/${encodeURIComponent(topic)}`}
-                  className="card"
-                  style={{ flex: "1 1 140px", textDecoration: "none" }}
-                >
-                  <div style={{ fontWeight: 700 }}>
-                    <span style={{ textTransform: "uppercase" }}>{level}</span> ·{" "}
-                    <span style={{ textTransform: "capitalize" }}>{topic}</span>
-                  </div>
-                  <div className="muted" style={{ fontSize: 13 }}>{count} cards</div>
-                </Link>
+                  title={`${level.toUpperCase()} · ${topic}`}
+                  count={n}
+                />
               );
             })}
           </div>
         </section>
       )}
-
-      {levels.map(({ level, total, tags }) => (
-        <section key={level} style={{ marginTop: 20 }}>
-          <h3 style={{ textTransform: "uppercase", margin: "0 0 8px" }}>{level}</h3>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-            <Link
-              to={`/vocab/${level}/all`}
-              className="card"
-              style={{ flex: "1 1 140px", textDecoration: "none", borderStyle: "dashed" }}
-            >
-              <div style={{ fontWeight: 700 }}>★ All words</div>
-              <div className="muted" style={{ fontSize: 13 }}>{total} cards</div>
-            </Link>
-            {tags.map(([tag, count]) => (
-              <Link
-                key={tag}
-                to={`/vocab/${level}/${encodeURIComponent(tag)}`}
-                className="card"
-                style={{ flex: "1 1 140px", textDecoration: "none" }}
-              >
-                <div style={{ fontWeight: 700, textTransform: "capitalize" }}>{tag}</div>
-                <div className="muted" style={{ fontSize: 13 }}>{count} cards</div>
-              </Link>
-            ))}
-          </div>
-        </section>
-      ))}
     </div>
   );
 }

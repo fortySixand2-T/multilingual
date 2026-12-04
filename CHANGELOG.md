@@ -830,3 +830,7 @@
 - [2026-11-20] Modified: web/src/screens/Decks.tsx — theme deck tiles no longer count verbs (they have their own Verbs decks); the old per-level "verbs" tiles disappear
 - [2026-11-20] Modified: web/src/screens/Deck.tsx — a theme deck leaves out verbs; "All words" keeps every word
 - [2026-11-20] Modified: web/src/screens/Deck.test.tsx — theme deck without verbs; All words with them
+- [2026-12-04] Created: web/src/deckKind.ts — which word-type deck a card belongs to (noun, adjective, regular / irregular / pronominal verb, other)
+- [2026-12-04] Modified: web/src/screens/Decks.tsx — each level: All words, nouns by theme, then adjectives, regular / irregular / pronominal verbs and other words; TCF topics after the levels
+- [2026-12-04] Modified: web/src/screens/Deck.tsx, web/src/App.tsx — /vocab/:level/kind/:kind decks; theme decks hold nouns only; old /verbs/ links still work
+- [2026-12-04] Modified: web/src/screens/Deck.test.tsx, web/src/screens/Decks.test.tsx — word-type decks, pronominal deck, level layout

@@ -60,7 +60,8 @@ export default function App() {
           <Route path="/my-deck" element={<MyDeck />} />
           <Route path="/hardest" element={<Hardest />} />
           <Route path="/vocab/:level/:tag" element={<Deck />} />
-          <Route path="/vocab/:level/verbs/:group" element={<Deck />} />
+          <Route path="/vocab/:level/kind/:kind" element={<Deck />} />
+          <Route path="/vocab/:level/verbs/:kind" element={<Deck />} />
           <Route path="/vocab/:level/tcf/:topic" element={<Deck />} />
           <Route path="/comprehension" element={<Comprehension />} />
           <Route path="/comprehension/:id" element={<ComprehensionSet />} />

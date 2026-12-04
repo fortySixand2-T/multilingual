@@ -5,13 +5,20 @@ import VocabWord from "../VocabWord";
 import WordDetail from "./WordDetail";
 import Conjugation from "../Conjugation";
 import { shuffled } from "../shuffle";
+import { deckKind, DeckKind, KIND_LABELS } from "../deckKind";
 
 // Flashcard study for one deck: show French (+ pronunciation), flip to the meaning,
 // mark known / still-learning. "Known" is persisted per user; "Still learning" resets
 // it. Free study — independent of the scheduled SRS review.
 export default function Deck() {
-  const { level = "", tag = "", group = "", topic = "" } = useParams();
-  const label = group ? `${group} verbs` : topic ? `TCF · ${topic}` : tag === "all" ? "all words" : tag;
+  const { level = "", tag = "", kind = "", topic = "" } = useParams();
+  const label = kind
+    ? KIND_LABELS[kind as Exclude<DeckKind, "noun">] ?? kind
+    : topic
+      ? `TCF · ${topic}`
+      : tag === "all"
+        ? "all words"
+        : tag;
   const [cards, setCards] = useState<VocabCard[] | null>(null);
   const [error, setError] = useState("");
   const [idx, setIdx] = useState(0);
@@ -22,23 +29,24 @@ export default function Deck() {
 
   useEffect(() => {
     // a TCF topic deck draws its words from every level
-    const fetched = topic ? api.vocab() : api.vocab(level, group || tag === "all" ? undefined : tag);
+    const fetched = topic ? api.vocab() : api.vocab(level, kind || tag === "all" ? undefined : tag);
     fetched
       .then((r) => {
-        // a theme deck leaves its verbs to the Verbs decks; "all" keeps everything
-        const picked = group
-          ? r.cards.filter((c) => c.verb_group === group)
+        // a theme deck holds its nouns (other words have their own word-type decks);
+        // "all" keeps everything
+        const picked = kind
+          ? r.cards.filter((c) => deckKind(c) === kind)
           : topic
             ? r.cards.filter((c) => c.tcf_decks?.some((d) => d.level === level && d.topic === topic))
             : tag === "all"
               ? r.cards
-              : r.cards.filter((c) => !c.verb_group);
+              : r.cards.filter((c) => deckKind(c) === "noun");
         setCards(picked);
         setKnownIds(new Set(picked.filter((c) => c.known).map((c) => c.id)));
         setReviewIds(new Set(picked.filter((c) => c.in_review).map((c) => c.id)));
       })
       .catch((e) => setError(e.message));
-  }, [level, tag, group, topic]);
+  }, [level, tag, kind, topic]);
 
   // shuffle once per load so the deck isn't always in the same order
   const deck = useMemo(() => (cards ? shuffled(cards) : []), [cards]);
