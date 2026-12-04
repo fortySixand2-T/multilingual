@@ -342,3 +342,16 @@ def test_srs_queue_attaches_audio_key():
     due = client.get("/srs/queue", params={"limit": 100}).json()["due"]
     card = next(c for c in due if c["card_key"] == "bonsoir")
     assert card["vocab"]["audio"] == "a1/audio/bonsoir.mp3"
+
+
+def test_vocab_verbs_carry_their_patterns():
+    cards = {
+        c["id"]: c for c in client.get("/content/vocab", params={"level": "a1"}).json()["cards"]
+    }
+    assert cards["essayer"]["patterns"][0] == {
+        "fr": "essayer de + inf.",
+        "en": "to try to (do)",
+        "ex": "J'essaie de parler français tous les jours.",
+        "ex_en": "I try to speak French every day.",
+    }
+    assert cards["cafe"]["patterns"] == []

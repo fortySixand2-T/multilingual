@@ -1,0 +1,121 @@
+# How each verb links to what follows: its preposition, or none. Each pattern starts
+# with the verb; qqn = quelqu'un (someone), qqch = quelque chose (something),
+# inf. = an infinitive. Shown on the verb's flashcard and in the "verbs + preposition"
+# deck. Checked by scripts/check_content.py.
+
+souhaiter:
+  - { fr: "souhaiter + inf.", en: "to wish to (do) — no preposition", ex: "Je souhaite parler au directeur.", ex_en: "I would like to speak to the manager." }
+  - { fr: "souhaiter qqch à qqn", en: "to wish someone something", ex: "Je souhaite un bon anniversaire à Marie.", ex_en: "I wish Marie a happy birthday." }
+inviter:
+  - { fr: "inviter qqn à + inf.", en: "to invite someone to (do)", ex: "Je t'invite à dîner samedi.", ex_en: "I'm inviting you to dinner on Saturday." }
+repondre:
+  - { fr: "répondre à qqn / qqch", en: "to answer someone / something", ex: "Je réponds à ton message ce soir.", ex_en: "I'll answer your message tonight." }
+discuter:
+  - { fr: "discuter de qqch avec qqn", en: "to discuss something with someone", ex: "On discute du projet avec le chef.", ex_en: "We're discussing the project with the boss." }
+expliquer:
+  - { fr: "expliquer qqch à qqn", en: "to explain something to someone", ex: "Le prof explique la règle aux élèves.", ex_en: "The teacher explains the rule to the pupils." }
+demander:
+  - { fr: "demander qqch à qqn", en: "to ask someone for something", ex: "Je demande l'addition au serveur.", ex_en: "I ask the waiter for the bill." }
+  - { fr: "demander à qqn de + inf.", en: "to ask someone to (do)", ex: "Elle demande à son fils de ranger sa chambre.", ex_en: "She asks her son to tidy his room." }
+remercier:
+  - { fr: "remercier qqn de / pour qqch", en: "to thank someone for something", ex: "Je vous remercie pour votre aide.", ex_en: "Thank you for your help." }
+  - { fr: "remercier qqn de + inf.", en: "to thank someone for (doing)", ex: "Merci de m'avoir aidé — je te remercie d'être venu.", ex_en: "Thanks for helping me — thank you for coming." }
+aider:
+  - { fr: "aider qqn à + inf.", en: "to help someone (do)", ex: "J'aide ma sœur à faire ses devoirs.", ex_en: "I help my sister do her homework." }
+appeler:
+  - { fr: "appeler qqn", en: "to call someone — no preposition (but téléphoner à qqn)", ex: "J'appelle ma mère tous les dimanches.", ex_en: "I call my mother every Sunday." }
+prevenir:
+  - { fr: "prévenir qqn de qqch", en: "to warn / let someone know about something", ex: "Préviens-moi de ton retard.", ex_en: "Let me know if you're late." }
+emprunter:
+  - { fr: "emprunter qqch à qqn", en: "to borrow something from someone — « à », not « de »", ex: "J'emprunte la voiture à mon frère.", ex_en: "I'm borrowing the car from my brother." }
+preter:
+  - { fr: "prêter qqch à qqn", en: "to lend something to someone", ex: "Je prête mon vélo à Lucas.", ex_en: "I'm lending my bike to Lucas." }
+rembourser:
+  - { fr: "rembourser qqch à qqn", en: "to pay someone back something", ex: "Je rembourse les vingt dollars à mon ami demain.", ex_en: "I'll pay my friend back the twenty dollars tomorrow." }
+aimer:
+  - { fr: "aimer + inf.", en: "to like (doing) — no preposition", ex: "J'aime lire le soir.", ex_en: "I like reading in the evening." }
+detester:
+  - { fr: "détester + inf.", en: "to hate (doing) — no preposition", ex: "Je déteste attendre.", ex_en: "I hate waiting." }
+penser:
+  - { fr: "penser à qqn / qqch", en: "to think about someone / something", ex: "Je pense à toi.", ex_en: "I'm thinking about you." }
+  - { fr: "penser qqch de qqch", en: "to think of (an opinion)", ex: "Qu'est-ce que tu penses de ce film ?", ex_en: "What do you think of this film?" }
+  - { fr: "penser + inf.", en: "to intend to (do) — no preposition", ex: "Je pense partir en juillet.", ex_en: "I'm thinking of leaving in July." }
+esperer:
+  - { fr: "espérer + inf.", en: "to hope to (do) — no preposition", ex: "J'espère réussir l'examen.", ex_en: "I hope to pass the exam." }
+rire:
+  - { fr: "rire de qqn / qqch", en: "to laugh at someone / something", ex: "Ils rient de la blague.", ex_en: "They're laughing at the joke." }
+sourire:
+  - { fr: "sourire à qqn", en: "to smile at someone", ex: "Le bébé sourit à sa mère.", ex_en: "The baby smiles at his mother." }
+reussir:
+  - { fr: "réussir à + inf.", en: "to succeed in (doing)", ex: "J'ai réussi à trouver un appartement.", ex_en: "I managed to find a flat." }
+  - { fr: "réussir qqch", en: "to pass (an exam) — no preposition", ex: "Elle a réussi son examen.", ex_en: "She passed her exam." }
+echouer:
+  - { fr: "échouer à qqch", en: "to fail (an exam)", ex: "Il a échoué à l'examen de conduite.", ex_en: "He failed his driving test." }
+jouer:
+  - { fr: "jouer à + jeu / sport", en: "to play (a game / sport)", ex: "Les enfants jouent au soccer.", ex_en: "The children are playing soccer." }
+  - { fr: "jouer de + instrument", en: "to play (an instrument)", ex: "Elle joue du piano et de la guitare.", ex_en: "She plays the piano and the guitar." }
+rever:
+  - { fr: "rêver de qqch / de + inf.", en: "to dream of (something / doing)", ex: "Je rêve de voyager au Japon.", ex_en: "I dream of travelling to Japan." }
+presenter:
+  - { fr: "présenter qqn à qqn", en: "to introduce someone to someone", ex: "Je te présente à mes parents ce soir.", ex_en: "I'm introducing you to my parents tonight." }
+voler:
+  - { fr: "voler qqch à qqn", en: "to steal something from someone — « à »", ex: "On a volé son portefeuille à mon père.", ex_en: "Someone stole my father's wallet." }
+samuser:
+  - { fr: "s'amuser à + inf.", en: "to have fun (doing)", ex: "Les enfants s'amusent à construire un château.", ex_en: "The children are having fun building a castle." }
+sinquieter:
+  - { fr: "s'inquiéter pour qqn / de qqch", en: "to worry about someone / something", ex: "Je m'inquiète pour ma fille.", ex_en: "I'm worried about my daughter." }
+se_marier:
+  - { fr: "se marier avec qqn", en: "to marry someone — « avec », not « à »", ex: "Elle se marie avec Thomas en juin.", ex_en: "She's marrying Thomas in June." }
+quitter:
+  - { fr: "quitter qqn / un lieu", en: "to leave someone / a place — no « de »", ex: "Je quitte le bureau à six heures.", ex_en: "I leave the office at six." }
+partir:
+  - { fr: "partir de / pour + lieu", en: "to leave (from) / for a place", ex: "Le train part de Montréal pour Québec.", ex_en: "The train leaves Montreal for Quebec City." }
+mourir:
+  - { fr: "mourir de qqch", en: "to die of something", ex: "Je meurs de faim !", ex_en: "I'm starving!" }
+arreter:
+  - { fr: "arrêter de + inf.", en: "to stop (doing)", ex: "J'ai arrêté de fumer.", ex_en: "I've stopped smoking." }
+rendre:
+  - { fr: "rendre qqch à qqn", en: "to give something back to someone", ex: "Je rends le livre à la bibliothèque.", ex_en: "I'm returning the book to the library." }
+  - { fr: "rendre visite à qqn", en: "to visit someone (but visiter un lieu)", ex: "Je rends visite à mes grands-parents.", ex_en: "I'm visiting my grandparents." }
+envoyer:
+  - { fr: "envoyer qqch à qqn", en: "to send something to someone", ex: "J'envoie un courriel à mon professeur.", ex_en: "I'm sending an email to my teacher." }
+offrir:
+  - { fr: "offrir qqch à qqn", en: "to give someone something (as a gift)", ex: "J'offre des fleurs à ma mère.", ex_en: "I'm giving my mother flowers." }
+  - { fr: "offrir de + inf.", en: "to offer to (do)", ex: "Il m'a offert de m'aider.", ex_en: "He offered to help me." }
+apporter:
+  - { fr: "apporter qqch à qqn", en: "to bring something to someone", ex: "J'apporte un gâteau à mes voisins.", ex_en: "I'm bringing a cake to my neighbours." }
+montrer:
+  - { fr: "montrer qqch à qqn", en: "to show someone something", ex: "Je montre les photos à mes amis.", ex_en: "I'm showing my friends the photos." }
+poser:
+  - { fr: "poser une question à qqn", en: "to ask someone a question", ex: "Je pose une question au professeur.", ex_en: "I'm asking the teacher a question." }
+laisser:
+  - { fr: "laisser qqn + inf.", en: "to let someone (do) — no preposition", ex: "Laisse-moi parler !", ex_en: "Let me speak!" }
+vendre:
+  - { fr: "vendre qqch à qqn", en: "to sell something to someone", ex: "Il vend sa voiture à un collègue.", ex_en: "He's selling his car to a colleague." }
+cacher:
+  - { fr: "cacher qqch à qqn", en: "to hide something from someone", ex: "Elle cache la vérité à ses parents.", ex_en: "She hides the truth from her parents." }
+falloir:
+  - { fr: "falloir + inf. (il faut)", en: "to be necessary to (do) — no preposition", ex: "Il faut partir maintenant.", ex_en: "We have to leave now." }
+sembler:
+  - { fr: "sembler + inf.", en: "to seem to (do) — no preposition", ex: "Il semble aller mieux.", ex_en: "He seems to be better." }
+plaire:
+  - { fr: "plaire à qqn", en: "to please someone (= someone likes it)", ex: "Ce quartier plaît beaucoup à ma femme.", ex_en: "My wife really likes this neighbourhood." }
+compter:
+  - { fr: "compter + inf.", en: "to intend to (do) — no preposition", ex: "Je compte rester deux semaines.", ex_en: "I intend to stay two weeks." }
+  - { fr: "compter sur qqn", en: "to count on someone", ex: "Tu peux compter sur moi.", ex_en: "You can count on me." }
+changer:
+  - { fr: "changer de qqch", en: "to change (one thing for another)", ex: "Je dois changer de train à Ottawa.", ex_en: "I have to change trains in Ottawa." }
+servir:
+  - { fr: "servir à + inf.", en: "to be used for (doing)", ex: "Cette clé sert à ouvrir le garage.", ex_en: "This key is for opening the garage." }
+rencontrer:
+  - { fr: "rencontrer qqn", en: "to meet someone — no « avec »", ex: "J'ai rencontré ta sœur au marché.", ex_en: "I met your sister at the market." }
+visiter:
+  - { fr: "visiter un lieu", en: "to visit a place (a person: rendre visite à)", ex: "Nous visitons le musée demain.", ex_en: "We're visiting the museum tomorrow." }
+monter:
+  - { fr: "monter dans + véhicule", en: "to get on / into (a vehicle)", ex: "Je monte dans le bus.", ex_en: "I get on the bus." }
+descendre:
+  - { fr: "descendre de + véhicule", en: "to get off / out of (a vehicle)", ex: "Elle descend du train à Laval.", ex_en: "She gets off the train at Laval." }
+postuler:
+  - { fr: "postuler à un poste", en: "to apply for a job", ex: "J'ai postulé à un poste de vendeur.", ex_en: "I applied for a sales job." }
+se_depecher:
+  - { fr: "se dépêcher de + inf.", en: "to hurry to (do)", ex: "Dépêche-toi de finir ton déjeuner !", ex_en: "Hurry up and finish your breakfast!" }

@@ -1,0 +1,72 @@
+# How each verb links to what follows: its preposition, or none. Each pattern starts
+# with the verb; qqn = quelqu'un (someone), qqch = quelque chose (something),
+# inf. = an infinitive. Shown on the verb's flashcard and in the "verbs + preposition"
+# deck. Checked by scripts/check_content.py.
+
+aller:
+  - { fr: "aller + inf.", en: "to be going to (do) — no preposition", ex: "Je vais manger au restaurant ce soir.", ex_en: "I'm going to eat at the restaurant tonight." }
+  - { fr: "aller à / en + lieu", en: "to go to (a city / a country)", ex: "Je vais à Montréal, puis en France.", ex_en: "I'm going to Montreal, then to France." }
+vouloir:
+  - { fr: "vouloir + inf.", en: "to want to (do) — no preposition", ex: "Je veux apprendre le français.", ex_en: "I want to learn French." }
+devoir:
+  - { fr: "devoir + inf.", en: "to have to (do) — no preposition", ex: "Tu dois remplir ce formulaire.", ex_en: "You have to fill in this form." }
+venir:
+  - { fr: "venir de + inf.", en: "to have just (done)", ex: "Je viens d'arriver à la gare.", ex_en: "I've just arrived at the station." }
+  - { fr: "venir + inf.", en: "to come to (do) — no preposition", ex: "Viens manger avec nous !", ex_en: "Come and eat with us!" }
+apprendre:
+  - { fr: "apprendre à + inf.", en: "to learn to (do)", ex: "J'apprends à nager.", ex_en: "I'm learning to swim." }
+  - { fr: "apprendre qqch à qqn", en: "to teach someone something", ex: "Elle apprend le piano à son fils.", ex_en: "She is teaching her son the piano." }
+essayer:
+  - { fr: "essayer de + inf.", en: "to try to (do)", ex: "J'essaie de parler français tous les jours.", ex_en: "I try to speak French every day." }
+  - { fr: "essayer qqch", en: "to try on / try out something", ex: "Je peux essayer cette robe ?", ex_en: "Can I try on this dress?" }
+commencer:
+  - { fr: "commencer à + inf.", en: "to start to (do)", ex: "Il commence à pleuvoir.", ex_en: "It's starting to rain." }
+  - { fr: "commencer par qqch", en: "to start with something", ex: "On commence par la soupe.", ex_en: "We're starting with the soup." }
+finir:
+  - { fr: "finir de + inf.", en: "to finish (doing)", ex: "J'ai fini de travailler à six heures.", ex_en: "I finished working at six." }
+  - { fr: "finir par + inf.", en: "to end up (doing)", ex: "Il a fini par accepter.", ex_en: "He ended up accepting." }
+choisir:
+  - { fr: "choisir de + inf.", en: "to choose to (do)", ex: "Nous avons choisi de rester à la maison.", ex_en: "We chose to stay at home." }
+parler:
+  - { fr: "parler à qqn", en: "to speak to someone", ex: "Je parle à mon voisin.", ex_en: "I'm talking to my neighbour." }
+  - { fr: "parler de qqch", en: "to talk about something", ex: "On parle de nos vacances.", ex_en: "We're talking about our holidays." }
+dire:
+  - { fr: "dire qqch à qqn", en: "to say / tell something to someone", ex: "Dis bonjour à ta mère.", ex_en: "Say hello to your mother." }
+  - { fr: "dire à qqn de + inf.", en: "to tell someone to (do)", ex: "Le médecin m'a dit de rester au lit.", ex_en: "The doctor told me to stay in bed." }
+donner:
+  - { fr: "donner qqch à qqn", en: "to give something to someone", ex: "Je donne le livre à Paul.", ex_en: "I give the book to Paul." }
+ecrire:
+  - { fr: "écrire à qqn", en: "to write to someone", ex: "J'écris à ma grand-mère.", ex_en: "I'm writing to my grandmother." }
+acheter:
+  - { fr: "acheter qqch à qqn", en: "to buy something for / from someone", ex: "J'achète des fleurs à ma mère.", ex_en: "I'm buying flowers for my mother." }
+tenir:
+  - { fr: "tenir à qqch / à + inf.", en: "to be attached to something / keen to (do)", ex: "Je tiens à te remercier.", ex_en: "I really want to thank you." }
+croire:
+  - { fr: "croire qqn", en: "to believe someone", ex: "Je te crois.", ex_en: "I believe you." }
+  - { fr: "croire à / en qqch", en: "to believe in something", ex: "Elle croit en Dieu, et lui croit au progrès.", ex_en: "She believes in God, and he believes in progress." }
+faire:
+  - { fr: "faire + inf.", en: "to have something done / make someone (do)", ex: "Je fais réparer ma voiture.", ex_en: "I'm having my car repaired." }
+avoir:
+  - { fr: "avoir besoin de qqch / de + inf.", en: "to need (something / to do)", ex: "J'ai besoin de dormir.", ex_en: "I need to sleep." }
+  - { fr: "avoir envie de qqch / de + inf.", en: "to feel like (something / doing)", ex: "J'ai envie d'une glace.", ex_en: "I feel like an ice cream." }
+  - { fr: "avoir peur de qqch / de + inf.", en: "to be afraid of (something / doing)", ex: "Il a peur des chiens.", ex_en: "He is afraid of dogs." }
+etre:
+  - { fr: "être en train de + inf.", en: "to be (doing) right now", ex: "Je suis en train de cuisiner.", ex_en: "I'm cooking right now." }
+entrer:
+  - { fr: "entrer dans + lieu", en: "to go into (a place)", ex: "Nous entrons dans le magasin.", ex_en: "We go into the shop." }
+sortir:
+  - { fr: "sortir de + lieu", en: "to go out of / leave (a place)", ex: "Elle sort du bureau à cinq heures.", ex_en: "She leaves the office at five." }
+passer:
+  - { fr: "passer du temps à + inf.", en: "to spend time (doing)", ex: "Je passe mes soirées à lire.", ex_en: "I spend my evenings reading." }
+chercher:
+  - { fr: "chercher qqch", en: "to look for something — no « pour »", ex: "Je cherche mes clés.", ex_en: "I'm looking for my keys." }
+attendre:
+  - { fr: "attendre qqn / qqch", en: "to wait for someone / something — no « pour »", ex: "J'attends le bus.", ex_en: "I'm waiting for the bus." }
+payer:
+  - { fr: "payer qqch", en: "to pay for something — no « pour »", ex: "J'ai payé le repas.", ex_en: "I paid for the meal." }
+regarder:
+  - { fr: "regarder qqch", en: "to look at / watch something — no « à »", ex: "Nous regardons la télé.", ex_en: "We're watching TV." }
+ecouter:
+  - { fr: "écouter qqch", en: "to listen to something — no « à »", ex: "J'écoute la radio.", ex_en: "I'm listening to the radio." }
+arriver:
+  - { fr: "arriver à + inf.", en: "to manage to (do)", ex: "Je n'arrive pas à dormir.", ex_en: "I can't manage to sleep." }

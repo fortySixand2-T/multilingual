@@ -213,4 +213,36 @@ describe("Deck flashcards", () => {
     expect(await screen.findByText("lever")).toBeInTheDocument();
     expect(screen.getByText(/1 \/ 1 · regular verbs/)).toBeInTheDocument();
   });
+
+  const essayer = {
+    id: "essayer",
+    fr: "essayer",
+    en: "to try on",
+    pos: "verb",
+    verb_group: "regular",
+    patterns: [
+      { fr: "essayer de + inf.", en: "to try to (do)", ex: "J'essaie de dormir.", ex_en: "I'm trying to sleep." },
+      { fr: "essayer qqch", en: "to try on something", ex: "J'essaie la robe.", ex_en: "I try on the dress." },
+    ],
+  };
+
+  it("a verb card shows its preposition up front, with meaning and example on the back", async () => {
+    const user = userEvent.setup();
+    vi.mocked(api.vocab).mockResolvedValue({ cards: [essayer] } as never);
+    renderDeck("/vocab/a1/kind/regular");
+
+    expect(await screen.findByText("essayer de + inf. · essayer qqch")).toBeInTheDocument();
+    expect(screen.queryByText("J'essaie de dormir.")).not.toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Show meaning" }));
+    expect(screen.getByText("J'essaie de dormir.")).toBeInTheDocument();
+    expect(screen.getByText("I'm trying to sleep.")).toBeInTheDocument();
+  });
+
+  it("the verbs + preposition deck holds verbs with patterns or a headword ending in à / de", async () => {
+    const renoncer = { id: "renoncer", fr: "renoncer à", en: "to give up", pos: "verb", verb_group: "regular" };
+    const parler = { id: "parler", fr: "parler", en: "to speak", pos: "verb", verb_group: "regular" };
+    vi.mocked(api.vocab).mockResolvedValue({ cards: [essayer, renoncer, parler] } as never);
+    renderDeck("/vocab/a1/kind/preposition");
+    expect(await screen.findByText(/1 \/ 2 · verbs \+ preposition/)).toBeInTheDocument();
+  });
 });
