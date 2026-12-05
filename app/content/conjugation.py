@@ -52,6 +52,11 @@ def _parse(word: str) -> tuple[bool, str, str]:
     return bool(prefix), head, rest
 
 
+def infinitives() -> list[str]:
+    """Every verb the pack's conjugation table has."""
+    return list(_table())
+
+
 def separable(verb: str) -> tuple[str, str, tuple[str, ...] | None]:
     """(base verb, separable particle, the base's present forms): "aufstehen" ->
     ("stehen", "auf", ("stehe", …)), from the base verb's table, or from the whole
@@ -117,3 +122,32 @@ def group(word: str) -> str:
     if not forms:
         return ""
     return "regular" if current_pack().lexis.regular(head, forms) else "irregular"
+
+
+def surface_forms(verb: str) -> tuple[set[str], set[str], str]:
+    """How a verb shows up in running text besides its infinitive, for the content
+    coverage check: (forms that stand alone, forms that need the particle later in
+    the clause, the separable particle). German anschließen -> ({"anschließt", …,
+    "anzuschließen"}, {"schließe", "schließt", …}, "an"): "dass er es anschließt" and
+    "anzuschließen" count, and a bare "schließt" counts only with
+    its "an". Participles are the regular patterns (gekauft, geschlagen, verkauft,
+    studiert); a vowel change (verschwunden) is not modelled.
+    Empty for a word the verb table lacks."""
+    lexis = current_pack().lexis
+    base, particle, forms = separable(verb)
+    if not forms:
+        return set(), set(), ""
+    present = {f.split()[0] for f in forms if f}
+    stem = base[:-2] if base.endswith("en") else base[:-1]
+    if not lexis.participle_prefix:
+        participles = set()
+    elif base.startswith(lexis.inseparable_prefixes) or base.endswith("ieren"):
+        participles = {stem + "t", stem + "et", base}
+    else:
+        ge = lexis.participle_prefix
+        participles = {ge + stem + "t", ge + stem + "et", ge + base}
+    standalone = {particle + f for f in present | participles}
+    if particle:
+        standalone.add(particle + "zu" + base)
+        return standalone, present, particle
+    return standalone, set(), ""

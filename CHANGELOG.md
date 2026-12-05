@@ -1203,3 +1203,7 @@
 - [2026-11-30] Created: content-de/b2/comprehension/de-read-b2-*.yaml (20 files) — German B2 reading sets mirroring the 20 French B2 sets one-for-one (same question counts, time limits, thresholds), re-set in Germany; passages cover every card of the volkswirtschaft, bildungspolitik, unternehmen, klima-energie, geschichte, justiz, migration, psychologie, wissenschaft, gesellschaft, verben-b2 and stadtentwicklung decks (321/321)
 - [2026-12-01] Created: content-de/b2/exam/de-mock-{1..4}.yaml — B2 level practice mocks mirroring French B2 (default format, no exam family)
 - [2026-12-01] Modified: scripts/check_content.py — German B2 comprehension coverage floor 100% (German A1–B2 now all at 100)
+- [2026-12-05] Modified: scripts/check_content.py — German-aware coverage matcher: conjugated/split separable verbs, participles, compound tails, inflected or reordered phrases, any reflexive (FR/ES matching unchanged)
+- [2026-12-05] Modified: app/content/conjugation.py — surface_forms() and infinitives() for the coverage matcher
+- [2026-12-05] Modified: app/lang/__init__.py — Lexis participle_prefix, inseparable_prefixes, compounds (set for German)
+- [2026-12-05] Created: tests/test_coverage_matcher_de.py — German forms match, lookalikes don't

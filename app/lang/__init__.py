@@ -161,6 +161,14 @@ class Lexis:
     # Whether a word the lexicon lacks is refused rather than glossed by the model (a
     # French word typed into the Spanish deck). Off for French: Lexique misses real words.
     require_known_word: bool = False
+    # Past participles for the content coverage check: the prefix a participle takes
+    # (German ge-: gekauft, geschlagen) and the verb prefixes that take none
+    # (verkauft, bezahlt). Empty for a pack whose participles it does not model.
+    participle_prefix: str = ""
+    inseparable_prefixes: tuple[str, ...] = ()
+    # Whether nouns join into closed compounds headed by their last part, so
+    # "Gehaltsabrechnung" shows the word Abrechnung.
+    compounds: bool = False
     # The lexicon's source beside Wiktionary, credited in the footer: what it gives,
     # its name and its URL.
     credit: tuple[str, str, str] = (
@@ -543,6 +551,9 @@ PACKS: dict[str, LanguagePack] = {
             regular=_german_regular,
             tidy_forms=False,
             capitalize_nouns=True,
+            participle_prefix="ge",
+            inseparable_prefixes=("miss", "emp", "ent", "zer", "be", "er", "ge", "ver"),
+            compounds=True,
             # Wiktionary's German entries are many; only a word it has is a word.
             require_known_word=True,
             credit=("word frequency", "wordfreq", "https://github.com/rspeer/wordfreq"),
