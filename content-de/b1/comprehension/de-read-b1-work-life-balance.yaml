@@ -1,0 +1,57 @@
+id: de-read-b1-work-life-balance
+level: b1
+skill: reading
+title: "Die Balance zwischen Arbeit und Privatleben"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Seit einigen Jahren arbeiten viele Angestellte teilweise im Homeoffice. Das spart
+  Zeit im Berufsverkehr, aber es bringt auch ein Problem mit sich: Die Grenze
+  zwischen Arbeit und Freizeit verschwindet. Der Laptop steht auf dem Küchentisch,
+  und am Abend liest man „nur noch schnell“ eine E-Mail vom Vorgesetzten. So
+  sammeln sich unbezahlte Überstunden, ohne dass man es merkt.
+
+  Fachleute empfehlen, feste Arbeitszeiten beizubehalten und echte Pausen zu
+  machen. Wer kann, sollte einen eigenen Arbeitsplatz einrichten und den Computer
+  nach Feierabend ausschalten.
+
+  Viele Unternehmen bieten inzwischen Gleitzeit an. Sie haben festgestellt, dass
+  ausgeruhte Mitarbeiter motivierter sind und dass die Produktivität steigt. Auch
+  Eltern profitieren davon, zum Beispiel nach der Elternzeit. Die Verantwortung für
+  die eigenen Ziele bleibt, aber jeder kann seinen Tag selbst organisieren.
+
+  Am Ende ist klar: Gut zu leben bedeutet mehr, als nur gut zu arbeiten. Familie,
+  Freunde, Sport und Ruhe gehören genauso dazu.
+questions:
+  - id: de-read-b1-work-life-balance.q1
+    prompt: "Welches Problem bringt das Homeoffice manchmal mit sich?"
+    options:
+      - "Man verdient weniger Geld."
+      - "Man hat keinen Kontakt mehr zum Vorgesetzten."
+      - "Die Grenze zwischen Arbeit und Freizeit verschwindet."
+    answer: "Die Grenze zwischen Arbeit und Freizeit verschwindet."
+    explain: "« Die Grenze zwischen Arbeit und Freizeit verschwindet »."
+  - id: de-read-b1-work-life-balance.q2
+    prompt: "Was empfehlen Fachleute?"
+    options:
+      - "Feste Arbeitszeiten beizubehalten und echte Pausen zu machen"
+      - "Am Abend E-Mails zu lesen"
+      - "Mehr Überstunden zu machen"
+    answer: "Feste Arbeitszeiten beizubehalten und echte Pausen zu machen"
+    explain: "« Fachleute empfehlen, feste Arbeitszeiten beizubehalten und echte Pausen zu machen »."
+  - id: de-read-b1-work-life-balance.q3
+    prompt: "Warum bieten viele Unternehmen Gleitzeit an?"
+    options:
+      - "Weil das Gesetz es verlangt"
+      - "Weil ausgeruhte Mitarbeiter motivierter und produktiver sind"
+      - "Weil sie Büros sparen wollen"
+    answer: "Weil ausgeruhte Mitarbeiter motivierter und produktiver sind"
+    explain: "« ausgeruhte Mitarbeiter motivierter sind und dass die Produktivität steigt »."
+  - id: de-read-b1-work-life-balance.q4
+    prompt: "Was ist die Hauptidee des Textes?"
+    options:
+      - "Gut zu leben bedeutet mehr, als nur gut zu arbeiten."
+      - "Das Homeoffice sollte verboten werden."
+      - "Nur Eltern brauchen Gleitzeit."
+    answer: "Gut zu leben bedeutet mehr, als nur gut zu arbeiten."
+    explain: "« Gut zu leben bedeutet mehr, als nur gut zu arbeiten »."

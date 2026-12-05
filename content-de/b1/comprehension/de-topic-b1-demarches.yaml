@@ -1,0 +1,79 @@
+id: de-topic-b1-demarches
+level: b1
+skill: reading
+exam: tcf
+topic: Behördengänge
+vocab: [de_behoerde, de_behoerdengang, de_antrag, de_formular, de_niederlassungserlaubnis, de_bearbeitungsgebuehr, de_bearbeitungszeit, de_ablehnung, de_fingerabdruck, de_anerkennung, de_familiennachzug, de_fluechtling, de_asylbewerber, de_aufnahme, de_einbuergerung, de_staatsangehoerigkeit, de_staatsbuergerschaft, de_beifuegen]
+title: "Kurztexte · Behördengänge"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Text 1 — Hinweis der Ausländerbehörde
+
+  Antrag auf eine Niederlassungserlaubnis: Bitte bringen Sie das ausgefüllte
+  Formular, Ihren Pass, ein biometrisches Foto und Ihren Mietvertrag mit. Die
+  Bearbeitungsgebühr bezahlen Sie bei der Abgabe des Antrags. Sie wird auch im Fall
+  einer Ablehnung nicht erstattet. Wenn ein Bürge für Sie unterschreibt, bringen Sie
+  bitte auch seine Verpflichtungserklärung mit.
+
+  Text 2 — Terminbestätigung
+
+  Sehr geehrte Frau Nguyen, Ihr Termin zur Abgabe der Fingerabdrücke ist am
+  Mittwoch, dem 18. Juni, um 10:30 Uhr in Zimmer 214. Wenn Sie an diesem Tag nicht
+  kommen können, sagen Sie den Termin bitte spätestens zwei Tage vorher online ab.
+  Sie erhalten dann einen neuen Termin.
+
+  Text 3 — E-Mail der Anerkennungsstelle
+
+  Sehr geehrter Herr Haddad, für die Anerkennung Ihres Diploms als Ingenieur
+  brauchen wir eine Kopie Ihrer Zeugnisse. Dokumente, die nicht auf Deutsch sind,
+  müssen Sie mit einer beglaubigten Übersetzung beifügen. Wenn Ihre Unterlagen
+  vollständig sind, beträgt die Bearbeitungszeit etwa drei Monate. Wegen des
+  Familiennachzugs Ihrer Frau wenden Sie sich bitte direkt an die Ausländerbehörde.
+
+  Text 4 — Aus einem Interview
+
+  Samir kam vor acht Jahren als Flüchtling nach Deutschland. „Als Asylbewerber habe
+  ich zuerst in einer Unterkunft für die Aufnahme von Geflüchteten gewohnt. Das
+  Schwierigste war die Bürokratie: Jede Behörde wollte andere Papiere. Am meisten
+  hat mir meine Patin geholfen. Sie hat mich zu jedem Behördengang begleitet, und ich
+  musste nicht alles allein verstehen.“ Letztes Jahr hat Samir die Einbürgerung
+  beantragt. Heute hat er die deutsche Staatsangehörigkeit; die Staatsbürgerschaft seines
+  Herkunftslandes durfte er behalten.
+questions:
+  - id: de-topic-b1-demarches.q1
+    prompt: "Text 1: Was passiert mit der Gebühr, wenn der Antrag abgelehnt wird?"
+    options:
+      - "Man bekommt sie vollständig zurück."
+      - "Man bekommt die Hälfte zurück."
+      - "Der Bürge muss sie bezahlen."
+      - "Sie wird nicht zurückgezahlt."
+    answer: "Sie wird nicht zurückgezahlt."
+    explain: "« Sie wird auch im Fall einer Ablehnung nicht erstattet »."
+  - id: de-topic-b1-demarches.q2
+    prompt: "Text 2: Was soll Frau Nguyen tun, wenn sie am 18. Juni nicht kommen kann?"
+    options:
+      - "Einen Tag später ohne Termin kommen"
+      - "Den Termin spätestens zwei Tage vorher absagen"
+      - "In Zimmer 214 anrufen"
+      - "Ihre Fingerabdrücke per Post schicken"
+    answer: "Den Termin spätestens zwei Tage vorher absagen"
+    explain: "« sagen Sie den Termin bitte spätestens zwei Tage vorher online ab »."
+  - id: de-topic-b1-demarches.q3
+    prompt: "Text 3: In welchem Fall braucht Herr Haddad eine beglaubigte Übersetzung?"
+    options:
+      - "Wenn seine Dokumente nicht auf Deutsch sind"
+      - "Wenn seine Frau nach Deutschland kommt"
+      - "Wenn die Bearbeitung länger als drei Monate dauert"
+      - "Für alle Dokumente, auch die deutschen"
+    answer: "Wenn seine Dokumente nicht auf Deutsch sind"
+    explain: "« Dokumente, die nicht auf Deutsch sind, müssen Sie mit einer beglaubigten Übersetzung beifügen »."
+  - id: de-topic-b1-demarches.q4
+    prompt: "Text 4: Was hat Samir am meisten geholfen?"
+    options:
+      - "Die Unterkunft für Geflüchtete"
+      - "Ein Kurs über die Bürokratie"
+      - "Eine Patin, die ihn zu den Behörden begleitet hat"
+      - "Die Einbürgerung"
+    answer: "Eine Patin, die ihn zu den Behörden begleitet hat"
+    explain: "« Am meisten hat mir meine Patin geholfen. Sie hat mich zu jedem Behördengang begleitet »."

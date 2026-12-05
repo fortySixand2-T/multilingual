@@ -1,0 +1,39 @@
+id: de-environnement-b1-02
+title: "Reduce & recycle"
+grammar_point: "Passiv Präsens: werden + Partizip II (Glas wird recycelt)"
+grammar_category: "Sentence structures"
+est_minutes: 6
+new_vocab: [de_recycling, de_abfall, de_verbrauch, de_verschwendung]
+pass_threshold: 8.0
+exercises:
+  - id: de-environnement-b1-02.e1
+    type: mcq
+    prompt: "“Der Abfall ___ jeden Dienstag abgeholt.”"
+    options: ["wird", "ist", "hat"]
+    answer: "wird"
+    explain: "Passiv Präsens: werden + Partizip II (wird abgeholt = is collected)."
+
+  - id: de-environnement-b1-02.e2
+    type: translate
+    prompt: "Translate: “That is a waste of energy.”"
+    answer: "Das ist eine Verschwendung von Energie."
+    accept: ["Das ist Energieverschwendung."]
+
+  - id: de-environnement-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/recycling-de.mp3
+    answer: "Recycling"
+    prompt: "Type the word you hear."
+
+  - id: de-environnement-b1-02.e4
+    type: word_bank
+    prompt: "Build: “Consumption is being reduced.”"
+    tokens: ["Der", "Verbrauch", "wird", "reduziert", "wurde", "Verbrauchen"]
+    answer: ["Der", "Verbrauch", "wird", "reduziert"]
+
+  - id: de-environnement-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["das Recycling", "recycling"]
+      - ["der Abfall", "waste, rubbish"]
+      - ["der Verbrauch", "consumption"]

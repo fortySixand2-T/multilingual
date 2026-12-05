@@ -1,0 +1,46 @@
+id: de-alimentation-b2-02
+title: "Local food & restriction"
+grammar_point: "restriction: es sei denn (unless) and außer wenn"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_direktvermarktung, de_lebensmittelverschwendung, de_fastfood, de_ernaehrungssouveraenitaet, de_herkunftsregion, de_wertschoepfungskette]
+pass_threshold: 8.0
+exercises:
+  - id: de-alimentation-b2-02.e1
+    type: mcq
+    prompt: "“Ich esse kein Fastfood, außer wenn ich keine Zeit ___.” (… except when I have no time.)"
+    options: ["habe", "hätte", "haben"]
+    answer: "habe"
+    explain: "außer wenn = except when, unless; like wenn it sends the verb to the end."
+
+  - id: de-alimentation-b2-02.e2
+    type: translate
+    prompt: "Translate: “food waste”"
+    answer: "die Lebensmittelverschwendung"
+    accept: ["Lebensmittelverschwendung"]
+
+  - id: de-alimentation-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/direktvermarktung-de.mp3
+    answer: "Direktvermarktung"
+    prompt: "Type the word you hear."
+
+  - id: de-alimentation-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The products come from the region of origin.”"
+    tokens: ["Die", "Produkte", "stammen", "aus", "der", "Herkunftsregion", "kommt", "dem"]
+    answer: ["Die", "Produkte", "stammen", "aus", "der", "Herkunftsregion"]
+
+  - id: de-alimentation-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Wertschöpfungskette", "value chain, sector"]
+      - ["die Direktvermarktung", "direct selling (farm to consumer)"]
+      - ["die Lebensmittelverschwendung", "food waste"]
+
+  - id: de-alimentation-b2-02.e6
+    type: mcq
+    prompt: "“Ernährungssouveränität ist unmöglich, ___ ein Land produziert selbst genug.”"
+    options: ["es sei denn", "sofern", "außer wenn"]
+    answer: "es sei denn"
+    explain: "es sei denn = unless; after it the clause keeps main-clause word order (… produziert selbst genug)."

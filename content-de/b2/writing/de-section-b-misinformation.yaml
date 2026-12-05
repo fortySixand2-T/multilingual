@@ -1,0 +1,14 @@
+id: de-write-b2-misinformation
+level: b2
+section: B
+title: "Soziale Medien und Information"
+min_words: 250
+max_words: 350
+prompt: |
+  „Soziale Medien schaden der Information der Bürgerinnen und Bürger mehr, als sie
+  ihr nützen.“ Setzen Sie sich in einem argumentierenden, gut gegliederten Text
+  mit dieser Aussage auseinander: Nennen Sie Argumente dafür und dagegen,
+  veranschaulichen Sie sie mit konkreten Beispielen und formulieren Sie am Schluss
+  Ihre eigene Meinung. Achten Sie auf passende Konnektoren und einen klaren
+  Gedankengang.
+target_vocab: [de_manipulation, de_oeffentliche_meinung, de_meinungsfreiheit, de_medien]

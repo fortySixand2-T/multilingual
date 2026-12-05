@@ -1,0 +1,11 @@
+id: de-write-a2-healthy-eating
+level: a2
+section: B
+title: "Gesund essen"
+min_words: 160
+max_words: 260
+prompt: |
+  Manche Menschen finden es wichtig, selbst zu kochen, statt Fertiggerichte zu
+  kaufen. Sind Sie auch dieser Meinung? Sagen Sie Ihre Meinung und begründen Sie
+  sie mit Beispielen aus Ihrem Alltag.
+target_vocab: [de_kochen, de_rezept, de_zutat, de_probieren, de_gesundheit]

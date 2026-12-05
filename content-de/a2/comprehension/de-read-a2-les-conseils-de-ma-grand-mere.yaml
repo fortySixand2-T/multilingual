@@ -1,0 +1,47 @@
+id: de-read-a2-les-conseils-de-ma-grand-mere
+level: a2
+skill: reading
+title: "Die Tipps meiner Oma"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Meine Oma hat viele Tipps. „Bevor du das Haus verlässt, mach die Fenster zu. Man soll
+  kein Brot wegwerfen. Wer lange leben will, isst Gemüse und geht jeden Tag ein bisschen
+  spazieren. Die Kinder sollen die Pflanzen im Garten nicht berühren, sonst können die
+  Pflanzen sterben. Wenn du Ärztin werden willst, musst du viel lernen. Wenn du ein
+  Geschenk bekommst, sag danke. Und es ist nett, Blumen zu schenken. Das musst du dir
+  merken!“ Sie denkt auch gern an die Zukunft ihrer Enkel. Ihre Tipps scheinen ein
+  bisschen altmodisch, aber ich höre ihre Geschichten sehr gern.
+questions:
+  - id: de-read-a2-les-conseils-de-ma-grand-mere.q1
+    prompt: "Was soll man machen, bevor man das Haus verlässt?"
+    options:
+      - "Die Fenster zumachen"
+      - "Brot kaufen"
+      - "Die Pflanzen gießen"
+    answer: "Die Fenster zumachen"
+    explain: "« Bevor du das Haus verlässt, mach die Fenster zu. »"
+  - id: de-read-a2-les-conseils-de-ma-grand-mere.q2
+    prompt: "Warum sollen die Kinder die Pflanzen nicht berühren?"
+    options:
+      - "Die Pflanzen sind gefährlich."
+      - "Die Pflanzen können sterben."
+      - "Die Oma will sie verkaufen."
+    answer: "Die Pflanzen können sterben."
+    explain: "« Die Kinder sollen die Pflanzen im Garten nicht berühren, sonst können die Pflanzen sterben. »"
+  - id: de-read-a2-les-conseils-de-ma-grand-mere.q3
+    prompt: "Was soll man sagen, wenn man ein Geschenk bekommt?"
+    options:
+      - "Bitte"
+      - "Entschuldigung"
+      - "Danke"
+    answer: "Danke"
+    explain: "« Wenn du ein Geschenk bekommst, sag danke. »"
+  - id: de-read-a2-les-conseils-de-ma-grand-mere.q4
+    prompt: "Was denkt die Person über die Tipps der Oma?"
+    options:
+      - "Sie sind ein bisschen altmodisch, aber sie hört die Geschichten gern."
+      - "Sie sind ganz modern."
+      - "Sie sind langweilig, und sie hört nicht zu."
+    answer: "Sie sind ein bisschen altmodisch, aber sie hört die Geschichten gern."
+    explain: "« Ihre Tipps scheinen ein bisschen altmodisch, aber ich höre ihre Geschichten sehr gern. »"

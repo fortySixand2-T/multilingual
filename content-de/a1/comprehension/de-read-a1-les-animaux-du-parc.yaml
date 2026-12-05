@@ -1,0 +1,37 @@
+id: de-read-a1-les-animaux-du-parc
+level: a1
+skill: reading
+title: "Die Tiere im Park"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Im Park sehe ich oft einen Hund mit seinem Welpen. Sie rennen zusammen über die
+  Wiese. Eine schwarze Katze schläft mit
+  ihrem Kätzchen unter dem Baum. Auf dem Ast sitzt ein Vogel. Ein weißes Kaninchen
+  frisst Gras. Ein Eichhörnchen läuft sehr schnell auf den Baum. Im Frühling fliegt
+  eine Biene von Blume zu Blume, und ein gelber Schmetterling fliegt an mir vorbei.
+questions:
+  - id: de-read-a1-les-animaux-du-parc.q1
+    prompt: "Mit wem schläft die schwarze Katze?"
+    options:
+      - "Mit ihrem Kätzchen"
+      - "Mit dem Hund"
+      - "Mit dem Vogel"
+    answer: "Mit ihrem Kätzchen"
+    explain: "« Eine schwarze Katze schläft mit ihrem Kätzchen unter dem Baum. »"
+  - id: de-read-a1-les-animaux-du-parc.q2
+    prompt: "Welche Farbe hat das Kaninchen?"
+    options:
+      - "Schwarz"
+      - "Weiß"
+      - "Gelb"
+    answer: "Weiß"
+    explain: "« Ein weißes Kaninchen frisst Gras. »"
+  - id: de-read-a1-les-animaux-du-parc.q3
+    prompt: "Was macht die Biene im Frühling?"
+    options:
+      - "Sie schläft unter dem Baum."
+      - "Sie fliegt von Blume zu Blume."
+      - "Sie frisst Gras."
+    answer: "Sie fliegt von Blume zu Blume."
+    explain: "« Im Frühling fliegt eine Biene von Blume zu Blume »."

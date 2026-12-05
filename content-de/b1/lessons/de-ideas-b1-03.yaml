@@ -1,0 +1,71 @@
+id: de-ideas-b1-03
+title: "Small nouns, big expressions"
+grammar_point: "fixed expressions: auf jeden Fall, zum Teil, im Grunde, an der Reihe sein"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [de_art, de_sorte, de_fall, de_teil, de_rest, de_reihe, de_punkt, de_grund, de_anlass, de_eindruck, de_schlag, de_typ, de_runde, de_rueckkehr, de_angelegenheit]
+pass_threshold: 8.0
+exercises:
+  - id: de-ideas-b1-03.e1
+    type: match_pairs
+    pairs:
+      - ["die Art", "way, manner, kind"]
+      - ["die Sorte", "sort, variety"]
+      - ["der Typ", "type, guy"]
+      - ["die Rückkehr", "return"]
+
+  - id: de-ideas-b1-03.e2
+    type: match_pairs
+    pairs:
+      - ["die Angelegenheit", "matter, affair"]
+      - ["der Fall", "case"]
+      - ["der Teil", "part"]
+      - ["der Rest", "rest, remainder"]
+
+  - id: de-ideas-b1-03.e3
+    type: match_pairs
+    pairs:
+      - ["die Reihe", "row, turn"]
+      - ["der Punkt", "point, dot"]
+      - ["der Grund", "reason, ground"]
+      - ["der Anlass", "occasion"]
+
+  - id: de-ideas-b1-03.e4
+    type: match_pairs
+    pairs:
+      - ["der Eindruck", "impression"]
+      - ["der Schlag", "blow, stroke"]
+      - ["die Runde", "round"]
+
+  - id: de-ideas-b1-03.e5
+    type: mcq
+    prompt: "“Kommst du mit?” — “Auf jeden ___!”"
+    options: ["Fall", "Teil", "Punkt"]
+    answer: "Fall"
+    explain: "auf jeden Fall = definitely, in any case."
+
+  - id: de-ideas-b1-03.e6
+    type: mcq
+    prompt: "“Wer ist jetzt an der ___?”"
+    options: ["Reihe", "Runde", "Rest"]
+    answer: "Reihe"
+    explain: "an der Reihe sein = to be someone's turn."
+
+  - id: de-ideas-b1-03.e7
+    type: mcq
+    prompt: "“Im ___ hast du recht.”"
+    options: ["Grunde", "Anlass", "Schlag"]
+    answer: "Grunde"
+    explain: "im Grunde = basically (an old dative ending: dem Grunde)."
+
+  - id: de-ideas-b1-03.e8
+    type: word_bank
+    prompt: "Build: “I have the impression that he is tired.”"
+    tokens: ["Ich", "habe", "den", "Eindruck,", "dass", "er", "müde", "ist", "die", "ob"]
+    answer: ["Ich", "habe", "den", "Eindruck,", "dass", "er", "müde", "ist"]
+
+  - id: de-ideas-b1-03.e9
+    type: translate
+    prompt: "Translate: “partly”"
+    answer: "zum Teil"
+    accept: ["teilweise"]

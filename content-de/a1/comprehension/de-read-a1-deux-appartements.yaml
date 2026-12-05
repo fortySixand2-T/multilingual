@@ -1,0 +1,37 @@
+id: de-read-a1-deux-appartements
+level: a1
+skill: reading
+title: "Zwei Wohnungen"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Die erste Wohnung ist groß und sauber. Das Haus ist alt, aber die Küche ist neu.
+  Der Weg zur Arbeit ist kurz und einfach. Die zweite Wohnung ist hübsch, aber klein.
+  Das Haus ist modern und der Vermieter ist jung. Der Weg ist lang und schwierig: Der
+  Bus ist langsam, nie schnell. Das WLAN ist schwach, nicht stark. Die zweite Wohnung
+  ist nicht schlecht, aber ich finde die erste besser.
+questions:
+  - id: de-read-a1-deux-appartements.q1
+    prompt: "Wie ist die erste Wohnung?"
+    options:
+      - "Alt und schmutzig"
+      - "Klein und hübsch"
+      - "Groß und sauber"
+    answer: "Groß und sauber"
+    explain: "« Die erste Wohnung ist groß und sauber. »"
+  - id: de-read-a1-deux-appartements.q2
+    prompt: "Wie ist der Weg von der zweiten Wohnung?"
+    options:
+      - "Lang und schwierig"
+      - "Schnell"
+      - "Kurz und einfach"
+    answer: "Lang und schwierig"
+    explain: "« Der Weg ist lang und schwierig »."
+  - id: de-read-a1-deux-appartements.q3
+    prompt: "Welche Wohnung findet die Person besser?"
+    options:
+      - "Die zweite"
+      - "Die erste"
+      - "Keine"
+    answer: "Die erste"
+    explain: "« ich finde die erste besser »."

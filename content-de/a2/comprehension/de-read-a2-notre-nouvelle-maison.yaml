@@ -1,0 +1,40 @@
+id: de-read-a2-notre-nouvelle-maison
+level: a2
+skill: reading
+title: "Unser neues Haus"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Wir haben ein Haus gekauft. Früher haben wir in einer kleinen Wohnung gewohnt, und die
+  Miete war hoch. Nächste Woche wollen wir umziehen. Die Tür ist rot und das Dach ist
+  grau. Im ersten Stockwerk gibt es zwei Zimmer, mit einem Bett in jedem Zimmer. Das
+  Badezimmer ist daneben. Unten ist das Wohnzimmer groß: Vor dem Fenster steht ein Sofa.
+  Die Wände sind weiß, und die Küche ist neu. Wir brauchen noch Möbel, aber jedes
+  Möbelstück ist teuer! Die Treppe ist alt, aber der Garten ist schön. Gestern habe ich
+  meinen Schlüssel verloren: Ich habe ihn zehn Minuten lang mit der Hand in meiner Tasche
+  gesucht! Zum Glück konnte ich ihn wiederfinden: Er war in meiner Jacke.
+questions:
+  - id: de-read-a2-notre-nouvelle-maison.q1
+    prompt: "Welche Farbe hat die Tür?"
+    options:
+      - "Grau"
+      - "Weiß"
+      - "Rot"
+    answer: "Rot"
+    explain: "« Die Tür ist rot und das Dach ist grau. »"
+  - id: de-read-a2-notre-nouvelle-maison.q2
+    prompt: "Was steht vor dem Fenster?"
+    options:
+      - "Ein Sofa"
+      - "Ein Bett"
+      - "Die Treppe"
+    answer: "Ein Sofa"
+    explain: "« Vor dem Fenster steht ein Sofa. »"
+  - id: de-read-a2-notre-nouvelle-maison.q3
+    prompt: "Was ist gestern passiert?"
+    options:
+      - "Die Familie ist umgezogen."
+      - "Die Person hat ihren Schlüssel verloren."
+      - "Die Person hat Möbel gekauft."
+    answer: "Die Person hat ihren Schlüssel verloren."
+    explain: "« Gestern habe ich meinen Schlüssel verloren »"

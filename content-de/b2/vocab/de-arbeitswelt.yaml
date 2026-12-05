@@ -1,0 +1,280 @@
+- id: de_unternehmertum
+  de: "das Unternehmertum"
+  ipa: das ʊntɐˈneːmɐtuːm
+  en: "entrepreneurship"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_management
+  de: "das Management"
+  ipa: das ˈmɛnɪtʃmənt
+  en: "management"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_personalgewinnung
+  de: "die Personalgewinnung"
+  ipa: diː pɛʁzoˈnaːlgəvɪnʊŋ
+  en: "recruitment"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_qualifikation
+  de: "die Qualifikation"
+  ipa: diː kvalifikaˈtsjoːn
+  en: "qualification"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_koerperliche_belastung
+  de: "die körperliche Belastung"
+  ipa: diː ˈkœʁpɐlɪçə bəˈlastʊŋ
+  en: "physical strain, hardship (of work)"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_belaestigung
+  de: "die Belästigung"
+  ipa: diː bəˈlɛstigʊŋ
+  en: "harassment"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_wertschaetzung
+  de: "die Wertschätzung"
+  ipa: diː ˈveːɐtʃɛtsʊŋ
+  en: "recognition, appreciation"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_flexibilitaet
+  de: "die Flexibilität"
+  ipa: diː flɛksibiliˈtɛːt
+  en: "flexibility"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_wettbewerbsfaehigkeit
+  de: "die Wettbewerbsfähigkeit"
+  ipa: diː ˈvɛtbəvɛʁpsfɛːɪçkaɪt
+  en: "competitiveness"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_praemie
+  de: "die Prämie"
+  ipa: diː ˈpʁɛːmiə
+  en: "bonus"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_freistellung
+  de: "die Freistellung"
+  ipa: diː ˈfʁaɪʃtɛlʊŋ
+  en: "leave, time off (granted by the employer)"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_fachkraeftemangel
+  de: "der Fachkräftemangel"
+  ipa: deːɐ ˈfaxkʁɛftəmaŋəl
+  en: "shortage of skilled workers"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_weiterqualifizierung
+  de: "die Weiterqualifizierung"
+  ipa: diː ˈvaɪtɐkvalifitsiːʁʊŋ
+  en: "reskilling, upskilling"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_fehlzeiten
+  de: "die Fehlzeiten"
+  ipa: diː ˈfeːltsaɪtən
+  en: "absenteeism, days absent (plural)"
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsleistung
+  de: "die Arbeitsleistung"
+  ipa: diː ˈaɐbaɪtslaɪstʊŋ
+  en: "output, work performance"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_fuehrungskraft
+  de: "die Führungskraft"
+  ipa: diː ˈfyːʁʊŋskʁaft
+  en: "executive, manager"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_berufliche_mobilitaet
+  de: "die berufliche Mobilität"
+  ipa: diː bəˈʁuːflɪçə mobiliˈtɛːt
+  en: "job mobility"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_gewerkschaftsbewegung
+  de: "die Gewerkschaftsbewegung"
+  ipa: diː gəˈvɛʁkʃaftsbəveːgʊŋ
+  en: "trade unionism"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_unterbesetzung
+  de: "die Unterbesetzung"
+  ipa: diː ˈʊntɐbəzɛtsʊŋ
+  en: "understaffing"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsueberlastung
+  de: "die Arbeitsüberlastung"
+  ipa: diː ˈaʁbaɪtsyːbɐlastʊŋ
+  en: "work overload"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_vereinbarkeit
+  de: "die Vereinbarkeit von Familie und Beruf"
+  ipa: diː fɛɐˈaɪnbaːɐkaɪt fɔn faˈmiːliə ʊnt bəˈʁuːf
+  en: "work-life balance"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_lohngerechtigkeit
+  de: "die Lohngerechtigkeit"
+  ipa: diː ˈloːngəʁɛçtɪçkaɪt
+  en: "pay equity"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_glaeserne_decke
+  de: "die gläserne Decke"
+  ipa: diː ˈglɛːzɐnə ˈdɛkə
+  en: "glass ceiling"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_prekarisierung
+  de: "die Prekarisierung"
+  ipa: diː pʁekaʁiˈziːʁʊŋ
+  en: "growing job insecurity"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_plattformarbeit
+  de: "die Plattformarbeit"
+  ipa: diː ˈplatfɔʁmaʁbaɪt
+  en: "gig work, platform work"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_subunternehmer
+  de: "der Subunternehmer"
+  ipa: deːɐ ˈzʊpʊntɐneːmɐ
+  en: "subcontractor"
+  gender: mf
+  fem: "die Subunternehmerin"
+  fem_ipa: diː ˈzʊpʊntɐneːməʁɪn
+  pos: noun
+  tags: ["work"]
+
+- id: de_vielseitigkeit
+  de: "die Vielseitigkeit"
+  ipa: diː ˈfiːlzaɪtɪçkaɪt
+  en: "versatility"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_mitarbeiterbindung
+  de: "die Mitarbeiterbindung"
+  ipa: diː ˈmɪtaʁbaɪtɐbɪndʊŋ
+  en: "staff retention"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_fluktuation
+  de: "die Fluktuation"
+  ipa: diː flʊktuaˈtsjoːn
+  en: "staff turnover"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_betriebsklima
+  de: "das Betriebsklima"
+  ipa: das bəˈtʁiːpskliːma
+  en: "workplace atmosphere"
+  gender: n
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsmedizin
+  de: "die Arbeitsmedizin"
+  ipa: diː ˈaʁbaɪtsmeditsiːn
+  en: "occupational health"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_arbeitsunfall
+  de: "der Arbeitsunfall"
+  ipa: deːɐ ˈaʁbaɪtsʊnfal
+  en: "workplace accident"
+  gender: m
+  pos: noun
+  tags: ["work"]
+
+- id: de_dienstaufsichtsbeschwerde
+  de: "die Dienstaufsichtsbeschwerde"
+  ipa: diː ˈdiːnstaʊfsɪçtsbəʃveːɐdə
+  en: "formal grievance"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_tarifverhandlung
+  de: "die Tarifverhandlung"
+  ipa: diː taˈʁiːffɛɐhandlʊŋ
+  en: "collective bargaining"
+  gender: f
+  pos: noun
+  tags: ["work"]
+
+- id: de_streik
+  de: "der Streik"
+  ipa: deːɐ ʃtʁaɪk
+  en: "strike"
+  gender: m
+  pos: noun
+  tags: ["work"]

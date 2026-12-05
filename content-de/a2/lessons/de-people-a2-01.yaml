@@ -1,0 +1,75 @@
+id: de-people-a2-01
+title: "Describing people"
+grammar_point: "adjective endings after ein / eine: ein netter Mann, eine nette Frau"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [de_schlank, de_dick, de_glatze, de_bart, de_brille, de_nett, de_hoeflich, de_schuechtern, de_gespraechig, de_lustig, de_ernst, de_faul, de_mutig, de_grosszuegig, de_ehrlich, de_geduldig, de_neugierig, de_freundlich, de_freund, de_kumpel]
+pass_threshold: 8.0
+exercises:
+  - id: de-people-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["schlank", "slim"]
+      - ["dick", "fat, thick"]
+      - ["die Glatze", "bald head"]
+      - ["der Bart", "beard"]
+      - ["die Brille", "glasses"]
+
+  - id: de-people-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["nett", "kind, nice"]
+      - ["höflich", "polite"]
+      - ["schüchtern", "shy"]
+      - ["gesprächig", "talkative"]
+      - ["lustig", "funny"]
+
+  - id: de-people-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["ernst", "serious"]
+      - ["faul", "lazy"]
+      - ["mutig", "brave"]
+      - ["großzügig", "generous"]
+      - ["ehrlich", "honest"]
+
+  - id: de-people-a2-01.e4
+    type: match_pairs
+    pairs:
+      - ["geduldig", "patient"]
+      - ["neugierig", "curious"]
+      - ["freundlich", "friendly"]
+      - ["der Freund", "friend; boyfriend"]
+      - ["der Kumpel", "buddy, mate"]
+
+  - id: de-people-a2-01.e5
+    type: mcq
+    prompt: "“Mein Bruder ist ein ___ Mensch.”"
+    options: ["ehrlicher", "ehrliche", "ehrliches"]
+    answer: "ehrlicher"
+    explain: "der Mensch → ein ehrlicher Mensch."
+
+  - id: de-people-a2-01.e6
+    type: mcq
+    prompt: "“Sie ist eine sehr ___ Kollegin.”"
+    options: ["geduldige", "geduldiger", "geduldiges"]
+    answer: "geduldige"
+    explain: "die Kollegin → eine geduldige Kollegin."
+
+  - id: de-people-a2-01.e7
+    type: word_bank
+    prompt: "Build: “My friend is a bit shy.”"
+    tokens: ["Mein", "Freund", "ist", "ein", "bisschen", "schüchtern", "Meine", "faul"]
+    answer: ["Mein", "Freund", "ist", "ein", "bisschen", "schüchtern"]
+
+  - id: de-people-a2-01.e8
+    type: translate
+    prompt: "Translate: “He wears glasses.”"
+    answer: "Er trägt eine Brille."
+    accept: ["Er trägt eine Brille"]
+
+  - id: de-people-a2-01.e9
+    type: listen_type
+    audio_ref: a2/audio/neugierig-de.mp3
+    answer: "neugierig"
+    prompt: "Type the word you hear."

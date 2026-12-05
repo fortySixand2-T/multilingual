@@ -1,0 +1,45 @@
+id: de-listen-b1-landlord-message
+level: b1
+skill: listening
+title: "Eine Nachricht der Hausverwaltung"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-landlord-message.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Guten Tag, hier ist Herr Becker von der Hausverwaltung. Ich rufe wegen Ihrer Anfrage
+  für die Wohnung an. Die Wohnung wird Ende des Monats frei, Sie können also am Ersten
+  einziehen. Den Mietvertrag unterschreiben wir in unserem Büro. Die Kündigungsfrist
+  beträgt drei Monate. Denken Sie daran, die Kaution und die erste Miete zu überweisen,
+  bevor Sie die Schlüssel bekommen. Heizung und Wasser sind in den Nebenkosten
+  enthalten, aber den Strom müssen Sie selbst auf Ihren Namen melden. Die Wohnung hat
+  sechzig Quadratmeter, eine neue Einbauküche und einen Kellerraum. Wenn jemand anders
+  für Sie unterschreiben soll, braucht er eine Vollmacht. Bei einem Problem mit den
+  Leitungen sprechen Sie bitte mit dem Hausmeister. Rufen Sie mich gern an, wenn Sie
+  Fragen haben.
+questions:
+  - id: de-listen-b1-landlord-message.q1
+    prompt: "Wann kann die neue Mieterin oder der neue Mieter einziehen?"
+    options:
+      - "Am Ersten des nächsten Monats"
+      - "Sofort"
+      - "In drei Monaten"
+    answer: "Am Ersten des nächsten Monats"
+    explain: "« Die Wohnung wird Ende des Monats frei, Sie können also am Ersten einziehen »."
+  - id: de-listen-b1-landlord-message.q2
+    prompt: "Was muss man vor der Schlüsselübergabe überweisen?"
+    options:
+      - "Nur die Nebenkosten"
+      - "Die Kaution und die erste Miete"
+      - "Die Rechnung für die Einbauküche"
+    answer: "Die Kaution und die erste Miete"
+    explain: "« die Kaution und die erste Miete zu überweisen, bevor Sie die Schlüssel bekommen »."
+  - id: de-listen-b1-landlord-message.q3
+    prompt: "Was muss man selbst auf den eigenen Namen melden?"
+    options:
+      - "Die Heizung"
+      - "Das Wasser"
+      - "Den Strom"
+    answer: "Den Strom"
+    explain: "« aber den Strom müssen Sie selbst auf Ihren Namen melden »."

@@ -1,0 +1,39 @@
+id: de-voyage-a2-01
+title: "Talking about a trip"
+grammar_point: "the Perfekt with haben or sein: ich habe reserviert, wir sind abgefahren"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_reise, de_urlaub, de_hotel, de_reservieren, de_abfahren]
+pass_threshold: 8.0
+exercises:
+  - id: de-voyage-a2-01.e1
+    type: mcq
+    prompt: "“Ich ___ ein Hotel reserviert.”"
+    options: ["habe", "bin", "hat"]
+    answer: "habe"
+    explain: "reservieren takes haben; -ieren verbs have no ge-: ich habe reserviert."
+
+  - id: de-voyage-a2-01.e2
+    type: mcq
+    prompt: "“Wir ___ um acht Uhr abgefahren.”"
+    options: ["sind", "haben", "hat"]
+    answer: "sind"
+    explain: "abfahren takes sein: wir sind abgefahren."
+
+  - id: de-voyage-a2-01.e3
+    type: listen_type
+    audio_ref: a2/audio/urlaub-de.mp3
+    answer: "Urlaub"
+    prompt: "Type the word you hear."
+
+  - id: de-voyage-a2-01.e4
+    type: word_bank
+    prompt: "Build: “The trip was great.”"
+    tokens: ["Die", "Reise", "war", "toll", "ist", "Der"]
+    answer: ["Die", "Reise", "war", "toll"]
+
+  - id: de-voyage-a2-01.e5
+    type: translate
+    prompt: "Translate: “to book” (a room)"
+    answer: "reservieren"
+    accept: ["buchen"]

@@ -19,18 +19,21 @@ suite can never drift apart.
 
 from __future__ import annotations
 
+import functools
 import re
 import sys
 import unicodedata
 
 from app.assessment.loader import load_tasks
 from app.comprehension.loader import load_sets
+from app.content.conjugation import infinitives, surface_forms
 from app.content.loader import load_content
 from app.exam.loader import load_blueprints
 from app.lang import REPO_ROOT, current_pack
 from app.speech.topics import load_topics
 
 PACK = current_pack()
+LEXIS = PACK.lexis
 CONTENT_ROOT = PACK.content_root
 
 # Legacy lessons whose `new_vocab` is not yet fully practiced by their own
@@ -42,7 +45,7 @@ KNOWN_GAPS: dict[tuple[str, str], set[str]] = {}
 
 # `vouloir` in a1/verbs-01 is shown only as the conjugated word_bank answer
 # "veux", which a headword match cannot see.
-KNOWN_CONJUGATED_ONLY = {"fr": {("a1", "verbs-01"): {"vouloir"}}, "es": {}}[PACK.code]
+KNOWN_CONJUGATED_ONLY = {"fr": {("a1", "verbs-01"): {"vouloir"}}}.get(PACK.code, {})
 
 # One spelling per part of speech. `adj` vs `adjective` drifted in four entries
 # before this was checked.
@@ -57,6 +60,7 @@ KNOWN_POS = {"noun", "verb", "adjective", "adverb", "numeral", "phrase", "interj
 MIN_COMPREHENSION_COVERAGE = {
     "fr": {"a1": 95, "a2": 100, "b1": 100, "b2": 100},
     "es": {"a1": 100, "a2": 100, "b1": 100, "b2": 100},
+    "de": {"a1": 100, "a2": 100, "b1": 100, "b2": 100},
 }[PACK.code]
 
 _ARTICLES = PACK.articles
@@ -109,19 +113,92 @@ def shown_in_lesson(headword_norm: str, blob_norm: str) -> bool:
     and a single word may drop at most 2 trailing characters to reach a stem
     while the word it matches may add at most 2.
     """
+    if LEXIS.verb_second:
+        return _shown_in_free_order(headword_norm, blob_norm)
     words = headword_norm.split()
     if len(words) > 1:
         return re.search(r"\b" + r"\s+".join(re.escape(w) for w in words), blob_norm) is not None
+    return any(
+        len(m.group(1)) <= 2
+        for stem in _stems(headword_norm)
+        for m in re.finditer(r"\b" + re.escape(stem) + r"(\w*)", blob_norm)
+    )
 
-    min_stem = min(len(headword_norm), 4)
-    for trim in range(0, 3):
-        stem = headword_norm[: len(headword_norm) - trim]
-        if len(stem) < min_stem:
-            break
-        for m in re.finditer(r"\b" + re.escape(stem) + r"(\w*)", blob_norm):
-            if len(m.group(1)) <= 2:
-                return True
-    return False
+
+def _stems(word: str) -> list[str]:
+    """The word minus 0–2 trailing letters, never shorter than 4 (or the word)."""
+    min_stem = min(len(word), 4)
+    return [word[: len(word) - t] for t in range(3) if len(word) - t >= min_stem]
+
+
+@functools.lru_cache(maxsize=4)
+def _index(blob_norm: str) -> dict[str, list[int]]:
+    """{token: its positions} for the text, so each headword scans distinct words."""
+    index: dict[str, list[int]] = {}
+    for i, tok in enumerate(re.findall(r"\w+", blob_norm)):
+        index.setdefault(tok, []).append(i)
+    return index
+
+
+def _stem_hits(word: str, index: dict[str, list[int]], tails: bool = False) -> set[int]:
+    """Positions of tokens that are the word inflected: a stem of it plus at most 2
+    letters. With `tails`, also as the last part of a compound (abrechnung in
+    gehaltsabrechnungen), for words of 5+ letters."""
+    stems = _stems(word)
+    hits: set[int] = set()
+    for tok, positions in index.items():
+        inflected = any(tok.startswith(st) and len(tok) - len(st) <= 2 for st in stems)
+        compound = (
+            tails
+            and len(word) >= 5
+            and any(tok[: len(tok) - k].endswith(st) for st in stems for k in range(3))
+        )
+        if inflected or compound:
+            hits.update(positions)
+    return hits
+
+
+@functools.cache
+def _infinitives() -> dict[str, str]:
+    """{infinitive as norm() spells it: infinitive}, so a headword finds its verb."""
+    return {norm(v): v for v in infinitives()}
+
+
+# How far apart (in words) the parts of one headword may sit in a verb-second
+# language: "Sie erstatten morgen bei der Polizei Anzeige".
+_WINDOW = 8
+
+
+def _word_hits(word: str, index: dict[str, list[int]]) -> set[int]:
+    """Where one word of a headword shows in the text: inflected, as a compound's
+    last part, or -- for a verb -- conjugated, as a participle, or split from its
+    separable particle within the clause."""
+    hits = _stem_hits(word, index, tails=LEXIS.compounds)
+    infinitive = _infinitives().get(word)
+    if not infinitive:
+        return hits
+    standalone, detached, particle = surface_forms(infinitive)
+    for form in map(norm, standalone):
+        hits.update(index.get(form, ()))
+    after = sorted(index.get(norm(particle), ()))
+    for form in map(norm, detached):
+        hits.update(p for p in index.get(form, ()) if any(0 < q - p <= _WINDOW for q in after))
+    return hits
+
+
+def _shown_in_free_order(headword_norm: str, blob_norm: str) -> bool:
+    """A verb-second language (German) moves a headword's parts apart: the verb
+    conjugates and its particle goes to the end ("schließt das Kabel an"), a phrase
+    inverts ("erstattet Anzeige"), a noun hides in a compound (Gehaltsabrechnung).
+    So each word may match in any of those forms, all within one window, in any
+    order; a reflexive (sich) is optional, since it becomes mich, uns, …"""
+    index = _index(blob_norm)
+    words = re.findall(r"\w+", headword_norm)
+    words = [w for w in words if w not in LEXIS.reflexives] or words
+    hits = [_word_hits(w, index) for w in words]
+    return any(
+        all(any(abs(q - p) <= _WINDOW for q in other) for other in hits[1:]) for p in hits[0]
+    )
 
 
 def missing_words(level: str, lesson_id: str, bundle) -> list[str]:
@@ -178,6 +255,8 @@ def check_vocab_fields(level, bundle, report):
             report(f"{level}/{vid}: pos {w.pos!r} is not one of {sorted(KNOWN_POS)}")
         if not getattr(w, "tags", None):
             report(f"{level}/{vid}: no tags — it will not appear under any deck")
+        if w.gender and w.gender not in PACK.noun_genders:
+            report(f"{level}/{vid}: {PACK.name} has no gender {w.gender!r}")
         if getattr(w, "gender", None) == "mf" and not getattr(w, "fem", None):
             report(f"{level}/{vid}: gender 'mf' needs a distinct `fem` spelling")
         if not w.ipa or (w.fem and not w.fem_ipa):

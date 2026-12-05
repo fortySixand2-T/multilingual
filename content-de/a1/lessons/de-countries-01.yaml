@@ -1,0 +1,75 @@
+id: de-countries-01
+title: "Countries"
+grammar_point: "in / nach + country; die Schweiz, die USA take an article"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_kanada, de_oesterreich, de_frankreich, de_belgien, de_schweiz, de_marokko, de_tuerkei, de_polen, de_griechenland, de_russland, de_usa, de_mexiko, de_brasilien, de_china, de_japan, de_indien, de_deutschland, de_spanien, de_italien, de_england]
+pass_threshold: 8.0
+exercises:
+  - id: de-countries-01.e1
+    type: match_pairs
+    pairs:
+      - ["Kanada", "Canada"]
+      - ["Frankreich", "France"]
+      - ["Belgien", "Belgium"]
+      - ["die Schweiz", "Switzerland"]
+      - ["Marokko", "Morocco"]
+
+  - id: de-countries-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Türkei", "Turkey"]
+      - ["Polen", "Poland"]
+      - ["Griechenland", "Greece"]
+      - ["Mexiko", "Mexico"]
+      - ["Brasilien", "Brazil"]
+
+  - id: de-countries-01.e3
+    type: match_pairs
+    pairs:
+      - ["China", "China"]
+      - ["Japan", "Japan"]
+      - ["Indien", "India"]
+      - ["Deutschland", "Germany"]
+      - ["Spanien", "Spain"]
+
+  - id: de-countries-01.e4
+    type: mcq
+    prompt: "“Ich wohne ___ Deutschland.”"
+    options: ["in", "nach", "in der"]
+    answer: "in"
+    explain: "Where? → in + country: in Deutschland, in Spanien."
+
+  - id: de-countries-01.e5
+    type: mcq
+    prompt: "“Ich fliege ___ Japan.”"
+    options: ["nach", "in", "zu"]
+    answer: "nach"
+    explain: "Where to? → nach + country without an article: nach Japan, nach Österreich."
+
+  - id: de-countries-01.e6
+    type: mcq
+    prompt: "“Er arbeitet in ___ USA.”"
+    options: ["den", "der", "dem"]
+    answer: "den"
+    explain: "die USA is plural: in + dative plural → in den USA."
+
+  - id: de-countries-01.e7
+    type: word_bank
+    prompt: "Build: “I live in Switzerland.”"
+    tokens: ["Ich", "wohne", "in", "der", "Schweiz", "die"]
+    answer: ["Ich", "wohne", "in", "der", "Schweiz"]
+
+  - id: de-countries-01.e8
+    type: listen_type
+    audio_ref: a1/audio/oesterreich-de.mp3
+    answer: "Österreich"
+    prompt: "Type the country you hear."
+
+  - id: de-countries-01.e9
+    type: match_pairs
+    pairs:
+      - ["Russland", "Russia"]
+      - ["Italien", "Italy"]
+      - ["England", "England"]
+      - ["die USA", "the United States (plural: in den USA)"]

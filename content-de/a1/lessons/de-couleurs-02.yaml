@@ -1,0 +1,39 @@
+id: de-couleurs-02
+title: "More colours"
+grammar_point: "colours before a noun: eine weiße Katze"
+grammar_category: "Adjectives & comparison"
+est_minutes: 5
+new_vocab: [de_weiss, de_grau, de_rosa, de_orange, de_braun]
+pass_threshold: 8.0
+exercises:
+  - id: de-couleurs-02.e1
+    type: mcq
+    prompt: "“Der Schnee ist ___.” (snow is…)"
+    options: ["weiß", "rosa", "braun"]
+    answer: "weiß"
+    explain: "weiß = white."
+
+  - id: de-couleurs-02.e2
+    type: translate
+    prompt: "Translate: “grey”"
+    answer: "grau"
+
+  - id: de-couleurs-02.e3
+    type: listen_type
+    audio_ref: a1/audio/rosa-de.mp3
+    answer: "rosa"
+    prompt: "Type the colour you hear."
+
+  - id: de-couleurs-02.e4
+    type: word_bank
+    prompt: "Build: “a white cat”"
+    tokens: ["eine", "weiße", "Katze", "weißer"]
+    answer: ["eine", "weiße", "Katze"]
+
+  - id: de-couleurs-02.e5
+    type: match_pairs
+    pairs:
+      - ["weiß", "white"]
+      - ["grau", "grey"]
+      - ["braun", "brown"]
+      - ["orange", "orange"]

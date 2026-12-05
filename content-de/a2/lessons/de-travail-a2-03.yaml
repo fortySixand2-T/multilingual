@@ -1,0 +1,56 @@
+id: de-travail-a2-03
+title: "At work — review"
+grammar_point: "talking about work: Ich habe Erfahrung, ich mache ein Praktikum"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_vorstellungsgespraech, de_vertrag, de_erfahrung, de_faehigkeit, de_karriere, de_abschluss, de_praktikum, de_arbeitslosigkeit]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["das Vorstellungsgespräch", "job interview"]
+      - ["der Vertrag", "contract"]
+      - ["die Erfahrung", "experience"]
+      - ["die Fähigkeit", "skill, ability"]
+
+  - id: de-travail-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["die Karriere", "career"]
+      - ["der Abschluss", "degree, qualification"]
+      - ["das Praktikum", "internship"]
+      - ["die Arbeitslosigkeit", "unemployment"]
+
+  - id: de-travail-a2-03.e3
+    type: mcq
+    prompt: "“Morgen habe ich ein ___ bei einer Bank.”"
+    options: ["Vorstellungsgespräch", "Abschluss", "Vertrag"]
+    answer: "Vorstellungsgespräch"
+    explain: "das Vorstellungsgespräch = the job interview."
+
+  - id: de-travail-a2-03.e4
+    type: mcq
+    prompt: "“Ich mache ein ___ bei einer Firma.” (internship)"
+    options: ["Praktikum", "Karriere", "Fähigkeit"]
+    answer: "Praktikum"
+    explain: "das Praktikum = the internship."
+
+  - id: de-travail-a2-03.e5
+    type: mcq
+    prompt: "“Bitte unterschreiben Sie den ___.”"
+    options: ["Vertrag", "Erfahrung", "Arbeitslosigkeit"]
+    answer: "Vertrag"
+    explain: "der Vertrag = the contract."
+
+  - id: de-travail-a2-03.e6
+    type: translate
+    prompt: "Translate: “experience”"
+    answer: "die Erfahrung"
+    accept: ["Erfahrung"]
+
+  - id: de-travail-a2-03.e7
+    type: word_bank
+    prompt: "Build: “I have a degree in computer science.”"
+    tokens: ["Ich", "habe", "einen", "Abschluss", "in", "Informatik", "einem"]
+    answer: ["Ich", "habe", "einen", "Abschluss", "in", "Informatik"]

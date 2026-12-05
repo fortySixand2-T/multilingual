@@ -85,7 +85,7 @@ class AddBody(BaseModel):
     en: str = Field(min_length=1, max_length=255)
     # Closed sets (QA 1235: "zzz"/"q" were stored and rendered as badges): the parts of
     # speech lookup and authored cards produce, and the content model's genders.
-    gender: Literal["", "m", "f", "mf"] = ""
+    gender: Literal["", "m", "f", "n", "mf"] = ""
     pos: Literal["", *sorted(_POS_VALUES | {"numeral", "interjection"})] = ""
     ipa: str = Field(default="", max_length=64)  # accepted, ignored: IPA comes from Piper
     source: str = Field(default="manual", max_length=32)
@@ -94,6 +94,8 @@ class AddBody(BaseModel):
     def _gender_is_for_nouns(self) -> AddBody:
         if self.gender and self.pos not in ("", "noun"):  # QA 1259: correr is no masculine
             raise ValueError("gender only applies to a noun")
+        if self.gender and self.gender not in current_pack().noun_genders:
+            raise ValueError(f"{current_pack().name} nouns have no gender {self.gender!r}")
         return self
 
 

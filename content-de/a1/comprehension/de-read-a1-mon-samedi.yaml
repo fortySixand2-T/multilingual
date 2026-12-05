@@ -1,0 +1,46 @@
+id: de-read-a1-mon-samedi
+level: a1
+skill: reading
+title: "Mein Samstag"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Am Samstag stehe ich früh auf. Zuerst trinke ich einen Kaffee. Dann gehe ich auf
+  den Markt: Dort sind zu viele Leute, aber ich habe genug Zeit. Am Mittag esse ich
+  mit meiner Mutter. Sie ist schon lange krank, aber heute geht es ihr besser! Am
+  Nachmittag gehe ich zum ersten Mal ins Schwimmbad. Ich möchte schwimmen lernen.
+  Einen Moment habe ich Angst … dann finde ich es toll. Am Abend bin ich sehr müde.
+  Und am Sonntag? Ich bleibe nicht zu Hause: Ich gehe wieder ins Schwimmbad!
+questions:
+  - id: de-read-a1-mon-samedi.q1
+    prompt: "Was macht die Person zuerst?"
+    options:
+      - "Sie trinkt einen Kaffee."
+      - "Sie isst mit ihrer Mutter."
+      - "Sie geht ins Schwimmbad."
+    answer: "Sie trinkt einen Kaffee."
+    explain: "« Zuerst trinke ich einen Kaffee. »"
+  - id: de-read-a1-mon-samedi.q2
+    prompt: "Wie geht es der Mutter heute?"
+    options:
+      - "Schlecht"
+      - "Besser"
+      - "Sehr schlecht"
+    answer: "Besser"
+    explain: "« heute geht es ihr besser! »"
+  - id: de-read-a1-mon-samedi.q3
+    prompt: "Geht die Person oft ins Schwimmbad?"
+    options:
+      - "Ja, jeden Tag."
+      - "Ja, jeden Samstag."
+      - "Nein, heute ist das erste Mal."
+    answer: "Nein, heute ist das erste Mal."
+    explain: "« Am Nachmittag gehe ich zum ersten Mal ins Schwimmbad. »"
+  - id: de-read-a1-mon-samedi.q4
+    prompt: "Was macht die Person am Sonntag?"
+    options:
+      - "Sie geht auf den Markt."
+      - "Sie bleibt zu Hause."
+      - "Sie geht wieder ins Schwimmbad."
+    answer: "Sie geht wieder ins Schwimmbad."
+    explain: "« Ich gehe wieder ins Schwimmbad! »"

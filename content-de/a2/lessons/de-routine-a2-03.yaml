@@ -1,0 +1,56 @@
+id: de-routine-a2-03
+title: "Daily routine — review"
+grammar_point: "reflexive verbs in context: wir beeilen uns, ich ruhe mich aus"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_zaehne_putzen, de_duschen, de_fruehstueck, de_mittagessen, de_abendessen, de_sich_ausruhen, de_sich_beeilen, de_gewohnheit]
+pass_threshold: 8.0
+exercises:
+  - id: de-routine-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["sich die Zähne putzen", "to brush one's teeth"]
+      - ["duschen", "to shower"]
+      - ["das Frühstück", "breakfast"]
+      - ["das Mittagessen", "lunch"]
+
+  - id: de-routine-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["das Abendessen", "dinner, supper"]
+      - ["sich ausruhen", "to rest"]
+      - ["sich beeilen", "to hurry"]
+      - ["die Gewohnheit", "habit"]
+
+  - id: de-routine-a2-03.e3
+    type: mcq
+    prompt: "“Es ist spät! Wir müssen ___ beeilen.”"
+    options: ["uns", "wir", "euch"]
+    answer: "uns"
+    explain: "wir → uns: wir beeilen uns."
+
+  - id: de-routine-a2-03.e4
+    type: mcq
+    prompt: "“Nach der Arbeit ruhe ich mich ___.”"
+    options: ["aus", "an", "auf"]
+    answer: "aus"
+    explain: "sich ausruhen is separable: ich ruhe mich aus."
+
+  - id: de-routine-a2-03.e5
+    type: mcq
+    prompt: "At noon you eat …"
+    options: ["das Mittagessen", "das Frühstück", "das Abendessen"]
+    answer: "das Mittagessen"
+    explain: "das Frühstück (morning), das Mittagessen (noon), das Abendessen (evening)."
+
+  - id: de-routine-a2-03.e6
+    type: translate
+    prompt: "Translate: “breakfast”"
+    answer: "das Frühstück"
+    accept: ["Frühstück"]
+
+  - id: de-routine-a2-03.e7
+    type: word_bank
+    prompt: "Build: “I shower every morning.”"
+    tokens: ["Ich", "dusche", "jeden", "Morgen", "duscht", "jede"]
+    answer: ["Ich", "dusche", "jeden", "Morgen"]

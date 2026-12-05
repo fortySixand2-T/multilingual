@@ -1,0 +1,56 @@
+id: de-adverbs-01
+title: "Very, a lot, too much"
+grammar_point: "sehr + adjective, gern + verb, zu viel + noun"
+grammar_category: "Adjectives & comparison"
+est_minutes: 7
+new_vocab: [de_sehr, de_viel, de_wenig, de_zu, de_genug, de_auch, de_gern, de_leider, de_besser, de_sofort, de_wirklich]
+pass_threshold: 8.0
+exercises:
+  - id: de-adverbs-01.e1
+    type: match_pairs
+    pairs:
+      - ["sehr", "very"]
+      - ["viel", "a lot, much"]
+      - ["wenig", "little, not much"]
+      - ["zu", "too (zu teuer = too expensive)"]
+
+  - id: de-adverbs-01.e2
+    type: match_pairs
+    pairs:
+      - ["genug", "enough"]
+      - ["auch", "also, too"]
+      - ["gern", "gladly; (verb + gern) to like doing"]
+      - ["leider", "unfortunately"]
+
+  - id: de-adverbs-01.e3
+    type: match_pairs
+    pairs:
+      - ["besser", "better"]
+      - ["sofort", "immediately, right away"]
+      - ["wirklich", "really"]
+
+  - id: de-adverbs-01.e4
+    type: mcq
+    prompt: "“Sie ist ___ groß.”"
+    options: ["sehr", "viel"]
+    answer: "sehr"
+    explain: "sehr goes with adjectives: sehr groß = very tall."
+
+  - id: de-adverbs-01.e5
+    type: mcq
+    prompt: "“Ich esse ___ Schokolade.” (I like eating chocolate)"
+    options: ["gern", "sehr"]
+    answer: "gern"
+    explain: "verb + gern = to like doing something: Ich esse gern Schokolade."
+
+  - id: de-adverbs-01.e6
+    type: word_bank
+    prompt: "Build: “I have too much work.”"
+    tokens: ["Ich", "habe", "zu", "viel", "Arbeit", "sehr"]
+    answer: ["Ich", "habe", "zu", "viel", "Arbeit"]
+
+  - id: de-adverbs-01.e7
+    type: translate
+    prompt: "Translate: “it's going better” (I'm feeling better)"
+    answer: "es geht mir besser"
+    accept: ["Es geht mir besser", "es geht besser", "mir geht es besser"]

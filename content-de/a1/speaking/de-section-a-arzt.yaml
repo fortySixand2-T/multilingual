@@ -1,0 +1,24 @@
+id: de-speak-a1-a-arzt
+level: a1
+section: A
+title: "Einen Termin beim Arzt machen"
+prompt: |
+  Sie möchten einen Termin beim Arzt machen. Rufen Sie in der Praxis an und
+  stellen Sie Fragen zu den Uhrzeiten, der Adresse und den Unterlagen, die Sie
+  mitbringen müssen.
+points:
+  - "die möglichen Tage und Uhrzeiten"
+  - "die Adresse der Praxis"
+  - "die Unterlagen zum Mitbringen"
+  - "der Preis für den Termin"
+openers:
+  - de: "Arztpraxis, guten Tag! Was kann ich für Sie tun?"
+    en: "Doctor's office, good day! What can I do for you?"
+  - de: "Praxis Dr. Schneider, guten Morgen. Wie kann ich Ihnen helfen?"
+    en: "Dr Schneider's practice, good morning. How can I help you?"
+  - de: "Hallo, guten Tag! Hier ist die Arztpraxis. Möchten Sie einen Termin?"
+    en: "Hello, good day! This is the doctor's office. Would you like an appointment?"
+  - de: "Ja, hallo? Hier ist die Anmeldung der Praxis. Kann ich Ihnen helfen?"
+    en: "Yes, hello? This is the practice's front desk. Can I help you?"
+  - de: "Arztpraxis, bitte schön. Worum geht es?"
+    en: "Doctor's office, go ahead. What is it about?"

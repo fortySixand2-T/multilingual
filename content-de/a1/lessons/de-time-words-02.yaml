@@ -1,0 +1,53 @@
+id: de-time-words-02
+title: "Telling a story in order"
+grammar_point: "sequencing: zuerst, dann, danach, schließlich — the verb stays second"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [de_manchmal, de_schon, de_noch, de_bald, de_lange, de_zuerst, de_dann, de_schliesslich, de_danach]
+pass_threshold: 8.0
+exercises:
+  - id: de-time-words-02.e1
+    type: match_pairs
+    pairs:
+      - ["manchmal", "sometimes"]
+      - ["schon", "already"]
+      - ["noch", "still; yet; more"]
+
+  - id: de-time-words-02.e2
+    type: match_pairs
+    pairs:
+      - ["bald", "soon"]
+      - ["lange", "a long time"]
+      - ["zuerst", "first, at first"]
+
+  - id: de-time-words-02.e3
+    type: match_pairs
+    pairs:
+      - ["dann", "then"]
+      - ["schließlich", "finally, in the end"]
+      - ["danach", "afterwards, after that"]
+
+  - id: de-time-words-02.e4
+    type: word_bank
+    prompt: "Put the story in order: first, then, finally"
+    tokens: ["zuerst", "dann", "schließlich"]
+    answer: ["zuerst", "dann", "schließlich"]
+
+  - id: de-time-words-02.e5
+    type: mcq
+    prompt: "“Bist du ___ da?” (Are you here already?)"
+    options: ["schon", "bald", "lange"]
+    answer: "schon"
+    explain: "schon = already."
+
+  - id: de-time-words-02.e6
+    type: translate
+    prompt: "Translate: “see you soon”"
+    answer: "bis bald"
+    accept: ["Bis bald!"]
+
+  - id: de-time-words-02.e7
+    type: listen_type
+    audio_ref: a1/audio/lange-de.mp3
+    answer: "lange"
+    prompt: "Type the word you hear."

@@ -1,0 +1,12 @@
+id: de-write-a-invite
+level: a1
+section: A
+title: "Auf eine Einladung antworten"
+min_words: 40
+max_words: 100
+prompt: |
+  Ihr Freund oder Ihre Freundin schickt Ihnen diese Nachricht: „Hallo! Am
+  Samstagabend mache ich eine Party bei mir zu Hause. Kannst du kommen? Bring
+  etwas zu trinken mit!“
+  Antworten Sie auf die Nachricht: Sagen Sie zu oder ab, und stellen Sie eine Frage.
+target_vocab: [de_samstag, de_abend, de_danke, de_stunde, de_saft]

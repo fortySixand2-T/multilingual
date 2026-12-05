@@ -1,0 +1,59 @@
+id: de-time-03
+title: "Days & time — review"
+grammar_point: "telling the day and time: um drei Uhr"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_gestern, de_woche, de_monat, de_jahr, de_tag, de_minute, de_abend, de_jetzt]
+pass_threshold: 8.0
+exercises:
+  - id: de-time-03.e1
+    type: mcq
+    prompt: "The day after “Montag” is…"
+    options: ["Dienstag", "Sonntag", "Donnerstag"]
+    answer: "Dienstag"
+    explain: "Montag → Dienstag."
+
+  - id: de-time-03.e2
+    type: translate
+    prompt: "Translate: “today”"
+    answer: "heute"
+
+  - id: de-time-03.e3
+    type: word_bank
+    prompt: "Build: “at three o'clock”"
+    tokens: ["um", "drei", "Uhr", "morgen"]
+    answer: ["um", "drei", "Uhr"]
+
+  - id: de-time-03.e4
+    type: match_pairs
+    pairs:
+      - ["der Montag", "Monday"]
+      - ["morgen", "tomorrow"]
+      - ["die Stunde", "hour"]
+
+  - id: de-time-03.e5
+    type: mcq
+    prompt: "“Freitag” is which day?"
+    options: ["Friday", "Monday", "Sunday"]
+    answer: "Friday"
+    explain: "der Freitag = Friday."
+
+  - id: de-time-03.e6
+    type: match_pairs
+    pairs:
+      - ["die Woche", "week"]
+      - ["der Monat", "month"]
+      - ["das Jahr", "year"]
+
+  - id: de-time-03.e7
+    type: match_pairs
+    pairs:
+      - ["der Tag", "day"]
+      - ["die Minute", "minute"]
+      - ["jetzt", "now"]
+
+  - id: de-time-03.e8
+    type: word_bank
+    prompt: "Build: “Yesterday evening I was at home.”"
+    tokens: ["Gestern", "Abend", "war", "ich", "zu", "Hause", "morgen"]
+    answer: ["Gestern", "Abend", "war", "ich", "zu", "Hause"]

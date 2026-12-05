@@ -1,0 +1,59 @@
+id: de-listen-b1-consumer-podcast
+level: b1
+skill: listening
+title: "Kolumne: anders konsumieren"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-consumer-podcast.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Guten Morgen und willkommen zu Ihrer Kolumne am Morgen. Heute sprechen wir über einen
+  Trend, der immer wichtiger wird: weniger konsumieren, aber besser. Immer mehr
+  Menschen reparieren ihre Sachen, statt sie wegzuwerfen, kaufen gebraucht oder leihen
+  sich, was sie nur einmal brauchen. Diese Veränderung ist nicht nur eine Frage des
+  Geldes, auch wenn die Kaufkraft vieler Verbraucher gesunken ist: Es ist auch ein Weg,
+  weniger Abfall zu produzieren und die Umwelt zu schützen. Die Geschäfte haben das
+  verstanden und bieten jetzt Reparaturcafés oder gebrauchte Produkte an. Die
+  Verbraucherzentrale gibt dazu drei Tipps. Erstens: Prüfen Sie vor jedem Einkauf,
+  woher das Produkt kommt, und misstrauen Sie einem Preisnachlass, der zu schön ist, um
+  wahr zu sein. Zweitens: Heben Sie den Kassenbon auf; ohne ihn ist eine Rückerstattung
+  oft schwierig, besonders nach einer Barzahlung. Bei Online-Käufen haben Sie übrigens
+  vierzehn Tage Zeit für den Widerruf. Drittens: Was Sie nicht mehr brauchen, kann eine
+  Spende für andere werden. Natürlich kostet diese Gewohnheit etwas mehr Zeit und
+  Organisation. Aber laut einer neuen Studie sind Menschen, die so konsumieren, oft
+  zufriedener mit ihren Einkäufen, weil sie länger nachdenken, bevor sie Geld
+  ausgeben. Sie sehen: Weniger kaufen kann manchmal besser leben bedeuten.
+questions:
+  - id: de-listen-b1-consumer-podcast.q1
+    prompt: "Was ist das Thema der Kolumne?"
+    options:
+      - "Weniger, aber besser konsumieren"
+      - "Die neuen Geschäfte in der Innenstadt"
+      - "Wie man online günstig einkauft"
+    answer: "Weniger, aber besser konsumieren"
+    explain: "« weniger konsumieren, aber besser »."
+  - id: de-listen-b1-consumer-podcast.q2
+    prompt: "Was machen laut der Kolumne immer mehr Menschen?"
+    options:
+      - "Sie kaufen nur noch neue Produkte"
+      - "Sie reparieren ihre Sachen, statt sie wegzuwerfen"
+      - "Sie bezahlen alles bar"
+    answer: "Sie reparieren ihre Sachen, statt sie wegzuwerfen"
+    explain: "« Immer mehr Menschen reparieren ihre Sachen, statt sie wegzuwerfen »."
+  - id: de-listen-b1-consumer-podcast.q3
+    prompt: "Warum ist diese Veränderung nicht nur eine Frage des Geldes?"
+    options:
+      - "Weil die Geschäfte es verlangen"
+      - "Weil gebrauchte Sachen teurer sind"
+      - "Weil man so weniger Abfall produziert und die Umwelt schützt"
+    answer: "Weil man so weniger Abfall produziert und die Umwelt schützt"
+    explain: "« Es ist auch ein Weg, weniger Abfall zu produzieren und die Umwelt zu schützen »."
+  - id: de-listen-b1-consumer-podcast.q4
+    prompt: "Mit welchem Gedanken endet die Kolumne?"
+    options:
+      - "Weniger kaufen kann besser leben bedeuten"
+      - "Man sollte mehr Geld sparen"
+      - "Konsumieren macht immer glücklich"
+    answer: "Weniger kaufen kann besser leben bedeuten"
+    explain: "« Weniger kaufen kann manchmal besser leben bedeuten »."

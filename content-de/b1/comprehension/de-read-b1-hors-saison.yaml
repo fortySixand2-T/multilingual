@@ -1,0 +1,62 @@
+id: de-read-b1-hors-saison
+level: b1
+skill: reading
+title: "Reisen in der Nebensaison"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Wer nicht in den Schulferien verreisen muss, sollte einmal die Nebensaison
+  ausprobieren. Eine Übernachtung in einer Jugendherberge oder in einer
+  Ferienwohnung an der Ostsee kostet im Oktober oft nur die Hälfte von dem, was man
+  in der Hochsaison bezahlt. Und man findet auch kurzfristig noch ein Zimmer.
+
+  Flüge sind in dieser Zeit ebenfalls günstiger. Allerdings haben die billigen
+  Verbindungen öfter einen Zwischenstopp, und mit Gepäck wird es schnell teurer.
+  Seien Sie pünktlich zum Boarding, und denken Sie bei Fernreisen an die
+  Zeitverschiebung.
+
+  Manche Sehenswürdigkeit ist im Winter geschlossen. Gehen Sie deshalb gleich nach
+  der Ankunft zur Touristeninformation. Dort erfahren Sie, welche Museen offen sind,
+  welcher Ausflug möglich ist und wo man sich aufhalten kann, wenn es regnet. An der
+  Küste lohnt sich ein Mietwagen: Vom Aussichtspunkt sieht man dann das Meer ganz
+  ohne Menschenmassen.
+
+  Für einen Kurztrip am Wochenende reicht oft der Zug, und der Tapetenwechsel tut
+  trotzdem gut. Sogar eine Kreuzfahrt ist außerhalb der Saison billiger.
+
+  Das einzige echte Risiko: ohne Reiseversicherung ins Ausland zu fahren. Ein Tag im
+  Krankenhaus kann dort Tausende Euro kosten. Prüfen Sie auch die Bedingungen für
+  eine Stornierung, falls Sie vor der Reise krank werden.
+questions:
+  - id: de-read-b1-hors-saison.q1
+    prompt: "Welchen Vorteil hat die Nebensaison bei der Unterkunft?"
+    options:
+      - "Man findet leicht und günstig eine Jugendherberge oder eine Ferienwohnung."
+      - "Alle Hotels haben geöffnet."
+      - "Das Frühstück ist kostenlos."
+    answer: "Man findet leicht und günstig eine Jugendherberge oder eine Ferienwohnung."
+    explain: "« kostet im Oktober oft nur die Hälfte » … « Und man findet auch kurzfristig noch ein Zimmer »."
+  - id: de-read-b1-hors-saison.q2
+    prompt: "Welchen Nachteil haben die billigeren Flüge?"
+    options:
+      - "Sie fliegen nur nachts."
+      - "Sie haben öfter einen Zwischenstopp."
+      - "Man darf kein Gepäck mitnehmen."
+    answer: "Sie haben öfter einen Zwischenstopp."
+    explain: "« Allerdings haben die billigen Verbindungen öfter einen Zwischenstopp »."
+  - id: de-read-b1-hors-saison.q3
+    prompt: "Warum soll man nach der Ankunft zur Touristeninformation gehen?"
+    options:
+      - "Um einen Mietwagen zu bezahlen"
+      - "Um die Reiseversicherung abzuschließen"
+      - "Um zu erfahren, was offen und welcher Ausflug möglich ist"
+    answer: "Um zu erfahren, was offen und welcher Ausflug möglich ist"
+    explain: "« Dort erfahren Sie, welche Museen offen sind, welcher Ausflug möglich ist »."
+  - id: de-read-b1-hors-saison.q4
+    prompt: "Was ist laut Autor das einzige echte Risiko?"
+    options:
+      - "Ohne Reiseversicherung ins Ausland zu fahren"
+      - "Eine Kreuzfahrt zu machen"
+      - "Bei Regen zu reisen"
+    answer: "Ohne Reiseversicherung ins Ausland zu fahren"
+    explain: "« Das einzige echte Risiko: ohne Reiseversicherung ins Ausland zu fahren »."

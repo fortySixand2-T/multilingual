@@ -1,0 +1,123 @@
+level: a1
+title: "A1 — Beginner"
+units:
+  - id: de-a1.u1
+    title: "First contact"
+    icon: wave
+    lessons: [de-greetings-01, de-greetings-02, de-greetings-03]
+    unlock: { type: none }
+  - id: de-a1.u2
+    title: "Café"
+    icon: coffee
+    lessons: [de-cafe-01, de-cafe-02, de-cafe-03]
+    unlock: { type: all_of, requires: [de-a1.u1] }
+  - id: de-a1.u3
+    title: "Please & thank you"
+    icon: wave
+    lessons: [de-politeness-01, de-politeness-02, de-politeness-03]
+    unlock: { type: all_of, requires: [de-a1.u2] }
+  - id: de-a1.u4
+    title: "Numbers"
+    icon: hash
+    lessons: [de-numbers-01, de-numbers-02, de-numbers-03]
+    unlock: { type: all_of, requires: [de-a1.u3] }
+  - id: de-a1.u5
+    title: "Family & people"
+    icon: family
+    lessons: [de-family-01, de-family-02, de-family-03]
+    unlock: { type: all_of, requires: [de-a1.u4] }
+  - id: de-a1.u6
+    title: "Food & restaurant"
+    icon: plate
+    lessons: [de-restaurant-01, de-restaurant-02, de-restaurant-03]
+    unlock: { type: all_of, requires: [de-a1.u5] }
+  - id: de-a1.u7
+    title: "Days & time"
+    icon: clock
+    lessons: [de-time-01, de-time-02, de-time-03]
+    unlock: { type: all_of, requires: [de-a1.u6] }
+  - id: de-a1.u8
+    title: "City & directions"
+    icon: map
+    lessons: [de-directions-01, de-directions-02, de-directions-03]
+    unlock: { type: all_of, requires: [de-a1.u7] }
+  - id: de-a1.u9
+    title: "Shopping"
+    icon: bag
+    lessons: [de-shopping-01, de-shopping-02, de-shopping-03]
+    unlock: { type: all_of, requires: [de-a1.u8] }
+  - id: de-a1.u10
+    title: "Weather & small talk"
+    icon: sun
+    lessons: [de-weather-01, de-weather-02, de-weather-03]
+    unlock: { type: all_of, requires: [de-a1.u9] }
+  - id: de-a1.u11
+    title: "Colours"
+    icon: palette
+    lessons: [de-couleurs-01, de-couleurs-02, de-couleurs-03]
+    unlock: { type: all_of, requires: [de-a1.u10] }
+  - id: de-a1.u12
+    title: "The body"
+    icon: body
+    lessons: [de-corps-01, de-corps-02, de-corps-03]
+    unlock: { type: all_of, requires: [de-a1.u11] }
+  - id: de-a1.u13
+    title: "Ordering a meal"
+    icon: plate
+    lessons: [de-food-04]
+    unlock: { type: all_of, requires: [de-a1.u12] }
+  - id: de-a1.u14
+    title: "Animals & the farm"
+    icon: paw
+    lessons: [de-animals-01]
+    unlock: { type: all_of, requires: [de-a1.u13] }
+  - id: de-a1.u15
+    title: "At school"
+    icon: book
+    lessons: [de-school-01]
+    unlock: { type: all_of, requires: [de-a1.u14] }
+  - id: de-a1.u16
+    title: "Around the house"
+    icon: house
+    lessons: [de-house-01]
+    unlock: { type: all_of, requires: [de-a1.u15] }
+  - id: de-a1.u17
+    title: "Places in town"
+    icon: city
+    lessons: [de-places-01]
+    unlock: { type: all_of, requires: [de-a1.u16] }
+  - id: de-a1.u18
+    title: "Jobs"
+    icon: briefcase
+    lessons: [de-jobs-01]
+    unlock: { type: all_of, requires: [de-a1.u17] }
+  - id: de-a1.u19
+    title: "Countries"
+    icon: globe
+    lessons: [de-countries-01]
+    unlock: { type: all_of, requires: [de-a1.u18] }
+  - id: de-a1.u20
+    title: "Everyday verbs"
+    icon: bolt
+    lessons: [de-verbs-01, de-verbs-02]
+    unlock: { type: all_of, requires: [de-a1.u19] }
+  - id: de-a1.u21
+    title: "Describing things"
+    icon: sparkle
+    lessons: [de-adjectives-01, de-adjectives-02]
+    unlock: { type: all_of, requires: [de-a1.u20] }
+  - id: de-a1.u22
+    title: "People"
+    icon: people
+    lessons: [de-people-01]
+    unlock: { type: all_of, requires: [de-a1.u21] }
+  - id: de-a1.u23
+    title: "Time words"
+    icon: clock
+    lessons: [de-time-words-01, de-time-words-02]
+    unlock: { type: all_of, requires: [de-a1.u22] }
+  - id: de-a1.u24
+    title: "Little words"
+    icon: puzzle
+    lessons: [de-adverbs-01, de-adverbs-02]
+    unlock: { type: all_of, requires: [de-a1.u23] }

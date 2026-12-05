@@ -1,0 +1,11 @@
+id: de-write-a2-remote-work
+level: a2
+section: B
+title: "Arbeiten im Homeoffice"
+min_words: 160
+max_words: 260
+prompt: |
+  Immer mehr Menschen arbeiten von zu Hause aus. Finden Sie das gut? Sagen Sie
+  Ihre Meinung und begründen Sie sie mit konkreten Beispielen aus Ihrer Erfahrung
+  oder aus der Erfahrung von Freunden und Familie.
+target_vocab: [de_arbeit, de_buero, de_kollege, de_computer, de_besprechung]

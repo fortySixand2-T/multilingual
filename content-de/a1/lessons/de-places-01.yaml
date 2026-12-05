@@ -1,0 +1,73 @@
+id: de-places-01
+title: "Places in town"
+grammar_point: "where to? ins / in die / in den + place"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_kino, de_theater, de_schwimmbad, de_stadion, de_zoo, de_buchhandlung, de_metzgerei, de_konditorei, de_friseursalon, de_kindergarten, de_universitaet, de_supermarkt, de_einkaufszentrum, de_tankstelle, de_arztpraxis, de_campingplatz, de_fitnessstudio, de_kiosk, de_waschsalon, de_spielplatz]
+pass_threshold: 8.0
+exercises:
+  - id: de-places-01.e1
+    type: match_pairs
+    pairs:
+      - ["das Kino", "cinema, movie theatre"]
+      - ["das Schwimmbad", "swimming pool"]
+      - ["das Stadion", "stadium"]
+      - ["die Buchhandlung", "bookshop"]
+      - ["der Supermarkt", "supermarket"]
+
+  - id: de-places-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Metzgerei", "butcher's shop"]
+      - ["die Konditorei", "pastry shop, café-bakery"]
+      - ["der Kindergarten", "kindergarten, daycare"]
+      - ["die Universität", "university"]
+      - ["die Arztpraxis", "doctor's office"]
+
+  - id: de-places-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Fitnessstudio", "gym"]
+      - ["der Waschsalon", "laundromat"]
+      - ["der Campingplatz", "campsite, campground"]
+      - ["das Theater", "theatre"]
+      - ["der Zoo", "zoo"]
+
+  - id: de-places-01.e4
+    type: mcq
+    prompt: "In Germany, the small shop for newspapers, drinks and snacks is…"
+    options: ["der Kiosk", "der Supermarkt", "das Einkaufszentrum"]
+    answer: "der Kiosk"
+    explain: "der Kiosk sells newspapers, drinks and snacks, often late into the evening."
+
+  - id: de-places-01.e5
+    type: mcq
+    prompt: "“Ich gehe ___ Schwimmbad.”"
+    options: ["ins", "in die", "in den"]
+    answer: "ins"
+    explain: "Where to? → accusative. das Schwimmbad: in + das = ins."
+
+  - id: de-places-01.e6
+    type: word_bank
+    prompt: "Build: “I'm going to the cinema.”"
+    tokens: ["Ich", "gehe", "ins", "Kino", "in", "die"]
+    answer: ["Ich", "gehe", "ins", "Kino"]
+
+  - id: de-places-01.e7
+    type: listen_type
+    audio_ref: a1/audio/einkaufszentrum-de.mp3
+    answer: "Einkaufszentrum"
+    prompt: "Type the place you hear."
+
+  - id: de-places-01.e8
+    type: translate
+    prompt: "Translate: “the gas station”"
+    answer: "die Tankstelle"
+    accept: ["Tankstelle"]
+
+  - id: de-places-01.e9
+    type: match_pairs
+    pairs:
+      - ["der Friseursalon", "hair salon"]
+      - ["der Spielplatz", "playground"]
+      - ["das Einkaufszentrum", "shopping mall"]

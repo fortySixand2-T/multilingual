@@ -1,0 +1,27 @@
+id: de-family-01
+title: "My family"
+grammar_point: "possessive mein / meine"
+grammar_category: "Articles & determiners"
+est_minutes: 5
+new_vocab: [de_familie, de_mutter, de_vater, de_bruder, de_schwester]
+pass_threshold: 8.0
+exercises:
+  - id: de-family-01.e1
+    type: mcq
+    prompt: "“meine Mutter” = ?"
+    options: ["my father", "my mother", "my sister"]
+    answer: "my mother"
+    explain: "die Mutter is feminine → meine Mutter; der Vater → mein Vater."
+
+  - id: de-family-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Vater", "father"]
+      - ["der Bruder", "brother"]
+      - ["die Schwester", "sister"]
+
+  - id: de-family-01.e3
+    type: translate
+    prompt: "Translate: “the family”"
+    answer: "die Familie"
+    accept: ["Familie"]

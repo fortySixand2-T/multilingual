@@ -1,0 +1,28 @@
+id: de-speak-a1-c-tag
+level: a1
+section: C
+title: "Ihr Tag"
+prompt: |
+  Erzählen Sie von einem normalen Tag: vom Morgen, vom Nachmittag und vom Abend.
+prompt_en: "Talk through an ordinary day: morning, afternoon and evening."
+points:
+  - "wann Sie aufstehen"
+  - "was Sie am Morgen machen"
+  - "Ihre Lieblingsmahlzeit am Tag"
+  - "was Sie am Abend machen"
+points_en:
+  - "Say what time you get up — « Ich stehe um … Uhr auf »"
+  - "Describe your morning in two or three steps"
+  - "Say which meal you like best and what you eat"
+  - "Say what you do to relax in the evening"
+openers:
+  - de: "Hallo! Sprechen wir über Ihren Tag. Wann stehen Sie morgens auf?"
+    en: "Hello! Let's talk about your day. What time do you get up in the morning?"
+  - de: "Hallo! Erzählen Sie mir von einem normalen Tag. Was machen Sie am Morgen?"
+    en: "Hello! Tell me about an ordinary day. What do you do in the morning?"
+  - de: "Guten Tag! Ich möchte etwas über Ihren Tag wissen. Arbeiten Sie oder studieren Sie?"
+    en: "Good day! I'd like to hear about your day. Do you work or study?"
+  - de: "Hallo! Eine kleine Frage: Was essen Sie zum Frühstück?"
+    en: "Hi! A little question: what do you have for breakfast?"
+  - de: "Guten Abend! Beginnt Ihr Tag früh oder spät?"
+    en: "Good evening! Does your day start early or late?"

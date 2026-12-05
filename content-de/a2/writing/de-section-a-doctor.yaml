@@ -1,0 +1,12 @@
+id: de-write-a2-doctor
+level: a2
+section: A
+title: "Einen Termin beim Hausarzt machen"
+min_words: 60
+max_words: 120
+prompt: |
+  Sie fühlen sich nicht gut. Schreiben Sie eine E-Mail an die Praxis Ihres
+  Hausarztes: Bitten Sie um einen Termin, beschreiben Sie Ihre Beschwerden,
+  sagen Sie, seit wann Sie krank sind, und schreiben Sie, wann Sie diese Woche
+  Zeit haben.
+target_vocab: [de_hausarzt, de_termin, de_krank, de_fieber, de_rezept_arzt]

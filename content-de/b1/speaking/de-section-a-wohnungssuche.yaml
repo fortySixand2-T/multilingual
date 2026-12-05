@@ -1,0 +1,24 @@
+id: de-speak-b1-a-wohnungssuche
+level: b1
+section: A
+title: "Bei einer Hausverwaltung anrufen"
+prompt: |
+  Sie haben eine Wohnungsanzeige gesehen. Rufen Sie bei der Hausverwaltung an,
+  um sich vor der Besichtigung zu informieren, und holen Sie alle wichtigen
+  Informationen ein.
+points:
+  - "die Kaltmiete und die Nebenkosten"
+  - "welche Unterlagen man für die Bewerbung braucht"
+  - "wie man die Kaution bezahlt"
+  - "einen Besichtigungstermin vereinbaren"
+openers:
+  - de: "Hausverwaltung Becker, guten Tag! Rufen Sie wegen einer unserer Anzeigen an?"
+    en: "Becker property management, good day! Are you calling about one of our listings?"
+  - de: "Guten Tag, Hausverwaltung, Sie sprechen mit Herrn Schulz. Welche Wohnung interessiert Sie?"
+    en: "Good day, property management, you're speaking with Mr Schulz. Which flat are you interested in?"
+  - de: "Hallo, guten Tag! Sie haben eine Anzeige von uns gesehen? Ich gebe Ihnen gern Auskunft."
+    en: "Hello, good day! You saw one of our listings? I'm happy to give you the details."
+  - de: "Ja, hallo? Ah, geht es um die Wohnung in der Innenstadt? Da haben schon sehr viele angerufen!"
+    en: "Yes, hello? Ah, is it about the flat in the town centre? A lot of people have already called!"
+  - de: "Guten Abend, Hausverwaltung. Was möchten Sie über die Wohnung wissen?"
+    en: "Good evening, property management. What would you like to know about the flat?"

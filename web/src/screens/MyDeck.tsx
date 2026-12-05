@@ -79,7 +79,8 @@ export default function MyDeck() {
   };
 
   const ipaLine = (ipa: string) => (ipa ? <div className="muted" style={{ fontSize: 13 }}>/{ipa}/</div> : null);
-  const genderTag = (g: string) => (g === "m" ? "(m)" : g === "f" ? "(fe)" : g === "mf" ? "(m/fe)" : "");
+  const genderTag = (g: string) =>
+    ({ m: "(m)", f: "(fe)", n: "(n)", mf: "(m/fe)" } as Record<string, string>)[g] ?? "";
 
   return (
     <div>

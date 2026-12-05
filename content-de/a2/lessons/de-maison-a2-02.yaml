@@ -1,0 +1,41 @@
+id: de-maison-a2-02
+title: "Around the home"
+grammar_point: "aufmachen / zumachen: Mach bitte das Fenster auf!"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_wohnung, de_badezimmer, de_tuer, de_fenster, de_moebelstueck]
+pass_threshold: 8.0
+exercises:
+  - id: de-maison-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["die Wohnung", "flat, apartment"]
+      - ["das Badezimmer", "bathroom"]
+      - ["die Tür", "door"]
+      - ["das Fenster", "window"]
+      - ["das Möbelstück", "piece of furniture"]
+
+  - id: de-maison-a2-02.e2
+    type: mcq
+    prompt: "“Es ist warm. Mach bitte das ___ auf!”"
+    options: ["Fenster", "Badezimmer", "Möbelstück"]
+    answer: "Fenster"
+    explain: "das Fenster = the window: das Fenster aufmachen."
+
+  - id: de-maison-a2-02.e3
+    type: translate
+    prompt: "Translate: “the flat”"
+    answer: "die Wohnung"
+    accept: ["Wohnung"]
+
+  - id: de-maison-a2-02.e4
+    type: listen_type
+    audio_ref: a2/audio/tuer-de.mp3
+    answer: "Tür"
+    prompt: "Type the word you hear."
+
+  - id: de-maison-a2-02.e5
+    type: word_bank
+    prompt: "Build: “The bathroom is small.”"
+    tokens: ["Das", "Badezimmer", "ist", "klein", "Der", "groß"]
+    answer: ["Das", "Badezimmer", "ist", "klein"]

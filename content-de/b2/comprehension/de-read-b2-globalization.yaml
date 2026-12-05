@@ -1,0 +1,75 @@
+id: de-read-b2-globalization
+level: b2
+skill: reading
+title: "Globalisierung: Gewinner und Verlierer"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Kaum ein Land hat so stark von der Globalisierung profitiert wie Deutschland. Der
+  Export von Autos, Maschinen und Chemie trug jahrzehntelang zum Wachstum bei, und
+  ein beachtlicher Teil des Bruttoinlandsprodukts hängt am Handel mit dem Ausland.
+  Der Freihandel innerhalb der EU und mit dem Rest der Welt galt als Garant für
+  Wohlstand.
+
+  Doch der Reichtum ist ungleich verteilt. Während Weltkonzerne ihren Profit
+  steigerten, verloren ganze Regionen ihre Industrie. Die Standortverlagerung in
+  Länder mit billigeren Arbeitskräften traf vor allem Beschäftigte ohne Studium. Die
+  Ungleichheit zwischen boomenden Metropolen und abgehängten Kleinstädten wuchs,
+  auch wenn die extreme Armut weltweit deutlich zurückging.
+
+  Seit der Pandemie und dem Krieg in der Ukraine ist zudem die Schattenseite
+  langer Lieferketten sichtbar geworden. Fehlte ein Bauteil aus Asien, standen in
+  Wolfsburg die Bänder still. Die Abhängigkeit vom Import billigen Gases aus Russland
+  erwies sich als strategischer Fehler. Viele fürchten nun, dass ein neuer
+  Protektionismus um sich greift: Die USA verhängen Strafzölle, China sichert sich
+  Rohstoffe, und Europa antwortet mit Subventionen für eigene Chipfabriken.
+
+  Muss Deutschland sein Modell infrage stellen? Ökonomen raten zur Vorsicht.
+  Abschottung schwächt den Wettbewerb und begünstigt im Extremfall ein Monopol
+  einheimischer Anbieter, das die Preise für alle erhöht. Sinnvoller sei es,
+  Bezugsquellen zu streuen: Unternehmen sollten neue Investitionen in mehreren
+  Partnerländern in Erwägung ziehen, statt sich von einem einzigen Lieferanten
+  abhängig zu machen. Die Lehre der
+  letzten Jahre ist weniger ein Abschied von der Globalisierung als ein Abschied
+  von ihrer Naivität.
+questions:
+  - id: de-read-b2-globalization.q1
+    prompt: "Wie hat Deutschland laut Text von der Globalisierung profitiert?"
+    options:
+      - "Vor allem durch den Export von Autos, Maschinen und Chemie"
+      - "Vor allem durch den Tourismus"
+      - "Vor allem durch billige Importe von Lebensmitteln"
+    answer: "Vor allem durch den Export von Autos, Maschinen und Chemie"
+    explain: "« Der Export von Autos, Maschinen und Chemie trug jahrzehntelang zum Wachstum bei »."
+  - id: de-read-b2-globalization.q2
+    prompt: "Wen traf die Verlagerung von Produktion ins Ausland vor allem?"
+    options:
+      - "Die Aktionäre der Weltkonzerne"
+      - "Beschäftigte ohne Studium"
+      - "Die Bewohner der Metropolen"
+    answer: "Beschäftigte ohne Studium"
+    explain: "« Die Standortverlagerung in Länder mit billigeren Arbeitskräften traf vor allem Beschäftigte ohne Studium »."
+  - id: de-read-b2-globalization.q3
+    prompt: "Was nennt der Text einen strategischen Fehler?"
+    options:
+      - "Den Bau neuer Chipfabriken"
+      - "Die Strafzölle der USA"
+      - "Die Abhängigkeit vom Import billigen Gases aus Russland"
+    answer: "Die Abhängigkeit vom Import billigen Gases aus Russland"
+    explain: "« Die Abhängigkeit vom Import billigen Gases aus Russland erwies sich als strategischer Fehler »."
+  - id: de-read-b2-globalization.q4
+    prompt: "Warum raten Ökonomen von einer Abschottung ab?"
+    options:
+      - "Weil sie den Wettbewerb schwächt und die Preise erhöhen kann"
+      - "Weil sie die Arbeitslosigkeit sofort beseitigt"
+      - "Weil die EU sie verboten hat"
+    answer: "Weil sie den Wettbewerb schwächt und die Preise erhöhen kann"
+    explain: "« Abschottung schwächt den Wettbewerb und begünstigt im Extremfall ein Monopol einheimischer Anbieter, das die Preise für alle erhöht »."
+  - id: de-read-b2-globalization.q5
+    prompt: "Welche Lehre zieht der Autor aus den letzten Jahren?"
+    options:
+      - "Die Globalisierung ist endgültig vorbei."
+      - "Deutschland sollte nur noch im Inland produzieren."
+      - "Man verabschiedet sich weniger von der Globalisierung als von ihrer Naivität."
+    answer: "Man verabschiedet sich weniger von der Globalisierung als von ihrer Naivität."
+    explain: "« Die Lehre der letzten Jahre ist weniger ein Abschied von der Globalisierung als ein Abschied von ihrer Naivität »."

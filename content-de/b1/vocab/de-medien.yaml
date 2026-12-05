@@ -1,0 +1,145 @@
+- id: de_schlagzeile
+  de: "die Schlagzeile"
+  ipa: diː ˈʃlaːktsaɪlə
+  en: "headline"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_zeitung
+  de: "die Zeitung"
+  ipa: diː ˈtsaɪtʊŋ
+  en: "newspaper"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_journalist
+  de: "der Journalist"
+  ipa: deːɐ ʒʊʁnaˈlɪst
+  en: "journalist"
+  gender: mf
+  fem: "die Journalistin"
+  fem_ipa: diː ʒʊʁnaˈlɪstɪn
+  pos: noun
+  tags: ["media"]
+
+- id: de_information
+  de: "die Information"
+  ipa: diː ɪnfɔʁmaˈtsjoːn
+  en: "information"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_sender
+  de: "der Sender"
+  ipa: deːɐ ˈzɛndɐ
+  en: "TV channel, broadcaster"
+  gender: m
+  pos: noun
+  tags: ["media"]
+
+- id: de_sendung
+  de: "die Sendung"
+  ipa: diː ˈzɛndʊŋ
+  en: "programme, broadcast"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_werbung
+  de: "die Werbung"
+  ipa: diː ˈvɛʁbʊŋ
+  en: "advertising"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_abonnement
+  de: "das Abonnement"
+  ipa: das abɔnəˈmɑ̃ː
+  en: "subscription"
+  gender: n
+  pos: noun
+  tags: ["media"]
+
+- id: de_soziales_netzwerk
+  de: "das soziale Netzwerk"
+  ipa: das zoˈtsjaːlə ˈnɛtsvɛʁk
+  en: "social network"
+  gender: n
+  pos: noun
+  tags: ["media"]
+
+- id: de_geruecht
+  de: "das Gerücht"
+  ipa: das gəˈʁʏçt
+  en: "rumour"
+  gender: n
+  pos: noun
+  tags: ["media"]
+
+- id: de_debatte
+  de: "die Debatte"
+  ipa: diː deˈbatə
+  en: "debate"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_einfluss
+  de: "der Einfluss"
+  ipa: deːɐ ˈaɪnflʊs
+  en: "influence"
+  gender: m
+  pos: noun
+  tags: ["media"]
+
+- id: de_presse
+  de: "die Presse"
+  ipa: diː ˈpʁɛsə
+  en: "the press"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_reportage
+  de: "die Reportage"
+  ipa: diː ʁepɔʁˈtaːʒə
+  en: "report, documentary feature"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_zensur
+  de: "die Zensur"
+  ipa: diː tsɛnˈzuːɐ
+  en: "censorship"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_falschmeldung
+  de: "die Falschmeldung"
+  ipa: diː ˈfalʃmɛldʊŋ
+  en: "fake news, false report"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_einschaltquote
+  de: "die Einschaltquote"
+  ipa: diː ˈaɪnʃaltkvoːtə
+  en: "ratings, audience share"
+  gender: f
+  pos: noun
+  tags: ["media"]
+
+- id: de_quelle
+  de: "die Quelle"
+  ipa: diː ˈkvɛlə
+  en: "source"
+  gender: f
+  pos: noun
+  tags: ["media"]

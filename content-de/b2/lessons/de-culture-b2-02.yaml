@@ -1,0 +1,46 @@
+id: de-culture-b2-02
+title: "The arts, cause & consequence"
+grammar_point: "cause: aufgrund / wegen + Genitiv, dank (thanks to)"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_brauchtum, de_kulturelle_identitaet, de_vermaechtnis, de_meisterwerk, de_skulptur, de_belletristik]
+pass_threshold: 8.0
+exercises:
+  - id: de-culture-b2-02.e1
+    type: mcq
+    prompt: "“___ ihrer Größe steht die Skulptur im Park.” (Because of its size …)"
+    options: ["Aufgrund", "Dank", "Trotz"]
+    answer: "Aufgrund"
+    explain: "aufgrund + Genitiv = because of (neutral, formal); dank = thanks to (a positive cause)."
+
+  - id: de-culture-b2-02.e2
+    type: translate
+    prompt: "Translate: “a masterpiece of German fiction”"
+    answer: "ein Meisterwerk der deutschen Belletristik"
+    accept: ["ein Meisterwerk der deutschsprachigen Belletristik"]
+
+  - id: de-culture-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/brauchtum-de.mp3
+    answer: "Brauchtum"
+    prompt: "Type the word you hear."
+
+  - id: de-culture-b2-02.e4
+    type: word_bank
+    prompt: "Build: “Thanks to its customs the village keeps its cultural identity.”"
+    tokens: ["Dank", "seines", "Brauchtums", "bewahrt", "das", "Dorf", "seine", "kulturelle", "Identität", "Trotz", "bewahren"]
+    answer: ["Dank", "seines", "Brauchtums", "bewahrt", "das", "Dorf", "seine", "kulturelle", "Identität"]
+
+  - id: de-culture-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["das Brauchtum", "customs, tradition"]
+      - ["die kulturelle Identität", "cultural identity"]
+      - ["das Vermächtnis", "legacy"]
+
+  - id: de-culture-b2-02.e6
+    type: mcq
+    prompt: "“Das Vermächtnis des Malers lebt ___ seiner Werke weiter.” (… lives on thanks to his works.)"
+    options: ["dank", "wegen", "trotz"]
+    answer: "dank"
+    explain: "dank = thanks to (a cause with a good result); it takes the genitive, informally the dative."

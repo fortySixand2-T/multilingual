@@ -1,0 +1,45 @@
+id: de-listen-b1-job-voicemail
+level: b1
+skill: listening
+title: "Nachricht: ein Vorstellungsgespräch"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-job-voicemail.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Guten Tag, hier spricht Frau Schneider von der Personalabteilung. Ich habe Ihre
+  Bewerbung und Ihr Anschreiben bekommen, und Ihr Profil interessiert uns sehr. Es geht
+  um die offene Stelle als Kaufmann für Büromanagement aus unserer Stellenanzeige. Ich
+  möchte Sie zu einem Vorstellungsgespräch am nächsten Donnerstag um vierzehn Uhr in
+  unser Büro im Zentrum einladen. Das ist der zweite Schritt im Auswahlverfahren.
+  Bringen Sie bitte eine Kopie Ihres Lebenslaufs mit und, wenn möglich, ein
+  Arbeitszeugnis von Ihrer letzten Stelle. Wegen des Datenschutzes brauchen wir
+  außerdem Ihre Einwilligung, damit wir Ihre Unterlagen speichern dürfen; das Formular
+  bekommen Sie vor Ort. Wenn der Termin nicht passt, rufen Sie mich bitte bis Mittwoch
+  an. Vielen Dank und bis bald.
+questions:
+  - id: de-listen-b1-job-voicemail.q1
+    prompt: "Wer hinterlässt diese Nachricht?"
+    options:
+      - "Ein Kollege aus der letzten Stelle"
+      - "Eine Mitarbeiterin der Agentur für Arbeit"
+      - "Frau Schneider von der Personalabteilung"
+    answer: "Frau Schneider von der Personalabteilung"
+    explain: "« hier spricht Frau Schneider von der Personalabteilung »."
+  - id: de-listen-b1-job-voicemail.q2
+    prompt: "Wann ist das Vorstellungsgespräch?"
+    options:
+      - "Am nächsten Donnerstag um vierzehn Uhr"
+      - "Am Mittwoch um vierzehn Uhr"
+      - "Am nächsten Donnerstag um vier Uhr"
+    answer: "Am nächsten Donnerstag um vierzehn Uhr"
+    explain: "« am nächsten Donnerstag um vierzehn Uhr »."
+  - id: de-listen-b1-job-voicemail.q3
+    prompt: "Was soll man mitbringen?"
+    options:
+      - "Den Personalausweis und ein Foto"
+      - "Eine Kopie des Lebenslaufs und, wenn möglich, ein Arbeitszeugnis"
+      - "Das unterschriebene Formular"
+    answer: "Eine Kopie des Lebenslaufs und, wenn möglich, ein Arbeitszeugnis"
+    explain: "« Bringen Sie bitte eine Kopie Ihres Lebenslaufs mit und, wenn möglich, ein Arbeitszeugnis »."

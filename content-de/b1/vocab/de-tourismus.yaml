@@ -1,0 +1,158 @@
+- id: de_jugendherberge
+  de: "die Jugendherberge"
+  ipa: diː ˈjuːgənthɛʁbɛʁgə
+  en: "youth hostel"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_ferienwohnung
+  de: "die Ferienwohnung"
+  ipa: diː ˈfeːʁiənvoːnʊŋ
+  en: "holiday flat"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_kreuzfahrt
+  de: "die Kreuzfahrt"
+  ipa: diː ˈkʁɔʏtsfaːɐt
+  en: "cruise"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_ausflug
+  de: "der Ausflug"
+  ipa: deːɐ ˈaʊsfluːk
+  en: "excursion, day trip"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_zwischenstopp
+  de: "der Zwischenstopp"
+  ipa: deːɐ ˈtsvɪʃənʃtɔp
+  en: "stopover"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_zeitverschiebung
+  de: "die Zeitverschiebung"
+  ipa: diː ˈtsaɪtfɛɐʃiːbʊŋ
+  en: "time difference, jet lag"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_gepaeck
+  de: "das Gepäck"
+  ipa: das gəˈpɛk
+  en: "luggage"
+  gender: n
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_boarding
+  de: "das Boarding"
+  ipa: das ˈbɔːɐdɪŋ
+  en: "boarding"
+  gender: n
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_kurztrip
+  de: "der Kurztrip"
+  ipa: deːɐ ˈkʊʁtstʁɪp
+  en: "short break, getaway"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_tapetenwechsel
+  de: "der Tapetenwechsel"
+  ipa: deːɐ taˈpeːtənvɛksəl
+  en: "change of scene"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_uebernachtung
+  de: "die Übernachtung"
+  ipa: diː yːbɐˈnaxtʊŋ
+  en: "overnight stay"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_mietwagen
+  de: "der Mietwagen"
+  ipa: deːɐ ˈmiːtvaːgən
+  en: "rental car"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_reiseversicherung
+  de: "die Reiseversicherung"
+  ipa: diː ˈʁaɪzəfɛɐzɪçəʁʊŋ
+  en: "travel insurance"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_touristeninformation
+  de: "die Touristeninformation"
+  ipa: diː ˈtuːʁɪstənɪnfɔʁmatsjoːn
+  en: "tourist office"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_sehenswuerdigkeit
+  de: "die Sehenswürdigkeit"
+  ipa: diː ˈzeːənsvʏʁdɪçkaɪt
+  en: "sight, attraction"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_aussichtspunkt
+  de: "der Aussichtspunkt"
+  ipa: deːɐ ˈaʊszɪçtspʊŋkt
+  en: "viewpoint, lookout"
+  gender: m
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_hochsaison
+  de: "die Hochsaison"
+  ipa: diː ˈhoːxzɛzɔ̃ː
+  en: "high season"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_nebensaison
+  de: "die Nebensaison"
+  ipa: diː ˈneːbəmzɛzõː
+  en: "off season"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_stornierung
+  de: "die Stornierung"
+  ipa: diː ʃtɔʁˈniːʁʊŋ
+  en: "cancellation"
+  gender: f
+  pos: noun
+  tags: ["tourism"]
+
+- id: de_sich_aufhalten
+  de: "sich aufhalten"
+  ipa: zɪç ˈaʊfhaltən
+  en: "to stay (somewhere)"
+  pos: verb
+  tags: ["tourism"]

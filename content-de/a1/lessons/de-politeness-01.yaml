@@ -1,0 +1,33 @@
+id: de-politeness-01
+title: "Please and thank you"
+grammar_point: "politeness formulas"
+grammar_category: "Expressions & communication"
+est_minutes: 4
+new_vocab: [de_danke, de_bitte, de_entschuldigung, de_auf_wiedersehen]
+pass_threshold: 8.0
+exercises:
+  - id: de-politeness-01.e1
+    type: mcq
+    prompt: "How do you say “thank you”?"
+    options: ["danke", "Entschuldigung", "hallo"]
+    answer: "danke"
+    explain: "danke = thank you; Entschuldigung = sorry / excuse me."
+
+  - id: de-politeness-01.e2
+    type: translate
+    prompt: "Translate: “please”"
+    answer: "bitte"
+
+  - id: de-politeness-01.e3
+    type: word_bank
+    prompt: "Build: “Goodbye, Mrs Weber.”"
+    tokens: ["Auf Wiedersehen", "Frau", "Weber", "Guten Tag", "Herr"]
+    answer: ["Auf Wiedersehen", "Frau", "Weber"]
+
+  - id: de-politeness-01.e4
+    type: match_pairs
+    pairs:
+      - ["danke", "thank you"]
+      - ["bitte", "please"]
+      - ["Entschuldigung", "sorry / excuse me"]
+      - ["Auf Wiedersehen", "goodbye (formal)"]

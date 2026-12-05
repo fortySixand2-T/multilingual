@@ -1,0 +1,39 @@
+id: de-environnement-b2-03
+title: "Climate risks — participles review"
+grammar_point: "extended participle phrases: die durch die Dürre verursachten Schäden"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [de_naturkatastrophe, de_duerre, de_ueberschwemmung, de_fahrgemeinschaft, de_kompostierung, de_oekostrom]
+pass_threshold: 8.0
+exercises:
+  - id: de-environnement-b2-03.e1
+    type: mcq
+    prompt: "“die durch die Dürre ___ Schäden” (the damage caused by the drought)"
+    options: ["verursachten", "verursachenden", "verursacht"]
+    answer: "verursachten"
+    explain: "A Partizip II used as an attribute is passive / completed: die (durch X) verursachten Schäden."
+
+  - id: de-environnement-b2-03.e2
+    type: translate
+    prompt: "Translate: “the flood that hit the city”"
+    answer: "die Überschwemmung, die die Stadt getroffen hat"
+    accept: ["die Überschwemmung, die die Stadt traf"]
+
+  - id: de-environnement-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/durre-de.mp3
+    answer: "Dürre"
+    prompt: "Type the word you hear."
+
+  - id: de-environnement-b2-03.e4
+    type: word_bank
+    prompt: "Build: “the green electricity produced in the region”"
+    tokens: ["der", "in", "der", "Region", "produzierte", "Ökostrom", "produzierende", "die"]
+    answer: ["der", "in", "der", "Region", "produzierte", "Ökostrom"]
+
+  - id: de-environnement-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Naturkatastrophe", "natural disaster"]
+      - ["die Fahrgemeinschaft", "carpool"]
+      - ["die Kompostierung", "composting"]

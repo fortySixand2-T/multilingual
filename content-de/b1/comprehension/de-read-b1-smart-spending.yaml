@@ -1,0 +1,58 @@
+id: de-read-b1-smart-spending
+level: b1
+skill: reading
+title: "Clever einkaufen, ohne pleite zu sein"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Mit Geld gut umzugehen ist keine Frage des Einkommens, sondern der Gewohnheiten.
+  Die erste Regel: notwendige Ausgaben von den anderen zu trennen. Miete,
+  Lebensmittel und Versicherungen müssen sein; ein neues Handy jedes Jahr nicht.
+
+  Manche Menschen bevorzugen das Bargeld. Sie heben am Anfang der Woche einen festen
+  Betrag ab und bezahlen alles bar. So haben sie ihr Budget besser unter Kontrolle
+  und vermeiden, dass ihr Konto ins Minus rutscht. Mit der Karte dagegen bemerken
+  viele gar nicht, wie schnell das Geld weg ist.
+
+  Ein Kredit ist manchmal notwendig, zum Beispiel für ein Auto, das man für die
+  Arbeit braucht. Er kann jedoch teuer werden, denn die Zinsen kommen jeden Monat
+  dazu. Bei Ratenkäufen im Internet sollte man deshalb das Kleingedruckte lesen und
+  im Zweifel lieber ablehnen.
+
+  Und die Zukunft? Experten sind sich einig: Am besten legt man jeden Monat ein
+  bisschen Geld zur Seite, auch wenn es nur 30 oder 50 Euro sind. Wer diesen Typ von
+  Sparplan früh beginnt, wird später nicht so leicht von einer unerwarteten
+  Rechnung überrascht.
+questions:
+  - id: de-read-b1-smart-spending.q1
+    prompt: "Was ist die erste Regel, um besser mit Geld umzugehen?"
+    options:
+      - "Notwendige Ausgaben von den anderen trennen"
+      - "Nie mit Karte bezahlen"
+      - "Jedes Jahr ein neues Handy kaufen"
+    answer: "Notwendige Ausgaben von den anderen trennen"
+    explain: "« Die erste Regel: notwendige Ausgaben von den anderen zu trennen »."
+  - id: de-read-b1-smart-spending.q2
+    prompt: "Warum bezahlen manche Menschen lieber bar?"
+    options:
+      - "Weil Karten im Supermarkt nicht funktionieren"
+      - "Um ihr Budget besser zu kontrollieren und kein Minus auf dem Konto zu haben"
+      - "Weil die Bank Gebühren für Karten verlangt"
+    answer: "Um ihr Budget besser zu kontrollieren und kein Minus auf dem Konto zu haben"
+    explain: "« So haben sie ihr Budget besser unter Kontrolle und vermeiden, dass ihr Konto ins Minus rutscht »."
+  - id: de-read-b1-smart-spending.q3
+    prompt: "Welches Risiko hat ein Kredit?"
+    options:
+      - "Man bekommt kein Auto."
+      - "Die Bank kann das Konto schließen."
+      - "Er kann wegen der Zinsen teuer werden."
+    answer: "Er kann wegen der Zinsen teuer werden."
+    explain: "« Er kann jedoch teuer werden, denn die Zinsen kommen jeden Monat dazu »."
+  - id: de-read-b1-smart-spending.q4
+    prompt: "Wie bereitet man sich laut Text am besten auf die Zukunft vor?"
+    options:
+      - "Man kauft ein Auto auf Raten."
+      - "Man legt jeden Monat ein bisschen Geld zur Seite."
+      - "Man wartet auf eine Gehaltserhöhung."
+    answer: "Man legt jeden Monat ein bisschen Geld zur Seite."
+    explain: "« Am besten legt man jeden Monat ein bisschen Geld zur Seite »."

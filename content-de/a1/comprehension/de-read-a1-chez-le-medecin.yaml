@@ -1,0 +1,37 @@
+id: de-read-a1-chez-le-medecin
+level: a1
+skill: reading
+title: "In der Arztpraxis"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Heute bin ich in der Arztpraxis. Die Ärztin schaut mein Gesicht an. „Öffnen Sie
+  bitte den Mund“, sagt sie. Sie sieht meine Zähne. Sie schaut auch meine Augen, meine
+  Nase und mein linkes Ohr an. Dann will sie mein Herz hören. Mein Hals tut weh, und auch
+  die Schulter und das Knie. Ich habe auch ein kleines Problem mit einem Finger. Die
+  Ärztin sagt: „Ihre Haut ist gesund. Und Ihre Haare auch!“
+questions:
+  - id: de-read-a1-chez-le-medecin.q1
+    prompt: "Was will die Ärztin hören?"
+    options:
+      - "Das Herz"
+      - "Das Knie"
+      - "Die Zähne"
+    answer: "Das Herz"
+    explain: "« Dann will sie mein Herz hören. »"
+  - id: de-read-a1-chez-le-medecin.q2
+    prompt: "Was tut der Person weh?"
+    options:
+      - "Der Hals, die Schulter und das Knie"
+      - "Der Mund und die Nase"
+      - "Das Herz"
+    answer: "Der Hals, die Schulter und das Knie"
+    explain: "« Mein Hals tut weh, und auch die Schulter und das Knie. »"
+  - id: de-read-a1-chez-le-medecin.q3
+    prompt: "Was sagt die Ärztin über die Haut?"
+    options:
+      - "Sie ist gesund."
+      - "Sie ist rot."
+      - "Sie ist schlecht."
+    answer: "Sie ist gesund."
+    explain: "« Ihre Haut ist gesund. »"

@@ -1,0 +1,67 @@
+id: de-actualite-b2-04
+title: "Reading the news I"
+grammar_point: "trends in figures: steigen um (by) / steigen auf (to), der Anstieg um"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_anstieg, de_rueckgang, de_quote, de_anteil, de_anzahl, de_kennzahl, de_wert, de_produktqualitaet, de_herstellung, de_umsatz, de_gewinn, de_branche, de_dienstleistung, de_unternehmensgruppe, de_aktie, de_begriff]
+pass_threshold: 8.0
+exercises:
+  - id: de-actualite-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["die Quote", "rate (e.g. unemployment rate)"]
+      - ["die Anzahl", "number, quantity"]
+      - ["die Kennzahl", "(key) figure, indicator"]
+      - ["der Wert", "value"]
+      - ["die Produktqualität", "(product) quality"]
+
+  - id: de-actualite-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["die Herstellung", "production, manufacturing"]
+      - ["die Branche", "sector, industry"]
+      - ["die Unternehmensgruppe", "group (of companies)"]
+      - ["die Aktie", "share (stock)"]
+      - ["der Begriff", "term, concept"]
+
+  - id: de-actualite-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["der Anstieg", "rise, increase"]
+      - ["der Rückgang", "fall, decrease"]
+      - ["der Anteil", "share, portion"]
+      - ["der Umsatz", "sales, turnover"]
+      - ["der Gewinn", "profit"]
+      - ["die Dienstleistung", "service"]
+
+  - id: de-actualite-b2-04.e4
+    type: mcq
+    prompt: "“Der Umsatz ist um 3 % gestiegen.” What does „um 3 %“ express?"
+    options: ["the size of the change", "the new level", "the starting point"]
+    answer: "the size of the change"
+    explain: "steigen um = rise by (the difference); steigen auf = rise to (the new level). Der Anstieg um 3 % = a 3 % rise."
+
+  - id: de-actualite-b2-04.e5
+    type: mcq
+    prompt: "“Der Gewinn ist ___ zwei Milliarden Euro gesunken.” (Profit fell to two billion euros.)"
+    options: ["auf", "um", "von"]
+    answer: "auf"
+    explain: "sinken auf + Akkusativ = fall to a new level; a fall of 5 % = ein Rückgang um 5 %."
+
+  - id: de-actualite-b2-04.e6
+    type: word_bank
+    prompt: "Build: “The share of services is growing.”"
+    tokens: ["Der", "Anteil", "der", "Dienstleistungen", "wächst", "Die", "wachsen"]
+    answer: ["Der", "Anteil", "der", "Dienstleistungen", "wächst"]
+
+  - id: de-actualite-b2-04.e7
+    type: translate
+    prompt: "Translate: “a sharp rise in sales”"
+    answer: "ein starker Anstieg des Umsatzes"
+    accept: ["ein deutlicher Anstieg des Umsatzes", "ein starker Umsatzanstieg"]
+
+  - id: de-actualite-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/ruckgang-de.mp3
+    answer: "Rückgang"
+    prompt: "Type the word you hear."

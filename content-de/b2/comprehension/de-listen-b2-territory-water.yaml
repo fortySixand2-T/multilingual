@@ -1,0 +1,60 @@
+id: de-listen-b2-territory-water
+level: b2
+skill: listening
+title: "Wenn dem Land das Wasser fehlt"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-territory-water.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Unser Gast heute, der Biologe Markus Lange, kommt von einer Reise durch Brandenburg
+  zurück. Herr Lange, was haben Sie beobachtet? Das Grundwasser sinkt schneller als
+  erwartet. Der Begriff Wasserknappheit klang hier lange übertrieben. Seit Beginn der
+  Messungen war es selten so trocken. Der Wechsel zwischen Dürre und Überschwemmung
+  schädigt jedes Jahr dieselben Böden. Das Einzugsgebiet hält nichts mehr zurück, wo
+  man ein Feuchtgebiet trockengelegt hat. In der Lausitz kommt der Tagebau hinzu: Nach
+  dem Ende der Kohle fehlt das Wasser, das man früher abgepumpt hat. Ist das ein
+  Einzelfall? Nein, Brandenburg ist ein Fallbeispiel für ganz Ostdeutschland. Ist die
+  Abholzung schuld? Teilweise. Aufforstung hilft, ersetzt aber kein gut verwaltetes
+  Schutzgebiet. Ist das Trinkwasser bedroht? Örtlich ja. Eine wachsende Anzahl von
+  Gemeinden begrenzt bereits den Verbrauch, und bei jeder großen Fabrik wird der
+  Wasserbedarf zur Streitfrage. In der Stadt verschärft die Hitzeinsel alles. Was kann
+  der Einzelne tun? Weniger, als man ihm erzählt, aber nicht nichts. Kompostierung
+  verringert den Müll, das Pfand funktioniert, und die Wiederverwertung hat echte
+  Fortschritte gemacht. Doch der Aktivismus hat mehr Gesetze erreicht als der gute
+  Wille jedes Einzelnen. Ein Schlusspunkt ist das nicht: Die Debatte fängt gerade erst
+  an.
+questions:
+  - id: de-listen-b2-territory-water.q1
+    prompt: "Was hat Herr Lange in Brandenburg beobachtet?"
+    options:
+      - "Das Grundwasser sinkt schneller als erwartet"
+      - "Die Böden sind feuchter als früher"
+      - "Es gibt keine Überschwemmungen mehr"
+    answer: "Das Grundwasser sinkt schneller als erwartet"
+    explain: "« Das Grundwasser sinkt schneller als erwartet »."
+  - id: de-listen-b2-territory-water.q2
+    prompt: "Warum hält das Einzugsgebiet kein Wasser mehr zurück?"
+    options:
+      - "Weil es zu viel geregnet hat"
+      - "Weil man dort ein Feuchtgebiet trockengelegt hat"
+      - "Weil die Gemeinden zu viel Wasser sparen"
+    answer: "Weil man dort ein Feuchtgebiet trockengelegt hat"
+    explain: "« Das Einzugsgebiet hält nichts mehr zurück, wo man ein Feuchtgebiet trockengelegt hat »."
+  - id: de-listen-b2-territory-water.q3
+    prompt: "Was sagt er über die Aufforstung?"
+    options:
+      - "Sie ist die beste Lösung von allen"
+      - "Sie schadet dem Grundwasser"
+      - "Sie hilft, ersetzt aber kein gut verwaltetes Schutzgebiet"
+    answer: "Sie hilft, ersetzt aber kein gut verwaltetes Schutzgebiet"
+    explain: "« Aufforstung hilft, ersetzt aber kein gut verwaltetes Schutzgebiet »."
+  - id: de-listen-b2-territory-water.q4
+    prompt: "Zu welchem Schluss kommt er beim Handeln der Bürger?"
+    options:
+      - "Der Einzelne kann gar nichts tun"
+      - "Der Aktivismus hat mehr Gesetze erreicht als der gute Wille jedes Einzelnen"
+      - "Allein die Kompostierung löst das Problem"
+    answer: "Der Aktivismus hat mehr Gesetze erreicht als der gute Wille jedes Einzelnen"
+    explain: "« der Aktivismus hat mehr Gesetze erreicht als der gute Wille jedes Einzelnen »."

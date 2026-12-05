@@ -1,0 +1,59 @@
+id: de-listen-b2-feeding-the-city
+level: b2
+skill: listening
+title: "Die Stadt bauen und ernähren"
+time_limit_seconds: 240
+audio_ref: b2/audio/de-listen-b2-feeding-the-city.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Heute eine Gesprächsrunde mit dem Stadtplaner Jan Gerhardt und der
+  Agrarwissenschaftlerin Rita Sommer. Herr Gerhardt, es wird immer weiter draußen
+  gebaut. Die Zersiedelung bleibt die bequeme Lösung. Jedes neue Viertel am Stadtrand
+  bringt mehr Verkehr, kostet viel Infrastruktur und lässt wenig Grünfläche. Gute
+  Stadtplanung verdichtet, ohne zu verdrängen: Die Sanierung eines Altbaus ist oft
+  besser als ein Abriss. Und die Gentrifizierung? Das ist das Risiko, ja. Ohne sozialen
+  Wohnungsbau von Anfang an wertet man ein Viertel für Leute auf, die dort noch gar
+  nicht wohnen. Über den Rest entscheidet der Nahverkehr. Frau Sommer, und die
+  Ernährung? Eine Großstadt wird nie eine vollständige Selbstversorgung erreichen. Für
+  eine Region ist sie dagegen machbar. Unsere Wertschöpfungskette ist auf dem Papier
+  kurz und in Wirklichkeit lang. Konkret? Das Ackerland vor der Stadt schützen, eine
+  kleine Tierhaltung statt eines riesigen Viehbestands fördern, dafür sorgen, dass jede
+  Ernte einen Abnehmer findet, und regionales Saatgut erhalten. Und Fastfood? Es
+  gewinnt, weil es billig ist. Eine klare Kennzeichnung der Herkunftsregion hilft, aber
+  ein gesundes Grundnahrungsmittel, das zu teuer ist, bleibt unerreichbar.
+  Ernährungssouveränität beginnt genau dort, nicht in schönen Reden über Heimat.
+questions:
+  - id: de-listen-b2-feeding-the-city.q1
+    prompt: "Was wirft Herr Gerhardt der Zersiedelung vor?"
+    options:
+      - "Sie bringt mehr Verkehr, kostet viel Infrastruktur und lässt wenig Grünfläche"
+      - "Sie macht die Mieten in der Innenstadt billiger"
+      - "Sie verhindert die Sanierung von Altbauten"
+    answer: "Sie bringt mehr Verkehr, kostet viel Infrastruktur und lässt wenig Grünfläche"
+    explain: "« Jedes neue Viertel am Stadtrand bringt mehr Verkehr, kostet viel Infrastruktur und lässt wenig Grünfläche »."
+  - id: de-listen-b2-feeding-the-city.q2
+    prompt: "Wie lässt sich die Gentrifizierung laut ihm vermeiden?"
+    options:
+      - "Indem man nur noch am Stadtrand baut"
+      - "Indem man den Nahverkehr einschränkt"
+      - "Mit sozialem Wohnungsbau von Anfang an"
+    answer: "Mit sozialem Wohnungsbau von Anfang an"
+    explain: "« Ohne sozialen Wohnungsbau von Anfang an wertet man ein Viertel für Leute auf, die dort noch gar nicht wohnen »."
+  - id: de-listen-b2-feeding-the-city.q3
+    prompt: "Was sagt Frau Sommer über die Selbstversorgung?"
+    options:
+      - "Jede Großstadt kann sie bald erreichen"
+      - "Eine Großstadt erreicht sie nie vollständig, eine Region aber schon"
+      - "Sie ist überall unmöglich"
+    answer: "Eine Großstadt erreicht sie nie vollständig, eine Region aber schon"
+    explain: "« Eine Großstadt wird nie eine vollständige Selbstversorgung erreichen. Für eine Region ist sie dagegen machbar »."
+  - id: de-listen-b2-feeding-the-city.q4
+    prompt: "Warum reicht eine klare Kennzeichnung gegen Fastfood nicht aus?"
+    options:
+      - "Weil niemand die Etiketten liest"
+      - "Weil die Herkunftsregion nicht wichtig ist"
+      - "Weil ein gesundes Grundnahrungsmittel, das zu teuer ist, unerreichbar bleibt"
+    answer: "Weil ein gesundes Grundnahrungsmittel, das zu teuer ist, unerreichbar bleibt"
+    explain: "« ein gesundes Grundnahrungsmittel, das zu teuer ist, bleibt unerreichbar »."

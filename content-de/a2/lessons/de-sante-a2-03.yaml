@@ -1,0 +1,56 @@
+id: de-sante-a2-03
+title: "At the doctor — review"
+grammar_point: "describing symptoms: Ich habe Fieber und Husten"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_fieber, de_erkaeltung, de_husten, de_apotheke, de_rezept_arzt, de_ruecken, de_arm_koerper, de_fuss]
+pass_threshold: 8.0
+exercises:
+  - id: de-sante-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["das Fieber", "fever"]
+      - ["die Erkältung", "a cold"]
+      - ["der Husten", "cough"]
+      - ["die Apotheke", "pharmacy"]
+
+  - id: de-sante-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["das Rezept", "prescription"]
+      - ["der Rücken", "back"]
+      - ["der Arm", "arm"]
+      - ["der Fuß", "foot"]
+
+  - id: de-sante-a2-03.e3
+    type: mcq
+    prompt: "“Ich habe 39 Grad ___.”"
+    options: ["Fieber", "Husten", "Rücken"]
+    answer: "Fieber"
+    explain: "das Fieber = fever."
+
+  - id: de-sante-a2-03.e4
+    type: mcq
+    prompt: "Where do you take a prescription?"
+    options: ["in die Apotheke", "ins Rathaus", "in den Garten"]
+    answer: "in die Apotheke"
+    explain: "Mit dem Rezept gehen Sie in die Apotheke."
+
+  - id: de-sante-a2-03.e5
+    type: mcq
+    prompt: "“Ich habe eine ___ — Schnupfen und Husten.”"
+    options: ["Erkältung", "Apotheke", "Fuß"]
+    answer: "Erkältung"
+    explain: "die Erkältung = a cold."
+
+  - id: de-sante-a2-03.e6
+    type: translate
+    prompt: "Translate: “the prescription”"
+    answer: "das Rezept"
+    accept: ["Rezept"]
+
+  - id: de-sante-a2-03.e7
+    type: word_bank
+    prompt: "Build: “My foot hurts.”"
+    tokens: ["Mein", "Fuß", "tut", "weh", "Meine", "Arm"]
+    answer: ["Mein", "Fuß", "tut", "weh"]

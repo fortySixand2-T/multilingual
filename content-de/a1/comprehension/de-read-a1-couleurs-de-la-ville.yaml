@@ -1,0 +1,36 @@
+id: de-read-a1-couleurs-de-la-ville
+level: a1
+skill: reading
+title: "Die Farben der Stadt"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Auf dem Marktplatz sind die Häuser gelb und rosa. Die Brücke ist grau. An der roten
+  Ampel warten die Autos. Eine Dame trägt einen braunen Mantel und eine lila Tasche.
+  Ein Kind hat einen weißen Ball und einen grünen Hut. Der Bus ist orange, das Taxi
+  ist schwarz. Am Morgen ist der Himmel blau und hell, am Abend ist er dunkel.
+questions:
+  - id: de-read-a1-couleurs-de-la-ville.q1
+    prompt: "Welche Farbe haben die Häuser auf dem Marktplatz?"
+    options:
+      - "Blau und weiß"
+      - "Grau"
+      - "Gelb und rosa"
+    answer: "Gelb und rosa"
+    explain: "« Auf dem Marktplatz sind die Häuser gelb und rosa. »"
+  - id: de-read-a1-couleurs-de-la-ville.q2
+    prompt: "Was trägt die Dame?"
+    options:
+      - "Einen braunen Mantel und eine lila Tasche"
+      - "Einen grünen Hut"
+      - "Eine rote Tasche"
+    answer: "Einen braunen Mantel und eine lila Tasche"
+    explain: "« Eine Dame trägt einen braunen Mantel und eine lila Tasche. »"
+  - id: de-read-a1-couleurs-de-la-ville.q3
+    prompt: "Wie ist der Himmel am Abend?"
+    options:
+      - "Hell"
+      - "Dunkel"
+      - "Gelb"
+    answer: "Dunkel"
+    explain: "« am Abend ist er dunkel »."

@@ -1,0 +1,23 @@
+id: de-speak-b1-b-bildschirme
+level: b1
+section: B
+title: "Kinder und Bildschirme"
+prompt: |
+  „Verbringen Kinder zu viel Zeit vor Bildschirmen?“
+  Sagen Sie Ihre Meinung und begründen Sie sie mit Argumenten und konkreten Beispielen.
+points:
+  - "die Folgen für Gesundheit und Schlaf"
+  - "das Lernen und der Zugang zu Informationen"
+  - "die Rolle der Eltern"
+  - "die Alternativen (Sport, Lesen, Spiele)"
+openers:
+  - de: "Guten Tag! Sprechen wir über Bildschirme: Verbringen Kinder Ihrer Meinung nach zu viel Zeit vor Bildschirmen?"
+    en: "Good day! Let's talk about screens: in your opinion, do children spend too much time in front of screens?"
+  - de: "Guten Tag! Viele Kinder haben schon mit drei Jahren ein Tablet. Macht Ihnen das Sorgen?"
+    en: "Good day! Many children have a tablet by the age of three. Does that worry you?"
+  - de: "Guten Tag! Manche Eltern verbieten Bildschirme, andere nutzen sie zum Lernen. Was ist Ihre Position?"
+    en: "Good day! Some parents ban screens, others use them for learning. What's your position?"
+  - de: "Mein zehnjähriger Neffe sitzt jeden Tag vier Stunden an seiner Spielkonsole. Finden Sie das normal?"
+    en: "My ten-year-old nephew sits at his games console for four hours every day. Do you think that's normal?"
+  - de: "Guten Abend! Was meinen Sie: Sind Bildschirme für Kinder eher nützlich oder eher gefährlich?"
+    en: "Good evening! What do you think: are screens more useful or more dangerous for children?"

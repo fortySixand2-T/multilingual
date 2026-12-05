@@ -1,0 +1,38 @@
+id: de-read-a2-le-marche-du-samedi
+level: a2
+skill: reading
+title: "Der Markt am Samstag"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Am Samstag bin ich schon um sieben Uhr unterwegs, denn ich gehe auf den Markt. Seit
+  zehn Jahren kaufe ich dort ein. Rund um den Platz gibt es Obst, Käse und Blumen. Ich
+  mag diesen Ort so sehr! Das Gemüse ist frisch und kostet weniger als im Supermarkt.
+  Deshalb kaufe ich hier ungefähr fünf Kilo Gemüse pro Woche. Mein Nachbar Paul kauft
+  lieber woanders ein, im Einkaufszentrum. Ich gehe sogar auf den Markt, wenn es regnet.
+  Also: Bis Samstag auf dem Markt!
+questions:
+  - id: de-read-a2-le-marche-du-samedi.q1
+    prompt: "Seit wann kauft die Person auf dem Markt ein?"
+    options:
+      - "Seit einem Jahr"
+      - "Seit zehn Jahren"
+      - "Seit sieben Wochen"
+    answer: "Seit zehn Jahren"
+    explain: "« Seit zehn Jahren kaufe ich dort ein. »"
+  - id: de-read-a2-le-marche-du-samedi.q2
+    prompt: "Warum kauft die Person ihr Gemüse auf dem Markt?"
+    options:
+      - "Es ist frisch und kostet weniger."
+      - "Der Supermarkt ist zu weit."
+      - "Paul kauft auch dort ein."
+    answer: "Es ist frisch und kostet weniger."
+    explain: "« Das Gemüse ist frisch und kostet weniger als im Supermarkt. »"
+  - id: de-read-a2-le-marche-du-samedi.q3
+    prompt: "Wo kauft Paul ein?"
+    options:
+      - "Auf dem Markt"
+      - "Im Supermarkt"
+      - "Im Einkaufszentrum"
+    answer: "Im Einkaufszentrum"
+    explain: "« Mein Nachbar Paul kauft lieber woanders ein, im Einkaufszentrum. »"

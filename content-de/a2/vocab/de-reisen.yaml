@@ -1,0 +1,140 @@
+- id: de_reise
+  de: "die Reise"
+  ipa: diː ˈʁaɪzə
+  en: "trip, journey"
+  gender: f
+  pos: noun
+  tags: ["travel"]
+
+- id: de_urlaub
+  de: "der Urlaub"
+  ipa: deːɐ ˈuːɐlaʊp
+  en: "holiday, vacation"
+  gender: m
+  pos: noun
+  tags: ["travel"]
+
+- id: de_koffer
+  de: "der Koffer"
+  ipa: deːɐ ˈkɔfɐ
+  en: "suitcase"
+  gender: m
+  pos: noun
+  tags: ["travel"]
+
+- id: de_hotel
+  de: "das Hotel"
+  ipa: das hoˈtɛl
+  en: "hotel"
+  gender: n
+  pos: noun
+  tags: ["travel"]
+
+- id: de_flughafen
+  de: "der Flughafen"
+  ipa: deːɐ ˈfluːkhaːfən
+  en: "airport"
+  gender: m
+  pos: noun
+  tags: ["travel"]
+
+- id: de_reisepass
+  de: "der Reisepass"
+  ipa: deːɐ ˈʁaɪzəpas
+  en: "passport"
+  gender: m
+  pos: noun
+  tags: ["travel"]
+
+- id: de_strand
+  de: "der Strand"
+  ipa: deːɐ ʃtʁant
+  en: "beach"
+  gender: m
+  pos: noun
+  tags: ["travel"]
+
+- id: de_besichtigen
+  de: "besichtigen"
+  ipa: bəˈzɪçtɪgən
+  en: "to visit (a sight)"
+  pos: verb
+  tags: ["travel"]
+
+- id: de_reservieren
+  de: "reservieren"
+  ipa: ʁezɛʁˈviːʁən
+  en: "to book, to reserve"
+  pos: verb
+  tags: ["travel"]
+
+- id: de_abfahren
+  de: "abfahren"
+  ipa: ˈapfaːʁən
+  en: "to leave, to depart"
+  pos: verb
+  tags: ["travel"]
+
+- id: de_grenze
+  de: "die Grenze"
+  ipa: diː ˈgʁɛntsə
+  en: "border"
+  gender: f
+  pos: noun
+  tags: ["travel"]
+
+- id: de_zoll
+  de: "der Zoll"
+  ipa: deːɐ tsɔl
+  en: "customs"
+  gender: m
+  pos: noun
+  tags: ["travel"]
+
+- id: de_andenken
+  de: "das Andenken"
+  ipa: das ˈandɛŋkən
+  en: "souvenir"
+  gender: n
+  pos: noun
+  tags: ["travel"]
+
+- id: de_reisefuehrer
+  de: "der Reiseführer"
+  ipa: deːɐ ˈʁaɪzəfyːʁɐ
+  en: "guidebook; tour guide"
+  gender: m
+  pos: noun
+  tags: ["travel"]
+
+- id: de_route
+  de: "die Route"
+  ipa: diː ˈʁuːtə
+  en: "route, itinerary"
+  gender: f
+  pos: noun
+  tags: ["travel"]
+
+- id: de_aufenthalt
+  de: "der Aufenthalt"
+  ipa: deːɐ ˈaʊfɛnthalt
+  en: "stay"
+  gender: m
+  pos: noun
+  tags: ["travel"]
+
+- id: de_abfahrt
+  de: "die Abfahrt"
+  ipa: diː ˈapfaːɐt
+  en: "departure"
+  gender: f
+  pos: noun
+  tags: ["travel"]
+
+- id: de_ankunft
+  de: "die Ankunft"
+  ipa: diː ˈankʊnft
+  en: "arrival"
+  gender: f
+  pos: noun
+  tags: ["travel"]

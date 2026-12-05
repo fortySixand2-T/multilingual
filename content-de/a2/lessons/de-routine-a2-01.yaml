@@ -1,0 +1,38 @@
+id: de-routine-a2-01
+title: "My morning routine"
+grammar_point: "reflexive and separable verbs: ich ziehe mich an, ich stehe auf"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [de_aufstehen, de_sich_waschen, de_schlafen_gehen, de_aufwachen, de_sich_anziehen]
+pass_threshold: 8.0
+exercises:
+  - id: de-routine-a2-01.e1
+    type: mcq
+    prompt: "“Ich ___ um sieben Uhr auf.” (aufstehen)"
+    options: ["stehe", "aufstehe", "steht"]
+    answer: "stehe"
+    explain: "aufstehen is separable: Ich stehe um sieben Uhr auf."
+
+  - id: de-routine-a2-01.e2
+    type: mcq
+    prompt: "Which comes first in the morning?"
+    options: ["aufwachen", "schlafen gehen", "sich anziehen"]
+    answer: "aufwachen"
+    explain: "First you wake up (aufwachen), then you get dressed (sich anziehen); at night: schlafen gehen."
+
+  - id: de-routine-a2-01.e3
+    type: listen_type
+    audio_ref: a2/audio/aufwachen-de.mp3
+    answer: "aufwachen"
+    prompt: "Type the word you hear."
+
+  - id: de-routine-a2-01.e4
+    type: word_bank
+    prompt: "Build: “I wash myself.”"
+    tokens: ["Ich", "wasche", "mich", "mir", "sich"]
+    answer: ["Ich", "wasche", "mich"]
+
+  - id: de-routine-a2-01.e5
+    type: translate
+    prompt: "Translate: “to wash (oneself)”"
+    answer: "sich waschen"

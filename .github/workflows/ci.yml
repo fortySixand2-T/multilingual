@@ -80,10 +80,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: "Build the production image (multi-stage: SPA + API)"
         run: docker build -t tef-app .
-      - name: Boot via the real entrypoint (migrations + content sync, then serve) — French and Spanish
+      - name: Boot via the real entrypoint (migrations + content sync, then serve) — every language pack
         run: |
-          # Same image, two packs: fr on 9000 (the box's stack), es on 9001 (docker-compose.es.yml).
-          for spec in fr:9000 es:9001; do
+          # Same image, one container per pack: fr on 9000 (the box's stack), es on 9001
+          # (docker-compose.es.yml), de on 9002 (docker-compose.de.yml).
+          for spec in fr:9000 es:9001 de:9002; do
             docker run -d --name "tef-${spec%%:*}" -p "${spec##*:}:9000" -v /app/data \
               -e LANGUAGE="${spec%%:*}" \
               -e DATABASE_URL="sqlite+aiosqlite:///./data/tef.db" \
@@ -95,7 +96,7 @@ jobs:
           done
       - name: Wait for a clean boot (healthy within 4 min)
         run: |
-          for port in 9000 9001; do
+          for port in 9000 9001 9002; do
             ok=0
             for i in $(seq 1 48); do
               if curl -fsS "http://localhost:$port/health" >/dev/null 2>&1; then
@@ -108,22 +109,25 @@ jobs:
       - name: Smoke — signup then real content served in the pack's language (proves migrations + sync worked)
         run: |
           set -euo pipefail
-          for spec in fr:9000 es:9001; do
-            lang=${spec%%:*}; url="http://localhost:${spec##*:}"
+          # lang:port:id prefix — French ids predate packs and carry none.
+          for spec in fr:9000: es:9001:es- de:9002:de-; do
+            lang=${spec%%:*}; port=${spec#*:}; port=${port%%:*}; prefix=${spec##*:}; url="http://localhost:$port"
             test "$(curl -fsS "$url/health" | python3 -c "import sys,json;print(json.load(sys.stdin)['language']['code'])")" = "$lang"
             TOKEN=$(curl -fsS -X POST "$url/auth/signup" \
               -H 'content-type: application/json' \
               -d '{"email":"ci@x.test","password":"pw12345678","invite_code":"ci-001","display_name":"CI"}' \
               | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
-            curl -fsS "$url/content/path?level=a1" -H "authorization: Bearer $TOKEN" | LANG_CODE=$lang python3 -c "
-          import json, os, sys
+            curl -fsS "$url/content/path?level=a1" -H "authorization: Bearer $TOKEN" | LANG_CODE=$lang ID_PREFIX=$prefix python3 -c "
+          import json, os, re, sys
           units = json.load(sys.stdin)['units']
-          print(os.environ['LANG_CODE'], 'a1 units served:', len(units), units[0]['id'])
           assert units, 'no units'
-          # Spanish ids are pack-prefixed; French ids predate packs.
-          assert units[0]['id'].startswith('es-') == (os.environ['LANG_CODE'] == 'es')
+          print(os.environ['LANG_CODE'], 'a1 units served:', len(units), units[0]['id'])
+          # Each pack's ids carry its prefix; an unprefixed pack's ids carry none.
+          prefix = os.environ['ID_PREFIX']
+          uid = units[0]['id']
+          assert uid.startswith(prefix) if prefix else not re.match(r'[a-z]{2}-', uid), uid
           "
           done
       - name: Container logs on failure
         if: failure()
-        run: docker logs tef-fr || true; docker logs tef-es || true
+        run: for c in tef-fr tef-es tef-de; do docker logs $c || true; done

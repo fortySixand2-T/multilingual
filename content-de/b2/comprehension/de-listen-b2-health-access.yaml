@@ -1,0 +1,62 @@
+id: de-listen-b2-health-access
+level: b2
+skill: listening
+title: "Einen Hausarzt finden, auf einen Termin warten"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-health-access.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Guten Tag. Hält unser Gesundheitssystem noch? Das fragen wir die Ärztin Dr. Helga
+  Brandt. Frau Dr. Brandt, beginnen wir mit der Warteliste. Sie wird länger, das ist
+  nicht zu bestreiten. Auf dem Land fehlt die hausärztliche Versorgung. Wer keinen
+  Hausarzt hat, landet in der Notaufnahme oder ruft den Rettungsdienst, und dort
+  kostet er zehnmal so viel. Aber die Wartezeit ist nicht der einzige Maßstab: Die
+  Lebenserwartung steigt weiter, und die Früherkennung rettet jede Woche Leben. Was
+  müsste sich ändern? Die Versorgung muss nach Hause wandern. Häusliche Pflege ist
+  günstiger und passt besser, wenn jemand eine chronische Krankheit hat. Dafür
+  brauchen wir mehr Pflegekräfte, gerade wegen der Alterung der Gesellschaft.
+  Dasselbe gilt für die Palliativmedizin: Im Krankenhaus zu sterben ist kein
+  Schicksal. Über Sterbehilfe streiten wir viel, über gute Begleitung am Lebensende
+  viel zu wenig. Der Gesetzentwurf zur Krankenhausreform schließt kleine Kliniken.
+  Eine solche Reform ist vertretbar, wenn die Versorgung vor Ort mitwächst. Und die
+  öffentliche Gesundheit? Das ist der blinde Fleck. Für Vorbeugung gibt man kaum
+  Geld aus. Wir warten auf die Heilung, statt die Krankheit zu verhindern, und
+  behandeln das Symptom statt der Ursache. Ein letztes Wort? Ja: Hören wir auf zu
+  glauben, eine private Zusatzversicherung löse das Problem. Sie verschiebt die
+  Warteschlange, sie verkürzt sie nicht. Und ein Mensch mit Behinderung wartet immer
+  noch.
+questions:
+  - id: de-listen-b2-health-access.q1
+    prompt: "Warum ist ein Patient ohne Hausarzt ein Problem?"
+    options:
+      - "Er bekommt nie einen Platz auf der Warteliste"
+      - "Er muss alle Kosten selbst tragen"
+      - "Er landet in der Notaufnahme, wo er zehnmal so viel kostet"
+    answer: "Er landet in der Notaufnahme, wo er zehnmal so viel kostet"
+    explain: "« Wer keinen Hausarzt hat, landet in der Notaufnahme oder ruft den Rettungsdienst, und dort kostet er zehnmal so viel »."
+  - id: de-listen-b2-health-access.q2
+    prompt: "Über welchen Fortschritt freut sich die Ärztin?"
+    options:
+      - "Die Lebenserwartung steigt, und die Früherkennung rettet Leben"
+      - "Die Wartelisten werden kürzer"
+      - "Auf dem Land gibt es wieder genug Hausärzte"
+    answer: "Die Lebenserwartung steigt, und die Früherkennung rettet Leben"
+    explain: "« Die Lebenserwartung steigt weiter, und die Früherkennung rettet jede Woche Leben »."
+  - id: de-listen-b2-health-access.q3
+    prompt: "Was schlägt sie bei einer chronischen Krankheit vor?"
+    options:
+      - "Längere Aufenthalte im Krankenhaus"
+      - "Häusliche Pflege, weil sie günstiger ist und besser passt"
+      - "Eine private Zusatzversicherung für alle"
+    answer: "Häusliche Pflege, weil sie günstiger ist und besser passt"
+    explain: "« Häusliche Pflege ist günstiger und passt besser, wenn jemand eine chronische Krankheit hat »."
+  - id: de-listen-b2-health-access.q4
+    prompt: "Was hält sie von einer privaten Zusatzversicherung?"
+    options:
+      - "Sie ist die einzige realistische Lösung"
+      - "Sie hilft vor allem Menschen mit Behinderung"
+      - "Sie verschiebt die Warteschlange, verkürzt sie aber nicht"
+    answer: "Sie verschiebt die Warteschlange, verkürzt sie aber nicht"
+    explain: "« Sie verschiebt die Warteschlange, sie verkürzt sie nicht »."

@@ -1,0 +1,39 @@
+id: de-read-b1-household-budget
+level: b1
+skill: reading
+title: "Das Haushaltsbudget im Griff"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Viele Familien wissen am Monatsende nicht, wohin ihr Geld gegangen ist. Es lohnt
+  sich daher, jeden Monat alle Ausgaben aufzuschreiben, auch die kleinen. Feste
+  Kosten wie Miete, Strom oder Handyvertrag bezahlt man am besten per Lastschrift:
+  So vergisst man nichts. Wer seine Kaufkraft schützen will, sollte versuchen, die
+  Preise zu vergleichen, Angebote zu nutzen und auf Markenprodukte zu verzichten,
+  wenn eine günstigere Sorte genauso gut ist. So kann man seine Ausgaben verringern,
+  ohne schlechter zu leben.
+questions:
+  - id: de-read-b1-household-budget.q1
+    prompt: "Was soll man jeden Monat tun?"
+    options:
+      - "Ein neues Konto eröffnen"
+      - "Nur große Ausgaben notieren"
+      - "Alle Ausgaben aufschreiben"
+    answer: "Alle Ausgaben aufschreiben"
+    explain: "« jeden Monat alle Ausgaben aufzuschreiben, auch die kleinen »."
+  - id: de-read-b1-household-budget.q2
+    prompt: "Warum soll man feste Kosten per Lastschrift bezahlen?"
+    options:
+      - "Um nichts zu vergessen"
+      - "Weil es billiger ist"
+      - "Weil die Bank es verlangt"
+    answer: "Um nichts zu vergessen"
+    explain: "« So vergisst man nichts »."
+  - id: de-read-b1-household-budget.q3
+    prompt: "Wie kann man seine Kaufkraft schützen?"
+    options:
+      - "Indem man nur Markenprodukte kauft"
+      - "Indem man Preise vergleicht und Angebote nutzt"
+      - "Indem man den Handyvertrag kündigt"
+    answer: "Indem man Preise vergleicht und Angebote nutzt"
+    explain: "« die Preise zu vergleichen, Angebote zu nutzen »."

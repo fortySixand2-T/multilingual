@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     app_version: str = "0.1.0"
-    # Which language pack this deployment serves (app/lang): "fr" | "es".
+    # Which language pack this deployment serves (app/lang): "fr" | "es" | "de".
     language: str = "fr"
 
     anthropic_api_key: str = ""

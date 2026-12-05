@@ -1,0 +1,62 @@
+id: de-read-b1-regler-un-desaccord
+level: b1
+skill: reading
+title: "Einen Streit ohne Gericht lösen"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Ein Handyvertrag, der sich automatisch verlängert, ein Fitnessstudio, das nicht
+  kündigen lässt, eine Rechnung, die zu hoch ist: Fast jeder hat schon einmal so
+  einen Streit erlebt. Bevor Sie zum Anwalt gehen, gibt es andere Wege.
+
+  Lesen Sie zuerst den Vertrag noch einmal, vor allem die Paragrafen zur Kündigung
+  und zur Kündigungsfrist. Oft liegt dort schon die Ursache des Problems.
+
+  Wenn Sie sich beschweren wollen, tun Sie es schriftlich, per Brief oder E-Mail, und
+  notieren Sie das Datum. Ab diesem Tag läuft die Frist für die Antwort der Firma.
+  Manche Firmen wissen, dass sie sich entschuldigen müssen, und lösen die Sache
+  schnell; andere lehnen jede Verantwortung ab. Wenn eine Firma sich weigern sollte zu antworten, können Sie
+  sich erkundigen, ob es für Ihren Fall eine Schlichtungsstelle gibt. Die
+  Verbraucherzentrale hilft dabei.
+
+  Wichtig ist der Unterschied zwischen Schlichtung und Schiedsverfahren. Bei einer
+  Schlichtung hilft eine neutrale Person beiden Seiten, sich zu einigen; den
+  Vorschlag muss niemand akzeptieren. Beim Schiedsverfahren dagegen ist die
+  Entscheidung für beide Seiten verbindlich.
+
+  Und ein Bußgeldbescheid, zum Beispiel wegen falschen Parkens? Gegen ihn können Sie
+  innerhalb von zwei Wochen Einspruch einlegen, niemals danach. Wer die Frist
+  verpasst, muss bezahlen, auch wenn er im Recht war.
+questions:
+  - id: de-read-b1-regler-un-desaccord.q1
+    prompt: "Welche Paragrafen soll man zuerst noch einmal lesen?"
+    options:
+      - "Die zur Kündigung und zur Kündigungsfrist"
+      - "Die zum Preis des Vertrags"
+      - "Die zu den Öffnungszeiten der Firma"
+    answer: "Die zur Kündigung und zur Kündigungsfrist"
+    explain: "« vor allem die Paragrafen zur Kündigung und zur Kündigungsfrist »."
+  - id: de-read-b1-regler-un-desaccord.q2
+    prompt: "Warum soll man das Datum einer schriftlichen Beschwerde notieren?"
+    options:
+      - "Weil die Firma es sonst nicht liest"
+      - "Weil die Frist für die Antwort an diesem Tag beginnt"
+      - "Weil die Verbraucherzentrale es verlangt"
+    answer: "Weil die Frist für die Antwort an diesem Tag beginnt"
+    explain: "« Ab diesem Tag läuft die Frist für die Antwort der Firma »."
+  - id: de-read-b1-regler-un-desaccord.q3
+    prompt: "Welchen Unterschied macht der Text zwischen Schlichtung und Schiedsverfahren?"
+    options:
+      - "Beide sind dasselbe."
+      - "Die Schlichtung ist verbindlich, das Schiedsverfahren nicht."
+      - "Bei der Schlichtung einigt man sich freiwillig, beim Schiedsverfahren ist die Entscheidung verbindlich."
+    answer: "Bei der Schlichtung einigt man sich freiwillig, beim Schiedsverfahren ist die Entscheidung verbindlich."
+    explain: "« den Vorschlag muss niemand akzeptieren » … « Beim Schiedsverfahren dagegen ist die Entscheidung für beide Seiten verbindlich »."
+  - id: de-read-b1-regler-un-desaccord.q4
+    prompt: "Was sagt der Text über einen Bußgeldbescheid?"
+    options:
+      - "Man muss ihn immer sofort bezahlen."
+      - "Man kann nur innerhalb von zwei Wochen Einspruch einlegen."
+      - "Man kann jederzeit Einspruch einlegen."
+    answer: "Man kann nur innerhalb von zwei Wochen Einspruch einlegen."
+    explain: "« Gegen ihn können Sie innerhalb von zwei Wochen Einspruch einlegen, niemals danach »."

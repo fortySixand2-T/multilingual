@@ -1,0 +1,46 @@
+id: de-adverbs-a2-02
+title: "Less, rather, elsewhere"
+grammar_point: "weniger … als and lieber: weniger teuer als, lieber den Zug"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [de_weniger, de_lieber, de_woanders, de_unterwegs, de_ungefaehr]
+pass_threshold: 8.0
+exercises:
+  - id: de-adverbs-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["weniger", "less"]
+      - ["lieber", "rather (preferably)"]
+      - ["woanders", "elsewhere"]
+
+  - id: de-adverbs-a2-02.e2
+    type: match_pairs
+    pairs:
+      - ["unterwegs", "on the way, out and about"]
+      - ["ungefähr", "about, approximately"]
+
+  - id: de-adverbs-a2-02.e3
+    type: mcq
+    prompt: "“Der Bus ist ___ teuer als das Taxi.” (less)"
+    options: ["weniger", "wenig", "mehr"]
+    answer: "weniger"
+    explain: "weniger + adjective + als = less … than."
+
+  - id: de-adverbs-a2-02.e4
+    type: mcq
+    prompt: "“Ich nehme ___ den Zug.” (I'd rather take the train)"
+    options: ["lieber", "gern", "besser"]
+    answer: "lieber"
+    explain: "gern → lieber (rather) → am liebsten."
+
+  - id: de-adverbs-a2-02.e5
+    type: word_bank
+    prompt: "Build: “We are on the way.”"
+    tokens: ["Wir", "sind", "unterwegs", "woanders", "ist"]
+    answer: ["Wir", "sind", "unterwegs"]
+
+  - id: de-adverbs-a2-02.e6
+    type: translate
+    prompt: "Translate: “elsewhere”"
+    answer: "woanders"
+    accept: ["anderswo"]

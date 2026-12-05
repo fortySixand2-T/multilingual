@@ -1,0 +1,139 @@
+- id: de_montag
+  de: "der Montag"
+  ipa: deːɐ ˈmoːntaːk
+  en: "Monday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_dienstag
+  de: "der Dienstag"
+  ipa: deːɐ ˈdiːnstaːk
+  en: "Tuesday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_mittwoch
+  de: "der Mittwoch"
+  ipa: deːɐ ˈmɪtvɔx
+  en: "Wednesday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_donnerstag
+  de: "der Donnerstag"
+  ipa: deːɐ ˈdɔnɐstaːk
+  en: "Thursday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_freitag
+  de: "der Freitag"
+  ipa: deːɐ ˈfʁaɪtaːk
+  en: "Friday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_samstag
+  de: "der Samstag"
+  ipa: deːɐ ˈzamstaːk
+  en: "Saturday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_sonntag
+  de: "der Sonntag"
+  ipa: deːɐ ˈzɔntak
+  en: "Sunday"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_heute
+  de: "heute"
+  ipa: ˈhɔʏtə
+  en: "today"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_morgen
+  de: "morgen"
+  ipa: ˈmɔʁgən
+  en: "tomorrow"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_stunde
+  de: "die Stunde"
+  ipa: diː ˈʃtʊndə
+  en: "hour"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_gestern
+  de: "gestern"
+  ipa: ˈgɛstɐn
+  en: "yesterday"
+  pos: adverb
+  tags: ["time"]
+
+- id: de_woche
+  de: "die Woche"
+  ipa: diː ˈvɔxə
+  en: "week"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_monat
+  de: "der Monat"
+  ipa: deːɐ ˈmoːnat
+  en: "month"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_jahr
+  de: "das Jahr"
+  ipa: das jaːɐ
+  en: "year"
+  gender: n
+  pos: noun
+  tags: ["time"]
+
+- id: de_tag
+  de: "der Tag"
+  ipa: deːɐ taːk
+  en: "day"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_minute
+  de: "die Minute"
+  ipa: diː miˈnuːtə
+  en: "minute"
+  gender: f
+  pos: noun
+  tags: ["time"]
+
+- id: de_abend
+  de: "der Abend"
+  ipa: deːɐ ˈaːbənt
+  en: "evening"
+  gender: m
+  pos: noun
+  tags: ["time"]
+
+- id: de_jetzt
+  de: "jetzt"
+  ipa: jɛtst
+  en: "now"
+  pos: adverb
+  tags: ["time"]

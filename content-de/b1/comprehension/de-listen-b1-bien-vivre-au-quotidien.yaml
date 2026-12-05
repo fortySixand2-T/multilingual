@@ -1,0 +1,63 @@
+id: de-listen-b1-bien-vivre-au-quotidien
+level: b1
+skill: listening
+title: "Gut leben im Alltag"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-bien-vivre-au-quotidien.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Gut leben, mit der Ärztin Dr. Fatima Haddad. Frau Doktor, womit fangen wir an? Mit
+  dem Bewegungsmangel. Nicht der fehlende Sport macht uns müde, sondern acht Stunden
+  Sitzen. Ein bisschen Bewegung jeden Tag ist mehr wert als eine Stunde am Samstag. Und
+  die Ernährung? Die gleiche Logik: lieber regelmäßig als perfekt. Sie brauchen keine
+  strenge Diät: eine normale Portion, Gemüse mit Ballaststoffen und Vitaminen, etwas
+  Eiweiß und weniger Fett. Vermeiden Sie das ständige Naschen und essen Sie mit Genuss.
+  Bevor Sie Nahrungsergänzungsmittel nehmen, gehen Sie lieber zum Arzt. Achten Sie auch
+  auf die Hygiene rund um den Schlaf: feste Zeiten, kein Handy im Bett. Das gibt
+  Vitalität und Energie zurück. Vorbeugung kostet immer weniger als Behandlung. Sehen
+  Sie oft Erschöpfung? Immer öfter, und fast immer beginnt sie mit Stress und
+  Überlastung. Und Urlaub heilt sie nicht: Man heilt sie, indem man ändert, was sie
+  verursacht hat. Eine Auszeit hilft, aber sie reicht nicht. Wohlbefinden und
+  Selbstverwirklichung sind kein Luxus: Sie sind eine Frage von Gleichgewicht,
+  Anstrengung und ein bisschen Willen. Die Fitness kommt danach. Und die Entspannung?
+  Zehn Minuten am Tag, das ist mein Ratschlag. Sehen Sie einen Zusammenhang mit der
+  Umwelt? Einen direkten. Zu Fuß gehen, regionale Produkte essen, weniger Lebensmittel
+  wegwerfen: Das ist gut für Sie und für den Planeten. Weniger Konsum, weniger Abfall,
+  weniger Verschmutzung und ein kleinerer CO2-Fußabdruck. Klima, Artenvielfalt,
+  natürliche Ressourcen wie das Wasser: Dieser Wandel beginnt in der Küche. Das ist
+  Nachhaltigkeit.
+questions:
+  - id: de-listen-b1-bien-vivre-au-quotidien.q1
+    prompt: "Was macht uns laut der Ärztin müde?"
+    options:
+      - "Zu viel Sport am Wochenende"
+      - "Acht Stunden Sitzen"
+      - "Zu wenig Vitamine"
+    answer: "Acht Stunden Sitzen"
+    explain: "« Nicht der fehlende Sport macht uns müde, sondern acht Stunden Sitzen »."
+  - id: de-listen-b1-bien-vivre-au-quotidien.q2
+    prompt: "Wie beschreibt sie eine gute Ernährung?"
+    options:
+      - "Lieber regelmäßig als perfekt"
+      - "Eine strenge Diät ohne Fett"
+      - "Viele Nahrungsergänzungsmittel"
+    answer: "Lieber regelmäßig als perfekt"
+    explain: "« Die gleiche Logik: lieber regelmäßig als perfekt »."
+  - id: de-listen-b1-bien-vivre-au-quotidien.q3
+    prompt: "Wie heilt man Erschöpfung, laut der Ärztin?"
+    options:
+      - "Mit einem langen Urlaub"
+      - "Mit mehr Arbeit"
+      - "Indem man ändert, was sie verursacht hat"
+    answer: "Indem man ändert, was sie verursacht hat"
+    explain: "« Man heilt sie, indem man ändert, was sie verursacht hat »."
+  - id: de-listen-b1-bien-vivre-au-quotidien.q4
+    prompt: "Welchen Zusammenhang mit der Umwelt sieht sie?"
+    options:
+      - "Gar keinen"
+      - "Einen direkten: Was gut für uns ist, ist gut für den Planeten"
+      - "Nur einen Zusammenhang mit dem Klima"
+    answer: "Einen direkten: Was gut für uns ist, ist gut für den Planeten"
+    explain: "« Einen direkten » … « Das ist gut für Sie und für den Planeten »."

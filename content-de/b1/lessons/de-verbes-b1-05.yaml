@@ -1,0 +1,61 @@
+id: de-verbes-b1-05
+title: "Finding, saving, knocking"
+grammar_point: "Präteritum of strong and weak verbs: bat, zog, schlug — entdeckte, rettete"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_entdecken, de_erblicken, de_wiedersehen, de_abgeben, de_retten, de_bitten, de_ziehen, de_klopfen, de_schlagen]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbes-b1-05.e1
+    type: match_pairs
+    pairs:
+      - ["erblicken", "to catch sight of"]
+      - ["wiedersehen", "to see again"]
+      - ["abgeben", "to hand in"]
+
+  - id: de-verbes-b1-05.e2
+    type: match_pairs
+    pairs:
+      - ["ziehen", "to pull"]
+      - ["schlagen", "to hit, to beat"]
+      - ["entdecken", "to discover"]
+
+  - id: de-verbes-b1-05.e3
+    type: match_pairs
+    pairs:
+      - ["retten", "to save, to rescue"]
+      - ["bitten", "to ask (for), to request"]
+      - ["klopfen", "to knock"]
+
+  - id: de-verbes-b1-05.e4
+    type: mcq
+    prompt: "“Jemand ___ an die Tür.” (knocked)"
+    options: ["klopfte", "klopft", "geklopft"]
+    answer: "klopfte"
+    explain: "klopfen is weak: Präteritum klopfte."
+
+  - id: de-verbes-b1-05.e5
+    type: mcq
+    prompt: "“Er ___ mich um Hilfe.” (asked)"
+    options: ["bat", "bittete", "gebeten"]
+    answer: "bat"
+    explain: "bitten is strong: bat, gebeten."
+
+  - id: de-verbes-b1-05.e6
+    type: mcq
+    prompt: "“Die Feuerwehr ___ die Katze.” (rescued)"
+    options: ["rettete", "rat", "gerettet"]
+    answer: "rettete"
+    explain: "retten is weak: Präteritum rettete."
+
+  - id: de-verbes-b1-05.e7
+    type: word_bank
+    prompt: "Build: “We saw each other again in Munich.”"
+    tokens: ["Wir", "sahen", "uns", "in", "München", "wieder", "sehen", "wiedersahen"]
+    answer: ["Wir", "sahen", "uns", "in", "München", "wieder"]
+
+  - id: de-verbes-b1-05.e8
+    type: listen_type
+    audio_ref: b1/audio/entdecken-de.mp3
+    answer: "entdecken"
+    prompt: "Type the word you hear."

@@ -1,0 +1,42 @@
+id: de-listen-a2-recipe
+level: a2
+skill: listening
+title: "Ein Rezept im Radio"
+time_limit_seconds: 100
+audio_ref: a2/audio/de-listen-a2-recipe.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Heute erkläre ich Ihnen ein einfaches Rezept: eine Gemüsesuppe. Die Zutaten sind zwei
+  Karotten, eine Kartoffel und eine Zwiebel. Schälen Sie zuerst die Kartoffel. Dann
+  schneiden Sie das Gemüse auf dem Schneidebrett klein. Nehmen Sie einen großen Topf,
+  dann Wasser hinzufügen und ein bisschen salzen. Lassen Sie alles zwanzig Minuten
+  kochen. Am Ende gut mischen und probieren. Servieren Sie die Suppe in einem tiefen
+  Teller mit einem Löffel, dazu ein Glas Wasser. Wer Zeit hat, kann im Backofen noch
+  Brot backen. Morgen zeige ich Ihnen, wie man Fisch in der Pfanne braten kann.
+questions:
+  - id: de-listen-a2-recipe.q1
+    prompt: "Welches Gemüse braucht man?"
+    options:
+      - "Karotten, eine Kartoffel und eine Zwiebel"
+      - "Tomaten und Paprika"
+      - "Nur Kartoffeln"
+    answer: "Karotten, eine Kartoffel und eine Zwiebel"
+    explain: "« Die Zutaten sind zwei Karotten, eine Kartoffel und eine Zwiebel. »"
+  - id: de-listen-a2-recipe.q2
+    prompt: "Wie lange muss die Suppe kochen?"
+    options:
+      - "Zwanzig Minuten"
+      - "Zehn Minuten"
+      - "Eine Stunde"
+    answer: "Zwanzig Minuten"
+    explain: "« Lassen Sie alles zwanzig Minuten kochen. »"
+  - id: de-listen-a2-recipe.q3
+    prompt: "Was macht man am Ende?"
+    options:
+      - "Gut mischen und probieren"
+      - "Brot im Backofen backen"
+      - "Die Kartoffel schälen"
+    answer: "Gut mischen und probieren"
+    explain: "« Am Ende gut mischen und probieren. »"

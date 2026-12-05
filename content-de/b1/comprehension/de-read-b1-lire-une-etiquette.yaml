@@ -1,0 +1,63 @@
+id: de-read-b1-lire-une-etiquette
+level: b1
+skill: reading
+title: "Ein Etikett richtig lesen"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Auf fast jeder Packung steht eine Tabelle mit den Nährwerten. Schauen Sie zuerst
+  auf die Portion: Die Kalorien gelten oft für 30 Gramm Müsli, aber wer isst schon so
+  wenig? Die Portion, die man wirklich isst, ist meistens doppelt so groß.
+
+  Eiweiß, Kohlenhydrate und Fett sind an sich weder gut noch schlecht. Wichtig ist das
+  Gleichgewicht. Ballaststoffe sind gut für die Verdauung, und frisches Obst liefert
+  mehr Vitamine als jedes Nahrungsergänzungsmittel.
+
+  Viele verwechseln das Mindesthaltbarkeitsdatum mit einem Verfallsdatum. Ein
+  Joghurt ist nach diesem Datum oft noch gut: Riechen und probieren Sie, bevor Sie
+  ihn wegwerfen.
+
+  Interessant ist auch die Herkunft. Bei tiefgekühltem Gemüse ist die
+  Rückverfolgbarkeit oft besser als bei frischem Gemüse, das lose auf dem Markt
+  verkauft wird. Tiefgekühlt heißt also nicht automatisch schlecht. Das eigentliche
+  Problem sind stark verarbeitete Produkte mit viel Zucker und Salz.
+
+  Wer eine Unverträglichkeit hat, zum Beispiel gegen Laktose, findet die Allergene
+  in der Liste der Zutaten fett gedruckt.
+
+  Und die Diäten? Eine strenge Diät ohne medizinischen Grund funktioniert selten.
+  Besser ist es, selbst zu kochen, mit Kräutern zu würzen statt mit viel Salz, eine
+  Suppe langsam köcheln zu lassen und ab und zu ohne schlechtes Gewissen zu naschen.
+questions:
+  - id: de-read-b1-lire-une-etiquette.q1
+    prompt: "Warum soll man auf die angegebene Portion schauen?"
+    options:
+      - "Weil die Kalorien selten dem entsprechen, was man wirklich isst"
+      - "Weil die Portion den Preis bestimmt"
+      - "Weil große Portionen verboten sind"
+    answer: "Weil die Kalorien selten dem entsprechen, was man wirklich isst"
+    explain: "« Die Portion, die man wirklich isst, ist meistens doppelt so groß »."
+  - id: de-read-b1-lire-une-etiquette.q2
+    prompt: "Was sagt der Text über Eiweiß, Kohlenhydrate und Fett?"
+    options:
+      - "Fett sollte man ganz vermeiden."
+      - "Keines ist an sich schlecht: Wichtig ist das Gleichgewicht."
+      - "Kohlenhydrate machen immer dick."
+    answer: "Keines ist an sich schlecht: Wichtig ist das Gleichgewicht."
+    explain: "« Eiweiß, Kohlenhydrate und Fett sind an sich weder gut noch schlecht. Wichtig ist das Gleichgewicht »."
+  - id: de-read-b1-lire-une-etiquette.q3
+    prompt: "Was sagt der Text über die Rückverfolgbarkeit von tiefgekühltem Gemüse?"
+    options:
+      - "Sie ist schlechter als bei frischem Gemüse."
+      - "Es gibt sie nicht."
+      - "Sie ist oft besser als bei frischem Gemüse, das lose verkauft wird."
+    answer: "Sie ist oft besser als bei frischem Gemüse, das lose verkauft wird."
+    explain: "« Bei tiefgekühltem Gemüse ist die Rückverfolgbarkeit oft besser als bei frischem Gemüse, das lose auf dem Markt verkauft wird »."
+  - id: de-read-b1-lire-une-etiquette.q4
+    prompt: "Was rät der Autor zu Diäten?"
+    options:
+      - "Jeder sollte einmal im Jahr eine Diät machen."
+      - "Eine strenge Diät ohne medizinischen Grund funktioniert selten."
+      - "Man sollte nie naschen."
+    answer: "Eine strenge Diät ohne medizinischen Grund funktioniert selten."
+    explain: "« Eine strenge Diät ohne medizinischen Grund funktioniert selten »."

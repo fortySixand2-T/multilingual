@@ -1,0 +1,61 @@
+id: de-listen-b2-work-future
+level: b2
+skill: listening
+title: "Die Arbeit von morgen: Muss man Angst haben?"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-work-future.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Willkommen in unserer Sendung. Heute eine Frage, die viele beunruhigt: Wie sieht die
+  Arbeit von morgen aus? Die Ökonomin Nadja Berger ist bei uns. Frau Berger, wird die
+  Automatisierung unsere Arbeitsplätze vernichten? Ich verstehe die Sorge, aber ich
+  bleibe optimistisch. Manche Berufe werden verschwinden, das stimmt, aber andere
+  entstehen, oft mit einer höheren Qualifikation. In Deutschland ist das größere
+  Problem ohnehin der Fachkräftemangel. Die eigentliche Herausforderung ist die
+  Weiterqualifizierung: Man wird sich das ganze Berufsleben lang neu ausbilden müssen.
+  Vielseitigkeit und berufliche Mobilität werden wichtiger. Und die Unsicherheit, über
+  die so viel gesprochen wird? Das ist der wunde Punkt. Flexibilität kann eine Chance
+  sein, aber wenn sie erzwungen ist, wird sie zur Quelle von Stress und Ungleichheit.
+  Was sollten die Unternehmen tun? Personalgewinnung allein reicht nicht; über die
+  Zukunft entscheidet die Mitarbeiterbindung. Hohe Fluktuation kostet mehr als jede
+  Prämie. Ein gutes Betriebsklima, Wertschätzung durch die Führungskraft, die
+  Vereinbarkeit von Familie und Beruf, eine Freistellung für Weiterbildung: Das steigert
+  die Arbeitsleistung und am Ende die Wettbewerbsfähigkeit. Gutes Management ist kein
+  Luxus. Und der Staat? Er muss die Übergänge begleiten, in Bildung investieren und die
+  Beschäftigten besser schützen, ganz gleich, welchen Status sie haben. Der technische
+  Fortschritt ist kein Schicksal: Alles hängt von den Regeln ab, die wir wählen.
+questions:
+  - id: de-listen-b2-work-future.q1
+    prompt: "Welche Wirkung wird die Automatisierung laut Frau Berger auf die Arbeit haben?"
+    options:
+      - "Sie wird fast alle Arbeitsplätze vernichten"
+      - "Sie wird nichts verändern"
+      - "Manche Berufe verschwinden, andere entstehen, oft mit höherer Qualifikation"
+    answer: "Manche Berufe verschwinden, andere entstehen, oft mit höherer Qualifikation"
+    explain: "« Manche Berufe werden verschwinden, das stimmt, aber andere entstehen, oft mit einer höheren Qualifikation »."
+  - id: de-listen-b2-work-future.q2
+    prompt: "Was ist für sie die eigentliche Herausforderung?"
+    options:
+      - "Die Weiterqualifizierung während des ganzen Berufslebens"
+      - "Die Senkung der Löhne"
+      - "Die Abschaffung der Flexibilität"
+    answer: "Die Weiterqualifizierung während des ganzen Berufslebens"
+    explain: "« Die eigentliche Herausforderung ist die Weiterqualifizierung: Man wird sich das ganze Berufsleben lang neu ausbilden müssen »."
+  - id: de-listen-b2-work-future.q3
+    prompt: "Was sagt Frau Berger über die Flexibilität?"
+    options:
+      - "Sie ist immer ein Vorteil für die Beschäftigten"
+      - "Sie kann eine Chance sein, wird aber erzwungen zur Quelle von Stress und Ungleichheit"
+      - "Sie sollte verboten werden"
+    answer: "Sie kann eine Chance sein, wird aber erzwungen zur Quelle von Stress und Ungleichheit"
+    explain: "« Flexibilität kann eine Chance sein, aber wenn sie erzwungen ist, wird sie zur Quelle von Stress und Ungleichheit »."
+  - id: de-listen-b2-work-future.q4
+    prompt: "Welche Haltung vertritt Frau Berger am Ende?"
+    options:
+      - "Der Fortschritt ist kein Schicksal; alles hängt von den gewählten Regeln ab"
+      - "Gegen die Technik kann man nichts tun"
+      - "Der Staat sollte sich aus der Arbeitswelt heraushalten"
+    answer: "Der Fortschritt ist kein Schicksal; alles hängt von den gewählten Regeln ab"
+    explain: "« Der technische Fortschritt ist kein Schicksal: Alles hängt von den Regeln ab, die wir wählen »."

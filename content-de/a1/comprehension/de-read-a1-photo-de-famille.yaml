@@ -1,0 +1,38 @@
+id: de-read-a1-photo-de-famille
+level: a1
+skill: reading
+title: "Ein Familienfoto"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Auf dem Foto sind meine Eltern. Mein Vater hält ein Baby: Das ist meine kleine
+  Schwester. Meine Mutter steht neben ihm. Links trägt meine Großmutter ein blaues
+  Kleid, und mein Großvater trägt einen Hut. Hinten stehen meine Tante und ihr
+  Ehemann, mein Onkel. Vorne sind mein Cousin und meine Cousine. Mein Bruder kommt
+  mit seiner Ehefrau, ihrem Sohn und ihrer Tochter. Alle Kinder lachen. Das ist
+  meine Familie!
+questions:
+  - id: de-read-a1-photo-de-famille.q1
+    prompt: "Wer hält das Baby?"
+    options:
+      - "Der Vater"
+      - "Die Großmutter"
+      - "Die Mutter"
+    answer: "Der Vater"
+    explain: "« Mein Vater hält ein Baby »."
+  - id: de-read-a1-photo-de-famille.q2
+    prompt: "Was trägt die Großmutter?"
+    options:
+      - "Ein Baby"
+      - "Ein blaues Kleid"
+      - "Einen Hut"
+    answer: "Ein blaues Kleid"
+    explain: "« Links trägt meine Großmutter ein blaues Kleid »."
+  - id: de-read-a1-photo-de-famille.q3
+    prompt: "Mit wem kommt der Bruder?"
+    options:
+      - "Mit seinen Eltern"
+      - "Mit seiner Ehefrau, ihrem Sohn und ihrer Tochter"
+      - "Mit seinem Cousin"
+    answer: "Mit seiner Ehefrau, ihrem Sohn und ihrer Tochter"
+    explain: "« Mein Bruder kommt mit seiner Ehefrau, ihrem Sohn und ihrer Tochter. »"

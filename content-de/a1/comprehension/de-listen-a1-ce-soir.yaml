@@ -1,0 +1,40 @@
+id: de-listen-a1-ce-soir
+level: a1
+skill: listening
+title: "Was machen wir heute Abend?"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-a1-ce-soir.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Was möchtest du heute Abend machen? Ich möchte ausgehen. Und du? Ich bleibe lieber zu Hause.
+  Ich muss zuerst meine Arbeit fertig machen. Das dauert noch eine Stunde. Du arbeitest immer!
+  Und ich gehe nie aus. Das ist kein Leben! Können wir danach ein bisschen spazieren gehen?
+  Okay. Dann ziehe ich meinen Mantel an. Es ist schon Nacht und kalt. Möchtest du vorher etwas
+  trinken? Ja, ich habe Durst. Und am Wochenende schlafen wir lange!
+questions:
+  - id: de-listen-a1-ce-soir.q1
+    prompt: "Was möchte die zweite Person lieber?"
+    options:
+      - "Zu Hause bleiben"
+      - "Ausgehen"
+      - "Ins Kino gehen"
+    answer: "Zu Hause bleiben"
+    explain: "« Ich bleibe lieber zu Hause. »"
+  - id: de-listen-a1-ce-soir.q2
+    prompt: "Warum möchte sie jetzt nicht ausgehen?"
+    options:
+      - "Sie muss ihre Arbeit fertig machen"
+      - "Sie ist müde"
+      - "Es regnet"
+    answer: "Sie muss ihre Arbeit fertig machen"
+    explain: "« Ich muss zuerst meine Arbeit fertig machen. »"
+  - id: de-listen-a1-ce-soir.q3
+    prompt: "Was zieht sie an?"
+    options:
+      - "Ihren Mantel"
+      - "Ihre Jacke"
+      - "Ihre Schuhe"
+    answer: "Ihren Mantel"
+    explain: "« Dann ziehe ich meinen Mantel an. »"

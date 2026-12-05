@@ -1,0 +1,59 @@
+id: de-verbs-a2-03
+title: "Thinking and deciding"
+grammar_point: "gefallen + dative: Das gefällt mir; brauchen + accusative"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_brauchen, de_scheinen, de_gefallen, de_glauben, de_zaehlen, de_merken, de_leben_verb, de_aendern, de_vorbereiten]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbs-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["brauchen", "to need"]
+      - ["scheinen", "to seem; to shine"]
+      - ["gefallen", "to please (das gefällt mir = I like it)"]
+
+  - id: de-verbs-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["glauben", "to believe"]
+      - ["zählen", "to count"]
+      - ["merken", "to notice"]
+
+  - id: de-verbs-a2-03.e3
+    type: match_pairs
+    pairs:
+      - ["leben", "to live"]
+      - ["ändern", "to change"]
+      - ["vorbereiten", "to prepare"]
+
+  - id: de-verbs-a2-03.e4
+    type: mcq
+    prompt: "“Die Wohnung ___ mir sehr.”"
+    options: ["gefällt", "gefallen", "gefalle"]
+    answer: "gefällt"
+    explain: "The thing liked is the subject: die Wohnung gefällt mir."
+
+  - id: de-verbs-a2-03.e5
+    type: mcq
+    prompt: "“Du ___ müde zu sein.” (seem)"
+    options: ["scheinst", "scheint", "scheinen"]
+    answer: "scheinst"
+    explain: "scheinen + zu + infinitive: du scheinst müde zu sein."
+
+  - id: de-verbs-a2-03.e6
+    type: word_bank
+    prompt: "Build: “I need a new phone.”"
+    tokens: ["Ich", "brauche", "ein", "neues", "Handy", "neuen", "brauchst"]
+    answer: ["Ich", "brauche", "ein", "neues", "Handy"]
+
+  - id: de-verbs-a2-03.e7
+    type: translate
+    prompt: "Translate: “to prepare”"
+    answer: "vorbereiten"
+
+  - id: de-verbs-a2-03.e8
+    type: listen_type
+    audio_ref: a2/audio/aendern-de.mp3
+    answer: "ändern"
+    prompt: "Type the word you hear."

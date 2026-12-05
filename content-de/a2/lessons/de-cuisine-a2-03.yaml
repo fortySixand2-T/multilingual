@@ -1,0 +1,55 @@
+id: de-cuisine-a2-03
+title: "Cooking — review"
+grammar_point: "recipe steps with zuerst, dann, danach"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_schneiden, de_schaelen, de_backen, de_braten, de_pfanne, de_zutat, de_salzen, de_probieren]
+pass_threshold: 8.0
+exercises:
+  - id: de-cuisine-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["schneiden", "to cut"]
+      - ["schälen", "to peel"]
+      - ["backen", "to bake"]
+      - ["braten", "to fry, to roast"]
+
+  - id: de-cuisine-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["die Pfanne", "frying pan"]
+      - ["die Zutat", "ingredient"]
+      - ["salzen", "to salt"]
+      - ["probieren", "to taste, to try"]
+
+  - id: de-cuisine-a2-03.e3
+    type: mcq
+    prompt: "“Die Kartoffeln zuerst ___, dann schneiden.” (peel)"
+    options: ["schälen", "salzen", "braten"]
+    answer: "schälen"
+    explain: "schälen = to peel; schneiden = to cut."
+
+  - id: de-cuisine-a2-03.e4
+    type: mcq
+    prompt: "You fry eggs in a …"
+    options: ["Pfanne", "Zutat", "Backofen"]
+    answer: "Pfanne"
+    explain: "die Pfanne = the frying pan: Eier in der Pfanne braten."
+
+  - id: de-cuisine-a2-03.e5
+    type: translate
+    prompt: "Translate: “May I taste?”"
+    answer: "Darf ich probieren?"
+    accept: ["Darf ich probieren", "Kann ich probieren?", "Kann ich probieren"]
+
+  - id: de-cuisine-a2-03.e6
+    type: word_bank
+    prompt: "Build: “First cut the onions.” (recipe style)"
+    tokens: ["Zuerst", "die", "Zwiebeln", "schneiden", "schälen", "der"]
+    answer: ["Zuerst", "die", "Zwiebeln", "schneiden"]
+
+  - id: de-cuisine-a2-03.e7
+    type: word_bank
+    prompt: "Build: “Which ingredients do we need?”"
+    tokens: ["Welche", "Zutaten", "brauchen", "wir", "braucht", "Rezept"]
+    answer: ["Welche", "Zutaten", "brauchen", "wir"]

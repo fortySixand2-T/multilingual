@@ -14,3 +14,13 @@ def spanish(monkeypatch):
     yield PACKS["es"]
     monkeypatch.delenv("LANGUAGE")
     get_settings.cache_clear()
+
+
+@pytest.fixture
+def german(monkeypatch):
+    """Run the test under the German pack (LANGUAGE=de)."""
+    monkeypatch.setenv("LANGUAGE", "de")
+    get_settings.cache_clear()
+    yield PACKS["de"]
+    monkeypatch.delenv("LANGUAGE")
+    get_settings.cache_clear()

@@ -1,0 +1,39 @@
+id: de-medias-b1-02
+title: "Television & subscriptions"
+grammar_point: "media formats: im Fernsehen, auf einem Sender, in einer Sendung"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_sender, de_sendung, de_werbung, de_abonnement]
+pass_threshold: 8.0
+exercises:
+  - id: de-medias-b1-02.e1
+    type: mcq
+    prompt: "“Welche ___ läuft heute Abend im Fernsehen?”"
+    options: ["Sendung", "Sender", "Werbung"]
+    answer: "Sendung"
+    explain: "die Sendung = the programme; der Sender = the channel that broadcasts it."
+
+  - id: de-medias-b1-02.e2
+    type: translate
+    prompt: "Translate: “I cancelled my subscription.”"
+    answer: "Ich habe mein Abonnement gekündigt."
+    accept: ["Ich habe mein Abo gekündigt."]
+
+  - id: de-medias-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/werbung-de.mp3
+    answer: "Werbung"
+    prompt: "Type the word you hear."
+
+  - id: de-medias-b1-02.e4
+    type: word_bank
+    prompt: "Build: “On which channel?”"
+    tokens: ["Auf", "welchem", "Sender", "welcher", "Sendung"]
+    answer: ["Auf", "welchem", "Sender"]
+
+  - id: de-medias-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Sender", "TV channel, broadcaster"]
+      - ["die Sendung", "programme, broadcast"]
+      - ["die Werbung", "advertising"]

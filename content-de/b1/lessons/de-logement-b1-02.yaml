@@ -1,0 +1,39 @@
+id: de-logement-b1-02
+title: "The lease and the neighbourhood"
+grammar_point: "Konjunktiv II for polite requests: Ich würde gern …, Könnten Sie …?"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_mietvertrag, de_mehrfamilienhaus, de_nachbarschaft, de_wohngemeinschaft]
+pass_threshold: 8.0
+exercises:
+  - id: de-logement-b1-02.e1
+    type: mcq
+    prompt: "“Ich ___ gern in einer Wohngemeinschaft wohnen.”"
+    options: ["würde", "werde", "wurde"]
+    answer: "würde"
+    explain: "würde gern + infinitive = would like to (a polite wish)."
+
+  - id: de-logement-b1-02.e2
+    type: translate
+    prompt: "Translate: “Could you send me the lease?”"
+    answer: "Könnten Sie mir den Mietvertrag schicken?"
+    accept: ["Könnten Sie mir bitte den Mietvertrag schicken?", "Würden Sie mir den Mietvertrag schicken?"]
+
+  - id: de-logement-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/nachbarschaft-de.mp3
+    answer: "Nachbarschaft"
+    prompt: "Type the word you hear."
+
+  - id: de-logement-b1-02.e4
+    type: word_bank
+    prompt: "Build: “We live in an apartment building.”"
+    tokens: ["Wir", "wohnen", "in", "einem", "Mehrfamilienhaus", "ein", "wohnt"]
+    answer: ["Wir", "wohnen", "in", "einem", "Mehrfamilienhaus"]
+
+  - id: de-logement-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Mietvertrag", "lease, rental contract"]
+      - ["das Mehrfamilienhaus", "apartment building"]
+      - ["die Nachbarschaft", "neighbourhood"]

@@ -1,0 +1,40 @@
+id: de-listen-a2-radio-ad
+level: a2
+skill: listening
+title: "Werbung im Radio"
+time_limit_seconds: 90
+audio_ref: a2/audio/de-listen-a2-radio-ad.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Dieses Wochenende gibt es tolle Angebote bei Partyland! Alles für Ihr Fest: Kostüme
+  für den Karneval, Kerzen und Dekoration für Weihnachten und Ostern, Geschenke für den
+  Valentinstag. Auf alle Kostüme gibt es dreißig Prozent Rabatt. Wir haben am Freitag
+  und am Samstag geöffnet, von neun Uhr morgens bis achtzehn Uhr. Wir freuen uns auf
+  Sie!
+questions:
+  - id: de-listen-a2-radio-ad.q1
+    prompt: "Was ist billiger?"
+    options:
+      - "Die Kostüme"
+      - "Die Schuhe"
+      - "Die Bücher"
+    answer: "Die Kostüme"
+    explain: "« Auf alle Kostüme gibt es dreißig Prozent Rabatt. »"
+  - id: de-listen-a2-radio-ad.q2
+    prompt: "Wie hoch ist der Rabatt?"
+    options:
+      - "Dreißig Prozent"
+      - "Dreizehn Prozent"
+      - "Zwanzig Prozent"
+    answer: "Dreißig Prozent"
+    explain: "« dreißig Prozent Rabatt »"
+  - id: de-listen-a2-radio-ad.q3
+    prompt: "An welchen Tagen ist das Geschäft geöffnet?"
+    options:
+      - "Am Freitag und am Samstag"
+      - "Nur am Sonntag"
+      - "Jeden Tag"
+    answer: "Am Freitag und am Samstag"
+    explain: "« Wir haben am Freitag und am Samstag geöffnet »"

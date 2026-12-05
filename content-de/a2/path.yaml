@@ -1,0 +1,178 @@
+level: a2
+title: "A2 — Elementary"
+units:
+  - id: de-a2.u1
+    title: "Daily routine"
+    icon: sun
+    lessons: [de-routine-a2-01, de-routine-a2-02, de-routine-a2-03]
+    unlock: { type: none }
+  - id: de-a2.u2
+    title: "At work"
+    icon: briefcase
+    lessons: [de-travail-a2-01, de-travail-a2-02, de-travail-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u1] }
+  - id: de-a2.u3
+    title: "Health"
+    icon: heart
+    lessons: [de-sante-a2-01, de-sante-a2-02, de-sante-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u2] }
+  - id: de-a2.u4
+    title: "Travel & past tense"
+    icon: plane
+    lessons: [de-voyage-a2-01, de-voyage-a2-02, de-voyage-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u3] }
+  - id: de-a2.u5
+    title: "The home"
+    icon: house
+    lessons: [de-maison-a2-01, de-maison-a2-02, de-maison-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u4] }
+  - id: de-a2.u6
+    title: "Cooking"
+    icon: plate
+    lessons: [de-cuisine-a2-01, de-cuisine-a2-02, de-cuisine-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u5] }
+  - id: de-a2.u7
+    title: "Free time"
+    icon: ball
+    lessons: [de-loisirs-a2-01, de-loisirs-a2-02, de-loisirs-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u6] }
+  - id: de-a2.u8
+    title: "Clothes"
+    icon: shirt
+    lessons: [de-vetements-a2-01, de-vetements-a2-02, de-vetements-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u7] }
+  - id: de-a2.u9
+    title: "Getting around"
+    icon: bus
+    lessons: [de-transport-a2-01, de-transport-a2-02, de-transport-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u8] }
+  - id: de-a2.u10
+    title: "Feelings & opinions"
+    icon: smile
+    lessons: [de-sentiments-a2-01, de-sentiments-a2-02, de-sentiments-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u9] }
+  - id: de-a2.u11
+    title: "Technology"
+    icon: laptop
+    lessons: [de-tech-a2-01, de-tech-a2-02, de-tech-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u10] }
+  - id: de-a2.u12
+    title: "Town & services"
+    icon: map
+    lessons: [de-ville-a2-01, de-ville-a2-02, de-ville-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u11] }
+  - id: de-a2.u13
+    title: "Money & paying"
+    icon: wallet
+    lessons: [de-money-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u12] }
+  - id: de-a2.u14
+    title: "Nature & the outdoors"
+    icon: leaf
+    lessons: [de-nature-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u13] }
+  - id: de-a2.u15
+    title: "Studying"
+    icon: book
+    lessons: [de-studies-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u14] }
+  - id: de-a2.u16
+    title: "Sports"
+    icon: ball
+    lessons: [de-sports-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u15] }
+  - id: de-a2.u17
+    title: "Celebrations"
+    icon: party
+    lessons: [de-celebrations-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u16] }
+  - id: de-a2.u18
+    title: "Phone & mail"
+    icon: news
+    lessons: [de-communication-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u17] }
+  - id: de-a2.u19
+    title: "Describing people"
+    icon: people
+    lessons: [de-people-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u18] }
+  - id: de-a2.u20
+    title: "Emergencies"
+    icon: health
+    lessons: [de-emergencies-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u19] }
+  - id: de-a2.u21
+    title: "Getting hired"
+    icon: briefcase
+    lessons: [de-travail-a2-04]
+    unlock: { type: all_of, requires: [de-a2.u20] }
+  - id: de-a2.u22
+    title: "Symptoms & the pharmacy"
+    icon: heart
+    lessons: [de-sante-a2-04]
+    unlock: { type: all_of, requires: [de-a2.u21] }
+  - id: de-a2.u23
+    title: "Bus & car"
+    icon: bus
+    lessons: [de-transport-a2-04]
+    unlock: { type: all_of, requires: [de-a2.u22] }
+  - id: de-a2.u24
+    title: "Comings and goings"
+    icon: door
+    lessons: [de-verbs-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u23] }
+  - id: de-a2.u25
+    title: "Giving and taking"
+    icon: bag
+    lessons: [de-verbs-a2-02]
+    unlock: { type: all_of, requires: [de-a2.u24] }
+  - id: de-a2.u26
+    title: "Thinking and deciding"
+    icon: bulb
+    lessons: [de-verbs-a2-03]
+    unlock: { type: all_of, requires: [de-a2.u25] }
+  - id: de-a2.u27
+    title: "Moving and handling"
+    icon: hand
+    lessons: [de-verbs-a2-04]
+    unlock: { type: all_of, requires: [de-a2.u26] }
+  - id: de-a2.u28
+    title: "Things and places"
+    icon: map
+    lessons: [de-everyday-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u27] }
+  - id: de-a2.u29
+    title: "Where, and what you notice"
+    icon: eye
+    lessons: [de-everyday-a2-02]
+    unlock: { type: all_of, requires: [de-a2.u28] }
+  - id: de-a2.u30
+    title: "Sure, fair, the same"
+    icon: check
+    lessons: [de-adjectives-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u29] }
+  - id: de-a2.u31
+    title: "Things you do"
+    icon: tools
+    lessons: [de-verbs-a2-05]
+    unlock: { type: all_of, requires: [de-a2.u30] }
+  - id: de-a2.u32
+    title: "Take, bring, let go"
+    icon: box
+    lessons: [de-verbs-a2-06]
+    unlock: { type: all_of, requires: [de-a2.u31] }
+  - id: de-a2.u33
+    title: "Reflexive verbs"
+    icon: mirror
+    lessons: [de-reflexives-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u32] }
+  - id: de-a2.u34
+    title: "Since, so, like"
+    icon: link
+    lessons: [de-adverbs-a2-01]
+    unlock: { type: all_of, requires: [de-a2.u33] }
+  - id: de-a2.u35
+    title: "Less, rather, elsewhere"
+    icon: compass
+    lessons: [de-adverbs-a2-02]
+    unlock: { type: all_of, requires: [de-a2.u34] }

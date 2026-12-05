@@ -1,0 +1,37 @@
+id: de-read-a1-une-semaine-chargee
+level: a1
+skill: reading
+title: "Eine volle Woche"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Am Montag bringe ich meinen Sohn in den Kindergarten. Am Dienstag habe ich einen
+  Kurs an der Universität. Am Mittwoch gehe ich zum Friseursalon. Am Donnerstag mache
+  ich Sport im Fitnessstudio. Am Freitag wasche ich meine Kleider im Waschsalon. Am
+  Samstag muss ich in die Arztpraxis. Vorher halte ich an der Tankstelle. Am Sonntag
+  spielen die Kinder auf dem Spielplatz. Im Sommer fahren wir auf einen Campingplatz.
+questions:
+  - id: de-read-a1-une-semaine-chargee.q1
+    prompt: "Wohin geht die Person am Dienstag?"
+    options:
+      - "An die Universität"
+      - "Ins Fitnessstudio"
+      - "In den Kindergarten"
+    answer: "An die Universität"
+    explain: "« Am Dienstag habe ich einen Kurs an der Universität. »"
+  - id: de-read-a1-une-semaine-chargee.q2
+    prompt: "Was macht sie am Freitag?"
+    options:
+      - "Sie wäscht ihre Kleider im Waschsalon."
+      - "Sie macht Sport."
+      - "Sie geht zum Friseursalon."
+    answer: "Sie wäscht ihre Kleider im Waschsalon."
+    explain: "« Am Freitag wasche ich meine Kleider im Waschsalon. »"
+  - id: de-read-a1-une-semaine-chargee.q3
+    prompt: "Wo spielen die Kinder am Sonntag?"
+    options:
+      - "Auf dem Spielplatz"
+      - "Auf dem Campingplatz"
+      - "Im Kindergarten"
+    answer: "Auf dem Spielplatz"
+    explain: "« Am Sonntag spielen die Kinder auf dem Spielplatz. »"

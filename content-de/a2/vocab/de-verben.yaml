@@ -1,0 +1,272 @@
+- id: de_zurueckkommen
+  de: "zurückkommen"
+  ipa: tsuˈʁʏkkɔmən
+  en: "to come back"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_umziehen
+  de: "umziehen"
+  ipa: ˈʊmtsiːən
+  en: "to move (house)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_fallen
+  de: "fallen"
+  ipa: ˈfalən
+  en: "to fall"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_werden
+  de: "werden"
+  ipa: ˈveːɐdən
+  en: "to become"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sterben
+  de: "sterben"
+  ipa: ˈʃtɛʁbən
+  en: "to die"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_folgen
+  de: "folgen"
+  ipa: ˈfɔlgən
+  en: "to follow"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_passieren
+  de: "passieren"
+  ipa: paˈsiːʁən
+  en: "to happen"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_fliegen
+  de: "fliegen"
+  ipa: ˈfliːgən
+  en: "to fly"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verlassen
+  de: "verlassen"
+  ipa: fɐˈlasən
+  en: "to leave (a place, a person)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zurueckgeben
+  de: "zurückgeben"
+  ipa: tsuˈʁʏkgeːbən
+  en: "to give back"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_schicken
+  de: "schicken"
+  ipa: ˈʃɪkən
+  en: "to send"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_schenken
+  de: "schenken"
+  ipa: ˈʃɛŋkən
+  en: "to give (as a present)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bringen
+  de: "bringen"
+  ipa: ˈbʁɪŋən
+  en: "to bring"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_bekommen
+  de: "bekommen"
+  ipa: bəˈkɔmən
+  en: "to receive, to get"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zeigen
+  de: "zeigen"
+  ipa: ˈtsaɪgən
+  en: "to show"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_stellen
+  de: "stellen"
+  ipa: ˈʃtɛlən
+  en: "to put (upright)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_lassen
+  de: "lassen"
+  ipa: ˈlasən
+  en: "to leave; to let"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_behalten
+  de: "behalten"
+  ipa: bəˈhaltən
+  en: "to keep"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_wegwerfen
+  de: "wegwerfen"
+  ipa: ˈvɛkvɛɐfən
+  en: "to throw away"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verkaufen
+  de: "verkaufen"
+  ipa: fɛɐˈkaʊfən
+  en: "to sell"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_brauchen
+  de: "brauchen"
+  ipa: ˈbʁaʊxən
+  en: "to need"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_scheinen
+  de: "scheinen"
+  ipa: ˈʃaɪnən
+  en: "to seem; to shine"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_gefallen
+  de: "gefallen"
+  ipa: gəˈfalən
+  en: "to please (das gefällt mir = I like it)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_glauben
+  de: "glauben"
+  ipa: ˈglaʊbən
+  en: "to believe"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_zaehlen
+  de: "zählen"
+  ipa: ˈtsɛːlən
+  en: "to count"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_merken
+  de: "merken"
+  ipa: ˈmɛʁkən
+  en: "to notice"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_leben_verb
+  de: "leben"
+  ipa: ˈleːbən
+  en: "to live"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_aendern
+  de: "ändern"
+  ipa: ˈɛndɐn
+  en: "to change"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_vorbereiten
+  de: "vorbereiten"
+  ipa: ˈfoːɐbəʁaɪtən
+  en: "to prepare"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_setzen
+  de: "sich setzen"
+  ipa: zɪç ˈzɛtsən
+  en: "to sit down"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_sich_bewegen
+  de: "sich bewegen"
+  ipa: zɪç bəˈveːgən
+  en: "to move"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_schieben
+  de: "schieben"
+  ipa: ˈʃiːbən
+  en: "to push"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_beruehren
+  de: "berühren"
+  ipa: bəˈʁyːʁən
+  en: "to touch"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_abbiegen
+  de: "abbiegen"
+  ipa: ˈapbiːgən
+  en: "to turn (left, right)"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_verstecken
+  de: "verstecken"
+  ipa: fɛɐˈʃtɛkən
+  en: "to hide"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_servieren
+  de: "servieren"
+  ipa: zɛʁˈviːʁən
+  en: "to serve"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_weitermachen
+  de: "weitermachen"
+  ipa: ˈvaɪtɐmaxən
+  en: "to carry on"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_wiederfinden
+  de: "wiederfinden"
+  ipa: ˈviːdɐfɪndən
+  en: "to find again"
+  pos: verb
+  tags: ["verbs"]
+
+- id: de_treffen
+  de: "treffen"
+  ipa: ˈtʁɛfən
+  en: "to meet"
+  pos: verb
+  tags: ["verbs"]

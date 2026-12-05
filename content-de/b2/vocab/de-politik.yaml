@@ -1,0 +1,287 @@
+- id: de_demokratie
+  de: "die Demokratie"
+  ipa: diː demokʁaˈtiː
+  en: "democracy"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_justiz
+  de: "die Justiz"
+  ipa: diː jʊsˈtiːts
+  en: "justice, judiciary"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_gesetzentwurf
+  de: "der Gesetzentwurf"
+  ipa: deːɐ gəˈzɛtsɛntvʊʁf
+  en: "bill (draft law)"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_grundrecht
+  de: "das Grundrecht"
+  ipa: das ˈgʁʊntʁɛçt
+  en: "fundamental right"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_verfassungsgericht
+  de: "das Verfassungsgericht"
+  ipa: das fɛɐˈfasʊŋsgəʁɪçt
+  en: "constitutional court"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_gleichheit
+  de: "die Gleichheit"
+  ipa: diː ˈglaɪçhaɪt
+  en: "equality"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_grundfreiheit
+  de: "die Grundfreiheit"
+  ipa: diː ˈgʁʊntfʁaɪhaɪt
+  en: "fundamental freedom"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_bundestagswahl
+  de: "die Bundestagswahl"
+  ipa: diː ˈbʊndəstaːksvaːl
+  en: "federal election"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_abstimmung
+  de: "die Abstimmung"
+  ipa: diː ˈapʃtɪmʊŋ
+  en: "vote, ballot"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_abgeordnete
+  de: "der Abgeordnete"
+  ipa: deːɐ ˈapgəɔʁdnətə
+  en: "member of parliament"
+  gender: mf
+  fem: "die Abgeordnete"
+  fem_ipa: diː ˈapgəɔʁdnətə
+  pos: noun
+  tags: ["politics"]
+
+- id: de_mandat
+  de: "das Mandat"
+  ipa: das manˈdaːt
+  en: "mandate, seat"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_korruption
+  de: "die Korruption"
+  ipa: diː kɔʁʊpˈtsjoːn
+  en: "corruption"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_reform
+  de: "die Reform"
+  ipa: diː ʁeˈfɔʁm
+  en: "reform"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_macht
+  de: "die Macht"
+  ipa: diː maxt
+  en: "power"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_regierung
+  de: "die Regierung"
+  ipa: diː ʁeˈgiːʁʊŋ
+  en: "government"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_verfassung
+  de: "die Verfassung"
+  ipa: diː fɛɐˈfasʊŋ
+  en: "constitution"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_stimmenthaltung
+  de: "die Stimmenthaltung"
+  ipa: diː ˈʃtɪmɛnthaltʊŋ
+  en: "abstention"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_souveraenitaet
+  de: "die Souveränität"
+  ipa: diː zuvəʁɛniˈtɛːt
+  en: "sovereignty"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_wahlrecht
+  de: "das Wahlrecht"
+  ipa: das ˈvaːlʁɛçt
+  en: "right to vote, suffrage"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_wahlkreis
+  de: "der Wahlkreis"
+  ipa: deːɐ ˈvaːlkʁaɪs
+  en: "constituency"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_kandidat
+  de: "der Kandidat"
+  ipa: deːɐ kandiˈdaːt
+  en: "candidate"
+  gender: mf
+  fem: "die Kandidatin"
+  fem_ipa: diː kandiˈdaːtɪn
+  pos: noun
+  tags: ["politics"]
+
+- id: de_wahlkampf
+  de: "der Wahlkampf"
+  ipa: deːɐ ˈvaːlkampf
+  en: "election campaign"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_meinungsumfrage
+  de: "die Meinungsumfrage"
+  ipa: diː ˈmaɪnʊŋsʊmfʁaːgə
+  en: "opinion poll"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_koalition
+  de: "die Koalition"
+  ipa: diː koaliˈtsioːn
+  en: "coalition"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_opposition
+  de: "die Opposition"
+  ipa: diː ɔpoziˈtsjoːn
+  en: "the opposition"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_mehrheit
+  de: "die Mehrheit"
+  ipa: diː ˈmeːɐhaɪt
+  en: "majority"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_minderheit
+  de: "die Minderheit"
+  ipa: diː ˈmɪndɐhaɪt
+  en: "minority"
+  gender: f
+  pos: noun
+  tags: ["politics"]
+
+- id: de_saekularismus
+  de: "der Säkularismus"
+  ipa: deːɐ zɛkulaˈʁɪsmʊs
+  en: "secularism"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_foederalismus
+  de: "der Föderalismus"
+  ipa: deːɐ fødeʁaˈlɪsmʊs
+  en: "federalism"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_bundesland
+  de: "das Bundesland"
+  ipa: das ˈbʊndəslant
+  en: "federal state (Land)"
+  gender: n
+  pos: noun
+  tags: ["politics"]
+
+- id: de_bundestag
+  de: "der Bundestag"
+  ipa: deːɐ ˈbʊndəstaːk
+  en: "Bundestag (federal parliament)"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_bundeskanzler
+  de: "der Bundeskanzler"
+  ipa: deːɐ ˈbʊndəskantslɐ
+  en: "federal chancellor"
+  gender: mf
+  fem: "die Bundeskanzlerin"
+  fem_ipa: diː ˈbʊndəskantsləʁɪn
+  pos: noun
+  tags: ["politics"]
+
+- id: de_minister
+  de: "der Minister"
+  ipa: deːɐ miˈnɪstɐ
+  en: "minister"
+  gender: mf
+  fem: "die Ministerin"
+  fem_ipa: diː miˈnɪstəʁɪn
+  pos: noun
+  tags: ["politics"]
+
+- id: de_populismus
+  de: "der Populismus"
+  ipa: deːɐ popuˈlɪsmʊs
+  en: "populism"
+  gender: m
+  pos: noun
+  tags: ["politics"]
+
+- id: de_extremismus
+  de: "der Extremismus"
+  ipa: deːɐ ɛkstʁeˈmɪsmʊs
+  en: "extremism"
+  gender: m
+  pos: noun
+  tags: ["politics"]

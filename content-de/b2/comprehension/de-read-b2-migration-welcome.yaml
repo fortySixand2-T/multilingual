@@ -1,0 +1,80 @@
+id: de-read-b2-migration-welcome
+level: b2
+skill: reading
+title: "Aufnehmen: zwischen Prinzipien und Wirklichkeit"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Im Sommer 2015 wurde die deutsche Gastfreundschaft weltweit bewundert. Freiwillige
+  standen mit Wasser und Decken an den Bahnhöfen, als Hunderttausende Menschen auf
+  der Flucht vor dem Krieg in Syrien ankamen. Zehn Jahre später ist die Stimmung
+  rauer. Parteien fordern eine Obergrenze für Asyl, schnellere Rückführungen und
+  strengere Kontrollen an den Grenzen. Manche behaupten, das Land sei überfordert;
+  andere halten dagegen, dass Deutschland ohne Zuwanderung schon heute nicht
+  funktionieren würde.
+
+  Dabei ist Deutschland selbst ein Land der Auswanderung gewesen. Im 19. Jahrhundert
+  verließen Millionen das Land Richtung Amerika, ein regelrechter Exodus aus armen
+  Regionen. Während der NS-Zeit gingen Schriftsteller und Wissenschaftler ins Exil,
+  viele wurden staatenlos. Wer die Geschichte der eigenen Diaspora kennt, weiß, was
+  Entwurzelung bedeutet.
+
+  Die Probleme, die sich ergeben aus der heutigen Migrationsbewegung, sind dennoch
+  real. Kommunen klagen über fehlende Wohnungen und Kitaplätze. Wer jahrelang nur
+  geduldet ist, lebt in einer rechtlichen Grauzone, die manche in die Illegalität
+  treibt. Ein sicheres Bleiberecht oder ein Daueraufenthalt nach einigen Jahren
+  Arbeit würde vielen Planbarkeit geben. Für Staatenlose ist die Lage oft am
+  schwierigsten.
+
+  Gelungenes Zusammenleben braucht beides: klare Regeln und echte Chancen.
+  Sprachförderung vom ersten Tag an gilt als wichtigster Schlüssel. Fachleute
+  unterscheiden dabei zwischen Assimilation, bei der die eigene Herkunft aufgegeben
+  wird, und Akkulturation, bei der man sich an Neues anpasst, ohne alles Alte
+  abzulegen. Die Vielfalt der Gesellschaft verlangt Toleranz von allen Seiten.
+
+  Fremdenfeindlichkeit und Diskriminierung bei der Wohnungs- oder Jobsuche bremsen
+  die Integration dagegen stark. Ein Vorurteil kostet die Wirtschaft mehr, als man
+  denkt: Gut ausgebildete Zuwanderer ziehen weiter nach Kanada oder in die USA. Für
+  ihre Herkunftsländer bedeutet ihr Weggang ohnehin einen Braindrain; für Deutschland
+  ist es eine verpasste Chance.
+questions:
+  - id: de-read-b2-migration-welcome.q1
+    prompt: "Wie hat sich die Stimmung seit 2015 laut Text verändert?"
+    options:
+      - "Sie ist rauer geworden."
+      - "Sie ist noch freundlicher geworden."
+      - "Sie ist genau gleich geblieben."
+    answer: "Sie ist rauer geworden."
+    explain: "« Zehn Jahre später ist die Stimmung rauer »."
+  - id: de-read-b2-migration-welcome.q2
+    prompt: "Warum erinnert der Autor an die deutsche Auswanderung im 19. Jahrhundert?"
+    options:
+      - "Um zu zeigen, dass Deutschland nie ein Einwanderungsland war"
+      - "Um zu zeigen, dass auch Deutsche wissen, was Entwurzelung bedeutet"
+      - "Um die Auswanderung nach Amerika zu kritisieren"
+    answer: "Um zu zeigen, dass auch Deutsche wissen, was Entwurzelung bedeutet"
+    explain: "« Wer die Geschichte der eigenen Diaspora kennt, weiß, was Entwurzelung bedeutet »."
+  - id: de-read-b2-migration-welcome.q3
+    prompt: "Was würde laut Text vielen Geduldeten Planbarkeit geben?"
+    options:
+      - "Eine Obergrenze für Asyl"
+      - "Strengere Kontrollen an den Grenzen"
+      - "Ein sicheres Bleiberecht oder ein Daueraufenthalt nach einigen Jahren Arbeit"
+    answer: "Ein sicheres Bleiberecht oder ein Daueraufenthalt nach einigen Jahren Arbeit"
+    explain: "« Ein sicheres Bleiberecht oder ein Daueraufenthalt nach einigen Jahren Arbeit würde vielen Planbarkeit geben »."
+  - id: de-read-b2-migration-welcome.q4
+    prompt: "Worin unterscheidet sich Akkulturation von Assimilation?"
+    options:
+      - "Bei der Akkulturation passt man sich an, ohne alles Alte abzulegen."
+      - "Bei der Akkulturation gibt man die eigene Herkunft ganz auf."
+      - "Es gibt keinen Unterschied."
+    answer: "Bei der Akkulturation passt man sich an, ohne alles Alte abzulegen."
+    explain: "« Akkulturation, bei der man sich an Neues anpasst, ohne alles Alte abzulegen »."
+  - id: de-read-b2-migration-welcome.q5
+    prompt: "Welche Folge von Diskriminierung nennt der Text?"
+    options:
+      - "Zuwanderer kehren sofort in ihre Heimat zurück."
+      - "Die Wohnungen werden billiger."
+      - "Gut ausgebildete Zuwanderer ziehen weiter nach Kanada oder in die USA."
+    answer: "Gut ausgebildete Zuwanderer ziehen weiter nach Kanada oder in die USA."
+    explain: "« Gut ausgebildete Zuwanderer ziehen weiter nach Kanada oder in die USA »."

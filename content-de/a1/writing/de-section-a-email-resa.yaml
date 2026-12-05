@@ -1,0 +1,12 @@
+id: de-write-a-email-resa
+level: a1
+section: A
+title: "Einen Tisch reservieren"
+min_words: 40
+max_words: 100
+prompt: |
+  Sie möchten für Samstagabend einen Tisch in einem Restaurant reservieren.
+  Schreiben Sie eine kurze E-Mail an das Restaurant: Nennen Sie den Tag, die
+  Uhrzeit und die Anzahl der Personen, und stellen Sie eine Frage (zum Beispiel
+  zur Speisekarte oder zum Preis).
+target_vocab: [de_reservierung, de_tisch, de_speisekarte, de_samstag, de_abend, de_preis]

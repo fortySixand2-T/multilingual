@@ -1,0 +1,39 @@
+id: de-corps-01
+title: "The face"
+grammar_point: "parts of the face"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_gesicht, de_haar, de_auge, de_mund, de_nase]
+pass_threshold: 8.0
+exercises:
+  - id: de-corps-01.e1
+    type: mcq
+    prompt: "“Ich sehe mit den ___.” (I see with the…)"
+    options: ["Augen", "Nasen", "Ohren"]
+    answer: "Augen"
+    explain: "das Auge = the eye; plural die Augen."
+
+  - id: de-corps-01.e2
+    type: translate
+    prompt: "Translate: “the face”"
+    answer: "das Gesicht"
+    accept: ["Gesicht"]
+
+  - id: de-corps-01.e3
+    type: listen_type
+    audio_ref: a1/audio/nase-de.mp3
+    answer: "Nase"
+    prompt: "Type the body part you hear."
+
+  - id: de-corps-01.e4
+    type: word_bank
+    prompt: "Build: “I have brown hair.”"
+    tokens: ["Ich", "habe", "braune", "Haare", "braun"]
+    answer: ["Ich", "habe", "braune", "Haare"]
+
+  - id: de-corps-01.e5
+    type: match_pairs
+    pairs:
+      - ["das Gesicht", "face"]
+      - ["der Mund", "mouth"]
+      - ["die Nase", "nose"]

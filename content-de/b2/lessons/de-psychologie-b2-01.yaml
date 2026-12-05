@@ -1,0 +1,74 @@
+id: de-psychologie-b2-01
+title: "Mind & wellbeing"
+grammar_point: "Konjunktiv II for wishes and unreal comparisons: Ich wünschte, …; als ob …"
+grammar_category: "Subjunctive"
+est_minutes: 8
+new_vocab: [de_angststoerung, de_depression, de_burn_out, de_resilienz, de_selbstwertgefuehl, de_empathie, de_therapie, de_psychologe, de_stoerung, de_phobie, de_verdraengung, de_emotion, de_verhalten, de_wahrnehmung, de_bewusstsein, de_unterbewusstsein, de_trauma, de_mentale_belastung, de_achtsamkeit, de_bewaeltigung]
+pass_threshold: 8.0
+exercises:
+  - id: de-psychologie-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Depression", "depression"]
+      - ["das Burn-out", "burnout"]
+      - ["die Empathie", "empathy"]
+      - ["die Störung", "disorder"]
+      - ["die Phobie", "phobia"]
+
+  - id: de-psychologie-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Verdrängung", "denial, repression"]
+      - ["die Emotion", "emotion"]
+      - ["die Wahrnehmung", "perception"]
+      - ["das Bewusstsein", "awareness, consciousness"]
+      - ["das Unterbewusstsein", "the subconscious"]
+
+  - id: de-psychologie-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Trauma", "trauma"]
+      - ["die mentale Belastung", "mental load"]
+      - ["die Bewältigung", "coping"]
+      - ["die Angststörung", "anxiety disorder"]
+      - ["die Resilienz", "resilience"]
+
+  - id: de-psychologie-b2-01.e4
+    type: mcq
+    prompt: "“Ich wünschte, ich ___ mehr Selbstwertgefühl.”"
+    options: ["hätte", "habe", "hatte"]
+    answer: "hätte"
+    explain: "Ich wünschte + Konjunktiv II expresses a wish that is not (yet) true."
+
+  - id: de-psychologie-b2-01.e5
+    type: mcq
+    prompt: "“Er verhält sich, als ob nichts passiert ___.” (… as if nothing had happened.)"
+    options: ["wäre", "ist", "sei gewesen"]
+    answer: "wäre"
+    explain: "als ob + Konjunktiv II = as if; the verb goes to the end."
+
+  - id: de-psychologie-b2-01.e6
+    type: word_bank
+    prompt: "Build: “Mindfulness helps with anxiety disorders.”"
+    tokens: ["Achtsamkeit", "hilft", "bei", "Angststörungen", "mit", "helfen"]
+    answer: ["Achtsamkeit", "hilft", "bei", "Angststörungen"]
+
+  - id: de-psychologie-b2-01.e7
+    type: translate
+    prompt: "Translate: “The psychologist (a woman) recommends a therapy.”"
+    answer: "Die Psychologin empfiehlt eine Therapie."
+    accept: ["Die Psychologin rät zu einer Therapie."]
+
+  - id: de-psychologie-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/resilienz-de.mp3
+    answer: "Resilienz"
+    prompt: "Type the word you hear."
+
+  - id: de-psychologie-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["das Selbstwertgefühl", "self-esteem"]
+      - ["die Therapie", "therapy"]
+      - ["der Psychologe", "psychologist"]
+      - ["das Verhalten", "behaviour"]

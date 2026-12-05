@@ -1,0 +1,39 @@
+id: de-culture-b2-01
+title: "Heritage & nominalisation"
+grammar_point: "nominalisation: aufführen → die Aufführung, erhalten → die Erhaltung"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [de_kulturerbe, de_werk, de_kulturschaffende, de_auffuehrung, de_vernissage, de_schoepfung]
+pass_threshold: 8.0
+exercises:
+  - id: de-culture-b2-01.e1
+    type: mcq
+    prompt: "Which noun comes from the verb „aufführen“ (to perform)?"
+    options: ["die Aufführung", "der Aufführ", "die Aufführheit"]
+    answer: "die Aufführung"
+    explain: "Many verbs form a feminine noun in -ung: aufführen → die Aufführung, schöpfen → die Schöpfung."
+
+  - id: de-culture-b2-01.e2
+    type: translate
+    prompt: "Translate: “the preservation of the cultural heritage”"
+    answer: "die Erhaltung des Kulturerbes"
+    accept: ["der Erhalt des Kulturerbes", "die Bewahrung des Kulturerbes"]
+
+  - id: de-culture-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/vernissage-de.mp3
+    answer: "Vernissage"
+    prompt: "Type the word you hear."
+
+  - id: de-culture-b2-01.e4
+    type: word_bank
+    prompt: "Build: “The work of this artist (a woman) is famous.”"
+    tokens: ["Das", "Werk", "dieser", "Kulturschaffenden", "ist", "berühmt", "diese", "sind"]
+    answer: ["Das", "Werk", "dieser", "Kulturschaffenden", "ist", "berühmt"]
+
+  - id: de-culture-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["das Kulturerbe", "cultural heritage"]
+      - ["das Werk", "work (of art)"]
+      - ["der Kulturschaffende", "artist, creative"]

@@ -1,0 +1,73 @@
+id: de-read-b2-digital-divide
+level: b2
+skill: reading
+title: "Wird die digitale Kluft tiefer?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Einen Termin beim Bürgeramt gibt es in vielen deutschen Städten nur noch online.
+  Kindergeld, Wohnsitzanmeldung, Führerschein: Seit Jahren treibt der Staat die
+  Digitalisierung der Verwaltung voran, und die Ministerien möchten vor allem die
+  Fortschritte hervorheben. Tatsächlich lassen sich heute viele Anträge vom Sofa aus
+  stellen, ohne Wartenummer und ohne Urlaubstag.
+
+  Doch nicht alle profitieren gleichermaßen. Rund drei Millionen Erwachsene in
+  Deutschland nutzen das Internet nie, die meisten von ihnen sind älter als siebzig.
+  Hinzu kommen Menschen mit geringen Lesekenntnissen, Menschen mit Behinderungen und
+  Neuankömmlinge, die mit der Amtssprache kämpfen. Für sie bedeutet ein Formular, das
+  nur noch auf dem Bildschirm existiert, eine neue Form der Ausgrenzung. Das
+  Zurückgreifen auf Kinder, Enkel oder Nachbarn wird zur Regel, und mit ihm eine
+  Abhängigkeit, die viele als demütigend empfinden.
+
+  Auch die Software selbst ist oft das Problem. Portale, die nur mit dem neuesten
+  Smartphone funktionieren, Passwörter, die alle drei Monate erneuert werden müssen,
+  Fehlermeldungen in Fachjargon: Viele Nutzer leiden unter Verfahren, die von
+  Technikern für Techniker entworfen wurden. Barrierefreiheit wird zwar gesetzlich
+  verlangt, aber selten getestet.
+
+  Inklusion heißt deshalb nicht, die Digitalisierung zu bremsen, sondern sie
+  gerecht zu gestalten. Einige Kommunen bieten digitale Sprechstunden in
+  Stadtteilbibliotheken an, wo Ehrenamtliche beim Ausfüllen helfen. Andere halten
+  bewusst einen Schalter offen. Beides kostet Geld, doch die Alternative wäre ein
+  Staat, der einen Teil seiner Bürger aus den Augen verliert.
+questions:
+  - id: de-read-b2-digital-divide.q1
+    prompt: "Was möchten die Ministerien laut Text vor allem tun?"
+    options:
+      - "Die Bürgerämter schließen"
+      - "Die Fortschritte der Digitalisierung hervorheben"
+      - "Die Wartenummern wieder einführen"
+    answer: "Die Fortschritte der Digitalisierung hervorheben"
+    explain: "« die Ministerien möchten vor allem die Fortschritte hervorheben »."
+  - id: de-read-b2-digital-divide.q2
+    prompt: "Wer gehört zu den Menschen, die das Internet nie nutzen?"
+    options:
+      - "Vor allem Menschen über siebzig"
+      - "Vor allem Studierende"
+      - "Vor allem Beamte"
+    answer: "Vor allem Menschen über siebzig"
+    explain: "« die meisten von ihnen sind älter als siebzig »."
+  - id: de-read-b2-digital-divide.q3
+    prompt: "Warum empfinden viele die Hilfe von Angehörigen als problematisch?"
+    options:
+      - "Weil die Angehörigen Geld dafür verlangen"
+      - "Weil die Angehörigen keine Zeit haben"
+      - "Weil daraus eine Abhängigkeit entsteht, die als demütigend erlebt wird"
+    answer: "Weil daraus eine Abhängigkeit entsteht, die als demütigend erlebt wird"
+    explain: "« eine Abhängigkeit, die viele als demütigend empfinden »."
+  - id: de-read-b2-digital-divide.q4
+    prompt: "Was kritisiert der Text an der Software der Portale?"
+    options:
+      - "Sie ist zu billig."
+      - "Sie wurde von Technikern für Techniker entworfen."
+      - "Sie funktioniert nur auf alten Geräten."
+    answer: "Sie wurde von Technikern für Techniker entworfen."
+    explain: "« Viele Nutzer leiden unter Verfahren, die von Technikern für Techniker entworfen wurden »."
+  - id: de-read-b2-digital-divide.q5
+    prompt: "Was bedeutet Inklusion nach Ansicht des Autors?"
+    options:
+      - "Die Digitalisierung gerecht zu gestalten, statt sie zu bremsen"
+      - "Die Digitalisierung zu stoppen"
+      - "Alle Schalter zu schließen, um Geld zu sparen"
+    answer: "Die Digitalisierung gerecht zu gestalten, statt sie zu bremsen"
+    explain: "« Inklusion heißt deshalb nicht, die Digitalisierung zu bremsen, sondern sie gerecht zu gestalten »."

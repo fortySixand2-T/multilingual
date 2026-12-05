@@ -1,0 +1,59 @@
+id: de-listen-b1-mon-ordinateur-est-lent
+level: b1
+skill: listening
+title: "Mein Computer ist langsam"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-mon-ordinateur-est-lent.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Die Technik-Kolumne, mit Samir. Samir, mein Computer ist langsam. Womit fange ich an?
+  Mit den Einstellungen. Schauen Sie, was sich beim Start automatisch öffnet, und machen
+  Sie endlich das Update, das Sie seit drei Monaten verschieben. Danach löschen Sie den
+  Verlauf im Browser. Und die Verbindung? Testen Sie die Geschwindigkeit, bevor Sie
+  mehr Bandbreite kaufen. Oft liegt das Problem am WLAN, nicht am Anbieter: Stellen Sie
+  den Router weg von der Mikrowelle. Sie lachen, aber es funktioniert. Und wenn Sie
+  mobile Daten nutzen, prüfen Sie, wie viel Ihr Handyvertrag noch hergibt. Ein Wort zur
+  Sicherheit? Nur eins: die Sicherungskopie. Ein Hackerangriff, ein Virus, ein
+  umgekippter Kaffee: Der Verlust ist derselbe. Speichern Sie Ihre Dateien noch heute
+  woanders, zum Beispiel auf einer Plattform in der Cloud. Und der Rest? Ein Drucker,
+  der nicht mehr reagiert, ein stummer Lautsprecher: In neun von zehn Fällen reicht es:
+  Kabel ziehen, kurz warten und das Gerät neu anschließen. Wenn der Akku nur
+  zehn Minuten hält, wechseln Sie den Akku und nicht das Gerät; manchmal ist es nur das
+  Ladegerät. Bevor Sie ein neues Programm installieren oder jemanden anrufen, versuchen
+  Sie es selbst. Suchen Sie eine Anleitung: Ihre Suchmaschine kennt Ihr Problem schon.
+  Und dann vergessen Sie nicht, den Trick mit anderen zu teilen.
+questions:
+  - id: de-listen-b1-mon-ordinateur-est-lent.q1
+    prompt: "Womit rät Samir anzufangen?"
+    options:
+      - "Mit einem neuen Computer"
+      - "Mit einem Anruf beim Anbieter"
+      - "Mit den Einstellungen"
+    answer: "Mit den Einstellungen"
+    explain: "« Mit den Einstellungen »."
+  - id: de-listen-b1-mon-ordinateur-est-lent.q2
+    prompt: "Was soll man tun, bevor man mehr Bandbreite kauft?"
+    options:
+      - "Die Geschwindigkeit testen"
+      - "Den Router kaufen"
+      - "Den Handyvertrag kündigen"
+    answer: "Die Geschwindigkeit testen"
+    explain: "« Testen Sie die Geschwindigkeit, bevor Sie mehr Bandbreite kaufen »."
+  - id: de-listen-b1-mon-ordinateur-est-lent.q3
+    prompt: "Warum besteht er auf der Sicherungskopie?"
+    options:
+      - "Weil sie den Computer schneller macht"
+      - "Weil der Verlust bei jedem Unfall derselbe ist"
+      - "Weil der Anbieter sie verlangt"
+    answer: "Weil der Verlust bei jedem Unfall derselbe ist"
+    explain: "« Ein Hackerangriff, ein Virus, ein umgekippter Kaffee: Der Verlust ist derselbe »."
+  - id: de-listen-b1-mon-ordinateur-est-lent.q4
+    prompt: "Was rät er, bevor man jemanden anruft?"
+    options:
+      - "Es selbst versuchen und eine Anleitung suchen"
+      - "Sofort ein neues Programm installieren"
+      - "Den Akku wechseln"
+    answer: "Es selbst versuchen und eine Anleitung suchen"
+    explain: "« versuchen Sie es selbst. Suchen Sie eine Anleitung »."

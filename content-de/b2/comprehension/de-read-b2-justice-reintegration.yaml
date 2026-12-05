@@ -1,0 +1,80 @@
+id: de-read-b2-justice-reintegration
+level: b2
+skill: reading
+title: "Strafen oder resozialisieren?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Der Prozess dauerte drei Tage. Im Plädoyer forderte die Staatsanwältin für den
+  29-jährigen Angeklagten, der zum vierten Mal wegen Einbruchs vor Gericht stand,
+  zwei Jahre ohne Bewährung. Die Verteidigung erinnerte an die Unschuldsvermutung,
+  die für jeden einzelnen Vorwurf gelte, und an eine Kindheit zwischen Heimen und
+  Pflegefamilien. Der Urteilsspruch blieb schließlich knapp unter dem geforderten
+  Strafmaß; die Verteidigung kündigte Revision an.
+
+  Solche Fälle zeigen ein Grundproblem der Strafjustiz. Das Grundgesetz und die
+  Rechtsprechung des Bundesverfassungsgerichts verlangen, dass die Haft der
+  Resozialisierung dient: Wer entlassen wird, soll ein Leben ohne Straftaten führen
+  können. In der Praxis ist ein Rückfall jedoch häufig. Fast die Hälfte der
+  Entlassenen wird innerhalb weniger Jahre erneut verurteilt. Wer im Gefängnis keine
+  Ausbildung beginnt und bei der Entlassung weder Wohnung noch Arbeit hat, landet
+  schnell wieder dort.
+
+  Kritiker können der Justiz deshalb zweierlei vorwerfen. Zum einen landen zu viele
+  Menschen wegen kleiner Vergehen hinter Gittern, etwa weil sie eine Geldstrafe für
+  Schwarzfahren nicht bezahlen können. Viele Richter erachten solche kurzen
+  Freiheitsstrafen selbst als wenig sinnvoll. Zum anderen fehlt es an Personal für
+  Therapie, Schule und Begleitung nach der Entlassung.
+
+  Die Gegenseite warnt vor einem Gefühl der Straflosigkeit. Opfer erwarten, dass ein
+  Verstoß gegen das Gesetz eine spürbare Sanktion nach sich zieht, und manche
+  billigen keine Lockerung, solange sie selbst auf eine Entschädigung warten. Auch
+  eine überlastete Strafverfolgung untergräbt das Vertrauen, wenn Verfahren so lange
+  liegen bleiben, bis die Verjährung eintritt.
+
+  Fairness gegenüber den Opfern und eine echte zweite Chance für die Täter müssen
+  sich nicht ausschließen. Ein Anstaltsleiter aus Niedersachsen will die Politik
+  überzeugen von einem Modell, das in Skandinavien erprobt ist: kleine
+  Wohngruppen, Arbeit zu fairen Löhnen und Hilfe bei der Wohnungssuche. Die
+  Legitimität des Strafens, sagt er, wachse mit seinem Erfolg.
+questions:
+  - id: de-read-b2-justice-reintegration.q1
+    prompt: "Wie endete der Prozess gegen den 29-jährigen Angeklagten?"
+    options:
+      - "Mit einem Freispruch"
+      - "Mit einer Strafe knapp unter der Forderung der Staatsanwältin"
+      - "Mit einer höheren Strafe als gefordert"
+    answer: "Mit einer Strafe knapp unter der Forderung der Staatsanwältin"
+    explain: "« Der Urteilsspruch blieb schließlich knapp unter dem geforderten Strafmaß »."
+  - id: de-read-b2-justice-reintegration.q2
+    prompt: "Welchem Ziel soll die Haft nach dem Grundgesetz dienen?"
+    options:
+      - "Der Resozialisierung der Gefangenen"
+      - "Der Abschreckung der Bevölkerung"
+      - "Der Entschädigung der Opfer"
+    answer: "Der Resozialisierung der Gefangenen"
+    explain: "« verlangen, dass die Haft der Resozialisierung dient »."
+  - id: de-read-b2-justice-reintegration.q3
+    prompt: "Was halten viele Richter laut Text von kurzen Freiheitsstrafen?"
+    options:
+      - "Sie halten sie für das beste Mittel gegen Rückfälle."
+      - "Sie fordern mehr davon."
+      - "Sie halten sie selbst für wenig sinnvoll."
+    answer: "Sie halten sie selbst für wenig sinnvoll."
+    explain: "« Viele Richter erachten solche kurzen Freiheitsstrafen selbst als wenig sinnvoll »."
+  - id: de-read-b2-justice-reintegration.q4
+    prompt: "Wovor warnt die Gegenseite?"
+    options:
+      - "Vor zu vielen Therapien im Gefängnis"
+      - "Vor einem Gefühl der Straflosigkeit"
+      - "Vor zu harten Urteilen"
+    answer: "Vor einem Gefühl der Straflosigkeit"
+    explain: "« Die Gegenseite warnt vor einem Gefühl der Straflosigkeit »."
+  - id: de-read-b2-justice-reintegration.q5
+    prompt: "Was meint der Anstaltsleiter mit seinem letzten Satz?"
+    options:
+      - "Strafen ist nur dann legitim, wenn es hart ist."
+      - "Das skandinavische Modell ist zu teuer."
+      - "Strafen gewinnt an Legitimität, wenn es Rückfälle wirklich verhindert."
+    answer: "Strafen gewinnt an Legitimität, wenn es Rückfälle wirklich verhindert."
+    explain: "« Die Legitimität des Strafens, sagt er, wachse mit seinem Erfolg »."

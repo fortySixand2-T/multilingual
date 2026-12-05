@@ -1,0 +1,61 @@
+id: de-everyday-a2-01
+title: "Things and places"
+grammar_point: "dieser / diese / dieses: dieser Raum, diese Idee, dieses Foto"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_sache, de_idee, de_geschichte, de_stadt, de_foto, de_tasche, de_saal, de_raum, de_strecke, de_weg]
+pass_threshold: 8.0
+exercises:
+  - id: de-everyday-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Sache", "thing"]
+      - ["die Idee", "idea"]
+      - ["die Geschichte", "story; history"]
+      - ["die Stadt", "town, city"]
+
+  - id: de-everyday-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["das Foto", "photo"]
+      - ["die Tasche", "bag"]
+      - ["der Saal", "hall (large room)"]
+
+  - id: de-everyday-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["der Raum", "room, space"]
+      - ["die Strecke", "route, distance"]
+      - ["der Weg", "path; way"]
+
+  - id: de-everyday-a2-01.e4
+    type: mcq
+    prompt: "“___ Idee ist gut!”"
+    options: ["Diese", "Dieser", "Dieses"]
+    answer: "Diese"
+    explain: "die Idee → diese Idee."
+
+  - id: de-everyday-a2-01.e5
+    type: mcq
+    prompt: "“___ Foto ist schön.”"
+    options: ["Dieses", "Dieser", "Diese"]
+    answer: "Dieses"
+    explain: "das Foto → dieses Foto."
+
+  - id: de-everyday-a2-01.e6
+    type: word_bank
+    prompt: "Build: “This way is shorter.”"
+    tokens: ["Dieser", "Weg", "ist", "kürzer", "Diese", "kurz"]
+    answer: ["Dieser", "Weg", "ist", "kürzer"]
+
+  - id: de-everyday-a2-01.e7
+    type: translate
+    prompt: "Translate: “the story”"
+    answer: "die Geschichte"
+    accept: ["Geschichte"]
+
+  - id: de-everyday-a2-01.e8
+    type: listen_type
+    audio_ref: a2/audio/tasche-de.mp3
+    answer: "Tasche"
+    prompt: "Type the word you hear."

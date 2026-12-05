@@ -1,0 +1,38 @@
+id: de-read-b1-job-offer
+level: b1
+skill: reading
+title: "Ein Stellenangebot"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Stellenangebot: Wir suchen ab sofort eine Sachbearbeiterin oder einen Sachbearbeiter (m/w/d) für
+  unsere Buchhaltung in Nürnberg. Vergütung nach Tarifvertrag, 30 Tage Urlaub,
+  Gleitzeit und zwei Tage Homeoffice pro Woche. Zusatzleistungen: Deutschlandticket
+  und Kantine. Die Probezeit dauert sechs Monate. Bitte schicken Sie Ihre Bewerbung
+  mit Anschreiben und Lebenslauf bis zum 30. März an unseren Personalchef, Herrn
+  Berger. Er meldet sich danach bei den ausgewählten Personen.
+questions:
+  - id: de-read-b1-job-offer.q1
+    prompt: "Wie viele Tage Homeoffice bietet die Firma an?"
+    options:
+      - "Zwei Tage pro Woche"
+      - "Keinen Tag"
+      - "Fünf Tage pro Woche"
+    answer: "Zwei Tage pro Woche"
+    explain: "« Gleitzeit und zwei Tage Homeoffice pro Woche »."
+  - id: de-read-b1-job-offer.q2
+    prompt: "Was muss man bis zum 30. März tun?"
+    options:
+      - "Die Probezeit beginnen"
+      - "Herrn Berger anrufen"
+      - "Seine Bewerbung schicken"
+    answer: "Seine Bewerbung schicken"
+    explain: "« Bitte schicken Sie Ihre Bewerbung mit Anschreiben und Lebenslauf bis zum 30. März »."
+  - id: de-read-b1-job-offer.q3
+    prompt: "Was macht der Personalchef danach?"
+    options:
+      - "Er schickt allen eine Absage."
+      - "Er meldet sich bei den ausgewählten Personen."
+      - "Er veröffentlicht eine neue Anzeige."
+    answer: "Er meldet sich bei den ausgewählten Personen."
+    explain: "« Er meldet sich danach bei den ausgewählten Personen »."

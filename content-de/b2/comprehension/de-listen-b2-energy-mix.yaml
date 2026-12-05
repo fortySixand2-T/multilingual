@@ -1,0 +1,58 @@
+id: de-listen-b2-energy-mix
+level: b2
+skill: listening
+title: "Eine einzige Technologie wird nicht reichen"
+time_limit_seconds: 180
+audio_ref: b2/audio/de-listen-b2-energy-mix.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Willkommen zu unserer Sendung über Energie. Bei uns ist die Ingenieurin Sophie
+  Krüger. Frau Krüger, Klimaneutralität bis 2045: Ist das realistisch? Nur wenn wir
+  aufhören zu glauben, dass eine einzige Technologie reicht. Das Windrad im Norden
+  liefert viel, die Solaranlagen im Süden ergänzen es gut, die Erdwärme wird kaum
+  genutzt. Jede erneuerbare Quelle hat ihre Grenzen. Und der Kohleausstieg? Der
+  Zeitpunkt ist politisch gesetzt, aber wirtschaftlich hängt alles an den Netzen. Ohne
+  neue Leitungen ist jeder Anstieg beim Ökostrom zur Hälfte verschenkt. Sollte man also
+  alles auf grüne Energie setzen? Nein, und das ist das größte Missverständnis. Wer
+  einen fossilen Brennstoff durch eine andere Quelle ersetzt, ohne die Nachfrage zu
+  senken, ändert wenig. Sparsamkeit ist kein Schimpfwort: Sie ist der billigste Hebel,
+  den wir haben. Und die Treibhausgase? Sie sinken, aber viel zu langsam, weil man die
+  Maßnahmen nicht umsetzen will. Die Auswirkung jeder Verzögerung ist teuer: Vorbeugen
+  kostet heute viel weniger als die Anpassung, die wir morgen bezahlen. Und der
+  Verursacher, zahlt er wirklich? Selten den wahren Preis. Solange das so ist, bleibt
+  jede Rechnung falsch.
+questions:
+  - id: de-listen-b2-energy-mix.q1
+    prompt: "Unter welcher Bedingung ist Klimaneutralität bis 2045 laut Frau Krüger realistisch?"
+    options:
+      - "Wenn man nur noch auf Windkraft setzt"
+      - "Wenn der Kohleausstieg verschoben wird"
+      - "Wenn man aufhört zu glauben, dass eine einzige Technologie reicht"
+    answer: "Wenn man aufhört zu glauben, dass eine einzige Technologie reicht"
+    explain: "« Nur wenn wir aufhören zu glauben, dass eine einzige Technologie reicht »."
+  - id: de-listen-b2-energy-mix.q2
+    prompt: "Was ist für sie das größte Missverständnis?"
+    options:
+      - "Eine Energiequelle durch eine andere zu ersetzen, ohne die Nachfrage zu senken"
+      - "Zu glauben, dass Erdwärme zu teuer ist"
+      - "Zu glauben, dass die Treibhausgase steigen"
+    answer: "Eine Energiequelle durch eine andere zu ersetzen, ohne die Nachfrage zu senken"
+    explain: "« Wer einen fossilen Brennstoff durch eine andere Quelle ersetzt, ohne die Nachfrage zu senken, ändert wenig »."
+  - id: de-listen-b2-energy-mix.q3
+    prompt: "Wie stellt sie die Sparsamkeit dar?"
+    options:
+      - "Als Verzicht, den niemand akzeptiert"
+      - "Als billigsten Hebel, den wir haben"
+      - "Als Aufgabe der Industrie allein"
+    answer: "Als billigsten Hebel, den wir haben"
+    explain: "« Sparsamkeit ist kein Schimpfwort: Sie ist der billigste Hebel, den wir haben »."
+  - id: de-listen-b2-energy-mix.q4
+    prompt: "Was sagt sie über den Verursacher?"
+    options:
+      - "Er zahlt selten den wahren Preis"
+      - "Er zahlt schon heute zu viel"
+      - "Er ist für das Klima nicht verantwortlich"
+    answer: "Er zahlt selten den wahren Preis"
+    explain: "« Und der Verursacher, zahlt er wirklich? Selten den wahren Preis »."

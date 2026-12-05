@@ -1,0 +1,42 @@
+id: de-read-a2-complaint
+level: a2
+skill: reading
+title: "Ein Beschwerdebrief"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Sehr geehrte Damen und Herren,
+  letzte Woche habe ich in Ihrem Geschäft einen Computer gekauft. Zu Hause habe ich
+  gesehen, dass der Bildschirm kaputt ist und die Tastatur nicht funktioniert. Auch die
+  Maus geht nicht. Ich kann nicht einmal mein Passwort eingeben. So kann ich keine Datei
+  öffnen, keine E-Mail schreiben und keine App herunterladen. Ich bin ziemlich wütend!
+  Auf Ihrer Webseite steht, dass man einen Computer in 14 Tagen zurückgeben kann. Ich
+  möchte ihn also zurückbringen und mein Geld zurückbekommen. Den Kassenbon schicke ich
+  mit. Ich warte auf Ihre Antwort.
+  Mit freundlichen Grüßen
+  Klara Schmidt
+questions:
+  - id: de-read-a2-complaint.q1
+    prompt: "Was hat Klara gekauft?"
+    options:
+      - "Ein Handy"
+      - "Einen Bildschirm"
+      - "Einen Computer"
+    answer: "Einen Computer"
+    explain: "« letzte Woche habe ich in Ihrem Geschäft einen Computer gekauft »"
+  - id: de-read-a2-complaint.q2
+    prompt: "Was ist das Problem?"
+    options:
+      - "Der Bildschirm ist kaputt und die Tastatur funktioniert nicht."
+      - "Der Computer ist zu teuer."
+      - "Das Geschäft hat keine Webseite."
+    answer: "Der Bildschirm ist kaputt und die Tastatur funktioniert nicht."
+    explain: "« der Bildschirm kaputt ist und die Tastatur nicht funktioniert »"
+  - id: de-read-a2-complaint.q3
+    prompt: "Was möchte Klara?"
+    options:
+      - "Einen neuen Bildschirm"
+      - "Den Computer zurückbringen und ihr Geld zurückbekommen"
+      - "Ein neues Passwort"
+    answer: "Den Computer zurückbringen und ihr Geld zurückbekommen"
+    explain: "« Ich möchte ihn also zurückbringen und mein Geld zurückbekommen. »"

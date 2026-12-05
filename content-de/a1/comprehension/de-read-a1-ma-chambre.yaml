@@ -1,0 +1,37 @@
+id: de-read-a1-ma-chambre
+level: a1
+skill: reading
+title: "Mein Zimmer"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  In meinem Zimmer gibt es ein Bett und einen Stuhl. Neben dem Bett steht eine kleine
+  Lampe. Meine Kleider sind im Kleiderschrank. Meine Socken liegen in der Schublade.
+  Meine Bücher stehen auf dem Regal. Auf dem Boden liegt ein blauer Teppich, und am
+  Fenster hängt ein weißer Vorhang. Der Spiegel ist hinter der Tür. Der Schrank im
+  Flur ist klein. Ich lese gern auf dem Balkon.
+questions:
+  - id: de-read-a1-ma-chambre.q1
+    prompt: "Wo sind die Kleider?"
+    options:
+      - "In der Schublade"
+      - "Auf dem Regal"
+      - "Im Kleiderschrank"
+    answer: "Im Kleiderschrank"
+    explain: "« Meine Kleider sind im Kleiderschrank. »"
+  - id: de-read-a1-ma-chambre.q2
+    prompt: "Was hängt am Fenster?"
+    options:
+      - "Ein Spiegel"
+      - "Ein weißer Vorhang"
+      - "Eine Lampe"
+    answer: "Ein weißer Vorhang"
+    explain: "« am Fenster hängt ein weißer Vorhang »."
+  - id: de-read-a1-ma-chambre.q3
+    prompt: "Wo liest die Person gern?"
+    options:
+      - "Auf dem Balkon"
+      - "Im Flur"
+      - "Im Bett"
+    answer: "Auf dem Balkon"
+    explain: "« Ich lese gern auf dem Balkon. »"

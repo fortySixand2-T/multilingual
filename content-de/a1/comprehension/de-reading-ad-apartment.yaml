@@ -1,0 +1,36 @@
+id: de-read-ad-apartment
+level: a1
+skill: reading
+title: "Eine Anzeige: Wohnung zu vermieten"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  ZU VERMIETEN
+  Schöne 2-Zimmer-Wohnung im Zentrum. 45 m². Küche mit Kühlschrank und Herd.
+  Nah am Bahnhof und an den Geschäften. 750 € im Monat.
+  Frei ab 1. September. Sie können uns gern anrufen: 0151 2345 6789.
+questions:
+  - id: de-read-ad-apartment.q1
+    prompt: "Wie viel kostet die Wohnung im Monat?"
+    options:
+      - "750 €"
+      - "450 €"
+      - "75 €"
+    answer: "750 €"
+    explain: "« 750 € im Monat »."
+  - id: de-read-ad-apartment.q2
+    prompt: "Wo ist die Wohnung?"
+    options:
+      - "Am Flughafen"
+      - "Im Zentrum"
+      - "Auf dem Land"
+    answer: "Im Zentrum"
+    explain: "« Schöne 2-Zimmer-Wohnung im Zentrum. »"
+  - id: de-read-ad-apartment.q3
+    prompt: "Ab wann ist die Wohnung frei?"
+    options:
+      - "Ab 1. Dezember"
+      - "Ab 1. September"
+      - "Ab heute"
+    answer: "Ab 1. September"
+    explain: "« Frei ab 1. September. »"

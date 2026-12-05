@@ -1,0 +1,47 @@
+id: de-listen-a1-au-musee
+level: a1
+skill: listening
+title: "Im Museum"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-a1-au-musee.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Willst du die Ausstellung sehen? Ja! Ich möchte die Fotos sehen. Kannst du Marie anrufen?
+  Marie gibt ihre Karte ihrem Bruder. Kennst du diesen Maler? Nein. Ich kann nicht alle Leute
+  kennen! Moment, ich halte deine Tasche. Bist du zum ersten Mal hier? Ja. Und du? Ich komme
+  oft, manchmal jeden Sonntag. Am Sonntag ist der Eintritt kostenlos.
+questions:
+  - id: de-listen-a1-au-musee.q1
+    prompt: "Was möchte die Person sehen?"
+    options:
+      - "Die Fotos"
+      - "Den Maler"
+      - "Die Tasche"
+    answer: "Die Fotos"
+    explain: "« Ich möchte die Fotos sehen. »"
+  - id: de-listen-a1-au-musee.q2
+    prompt: "Wem gibt Marie ihre Karte?"
+    options:
+      - "Ihrem Bruder"
+      - "Ihrer Mutter"
+      - "Dem Maler"
+    answer: "Ihrem Bruder"
+    explain: "« Marie gibt ihre Karte ihrem Bruder. »"
+  - id: de-listen-a1-au-musee.q3
+    prompt: "Kennt die Person den Maler?"
+    options:
+      - "Nein"
+      - "Ja"
+      - "Ein bisschen"
+    answer: "Nein"
+    explain: "« Nein. Ich kann nicht alle Leute kennen! »"
+  - id: de-listen-a1-au-musee.q4
+    prompt: "Wann ist der Eintritt kostenlos?"
+    options:
+      - "Am Sonntag"
+      - "Am Montag"
+      - "Jeden Tag"
+    answer: "Am Sonntag"
+    explain: "« Am Sonntag ist der Eintritt kostenlos. »"

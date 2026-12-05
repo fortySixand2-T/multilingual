@@ -1,0 +1,67 @@
+id: de-read-b1-gig-economy
+level: b1
+skill: reading
+title: "Jobs über Plattformen"
+time_limit_seconds: 330
+pass_threshold: 0.6
+passage: |
+  Essen ausliefern, Wohnungen putzen, Texte übersetzen: Immer mehr Menschen finden
+  ihre Aufträge über eine App. Sie arbeiten als Freiberufler, ohne Chef und ohne
+  Hierarchie, und entscheiden selbst, wann und wie viel sie arbeiten. Für Studenten
+  oder für Menschen, die etwas dazuverdienen möchten, klingt das ideal.
+
+  Die Wirklichkeit ist komplizierter. Die Einnahmen sind unregelmäßig: In einer
+  guten Woche verdient man viel, in der nächsten fast nichts. So ist es schwer, ein
+  Budget zu planen. Außerdem muss jeder selbst seinen Beitrag zur Krankenkasse
+  bezahlen und selbst für die Rente sparen. Wer krank wird, hat keinen Lohn.
+  Arbeitslosengeld bekommt man meistens auch nicht.
+
+  Viele beschweren sich über die Plattformen: Diese legen die Preise fest und
+  bewerten jeden Auftrag. Wer zu viele schlechte Bewertungen hat, bekommt keine
+  Aufträge mehr – eine Entlassung ohne Kündigung, sagen manche. Die Gewerkschaften
+  fordern deshalb einen klaren Status und mehr soziale Sicherheit.
+
+  Die Unternehmen antworten, dass ihre Fahrer und Helfer die Freiheit schätzen.
+  Beide Seiten haben gute Argumente. Die Frage ist, ob man die Freiheit behalten und
+  trotzdem den Schutz verbessern kann.
+questions:
+  - id: de-read-b1-gig-economy.q1
+    prompt: "Welcher Titel fasst den Text am besten zusammen?"
+    options:
+      - "Frei arbeiten, aber ohne Sicherheit"
+      - "Die Apps machen alle reich"
+      - "Das Ende der Freiberufler"
+    answer: "Frei arbeiten, aber ohne Sicherheit"
+    explain: "Der Text zeigt die Freiheit dieser Arbeit, aber auch den fehlenden Schutz: keine Rente, kein Lohn bei Krankheit."
+  - id: de-read-b1-gig-economy.q2
+    prompt: "Was sagt der Text über die Einnahmen dieser Menschen?"
+    options:
+      - "Sie sind höher als in einem normalen Job."
+      - "Sie sind unregelmäßig, deshalb ist ein Budget schwer zu planen."
+      - "Sie sind jeden Monat gleich."
+    answer: "Sie sind unregelmäßig, deshalb ist ein Budget schwer zu planen."
+    explain: "« Die Einnahmen sind unregelmäßig » … « So ist es schwer, ein Budget zu planen »."
+  - id: de-read-b1-gig-economy.q3
+    prompt: "Warum beschweren sich viele über die Plattformen?"
+    options:
+      - "Weil die Apps zu kompliziert sind"
+      - "Weil sie zu wenige Kunden haben"
+      - "Weil die Plattformen die Preise festlegen und jeden Auftrag bewerten"
+    answer: "Weil die Plattformen die Preise festlegen und jeden Auftrag bewerten"
+    explain: "« Diese legen die Preise fest und bewerten jeden Auftrag »."
+  - id: de-read-b1-gig-economy.q4
+    prompt: "Was fordern die Gewerkschaften?"
+    options:
+      - "Einen klaren Status und mehr soziale Sicherheit"
+      - "Das Verbot der Plattformen"
+      - "Höhere Preise für die Kunden"
+    answer: "Einen klaren Status und mehr soziale Sicherheit"
+    explain: "« Die Gewerkschaften fordern deshalb einen klaren Status und mehr soziale Sicherheit »."
+  - id: de-read-b1-gig-economy.q5
+    prompt: "Welche Position hat der Autor?"
+    options:
+      - "Er ist klar gegen diese Arbeit."
+      - "Er findet diese Arbeit perfekt."
+      - "Er zeigt Vorteile und Grenzen, ohne sich zu entscheiden."
+    answer: "Er zeigt Vorteile und Grenzen, ohne sich zu entscheiden."
+    explain: "« Beide Seiten haben gute Argumente »: Der Autor stellt die Frage, ohne sie zu beantworten."

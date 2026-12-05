@@ -1,0 +1,63 @@
+id: de-greetings-03
+title: "Greetings — review"
+grammar_point: "formal vs informal"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_willkommen, de_gute_nacht, de_bis_morgen, de_es_tut_mir_leid, de_tschuess, de_herr, de_dame, de_vielen_dank]
+pass_threshold: 8.0
+exercises:
+  - id: de-greetings-03.e1
+    type: mcq
+    prompt: "A formal greeting in the evening?"
+    options: ["Guten Abend", "Tschüss", "Hallo"]
+    answer: "Guten Abend"
+    explain: "‘Guten Abend’ = good evening; ‘Tschüss’ is a casual goodbye."
+
+  - id: de-greetings-03.e2
+    type: translate
+    prompt: "Translate: “hello” (formal)"
+    answer: "Guten Tag"
+    accept: ["Tag"]
+
+  - id: de-greetings-03.e3
+    type: word_bank
+    prompt: "Build: “Hi, how's it going?”"
+    tokens: ["Hallo", "wie", "geht's", "Abend"]
+    answer: ["Hallo", "wie", "geht's"]
+
+  - id: de-greetings-03.e4
+    type: match_pairs
+    pairs:
+      - ["Guten Tag", "hello, good day (formal)"]
+      - ["Hallo", "hi, hello"]
+      - ["Auf Wiedersehen", "goodbye (formal)"]
+
+  - id: de-greetings-03.e5
+    type: mcq
+    prompt: "“___, ich bin Anna.” (meeting someone)"
+    options: ["Freut mich", "Danke", "Nein"]
+    answer: "Freut mich"
+    explain: "‘Freut mich’ = pleased to meet you."
+
+  - id: de-greetings-03.e6
+    type: match_pairs
+    pairs:
+      - ["Willkommen", "welcome"]
+      - ["Gute Nacht", "good night"]
+      - ["Bis morgen", "see you tomorrow"]
+      - ["Es tut mir leid", "I'm sorry"]
+
+  - id: de-greetings-03.e7
+    type: match_pairs
+    pairs:
+      - ["Tschüss", "bye (casual)"]
+      - ["der Herr", "gentleman; Mr (Herr Weber)"]
+      - ["die Dame", "lady"]
+      - ["Vielen Dank", "thank you very much"]
+
+  - id: de-greetings-03.e8
+    type: mcq
+    prompt: "“Entschuldigung, ___ Müller, wie spät ist es?” (polite, to a man)"
+    options: ["Herr", "Hallo", "Tschüss"]
+    answer: "Herr"
+    explain: "Herr + surname = Mr; Frau + surname = Mrs / Ms."

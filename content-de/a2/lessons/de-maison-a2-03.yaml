@@ -1,0 +1,55 @@
+id: de-maison-a2-03
+title: "The home — review"
+grammar_point: "describing where you live: Ich wohne im dritten Stock"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_kueche, de_treppe, de_dach, de_wand, de_schluessel, de_bett, de_sofa, de_stockwerk]
+pass_threshold: 8.0
+exercises:
+  - id: de-maison-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["die Küche", "kitchen"]
+      - ["die Treppe", "stairs"]
+      - ["das Dach", "roof"]
+      - ["die Wand", "wall"]
+
+  - id: de-maison-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["der Schlüssel", "key"]
+      - ["das Bett", "bed"]
+      - ["das Sofa", "sofa"]
+      - ["das Stockwerk", "floor, storey"]
+
+  - id: de-maison-a2-03.e3
+    type: mcq
+    prompt: "“Wo ist mein ___? Ich kann die Tür nicht öffnen!”"
+    options: ["Schlüssel", "Dach", "Sofa"]
+    answer: "Schlüssel"
+    explain: "der Schlüssel = the key."
+
+  - id: de-maison-a2-03.e4
+    type: mcq
+    prompt: "“Wir wohnen im zweiten ___.”"
+    options: ["Stockwerk", "Treppe", "Wand"]
+    answer: "Stockwerk"
+    explain: "das Stockwerk = the floor, storey: im zweiten Stockwerk."
+
+  - id: de-maison-a2-03.e5
+    type: translate
+    prompt: "Translate: “the kitchen”"
+    answer: "die Küche"
+    accept: ["Küche"]
+
+  - id: de-maison-a2-03.e6
+    type: word_bank
+    prompt: "Build: “I go up the stairs.”"
+    tokens: ["Ich", "gehe", "die", "Treppe", "hoch", "runter", "der"]
+    answer: ["Ich", "gehe", "die", "Treppe", "hoch"]
+
+  - id: de-maison-a2-03.e7
+    type: word_bank
+    prompt: "Build: “The bed is in the bedroom.”"
+    tokens: ["Das", "Bett", "steht", "im", "Schlafzimmer", "in", "Der"]
+    answer: ["Das", "Bett", "steht", "im", "Schlafzimmer"]

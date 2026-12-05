@@ -1,0 +1,11 @@
+id: de-write-a-shopping
+level: a1
+section: A
+title: "Ein Einkaufszettel"
+min_words: 40
+max_words: 100
+prompt: |
+  Sie können heute nicht ins Geschäft gehen. Schreiben Sie Ihrem Mitbewohner
+  oder Ihrer Mitbewohnerin eine Nachricht: Bitten Sie ihn oder sie, drei oder
+  vier Dinge zu kaufen, sagen Sie, wie viel Geld Sie dalassen, und bedanken Sie sich.
+target_vocab: [de_geschaeft, de_kaufen, de_brot, de_kaese, de_preis, de_geld]

@@ -1,0 +1,72 @@
+id: de-societe-b2-04
+title: "Inclusion & exclusion"
+grammar_point: "nominalisation: ausgrenzen → die Ausgrenzung, stigmatisieren → die Stigmatisierung"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_zusammenhalt, de_miteinander, de_inklusion, de_ausgrenzung, de_marginalisierung, de_obdachlosigkeit, de_lebensmittelausgabe, de_ehrenamt, de_gemeinnuetziger_verein, de_soziales_netz, de_sozialhilfe, de_bezahlbarer_wohnraum, de_generationenkonflikt, de_individualismus, de_konsumgesellschaft, de_stigmatisierung, de_vorurteil]
+pass_threshold: 8.0
+exercises:
+  - id: de-societe-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["das Miteinander", "living together, togetherness"]
+      - ["die Inklusion", "inclusion"]
+      - ["die Marginalisierung", "marginalisation"]
+      - ["die Obdachlosigkeit", "homelessness"]
+      - ["die Lebensmittelausgabe", "food bank (distribution point)"]
+
+  - id: de-societe-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["der gemeinnützige Verein", "community (non-profit) organisation"]
+      - ["das soziale Netz", "social safety net"]
+      - ["der bezahlbare Wohnraum", "affordable housing"]
+      - ["der Generationenkonflikt", "generation gap"]
+      - ["der Individualismus", "individualism"]
+
+  - id: de-societe-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Konsumgesellschaft", "consumer society, consumerism"]
+      - ["das Vorurteil", "prejudice"]
+      - ["der Zusammenhalt", "(social) cohesion"]
+      - ["die Ausgrenzung", "exclusion"]
+      - ["das Ehrenamt", "volunteering, voluntary post"]
+
+  - id: de-societe-b2-04.e4
+    type: mcq
+    prompt: "Which noun comes from the verb „ausgrenzen“ (to exclude)?"
+    options: ["die Ausgrenzung", "die Ausgrenzheit", "der Ausgrenz"]
+    answer: "die Ausgrenzung"
+    explain: "Verb stem + -ung gives a feminine noun: ausgrenzen → die Ausgrenzung."
+
+  - id: de-societe-b2-04.e5
+    type: mcq
+    prompt: "“Die ___ von Obdachlosen muss aufhören.” (the stigmatisation of homeless people)"
+    options: ["Stigmatisierung", "Stigmatisieren", "Stigmatik"]
+    answer: "Stigmatisierung"
+    explain: "Verbs in -ieren form nouns in -ierung: stigmatisieren → die Stigmatisierung."
+
+  - id: de-societe-b2-04.e6
+    type: word_bank
+    prompt: "Build: “Volunteering strengthens cohesion.”"
+    tokens: ["Das", "Ehrenamt", "stärkt", "den", "Zusammenhalt", "der", "stärken"]
+    answer: ["Das", "Ehrenamt", "stärkt", "den", "Zusammenhalt"]
+
+  - id: de-societe-b2-04.e7
+    type: translate
+    prompt: "Translate: “Affordable housing is lacking.”"
+    answer: "Es fehlt bezahlbarer Wohnraum."
+    accept: ["Bezahlbarer Wohnraum fehlt."]
+
+  - id: de-societe-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/sozialhilfe-de.mp3
+    answer: "Sozialhilfe"
+    prompt: "Type the word you hear."
+
+  - id: de-societe-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["die Sozialhilfe", "welfare, social assistance"]
+      - ["die Stigmatisierung", "stigmatisation"]

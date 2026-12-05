@@ -1,0 +1,143 @@
+- id: de_wohlbefinden
+  de: "das Wohlbefinden"
+  ipa: das ˈvoːlbəfɪndən
+  en: "well-being"
+  gender: n
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_gleichgewicht
+  de: "das Gleichgewicht"
+  ipa: das ˈglaɪçgəvɪçt
+  en: "balance"
+  gender: n
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_ernaehrung
+  de: "die Ernährung"
+  ipa: diː ɛɐˈnɛːʁʊŋ
+  en: "diet, nutrition"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_schlaf
+  de: "der Schlaf"
+  ipa: deːɐ ʃlaːf
+  en: "sleep"
+  gender: m
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_stress
+  de: "der Stress"
+  ipa: deːɐ ʃtʁɛs
+  en: "stress"
+  gender: m
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_entspannung
+  de: "die Entspannung"
+  ipa: diː ɛntˈʃpanʊŋ
+  en: "relaxation"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_energie
+  de: "die Energie"
+  ipa: diː eneʁˈgiː
+  en: "energy"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_auszeit
+  de: "die Auszeit"
+  ipa: diː ˈaʊstsaɪt
+  en: "break, time out"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_anstrengung
+  de: "die Anstrengung"
+  ipa: diː ˈanʃtʁɛŋʊŋ
+  en: "effort"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_wille
+  de: "der Wille"
+  ipa: deːɐ ˈvɪlə
+  en: "will, willpower"
+  gender: m
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_fitness
+  de: "die Fitness"
+  ipa: diː ˈfɪtnɛs
+  en: "fitness, being in shape"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_vorbeugung
+  de: "die Vorbeugung"
+  ipa: diː ˈfoːɐbɔʏgʊŋ
+  en: "prevention"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_selbstverwirklichung
+  de: "die Selbstverwirklichung"
+  ipa: diː ˈzɛlpstfɛɐvɪʁklɪçʊŋ
+  en: "self-fulfilment"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_bewegung
+  de: "die Bewegung"
+  ipa: diː bəˈveːgʊŋ
+  en: "exercise, movement"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_ueberlastung
+  de: "die Überlastung"
+  ipa: diː yːbɐˈlastʊŋ
+  en: "overwork, overload"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_hygiene
+  de: "die Hygiene"
+  ipa: diː hyˈgieːnə
+  en: "hygiene"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_vitalitaet
+  de: "die Vitalität"
+  ipa: diː vitaliˈtɛːt
+  en: "vitality"
+  gender: f
+  pos: noun
+  tags: ["lifestyle"]
+
+- id: de_bewegungsmangel
+  de: "der Bewegungsmangel"
+  ipa: deːɐ bəˈveːgʊŋsmaŋəl
+  en: "lack of exercise"
+  gender: m
+  pos: noun
+  tags: ["lifestyle"]

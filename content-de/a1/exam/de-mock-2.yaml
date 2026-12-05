@@ -1,0 +1,19 @@
+id: de-mock-2
+level: a1
+title: "Übungsprüfung — A1 (2)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-email-invite]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-announcement]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-a-email-resa, de-write-b-city-country]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Sie reservieren einen Tisch im Restaurant. Spielen Sie das Gespräch mit dem Kellner."
+      - "Beschreiben Sie Ihren normalen Tag: den Morgen, den Nachmittag und den Abend."

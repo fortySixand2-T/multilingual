@@ -1,0 +1,39 @@
+id: de-conseils-b1-02
+title: "Weighing the risks"
+grammar_point: "wenn-clauses with Konjunktiv II: Wenn ich Sie wäre, würde ich …"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_wahl, de_folge, de_risiko, de_vorsicht]
+pass_threshold: 8.0
+exercises:
+  - id: de-conseils-b1-02.e1
+    type: mcq
+    prompt: "“Wenn ich Sie ___, würde ich das Risiko nicht eingehen.”"
+    options: ["wäre", "bin", "war"]
+    answer: "wäre"
+    explain: "wäre, the Konjunktiv II of sein, marks a hypothetical situation."
+
+  - id: de-conseils-b1-02.e2
+    type: translate
+    prompt: "Translate: “That would have serious consequences.”"
+    answer: "Das hätte ernste Folgen."
+    accept: ["Das würde ernste Folgen haben.", "Das hätte schwere Folgen."]
+
+  - id: de-conseils-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/vorsicht-de.mp3
+    answer: "Vorsicht"
+    prompt: "Type the word you hear."
+
+  - id: de-conseils-b1-02.e4
+    type: word_bank
+    prompt: "Build: “You have the choice.”"
+    tokens: ["Sie", "haben", "die", "Wahl", "der", "Wahlen"]
+    answer: ["Sie", "haben", "die", "Wahl"]
+
+  - id: de-conseils-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Wahl", "choice"]
+      - ["die Folge", "consequence"]
+      - ["das Risiko", "risk"]

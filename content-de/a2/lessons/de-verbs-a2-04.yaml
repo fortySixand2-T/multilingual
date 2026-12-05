@@ -1,0 +1,54 @@
+id: de-verbs-a2-04
+title: "Moving and handling"
+grammar_point: "the imperative: Setzen Sie sich! Biegen Sie links ab! Berühr das nicht!"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [de_sich_setzen, de_sich_bewegen, de_schieben, de_beruehren, de_abbiegen, de_verstecken, de_servieren, de_weitermachen, de_wiederfinden, de_treffen]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbs-a2-04.e1
+    type: match_pairs
+    pairs:
+      - ["sich setzen", "to sit down"]
+      - ["sich bewegen", "to move"]
+      - ["schieben", "to push"]
+      - ["berühren", "to touch"]
+
+  - id: de-verbs-a2-04.e2
+    type: match_pairs
+    pairs:
+      - ["abbiegen", "to turn (left, right)"]
+      - ["verstecken", "to hide"]
+      - ["servieren", "to serve"]
+
+  - id: de-verbs-a2-04.e3
+    type: match_pairs
+    pairs:
+      - ["weitermachen", "to carry on"]
+      - ["wiederfinden", "to find again"]
+      - ["treffen", "to meet"]
+
+  - id: de-verbs-a2-04.e4
+    type: mcq
+    prompt: "“Bitte ___ Sie sich!” (Sit down!)"
+    options: ["setzen", "setzt", "setze"]
+    answer: "setzen"
+    explain: "Sie-imperative: Setzen Sie sich!"
+
+  - id: de-verbs-a2-04.e5
+    type: mcq
+    prompt: "“An der Ampel ___ Sie links ab.”"
+    options: ["biegen", "biegt", "bieg"]
+    answer: "biegen"
+    explain: "abbiegen is separable: Biegen Sie links ab."
+
+  - id: de-verbs-a2-04.e6
+    type: word_bank
+    prompt: "Build: “Don't touch the picture!” (to a friend)"
+    tokens: ["Berühr", "das", "Bild", "nicht", "kein", "Berühren"]
+    answer: ["Berühr", "das", "Bild", "nicht"]
+
+  - id: de-verbs-a2-04.e7
+    type: translate
+    prompt: "Translate: “to hide”"
+    answer: "verstecken"

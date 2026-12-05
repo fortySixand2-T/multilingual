@@ -1,0 +1,57 @@
+id: de-listen-b1-bank-advisor
+level: b1
+skill: listening
+title: "Ein Termin bei der Bank"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-bank-advisor.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Guten Tag, schön, dass Sie heute in die Filiale gekommen sind. Ich habe mir Ihre
+  Kontoauszüge angesehen. Ihr Einkommen ist regelmäßig, aber Ihre Ausgaben steigen
+  jeden Monat ein bisschen. Am Monatsende ist Ihr Kontostand sehr niedrig, und Sie
+  nutzen oft den Dispokredit. Das ist teuer. Um den Dispokredit zu vermeiden, rate ich
+  Ihnen, ein Sparkonto zu eröffnen. Mit einer Banküberweisung per Dauerauftrag gehen
+  jeden Monat hundert Euro auf dieses Konto. Die Miete zahlen Sie schon per
+  Lastschrift, das ist gut. Und mit unserem neuen Kontomodell zahlen Sie keine
+  Kontoführungsgebühr mehr. Sie möchten ein Auto kaufen? Ein kleiner Kredit ist
+  möglich, genauer gesagt ein Ratenkredit, mit einer Rückzahlung in drei Jahren. Der
+  Zinssatz liegt bei fünf Prozent, die Rate wäre etwa zweihundert Euro im Monat. Ihre
+  Kreditwürdigkeit ist gut. Ein Darlehen für eine eigene Wohnung wäre heute aber noch
+  zu früh. Ein größerer Kreditrahmen auf dem Girokonto ist auch möglich, aber das
+  empfehle ich Ihnen nicht: Die Zinsen sind viel höher, und so beginnt oft die
+  Verschuldung. Später können Sie über eine Geldanlage nachdenken, zum Beispiel einen
+  Fonds. Unser Anlageberater erklärt Ihnen gern die Details. Aber jede Anlage hat ein
+  Risiko: Auch große Firmen gehen manchmal in die Insolvenz. Wenn Sie einmal einen
+  Nachlass erben, lesen Sie das Testament genau; bei Fragen hilft ein Notar. Wenn Sie
+  ins Ausland reisen, tauschen Sie die Währung lieber vorher bei uns. Und vergessen
+  Sie die Steuererklärung nicht: Viele Menschen bekommen eine Steuerrückzahlung, weil
+  sie zu viel Einkommensteuer bezahlt haben. Machen Sie sich ein Budget, denken Sie in
+  Ruhe nach und rufen Sie mich an, bevor Sie sich entscheiden. Ihre Ersparnisse
+  wachsen nur mit Geduld.
+questions:
+  - id: de-listen-b1-bank-advisor.q1
+    prompt: "Was zeigen die Kontoauszüge des Kunden?"
+    options:
+      - "Sein Einkommen sinkt jeden Monat"
+      - "Seine Ausgaben steigen jeden Monat"
+      - "Er hat gar kein Geld mehr"
+    answer: "Seine Ausgaben steigen jeden Monat"
+    explain: "« Ihr Einkommen ist regelmäßig, aber Ihre Ausgaben steigen jeden Monat ein bisschen »."
+  - id: de-listen-b1-bank-advisor.q2
+    prompt: "Was rät der Berater, um den Dispokredit zu vermeiden?"
+    options:
+      - "Mehr Geld auszugeben"
+      - "Das Konto zu schließen"
+      - "Ein Sparkonto zu eröffnen"
+    answer: "Ein Sparkonto zu eröffnen"
+    explain: "« Um den Dispokredit zu vermeiden, rate ich Ihnen, ein Sparkonto zu eröffnen »."
+  - id: de-listen-b1-bank-advisor.q3
+    prompt: "In welcher Zeit würde der Ratenkredit zurückgezahlt?"
+    options:
+      - "In drei Jahren"
+      - "In sechs Monaten"
+      - "In zehn Jahren"
+    answer: "In drei Jahren"
+    explain: "« mit einer Rückzahlung in drei Jahren »."

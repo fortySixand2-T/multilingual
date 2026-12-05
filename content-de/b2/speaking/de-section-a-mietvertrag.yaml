@@ -1,0 +1,24 @@
+id: de-speak-b2-a-mietvertrag
+level: b2
+section: A
+title: "Die Bedingungen eines Mietvertrags verhandeln"
+prompt: |
+  Ihr befristeter Mietvertrag läuft bald aus, und Sie möchten ihn verlängern. Rufen
+  Sie die Hausverwaltung an, besprechen Sie die Bedingungen und holen Sie sich
+  verbindliche Zusagen.
+points:
+  - "was Sache des Vermieters und was Sache des Mieters ist"
+  - "welche Renovierungs- oder Reparaturarbeiten anstehen"
+  - "die geplante Mieterhöhung und womit sie begründet wird"
+  - "welche Fristen zu beachten sind"
+openers:
+  - de: "Hausverwaltung Becker, guten Tag. Sie rufen wegen der Verlängerung Ihres Mietvertrags an?"
+    en: "Becker property management, good day. Are you calling about extending your lease?"
+  - de: "Guten Tag, Mietverwaltung, Sie sprechen mit Frau Krüger. Ihr Mietvertrag läuft bald aus, richtig?"
+    en: "Good day, lettings management, you're speaking to Ms Krüger. Your lease is ending soon, is that right?"
+  - de: "Guten Tag. Ich sage es Ihnen gleich: Die Mieten im Viertel sind dieses Jahr stark gestiegen. Was möchten Sie besprechen?"
+    en: "Good day. I'll tell you right away: rents in the area have gone up a lot this year. What would you like to discuss?"
+  - de: "Hausverwaltung, ich höre. Sie wohnen in dem Haus in der Goethestraße, nicht wahr?"
+    en: "Property management, I'm listening. You live in the building on Goethestraße, don't you?"
+  - de: "Guten Abend. Ich habe Ihre Nachricht wegen des Mietvertrags bekommen. Über welche Bedingungen möchten Sie sprechen?"
+    en: "Good evening. I got your message about the lease. Which terms would you like to talk about?"

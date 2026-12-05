@@ -1,0 +1,38 @@
+id: de-read-a2-faire-sa-valise
+level: a2
+skill: reading
+title: "Den Koffer packen"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Für die Reise packe ich ein Hemd, eine Hose und eine Jacke in meinen Koffer. Meine
+  Frau nimmt ein Kleid und einen Rock mit. Im Winter muss man warme Kleidung tragen:
+  einen Pullover, einen Mantel, eine Mütze, einen Schal und Handschuhe. Im Sommer
+  reichen ein Hut, leichte Socken und bequeme Schuhe. Zur Hochzeit trägt mein Bruder
+  eine Krawatte und einen schwarzen Gürtel. Und welche Farbe hat seine Krawatte? Blau,
+  natürlich!
+questions:
+  - id: de-read-a2-faire-sa-valise.q1
+    prompt: "Was nimmt die Frau mit?"
+    options:
+      - "Ein Hemd und eine Hose"
+      - "Ein Kleid und einen Rock"
+      - "Einen Mantel und einen Schal"
+    answer: "Ein Kleid und einen Rock"
+    explain: "« Meine Frau nimmt ein Kleid und einen Rock mit. »"
+  - id: de-read-a2-faire-sa-valise.q2
+    prompt: "Was braucht man im Sommer?"
+    options:
+      - "Einen Hut, leichte Socken und bequeme Schuhe"
+      - "Einen Pullover und Handschuhe"
+      - "Eine Mütze und einen Schal"
+    answer: "Einen Hut, leichte Socken und bequeme Schuhe"
+    explain: "« Im Sommer reichen ein Hut, leichte Socken und bequeme Schuhe. »"
+  - id: de-read-a2-faire-sa-valise.q3
+    prompt: "Welche Farbe hat die Krawatte des Bruders?"
+    options:
+      - "Schwarz"
+      - "Rot"
+      - "Blau"
+    answer: "Blau"
+    explain: "« Und welche Farbe hat seine Krawatte? Blau, natürlich! »"

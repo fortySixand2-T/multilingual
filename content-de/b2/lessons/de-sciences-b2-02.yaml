@@ -1,0 +1,39 @@
+id: de-sciences-b2-02
+title: "Privacy & concession"
+grammar_point: "concession: zwar … aber, obwohl"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [de_cybersicherheit, de_privatsphaere, de_ethik, de_automatisierung, de_software, de_nutzer]
+pass_threshold: 8.0
+exercises:
+  - id: de-sciences-b2-02.e1
+    type: mcq
+    prompt: "“Die Software ist ___ praktisch, aber sie gefährdet die Privatsphäre.”"
+    options: ["zwar", "obwohl", "trotz"]
+    answer: "zwar"
+    explain: "zwar … aber = admittedly … but: zwar sits in the first clause, aber opens the second."
+
+  - id: de-sciences-b2-02.e2
+    type: translate
+    prompt: "Translate: “Although automation saves time, it raises ethical questions.”"
+    answer: "Obwohl die Automatisierung Zeit spart, wirft sie ethische Fragen auf."
+    accept: ["Obwohl Automatisierung Zeit spart, wirft sie ethische Fragen auf."]
+
+  - id: de-sciences-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/cybersicherheit-de.mp3
+    answer: "Cybersicherheit"
+    prompt: "Type the word you hear."
+
+  - id: de-sciences-b2-02.e4
+    type: word_bank
+    prompt: "Build: “Every user protects his privacy.”"
+    tokens: ["Jeder", "Nutzer", "schützt", "seine", "Privatsphäre", "schützen", "ihre"]
+    answer: ["Jeder", "Nutzer", "schützt", "seine", "Privatsphäre"]
+
+  - id: de-sciences-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Ethik", "ethics"]
+      - ["die Cybersicherheit", "cybersecurity"]
+      - ["die Privatsphäre", "privacy"]

@@ -1,7 +1,7 @@
-"""Spanish Piper voice comparison: synthesize fixed lines with each voice, transcribe
-them back with faster-whisper `small` (the deployed STT), score word recall.
+"""Piper voice comparison: synthesize fixed lines with each voice, transcribe them
+back with faster-whisper `small` (the deployed STT), score word recall.
 
-Usage: python compare_voices.py <voices_dir> <out_dir>
+Usage: [BENCH_LANG=de] python compare_voices.py <voices_dir> <out_dir>   (default: es)
 
 Needs `piper-tts` + `faster-whisper` + `av==18.0.0` (see README.md: on macOS, set
 ESPEAK_DATA_PATH to a SHORT path to piper's bundled espeak-ng-data).
@@ -9,6 +9,7 @@ ESPEAK_DATA_PATH to a SHORT path to piper's bundled espeak-ng-data).
 
 import io
 import json
+import os
 import re
 import sys
 import time
@@ -19,7 +20,8 @@ from pathlib import Path
 from faster_whisper import WhisperModel
 from piper import PiperVoice
 
-LINES = [
+LANG = os.environ.get("BENCH_LANG", "es")
+LINES_ES = [
     "Hola, me llamo Lucía y vivo en Sevilla.",
     "¿Dónde está la estación de tren? Mañana salgo a las ocho.",
     "Quisiera un café con leche y una tostada, por favor.",
@@ -34,11 +36,27 @@ LINES = [
     "madrugada. ordenador. ayuntamiento. cumpleaños. jueves.",
     "lechuga. bolígrafo. señora. vacaciones. murciélago.",
 ]
+LINES_DE = [
+    "Hallo, ich heiße Anna und wohne in Hamburg.",
+    "Wo ist der Bahnhof? Morgen fahre ich um acht Uhr los.",
+    "Ich hätte gern einen Kaffee mit Milch und ein Brötchen, bitte.",
+    "Das Kind ist fünf Jahre alt und seine Schwester ist zwölf.",
+    "Was für ein schöner Tag! Am Wochenende gehen wir an den See.",
+    "Wenn ich gewusst hätte, dass es regnet, hätte ich den Schirm mitgenommen.",
+    "Ich empfehle Ihnen, das Zimmer rechtzeitig zu reservieren.",
+    "Obwohl die Wohnung klein ist, liegt sie sehr günstig.",
+    "Die Besprechung beginnt um halb zehn im zweiten Stock.",
+    "Seit gestern habe ich Kopfschmerzen; ich glaube, ich muss zum Arzt.",
+    # isolated "My deck" words, said one per line
+    "Feierabend. Schlüssel. Rathaus. Geburtstag. Donnerstag.",
+    "Kühlschrank. Kugelschreiber. Straße. Urlaub. Eichhörnchen.",
+]
+LINES = {"es": LINES_ES, "de": LINES_DE}[LANG]
 
 
 def words(t: str) -> list[str]:
     t = unicodedata.normalize("NFKD", t.lower())
-    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = "".join(c for c in t if not unicodedata.combining(c)).replace("ß", "ss")
     return re.findall(r"[a-z]+|\d+", t)
 
 
@@ -64,7 +82,7 @@ def main(voices_dir: Path, out: Path) -> None:
             with wave.open(io.BytesIO(data)) as w:
                 audio_s += w.getnframes() / w.getframerate()
             (out / f"{onnx.stem}-{i:02d}.wav").write_bytes(data)
-            segs, _ = stt.transcribe(io.BytesIO(data), language="es", vad_filter=True)
+            segs, _ = stt.transcribe(io.BytesIO(data), language=LANG, vad_filter=True)
             got = " ".join(s.text for s in segs).strip()
             rows.append({"line": line, "heard": got, "recall": round(recall(line, got), 3)})
         sent = [r["recall"] for r in rows[:-2]]

@@ -1,0 +1,279 @@
+- id: de_epidemie
+  de: "die Epidemie"
+  ipa: diː epideˈmiː
+  en: "epidemic"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_impfstoff
+  de: "der Impfstoff"
+  ipa: deːɐ ˈɪmpfʃtɔf
+  en: "vaccine"
+  gender: m
+  pos: noun
+  tags: ["health"]
+
+- id: de_gesundheitssystem
+  de: "das Gesundheitssystem"
+  ipa: das gəˈzʊnthaɪtszɪsteːm
+  en: "health system"
+  gender: n
+  pos: noun
+  tags: ["health"]
+
+- id: de_fettleibigkeit
+  de: "die Fettleibigkeit"
+  ipa: diː ˈfɛtlaɪbɪçkaɪt
+  en: "obesity"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_lebenserwartung
+  de: "die Lebenserwartung"
+  ipa: diː ˈleːbənsɛɐvaʁtʊŋ
+  en: "life expectancy"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_frueherkennung
+  de: "die Früherkennung"
+  ipa: diː ˈfʁyːɐɛɐkɛnʊŋ
+  en: "screening, early detection"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_pflegekraft
+  de: "die Pflegekraft"
+  ipa: diː ˈfleːgəkʁaft
+  en: "carer, nurse"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_heilmittel
+  de: "das Heilmittel"
+  ipa: das ˈhaɪlmɪtəl
+  en: "remedy"
+  gender: n
+  pos: noun
+  tags: ["health"]
+
+- id: de_heilung
+  de: "die Heilung"
+  ipa: diː ˈhaɪlʊŋ
+  en: "recovery, cure"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_symptom
+  de: "das Symptom"
+  ipa: das zʏmˈtoːm
+  en: "symptom"
+  gender: n
+  pos: noun
+  tags: ["health"]
+
+- id: de_ansteckung
+  de: "die Ansteckung"
+  ipa: diː ˈanʃtɛkʊŋ
+  en: "contagion, infection"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_ernaehrungsweise
+  de: "die Ernährungsweise"
+  ipa: diː ɛɐˈnɛːʁʊŋsvaɪzə
+  en: "diet, way of eating"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_koerperliche_betaetigung
+  de: "die körperliche Betätigung"
+  ipa: diː ˈkœʁpɐlɪçə bəˈtɛːtɪgʊŋ
+  en: "physical activity"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_alterung
+  de: "die Alterung"
+  ipa: diː ˈaltəʁʊŋ
+  en: "ageing"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_behinderung
+  de: "die Behinderung"
+  ipa: diː bəˈhɪndəʁʊŋ
+  en: "disability"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_zusatzversicherung
+  de: "die Zusatzversicherung"
+  ipa: diː ˈtsuːzatsfɛɐzɪçəʁʊŋ
+  en: "supplementary health insurance"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_sucht
+  de: "die Sucht"
+  ipa: diː zʊxt
+  en: "addiction"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_rettungsdienst
+  de: "der Rettungsdienst"
+  ipa: deːɐ ˈʁɛtʊŋsdiːnst
+  en: "emergency (ambulance) service"
+  gender: m
+  pos: noun
+  tags: ["health"]
+
+- id: de_oeffentliche_gesundheit
+  de: "die öffentliche Gesundheit"
+  ipa: diː ˈœfəntlɪçə gəˈzʊnthaɪt
+  en: "public health"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_psychische_gesundheit
+  de: "die psychische Gesundheit"
+  ipa: diː ˈpsyːçɪʃə gəˈzʊnthaɪt
+  en: "mental health"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_lockdown
+  de: "der Lockdown"
+  ipa: deːɐ ˈlɔkdaʊn
+  en: "lockdown"
+  gender: m
+  pos: noun
+  tags: ["health"]
+
+- id: de_quarantaene
+  de: "die Quarantäne"
+  ipa: diː kvaʁanˈtɛːn
+  en: "quarantine"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_virusvariante
+  de: "die Virusvariante"
+  ipa: diː ˈviːʁʊsvaʁiantə
+  en: "(virus) variant"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_immunisierung
+  de: "die Immunisierung"
+  ipa: diː ɪmuniˈziːʁʊŋ
+  en: "immunisation"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_warteliste
+  de: "die Warteliste"
+  ipa: diː ˈvaʁtəlɪstə
+  en: "waiting list"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_hausaerztliche_versorgung
+  de: "die hausärztliche Versorgung"
+  ipa: diː ˈhaʊsɛːɐtstlɪçə fɛɐˈzɔʁgʊŋ
+  en: "family-doctor care"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_haeusliche_pflege
+  de: "die häusliche Pflege"
+  ipa: diː ˈhɔʏslɪçə ˈpfleːgə
+  en: "home care"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_palliativmedizin
+  de: "die Palliativmedizin"
+  ipa: diː paliaˈtiːfmeditsiːn
+  en: "palliative care"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_sterbehilfe
+  de: "die Sterbehilfe"
+  ipa: diː ˈʃteːɐbəhɪlfə
+  en: "assisted dying"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_chronische_krankheit
+  de: "die chronische Krankheit"
+  ipa: diː ˈkʁoːnɪʃə ˈkʁaŋkhaɪt
+  en: "chronic illness"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_vorerkrankung
+  de: "die Vorerkrankung"
+  ipa: diː ˈfoːɐɛɐkʁaŋkʊŋ
+  en: "pre-existing condition"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_mangelernaehrung
+  de: "die Mangelernährung"
+  ipa: diː ˈmaŋəlɛɐnɛːʁʊŋ
+  en: "malnutrition"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_drogensucht
+  de: "die Drogensucht"
+  ipa: diː ˈdʁoːgənzʊxt
+  en: "drug addiction"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_ueberdosis
+  de: "die Überdosis"
+  ipa: diː ˈyːbɐdoːzɪs
+  en: "overdose"
+  gender: f
+  pos: noun
+  tags: ["health"]
+
+- id: de_entzug
+  de: "der Entzug"
+  ipa: deːɐ ɛnˈtsuːk
+  en: "withdrawal"
+  gender: m
+  pos: noun
+  tags: ["health"]

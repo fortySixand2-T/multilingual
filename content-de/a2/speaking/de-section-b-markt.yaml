@@ -1,0 +1,23 @@
+id: de-speak-a2-b-markt
+level: a2
+section: B
+title: "Wochenmarkt oder Supermarkt?"
+prompt: |
+  „Ist es besser, auf dem Wochenmarkt oder im Supermarkt einzukaufen?“
+  Sagen Sie Ihre Meinung und verteidigen Sie sie mit konkreten Beispielen.
+points:
+  - "der Preis der Produkte"
+  - "die Qualität und die Frische"
+  - "wie viel Zeit das kostet"
+  - "der Kontakt mit den Verkäufern"
+openers:
+  - de: "Guten Tag! Eine Frage aus dem Alltag: Kaufen Sie lieber auf dem Wochenmarkt oder im Supermarkt ein? Warum?"
+    en: "Good day! An everyday question: do you prefer shopping at the weekly market or the supermarket? Why?"
+  - de: "Hallo! Ich gehe immer in den Supermarkt, das ist praktischer. Was meinen Sie?"
+    en: "Hello! I always go to the supermarket, it's more convenient. What do you think?"
+  - de: "Guten Tag! Man sagt, auf dem Markt ist alles besser, aber teurer. Stimmen Sie zu?"
+    en: "Good day! People say everything at the market is better but more expensive. Do you agree?"
+  - de: "Ich finde den Markt zu teuer und nicht praktisch. Sie sehen das anders, oder?"
+    en: "I find the market too expensive and not convenient. You see it differently, don't you?"
+  - de: "Guten Abend! Wo kaufen Sie am Samstagvormittag ein? Und warum?"
+    en: "Good evening! Where do you do your shopping on Saturday mornings? And why?"

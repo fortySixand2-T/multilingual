@@ -1,0 +1,38 @@
+id: de-read-a2-la-recette-de-ma-mere
+level: a2
+skill: reading
+title: "Das Rezept meiner Mutter"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Meine Mutter hat ein einfaches Rezept. Zuerst muss man das Gemüse schälen. Dann gibt
+  man Wasser in einen Topf und lässt es kochen. Man braucht nur ein bisschen Salz. Die
+  anderen Zutaten kommen zwanzig Minuten in den Ofen. Danach probiert man. Zum Schluss
+  serviert sie alles auf einem Teller, mit einem Löffel.
+  Am Abend hat jeder sein Hobby. Mein Vater singt gern. Meine Schwester malt oder
+  zeichnet lieber. Ich fotografiere. Am Samstag gehen wir zusammen in ein Konzert.
+questions:
+  - id: de-read-a2-la-recette-de-ma-mere.q1
+    prompt: "Was macht man zuerst?"
+    options:
+      - "Man probiert."
+      - "Man schält das Gemüse."
+      - "Man gibt Salz ins Wasser."
+    answer: "Man schält das Gemüse."
+    explain: "« Zuerst muss man das Gemüse schälen. »"
+  - id: de-read-a2-la-recette-de-ma-mere.q2
+    prompt: "Wie lange bleiben die anderen Zutaten im Ofen?"
+    options:
+      - "Zehn Minuten"
+      - "Eine Stunde"
+      - "Zwanzig Minuten"
+    answer: "Zwanzig Minuten"
+    explain: "« Die anderen Zutaten kommen zwanzig Minuten in den Ofen. »"
+  - id: de-read-a2-la-recette-de-ma-mere.q3
+    prompt: "Was macht die Schwester am Abend?"
+    options:
+      - "Sie malt oder zeichnet."
+      - "Sie singt."
+      - "Sie fotografiert."
+    answer: "Sie malt oder zeichnet."
+    explain: "« Meine Schwester malt oder zeichnet lieber. »"

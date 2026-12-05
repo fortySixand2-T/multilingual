@@ -1,0 +1,46 @@
+id: de-sante-b2-01
+title: "Public health & relative clauses"
+grammar_point: "relative pronoun after a preposition: der Impfstoff, auf den …; die Epidemie, gegen die …"
+grammar_category: "Pronouns"
+est_minutes: 8
+new_vocab: [de_epidemie, de_impfstoff, de_gesundheitssystem, de_fettleibigkeit, de_lebenserwartung, de_frueherkennung]
+pass_threshold: 8.0
+exercises:
+  - id: de-sante-b2-01.e1
+    type: mcq
+    prompt: "“Das ist der Impfstoff, auf ___ alle warten.”"
+    options: ["den", "dem", "der"]
+    answer: "den"
+    explain: "warten auf + Akkusativ → auf den (masculine accusative relative pronoun)."
+
+  - id: de-sante-b2-01.e2
+    type: translate
+    prompt: "Translate: “the epidemic against which there is no vaccine”"
+    answer: "die Epidemie, gegen die es keinen Impfstoff gibt"
+    accept: ["die Epidemie, gegen die es keinen Impfstoff gibt."]
+
+  - id: de-sante-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/lebenserwartung-de.mp3
+    answer: "Lebenserwartung"
+    prompt: "Type the word you hear."
+
+  - id: de-sante-b2-01.e4
+    type: word_bank
+    prompt: "Build: “the health system on which we rely”"
+    tokens: ["das", "Gesundheitssystem,", "auf", "das", "wir", "uns", "verlassen", "dem", "den"]
+    answer: ["das", "Gesundheitssystem,", "auf", "das", "wir", "uns", "verlassen"]
+
+  - id: de-sante-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Fettleibigkeit", "obesity"]
+      - ["die Epidemie", "epidemic"]
+      - ["der Impfstoff", "vaccine"]
+
+  - id: de-sante-b2-01.e6
+    type: mcq
+    prompt: "“Früherkennung ist ein Thema, über ___ zu wenig gesprochen wird.”"
+    options: ["das", "dem", "den"]
+    answer: "das"
+    explain: "sprechen über + Akkusativ; das Thema is neuter → über das."

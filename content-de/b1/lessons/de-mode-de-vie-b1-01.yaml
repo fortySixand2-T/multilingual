@@ -1,0 +1,39 @@
+id: de-mode-de-vie-b1-01
+title: "A balanced life"
+grammar_point: "Konjunktiv II for wishes: Ich wünschte, ich hätte …"
+grammar_category: "Subjunctive"
+est_minutes: 6
+new_vocab: [de_wohlbefinden, de_gleichgewicht, de_ernaehrung, de_schlaf]
+pass_threshold: 8.0
+exercises:
+  - id: de-mode-de-vie-b1-01.e1
+    type: mcq
+    prompt: "“Ich wünschte, ich ___ mehr Schlaf.”"
+    options: ["hätte", "habe", "hatte"]
+    answer: "hätte"
+    explain: "Ich wünschte + Konjunktiv II (hätte) expresses a wish that is not real."
+
+  - id: de-mode-de-vie-b1-01.e2
+    type: translate
+    prompt: "Translate: “a healthy diet”"
+    answer: "eine gesunde Ernährung"
+    accept: ["gesunde Ernährung"]
+
+  - id: de-mode-de-vie-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/gleichgewicht-de.mp3
+    answer: "Gleichgewicht"
+    prompt: "Type the word you hear."
+
+  - id: de-mode-de-vie-b1-01.e4
+    type: word_bank
+    prompt: "Build: “Sport is good for well-being.”"
+    tokens: ["Sport", "ist", "gut", "für", "das", "Wohlbefinden", "dem", "Wohl"]
+    answer: ["Sport", "ist", "gut", "für", "das", "Wohlbefinden"]
+
+  - id: de-mode-de-vie-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["das Wohlbefinden", "well-being"]
+      - ["das Gleichgewicht", "balance"]
+      - ["die Ernährung", "diet, nutrition"]

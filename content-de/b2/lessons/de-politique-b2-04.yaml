@@ -1,0 +1,72 @@
+id: de-politique-b2-04
+title: "Elections & institutions"
+grammar_point: "hypotheses with Konjunktiv II: Wenn die Partei die Mehrheit hätte, …"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 9
+new_vocab: [de_wahlrecht, de_wahlkreis, de_kandidat, de_wahlkampf, de_meinungsumfrage, de_koalition, de_opposition, de_mehrheit, de_minderheit, de_saekularismus, de_foederalismus, de_bundesland, de_bundestag, de_bundeskanzler, de_minister, de_populismus, de_extremismus]
+pass_threshold: 8.0
+exercises:
+  - id: de-politique-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["das Wahlrecht", "right to vote, suffrage"]
+      - ["die Meinungsumfrage", "opinion poll"]
+      - ["die Minderheit", "minority"]
+      - ["der Säkularismus", "secularism"]
+      - ["das Bundesland", "federal state (Land)"]
+
+  - id: de-politique-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["der Minister", "minister"]
+      - ["der Extremismus", "extremism"]
+      - ["der Wahlkreis", "constituency"]
+      - ["der Kandidat", "candidate"]
+      - ["der Wahlkampf", "election campaign"]
+
+  - id: de-politique-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Koalition", "coalition"]
+      - ["die Opposition", "the opposition"]
+      - ["die Mehrheit", "majority"]
+      - ["der Föderalismus", "federalism"]
+      - ["der Bundestag", "Bundestag (federal parliament)"]
+
+  - id: de-politique-b2-04.e4
+    type: mcq
+    prompt: "“Wenn die Partei die Mehrheit ___, könnte sie allein regieren.”"
+    options: ["hätte", "hat", "habe"]
+    answer: "hätte"
+    explain: "A hypothesis about the present: wenn + Konjunktiv II, … könnte / würde …"
+
+  - id: de-politique-b2-04.e5
+    type: mcq
+    prompt: "“Ohne Koalition ___ der Bundeskanzler keine Mehrheit im Bundestag.”"
+    options: ["hätte", "hat gehabt", "habe"]
+    answer: "hätte"
+    explain: "Konjunktiv II also follows ohne + noun when the situation is hypothetical."
+
+  - id: de-politique-b2-04.e6
+    type: word_bank
+    prompt: "Build: “If I were a candidate, I would fight populism.”"
+    tokens: ["Wenn", "ich", "Kandidatin", "wäre,", "würde", "ich", "den", "Populismus", "bekämpfen", "bin", "werde"]
+    answer: ["Wenn", "ich", "Kandidatin", "wäre,", "würde", "ich", "den", "Populismus", "bekämpfen"]
+
+  - id: de-politique-b2-04.e7
+    type: translate
+    prompt: "Translate: “the election campaign in my constituency”"
+    answer: "der Wahlkampf in meinem Wahlkreis"
+
+  - id: de-politique-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/opposition-de.mp3
+    answer: "Opposition"
+    prompt: "Type the word you hear."
+
+  - id: de-politique-b2-04.e9
+    type: mcq
+    prompt: "“In Deutschland wählt der Bundestag den ___.” (the head of government)"
+    options: ["Bundeskanzler", "Wahlkreis", "Föderalismus"]
+    answer: "Bundeskanzler"
+    explain: "der Bundeskanzler / die Bundeskanzlerin is elected by the Bundestag, not directly by the people."

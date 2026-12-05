@@ -1,0 +1,37 @@
+id: de-read-a1-a-la-ferme
+level: a1
+skill: reading
+title: "Auf dem Bauernhof"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Mein Onkel hat einen Bauernhof auf dem Land. Dort leben viele Tiere: ein braunes
+  Pferd, drei Kühe und zwei Schweine. Die Schafe sind auf der Wiese. Eine Ente
+  schwimmt im Wasser, und die Hühner fressen vor dem Haus. Mein Onkel sagt: „Manchmal
+  kommt in der Nacht ein Fuchs.“ Im Wald gibt es einen Wolf und sogar einen Bären,
+  aber ich sehe diese Tiere nie.
+questions:
+  - id: de-read-a1-a-la-ferme.q1
+    prompt: "Wie viele Schweine gibt es?"
+    options:
+      - "Eins"
+      - "Zwei"
+      - "Drei"
+    answer: "Zwei"
+    explain: "« drei Kühe und zwei Schweine »."
+  - id: de-read-a1-a-la-ferme.q2
+    prompt: "Wo sind die Schafe?"
+    options:
+      - "Auf der Wiese"
+      - "Im Wasser"
+      - "Im Wald"
+    answer: "Auf der Wiese"
+    explain: "« Die Schafe sind auf der Wiese. »"
+  - id: de-read-a1-a-la-ferme.q3
+    prompt: "Welches Tier kommt manchmal in der Nacht?"
+    options:
+      - "Ein Bär"
+      - "Ein Wolf"
+      - "Ein Fuchs"
+    answer: "Ein Fuchs"
+    explain: "« Manchmal kommt in der Nacht ein Fuchs. »"

@@ -1,0 +1,43 @@
+id: de-listen-a2-chez-le-garagiste
+level: a2
+skill: listening
+title: "In der Autowerkstatt"
+time_limit_seconds: 110
+audio_ref: a2/audio/de-listen-a2-chez-le-garagiste.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Guten Tag, mein Auto macht ein komisches Geräusch. Haben Sie Ihren Führerschein
+  dabei? Ja, hier, bitte. Gut. Der Motor ist in Ordnung, aber die Bremse links ist alt.
+  Das Rad vorne auch. Ein Scheinwerfer funktioniert nicht mehr. Das Lenkrad dagegen ist
+  gut. Der Tank ist fast leer: Tanken Sie Benzin, bevor Sie fahren. Soll ich auch im
+  Kofferraum nachsehen? Ja, und unter dem Sitz. Mein Bruder hat einen Lastwagen und ein
+  Motorrad, aber ich mag lieber ein kleines Auto. Das ist in der Stadt einfacher, und
+  auch bei viel Verkehr findet man immer einen Parkplatz. Zur Arbeit fahre ich aber
+  meistens mit dem Fahrrad.
+questions:
+  - id: de-listen-a2-chez-le-garagiste.q1
+    prompt: "Was ist alt?"
+    options:
+      - "Die Bremse links und das Rad vorne"
+      - "Der Motor"
+      - "Das Lenkrad"
+    answer: "Die Bremse links und das Rad vorne"
+    explain: "« die Bremse links ist alt. Das Rad vorne auch. »"
+  - id: de-listen-a2-chez-le-garagiste.q2
+    prompt: "Was muss der Kunde vor dem Fahren machen?"
+    options:
+      - "Benzin tanken"
+      - "Den Kofferraum öffnen"
+      - "Das Lenkrad wechseln"
+    answer: "Benzin tanken"
+    explain: "« Tanken Sie Benzin, bevor Sie fahren. »"
+  - id: de-listen-a2-chez-le-garagiste.q3
+    prompt: "Was mag der Kunde lieber?"
+    options:
+      - "Ein kleines Auto"
+      - "Einen Lastwagen"
+      - "Ein Motorrad"
+    answer: "Ein kleines Auto"
+    explain: "« ich mag lieber ein kleines Auto »"

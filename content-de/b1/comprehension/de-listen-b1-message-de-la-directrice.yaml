@@ -1,0 +1,42 @@
+id: de-listen-b1-message-de-la-directrice
+level: b1
+skill: listening
+title: "Eine Nachricht der Direktorin"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-message-de-la-directrice.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Hallo Julian, hier ist Marta. Ich rufe wegen des Problems mit der Software für die
+  Abrechnung der Gehälter an. Ich weiß, dass dein Team seit Montag daran arbeitet. Ich
+  möchte dir ein Treffen am Donnerstagmorgen mit dem Anbieter vorschlagen. So sollten
+  wir vor Monatsende eine Lösung finden. In der Zwischenzeit müssen wir das alte System
+  behalten. Jemand aus deinem Team soll die Mitarbeitenden informieren, dass ihr
+  Gehalt wie immer pünktlich kommt. Und denk bitte an die Frist: Die Daten müssen wir
+  bis Freitag beim Steuerbüro abgeben. Ruf mich bitte vor zwölf Uhr zurück.
+questions:
+  - id: de-listen-b1-message-de-la-directrice.q1
+    prompt: "Warum ruft Marta Julian an?"
+    options:
+      - "Wegen eines neuen Mitarbeiters"
+      - "Wegen eines Problems mit der Software für die Abrechnung der Gehälter"
+      - "Wegen einer Reise mit dem Anbieter"
+    answer: "Wegen eines Problems mit der Software für die Abrechnung der Gehälter"
+    explain: "« Ich rufe wegen des Problems mit der Software für die Abrechnung der Gehälter an »."
+  - id: de-listen-b1-message-de-la-directrice.q2
+    prompt: "Was schlägt Marta vor?"
+    options:
+      - "Ein Treffen am Donnerstagmorgen mit dem Anbieter"
+      - "Ein neues System sofort zu kaufen"
+      - "Die Gehälter später zu zahlen"
+    answer: "Ein Treffen am Donnerstagmorgen mit dem Anbieter"
+    explain: "« Ich möchte dir ein Treffen am Donnerstagmorgen mit dem Anbieter vorschlagen »."
+  - id: de-listen-b1-message-de-la-directrice.q3
+    prompt: "Was muss man in der Zwischenzeit tun?"
+    options:
+      - "Die Mitarbeitenden nach Hause schicken"
+      - "Den Anbieter wechseln"
+      - "Das alte System behalten"
+    answer: "Das alte System behalten"
+    explain: "« In der Zwischenzeit müssen wir das alte System behalten »."

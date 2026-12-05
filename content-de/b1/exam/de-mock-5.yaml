@@ -1,0 +1,19 @@
+id: de-b1-mock-5
+level: b1
+title: "Übungsprüfung — B1 (Geld & Einwanderung)"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 3600
+    comprehension_set_ids: [de-read-b1-household-budget]
+  - skill: listening
+    time_limit_seconds: 2400
+    comprehension_set_ids: [de-listen-b1-citizenship-info]
+  - skill: writing
+    time_limit_seconds: 3600
+    writing_task_ids: [de-write-b1-bank-error, de-write-b1-immigration]
+  - skill: speaking
+    time_limit_seconds: 900
+    speaking_prompts:
+      - "Wie planen Sie Ihr Geld im Alltag? Nennen Sie Beispiele für Ihre Ausgaben und wie Sie sparen."
+      - "Was hilft einem Menschen Ihrer Meinung nach am meisten, sich in einem neuen Land zu integrieren? Begründen Sie Ihre Meinung."

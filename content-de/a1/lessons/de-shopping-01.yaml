@@ -1,0 +1,33 @@
+id: de-shopping-01
+title: "At the shop"
+grammar_point: "“Was kostet das?”"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_geschaeft, de_preis, de_kaufen, de_teuer, de_karte]
+pass_threshold: 8.0
+exercises:
+  - id: de-shopping-01.e1
+    type: mcq
+    prompt: "“Das ist zu ___.” (too expensive)"
+    options: ["teuer", "schön", "kalt"]
+    answer: "teuer"
+    explain: "teuer = expensive; zu teuer = too expensive."
+
+  - id: de-shopping-01.e2
+    type: translate
+    prompt: "Translate: “to buy”"
+    answer: "kaufen"
+
+  - id: de-shopping-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Geschäft", "shop, store"]
+      - ["der Preis", "price"]
+      - ["das Geld", "money"]
+
+  - id: de-shopping-01.e4
+    type: mcq
+    prompt: "“Kann ich mit ___ bezahlen?” (…by card?)"
+    options: ["Karte", "Kleingeld", "Korb"]
+    answer: "Karte"
+    explain: "mit Karte bezahlen = to pay by card; bar bezahlen = to pay cash."

@@ -1,0 +1,39 @@
+id: de-weather-02
+title: "Kinds of weather"
+grammar_point: "impersonal es: es regnet, es schneit"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 5
+new_vocab: [de_schnee, de_wind, de_wolke, de_wetter, de_gewitter]
+pass_threshold: 8.0
+exercises:
+  - id: de-weather-02.e1
+    type: mcq
+    prompt: "“Es ___.” (It's snowing.)"
+    options: ["schneit", "regnet", "scheint"]
+    answer: "schneit"
+    explain: "schneien → es schneit (der Schnee); regnen → es regnet (der Regen)."
+
+  - id: de-weather-02.e2
+    type: translate
+    prompt: "Translate: “snow”"
+    answer: "der Schnee"
+    accept: ["Schnee"]
+
+  - id: de-weather-02.e3
+    type: listen_type
+    audio_ref: a1/audio/gewitter-de.mp3
+    answer: "Gewitter"
+    prompt: "Type the word you hear."
+
+  - id: de-weather-02.e4
+    type: word_bank
+    prompt: "Build: “The weather is nice.”"
+    tokens: ["Das", "Wetter", "ist", "schön", "kalt"]
+    answer: ["Das", "Wetter", "ist", "schön"]
+
+  - id: de-weather-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Schnee", "snow"]
+      - ["der Wind", "wind"]
+      - ["die Wolke", "cloud"]

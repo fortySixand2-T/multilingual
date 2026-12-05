@@ -1,0 +1,55 @@
+id: de-listen-b1-remote-work-debate
+level: b1
+skill: listening
+title: "Debatte: Hat das Homeoffice alles verändert?"
+time_limit_seconds: 150
+audio_ref: b1/audio/de-listen-b1-remote-work-debate.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Nun, Frau Wagner, würden Sie sagen, dass das Homeoffice das Leben der Beschäftigten
+  verbessert hat? Zum Teil, ja. Ein großer Vorteil: Man verliert weniger Zeit auf dem
+  Arbeitsweg, und mit flexiblen Arbeitszeiten kann man seine Tage besser organisieren.
+  In vielen Teams ist die Produktivität sogar gestiegen. Aber Vorsicht: Nicht jeder hat
+  eine Wohnung, in der man in Ruhe arbeiten kann. Herr Krause, Sie wirken nicht
+  überzeugt. Sagen wir, ich sehe vor allem die Nachteile. Zu Hause trennt man Arbeit
+  und Privatleben nicht mehr, und manche arbeiten am Ende mehr, bis zur Überlastung.
+  Ganz zu schweigen davon, dass man den Kontakt zu den Kollegen verliert und dass die
+  Vorgesetzten manchmal mehr kontrollieren als früher. Also sollte man für Sie ins Büro
+  zurückkehren? Nein, nicht ganz. Ich glaube, ein gemischtes Modell, ein paar Tage zu
+  Hause und ein paar im Büro, wäre der beste Kompromiss. Da sind Frau Wagner und ich
+  uns endlich einig.
+questions:
+  - id: de-listen-b1-remote-work-debate.q1
+    prompt: "Was ist laut Frau Wagner ein Vorteil des Homeoffice?"
+    options:
+      - "Man verliert weniger Zeit auf dem Arbeitsweg"
+      - "Man sieht die Kollegen öfter"
+      - "Man arbeitet weniger"
+    answer: "Man verliert weniger Zeit auf dem Arbeitsweg"
+    explain: "« Man verliert weniger Zeit auf dem Arbeitsweg »."
+  - id: de-listen-b1-remote-work-debate.q2
+    prompt: "Welchen Nachteil betont Herr Krause vor allem?"
+    options:
+      - "Die Wohnungen sind zu groß"
+      - "Man trennt Arbeit und Privatleben nicht mehr"
+      - "Die Produktivität sinkt immer"
+    answer: "Man trennt Arbeit und Privatleben nicht mehr"
+    explain: "« Zu Hause trennt man Arbeit und Privatleben nicht mehr »."
+  - id: de-listen-b1-remote-work-debate.q3
+    prompt: "Was schlägt Herr Krause am Ende vor?"
+    options:
+      - "Ganz ins Büro zurückzukehren"
+      - "Nur noch zu Hause zu arbeiten"
+      - "Ein gemischtes Modell"
+    answer: "Ein gemischtes Modell"
+    explain: "« ein gemischtes Modell, ein paar Tage zu Hause und ein paar im Büro, wäre der beste Kompromiss »."
+  - id: de-listen-b1-remote-work-debate.q4
+    prompt: "Wie endet das Gespräch zwischen Frau Wagner und Herrn Krause?"
+    options:
+      - "Sie sind sich endlich einig"
+      - "Sie streiten weiter"
+      - "Frau Wagner verlässt das Studio"
+    answer: "Sie sind sich endlich einig"
+    explain: "« Da sind Frau Wagner und ich uns endlich einig »."

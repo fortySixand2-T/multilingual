@@ -1,0 +1,39 @@
+id: de-politeness-02
+title: "Being polite"
+grammar_point: "responses and apologies"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_gern_geschehen, de_entschuldigen_sie, de_bis_bald]
+pass_threshold: 8.0
+exercises:
+  - id: de-politeness-02.e1
+    type: mcq
+    prompt: "Someone says “Danke!”. You reply…"
+    options: ["Gern geschehen", "Entschuldigung", "Guten Tag"]
+    answer: "Gern geschehen"
+    explain: "‘Gern geschehen’ (or just ‘Bitte!’) = you're welcome."
+
+  - id: de-politeness-02.e2
+    type: translate
+    prompt: "Translate: “excuse me” (formal, to a stranger)"
+    answer: "Entschuldigen Sie"
+    accept: ["Entschuldigen Sie bitte", "Entschuldigung"]
+
+  - id: de-politeness-02.e3
+    type: listen_type
+    audio_ref: a1/audio/gern-geschehen-de.mp3
+    answer: "gern geschehen"
+    prompt: "Type what you hear."
+
+  - id: de-politeness-02.e4
+    type: word_bank
+    prompt: "Build: “Thank you very much!”"
+    tokens: ["Vielen", "Dank", "Bitte"]
+    answer: ["Vielen", "Dank"]
+
+  - id: de-politeness-02.e5
+    type: match_pairs
+    pairs:
+      - ["Gern geschehen", "you're welcome"]
+      - ["Entschuldigen Sie", "excuse me (formal, to a stranger)"]
+      - ["Bis bald", "see you soon"]

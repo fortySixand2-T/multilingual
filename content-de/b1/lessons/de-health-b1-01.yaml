@@ -1,0 +1,65 @@
+id: de-health-b1-01
+title: "Seeing a doctor"
+grammar_point: "Präteritum of haben and sein for symptoms: Ich hatte Fieber, ich war beim Arzt"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_sprechstunde, de_diagnose, de_behandlung, de_operation, de_befund, de_roentgenaufnahme, de_facharzt, de_allgemeinmediziner, de_krankenkasse, de_gesundheitskarte, de_nachsorge, de_genesung, de_schmerz, de_allergie, de_antibiotikum, de_nebenwirkung, de_krankenhausaufenthalt, de_aufsuchen]
+pass_threshold: 8.0
+exercises:
+  - id: de-health-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Sprechstunde", "consultation, surgery hours"]
+      - ["die Behandlung", "treatment"]
+      - ["die Operation", "operation, surgery"]
+      - ["der Befund", "test results, findings"]
+      - ["die Röntgenaufnahme", "X-ray"]
+
+  - id: de-health-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Allgemeinmediziner", "general practitioner"]
+      - ["die Nachsorge", "follow-up care"]
+      - ["die Allergie", "allergy"]
+      - ["der Krankenhausaufenthalt", "hospital stay"]
+      - ["aufsuchen", "to go and see (a doctor)"]
+
+  - id: de-health-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Diagnose", "diagnosis"]
+      - ["der Facharzt", "specialist (doctor)"]
+      - ["die Krankenkasse", "health insurance (fund)"]
+      - ["die Gesundheitskarte", "health insurance card"]
+      - ["die Genesung", "recovery"]
+
+  - id: de-health-b1-01.e4
+    type: mcq
+    prompt: "“Gestern ___ ich starke Schmerzen.”"
+    options: ["hatte", "habe", "hätte"]
+    answer: "hatte"
+    explain: "Präteritum of haben: ich hatte — the usual past of haben and sein."
+
+  - id: de-health-b1-01.e5
+    type: mcq
+    prompt: "“Bitte bringen Sie Ihre ___ mit.”"
+    options: ["Gesundheitskarte", "Diagnose", "Genesung"]
+    answer: "Gesundheitskarte"
+    explain: "die Gesundheitskarte = the health insurance card."
+
+  - id: de-health-b1-01.e6
+    type: word_bank
+    prompt: "Build: “I was at the specialist's.”"
+    tokens: ["Ich", "war", "beim", "Facharzt", "bin", "zum"]
+    answer: ["Ich", "war", "beim", "Facharzt"]
+
+  - id: de-health-b1-01.e7
+    type: translate
+    prompt: "Translate: “The antibiotic has side effects.”"
+    answer: "Das Antibiotikum hat Nebenwirkungen."
+
+  - id: de-health-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/krankenkasse-de.mp3
+    answer: "Krankenkasse"
+    prompt: "Type the word you hear."

@@ -1,0 +1,12 @@
+id: de-write-a2-landlord
+level: a2
+section: A
+title: "Eine Nachricht an den Vermieter"
+min_words: 60
+max_words: 120
+prompt: |
+  In Ihrer Wohnung gibt es ein Problem (zum Beispiel funktioniert die Heizung
+  nicht). Schreiben Sie Ihrem Vermieter eine Nachricht: Beschreiben Sie das
+  Problem, sagen Sie, seit wann es besteht, und bitten Sie um eine schnelle
+  Reparatur.
+target_vocab: [de_wohnung, de_miete, de_zimmer, de_fenster, de_schluessel]

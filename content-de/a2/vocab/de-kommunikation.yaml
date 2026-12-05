@@ -1,0 +1,151 @@
+- id: de_anruf
+  de: "der Anruf"
+  ipa: deːɐ ˈanʁuːf
+  en: "phone call"
+  gender: m
+  pos: noun
+  tags: ["communication"]
+
+- id: de_nachricht
+  de: "die Nachricht"
+  ipa: diː ˈnaːxʁɪçt
+  en: "message"
+  gender: f
+  pos: noun
+  tags: ["communication"]
+
+- id: de_sms
+  de: "die SMS"
+  ipa: diː ɛsʔɛmˈʔɛs
+  en: "text message"
+  gender: f
+  pos: noun
+  tags: ["communication"]
+
+- id: de_mailbox
+  de: "die Mailbox"
+  ipa: diː ˈmeːlbɔks
+  en: "voicemail"
+  gender: f
+  pos: noun
+  tags: ["communication"]
+
+- id: de_klingeln
+  de: "klingeln"
+  ipa: ˈklɪŋəln
+  en: "to ring"
+  pos: verb
+  tags: ["communication"]
+
+- id: de_antworten
+  de: "antworten"
+  ipa: ˈantvɔʁtən
+  en: "to answer"
+  pos: verb
+  tags: ["communication"]
+
+- id: de_zurueckrufen
+  de: "zurückrufen"
+  ipa: tsuˈʁʏkʁuːfən
+  en: "to call back"
+  pos: verb
+  tags: ["communication"]
+
+- id: de_auflegen
+  de: "auflegen"
+  ipa: ˈaʊfleːgən
+  en: "to hang up"
+  pos: verb
+  tags: ["communication"]
+
+- id: de_telefonnummer
+  de: "die Telefonnummer"
+  ipa: diː teleˈfoːnnʊmɐ
+  en: "phone number"
+  gender: f
+  pos: noun
+  tags: ["communication"]
+
+- id: de_brief
+  de: "der Brief"
+  ipa: deːɐ bʁiːf
+  en: "letter"
+  gender: m
+  pos: noun
+  tags: ["communication"]
+
+- id: de_umschlag
+  de: "der Umschlag"
+  ipa: deːɐ ˈʊmʃlaːk
+  en: "envelope"
+  gender: m
+  pos: noun
+  tags: ["communication"]
+
+- id: de_briefmarke
+  de: "die Briefmarke"
+  ipa: diː ˈbʁiːfmaʁkə
+  en: "stamp"
+  gender: f
+  pos: noun
+  tags: ["communication"]
+
+- id: de_paket
+  de: "das Paket"
+  ipa: das paˈkeːt
+  en: "parcel"
+  gender: n
+  pos: noun
+  tags: ["communication"]
+
+- id: de_adresse
+  de: "die Adresse"
+  ipa: diː aˈdʁɛsə
+  en: "address"
+  gender: f
+  pos: noun
+  tags: ["communication"]
+
+- id: de_unterschrift
+  de: "die Unterschrift"
+  ipa: diː ˈʊntɐʃʁɪft
+  en: "signature"
+  gender: f
+  pos: noun
+  tags: ["communication"]
+
+- id: de_gespraech
+  de: "das Gespräch"
+  ipa: das gəˈʃpʁɛːç
+  en: "conversation"
+  gender: n
+  pos: noun
+  tags: ["communication"]
+
+- id: de_sich_unterhalten
+  de: "sich unterhalten"
+  ipa: zɪç ʊntɐˈhaltən
+  en: "to chat, to talk"
+  pos: verb
+  tags: ["communication"]
+
+- id: de_erklaeren
+  de: "erklären"
+  ipa: ɛɐˈklɛːʁən
+  en: "to explain"
+  pos: verb
+  tags: ["communication"]
+
+- id: de_fragen
+  de: "fragen"
+  ipa: ˈfʁaːgən
+  en: "to ask"
+  pos: verb
+  tags: ["communication"]
+
+- id: de_sich_bedanken
+  de: "sich bedanken"
+  ipa: zɪç bəˈdaŋkən
+  en: "to say thank you"
+  pos: verb
+  tags: ["communication"]

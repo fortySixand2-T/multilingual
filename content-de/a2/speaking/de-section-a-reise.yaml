@@ -1,0 +1,24 @@
+id: de-speak-a2-a-reise
+level: a2
+section: A
+title: "Eine Zugreise planen"
+prompt: |
+  Sie planen eine Reise mit dem Zug und gehen ins Reisezentrum am Bahnhof. Stellen
+  Sie Fragen zu den Abfahrtszeiten, zum Fahrpreis, zum Umsteigen und zu möglichen
+  Ermäßigungen.
+points:
+  - "die Abfahrts- und Ankunftszeiten"
+  - "der Preis und die Ermäßigungen"
+  - "das Umsteigen"
+  - "das erlaubte Gepäck"
+openers:
+  - de: "Guten Tag, willkommen im Reisezentrum! Wohin möchten Sie fahren?"
+    en: "Good day, welcome to the travel centre! Where would you like to go?"
+  - de: "Hallo! Kann ich Ihnen bei Ihrer Reise helfen?"
+    en: "Hello! Can I help you with your journey?"
+  - de: "Guten Tag, Reisezentrum am Hauptbahnhof. Was kann ich heute für Sie tun?"
+    en: "Good day, main station travel centre. What can I do for you today?"
+  - de: "Der Nächste, bitte! Guten Tag, für welche Strecke?"
+    en: "Next, please! Good day, which route is it for?"
+  - de: "Guten Abend! Fahrkarten, bitte schön. Wann möchten Sie fahren?"
+    en: "Good evening! Tickets, go ahead. When do you want to travel?"

@@ -1,0 +1,42 @@
+id: de-listen-b1-radio-news
+level: b1
+skill: listening
+title: "Die Nachrichten im Radio"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-radio-news.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Hier sind die Nachrichten von heute Morgen. Wegen des Klimawandels startet die Stadt
+  ab nächstem Monat ein neues Recycling-Programm. Die Bewohner können ihren Müll
+  leichter trennen, dank neuer, kostenloser Tonnen. Die Stadtverwaltung möchte den
+  Abfall reduzieren und die Bürger ermutigen, bewusster zu konsumieren. Wer Müll im
+  Park abstellt, muss mit einem Bußgeld rechnen. Laut der Bürgermeisterin ist das eine
+  Frage der Solidarität mit dem Planeten. Nach der Werbung sprechen wir über die Debatte
+  zum Nahverkehr.
+questions:
+  - id: de-listen-b1-radio-news.q1
+    prompt: "Was startet die Stadt ab nächstem Monat?"
+    options:
+      - "Ein neues Recycling-Programm"
+      - "Eine neue Buslinie"
+      - "Einen Park ohne Müll"
+    answer: "Ein neues Recycling-Programm"
+    explain: "« startet die Stadt ab nächstem Monat ein neues Recycling-Programm »."
+  - id: de-listen-b1-radio-news.q2
+    prompt: "Was bekommen die Bewohner?"
+    options:
+      - "Ein Bußgeld"
+      - "Neue, kostenlose Tonnen"
+      - "Ein Ticket für den Nahverkehr"
+    answer: "Neue, kostenlose Tonnen"
+    explain: "« dank neuer, kostenloser Tonnen »."
+  - id: de-listen-b1-radio-news.q3
+    prompt: "Worüber spricht man nach der Werbung?"
+    options:
+      - "Über das Wetter"
+      - "Über die Bürgermeisterin"
+      - "Über die Debatte zum Nahverkehr"
+    answer: "Über die Debatte zum Nahverkehr"
+    explain: "« Nach der Werbung sprechen wir über die Debatte zum Nahverkehr »."

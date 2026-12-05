@@ -1,0 +1,61 @@
+id: de-directions-03
+title: "Directions — review"
+grammar_point: "giving directions"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [de_nah, de_ecke, de_ampel, de_bruecke, de_platz, de_kreuzung, de_norden, de_sueden]
+pass_threshold: 8.0
+exercises:
+  - id: de-directions-03.e1
+    type: mcq
+    prompt: "The opposite of “links” is…"
+    options: ["rechts", "geradeaus", "weit"]
+    answer: "rechts"
+    explain: "links = left, rechts = right."
+
+  - id: de-directions-03.e2
+    type: translate
+    prompt: "Translate: “the street”"
+    answer: "die Straße"
+    accept: ["Straße", "die Strasse", "Strasse"]
+
+  - id: de-directions-03.e3
+    type: word_bank
+    prompt: "Build: “Turn right.”"
+    tokens: ["Biegen", "Sie", "rechts", "ab", "links"]
+    answer: ["Biegen", "Sie", "rechts", "ab"]
+
+  - id: de-directions-03.e4
+    type: match_pairs
+    pairs:
+      - ["links", "left, on the left"]
+      - ["rechts", "right, on the right"]
+      - ["der Bahnhof", "train station"]
+
+  - id: de-directions-03.e5
+    type: mcq
+    prompt: "At “die Bank” you can…"
+    options: ["keep money", "buy bread", "catch a train"]
+    answer: "keep money"
+    explain: "die Bank = the bank (it also means a bench)."
+
+  - id: de-directions-03.e6
+    type: match_pairs
+    pairs:
+      - ["nah", "near, close"]
+      - ["die Ecke", "corner"]
+      - ["die Brücke", "bridge"]
+      - ["der Platz", "square; place, seat"]
+
+  - id: de-directions-03.e7
+    type: match_pairs
+    pairs:
+      - ["die Kreuzung", "crossroads, intersection"]
+      - ["der Norden", "north"]
+      - ["der Süden", "south"]
+
+  - id: de-directions-03.e8
+    type: word_bank
+    prompt: "Build: “Turn left at the traffic light.”"
+    tokens: ["Biegen", "Sie", "an", "der", "Ampel", "links", "ab", "rechts"]
+    answer: ["Biegen", "Sie", "an", "der", "Ampel", "links", "ab"]

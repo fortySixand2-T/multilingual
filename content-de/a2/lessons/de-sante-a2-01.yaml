@@ -1,0 +1,33 @@
+id: de-sante-a2-01
+title: "At the doctor"
+grammar_point: "wehtun + dative: Mir tut der Rücken weh"
+grammar_category: "Expressions & communication"
+est_minutes: 7
+new_vocab: [de_gesundheit, de_hausarzt, de_krank, de_medikament, de_wehtun]
+pass_threshold: 8.0
+exercises:
+  - id: de-sante-a2-01.e1
+    type: mcq
+    prompt: "“Mir tut der Rücken ___.”"
+    options: ["weh", "krank", "gut"]
+    answer: "weh"
+    explain: "wehtun is separable: Mir tut der Rücken weh (= my back hurts)."
+
+  - id: de-sante-a2-01.e2
+    type: translate
+    prompt: "Translate: “the family doctor”"
+    answer: "der Hausarzt"
+    accept: ["Hausarzt", "die Hausärztin", "Hausärztin"]
+
+  - id: de-sante-a2-01.e3
+    type: word_bank
+    prompt: "Build: “I am sick today.”"
+    tokens: ["Ich", "bin", "heute", "krank", "habe", "kranke"]
+    answer: ["Ich", "bin", "heute", "krank"]
+
+  - id: de-sante-a2-01.e4
+    type: mcq
+    prompt: "“Ich habe Kopfschmerzen. Ich nehme ein ___.”"
+    options: ["Medikament", "Gesundheit", "Fenster"]
+    answer: "Medikament"
+    explain: "das Medikament = medicine. Gute Besserung — die Gesundheit ist wichtig!"

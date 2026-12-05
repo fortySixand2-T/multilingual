@@ -1,0 +1,38 @@
+id: de-listen-shopping
+level: a1
+skill: listening
+title: "Im Kleidergeschäft"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-shopping.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Guten Tag, ich suche einen blauen Mantel in Größe M. Der Verkäufer sagt: Dieser hier kostet
+  vierzig Euro. Er ist heute im Angebot. Der Preis ist gut, das ist nicht teuer. Perfekt, ich
+  nehme ihn. Sie bezahlen dort drüben an der Kasse.
+questions:
+  - id: de-listen-shopping.q1
+    prompt: "Was sucht der Kunde?"
+    options:
+      - "Einen blauen Mantel"
+      - "Eine rote Jacke"
+      - "Einen blauen Pullover"
+    answer: "Einen blauen Mantel"
+    explain: "« ich suche einen blauen Mantel »"
+  - id: de-listen-shopping.q2
+    prompt: "Wie viel kostet er?"
+    options:
+      - "Vierzig Euro"
+      - "Vierzehn Euro"
+      - "Dreißig Euro"
+    answer: "Vierzig Euro"
+    explain: "« Dieser hier kostet vierzig Euro. »"
+  - id: de-listen-shopping.q3
+    prompt: "Warum ist der Preis interessant?"
+    options:
+      - "Der Mantel ist im Angebot"
+      - "Der Mantel ist kostenlos"
+      - "Der Mantel ist alt"
+    answer: "Der Mantel ist im Angebot"
+    explain: "« Er ist heute im Angebot. »"

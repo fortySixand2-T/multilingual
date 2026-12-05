@@ -1,0 +1,23 @@
+id: de-speak-a1-b-kino
+level: a1
+section: B
+title: "Einen Freund überzeugen, ins Kino zu gehen"
+prompt: |
+  Ihr Freund möchte heute Abend lieber zu Hause bleiben. Überzeugen Sie ihn, mit
+  Ihnen ins Kino zu gehen. Nennen Sie mindestens zwei einfache Gründe.
+points:
+  - "der Film und die Uhrzeit"
+  - "der Preis für die Karte"
+  - "ausgehen statt allein zu Hause bleiben"
+  - "wie man hinkommt"
+openers:
+  - de: "Hallo! Heute Abend möchte ich zu Hause bleiben. Ich bin müde. Warum willst du ins Kino gehen?"
+    en: "Hi! Tonight I want to stay home. I'm tired. Why do you want to go to the cinema?"
+  - de: "Kino heute Abend? Nein, ich sehe lieber zu Hause fern. Warum ausgehen?"
+    en: "The cinema tonight? No, I'd rather watch TV at home. Why go out?"
+  - de: "Hallo! Du willst ins Kino? Aber das ist teuer, und draußen ist es kalt. Warum ist das eine gute Idee?"
+    en: "Hi! You want to go to the cinema? But it's expensive, and it's cold outside. Why is it a good idea?"
+  - de: "Ach nein, nicht heute Abend! Im Fernsehen kommt ein guter Film. Warum willst du ausgehen?"
+    en: "Oh no, not tonight! There's a good film on TV. Why do you want to go out?"
+  - de: "Kino? Na ja, ich habe keine Lust. Gib mir einen guten Grund!"
+    en: "The cinema? Meh, I don't feel like it. Give me a good reason!"

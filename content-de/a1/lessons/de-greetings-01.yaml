@@ -1,0 +1,33 @@
+id: de-greetings-01
+title: "Saying hello"
+grammar_point: "formal vs informal greeting"
+grammar_category: "Expressions & communication"
+est_minutes: 4
+new_vocab: [de_guten_tag, de_hallo, de_guten_abend]
+pass_threshold: 8.0
+exercises:
+  - id: de-greetings-01.e1
+    type: mcq
+    prompt: "Which greeting is the *formal* one?"
+    options: ["Hallo", "Guten Tag", "Tschüss"]
+    answer: "Guten Tag"
+    explain: "‘Guten Tag’ is the polite, neutral hello; ‘Hallo’ is casual; ‘Tschüss’ means bye."
+
+  - id: de-greetings-01.e2
+    type: word_bank
+    prompt: "Build: “Good evening, Mr Weber.”"
+    tokens: ["Guten", "Abend", "Herr", "Weber", "Tag", "Frau"]
+    answer: ["Guten", "Abend", "Herr", "Weber"]
+
+  - id: de-greetings-01.e3
+    type: listen_type
+    audio_ref: a1/audio/hallo-de.mp3
+    answer: "hallo"
+    prompt: "Type the word you hear."
+
+  - id: de-greetings-01.e4
+    type: match_pairs
+    pairs:
+      - ["Guten Tag", "hello, good day (formal)"]
+      - ["Hallo", "hi, hello"]
+      - ["Guten Abend", "good evening"]

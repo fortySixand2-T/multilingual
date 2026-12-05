@@ -1,0 +1,33 @@
+id: de-vetements-a2-01
+title: "Clothes"
+grammar_point: "adjective endings: ein warmer Mantel, ein schwarzes Kleid"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [de_kleidung, de_mantel, de_kleid, de_schuh, de_tragen]
+pass_threshold: 8.0
+exercises:
+  - id: de-vetements-a2-01.e1
+    type: mcq
+    prompt: "“Sie trägt ein ___ Kleid.”"
+    options: ["schwarzes", "schwarzer", "schwarze"]
+    answer: "schwarzes"
+    explain: "das Kleid → ein schwarzes Kleid."
+
+  - id: de-vetements-a2-01.e2
+    type: mcq
+    prompt: "“Im Winter trage ich einen warmen ___.”"
+    options: ["Mantel", "Schuh", "Kleidung"]
+    answer: "Mantel"
+    explain: "der Mantel → einen warmen Mantel (accusative)."
+
+  - id: de-vetements-a2-01.e3
+    type: translate
+    prompt: "Translate: “the shoe”"
+    answer: "der Schuh"
+    accept: ["Schuh"]
+
+  - id: de-vetements-a2-01.e4
+    type: word_bank
+    prompt: "Build: “I need new clothes.”"
+    tokens: ["Ich", "brauche", "neue", "Kleidung", "neuen", "Kleid"]
+    answer: ["Ich", "brauche", "neue", "Kleidung"]

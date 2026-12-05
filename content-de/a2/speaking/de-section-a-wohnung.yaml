@@ -1,0 +1,23 @@
+id: de-speak-a2-a-wohnung
+level: a2
+section: A
+title: "Eine Wohnung mieten"
+prompt: |
+  Sie suchen eine Mietwohnung. Sie rufen bei der Hausverwaltung an: Stellen Sie
+  Fragen zur Miete, zum Stadtteil, zur Größe der Wohnung und zum Einzugstermin.
+points:
+  - "die Kaltmiete und die Nebenkosten"
+  - "der Stadtteil und die Verkehrsanbindung"
+  - "die Zahl der Zimmer"
+  - "ab wann die Wohnung frei ist"
+openers:
+  - de: "Hausverwaltung Becker, guten Tag! Was kann ich für Sie tun?"
+    en: "Becker property management, good day! What can I do for you?"
+  - de: "Ja, hallo? Immobilien Krause, Sie sprechen mit Frau Lange."
+    en: "Yes, hello? Krause Real Estate, you're speaking to Ms Lange."
+  - de: "Guten Tag, Wohnungsvermietung! Rufen Sie wegen einer Wohnung an?"
+    en: "Good day, flat rentals! Are you calling about a flat?"
+  - de: "Ja, guten Tag! Haben Sie eine von unseren Anzeigen gesehen? Worum geht es?"
+    en: "Yes, good day! Did you see one of our ads? What is it about?"
+  - de: "Immobilienbüro, guten Tag. Möchten Sie mieten oder kaufen?"
+    en: "Estate agency, good day. Are you looking to rent or to buy?"

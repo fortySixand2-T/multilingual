@@ -1,0 +1,37 @@
+id: de-read-a2-blog-weekend
+level: a2
+skill: reading
+title: "Mein Wochenende (Blog)"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Am Wochenende habe ich meine Schwester in München besucht. Am Samstag haben wir einen
+  langen Spaziergang durch die Altstadt gemacht und in einem kleinen Restaurant gegessen.
+  Am Sonntag hat es geregnet, also sind wir zu Hause geblieben und haben einen Film
+  gesehen. Am Sonntagabend bin ich nach Hause gefahren, müde, aber zufrieden und
+  glücklich. Ich hoffe, dass ich sie bald wieder besuchen kann.
+questions:
+  - id: de-read-a2-blog-weekend.q1
+    prompt: "Wen hat die Person besucht?"
+    options:
+      - "Ihre Mutter"
+      - "Ihre Schwester"
+      - "Einen Freund"
+    answer: "Ihre Schwester"
+    explain: "« Am Wochenende habe ich meine Schwester in München besucht. »"
+  - id: de-read-a2-blog-weekend.q2
+    prompt: "Was haben sie am Sonntag gemacht?"
+    options:
+      - "Sie sind zu Hause geblieben und haben einen Film gesehen."
+      - "Sie haben einen Spaziergang gemacht."
+      - "Sie haben im Restaurant gegessen."
+    answer: "Sie sind zu Hause geblieben und haben einen Film gesehen."
+    explain: "« Am Sonntag hat es geregnet, also sind wir zu Hause geblieben und haben einen Film gesehen. »"
+  - id: de-read-a2-blog-weekend.q3
+    prompt: "Wie war die Person am Sonntagabend?"
+    options:
+      - "Traurig und wütend"
+      - "Müde, aber zufrieden"
+      - "Krank"
+    answer: "Müde, aber zufrieden"
+    explain: "« müde, aber zufrieden und glücklich »"

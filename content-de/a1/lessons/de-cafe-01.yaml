@@ -1,0 +1,20 @@
+id: de-cafe-01
+title: "At the café"
+grammar_point: "indefinite article ein / eine"
+grammar_category: "Articles & determiners"
+est_minutes: 5
+new_vocab: [de_kaffee, de_wasser]
+pass_threshold: 8.0
+exercises:
+  - id: de-cafe-01.e1
+    type: mcq
+    prompt: "“a coffee” = ?"
+    options: ["ein Kaffee", "eine Kaffee", "einen Wasser"]
+    answer: "ein Kaffee"
+    explain: "der Kaffee is masculine → ein Kaffee. Feminine nouns take eine (eine Tasse)."
+
+  - id: de-cafe-01.e2
+    type: translate
+    prompt: "Translate: “a water”"
+    answer: "ein Wasser"
+    accept: ["Wasser", "ein Glas Wasser"]

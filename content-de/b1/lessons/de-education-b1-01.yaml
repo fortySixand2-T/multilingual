@@ -1,0 +1,39 @@
+id: de-education-b1-01
+title: "Studying and training"
+grammar_point: "purpose: um … zu + infinitive, damit + clause"
+grammar_category: "Logical connectors"
+est_minutes: 6
+new_vocab: [de_ausbildung, de_studiengang, de_fach, de_lernprozess]
+pass_threshold: 8.0
+exercises:
+  - id: de-education-b1-01.e1
+    type: mcq
+    prompt: "“Ich mache eine Ausbildung, ___ später als Mechatroniker zu arbeiten.”"
+    options: ["um", "damit", "weil"]
+    answer: "um"
+    explain: "um … zu + infinitive when the subject stays the same; damit when it changes."
+
+  - id: de-education-b1-01.e2
+    type: translate
+    prompt: "Translate: “Which subject do you like best?”"
+    answer: "Welches Fach mögen Sie am liebsten?"
+    accept: ["Welches Fach magst du am liebsten?"]
+
+  - id: de-education-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/studiengang-de.mp3
+    answer: "Studiengang"
+    prompt: "Type the word you hear."
+
+  - id: de-education-b1-01.e4
+    type: word_bank
+    prompt: "Build: “Mistakes are part of the learning process.”"
+    tokens: ["Fehler", "gehören", "zum", "Lernprozess", "dem", "Lernen"]
+    answer: ["Fehler", "gehören", "zum", "Lernprozess"]
+
+  - id: de-education-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Ausbildung", "training, vocational training"]
+      - ["der Studiengang", "degree programme"]
+      - ["das Fach", "subject (school, university)"]

@@ -1,0 +1,46 @@
+id: de-sante-b2-02
+title: "Care & dessen / deren"
+grammar_point: "genitive relative pronouns: dessen / deren (whose)"
+grammar_category: "Pronouns"
+est_minutes: 8
+new_vocab: [de_pflegekraft, de_heilmittel, de_heilung, de_symptom, de_ansteckung, de_ernaehrungsweise]
+pass_threshold: 8.0
+exercises:
+  - id: de-sante-b2-02.e1
+    type: mcq
+    prompt: "“die Pflegekraft, ___ Schicht gerade beginnt” (the nurse whose shift is starting)"
+    options: ["deren", "dessen", "der"]
+    answer: "deren"
+    explain: "Pflegekraft is feminine → deren (whose); masculine and neuter → dessen."
+
+  - id: de-sante-b2-02.e2
+    type: translate
+    prompt: "Translate: “the patient whose symptoms are mild”"
+    answer: "der Patient, dessen Symptome leicht sind"
+    accept: ["der Patient, dessen Symptome mild sind"]
+
+  - id: de-sante-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/heilung-de.mp3
+    answer: "Heilung"
+    prompt: "Type the word you hear."
+
+  - id: de-sante-b2-02.e4
+    type: word_bank
+    prompt: "Build: “a remedy whose effect is proven”"
+    tokens: ["ein", "Heilmittel,", "dessen", "Wirkung", "bewiesen", "ist", "deren", "sind"]
+    answer: ["ein", "Heilmittel,", "dessen", "Wirkung", "bewiesen", "ist"]
+
+  - id: de-sante-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["die Ernährungsweise", "diet, way of eating"]
+      - ["die Pflegekraft", "carer, nurse"]
+      - ["das Heilmittel", "remedy"]
+
+  - id: de-sante-b2-02.e6
+    type: mcq
+    prompt: "“Die Ansteckung erfolgt über Viren, ___ Verbreitung schnell ist.”"
+    options: ["deren", "dessen", "denen"]
+    answer: "deren"
+    explain: "Viren is plural → deren (whose)."

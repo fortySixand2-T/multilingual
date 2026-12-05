@@ -1,0 +1,39 @@
+id: de-economie-b2-01
+title: "Globalisation & the conditional"
+grammar_point: "Konjunktiv II (present): Wenn … wäre / gäbe, würde …"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [de_globalisierung, de_wachstum, de_ungleichheit, de_wettbewerb, de_prekaere_beschaeftigung, de_handel]
+pass_threshold: 8.0
+exercises:
+  - id: de-economie-b2-01.e1
+    type: mcq
+    prompt: "“Wenn der Handel freier ___, würde das Wachstum steigen.”"
+    options: ["wäre", "ist", "war"]
+    answer: "wäre"
+    explain: "A hypothetical condition takes Konjunktiv II: wenn … wäre, … würde …"
+
+  - id: de-economie-b2-01.e2
+    type: translate
+    prompt: "Translate: “If there were more competition, prices would fall.”"
+    answer: "Wenn es mehr Wettbewerb gäbe, würden die Preise sinken."
+    accept: ["Gäbe es mehr Wettbewerb, würden die Preise sinken.", "Wenn es mehr Wettbewerb gäbe, würden die Preise fallen."]
+
+  - id: de-economie-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/globalisierung-de.mp3
+    answer: "Globalisierung"
+    prompt: "Type the word you hear."
+
+  - id: de-economie-b2-01.e4
+    type: word_bank
+    prompt: "Build: “Inequality would be smaller.”"
+    tokens: ["Die", "Ungleichheit", "wäre", "kleiner", "ist", "würden"]
+    answer: ["Die", "Ungleichheit", "wäre", "kleiner"]
+
+  - id: de-economie-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["die prekäre Beschäftigung", "precarious employment"]
+      - ["die Globalisierung", "globalisation"]
+      - ["das Wachstum", "(economic) growth"]

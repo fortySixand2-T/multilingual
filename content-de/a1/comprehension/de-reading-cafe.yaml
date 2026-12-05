@@ -1,0 +1,26 @@
+id: de-read-cafe-01
+level: a1
+skill: reading
+title: "Im Café"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  Marie geht in ein Café. Sie sagt: „Guten Tag, einen Kaffee, bitte.“
+  Der Kellner antwortet: „Gern. Mit Zucker?“ Marie sagt: „Nein, danke.“
+questions:
+  - id: de-read-cafe-01.q1
+    prompt: "Wo ist Marie?"
+    options:
+      - "Im Park"
+      - "In einem Café"
+      - "Zu Hause"
+    answer: "In einem Café"
+    explain: "« Marie geht in ein Café. »"
+  - id: de-read-cafe-01.q2
+    prompt: "Möchte sie Zucker?"
+    options:
+      - "Das steht nicht im Text."
+      - "Ja"
+      - "Nein"
+    answer: "Nein"
+    explain: "Der Kellner fragt « Mit Zucker? », und Marie sagt « Nein, danke »."

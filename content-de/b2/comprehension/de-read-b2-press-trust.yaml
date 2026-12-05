@@ -1,0 +1,72 @@
+id: de-read-b2-press-trust
+level: b2
+skill: reading
+title: "Wem kann man noch glauben?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Ein Video, das angeblich einen Politiker bei einer abfälligen Bemerkung zeigt,
+  verbreitet sich innerhalb von Stunden millionenfach. Zwei Tage später können
+  Faktenchecker nachweisen, dass die Tonspur manipuliert war. Die Korrektur erreicht
+  allerdings nur einen Bruchteil derer, die das Original gesehen haben. Solche Fälle
+  sind kein Einzelfall mehr, und sie verändern, wie die öffentliche Meinung entsteht.
+
+  Studien konstatieren seit Jahren einen schleichenden Vertrauensverlust in die
+  klassischen Medien. Gleichzeitig informieren sich gerade jüngere Menschen
+  zunehmend über Influencer, die keine Redaktion, keine Gegenrecherche und keinen
+  Pressekodex kennen. Ein persönlicher Erfahrungsbericht wirkt oft glaubwürdiger als
+  eine sorgfältig belegte Reportage, weil er nahbar ist.
+
+  Das öffnet der Manipulation Tür und Tor. Wer genug Reichweite hat, kann alles
+  Mögliche behaupten, ohne Belege darlegen zu müssen. Plattformen verdienen an
+  Empörung; jede Kontroverse bringt Klicks. Zugleich fühlen sich manche Nutzer in
+  ihrer Meinungsfreiheit eingeschränkt, sobald ein Beitrag gelöscht wird, auch wenn
+  er nachweislich falsch war.
+
+  Die Redaktionen reagieren unterschiedlich. Einige legen offen, wie eine Recherche
+  zustande kam, und wollen ihre Arbeitsweise darlegen, statt nur Ergebnisse zu
+  liefern. Andere setzen auf Medienbildung an Schulen: Schülerinnen und Schüler
+  lernen, Quellen zu prüfen und Bilder zurückzuverfolgen. Vertrauen, so das Fazit
+  einer Chefredakteurin, lasse sich nicht einfordern. Man müsse es sich jeden Tag
+  neu verdienen.
+questions:
+  - id: de-read-b2-press-trust.q1
+    prompt: "Welches Problem zeigt das Beispiel des manipulierten Videos?"
+    options:
+      - "Die Korrektur erreicht nur einen Bruchteil des Publikums."
+      - "Faktenchecker arbeiten zu schnell."
+      - "Politiker äußern sich nie abfällig."
+    answer: "Die Korrektur erreicht nur einen Bruchteil des Publikums."
+    explain: "« Die Korrektur erreicht allerdings nur einen Bruchteil derer, die das Original gesehen haben »."
+  - id: de-read-b2-press-trust.q2
+    prompt: "Wie informieren sich jüngere Menschen laut Text zunehmend?"
+    options:
+      - "Über Tageszeitungen"
+      - "Über Influencer ohne Redaktion und Pressekodex"
+      - "Über das Radio"
+    answer: "Über Influencer ohne Redaktion und Pressekodex"
+    explain: "« informieren sich gerade jüngere Menschen zunehmend über Influencer, die keine Redaktion, keine Gegenrecherche und keinen Pressekodex kennen »."
+  - id: de-read-b2-press-trust.q3
+    prompt: "Warum wirkt ein persönlicher Erfahrungsbericht oft glaubwürdiger?"
+    options:
+      - "Weil er besser belegt ist"
+      - "Weil er von einer Redaktion geprüft wurde"
+      - "Weil er nahbar ist"
+    answer: "Weil er nahbar ist"
+    explain: "« wirkt oft glaubwürdiger als eine sorgfältig belegte Reportage, weil er nahbar ist »."
+  - id: de-read-b2-press-trust.q4
+    prompt: "Womit verdienen die Plattformen laut Text Geld?"
+    options:
+      - "Mit Faktenchecks"
+      - "Mit Empörung und Kontroversen"
+      - "Mit Medienbildung"
+    answer: "Mit Empörung und Kontroversen"
+    explain: "« Plattformen verdienen an Empörung; jede Kontroverse bringt Klicks »."
+  - id: de-read-b2-press-trust.q5
+    prompt: "Was meint die Chefredakteurin zum Thema Vertrauen?"
+    options:
+      - "Man kann es per Gesetz einfordern."
+      - "Man muss es sich jeden Tag neu verdienen."
+      - "Es ist endgültig verloren."
+    answer: "Man muss es sich jeden Tag neu verdienen."
+    explain: "« Man müsse es sich jeden Tag neu verdienen »."

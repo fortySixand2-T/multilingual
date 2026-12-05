@@ -1,0 +1,11 @@
+id: de-write-b-opinion
+level: a1
+section: B
+title: "Ihre Meinung sagen"
+min_words: 150
+max_words: 250
+prompt: |
+  Manche Menschen finden es wichtig, eine zweite Sprache zu lernen. Sind Sie
+  auch dieser Meinung? Sagen Sie Ihre Meinung und begründen Sie sie mit
+  konkreten Beispielen aus Ihrer Erfahrung.
+target_vocab: [de_woche, de_tag, de_stunde]

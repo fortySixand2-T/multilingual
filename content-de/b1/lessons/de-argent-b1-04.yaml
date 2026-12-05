@@ -1,0 +1,71 @@
+id: de-argent-b1-04
+title: "Banking & taxes"
+grammar_point: "numbers and rates: Der Zinssatz liegt bei 3,5 Prozent"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_sparkonto, de_zinsen, de_zinssatz, de_ratenkredit, de_insolvenz, de_kreditwuerdigkeit, de_kreditrahmen, de_geldanlage, de_fonds, de_anlageberater, de_nachlass, de_testament, de_spende, de_steuererklaerung, de_steuerrueckzahlung, de_kontofuehrungsgebuehr, de_kontostand, de_waehrung]
+pass_threshold: 8.0
+exercises:
+  - id: de-argent-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["das Sparkonto", "savings account"]
+      - ["die Zinsen", "interest (plural only)"]
+      - ["der Ratenkredit", "instalment loan"]
+      - ["die Insolvenz", "insolvency, bankruptcy"]
+      - ["die Kreditwürdigkeit", "creditworthiness, credit rating"]
+
+  - id: de-argent-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["der Kreditrahmen", "credit limit"]
+      - ["der Anlageberater", "investment adviser"]
+      - ["der Nachlass", "estate (of someone who died)"]
+      - ["die Steuerrückzahlung", "tax refund"]
+      - ["die Kontoführungsgebühr", "bank account fee"]
+
+  - id: de-argent-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["der Zinssatz", "interest rate"]
+      - ["die Geldanlage", "investment"]
+      - ["der Fonds", "fund"]
+      - ["das Testament", "will (testament)"]
+      - ["die Spende", "donation"]
+
+  - id: de-argent-b1-04.e4
+    type: mcq
+    prompt: "“Der ___ liegt bei 3,5 Prozent.”"
+    options: ["Zinssatz", "Kontostand", "Fonds"]
+    answer: "Zinssatz"
+    explain: "der Zinssatz = the interest rate; liegen bei = to stand at."
+
+  - id: de-argent-b1-04.e5
+    type: mcq
+    prompt: "“Bis zum 31. Juli muss ich meine ___ abgeben.”"
+    options: ["Steuererklärung", "Spende", "Währung"]
+    answer: "Steuererklärung"
+    explain: "die Steuererklärung = the tax return."
+
+  - id: de-argent-b1-04.e6
+    type: word_bank
+    prompt: "Build: “My account balance is low.”"
+    tokens: ["Mein", "Kontostand", "ist", "niedrig", "Meine", "hoch"]
+    answer: ["Mein", "Kontostand", "ist", "niedrig"]
+
+  - id: de-argent-b1-04.e7
+    type: translate
+    prompt: "Translate: “She has written a will.”"
+    answer: "Sie hat ein Testament geschrieben."
+    accept: ["Sie hat ein Testament gemacht."]
+
+  - id: de-argent-b1-04.e8
+    type: listen_type
+    audio_ref: b1/audio/geldanlage-de.mp3
+    answer: "Geldanlage"
+    prompt: "Type the word you hear."
+
+  - id: de-argent-b1-04.e9
+    type: match_pairs
+    pairs:
+      - ["die Steuererklärung", "tax return"]

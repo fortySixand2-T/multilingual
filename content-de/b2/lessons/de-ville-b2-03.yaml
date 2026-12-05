@@ -1,0 +1,45 @@
+id: de-ville-b2-03
+title: "The metropolis — gradual progression"
+grammar_point: "parallel progression: in dem Maße, wie …"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_metropole, de_zersiedelung, de_sanierung, de_radweg, de_verkehrsbelastung, de_gruenflaeche]
+pass_threshold: 8.0
+exercises:
+  - id: de-ville-b2-03.e1
+    type: mcq
+    prompt: "“In dem Maße, ___ die Metropole wächst, nimmt die Zersiedelung zu.”"
+    options: ["wie", "als", "dass"]
+    answer: "wie"
+    explain: "in dem Maße, wie … = (in proportion) as …; the verb goes to the end."
+
+  - id: de-ville-b2-03.e2
+    type: translate
+    prompt: "Translate: “a new cycle path”"
+    answer: "ein neuer Radweg"
+    accept: ["ein neuer Fahrradweg"]
+
+  - id: de-ville-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/sanierung-de.mp3
+    answer: "Sanierung"
+    prompt: "Type the word you hear."
+
+  - id: de-ville-b2-03.e4
+    type: word_bank
+    prompt: "Build: “As green spaces disappear, the city gets hotter.”"
+    tokens: ["In", "dem", "Maße,", "wie", "Grünflächen", "verschwinden,", "wird", "die", "Stadt", "heißer", "als", "werden"]
+    answer: ["In", "dem", "Maße,", "wie", "Grünflächen", "verschwinden,", "wird", "die", "Stadt", "heißer"]
+
+  - id: de-ville-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["die Metropole", "metropolis"]
+      - ["die Zersiedelung", "urban sprawl"]
+      - ["die Sanierung", "renovation, rehabilitation"]
+
+  - id: de-ville-b2-03.e6
+    type: translate
+    prompt: "Translate: “The traffic load is increasing.”"
+    answer: "Die Verkehrsbelastung nimmt zu."
+    accept: ["Die Verkehrsbelastung steigt."]

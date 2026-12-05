@@ -1,0 +1,38 @@
+id: de-read-a2-forum
+level: a2
+skill: reading
+title: "Eine Nachricht in einem Forum"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Hallo zusammen! Nächsten Monat will ich für eine neue Arbeit nach Leipzig umziehen. Ich
+  suche eine Wohnung, nicht zu teuer, in der Nähe der S-Bahn, denn mein Budget ist eher
+  niedrig. Kennt jemand ein gutes Viertel für junge Leute? Und wie hoch ist eine Miete
+  ungefähr? Wichtig für mich: Ich brauche schnelles Internet, weil ich oft von zu Hause
+  arbeite. Danke im Voraus für eure Tipps! Schreibt mir einfach hier im Netzwerk oder
+  aufs Handy.
+questions:
+  - id: de-read-a2-forum.q1
+    prompt: "Warum zieht die Person nach Leipzig?"
+    options:
+      - "Für eine neue Arbeit"
+      - "Für das Studium"
+      - "Wegen der Familie"
+    answer: "Für eine neue Arbeit"
+    explain: "« Nächsten Monat will ich für eine neue Arbeit nach Leipzig umziehen. »"
+  - id: de-read-a2-forum.q2
+    prompt: "Was für eine Wohnung sucht die Person?"
+    options:
+      - "Eine große Wohnung mit Garten"
+      - "Eine Wohnung im Stadtzentrum"
+      - "Eine Wohnung, nicht zu teuer, in der Nähe der S-Bahn"
+    answer: "Eine Wohnung, nicht zu teuer, in der Nähe der S-Bahn"
+    explain: "« Ich suche eine Wohnung, nicht zu teuer, in der Nähe der S-Bahn »"
+  - id: de-read-a2-forum.q3
+    prompt: "Warum braucht die Person schnelles Internet?"
+    options:
+      - "Sie spielt gern am Computer."
+      - "Sie arbeitet oft von zu Hause."
+      - "Sie sieht viele Filme."
+    answer: "Sie arbeitet oft von zu Hause."
+    explain: "« Ich brauche schnelles Internet, weil ich oft von zu Hause arbeite. »"

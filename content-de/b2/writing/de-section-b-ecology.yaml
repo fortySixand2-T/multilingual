@@ -1,0 +1,14 @@
+id: de-write-b2-ecology
+level: b2
+section: B
+title: "Persönliches Verhalten oder Gesetze?"
+min_words: 250
+max_words: 350
+prompt: |
+  „Gegen den Klimawandel bringt es wenig, das eigene Verhalten zu ändern: Nur
+  strenge Gesetze können wirklich etwas bewirken.“ Setzen Sie sich in einem
+  argumentierenden, gut gegliederten Text mit dieser Aussage auseinander: Nennen
+  Sie Argumente dafür und dagegen, veranschaulichen Sie sie mit konkreten
+  Beispielen (etwa der Energiewende) und formulieren Sie am Schluss Ihre eigene
+  Meinung. Achten Sie auf passende Konnektoren.
+target_vocab: [de_klimawandel, de_co2_fussabdruck, de_erneuerbare_energien, de_ressourcenschonung]

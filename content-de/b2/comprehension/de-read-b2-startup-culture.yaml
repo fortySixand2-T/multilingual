@@ -1,0 +1,76 @@
+id: de-read-b2-startup-culture
+level: b2
+skill: reading
+title: "Wachstum um jeden Preis: Die Gründerszene auf dem Prüfstand"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Berlin gilt als Hauptstadt der deutschen Gründerszene. In ehemaligen Fabrikhallen
+  in Kreuzberg und Friedrichshain sitzen junge Teams vor Laptops und träumen davon,
+  das nächste große Start-up zu werden. Die Strategie ist meist dieselbe: schnell
+  wachsen, Kunden gewinnen, Marktanteil erobern, und sich erst später um die
+  Rentabilität kümmern.
+
+  Jahrelang ging diese Rechnung auf. Solange die Zinsen niedrig waren, floss Geld
+  reichlich. Eine Finanzierungsrunde folgte der nächsten, und Investoren
+  interessierten sich mehr für Wachstum als für Profit. Seit die Zinsen gestiegen
+  sind, hat sich das Bild gedreht. Plötzlich zählt die Liquidität: Wie viele Monate
+  reicht das Geld noch? Viele Firmen haben Stellen gestrichen, andere suchen ihr Heil
+  in einer Fusion oder hoffen auf eine Übernahme durch einen Konzern, der sie als
+  Tochtergesellschaft weiterführt.
+
+  Die Krise hat Schwächen offengelegt, die vorher niemand sehen wollte. Manche Firmen
+  hatten jahrelang keine nennenswerte Gewinnspanne, weil sie Lieferungen unter
+  Kosten anboten. In der Wirtschaftsprüfung tauchten Verbindlichkeiten auf, die in
+  keiner Präsentation standen; bei einzelnen Unternehmen war der wichtigste
+  Vermögenswert die Hoffnung. Themen wie Compliance und solide
+  Unternehmensführung galten lange als langweilig. Heute verlangen Aktionäre genau
+  das.
+
+  Wer jetzt überleben will, muss umdenken. Die Umstrukturierung ist schmerzhaft:
+  Teile des Geschäfts werden per Outsourcing ausgelagert, die Lieferkette wird
+  vereinfacht, die Expansion ins Ausland gestoppt. Gefragt ist eine klare
+  Positionierung statt des Versprechens, alles für alle zu sein. Investitionen
+  fließen wieder, aber in Firmen, die zeigen können, wie sie Geld verdienen.
+  Vielleicht ist das keine Krise der Gründerszene, sondern ihr Erwachsenwerden.
+questions:
+  - id: de-read-b2-startup-culture.q1
+    prompt: "Welche Strategie verfolgen viele junge Firmen laut Text?"
+    options:
+      - "Sofort profitabel sein und langsam wachsen"
+      - "Schnell wachsen und sich erst später um die Rentabilität kümmern"
+      - "Nur im Inland verkaufen"
+    answer: "Schnell wachsen und sich erst später um die Rentabilität kümmern"
+    explain: "« schnell wachsen, Kunden gewinnen, Marktanteil erobern, und sich erst später um die Rentabilität kümmern »."
+  - id: de-read-b2-startup-culture.q2
+    prompt: "Was hat sich seit dem Anstieg der Zinsen verändert?"
+    options:
+      - "Die Investoren geben noch mehr Geld aus."
+      - "Die Gründerszene ist nach München gezogen."
+      - "Plötzlich zählt die Liquidität."
+    answer: "Plötzlich zählt die Liquidität."
+    explain: "« Plötzlich zählt die Liquidität: Wie viele Monate reicht das Geld noch? »"
+  - id: de-read-b2-startup-culture.q3
+    prompt: "Was kam bei der Prüfung mancher Firmen ans Licht?"
+    options:
+      - "Verbindlichkeiten, die in keiner Präsentation standen"
+      - "Zu hohe Gewinne"
+      - "Zu viele Mitarbeiter in der Compliance"
+    answer: "Verbindlichkeiten, die in keiner Präsentation standen"
+    explain: "« In der Wirtschaftsprüfung tauchten Verbindlichkeiten auf, die in keiner Präsentation standen »."
+  - id: de-read-b2-startup-culture.q4
+    prompt: "Was verlangen Aktionäre heute?"
+    options:
+      - "Mehr Expansion ins Ausland"
+      - "Compliance und solide Unternehmensführung"
+      - "Niedrigere Preise für die Kunden"
+    answer: "Compliance und solide Unternehmensführung"
+    explain: "« Themen wie Compliance und solide Unternehmensführung galten lange als langweilig. Heute verlangen Aktionäre genau das »."
+  - id: de-read-b2-startup-culture.q5
+    prompt: "Wie deutet der Autor die aktuelle Lage am Ende?"
+    options:
+      - "Als Ende der Gründerszene"
+      - "Als vorübergehende Laune der Investoren"
+      - "Als Erwachsenwerden der Gründerszene"
+    answer: "Als Erwachsenwerden der Gründerszene"
+    explain: "« Vielleicht ist das keine Krise der Gründerszene, sondern ihr Erwachsenwerden »."

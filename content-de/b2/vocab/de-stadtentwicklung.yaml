@@ -1,0 +1,143 @@
+- id: de_stadtplanung
+  de: "die Stadtplanung"
+  ipa: diː ˈʃtatplaːnʊŋ
+  en: "urban planning"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_mobilitaet
+  de: "die Mobilität"
+  ipa: diː mobiliˈtɛːt
+  en: "mobility"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_berufsverkehr
+  de: "der Berufsverkehr"
+  ipa: deːɐ bəˈʁuːfsfɛʁkeːɐ
+  en: "rush-hour traffic"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_umland
+  de: "das Umland"
+  ipa: das ˈʊmlant
+  en: "surrounding area, outskirts"
+  gender: n
+  pos: noun
+  tags: ["city"]
+
+- id: de_stadtentwicklung
+  de: "die Stadtentwicklung"
+  ipa: diː ˈʃtatɛntvɪklʊŋ
+  en: "urban development"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_verdichtung
+  de: "die Verdichtung"
+  ipa: diː fɛɐˈdɪçtʊŋ
+  en: "(urban) densification, density"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_fussgaengerzone
+  de: "die Fußgängerzone"
+  ipa: diː ˈfuːsgɛŋɐtsoːnə
+  en: "pedestrian zone"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_infrastruktur
+  de: "die Infrastruktur"
+  ipa: diː ˈɪnfʁaʃtʁʊktuːɐ
+  en: "infrastructure"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_gentrifizierung
+  de: "die Gentrifizierung"
+  ipa: diː gɛntʁifiˈtsiːʁʊŋ
+  en: "gentrification"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_sozialer_wohnungsbau
+  de: "der soziale Wohnungsbau"
+  ipa: deːɐ zoˈtsjaːlə ˈvoːnʊŋsbaʊ
+  en: "social housing"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_nahverkehr
+  de: "der öffentliche Nahverkehr"
+  ipa: deːɐ ˈœfəntlɪçə ˈnaːfɛʁkeːɐ
+  en: "local public transport"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_strassennetz
+  de: "das Straßennetz"
+  ipa: das ˈʃtʁaːsənnɛts
+  en: "road network"
+  gender: n
+  pos: noun
+  tags: ["city"]
+
+- id: de_metropole
+  de: "die Metropole"
+  ipa: diː metʁoˈpoːlə
+  en: "metropolis"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_zersiedelung
+  de: "die Zersiedelung"
+  ipa: diː tsɛɐˈziːdəlʊŋ
+  en: "urban sprawl"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_sanierung
+  de: "die Sanierung"
+  ipa: diː zaˈniːʁʊŋ
+  en: "renovation, rehabilitation"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_radweg
+  de: "der Radweg"
+  ipa: deːɐ ˈʁaːtveːk
+  en: "cycle path"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_verkehrsbelastung
+  de: "die Verkehrsbelastung"
+  ipa: diː fɛʁˈkeːɐsbəlastʊŋ
+  en: "traffic congestion, traffic load"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_gruenflaeche
+  de: "die Grünfläche"
+  ipa: diː ˈgʁyːnflɛçə
+  en: "green space"
+  gender: f
+  pos: noun
+  tags: ["city"]

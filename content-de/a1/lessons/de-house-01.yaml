@@ -1,0 +1,73 @@
+id: de-house-01
+title: "Around the house"
+grammar_point: "where? in / auf / unter + dative: im Kühlschrank, unter dem Stuhl"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_stuhl, de_kleiderschrank, de_schublade, de_regal, de_teppich, de_vorhang, de_kissen, de_decke, de_bettlaken, de_spiegel, de_lampe, de_dusche, de_badewanne, de_spuele, de_kuehlschrank, de_schrank, de_balkon, de_garage, de_keller, de_toilette]
+pass_threshold: 8.0
+exercises:
+  - id: de-house-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Stuhl", "chair"]
+      - ["der Kleiderschrank", "wardrobe"]
+      - ["die Schublade", "drawer"]
+      - ["das Regal", "shelf"]
+      - ["der Teppich", "rug, carpet"]
+
+  - id: de-house-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Vorhang", "curtain"]
+      - ["das Kissen", "pillow, cushion"]
+      - ["die Decke", "blanket; ceiling"]
+      - ["der Spiegel", "mirror"]
+      - ["die Lampe", "lamp"]
+
+  - id: de-house-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Dusche", "shower"]
+      - ["der Kühlschrank", "fridge"]
+      - ["der Schrank", "cupboard, closet"]
+      - ["der Balkon", "balcony"]
+      - ["der Keller", "cellar, basement"]
+
+  - id: de-house-01.e4
+    type: mcq
+    prompt: "“Die Milch ist ___ Kühlschrank.” (in the fridge)"
+    options: ["im", "auf dem", "unter dem"]
+    answer: "im"
+    explain: "Where? → dative: in + dem = im Kühlschrank."
+
+  - id: de-house-01.e5
+    type: translate
+    prompt: "Translate: “the mirror”"
+    answer: "der Spiegel"
+    accept: ["Spiegel"]
+
+  - id: de-house-01.e6
+    type: word_bank
+    prompt: "Build: “The rug is under the chair.”"
+    tokens: ["Der", "Teppich", "liegt", "unter", "dem", "Stuhl", "den", "auf"]
+    answer: ["Der", "Teppich", "liegt", "unter", "dem", "Stuhl"]
+
+  - id: de-house-01.e7
+    type: listen_type
+    audio_ref: a1/audio/badewanne-de.mp3
+    answer: "Badewanne"
+    prompt: "Type the word you hear."
+
+  - id: de-house-01.e8
+    type: mcq
+    prompt: "Where do you wash the dishes?"
+    options: ["in der Spüle", "im Bettlaken", "in der Garage"]
+    answer: "in der Spüle"
+    explain: "die Spüle = the kitchen sink → in der Spüle (dative)."
+
+  - id: de-house-01.e9
+    type: match_pairs
+    pairs:
+      - ["die Garage", "garage"]
+      - ["die Toilette", "toilet, washroom"]
+      - ["das Bettlaken", "bed sheet"]

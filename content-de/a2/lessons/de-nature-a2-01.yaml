@@ -1,0 +1,75 @@
+id: de-nature-a2-01
+title: "Nature & the outdoors"
+grammar_point: "where to? in den Wald (accusative) — where? im Wald (dative)"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_berg, de_fluss, de_see, de_meer, de_wald, de_baum, de_blume, de_gras, de_ast, de_insel, de_huegel, de_feld, de_sand, de_stein, de_stern, de_mond, de_wanderweg, de_wanderung, de_land, de_tal]
+pass_threshold: 8.0
+exercises:
+  - id: de-nature-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Berg", "mountain"]
+      - ["der Fluss", "river"]
+      - ["der See", "lake"]
+      - ["das Meer", "sea"]
+      - ["der Wald", "forest, woods"]
+
+  - id: de-nature-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Baum", "tree"]
+      - ["die Blume", "flower"]
+      - ["das Gras", "grass"]
+      - ["der Ast", "branch"]
+      - ["die Insel", "island"]
+
+  - id: de-nature-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["der Hügel", "hill"]
+      - ["das Feld", "field"]
+      - ["der Sand", "sand"]
+      - ["der Stein", "stone"]
+      - ["der Stern", "star"]
+
+  - id: de-nature-a2-01.e4
+    type: match_pairs
+    pairs:
+      - ["der Mond", "moon"]
+      - ["der Wanderweg", "hiking trail"]
+      - ["die Wanderung", "hike"]
+      - ["das Land", "countryside; country"]
+      - ["das Tal", "valley"]
+
+  - id: de-nature-a2-01.e5
+    type: mcq
+    prompt: "“Am Sonntag gehen wir in ___ Wald.” (where to?)"
+    options: ["den", "dem", "im"]
+    answer: "den"
+    explain: "Where to? → accusative: in den Wald."
+
+  - id: de-nature-a2-01.e6
+    type: mcq
+    prompt: "“Wir machen eine Wanderung in ___ Bergen.” (where?)"
+    options: ["den", "die", "das"]
+    answer: "den"
+    explain: "Where? → dative plural: in den Bergen."
+
+  - id: de-nature-a2-01.e7
+    type: word_bank
+    prompt: "Build: “The children play in the sand.”"
+    tokens: ["Die", "Kinder", "spielen", "im", "Sand", "in", "den"]
+    answer: ["Die", "Kinder", "spielen", "im", "Sand"]
+
+  - id: de-nature-a2-01.e8
+    type: translate
+    prompt: "Translate: “the lake”"
+    answer: "der See"
+    accept: ["See"]
+
+  - id: de-nature-a2-01.e9
+    type: listen_type
+    audio_ref: a2/audio/insel-de.mp3
+    answer: "Insel"
+    prompt: "Type the word you hear."

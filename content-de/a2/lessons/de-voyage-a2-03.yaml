@@ -1,0 +1,55 @@
+id: de-voyage-a2-03
+title: "Talking about a trip — review"
+grammar_point: "the Perfekt: wir sind angekommen, wir haben ein Andenken gekauft"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 9
+new_vocab: [de_grenze, de_zoll, de_andenken, de_reisefuehrer, de_route, de_aufenthalt, de_abfahrt, de_ankunft]
+pass_threshold: 8.0
+exercises:
+  - id: de-voyage-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["die Grenze", "border"]
+      - ["der Zoll", "customs"]
+      - ["das Andenken", "souvenir"]
+      - ["der Reiseführer", "guidebook; tour guide"]
+
+  - id: de-voyage-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["die Route", "route, itinerary"]
+      - ["der Aufenthalt", "stay"]
+      - ["die Abfahrt", "departure"]
+      - ["die Ankunft", "arrival"]
+
+  - id: de-voyage-a2-03.e3
+    type: mcq
+    prompt: "“Wir haben ein ___ für meine Mutter gekauft.”"
+    options: ["Andenken", "Zoll", "Abfahrt"]
+    answer: "Andenken"
+    explain: "das Andenken = the souvenir."
+
+  - id: de-voyage-a2-03.e4
+    type: mcq
+    prompt: "“Die ___ ist um 9 Uhr, die Ankunft um 12 Uhr.”"
+    options: ["Abfahrt", "Grenze", "Route"]
+    answer: "Abfahrt"
+    explain: "die Abfahrt = departure; die Ankunft = arrival."
+
+  - id: de-voyage-a2-03.e5
+    type: translate
+    prompt: "Translate: “the stay”"
+    answer: "der Aufenthalt"
+    accept: ["Aufenthalt"]
+
+  - id: de-voyage-a2-03.e6
+    type: word_bank
+    prompt: "Build: “We arrived at the border.”"
+    tokens: ["Wir", "sind", "an", "der", "Grenze", "angekommen", "haben", "die"]
+    answer: ["Wir", "sind", "an", "der", "Grenze", "angekommen"]
+
+  - id: de-voyage-a2-03.e7
+    type: word_bank
+    prompt: "Build: “The guidebook is very useful.”"
+    tokens: ["Der", "Reiseführer", "ist", "sehr", "nützlich", "Die", "nützliche"]
+    answer: ["Der", "Reiseführer", "ist", "sehr", "nützlich"]

@@ -1,0 +1,38 @@
+id: de-environnement-b1-01
+title: "Climate change"
+grammar_point: "comparatives: mehr / weniger … als; je … desto"
+grammar_category: "Adjectives & comparison"
+est_minutes: 6
+new_vocab: [de_umwelt, de_verschmutzung, de_klima, de_erderwaermung]
+pass_threshold: 8.0
+exercises:
+  - id: de-environnement-b1-01.e1
+    type: mcq
+    prompt: "“Je wärmer das Klima wird, ___ gefährlicher wird es.”"
+    options: ["desto", "als", "wie"]
+    answer: "desto"
+    explain: "je + comparative …, desto + comparative = the more …, the more …"
+
+  - id: de-environnement-b1-01.e2
+    type: translate
+    prompt: "Translate: “Pollution is worse than ten years ago.”"
+    answer: "Die Verschmutzung ist schlimmer als vor zehn Jahren."
+
+  - id: de-environnement-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/erderwarmung-de.mp3
+    answer: "Erderwärmung"
+    prompt: "Type the word you hear."
+
+  - id: de-environnement-b1-01.e4
+    type: word_bank
+    prompt: "Build: “We must protect the environment.”"
+    tokens: ["Wir", "müssen", "die", "Umwelt", "schützen", "der", "schützt"]
+    answer: ["Wir", "müssen", "die", "Umwelt", "schützen"]
+
+  - id: de-environnement-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Umwelt", "environment"]
+      - ["die Verschmutzung", "pollution"]
+      - ["das Klima", "climate"]

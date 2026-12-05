@@ -1,0 +1,39 @@
+id: de-listen-a1-a-la-terrasse
+level: a1
+skill: listening
+title: "Auf der Terrasse"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-a1-a-la-terrasse.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Hallo! Können wir auf der Terrasse sitzen? Ja, natürlich. Für mich eine Tasse Kaffee mit
+  Milch und Zucker. Und für mich einen Kakao. Und für den Kleinen eine Limonade mit Eiswürfeln
+  und Zitrone. Heute kein Bier? Nein, danke, nur ein Glas Wasser. Die Rechnung, bitte. Hier
+  ist das Trinkgeld.
+questions:
+  - id: de-listen-a1-a-la-terrasse.q1
+    prompt: "Wo möchten sie sitzen?"
+    options:
+      - "Auf der Terrasse"
+      - "An der Tür"
+      - "An der Theke"
+    answer: "Auf der Terrasse"
+    explain: "« Können wir auf der Terrasse sitzen? »"
+  - id: de-listen-a1-a-la-terrasse.q2
+    prompt: "Was trinkt der Kleine?"
+    options:
+      - "Eine Limonade"
+      - "Einen Kakao"
+      - "Einen Kaffee mit Milch"
+    answer: "Eine Limonade"
+    explain: "« Und für den Kleinen eine Limonade mit Eiswürfeln und Zitrone. »"
+  - id: de-listen-a1-a-la-terrasse.q3
+    prompt: "Was lässt die Person am Ende da?"
+    options:
+      - "Das Trinkgeld"
+      - "Eine Tasse"
+      - "Ein Bier"
+    answer: "Das Trinkgeld"
+    explain: "« Hier ist das Trinkgeld. »"

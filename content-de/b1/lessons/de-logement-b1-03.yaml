@@ -1,0 +1,47 @@
+id: de-logement-b1-03
+title: "Moving and ownership (review)"
+grammar_point: "separable verbs in the Perfekt: Wir sind eingezogen"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_umzug, de_nebenkosten, de_makler, de_wohnflaeche, de_heizung, de_einrichtung, de_einziehen, de_hypothek, de_vorort, de_eigentumswohnung]
+pass_threshold: 8.0
+exercises:
+  - id: de-logement-b1-03.e1
+    type: mcq
+    prompt: "“Wir sind letzten Monat in die neue Wohnung ___.”"
+    options: ["eingezogen", "einziehen", "einzogen"]
+    answer: "eingezogen"
+    explain: "einziehen is separable: Partizip II eingezogen, with sein."
+
+  - id: de-logement-b1-03.e2
+    type: translate
+    prompt: "Translate: “The utilities are included.”"
+    answer: "Die Nebenkosten sind inklusive."
+    accept: ["Die Nebenkosten sind inbegriffen."]
+
+  - id: de-logement-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/heizung-de.mp3
+    answer: "Heizung"
+    prompt: "Type the word you hear."
+
+  - id: de-logement-b1-03.e4
+    type: word_bank
+    prompt: "Build: “The move was stressful.”"
+    tokens: ["Der", "Umzug", "war", "stressig", "Die", "Umzüge"]
+    answer: ["Der", "Umzug", "war", "stressig"]
+
+  - id: de-logement-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["der Makler", "estate agent"]
+      - ["der Vorort", "suburb"]
+      - ["die Eigentumswohnung", "owner-occupied flat, condo"]
+      - ["der Umzug", "move (house)"]
+
+  - id: de-logement-b1-03.e6
+    type: mcq
+    prompt: "“Wie groß ist die ___? — 75 Quadratmeter.”"
+    options: ["Wohnfläche", "Hypothek", "Einrichtung"]
+    answer: "Wohnfläche"
+    explain: "die Wohnfläche = the living space, in square metres."

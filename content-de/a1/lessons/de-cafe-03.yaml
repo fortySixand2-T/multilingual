@@ -1,0 +1,62 @@
+id: de-cafe-03
+title: "At the café — review"
+grammar_point: "ordering politely"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_kakao, de_limonade, de_tasse, de_trinkgeld, de_broetchen, de_terrasse, de_eiswuerfel, de_zitrone]
+pass_threshold: 8.0
+exercises:
+  - id: de-cafe-03.e1
+    type: mcq
+    prompt: "What do you ask for to pay? “Die ___, bitte!”"
+    options: ["Rechnung", "Milch", "Tasse"]
+    answer: "Rechnung"
+    explain: "die Rechnung = the bill. ‘Die Rechnung, bitte!’ or ‘Zahlen, bitte!’"
+
+  - id: de-cafe-03.e2
+    type: translate
+    prompt: "Translate: “a coffee”"
+    answer: "ein Kaffee"
+    accept: ["einen Kaffee", "Kaffee"]
+
+  - id: de-cafe-03.e3
+    type: word_bank
+    prompt: "Build: “A coffee, please.”"
+    tokens: ["Einen", "Kaffee", "bitte", "Tee"]
+    answer: ["Einen", "Kaffee", "bitte"]
+
+  - id: de-cafe-03.e4
+    type: mcq
+    prompt: "Which is a hot drink?"
+    options: ["der Tee", "das Wasser", "der Saft"]
+    answer: "der Tee"
+    explain: "der Tee = tea."
+
+  - id: de-cafe-03.e5
+    type: match_pairs
+    pairs:
+      - ["das Wasser", "water"]
+      - ["das Bier", "beer"]
+      - ["der Wein", "wine"]
+
+  - id: de-cafe-03.e6
+    type: match_pairs
+    pairs:
+      - ["die Limonade", "lemonade"]
+      - ["die Tasse", "cup"]
+      - ["das Trinkgeld", "tip"]
+      - ["das Brötchen", "bread roll"]
+
+  - id: de-cafe-03.e7
+    type: match_pairs
+    pairs:
+      - ["die Terrasse", "terrace"]
+      - ["der Eiswürfel", "ice cube"]
+      - ["die Zitrone", "lemon"]
+      - ["der Kakao", "hot chocolate, cocoa"]
+
+  - id: de-cafe-03.e8
+    type: word_bank
+    prompt: "Build: “I would like a hot chocolate, please.”"
+    tokens: ["Ich", "möchte", "einen", "Kakao", "bitte", "eine"]
+    answer: ["Ich", "möchte", "einen", "Kakao", "bitte"]

@@ -1,0 +1,161 @@
+- id: de_diaspora
+  de: "die Diaspora"
+  ipa: diː diˈaspoʁa
+  en: "diaspora"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_exil
+  de: "das Exil"
+  ipa: das ɛˈksiːl
+  en: "exile"
+  gender: n
+  pos: noun
+  tags: ["migration"]
+
+- id: de_auswanderung
+  de: "die Auswanderung"
+  ipa: diː ˈaʊsvandəʁʊŋ
+  en: "emigration"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_asyl
+  de: "das Asyl"
+  ipa: das aˈzyːl
+  en: "asylum"
+  gender: n
+  pos: noun
+  tags: ["migration"]
+
+- id: de_staatenlose
+  de: "der Staatenlose"
+  ipa: deːɐ ˈʃtaːtənloːzə
+  en: "stateless person"
+  gender: mf
+  fem: "die Staatenlose"
+  fem_ipa: diː ˈʃtaːtənloːzə
+  pos: noun
+  tags: ["migration"]
+
+- id: de_obergrenze
+  de: "die Obergrenze"
+  ipa: diː ˈoːbɐgʁɛntsə
+  en: "cap, upper limit"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_bleiberecht
+  de: "das Bleiberecht"
+  ipa: das ˈblaɪbəʁɛçt
+  en: "right to remain"
+  gender: n
+  pos: noun
+  tags: ["migration"]
+
+- id: de_illegalitaet
+  de: "die Illegalität"
+  ipa: diː ɪlegaliˈtɛːt
+  en: "living without legal status, illegality"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_exodus
+  de: "der Exodus"
+  ipa: deːɐ ˈɛksodʊs
+  en: "exodus"
+  gender: m
+  pos: noun
+  tags: ["migration"]
+
+- id: de_braindrain
+  de: "der Braindrain"
+  ipa: deːɐ ˈbʁeːndʁeːn
+  en: "brain drain"
+  gender: m
+  pos: noun
+  tags: ["migration"]
+
+- id: de_akkulturation
+  de: "die Akkulturation"
+  ipa: diː akʊltuʁaˈtsjoːn
+  en: "acculturation"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_assimilation
+  de: "die Assimilation"
+  ipa: diː asimilaˈtsioːn
+  en: "assimilation"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_zusammenleben
+  de: "das Zusammenleben"
+  ipa: das tsuˈzamənleːbən
+  en: "living together, coexistence"
+  gender: n
+  pos: noun
+  tags: ["migration"]
+
+- id: de_entwurzelung
+  de: "die Entwurzelung"
+  ipa: diː ɛntˈvʊʁtsəlʊŋ
+  en: "uprooting"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_gastfreundschaft
+  de: "die Gastfreundschaft"
+  ipa: diː ˈgastfʁɔʏntʃaft
+  en: "hospitality"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_fremdenfeindlichkeit
+  de: "die Fremdenfeindlichkeit"
+  ipa: diː ˈfʁɛmdənfaɪntlɪçkaɪt
+  en: "xenophobia"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_migrationsbewegung
+  de: "die Migrationsbewegung"
+  ipa: diː migʁaˈtsjoːnsbəveːgʊŋ
+  en: "migration flow"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_rueckfuehrung
+  de: "die Rückführung"
+  ipa: diː ˈʁʏkfyːʁʊŋ
+  en: "repatriation, return"
+  gender: f
+  pos: noun
+  tags: ["migration"]
+
+- id: de_daueraufenthalt
+  de: "der Daueraufenthalt"
+  ipa: deːɐ ˈdaʊɐaʊfɛnthalt
+  en: "permanent residence"
+  gender: m
+  pos: noun
+  tags: ["migration"]
+
+- id: de_sprachfoerderung
+  de: "die Sprachförderung"
+  ipa: diː ˈʃpʁaːxfœʁdəʁʊŋ
+  en: "language support (for newcomers)"
+  gender: f
+  pos: noun
+  tags: ["migration"]

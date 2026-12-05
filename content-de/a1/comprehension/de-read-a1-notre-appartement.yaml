@@ -1,0 +1,37 @@
+id: de-read-a1-notre-appartement
+level: a1
+skill: reading
+title: "Unsere Wohnung"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Wir haben zwei Schlafzimmer. Auf meinem Bett liegen ein Kissen, ein Bettlaken und
+  eine warme Decke. Das Bad ist klein: Es gibt eine Dusche, aber keine Badewanne. Die
+  Toilette ist daneben. In der Küche ist die Spüle unter dem Fenster, und der
+  Kühlschrank ist groß. Unsere Fahrräder stehen in der Garage. Die alten Kisten sind
+  im Keller.
+questions:
+  - id: de-read-a1-notre-appartement.q1
+    prompt: "Was liegt auf dem Bett?"
+    options:
+      - "Ein Kissen, ein Bettlaken und eine Decke"
+      - "Eine Lampe"
+      - "Ein Spiegel"
+    answer: "Ein Kissen, ein Bettlaken und eine Decke"
+    explain: "« Auf meinem Bett liegen ein Kissen, ein Bettlaken und eine warme Decke. »"
+  - id: de-read-a1-notre-appartement.q2
+    prompt: "Was gibt es nicht im Bad?"
+    options:
+      - "Eine Toilette"
+      - "Eine Dusche"
+      - "Eine Badewanne"
+    answer: "Eine Badewanne"
+    explain: "« Es gibt eine Dusche, aber keine Badewanne. »"
+  - id: de-read-a1-notre-appartement.q3
+    prompt: "Wo sind die Fahrräder?"
+    options:
+      - "In der Garage"
+      - "Im Keller"
+      - "In der Küche"
+    answer: "In der Garage"
+    explain: "« Unsere Fahrräder stehen in der Garage. »"

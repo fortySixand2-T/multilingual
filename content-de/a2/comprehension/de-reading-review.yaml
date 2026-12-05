@@ -1,0 +1,36 @@
+id: de-read-a2-review
+level: a2
+skill: reading
+title: "Eine Bewertung für ein Restaurant"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Wir haben am Samstagabend im Restaurant „Bei Marie“ gegessen. Der Service war schnell,
+  und der Kellner war sehr freundlich. Das Essen war lecker, vor allem der Fisch. Das
+  einzige Problem war der Lärm: Es waren sehr viele Leute da. Die Preise sind fair. Ich
+  denke, alle, die Fisch mögen, sollen hier essen. Wir kommen gern wieder!
+questions:
+  - id: de-read-a2-review.q1
+    prompt: "Wie war der Kellner?"
+    options:
+      - "Langsam"
+      - "Unfreundlich"
+      - "Sehr freundlich"
+    answer: "Sehr freundlich"
+    explain: "« der Kellner war sehr freundlich »"
+  - id: de-read-a2-review.q2
+    prompt: "Was war das einzige Problem?"
+    options:
+      - "Der Lärm"
+      - "Die Preise"
+      - "Das Essen"
+    answer: "Der Lärm"
+    explain: "« Das einzige Problem war der Lärm »"
+  - id: de-read-a2-review.q3
+    prompt: "Was war besonders lecker?"
+    options:
+      - "Der Fisch"
+      - "Das Fleisch"
+      - "Der Nachtisch"
+    answer: "Der Fisch"
+    explain: "« Das Essen war lecker, vor allem der Fisch. »"

@@ -1,0 +1,73 @@
+id: de-justice-b2-01
+title: "The courts"
+grammar_point: "the passive: wird verurteilt, ist verurteilt worden"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_rechtsprechung, de_staatsanwalt, de_prozess, de_urteilsspruch, de_strafmass, de_unschuldsvermutung, de_plaedoyer, de_rueckfall, de_straflosigkeit, de_sanktion, de_entschaedigung, de_haft, de_resozialisierung, de_verjaehrung, de_revision, de_fairness, de_legitimitaet, de_verstoss, de_vergehen, de_strafverfolgung]
+pass_threshold: 8.0
+exercises:
+  - id: de-justice-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Rechtsprechung", "case law, administration of justice"]
+      - ["der Staatsanwalt", "public prosecutor"]
+      - ["der Prozess", "trial"]
+      - ["das Strafmaß", "sentence (length of penalty)"]
+      - ["das Plädoyer", "closing speech, plea"]
+
+  - id: de-justice-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["der Rückfall", "reoffending, relapse"]
+      - ["die Straflosigkeit", "impunity"]
+      - ["die Sanktion", "sanction, penalty"]
+      - ["die Entschädigung", "compensation"]
+      - ["die Revision", "appeal (on points of law)"]
+
+  - id: de-justice-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Fairness", "fairness"]
+      - ["die Legitimität", "legitimacy"]
+      - ["der Verstoß", "offence, violation"]
+      - ["das Vergehen", "misdemeanour, offence"]
+      - ["die Strafverfolgung", "prosecution"]
+
+  - id: de-justice-b2-01.e4
+    type: mcq
+    prompt: "“Der Angeklagte ist zu drei Jahren Haft verurteilt ___.”"
+    options: ["worden", "geworden", "werden"]
+    answer: "worden"
+    explain: "The Perfekt passive is sein + Partizip II + worden (not geworden)."
+
+  - id: de-justice-b2-01.e5
+    type: mcq
+    prompt: "“Das Verfahren ___ wegen Verjährung eingestellt.” (The case is being dropped …)"
+    options: ["wird", "ist", "hat"]
+    answer: "wird"
+    explain: "Vorgangspassiv: werden + Partizip II."
+
+  - id: de-justice-b2-01.e6
+    type: word_bank
+    prompt: "Build: “The verdict was announced yesterday.”"
+    tokens: ["Der", "Urteilsspruch", "wurde", "gestern", "verkündet", "wird", "verkündete"]
+    answer: ["Der", "Urteilsspruch", "wurde", "gestern", "verkündet"]
+
+  - id: de-justice-b2-01.e7
+    type: translate
+    prompt: "Translate: “the presumption of innocence”"
+    answer: "die Unschuldsvermutung"
+    accept: ["Unschuldsvermutung"]
+
+  - id: de-justice-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/resozialisierung-de.mp3
+    answer: "Resozialisierung"
+    prompt: "Type the word you hear."
+
+  - id: de-justice-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["der Urteilsspruch", "verdict"]
+      - ["die Unschuldsvermutung", "presumption of innocence"]
+      - ["die Haft", "detention, custody"]

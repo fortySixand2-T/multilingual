@@ -1,0 +1,62 @@
+id: de-ideas-b1-02
+title: "Wants and needs"
+grammar_point: "Lust haben auf, einverstanden sein mit, Schuld sein"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_beduerfnis, de_lust, de_vergnuegen, de_glueck, de_einverstanden, de_ursache, de_aufmerksamkeit, de_ehrenwort, de_traum, de_blick, de_schuld]
+pass_threshold: 8.0
+exercises:
+  - id: de-ideas-b1-02.e1
+    type: match_pairs
+    pairs:
+      - ["das Ehrenwort", "word of honour"]
+      - ["der Blick", "look, glance, view"]
+      - ["das Bedürfnis", "need"]
+      - ["die Lust", "desire (Lust haben = to feel like)"]
+
+  - id: de-ideas-b1-02.e2
+    type: match_pairs
+    pairs:
+      - ["das Vergnügen", "pleasure"]
+      - ["das Glück", "luck, happiness"]
+      - ["einverstanden", "agreed, in agreement"]
+      - ["die Ursache", "cause"]
+
+  - id: de-ideas-b1-02.e3
+    type: match_pairs
+    pairs:
+      - ["die Aufmerksamkeit", "attention"]
+      - ["der Traum", "dream"]
+      - ["die Schuld", "fault, blame"]
+
+  - id: de-ideas-b1-02.e4
+    type: mcq
+    prompt: "“Hast du ___ auf einen Kaffee?”"
+    options: ["Lust", "Glück", "Schuld"]
+    answer: "Lust"
+    explain: "Lust haben auf + accusative = to feel like."
+
+  - id: de-ideas-b1-02.e5
+    type: mcq
+    prompt: "“Sind Sie mit dem Vorschlag ___?”"
+    options: ["einverstanden", "Vergnügen", "Bedürfnis"]
+    answer: "einverstanden"
+    explain: "einverstanden sein mit = to agree with."
+
+  - id: de-ideas-b1-02.e6
+    type: mcq
+    prompt: "“Das ist nicht deine ___.” (It's not your fault.)"
+    options: ["Schuld", "Ursache", "Traum"]
+    answer: "Schuld"
+    explain: "die Schuld = the fault, the blame."
+
+  - id: de-ideas-b1-02.e7
+    type: word_bank
+    prompt: "Build: “Thank you for your attention.”"
+    tokens: ["Vielen", "Dank", "für", "Ihre", "Aufmerksamkeit", "Ihr", "mit"]
+    answer: ["Vielen", "Dank", "für", "Ihre", "Aufmerksamkeit"]
+
+  - id: de-ideas-b1-02.e8
+    type: translate
+    prompt: "Translate: “Good luck!”"
+    answer: "Viel Glück!"

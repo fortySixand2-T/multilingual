@@ -1,0 +1,40 @@
+id: de-read-a2-le-club-de-sport
+level: a2
+skill: reading
+title: "Der Sportverein"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Mein Sohn spielt Fußball und Eishockey. Seine Schwester mag lieber Basketball und
+  Schwimmen. Am Samstag gibt es ein Spiel auf dem Spielfeld neben der Schule. Vor dem
+  Spiel verlangt der Trainer zehn Minuten Aufwärmen. Das Training dauert eine Stunde, und
+  jeder Spieler muss gut zuhören. Wenn die Mannschaft verliert, ist das nicht schlimm. Im
+  Winter gehen wir mit unseren Schlittschuhen auf die Eisbahn, oder wir fahren zum
+  Skifahren in die Berge. Meine Frau geht zum Turnen und trainiert für einen Marathon.
+  Ich gehe lieber joggen: Joggen ist gut für den Kopf. Für Tennis braucht man einen
+  Schläger, für Fußball nur einen Ball.
+questions:
+  - id: de-read-a2-le-club-de-sport.q1
+    prompt: "Was macht die Schwester gern?"
+    options:
+      - "Fußball und Eishockey"
+      - "Basketball und Schwimmen"
+      - "Tennis und Joggen"
+    answer: "Basketball und Schwimmen"
+    explain: "« Seine Schwester mag lieber Basketball und Schwimmen. »"
+  - id: de-read-a2-le-club-de-sport.q2
+    prompt: "Was verlangt der Trainer vor dem Spiel?"
+    options:
+      - "Eine Stunde Training"
+      - "Einen Marathon"
+      - "Zehn Minuten Aufwärmen"
+    answer: "Zehn Minuten Aufwärmen"
+    explain: "« Vor dem Spiel verlangt der Trainer zehn Minuten Aufwärmen. »"
+  - id: de-read-a2-le-club-de-sport.q3
+    prompt: "Was braucht man für Tennis?"
+    options:
+      - "Einen Schläger"
+      - "Schlittschuhe"
+      - "Nur einen Ball"
+    answer: "Einen Schläger"
+    explain: "« Für Tennis braucht man einen Schläger »"

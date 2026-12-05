@@ -1,0 +1,46 @@
+id: de-ville-b2-02
+title: "Mobility & proportion"
+grammar_point: "proportion: je + comparative …, desto + comparative …"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [de_fussgaengerzone, de_infrastruktur, de_gentrifizierung, de_sozialer_wohnungsbau, de_nahverkehr, de_strassennetz]
+pass_threshold: 8.0
+exercises:
+  - id: de-ville-b2-02.e1
+    type: mcq
+    prompt: "“Je besser der Nahverkehr ist, ___ weniger Menschen fahren Auto.”"
+    options: ["desto", "als", "wie"]
+    answer: "desto"
+    explain: "je + comparative (verb at the end), desto + comparative (verb follows directly)."
+
+  - id: de-ville-b2-02.e2
+    type: translate
+    prompt: "Translate: “The more expensive the rents are, the stronger the gentrification is.”"
+    answer: "Je teurer die Mieten sind, desto stärker ist die Gentrifizierung."
+    accept: ["Je teurer die Mieten sind, umso stärker ist die Gentrifizierung."]
+
+  - id: de-ville-b2-02.e3
+    type: listen_type
+    audio_ref: b2/audio/infrastruktur-de.mp3
+    answer: "Infrastruktur"
+    prompt: "Type the word you hear."
+
+  - id: de-ville-b2-02.e4
+    type: word_bank
+    prompt: "Build: “The pedestrian zone is getting bigger and bigger.”"
+    tokens: ["Die", "Fußgängerzone", "wird", "immer", "größer", "groß", "werden"]
+    answer: ["Die", "Fußgängerzone", "wird", "immer", "größer"]
+
+  - id: de-ville-b2-02.e5
+    type: match_pairs
+    pairs:
+      - ["der soziale Wohnungsbau", "social housing"]
+      - ["der öffentliche Nahverkehr", "local public transport"]
+      - ["die Fußgängerzone", "pedestrian zone"]
+
+  - id: de-ville-b2-02.e6
+    type: mcq
+    prompt: "“Je dichter das Straßennetz ist, ___ mehr Verkehr gibt es.”"
+    options: ["desto", "je", "als"]
+    answer: "desto"
+    explain: "The second half of je … desto starts with desto + comparative, then the verb."

@@ -1,0 +1,33 @@
+id: de-time-01
+title: "Days and time"
+grammar_point: "days of the week: am Montag"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_montag, de_dienstag, de_heute, de_morgen, de_stunde]
+pass_threshold: 8.0
+exercises:
+  - id: de-time-01.e1
+    type: mcq
+    prompt: "Which day comes right after “Montag”?"
+    options: ["Sonntag", "Dienstag", "Samstag"]
+    answer: "Dienstag"
+    explain: "Montag, Dienstag = Monday, Tuesday. On Monday = am Montag."
+
+  - id: de-time-01.e2
+    type: translate
+    prompt: "Translate: “today”"
+    answer: "heute"
+
+  - id: de-time-01.e3
+    type: match_pairs
+    pairs:
+      - ["der Montag", "Monday"]
+      - ["der Dienstag", "Tuesday"]
+      - ["morgen", "tomorrow"]
+
+  - id: de-time-01.e4
+    type: mcq
+    prompt: "“Der Film dauert zwei ___.” (The film lasts two hours.)"
+    options: ["Stunden", "Minuten", "Wochen"]
+    answer: "Stunden"
+    explain: "die Stunde = the hour; plural die Stunden."

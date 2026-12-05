@@ -1,0 +1,38 @@
+id: de-read-menu
+level: a1
+skill: reading
+title: "Das Tagesmenü"
+time_limit_seconds: 120
+pass_threshold: 0.6
+passage: |
+  TAGESMENÜ — 15 €
+  Vorspeise: Gemüsesuppe oder grüner Salat
+  Hauptgericht: Hähnchen mit Reis oder Fisch mit Kartoffeln
+  Nachtisch: Käse oder Apfelkuchen
+  Getränk inklusive: Wasser oder Kaffee
+  Sie können bei jedem Gang zwischen zwei Gerichten wählen.
+questions:
+  - id: de-read-menu.q1
+    prompt: "Wie viel kostet das Tagesmenü?"
+    options:
+      - "5 €"
+      - "50 €"
+      - "15 €"
+    answer: "15 €"
+    explain: "« TAGESMENÜ — 15 € »."
+  - id: de-read-menu.q2
+    prompt: "Welches Hauptgericht können Sie wählen?"
+    options:
+      - "Apfelkuchen"
+      - "Hähnchen mit Reis"
+      - "Gemüsesuppe"
+    answer: "Hähnchen mit Reis"
+    explain: "Hähnchen mit Reis ist ein Hauptgericht; die Suppe ist eine Vorspeise."
+  - id: de-read-menu.q3
+    prompt: "Welches Getränk ist inklusive?"
+    options:
+      - "Wein"
+      - "Wasser oder Kaffee"
+      - "Orangensaft"
+    answer: "Wasser oder Kaffee"
+    explain: "« Getränk inklusive: Wasser oder Kaffee »."

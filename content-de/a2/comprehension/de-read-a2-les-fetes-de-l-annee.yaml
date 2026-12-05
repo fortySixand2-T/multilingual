@@ -1,0 +1,40 @@
+id: de-read-a2-les-fetes-de-l-annee
+level: a2
+skill: reading
+title: "Die Feste im Jahr"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  In Deutschland feiert man viel. Im Dezember ist Weihnachten, und am 31. Dezember feiern
+  wir Silvester mit einem Feuerwerk. Im Februar ist Karneval: Die Kinder tragen Kostüme.
+  Im Frühling feiern wir Ostern, und am 3. Oktober ist der Tag der Deutschen Einheit.
+  Zum Geburtstag meiner Tochter schicke ich ihren Freunden eine Einladung. Ich will
+  zwanzig Leute einladen, aber am Ende zählen wir die Gäste nicht mehr! Unser Raum zu
+  Hause ist zu klein, deshalb mieten wir einen Saal. Wir hängen Dekoration auf und
+  stellen Kerzen auf den Kuchen. Nächsten Monat heiratet mein Bruder, und mein Neffe
+  wird getauft.
+questions:
+  - id: de-read-a2-les-fetes-de-l-annee.q1
+    prompt: "Was feiert man am 31. Dezember?"
+    options:
+      - "Weihnachten"
+      - "Silvester"
+      - "Karneval"
+    answer: "Silvester"
+    explain: "« am 31. Dezember feiern wir Silvester mit einem Feuerwerk »"
+  - id: de-read-a2-les-fetes-de-l-annee.q2
+    prompt: "Warum mietet die Familie einen Saal?"
+    options:
+      - "Der Raum zu Hause ist zu klein."
+      - "Es gibt keinen Kuchen."
+      - "Die Tochter möchte tanzen."
+    answer: "Der Raum zu Hause ist zu klein."
+    explain: "« Unser Raum zu Hause ist zu klein, deshalb mieten wir einen Saal. »"
+  - id: de-read-a2-les-fetes-de-l-annee.q3
+    prompt: "Was passiert nächsten Monat?"
+    options:
+      - "Die Tochter hat Geburtstag."
+      - "Die Familie feiert Ostern."
+      - "Der Bruder heiratet."
+    answer: "Der Bruder heiratet."
+    explain: "« Nächsten Monat heiratet mein Bruder »"

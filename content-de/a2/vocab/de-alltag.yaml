@@ -1,0 +1,159 @@
+- id: de_sache
+  de: "die Sache"
+  ipa: diː ˈzaxə
+  en: "thing"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_idee
+  de: "die Idee"
+  ipa: diː iˈdeː
+  en: "idea"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_geschichte
+  de: "die Geschichte"
+  ipa: diː gəˈʃɪçtə
+  en: "story; history"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_stadt
+  de: "die Stadt"
+  ipa: diː ʃtat
+  en: "town, city"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_foto
+  de: "das Foto"
+  ipa: das ˈfoːto
+  en: "photo"
+  gender: n
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_tasche
+  de: "die Tasche"
+  ipa: diː ˈtaʃə
+  en: "bag"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_saal
+  de: "der Saal"
+  ipa: deːɐ zaːl
+  en: "hall (large room)"
+  gender: m
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_raum
+  de: "der Raum"
+  ipa: deːɐ ʁaʊm
+  en: "room, space"
+  gender: m
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_strecke
+  de: "die Strecke"
+  ipa: diː ˈʃtʁɛkə
+  en: "route, distance"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_weg
+  de: "der Weg"
+  ipa: deːɐ veːk
+  en: "path; way"
+  gender: m
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_ort
+  de: "der Ort"
+  ipa: deːɐ ɔʁt
+  en: "place, spot"
+  gender: m
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_seite
+  de: "die Seite"
+  ipa: diː ˈzaɪtə
+  en: "side; page"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_ende
+  de: "das Ende"
+  ipa: das ˈɛndə
+  en: "end"
+  gender: n
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_linie
+  de: "die Linie"
+  ipa: diː ˈliːniə
+  en: "line"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_laerm
+  de: "der Lärm"
+  ipa: deːɐ lɛʁm
+  en: "noise"
+  gender: m
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_licht
+  de: "das Licht"
+  ipa: das lɪçt
+  en: "light"
+  gender: n
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_stimme
+  de: "die Stimme"
+  ipa: diː ˈʃtɪmə
+  en: "voice"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_bild
+  de: "das Bild"
+  ipa: das bɪlt
+  en: "picture, image"
+  gender: n
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_ruhe
+  de: "die Ruhe"
+  ipa: diː ˈʁuːə
+  en: "quiet, silence"
+  gender: f
+  pos: noun
+  tags: ["everyday"]
+
+- id: de_koerper
+  de: "der Körper"
+  ipa: deːɐ ˈkœʁpɐ
+  en: "body"
+  gender: m
+  pos: noun
+  tags: ["everyday"]

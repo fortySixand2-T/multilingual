@@ -1,0 +1,29 @@
+id: de-maison-a2-01
+title: "Rooms in the house"
+grammar_point: "in + dative for where: im Wohnzimmer, in der Küche"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_haus, de_zimmer, de_wohnzimmer, de_garten, de_miete]
+pass_threshold: 8.0
+exercises:
+  - id: de-maison-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["das Haus", "house"]
+      - ["das Zimmer", "room"]
+      - ["das Wohnzimmer", "living room"]
+      - ["der Garten", "garden"]
+      - ["die Miete", "rent"]
+
+  - id: de-maison-a2-01.e2
+    type: mcq
+    prompt: "“Die Kinder spielen ___ Garten.”"
+    options: ["im", "in die", "in den"]
+    answer: "im"
+    explain: "Where? → dative: in + dem = im Garten."
+
+  - id: de-maison-a2-01.e3
+    type: translate
+    prompt: "Translate: “the rent”"
+    answer: "die Miete"
+    accept: ["Miete"]

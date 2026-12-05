@@ -1,0 +1,11 @@
+id: de-write-a2-travel
+level: a2
+section: B
+title: "Verreisen oder zu Hause bleiben?"
+min_words: 160
+max_words: 260
+prompt: |
+  Im Urlaub reisen manche Menschen gern weit weg, andere bleiben lieber zu Hause.
+  Und Sie, was machen Sie lieber? Sagen Sie Ihre Meinung und begründen Sie sie mit
+  konkreten Beispielen.
+target_vocab: [de_reise, de_urlaub, de_flugzeug, de_besichtigen, de_aufenthalt]

@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Similarity gate between the French app and its Spanish twin.
+"""Similarity gate between the French app and its twins (Spanish, German, …).
 
-The Spanish system is the French skeleton with different data. This checks it
-stays that way, so the two can later merge into one app with a language option:
+Every other language is the French skeleton with different data. This checks it
+stays that way, so they can later merge into one app with a language option.
+A pack is gated once it has a level (a path.yaml); an empty scaffold is not.
 
-  1. layout    every Spanish level uses only the layout French already has
-               (no Spanish-only directories or file kinds), and every French
-               prompt file has its Spanish sibling (prompts/es/<same name>)
-  2. schema    every Spanish file loads through the same models and loaders
+  1. layout    every twin level uses only the layout French already has
+               (no language-only directories or file kinds), and every French
+               prompt file has the twin's sibling (prompts/<code>/<same name>)
+  2. schema    every twin file loads through the same models and loaders
   3. drift     no code outside app/lang/ branches on a language code — the pack's
                fields are the only switch
-  4. report    per-level counts, French vs Spanish (information, not a gate)
+  4. report    per-level counts, twin vs French (information, not a gate)
 
     python scripts/check_parity.py          # gates + parity table
     python scripts/check_parity.py --quiet  # gates only
@@ -31,7 +32,9 @@ from app.exam.loader import load_blueprints
 from app.lang import PACKS, REPO_ROOT
 from app.speech.topics import load_topics
 
-FR, ES = PACKS["fr"], PACKS["es"]
+FR = PACKS["fr"]
+# The packs gated against French: every other pack that has authored a level.
+TWINS = [p for c, p in sorted(PACKS.items()) if c != "fr" and p.levels]
 
 # What a level holds, and how to count it. The loaders double as the schema gate.
 SECTIONS = {
@@ -44,7 +47,8 @@ SECTIONS = {
 }
 
 # A comparison of the language setting / a pack's code against a literal code.
-_DRIFT = re.compile(r"""(language|lang|\.code)\s*[!=]=\s*["'](fr|es)["']""")
+_CODES = "|".join(sorted(PACKS))
+_DRIFT = re.compile(rf"""(language|lang|\.code)\s*[!=]=\s*["']({_CODES})["']""")
 _DRIFT_SCAN = ("app", "scripts", "web/src")
 _DRIFT_ALLOWED = ("app/lang/",)
 
@@ -64,24 +68,32 @@ def layout(level_dir: Path) -> set[str]:
 
 def check_layout() -> list[str]:
     failures = []
-    for lvl in levels(ES.content_root):
-        fr_dir = FR.content_root / lvl
-        if not fr_dir.is_dir():
-            failures.append(f"layout: {ES.content_dir}/{lvl} has no French counterpart")
-            continue
-        extra = layout(ES.content_root / lvl) - layout(fr_dir)
-        failures += [
-            f"layout: {ES.content_dir}/{lvl}/{x} is not in the French layout" for x in sorted(extra)
-        ]
+    for twin in TWINS:
+        for lvl in levels(twin.content_root):
+            fr_dir = FR.content_root / lvl
+            if not fr_dir.is_dir():
+                failures.append(f"layout: {twin.content_dir}/{lvl} has no French counterpart")
+                continue
+            extra = layout(twin.content_root / lvl) - layout(fr_dir)
+            failures += [
+                f"layout: {twin.content_dir}/{lvl}/{x} is not in the French layout"
+                for x in sorted(extra)
+            ]
     return failures
 
 
+def french_prompts() -> list[Path]:
+    """The French LLM prompts (app/**/prompts/*.md), which every twin mirrors."""
+    return sorted((REPO_ROOT / "app").glob("*/prompts/*.md"))
+
+
 def check_prompts() -> list[str]:
-    """Every French LLM prompt (app/**/prompts/*.md) has the Spanish pack's version."""
+    """Every French LLM prompt has each twin pack's version."""
     return [
-        f"prompts: {rel(fr)} has no {ES.name} sibling {rel(ES.prompt_path(fr))}"
-        for fr in sorted((REPO_ROOT / "app").glob("**/prompts/*.md"))
-        if not ES.prompt_path(fr).is_file()
+        f"prompts: {rel(fr)} has no {twin.name} sibling {rel(twin.prompt_path(fr))}"
+        for twin in TWINS
+        for fr in french_prompts()
+        if not twin.prompt_path(fr).is_file()
     ]
 
 
@@ -121,21 +133,21 @@ def check_drift() -> list[str]:
 
 def main(argv: list[str]) -> int:
     failures = check_layout() + check_prompts() + check_drift()
-    rows = []
-    for lvl in levels(FR.content_root):
-        fr, _ = counts(FR.content_root, lvl)
-        if (ES.content_root / lvl / "path.yaml").is_file():
-            es, errs = counts(ES.content_root, lvl)
-            failures += errs
-        else:
-            es = dict.fromkeys(SECTIONS, 0)
-        rows.append((lvl, fr, es))
-
-    if "--quiet" not in argv:
-        print(f"{'level':<6}" + "".join(f"{s:>16}" for s in SECTIONS))
-        for lvl, fr, es in rows:
-            print(f"{lvl:<6}" + "".join(f"{f'{es[s]}/{fr[s]}':>16}" for s in SECTIONS))
-        print("(Spanish/French)\n")
+    french = {lvl: counts(FR.content_root, lvl)[0] for lvl in levels(FR.content_root)}
+    for twin in TWINS:
+        rows = []
+        for lvl, fr in french.items():
+            if (twin.content_root / lvl / "path.yaml").is_file():
+                got, errs = counts(twin.content_root, lvl)
+                failures += errs
+            else:
+                got = dict.fromkeys(SECTIONS, 0)
+            rows.append((lvl, fr, got))
+        if "--quiet" not in argv:
+            print(f"{'level':<6}" + "".join(f"{s:>16}" for s in SECTIONS))
+            for lvl, fr, got in rows:
+                print(f"{lvl:<6}" + "".join(f"{f'{got[s]}/{fr[s]}':>16}" for s in SECTIONS))
+            print(f"({twin.name}/French)\n")
     for f in failures:
         print(f"  - {f}")
     print("parity OK" if not failures else f"{len(failures)} parity problem(s)")

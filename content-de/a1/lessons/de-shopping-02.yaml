@@ -1,0 +1,39 @@
+id: de-shopping-02
+title: "Paying and prices"
+grammar_point: "“Das kostet …”"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_geld, de_angebot, de_groesse, de_kasse, de_euro]
+pass_threshold: 8.0
+exercises:
+  - id: de-shopping-02.e1
+    type: mcq
+    prompt: "Where do you pay? “an der ___”"
+    options: ["Kasse", "Größe", "Karte"]
+    answer: "Kasse"
+    explain: "die Kasse = the checkout, the till."
+
+  - id: de-shopping-02.e2
+    type: translate
+    prompt: "Translate: “money”"
+    answer: "das Geld"
+    accept: ["Geld"]
+
+  - id: de-shopping-02.e3
+    type: listen_type
+    audio_ref: a1/audio/angebot-de.mp3
+    answer: "Angebot"
+    prompt: "Type the word you hear."
+
+  - id: de-shopping-02.e4
+    type: word_bank
+    prompt: "Build: “It costs ten euros.”"
+    tokens: ["Das", "kostet", "zehn", "Euro", "teuer"]
+    answer: ["Das", "kostet", "zehn", "Euro"]
+
+  - id: de-shopping-02.e5
+    type: match_pairs
+    pairs:
+      - ["das Geld", "money"]
+      - ["das Angebot", "special offer, sale"]
+      - ["die Größe", "size"]

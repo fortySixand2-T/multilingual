@@ -1,0 +1,39 @@
+id: de-societe-b2-01
+title: "Society & reported speech"
+grammar_point: "indirect speech with Konjunktiv I (sei, habe, seien)"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [de_engagement, de_manipulation, de_vielfalt, de_kontroverse, de_meinungsfreiheit, de_gemeinsinn]
+pass_threshold: 8.0
+exercises:
+  - id: de-societe-b2-01.e1
+    type: mcq
+    prompt: "“Die Aktivisten sagen, sie ___ Opfer von Manipulation.” (direct speech: Wir sind …)"
+    options: ["seien", "sind", "wären gewesen"]
+    answer: "seien"
+    explain: "Indirect speech: sie sind → sie seien (Konjunktiv I)."
+
+  - id: de-societe-b2-01.e2
+    type: translate
+    prompt: "Translate: “The minister said freedom of expression was in danger.”"
+    answer: "Der Minister sagte, die Meinungsfreiheit sei in Gefahr."
+    accept: ["Der Minister sagte, die Meinungsfreiheit sei gefährdet."]
+
+  - id: de-societe-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/vielfalt-de.mp3
+    answer: "Vielfalt"
+    prompt: "Type the word you hear."
+
+  - id: de-societe-b2-01.e4
+    type: word_bank
+    prompt: "Build: “Many say the controversy harmed the debate.”"
+    tokens: ["Viele", "sagen,", "die", "Kontroverse", "habe", "der", "Debatte", "geschadet", "hat", "haben"]
+    answer: ["Viele", "sagen,", "die", "Kontroverse", "habe", "der", "Debatte", "geschadet"]
+
+  - id: de-societe-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["das Engagement", "commitment, involvement"]
+      - ["der Gemeinsinn", "civic-mindedness, public spirit"]
+      - ["die Manipulation", "manipulation"]

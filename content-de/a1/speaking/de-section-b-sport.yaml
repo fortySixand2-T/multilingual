@@ -1,0 +1,23 @@
+id: de-speak-a1-b-sport
+level: a1
+section: B
+title: "Zusammen Sport machen"
+prompt: |
+  Sie möchten mit einem Freund Sport machen. Er hat keine Lust. Überzeugen Sie
+  ihn, mitzukommen.
+points:
+  - "der Sport und der Ort"
+  - "der Tag und die Uhrzeit"
+  - "Sport ist gut für die Gesundheit"
+  - "es ist nicht teuer"
+openers:
+  - de: "Sport? Nein danke, das mag ich nicht. Warum soll ich mitkommen?"
+    en: "Sport? No thanks, I don't like it. Why should I come along?"
+  - de: "Hallo! Mit dir Sport machen? Ich bin zu müde. Warum ist das eine gute Idee?"
+    en: "Hi! Do sport with you? I'm too tired. Why is it a good idea?"
+  - de: "Ach nein, kein Sport! Ich bleibe lieber auf dem Sofa. Hast du einen guten Grund?"
+    en: "Oh no, not sport! I'd rather stay on the sofa. Do you have a good reason?"
+  - de: "Laufen am Wochenende? Aber es regnet, und samstags schlafe ich gern lange. Warum soll ich mitkommen?"
+    en: "Running at the weekend? But it's raining, and I like sleeping in on Saturdays. Why should I come?"
+  - de: "Hallo! Sport ist nichts für mich. Was schlägst du vor?"
+    en: "Hi! Sport isn't for me. What are you suggesting?"

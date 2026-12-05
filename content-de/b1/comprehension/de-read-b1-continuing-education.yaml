@@ -1,0 +1,58 @@
+id: de-read-b1-continuing-education
+level: b1
+skill: reading
+title: "Als Erwachsener wieder lernen"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Immer mehr Erwachsene drücken noch einmal die Schulbank. Manche möchten den Beruf
+  wechseln und machen eine Umschulung, zum Beispiel vom Einzelhandel in die Pflege.
+  Andere hoffen auf eine Beförderung oder auf den Aufstieg in eine höhere Position.
+
+  Die Angebote sind vielfältig: Die Volkshochschule bietet Kurse am Abend an,
+  private Anbieter Kurse im Internet. Der große Vorteil ist, dass man weiter arbeiten
+  kann und kein Gehalt verliert. Manche Firmen bezahlen die Weiterbildung sogar.
+
+  Das Lernen im Internet hat aber seinen Preis. Es verlangt viel
+  Selbstständigkeit und eine gute Zeitplanung, denn niemand kontrolliert, ob man
+  den Unterricht wirklich besucht. „Am Anfang dachte ich, das schaffe ich
+  nebenbei“, erzählt Sandra, 41. „Nach einem Monat musste ich mir feste Lernzeiten
+  in den Kalender schreiben.“ Ihr Dozent hat ihr geholfen, ihren Lernprozess besser
+  zu organisieren.
+
+  Trotz der Müdigkeit sagen die meisten Befragten, dass sich die Mühe lohnt. Sie
+  haben neues Wissen gewonnen, ihr Niveau verbessert und oft auch mehr
+  Selbstvertrauen bekommen.
+questions:
+  - id: de-read-b1-continuing-education.q1
+    prompt: "Warum lernen manche Erwachsene noch einmal?"
+    options:
+      - "Um den Beruf zu wechseln oder eine Beförderung zu bekommen"
+      - "Weil ihre Firma sie dazu zwingt"
+      - "Um weniger zu arbeiten"
+    answer: "Um den Beruf zu wechseln oder eine Beförderung zu bekommen"
+    explain: "« Manche möchten den Beruf wechseln » … « Andere hoffen auf eine Beförderung »."
+  - id: de-read-b1-continuing-education.q2
+    prompt: "Was ist der Vorteil von Abendkursen oder Kursen im Internet?"
+    options:
+      - "Sie sind immer kostenlos."
+      - "Man kann gleichzeitig weiter arbeiten."
+      - "Man braucht keine Prüfung."
+    answer: "Man kann gleichzeitig weiter arbeiten."
+    explain: "« Der große Vorteil ist, dass man weiter arbeiten kann und kein Gehalt verliert »."
+  - id: de-read-b1-continuing-education.q3
+    prompt: "Was verlangt das Lernen im Internet?"
+    options:
+      - "Einen sehr guten Computer"
+      - "Viel Geld"
+      - "Viel Selbstständigkeit und eine gute Zeitplanung"
+    answer: "Viel Selbstständigkeit und eine gute Zeitplanung"
+    explain: "« Es verlangt viel Selbstständigkeit und eine gute Zeitplanung »."
+  - id: de-read-b1-continuing-education.q4
+    prompt: "Was denken die meisten Befragten?"
+    options:
+      - "Dass sie zu müde zum Lernen sind"
+      - "Dass sich die Mühe lohnt"
+      - "Dass die Volkshochschule zu teuer ist"
+    answer: "Dass sich die Mühe lohnt"
+    explain: "« Trotz der Müdigkeit sagen die meisten Befragten, dass sich die Mühe lohnt »."

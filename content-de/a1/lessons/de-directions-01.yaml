@@ -1,0 +1,39 @@
+id: de-directions-01
+title: "Asking for directions"
+grammar_point: "formal imperative: Gehen Sie … / Biegen Sie … ab"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 7
+new_vocab: [de_links, de_rechts, de_geradeaus, de_strasse, de_bahnhof]
+pass_threshold: 8.0
+exercises:
+  - id: de-directions-01.e1
+    type: mcq
+    prompt: "“Gehen Sie nach ___!” — the opposite of “links”?"
+    options: ["rechts", "geradeaus", "weit"]
+    answer: "rechts"
+    explain: "links = left, rechts = right, geradeaus = straight ahead."
+
+  - id: de-directions-01.e2
+    type: listen_type
+    audio_ref: a1/audio/links-de.mp3
+    answer: "links"
+    prompt: "Type the direction you hear."
+
+  - id: de-directions-01.e3
+    type: word_bank
+    prompt: "Build: “Go straight ahead.”"
+    tokens: ["Gehen", "Sie", "geradeaus", "links"]
+    answer: ["Gehen", "Sie", "geradeaus"]
+
+  - id: de-directions-01.e4
+    type: translate
+    prompt: "Translate: “the train station”"
+    answer: "der Bahnhof"
+    accept: ["Bahnhof"]
+
+  - id: de-directions-01.e5
+    type: mcq
+    prompt: "“Gehen Sie die ___ entlang.” (…along the street.)"
+    options: ["Straße", "Brücke", "Ecke"]
+    answer: "Straße"
+    explain: "die Straße = the street."

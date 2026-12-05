@@ -1,0 +1,46 @@
+id: de-listen-b2-telephones-a-l-ecole
+level: b2
+skill: listening
+title: "Debatte: Handys in der Schule"
+time_limit_seconds: 150
+audio_ref: b2/audio/de-listen-b2-telephones-a-l-ecole.mp3
+accent: de
+allow_replay: false
+pass_threshold: 0.6
+script: |
+  Seit September ist die private Nutzung von Handys an den Schulen in Hessen
+  verboten. Die Leiterin einer Gesamtschule in Offenbach ist bereit, Stellung zu
+  beziehen. Ihr zufolge haben die Schülerinnen und Schüler gelernt, in den Pausen
+  ohne Bildschirm auszukommen, und die Maßnahme hat wohl zu einem ruhigeren Klima
+  beigetragen. Sie räumt jedoch ein, dass manche Eltern die Regel nur schwer
+  akzeptieren: Sie wollen ihr Kind jederzeit erreichen können. Die ständige
+  Erreichbarkeit ist für viele Familien zur Gewohnheit geworden. Für einen
+  Bildungsforscher reicht ein Verbot nicht aus. Man müsse den Jugendlichen auch
+  beibringen, kritisch mit digitalen Medien umzugehen und zu wissen, welche digitale
+  Spur sie hinterlassen, statt das Verbot als einzige Antwort zu sehen. Sonst wachse
+  die digitale Kluft zwischen Familien, die das zu Hause leisten, und allen anderen.
+questions:
+  - id: de-listen-b2-telephones-a-l-ecole.q1
+    prompt: "Was haben die Schüler laut der Schulleiterin gelernt?"
+    options:
+      - "Ihr Handy nur noch im Unterricht zu benutzen"
+      - "In den Pausen ohne Bildschirm auszukommen"
+      - "Ihre Eltern seltener anzurufen"
+    answer: "In den Pausen ohne Bildschirm auszukommen"
+    explain: "« haben die Schülerinnen und Schüler gelernt, in den Pausen ohne Bildschirm auszukommen »."
+  - id: de-listen-b2-telephones-a-l-ecole.q2
+    prompt: "Was scheinen manche Eltern zu befürchten?"
+    options:
+      - "Ihr Kind nicht mehr jederzeit erreichen zu können"
+      - "Dass die Schule das Handy behält"
+      - "Dass das Klima in der Schule schlechter wird"
+    answer: "Ihr Kind nicht mehr jederzeit erreichen zu können"
+    explain: "« Sie wollen ihr Kind jederzeit erreichen können »."
+  - id: de-listen-b2-telephones-a-l-ecole.q3
+    prompt: "Was schlägt der Bildungsforscher vor?"
+    options:
+      - "Das Verbot auf alle Altersstufen auszuweiten"
+      - "Das Verbot wieder abzuschaffen"
+      - "Den Jugendlichen einen kritischen Umgang mit digitalen Medien beizubringen"
+    answer: "Den Jugendlichen einen kritischen Umgang mit digitalen Medien beizubringen"
+    explain: "« Man müsse den Jugendlichen auch beibringen, kritisch mit digitalen Medien umzugehen »."

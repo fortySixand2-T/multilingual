@@ -1,0 +1,62 @@
+id: de-read-b1-cafe-philo
+level: b1
+skill: reading
+title: "Das Philosophie-Café am Donnerstag"
+time_limit_seconds: 240
+pass_threshold: 0.6
+passage: |
+  Jeden Donnerstagabend treffen sich im Café „Sokrates“ in Freiburg etwa zwanzig
+  Menschen, um über große Fragen zu sprechen. Letzte Woche ging es um Frieden und
+  Krieg. Ein Student meinte: „Frieden ist nicht einfach das Gegenteil von Krieg. Man
+  hat ihn nicht für immer, man muss jeden Tag etwas tun, um ihn zu erhalten.“ Über
+  die Kraft sagte er: „Mit Kraft kann man den anderen nur zum Schweigen bringen,
+  aber nicht überzeugen. So findet man nicht die Wahrheit.“
+
+  Nicht alle waren einverstanden. Ein Mann fragte nach der Rolle des Staates:
+  Braucht eine Gesellschaft nicht auch Ordnung? Eine junge Frau wollte wissen, ob
+  die Ursache eines Krieges immer bei einer Seite liegt oder ob alle eine Schuld
+  tragen.
+
+  Dann sprach eine ältere Dame über die Liebe. Ihr Mann ist vor zehn Jahren
+  gestorben. „Der Tod nimmt die Liebe nicht weg“, sagte sie. „Sie verschwindet nicht,
+  sie ändert nur ihre Form.“ Alle hörten ihr mit großer Aufmerksamkeit zu.
+
+  Zum Schluss fragte jemand nach dem Sinn des Lebens: Ist es das Glück, das
+  Vergnügen, die Lust? Oder braucht die Seele vor allem einen Traum? Die
+  Moderatorin lächelte: „Wir haben heute keine Antwort gefunden, und das ist auch
+  nicht unser Ziel. Hier lernt man, einen kritischen Geist zu entwickeln und die
+  Welt mit einem anderen Blick zu sehen. Das ist ein Bedürfnis, das wir alle haben.
+  Nächste Woche sind Sie wieder dabei? Ehrenwort?“
+questions:
+  - id: de-read-b1-cafe-philo.q1
+    prompt: "Was muss man laut dem Studenten für den Frieden tun?"
+    options:
+      - "Jeden Tag etwas tun, um ihn zu erhalten"
+      - "Einen starken Staat haben"
+      - "Den Krieg vergessen"
+    answer: "Jeden Tag etwas tun, um ihn zu erhalten"
+    explain: "« man muss jeden Tag etwas tun, um ihn zu erhalten »."
+  - id: de-read-b1-cafe-philo.q2
+    prompt: "Was denkt der Student über die Kraft?"
+    options:
+      - "Mit ihr findet man die Wahrheit."
+      - "Sie ist für den Frieden nötig."
+      - "Mit ihr kann man den anderen nur zum Schweigen bringen."
+    answer: "Mit ihr kann man den anderen nur zum Schweigen bringen."
+    explain: "« Mit Kraft kann man den anderen nur zum Schweigen bringen, aber nicht überzeugen »."
+  - id: de-read-b1-cafe-philo.q3
+    prompt: "Was sagt die ältere Dame über die Liebe?"
+    options:
+      - "Sie endet mit dem Tod."
+      - "Sie verschwindet nicht, sie ändert nur ihre Form."
+      - "Sie ist ein Traum."
+    answer: "Sie verschwindet nicht, sie ändert nur ihre Form."
+    explain: "« Sie verschwindet nicht, sie ändert nur ihre Form »."
+  - id: de-read-b1-cafe-philo.q4
+    prompt: "Wozu dient so ein Abend laut der Moderatorin?"
+    options:
+      - "Um die richtige Antwort zu finden"
+      - "Um neue Freunde zu finden"
+      - "Um einen kritischen Geist zu entwickeln"
+    answer: "Um einen kritischen Geist zu entwickeln"
+    explain: "« Hier lernt man, einen kritischen Geist zu entwickeln »."

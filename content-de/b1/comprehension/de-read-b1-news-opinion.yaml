@@ -1,0 +1,39 @@
+id: de-read-b1-news-opinion
+level: b1
+skill: reading
+title: "Soziale Netzwerke und Nachrichten"
+time_limit_seconds: 240
+pass_threshold: 0.6
+passage: |
+  Immer mehr Menschen, vor allem junge, informieren sich über soziale Netzwerke. Das
+  ist schnell und kostenlos. Allerdings bekommt man leicht den Eindruck, alles zu
+  wissen, obwohl man nur die Überschriften gelesen hat. Bevor man eine Nachricht
+  glaubt, sollte man daher mehrere Quellen vergleichen. Oft kann man dann
+  feststellen, dass dieselbe Geschichte ganz anders erzählt wird. Ein Gerücht
+  verbreitet sich in wenigen Stunden, die Korrektur kommt meistens zu spät. Wir
+  sollten mehr nachdenken über das, was wir teilen.
+questions:
+  - id: de-read-b1-news-opinion.q1
+    prompt: "Warum informieren sich viele Menschen über soziale Netzwerke?"
+    options:
+      - "Weil die Informationen immer richtig sind"
+      - "Weil es schnell und kostenlos ist"
+      - "Weil es keine Zeitungen mehr gibt"
+    answer: "Weil es schnell und kostenlos ist"
+    explain: "« Das ist schnell und kostenlos »."
+  - id: de-read-b1-news-opinion.q2
+    prompt: "Was rät der Autor, bevor man eine Nachricht glaubt?"
+    options:
+      - "Mehrere Quellen zu vergleichen"
+      - "Nur die Überschrift zu lesen"
+      - "Die Nachricht sofort zu teilen"
+    answer: "Mehrere Quellen zu vergleichen"
+    explain: "« Bevor man eine Nachricht glaubt, sollte man daher mehrere Quellen vergleichen »."
+  - id: de-read-b1-news-opinion.q3
+    prompt: "Was verbreitet sich laut Text sehr schnell?"
+    options:
+      - "Die Korrektur"
+      - "Eine Zeitung"
+      - "Ein Gerücht"
+    answer: "Ein Gerücht"
+    explain: "« Ein Gerücht verbreitet sich in wenigen Stunden »."

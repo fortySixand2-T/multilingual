@@ -1,0 +1,42 @@
+id: de-read-email-invite
+level: a1
+skill: reading
+title: "Eine Einladung per E-Mail"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  Von: Lukas
+  An: Sophie
+  Betreff: Abendessen am Samstag
+
+  Hallo Sophie,
+  ich mache am Samstag um 19 Uhr ein Abendessen bei mir. Möchtest du kommen? Bring
+  bitte einen Nachtisch mit, wenn du kannst. Danach können wir noch zusammen
+  ausgehen. Bitte antworte mir bis Freitag.
+  Bis bald
+  Lukas
+questions:
+  - id: de-read-email-invite.q1
+    prompt: "An welchem Tag ist das Abendessen?"
+    options:
+      - "Am Samstag"
+      - "Am Sonntag"
+      - "Am Freitag"
+    answer: "Am Samstag"
+    explain: "« ich mache am Samstag um 19 Uhr ein Abendessen bei mir »."
+  - id: de-read-email-invite.q2
+    prompt: "Was soll Sophie mitbringen?"
+    options:
+      - "Brot"
+      - "Einen Nachtisch"
+      - "Einen Wein"
+    answer: "Einen Nachtisch"
+    explain: "« Bring bitte einen Nachtisch mit »."
+  - id: de-read-email-invite.q3
+    prompt: "Bis wann soll Sophie antworten?"
+    options:
+      - "Bis Montag"
+      - "Bis Samstag"
+      - "Bis Freitag"
+    answer: "Bis Freitag"
+    explain: "« Bitte antworte mir bis Freitag. »"

@@ -1,0 +1,73 @@
+id: de-travail-b2-04
+title: "Labour relations"
+grammar_point: "consequence: sodass / so …, dass"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_unterbesetzung, de_arbeitsueberlastung, de_vereinbarkeit, de_lohngerechtigkeit, de_glaeserne_decke, de_prekarisierung, de_plattformarbeit, de_subunternehmer, de_vielseitigkeit, de_mitarbeiterbindung, de_fluktuation, de_betriebsklima, de_arbeitsmedizin, de_arbeitsunfall, de_dienstaufsichtsbeschwerde, de_tarifverhandlung, de_streik]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["die Vereinbarkeit von Familie und Beruf", "work-life balance"]
+      - ["die Lohngerechtigkeit", "pay equity"]
+      - ["die Prekarisierung", "growing job insecurity"]
+      - ["die Plattformarbeit", "gig work, platform work"]
+      - ["der Subunternehmer", "subcontractor"]
+
+  - id: de-travail-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["die Vielseitigkeit", "versatility"]
+      - ["die Mitarbeiterbindung", "staff retention"]
+      - ["das Betriebsklima", "workplace atmosphere"]
+      - ["die Arbeitsmedizin", "occupational health"]
+      - ["der Arbeitsunfall", "workplace accident"]
+
+  - id: de-travail-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Dienstaufsichtsbeschwerde", "formal grievance"]
+      - ["die Tarifverhandlung", "collective bargaining"]
+      - ["die Unterbesetzung", "understaffing"]
+      - ["die Arbeitsüberlastung", "work overload"]
+      - ["die gläserne Decke", "glass ceiling"]
+
+  - id: de-travail-b2-04.e4
+    type: mcq
+    prompt: "“Es gibt eine starke Unterbesetzung, ___ alle Überstunden machen.”"
+    options: ["sodass", "damit", "obwohl"]
+    answer: "sodass"
+    explain: "sodass = so that (result); the verb goes to the end."
+
+  - id: de-travail-b2-04.e5
+    type: mcq
+    prompt: "“Die Arbeitsüberlastung war ___ groß, dass viele gekündigt haben.”"
+    options: ["so", "sodass", "zu"]
+    answer: "so"
+    explain: "so + adjective …, dass … = so … that …"
+
+  - id: de-travail-b2-04.e6
+    type: word_bank
+    prompt: "Build: “The union called a strike, so that production came to a standstill.”"
+    tokens: ["Die", "Gewerkschaft", "rief", "zum", "Streik", "auf,", "sodass", "die", "Produktion", "stillstand", "damit", "stehen"]
+    answer: ["Die", "Gewerkschaft", "rief", "zum", "Streik", "auf,", "sodass", "die", "Produktion", "stillstand"]
+
+  - id: de-travail-b2-04.e7
+    type: translate
+    prompt: "Translate: “the glass ceiling”"
+    answer: "die gläserne Decke"
+    accept: ["gläserne Decke"]
+
+  - id: de-travail-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/fluktuation-de.mp3
+    answer: "Fluktuation"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["die Fluktuation", "staff turnover"]
+      - ["der Streik", "strike"]
+      - ["die Vereinbarkeit von Familie und Beruf", "work-life balance"]

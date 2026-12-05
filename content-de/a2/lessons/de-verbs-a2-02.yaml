@@ -1,0 +1,55 @@
+id: de-verbs-a2-02
+title: "Giving and taking"
+grammar_point: "dative person + accusative thing: Ich schenke ihr ein Buch"
+grammar_category: "Pronouns"
+est_minutes: 7
+new_vocab: [de_zurueckgeben, de_schicken, de_schenken, de_bringen, de_bekommen, de_zeigen, de_stellen, de_lassen, de_behalten, de_wegwerfen, de_verkaufen]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbs-a2-02.e1
+    type: match_pairs
+    pairs:
+      - ["zurückgeben", "to give back"]
+      - ["schicken", "to send"]
+      - ["schenken", "to give (as a present)"]
+      - ["bringen", "to bring"]
+
+  - id: de-verbs-a2-02.e2
+    type: match_pairs
+    pairs:
+      - ["bekommen", "to receive, to get"]
+      - ["zeigen", "to show"]
+      - ["stellen", "to put (upright)"]
+      - ["lassen", "to leave; to let"]
+
+  - id: de-verbs-a2-02.e3
+    type: match_pairs
+    pairs:
+      - ["behalten", "to keep"]
+      - ["wegwerfen", "to throw away"]
+      - ["verkaufen", "to sell"]
+
+  - id: de-verbs-a2-02.e4
+    type: mcq
+    prompt: "“Ich schenke ___ Mutter Blumen.”"
+    options: ["meiner", "meine", "meinen"]
+    answer: "meiner"
+    explain: "The person who receives is dative: meiner Mutter."
+
+  - id: de-verbs-a2-02.e5
+    type: mcq
+    prompt: "“Kannst du ___ das Foto zeigen?”"
+    options: ["mir", "mich", "ich"]
+    answer: "mir"
+    explain: "jemandem etwas zeigen: mir (dative)."
+
+  - id: de-verbs-a2-02.e6
+    type: word_bank
+    prompt: "Build: “I'm giving him the book back.”"
+    tokens: ["Ich", "gebe", "ihm", "das", "Buch", "zurück", "ihn", "den"]
+    answer: ["Ich", "gebe", "ihm", "das", "Buch", "zurück"]
+
+  - id: de-verbs-a2-02.e7
+    type: translate
+    prompt: "Translate: “to sell”"
+    answer: "verkaufen"

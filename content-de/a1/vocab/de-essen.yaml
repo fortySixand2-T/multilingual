@@ -1,0 +1,143 @@
+- id: de_brot
+  de: "das Brot"
+  ipa: das bʁoːt
+  en: "bread"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_kaese
+  de: "der Käse"
+  ipa: deːɐ ˈkɛːzə
+  en: "cheese"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_apfel
+  de: "der Apfel"
+  ipa: deːɐ ˈapfəl
+  en: "apple"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_haehnchen
+  de: "das Hähnchen"
+  ipa: das ˈhɛːnçən
+  en: "chicken (to eat)"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_fisch
+  de: "der Fisch"
+  ipa: deːɐ fɪʃ
+  en: "fish"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_gemuese
+  de: "das Gemüse"
+  ipa: das gəˈmyːzə
+  en: "vegetables"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_fleisch
+  de: "das Fleisch"
+  ipa: das flaɪʃ
+  en: "meat"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_ei
+  de: "das Ei"
+  ipa: das aɪ
+  en: "egg"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_reis
+  de: "der Reis"
+  ipa: deːɐ ʁaɪs
+  en: "rice"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_suppe
+  de: "die Suppe"
+  ipa: diː ˈzʊpə
+  en: "soup"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_butter
+  de: "die Butter"
+  ipa: diː ˈbʊtɐ
+  en: "butter"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_salz
+  de: "das Salz"
+  ipa: das zalts
+  en: "salt"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_pfeffer
+  de: "der Pfeffer"
+  ipa: deːɐ ˈpfɛfɐ
+  en: "pepper"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_salat
+  de: "der Salat"
+  ipa: deːɐ zaˈlaːt
+  en: "salad; lettuce"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_obst
+  de: "das Obst"
+  ipa: das oːpst
+  en: "fruit"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_banane
+  de: "die Banane"
+  ipa: diː baˈnaːnə
+  en: "banana"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_tomate
+  de: "die Tomate"
+  ipa: diː toˈmaːtə
+  en: "tomato"
+  gender: f
+  pos: noun
+  tags: ["food"]
+
+- id: de_kuchen
+  de: "der Kuchen"
+  ipa: deːɐ ˈkuːxən
+  en: "cake"
+  gender: m
+  pos: noun
+  tags: ["food"]

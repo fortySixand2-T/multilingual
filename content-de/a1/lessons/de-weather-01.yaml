@@ -1,0 +1,33 @@
+id: de-weather-01
+title: "The weather"
+grammar_point: "“Es ist …” for weather"
+grammar_category: "Expressions & communication"
+est_minutes: 6
+new_vocab: [de_sonne, de_regen, de_warm, de_kalt, de_wetterbericht]
+pass_threshold: 8.0
+exercises:
+  - id: de-weather-01.e1
+    type: mcq
+    prompt: "“Im Sommer ist es ___.” (in summer)"
+    options: ["warm", "kalt", "Schnee"]
+    answer: "warm"
+    explain: "Im Sommer ist es warm."
+
+  - id: de-weather-01.e2
+    type: translate
+    prompt: "Translate: “the rain”"
+    answer: "der Regen"
+    accept: ["Regen"]
+
+  - id: de-weather-01.e3
+    type: word_bank
+    prompt: "Build: “The sun is shining.”"
+    tokens: ["Die", "Sonne", "scheint", "Der"]
+    answer: ["Die", "Sonne", "scheint"]
+
+  - id: de-weather-01.e4
+    type: mcq
+    prompt: "“Der ___ sagt Sonne für morgen.” (The forecast says sun tomorrow.)"
+    options: ["Wetterbericht", "Jahreszeit", "Temperatur"]
+    answer: "Wetterbericht"
+    explain: "der Wetterbericht = the weather forecast."

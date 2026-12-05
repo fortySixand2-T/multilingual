@@ -1,0 +1,39 @@
+id: de-read-b1-residency-steps
+level: b1
+skill: reading
+title: "Die ersten Behördengänge"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Die Einwanderung nach Deutschland beginnt meistens im Herkunftsland: Zuerst
+  braucht man ein Visum, oft zusammen mit einer Arbeitserlaubnis. Nach der Ankunft
+  folgt die Anmeldung des Wohnsitzes beim Bürgeramt. Den Antrag auf einen
+  Aufenthaltstitel stellt man danach bei der Ausländerbehörde. Jeder Behördengang
+  kostet Zeit, und man muss viele Formulare ausfüllen. Zum Glück gibt es
+  Migrationsberatungsstellen: Sie helfen Einwanderern kostenlos und erklären jeden
+  Schritt.
+questions:
+  - id: de-read-b1-residency-steps.q1
+    prompt: "Was ist oft der erste Schritt?"
+    options:
+      - "Eine Wohnung kaufen"
+      - "Sich beim Bürgeramt anmelden"
+      - "Ein Visum bekommen, oft mit einer Arbeitserlaubnis"
+    answer: "Ein Visum bekommen, oft mit einer Arbeitserlaubnis"
+    explain: "« Zuerst braucht man ein Visum, oft zusammen mit einer Arbeitserlaubnis »."
+  - id: de-read-b1-residency-steps.q2
+    prompt: "Wo stellt man den Antrag auf einen Aufenthaltstitel?"
+    options:
+      - "Bei der Ausländerbehörde"
+      - "Beim Bürgeramt"
+      - "Bei der Migrationsberatungsstelle"
+    answer: "Bei der Ausländerbehörde"
+    explain: "« Den Antrag auf einen Aufenthaltstitel stellt man danach bei der Ausländerbehörde »."
+  - id: de-read-b1-residency-steps.q3
+    prompt: "Wer hilft den Einwanderern?"
+    options:
+      - "Die Arbeitgeber"
+      - "Migrationsberatungsstellen"
+      - "Die Nachbarn"
+    answer: "Migrationsberatungsstellen"
+    explain: "« Zum Glück gibt es Migrationsberatungsstellen: Sie helfen Einwanderern kostenlos »."

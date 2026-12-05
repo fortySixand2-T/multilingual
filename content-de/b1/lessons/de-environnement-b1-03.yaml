@@ -1,0 +1,53 @@
+id: de-environnement-b1-03
+title: "Citizens & society — review"
+grammar_point: "Passiv with modal verbs: Die Artenvielfalt muss geschützt werden"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_planet, de_natur, de_buerger, de_solidaritaet, de_artenvielfalt, de_nachhaltigkeit, de_ressource, de_tierart, de_energiewende, de_fussabdruck]
+pass_threshold: 8.0
+exercises:
+  - id: de-environnement-b1-03.e1
+    type: mcq
+    prompt: "“Die Artenvielfalt muss geschützt ___.”"
+    options: ["werden", "wird", "worden"]
+    answer: "werden"
+    explain: "Modal verb + Passiv: muss + Partizip II + werden."
+
+  - id: de-environnement-b1-03.e2
+    type: translate
+    prompt: "Translate: “Citizens must act.”"
+    answer: "Die Bürger müssen handeln."
+    accept: ["Bürgerinnen und Bürger müssen handeln.", "Bürger müssen handeln."]
+
+  - id: de-environnement-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/nachhaltigkeit-de.mp3
+    answer: "Nachhaltigkeit"
+    prompt: "Type the word you hear."
+
+  - id: de-environnement-b1-03.e4
+    type: word_bank
+    prompt: "Build: “Our footprint is too big.”"
+    tokens: ["Unser", "Fußabdruck", "ist", "zu", "groß", "Unsere", "klein"]
+    answer: ["Unser", "Fußabdruck", "ist", "zu", "groß"]
+
+  - id: de-environnement-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["der Planet", "planet"]
+      - ["die Natur", "nature"]
+      - ["die Ressource", "resource"]
+
+  - id: de-environnement-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["der Bürger", "citizen"]
+      - ["die Solidarität", "solidarity"]
+      - ["die Artenvielfalt", "biodiversity"]
+
+  - id: de-environnement-b1-03.e7
+    type: mcq
+    prompt: "“Die ___ ist eine Herausforderung für ganz Deutschland.”"
+    options: ["Energiewende", "Tierart", "Solidarität"]
+    answer: "Energiewende"
+    explain: "die Energiewende = the switch from fossil and nuclear energy to renewables."

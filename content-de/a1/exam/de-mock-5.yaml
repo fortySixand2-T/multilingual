@@ -1,0 +1,20 @@
+id: de-mock-5
+level: a1
+title: "Übungsprüfung — A1 (5): Ausgehen und unterwegs"
+# Level practice mock (default format); no exam family is named — see docs/german-parallel-plan.md.
+sections:
+  - skill: reading
+    time_limit_seconds: 1800
+    comprehension_set_ids: [de-read-menu, de-read-schedule, de-read-sms, de-read-postcard]
+  - skill: listening
+    time_limit_seconds: 1200
+    comprehension_set_ids: [de-listen-a1-ce-soir, de-listen-directions, de-listen-a1-l-inscription, de-listen-shopping]
+  - skill: writing
+    time_limit_seconds: 1800
+    writing_task_ids: [de-write-a-email-resa]
+  - skill: speaking
+    time_limit_seconds: 1020
+    speaking_prompts:
+      - "Gespräch über Sie (1 Min.): Der Prüfer fragt Sie nach Ihrem Namen, Ihrer Nationalität, Ihrer Familie, Ihrer Arbeit und Ihren Hobbys. Antworten Sie einfach."
+      - "Informationen austauschen (2 Min.): Sie möchten den Prüfer kennenlernen. Stellen Sie Fragen mit diesen Wörtern: Nationalität? · Stadt? · Sprachen? · Musik? · Auto? · Urlaub?"
+      - "Rollenspiel (2 Min.) — Am Bahnhof. Sie möchten am Wochenende wegfahren. Der Prüfer arbeitet am Schalter. Züge: Hamburg 8:10 Uhr (45 €) · Köln 9:30 Uhr (38 €) · München 11:05 Uhr (52 €). Fragen Sie nach den Zeiten und Preisen, wählen Sie einen Zug und kaufen Sie Ihre Fahrkarte. Vergessen Sie nicht, zu grüßen und höflich zu sein."

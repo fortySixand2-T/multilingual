@@ -1,0 +1,38 @@
+id: de-read-jobad
+level: a1
+skill: reading
+title: "Eine Anzeige: Arbeit"
+time_limit_seconds: 150
+pass_threshold: 0.6
+passage: |
+  STELLENANGEBOT
+  Das Café „Kleine Ecke“ sucht einen Kellner oder eine Kellnerin.
+  Arbeit am Wochenende, von 9 bis 15 Uhr. Erfahrung ist nicht nötig.
+  Sie müssen freundlich sein und gern mit Menschen arbeiten.
+  Schicken Sie uns bitte Ihren Namen und Ihr Alter per E-Mail oder kommen Sie ins
+  Café. Wir warten auf Sie!
+questions:
+  - id: de-read-jobad.q1
+    prompt: "Wen sucht das Café?"
+    options:
+      - "Einen Koch oder eine Köchin"
+      - "Einen Kassierer"
+      - "Einen Kellner oder eine Kellnerin"
+    answer: "Einen Kellner oder eine Kellnerin"
+    explain: "« Das Café „Kleine Ecke“ sucht einen Kellner oder eine Kellnerin. »"
+  - id: de-read-jobad.q2
+    prompt: "Wann arbeitet man?"
+    options:
+      - "Am Wochenende, von 9 bis 15 Uhr"
+      - "Am Abend"
+      - "Jeden Tag"
+    answer: "Am Wochenende, von 9 bis 15 Uhr"
+    explain: "« Arbeit am Wochenende, von 9 bis 15 Uhr. »"
+  - id: de-read-jobad.q3
+    prompt: "Braucht man Erfahrung?"
+    options:
+      - "Ja, sehr viel"
+      - "Ja, zwei Jahre"
+      - "Nein"
+    answer: "Nein"
+    explain: "« Erfahrung ist nicht nötig. »"

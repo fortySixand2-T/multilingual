@@ -1,0 +1,75 @@
+id: de-read-b2-labour-shortage
+level: b2
+skill: reading
+title: "Verschiebt der Fachkräftemangel die Machtverhältnisse?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Jahrzehntelang konnten Arbeitgeber auswählen. Der Fachkräftemangel hat das
+  Verhältnis umgekehrt, zumindest in vielen Branchen. Handwerksbetriebe,
+  Pflegeheime und Kitas suchen händeringend Personal, und die Bundesagentur für
+  Arbeit zählt Hunderttausende offene Stellen. Weil die geburtenstarken Jahrgänge in
+  Rente gehen, rechnen Forscher mit einer Lücke von mehreren Millionen
+  Arbeitskräften bis Mitte der 2030er-Jahre.
+
+  Die Symptome ähneln sich überall. Wo Personal fehlt, steigt die Belastung für die
+  Übrigen; Krankmeldungen nehmen zu, Kündigungen auch, und jede Kündigung kostet mehr
+  als die Gehaltserhöhung, die man zuvor verweigert hat. Viele Betriebe reagieren mit
+  einer Prämie für neue Mitarbeiter. Das ist der einfachste Reflex, aber selten der
+  wirksamste: Befragungen zeigen, dass Beschäftigte vor allem wegen des Betriebsklimas
+  und der täglichen Anerkennung bleiben.
+
+  Es gibt andere Hebel. Die duale Ausbildung, um die das Ausland Deutschland lange
+  beneidet hat, verliert an Anziehungskraft, weil immer mehr Jugendliche studieren.
+  Eine bessere Berufsberatung an Schulen könnte das ändern, ebenso ein leichterer
+  Berufseinstieg für Quereinsteiger. Auch das Know-how älterer Beschäftigter wird
+  unterschätzt: Wer sie länger halten will, muss ihre Wünsche nach kürzeren
+  Arbeitszeiten ernst nehmen.
+
+  Gewerkschaften begrüßen die neue Verhandlungsmacht, warnen aber vor Illusionen. Die
+  Anforderungen an Beschäftigte steigen ebenfalls, und nicht jeder profitiert. Klug
+  sind Unternehmen, die sich orientieren an dem, was Bewerber tatsächlich wollen:
+  verlässliche Dienstpläne, Weiterbildung und ein Arbeitsumfeld, in dem man nicht
+  ausbrennt. Ein Betrieb, der jedes Jahr ein Viertel seiner Leute verliert, ist
+  nirgendwo wettbewerbsfähig.
+questions:
+  - id: de-read-b2-labour-shortage.q1
+    prompt: "Womit rechnen Forscher laut Text?"
+    options:
+      - "Mit einem Überschuss an Arbeitskräften"
+      - "Mit einer Lücke von mehreren Millionen Arbeitskräften"
+      - "Mit sinkenden Renten"
+    answer: "Mit einer Lücke von mehreren Millionen Arbeitskräften"
+    explain: "« rechnen Forscher mit einer Lücke von mehreren Millionen Arbeitskräften »."
+  - id: de-read-b2-labour-shortage.q2
+    prompt: "Was hält der Autor von einer Prämie für neue Mitarbeiter?"
+    options:
+      - "Sie ist der einfachste Reflex, aber selten der wirksamste."
+      - "Sie ist die einzige Lösung, die langfristig funktioniert."
+      - "Sie ist gesetzlich verboten."
+    answer: "Sie ist der einfachste Reflex, aber selten der wirksamste."
+    explain: "« Das ist der einfachste Reflex, aber selten der wirksamste »."
+  - id: de-read-b2-labour-shortage.q3
+    prompt: "Warum bleiben Beschäftigte laut Befragungen vor allem in einem Betrieb?"
+    options:
+      - "Wegen hoher Prämien"
+      - "Wegen langer Urlaube"
+      - "Wegen des Betriebsklimas und der täglichen Anerkennung"
+    answer: "Wegen des Betriebsklimas und der täglichen Anerkennung"
+    explain: "« dass Beschäftigte vor allem wegen des Betriebsklimas und der täglichen Anerkennung bleiben »."
+  - id: de-read-b2-labour-shortage.q4
+    prompt: "Warum verliert die duale Ausbildung an Anziehungskraft?"
+    options:
+      - "Weil immer mehr Jugendliche studieren"
+      - "Weil das Ausland sie kopiert hat"
+      - "Weil die Betriebe keine Azubis mehr wollen"
+    answer: "Weil immer mehr Jugendliche studieren"
+    explain: "« verliert an Anziehungskraft, weil immer mehr Jugendliche studieren »."
+  - id: de-read-b2-labour-shortage.q5
+    prompt: "Welche Unternehmen nennt der Autor klug?"
+    options:
+      - "Die, die die höchsten Löhne zahlen"
+      - "Die, die sich an den tatsächlichen Wünschen der Bewerber ausrichten"
+      - "Die, die nur junge Leute einstellen"
+    answer: "Die, die sich an den tatsächlichen Wünschen der Bewerber ausrichten"
+    explain: "« Klug sind Unternehmen, die sich orientieren an dem, was Bewerber tatsächlich wollen »."

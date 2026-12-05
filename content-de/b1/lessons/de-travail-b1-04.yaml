@@ -1,0 +1,79 @@
+id: de-travail-b1-04
+title: "Applying and being hired"
+grammar_point: "formal register: Sehr geehrte Damen und Herren … Ich würde mich über eine Einladung freuen"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [de_anschreiben, de_stellenangebot, de_stellenanzeige, de_probezeit, de_tarifvertrag, de_ueberstunden, de_zusatzleistungen, de_arbeitslosengeld, de_beitrag, de_rente, de_betriebszugehoerigkeit, de_mentoring, de_netzwerken, de_vorgesetzte, de_arbeitsprobe, de_absage, de_arbeitszeugnis, de_einarbeitung, de_elternzeit, de_gleitzeit]
+pass_threshold: 8.0
+exercises:
+  - id: de-travail-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["das Stellenangebot", "job offer, vacancy"]
+      - ["der Tarifvertrag", "collective agreement"]
+      - ["die Zusatzleistungen", "benefits, perks (plural)"]
+      - ["das Arbeitslosengeld", "unemployment benefit"]
+      - ["der Beitrag", "contribution"]
+
+  - id: de-travail-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["die Betriebszugehörigkeit", "length of service"]
+      - ["das Mentoring", "mentoring"]
+      - ["das Netzwerken", "networking"]
+      - ["die Arbeitsprobe", "work sample, portfolio piece"]
+      - ["die Absage", "rejection (letter)"]
+
+  - id: de-travail-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["das Arbeitszeugnis", "reference (from an employer)"]
+      - ["die Einarbeitung", "induction, onboarding"]
+      - ["das Anschreiben", "cover letter"]
+      - ["die Stellenanzeige", "job advertisement"]
+      - ["die Probezeit", "probationary period"]
+
+  - id: de-travail-b1-04.e4
+    type: mcq
+    prompt: "“Mit großem Interesse habe ich Ihre ___ in der Zeitung gelesen.”"
+    options: ["Stellenanzeige", "Probezeit", "Rente"]
+    answer: "Stellenanzeige"
+    explain: "die Stellenanzeige = the job advertisement — a standard first line of a cover letter."
+
+  - id: de-travail-b1-04.e5
+    type: mcq
+    prompt: "“Über eine Einladung zu einem Gespräch ___ ich mich sehr freuen.”"
+    options: ["würde", "werde", "wurde"]
+    answer: "würde"
+    explain: "Konjunktiv II (würde + infinitive) is the polite, formal register of the Anschreiben."
+
+  - id: de-travail-b1-04.e6
+    type: word_bank
+    prompt: "Build: “The probationary period lasts six months.”"
+    tokens: ["Die", "Probezeit", "dauert", "sechs", "Monate", "Der", "Jahre"]
+    answer: ["Die", "Probezeit", "dauert", "sechs", "Monate"]
+
+  - id: de-travail-b1-04.e7
+    type: translate
+    prompt: "Translate: “my supervisor” (a woman)"
+    answer: "meine Vorgesetzte"
+    accept: ["die Vorgesetzte", "Vorgesetzte"]
+
+  - id: de-travail-b1-04.e8
+    type: listen_type
+    audio_ref: b1/audio/elternzeit-de.mp3
+    answer: "Elternzeit"
+    prompt: "Type the word you hear."
+
+  - id: de-travail-b1-04.e9
+    type: match_pairs
+    pairs:
+      - ["die Überstunden", "overtime (plural)"]
+      - ["die Rente", "pension, retirement"]
+
+  - id: de-travail-b1-04.e10
+    type: mcq
+    prompt: "“Wir haben ___: Ich kann zwischen 7 und 10 Uhr anfangen.”"
+    options: ["Gleitzeit", "Überstunden", "Elternzeit"]
+    answer: "Gleitzeit"
+    explain: "die Gleitzeit = flexitime: you choose when to start and finish."

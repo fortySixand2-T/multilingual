@@ -1,0 +1,56 @@
+id: de-adverbs-02
+title: "Why, how, how much"
+grammar_point: "question words: warum, wie, wie viel — verb second"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [de_vielleicht, de_zusammen, de_dort, de_ueberall, de_draussen, de_warum, de_wie, de_wie_viel, de_besonders, de_nur, de_fast]
+pass_threshold: 8.0
+exercises:
+  - id: de-adverbs-02.e1
+    type: match_pairs
+    pairs:
+      - ["vielleicht", "maybe, perhaps"]
+      - ["zusammen", "together"]
+      - ["dort", "there"]
+      - ["überall", "everywhere"]
+
+  - id: de-adverbs-02.e2
+    type: match_pairs
+    pairs:
+      - ["draußen", "outside"]
+      - ["warum", "why"]
+      - ["wie", "how"]
+      - ["wie viel", "how much; how many"]
+
+  - id: de-adverbs-02.e3
+    type: match_pairs
+    pairs:
+      - ["besonders", "especially"]
+      - ["nur", "only"]
+      - ["fast", "almost"]
+
+  - id: de-adverbs-02.e4
+    type: mcq
+    prompt: "“___ kostet das?” (How much is it?)"
+    options: ["Wie viel", "Wie", "Warum"]
+    answer: "Wie viel"
+    explain: "Wie viel kostet das? = How much is it?"
+
+  - id: de-adverbs-02.e5
+    type: mcq
+    prompt: "“___ heißt du?”"
+    options: ["Wie", "Wie viel", "Warum"]
+    answer: "Wie"
+    explain: "Wie heißt du? = What's your name? (literally: how are you called?)"
+
+  - id: de-adverbs-02.e6
+    type: word_bank
+    prompt: "Build: “Why are you outside?”"
+    tokens: ["Warum", "bist", "du", "draußen", "?", "überall"]
+    answer: ["Warum", "bist", "du", "draußen", "?"]
+
+  - id: de-adverbs-02.e7
+    type: translate
+    prompt: "Translate: “we eat together”"
+    answer: "wir essen zusammen"
+    accept: ["Wir essen zusammen"]

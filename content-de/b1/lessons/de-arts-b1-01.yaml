@@ -1,0 +1,73 @@
+id: de-arts-b1-01
+title: "Books, film & stage"
+grammar_point: "giving an opinion: Ich finde, dass …; In dem Roman geht es um …"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_roman, de_lyrik, de_theaterstueck, de_buehne, de_publikum, de_regisseur, de_dreharbeiten, de_figur, de_handlung, de_lied, de_saenger, de_orchester, de_instrument, de_galerie, de_atelier, de_kritik, de_theaterkasse, de_probe, de_leinwand, de_tanz]
+pass_threshold: 8.0
+exercises:
+  - id: de-arts-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Lyrik", "poetry"]
+      - ["das Theaterstück", "play (theatre)"]
+      - ["der Regisseur", "director (film, stage)"]
+      - ["die Dreharbeiten", "filming, shoot (plural only)"]
+      - ["die Figur", "character (in a story)"]
+
+  - id: de-arts-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["das Lied", "song"]
+      - ["das Orchester", "orchestra"]
+      - ["das Instrument", "instrument"]
+      - ["die Galerie", "gallery"]
+      - ["das Atelier", "studio, workshop (artist's)"]
+
+  - id: de-arts-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Theaterkasse", "box office"]
+      - ["die Leinwand", "canvas, screen"]
+      - ["der Tanz", "dance"]
+      - ["der Roman", "novel"]
+      - ["die Bühne", "stage"]
+
+  - id: de-arts-b1-01.e4
+    type: mcq
+    prompt: "“In dem Roman ___ es um eine Familie in Berlin.”"
+    options: ["geht", "ist", "gibt"]
+    answer: "geht"
+    explain: "es geht um = it is about."
+
+  - id: de-arts-b1-01.e5
+    type: mcq
+    prompt: "“Die ___ in der Zeitung war sehr positiv.”"
+    options: ["Kritik", "Probe", "Bühne"]
+    answer: "Kritik"
+    explain: "die Kritik = the review."
+
+  - id: de-arts-b1-01.e6
+    type: word_bank
+    prompt: "Build: “I find that the plot is boring.”"
+    tokens: ["Ich", "finde,", "dass", "die", "Handlung", "langweilig", "ist", "wird", "der"]
+    answer: ["Ich", "finde,", "dass", "die", "Handlung", "langweilig", "ist"]
+
+  - id: de-arts-b1-01.e7
+    type: translate
+    prompt: "Translate: “The singer is on stage.” (a woman)"
+    answer: "Die Sängerin steht auf der Bühne."
+    accept: ["Die Sängerin ist auf der Bühne."]
+
+  - id: de-arts-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/publikum-de.mp3
+    answer: "Publikum"
+    prompt: "Type the word you hear."
+
+  - id: de-arts-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["das Publikum", "audience"]
+      - ["die Handlung", "plot"]
+      - ["der Sänger", "singer"]

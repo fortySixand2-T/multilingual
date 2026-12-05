@@ -1,0 +1,23 @@
+id: de-speak-a1-b-putzen
+level: a1
+section: B
+title: "Die Hausarbeit teilen"
+prompt: |
+  Ihr Mitbewohner putzt nie. Erklären Sie ihm, warum das ein Problem ist, und
+  schlagen Sie eine einfache Lösung vor.
+points:
+  - "die Aufgaben zum Teilen"
+  - "ein Tag pro Woche"
+  - "was Sie schon machen"
+  - "eine gute Lösung für beide"
+openers:
+  - de: "Hallo! Du willst mit mir sprechen? Gibt es ein Problem?"
+    en: "Hi! You want to talk to me? Is there a problem?"
+  - de: "Hallo! Putzen? Ach, diese Woche habe ich keine Zeit. Warum ist das wichtig?"
+    en: "Hi! The cleaning? Oh, I don't have time this week. Why is it important?"
+  - de: "Hallo! Du siehst sauer aus. Was ist los?"
+    en: "Hello! You look annoyed. What's wrong?"
+  - de: "Hey! Ich bin gerade ein bisschen beschäftigt. Ist es wichtig?"
+    en: "Hey! I'm a bit busy right now. Is it important?"
+  - de: "Ah, da bist du ja! Du willst über die Küche sprechen? Ich finde, sie ist sauber."
+    en: "Ah, there you are! You want to talk about the kitchen? I think it's clean."

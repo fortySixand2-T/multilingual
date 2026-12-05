@@ -1,0 +1,72 @@
+id: de-education-b2-01
+title: "Education debates"
+grammar_point: "cause: aufgrund, mangels + Genitiv, dank"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_schulabbruch, de_anwesenheit, de_exzellenz, de_leistungsgesellschaft, de_elitedenken, de_wissensvermittlung, de_duale_ausbildung, de_lehrplan, de_leistungsbewertung, de_betreuung, de_begleitung, de_tutorium, de_soziale_durchmischung, de_berufsberatung, de_berufseinstieg, de_know_how, de_autodidakt, de_finanzierung, de_studienabbruch, de_anforderung]
+pass_threshold: 8.0
+exercises:
+  - id: de-education-b2-01.e1
+    type: match_pairs
+    pairs:
+      - ["die Anwesenheit", "attendance, presence"]
+      - ["die Exzellenz", "excellence"]
+      - ["die Leistungsgesellschaft", "meritocracy, achievement-oriented society"]
+      - ["das Elitedenken", "elitism"]
+      - ["die Wissensvermittlung", "popularisation, passing on knowledge"]
+
+  - id: de-education-b2-01.e2
+    type: match_pairs
+    pairs:
+      - ["die duale Ausbildung", "dual vocational training (work-study)"]
+      - ["die Leistungsbewertung", "assessment"]
+      - ["die Begleitung", "support, mentoring"]
+      - ["die soziale Durchmischung", "social mix, social diversity"]
+      - ["der Berufseinstieg", "entry into the workforce"]
+
+  - id: de-education-b2-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Know-how", "know-how"]
+      - ["der Autodidakt", "self-taught person"]
+      - ["der Studienabbruch", "dropping out of university"]
+      - ["der Schulabbruch", "dropping out of school"]
+      - ["der Lehrplan", "curriculum"]
+
+  - id: de-education-b2-01.e4
+    type: mcq
+    prompt: "“___ Finanzierung musste das Tutorium schließen.” (For lack of funding …)"
+    options: ["Mangels", "Dank", "Trotz"]
+    answer: "Mangels"
+    explain: "mangels + Genitiv = for lack of; with a bare noun: mangels Finanzierung."
+
+  - id: de-education-b2-01.e5
+    type: mcq
+    prompt: "“Dank der guten Betreuung schaffen mehr Schüler den Abschluss.” What does „dank“ express?"
+    options: ["a positive cause", "a contrast", "a condition"]
+    answer: "a positive cause"
+    explain: "dank = thanks to — a cause with a good result; aufgrund is neutral."
+
+  - id: de-education-b2-01.e6
+    type: word_bank
+    prompt: "Build: “Dropping out is rising because of the requirements.”"
+    tokens: ["Der", "Schulabbruch", "steigt", "aufgrund", "der", "Anforderungen", "dank", "Anforderung"]
+    answer: ["Der", "Schulabbruch", "steigt", "aufgrund", "der", "Anforderungen"]
+
+  - id: de-education-b2-01.e7
+    type: translate
+    prompt: "Translate: “the curriculum of the school”"
+    answer: "der Lehrplan der Schule"
+
+  - id: de-education-b2-01.e8
+    type: listen_type
+    audio_ref: b2/audio/berufsberatung-de.mp3
+    answer: "Berufsberatung"
+    prompt: "Type the word you hear."
+
+  - id: de-education-b2-01.e9
+    type: match_pairs
+    pairs:
+      - ["die Betreuung", "supervision, care"]
+      - ["das Tutorium", "tutorial, tutoring"]
+      - ["die Berufsberatung", "careers guidance"]

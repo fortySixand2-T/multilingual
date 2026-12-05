@@ -1,0 +1,48 @@
+id: de-verbs-a2-06
+title: "Take, bring, let go"
+grammar_point: "vowel change in the present: halten → er hält, loslassen → sie lässt los"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_mitnehmen, de_abholen, de_zurueckbringen, de_ausziehen, de_halten, de_loslassen, de_druecken, de_rutschen]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbs-a2-06.e1
+    type: match_pairs
+    pairs:
+      - ["mitnehmen", "to take along"]
+      - ["abholen", "to pick up, to collect"]
+      - ["zurückbringen", "to bring back"]
+      - ["ausziehen", "to take off (clothes)"]
+
+  - id: de-verbs-a2-06.e2
+    type: match_pairs
+    pairs:
+      - ["halten", "to hold; to stop"]
+      - ["loslassen", "to let go"]
+      - ["drücken", "to press, to squeeze"]
+      - ["rutschen", "to slip, to slide"]
+
+  - id: de-verbs-a2-06.e3
+    type: mcq
+    prompt: "“Er ___ die Tasche.” (is holding)"
+    options: ["hält", "haltet", "halte"]
+    answer: "hält"
+    explain: "halten → er hält."
+
+  - id: de-verbs-a2-06.e4
+    type: mcq
+    prompt: "“Ich ___ dich um acht Uhr ab.”"
+    options: ["hole", "holt", "abhole"]
+    answer: "hole"
+    explain: "abholen is separable: ich hole dich … ab."
+
+  - id: de-verbs-a2-06.e5
+    type: word_bank
+    prompt: "Build: “Don't let go!” (to a friend)"
+    tokens: ["Lass", "nicht", "los", "lässt", "an"]
+    answer: ["Lass", "nicht", "los"]
+
+  - id: de-verbs-a2-06.e6
+    type: translate
+    prompt: "Translate: “to take along”"
+    answer: "mitnehmen"

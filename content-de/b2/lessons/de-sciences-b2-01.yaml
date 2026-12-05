@@ -1,0 +1,39 @@
+id: de-sciences-b2-01
+title: "Artificial intelligence & reported opinion"
+grammar_point: "Konjunktiv I in reported opinions: Experten sagen, die KI sei …"
+grammar_category: "Subjunctive"
+est_minutes: 7
+new_vocab: [de_kuenstliche_intelligenz, de_digitalisierung, de_datensatz, de_algorithmus, de_innovation, de_vernetztes_geraet]
+pass_threshold: 8.0
+exercises:
+  - id: de-sciences-b2-01.e1
+    type: mcq
+    prompt: "“Die Forscherin sagt, der Algorithmus ___ fehlerfrei.”"
+    options: ["sei", "ist gewesen", "wären"]
+    answer: "sei"
+    explain: "Reported speech uses Konjunktiv I: er / sie / es sei, habe, werde …"
+
+  - id: de-sciences-b2-01.e2
+    type: translate
+    prompt: "Translate (use Konjunktiv I): “He says artificial intelligence is an innovation.”"
+    answer: "Er sagt, künstliche Intelligenz sei eine Innovation."
+    accept: ["Er sagt, die künstliche Intelligenz sei eine Innovation."]
+
+  - id: de-sciences-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/digitalisierung-de.mp3
+    answer: "Digitalisierung"
+    prompt: "Type the word you hear."
+
+  - id: de-sciences-b2-01.e4
+    type: word_bank
+    prompt: "Build: “The company claims the data set is anonymous.”"
+    tokens: ["Die", "Firma", "behauptet,", "der", "Datensatz", "sei", "anonym", "seien", "behaupten"]
+    answer: ["Die", "Firma", "behauptet,", "der", "Datensatz", "sei", "anonym"]
+
+  - id: de-sciences-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["das vernetzte Gerät", "connected device"]
+      - ["die künstliche Intelligenz", "artificial intelligence"]
+      - ["die Digitalisierung", "digitalisation"]

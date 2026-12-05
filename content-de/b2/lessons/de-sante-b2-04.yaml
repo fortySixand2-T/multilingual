@@ -1,0 +1,72 @@
+id: de-sante-b2-04
+title: "Public health"
+grammar_point: "impersonal structures: es gilt, … zu; es ist notwendig, dass …"
+grammar_category: "Sentence structures"
+est_minutes: 8
+new_vocab: [de_oeffentliche_gesundheit, de_psychische_gesundheit, de_lockdown, de_quarantaene, de_virusvariante, de_immunisierung, de_warteliste, de_hausaerztliche_versorgung, de_haeusliche_pflege, de_palliativmedizin, de_sterbehilfe, de_chronische_krankheit, de_vorerkrankung, de_mangelernaehrung, de_drogensucht, de_ueberdosis, de_entzug]
+pass_threshold: 8.0
+exercises:
+  - id: de-sante-b2-04.e1
+    type: match_pairs
+    pairs:
+      - ["die öffentliche Gesundheit", "public health"]
+      - ["der Lockdown", "lockdown"]
+      - ["die Virusvariante", "(virus) variant"]
+      - ["die Immunisierung", "immunisation"]
+      - ["die hausärztliche Versorgung", "family-doctor care"]
+
+  - id: de-sante-b2-04.e2
+    type: match_pairs
+    pairs:
+      - ["die häusliche Pflege", "home care"]
+      - ["die Sterbehilfe", "assisted dying"]
+      - ["die chronische Krankheit", "chronic illness"]
+      - ["die Vorerkrankung", "pre-existing condition"]
+      - ["die Mangelernährung", "malnutrition"]
+
+  - id: de-sante-b2-04.e3
+    type: match_pairs
+    pairs:
+      - ["die Drogensucht", "drug addiction"]
+      - ["der Entzug", "withdrawal"]
+      - ["die psychische Gesundheit", "mental health"]
+      - ["die Quarantäne", "quarantine"]
+      - ["die Warteliste", "waiting list"]
+
+  - id: de-sante-b2-04.e4
+    type: mcq
+    prompt: "“Es ___, die Wartelisten zu verkürzen.” (The task is to shorten the waiting lists.)"
+    options: ["gilt", "geht", "gibt"]
+    answer: "gilt"
+    explain: "es gilt, … zu + infinitive = the aim / the need is to …"
+
+  - id: de-sante-b2-04.e5
+    type: mcq
+    prompt: "“Es ist notwendig, ___ die psychische Gesundheit ernst genommen wird.”"
+    options: ["dass", "ob", "zu"]
+    answer: "dass"
+    explain: "es ist notwendig / wichtig, dass … — the verb goes to the end of the dass-clause."
+
+  - id: de-sante-b2-04.e6
+    type: word_bank
+    prompt: "Build: “It is important to avoid an overdose.”"
+    tokens: ["Es", "ist", "wichtig,", "eine", "Überdosis", "zu", "vermeiden", "dass", "vermeidet"]
+    answer: ["Es", "ist", "wichtig,", "eine", "Überdosis", "zu", "vermeiden"]
+
+  - id: de-sante-b2-04.e7
+    type: translate
+    prompt: "Translate: “Palliative care must be expanded.”"
+    answer: "Die Palliativmedizin muss ausgebaut werden."
+    accept: ["Palliativmedizin muss ausgebaut werden."]
+
+  - id: de-sante-b2-04.e8
+    type: listen_type
+    audio_ref: b2/audio/quarantane-de.mp3
+    answer: "Quarantäne"
+    prompt: "Type the word you hear."
+
+  - id: de-sante-b2-04.e9
+    type: match_pairs
+    pairs:
+      - ["die Palliativmedizin", "palliative care"]
+      - ["die Überdosis", "overdose"]

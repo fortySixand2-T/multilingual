@@ -1,0 +1,136 @@
+- id: de_links
+  de: "links"
+  ipa: lɪŋks
+  en: "left, on the left"
+  pos: adverb
+  tags: ["directions"]
+
+- id: de_rechts
+  de: "rechts"
+  ipa: ʁɛçts
+  en: "right, on the right"
+  pos: adverb
+  tags: ["directions"]
+
+- id: de_geradeaus
+  de: "geradeaus"
+  ipa: gəʁaːdəˈaʊs
+  en: "straight ahead"
+  pos: adverb
+  tags: ["directions"]
+
+- id: de_strasse
+  de: "die Straße"
+  ipa: diː ˈʃtʁaːsə
+  en: "street"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_bahnhof
+  de: "der Bahnhof"
+  ipa: deːɐ ˈbaːnhoːf
+  en: "train station"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_krankenhaus
+  de: "das Krankenhaus"
+  ipa: das ˈkʁaŋkənhaʊs
+  en: "hospital"
+  gender: n
+  pos: noun
+  tags: ["city"]
+
+- id: de_bank
+  de: "die Bank"
+  ipa: diː baŋk
+  en: "bank"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_hier
+  de: "hier"
+  ipa: hiːɐ
+  en: "here"
+  pos: adverb
+  tags: ["directions"]
+
+- id: de_da_drueben
+  de: "da drüben"
+  ipa: daː ˈdʁyːbən
+  en: "over there"
+  pos: phrase
+  tags: ["directions"]
+
+- id: de_weit
+  de: "weit"
+  ipa: vaɪt
+  en: "far"
+  pos: adjective
+  tags: ["directions"]
+
+- id: de_nah
+  de: "nah"
+  ipa: naː
+  en: "near, close"
+  pos: adjective
+  tags: ["directions"]
+
+- id: de_ecke
+  de: "die Ecke"
+  ipa: diː ˈɛkə
+  en: "corner"
+  gender: f
+  pos: noun
+  tags: ["directions"]
+
+- id: de_ampel
+  de: "die Ampel"
+  ipa: diː ˈampəl
+  en: "traffic light"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_bruecke
+  de: "die Brücke"
+  ipa: diː ˈbʁʏkə
+  en: "bridge"
+  gender: f
+  pos: noun
+  tags: ["city"]
+
+- id: de_platz
+  de: "der Platz"
+  ipa: deːɐ plats
+  en: "square; place, seat"
+  gender: m
+  pos: noun
+  tags: ["city"]
+
+- id: de_kreuzung
+  de: "die Kreuzung"
+  ipa: diː ˈkʁɔʏtsʊŋ
+  en: "crossroads, intersection"
+  gender: f
+  pos: noun
+  tags: ["directions"]
+
+- id: de_norden
+  de: "der Norden"
+  ipa: deːɐ ˈnɔʁdən
+  en: "north"
+  gender: m
+  pos: noun
+  tags: ["directions"]
+
+- id: de_sueden
+  de: "der Süden"
+  ipa: deːɐ ˈzyːdən
+  en: "south"
+  gender: m
+  pos: noun
+  tags: ["directions"]

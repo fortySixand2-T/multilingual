@@ -1,0 +1,68 @@
+id: de-read-b1-screens-and-youth
+level: b1
+skill: reading
+title: "Bildschirme – ein falscher Freund für Jugendliche?"
+time_limit_seconds: 330
+pass_threshold: 0.6
+passage: |
+  Smartphone, Tablet, Spielkonsole: Jugendliche verbringen heute im Durchschnitt
+  mehrere Stunden am Tag vor einem Bildschirm. Die Vorteile sind bekannt. Man bleibt
+  mit Freunden in Kontakt, lernt mit Videos und entdeckt neue Interessen. Dennoch
+  machen sich viele Eltern Sorgen.
+
+  Wer bis spät in die Nacht am Handy sitzt, schläft schlecht, und die Noten in der
+  Schule können sich verschlechtern. Dazu kommt ein anderes Problem: In sozialen
+  Netzwerken sieht man nur schöne Fotos, perfekte Körper und tolle Reisen. Wer sein
+  eigenes Leben damit vergleicht, verliert leicht das Selbstvertrauen, denn das
+  Leben im Netz ist meistens geschönt.
+
+  Soll man die Geräte also verbieten? Die meisten Fachleute sagen nein, denn ein
+  Verbot macht das Handy nur noch interessanter. Besser ist es, gemeinsam klare
+  Regeln zu finden, zum Beispiel das Handy beim Essen und nach 21 Uhr nicht zu
+  erlauben, und mit den Kindern über das zu sprechen, was sie online sehen. So kann
+  man ein Problem in eine Chance verwandeln. Jugendliche sollen sich entwickeln
+  können, offline wie online.
+
+  Und vielleicht sollten die Eltern beim nächsten Abendessen zuerst auf ihr eigenes
+  Handy schauen.
+questions:
+  - id: de-read-b1-screens-and-youth.q1
+    prompt: "Was ist die Hauptidee des Textes?"
+    options:
+      - "Bildschirme haben Vorteile, aber auch Risiken, auf die man achten muss."
+      - "Bildschirme sind für Jugendliche nur gefährlich."
+      - "Jugendliche verbringen zu wenig Zeit am Handy."
+    answer: "Bildschirme haben Vorteile, aber auch Risiken, auf die man achten muss."
+    explain: "Der Text nennt zuerst die Vorteile (Kontakt, Lernen), dann die Probleme (Schlaf, Selbstvertrauen)."
+  - id: de-read-b1-screens-and-youth.q2
+    prompt: "Was bedeutet der Ausdruck „falscher Freund“ im Titel?"
+    options:
+      - "Ein Freund, den man nur online kennt"
+      - "Etwas, das nützlich scheint, aber schaden kann"
+      - "Ein Gerät, das nicht richtig funktioniert"
+    answer: "Etwas, das nützlich scheint, aber schaden kann"
+    explain: "Der Bildschirm hilft beim Lernen und beim Kontakt, kann aber dem Schlaf und dem Selbstvertrauen schaden."
+  - id: de-read-b1-screens-and-youth.q3
+    prompt: "Warum kann es ein Problem sein, das eigene Leben mit dem Leben im Netz zu vergleichen?"
+    options:
+      - "Weil man dafür zu viel Zeit braucht"
+      - "Weil die Fotos verboten sind"
+      - "Weil das Leben im Netz meistens geschönt ist und man das Selbstvertrauen verliert"
+    answer: "Weil das Leben im Netz meistens geschönt ist und man das Selbstvertrauen verliert"
+    explain: "« verliert leicht das Selbstvertrauen, denn das Leben im Netz ist meistens geschönt »."
+  - id: de-read-b1-screens-and-youth.q4
+    prompt: "Was empfehlen die Fachleute?"
+    options:
+      - "Die Geräte ganz zu verbieten"
+      - "Gemeinsam klare Regeln zu finden, statt die Geräte zu verbieten"
+      - "Den Kindern ein zweites Handy zu kaufen"
+    answer: "Gemeinsam klare Regeln zu finden, statt die Geräte zu verbieten"
+    explain: "« Besser ist es, gemeinsam klare Regeln zu finden »."
+  - id: de-read-b1-screens-and-youth.q5
+    prompt: "Was deutet der letzte Satz des Textes an?"
+    options:
+      - "Auch die Erwachsenen sollten auf ihren eigenen Umgang mit dem Handy achten."
+      - "Die Eltern sollten beim Essen telefonieren."
+      - "Die Jugendlichen essen nicht mehr mit ihren Eltern."
+    answer: "Auch die Erwachsenen sollten auf ihren eigenen Umgang mit dem Handy achten."
+    explain: "« vielleicht sollten die Eltern beim nächsten Abendessen zuerst auf ihr eigenes Handy schauen »."

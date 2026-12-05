@@ -1,0 +1,79 @@
+id: de-communication-a2-01
+title: "Phone & mail"
+grammar_point: "dative pronouns: ihm, ihr, ihnen — Ich schreibe ihr einen Brief"
+grammar_category: "Pronouns"
+est_minutes: 8
+new_vocab: [de_anruf, de_nachricht, de_sms, de_mailbox, de_klingeln, de_antworten, de_zurueckrufen, de_auflegen, de_telefonnummer, de_brief, de_umschlag, de_briefmarke, de_paket, de_adresse, de_unterschrift, de_gespraech, de_sich_unterhalten, de_erklaeren, de_fragen, de_sich_bedanken]
+pass_threshold: 8.0
+exercises:
+  - id: de-communication-a2-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Anruf", "phone call"]
+      - ["die Nachricht", "message"]
+      - ["die SMS", "text message"]
+      - ["die Mailbox", "voicemail"]
+
+  - id: de-communication-a2-01.e2
+    type: match_pairs
+    pairs:
+      - ["klingeln", "to ring"]
+      - ["antworten", "to answer"]
+      - ["zurückrufen", "to call back"]
+      - ["auflegen", "to hang up"]
+
+  - id: de-communication-a2-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Telefonnummer", "phone number"]
+      - ["der Brief", "letter"]
+      - ["der Umschlag", "envelope"]
+      - ["die Briefmarke", "stamp"]
+
+  - id: de-communication-a2-01.e4
+    type: match_pairs
+    pairs:
+      - ["das Paket", "parcel"]
+      - ["die Adresse", "address"]
+      - ["die Unterschrift", "signature"]
+      - ["das Gespräch", "conversation"]
+
+  - id: de-communication-a2-01.e5
+    type: match_pairs
+    pairs:
+      - ["sich unterhalten", "to chat, to talk"]
+      - ["erklären", "to explain"]
+      - ["fragen", "to ask"]
+      - ["sich bedanken", "to say thank you"]
+
+  - id: de-communication-a2-01.e6
+    type: mcq
+    prompt: "“Ich rufe meinen Bruder an. Ich erkläre ___ den Weg.”"
+    options: ["ihm", "ihn", "ihr"]
+    answer: "ihm"
+    explain: "erklären + dative for the person: ihm (to him)."
+
+  - id: de-communication-a2-01.e7
+    type: mcq
+    prompt: "“Ich schreibe meiner Oma. Ich schicke ___ einen Brief.”"
+    options: ["ihr", "sie", "ihm"]
+    answer: "ihr"
+    explain: "jemandem etwas schicken: ihr = to her."
+
+  - id: de-communication-a2-01.e8
+    type: word_bank
+    prompt: "Build: “I'll call you back.” (formal)"
+    tokens: ["Ich", "rufe", "Sie", "zurück", "an", "Ihnen"]
+    answer: ["Ich", "rufe", "Sie", "zurück"]
+
+  - id: de-communication-a2-01.e9
+    type: translate
+    prompt: "Translate: “the stamp”"
+    answer: "die Briefmarke"
+    accept: ["Briefmarke", "eine Briefmarke"]
+
+  - id: de-communication-a2-01.e10
+    type: listen_type
+    audio_ref: a2/audio/paket-de.mp3
+    answer: "Paket"
+    prompt: "Type the word you hear."

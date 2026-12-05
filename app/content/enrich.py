@@ -49,11 +49,12 @@ def strip_leading_article(word: str) -> str:
 
 
 def suffix_gender(word: str) -> str:
-    """'m' / 'f' from a high-confidence noun ending, else '' (no signal)."""
+    """The gender a high-confidence noun ending says ('m', 'f', German 'n'), else ''
+    (no signal)."""
     w = word.strip().lower()
     for ending, gender, exceptions in current_pack().lexis.gender_suffixes:
-        if w.endswith(ending):  # the exceptions take the other gender (la plage)
-            return {"m": "f", "f": "m"}[gender] if w in exceptions else gender
+        if w.endswith(ending):  # an exception has its own gender (la plage)
+            return exceptions.get(w, gender)
     return ""
 
 
@@ -77,7 +78,7 @@ class GenderTable:
                     continue
                 word, _, gender = line.partition("\t")
                 gender = gender.strip()
-                if word and gender in ("m", "f", "mf"):
+                if word and gender in current_pack().noun_genders:
                     by_word[word.strip().lower()] = gender
         return cls(by_word)
 
@@ -118,7 +119,9 @@ def resolve_gender(
         return "", ""
     if g := suffix_gender(word):
         return g, "suffix"
-    if pos == "noun" and llm_gender in ("m", "f", "mf"):  # a guess on "à" is not (QA 893)
+    if (
+        pos == "noun" and llm_gender in current_pack().noun_genders
+    ):  # a guess on "à" is not (QA 893)
         return llm_gender, guess_source
     return "", ""
 
@@ -173,7 +176,7 @@ def _parse_enrichment(text: str) -> dict:
         "fr": fr.strip() if isinstance(fr, str) else "",
         "en": en.strip() if isinstance(en, str) else "",
         "pos": _pos(pos) if isinstance(pos, str) else "",
-        "gender": gender if gender in ("m", "f", "mf") else "",
+        "gender": gender if gender in current_pack().noun_genders else "",
     }
 
 
@@ -293,6 +296,8 @@ async def enrich(
     gender, gender_source = resolve_gender(
         fr, pos, entry.get("gender", ""), table=table, guess_source=source
     )
+    if pos == "noun" and current_pack().lexis.capitalize_nouns:
+        fr = fr[:1].upper() + fr[1:]
     return (
         Enrichment(
             fr=fr,

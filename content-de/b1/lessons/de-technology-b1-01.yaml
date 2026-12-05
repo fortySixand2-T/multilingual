@@ -1,0 +1,72 @@
+id: de-technology-b1-01
+title: "Devices & the internet"
+grammar_point: "the formal imperative: Installieren Sie das Update!"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 8
+new_vocab: [de_update, de_sicherungskopie, de_hackerangriff, de_virus, de_browser, de_suchmaschine, de_handyvertrag, de_verbindung, de_bandbreite, de_wlan, de_drucker, de_lautsprecher, de_ladegeraet, de_akku, de_plattform, de_einstellungen, de_anleitung, de_installieren, de_anschliessen, de_teilen]
+pass_threshold: 8.0
+exercises:
+  - id: de-technology-b1-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Hackerangriff", "hacking attack"]
+      - ["das Virus", "virus"]
+      - ["der Browser", "browser"]
+      - ["der Handyvertrag", "mobile phone plan"]
+      - ["die Verbindung", "connection"]
+
+  - id: de-technology-b1-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Bandbreite", "bandwidth, speed"]
+      - ["das WLAN", "Wi-Fi"]
+      - ["der Lautsprecher", "loudspeaker"]
+      - ["der Akku", "battery (rechargeable)"]
+      - ["die Einstellungen", "settings (plural)"]
+
+  - id: de-technology-b1-01.e3
+    type: match_pairs
+    pairs:
+      - ["die Anleitung", "instructions, tutorial"]
+      - ["anschließen", "to plug in, to connect"]
+      - ["das Update", "update"]
+      - ["die Sicherungskopie", "backup"]
+      - ["die Suchmaschine", "search engine"]
+
+  - id: de-technology-b1-01.e4
+    type: mcq
+    prompt: "“___ Sie bitte das Ladegerät an.”"
+    options: ["Schließen", "Schließt", "Schließe"]
+    answer: "Schließen"
+    explain: "Sie-imperative: verb first, then Sie; the separable prefix (an) goes to the end."
+
+  - id: de-technology-b1-01.e5
+    type: mcq
+    prompt: "“Ich suche das im Internet — mit einer ___.”"
+    options: ["Suchmaschine", "Sicherungskopie", "Plattform"]
+    answer: "Suchmaschine"
+    explain: "die Suchmaschine = the search engine."
+
+  - id: de-technology-b1-01.e6
+    type: word_bank
+    prompt: "Build: “Install the update, please.”"
+    tokens: ["Installieren", "Sie", "bitte", "das", "Update", "Installiert", "den"]
+    answer: ["Installieren", "Sie", "bitte", "das", "Update"]
+
+  - id: de-technology-b1-01.e7
+    type: translate
+    prompt: "Translate: “Share the link!” (formal)"
+    answer: "Teilen Sie den Link!"
+    accept: ["Teil den Link!"]
+
+  - id: de-technology-b1-01.e8
+    type: listen_type
+    audio_ref: b1/audio/drucker-de.mp3
+    answer: "Drucker"
+    prompt: "Type the word you hear."
+
+  - id: de-technology-b1-01.e9
+    type: match_pairs
+    pairs:
+      - ["der Drucker", "printer"]
+      - ["das Ladegerät", "charger"]

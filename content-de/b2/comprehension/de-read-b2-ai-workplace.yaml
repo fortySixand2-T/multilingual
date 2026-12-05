@@ -1,0 +1,75 @@
+id: de-read-b2-ai-workplace
+level: b2
+skill: reading
+title: "Wird künstliche Intelligenz unsere Jobs ersetzen?"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  In der Kölner Zentrale eines großen Versicherers prüft seit dem vergangenen Jahr
+  eine Software die eingehenden Schadensmeldungen. Der Algorithmus wurde mit einem
+  Datensatz aus zehn Jahren Kundenakten trainiert und erkennt inzwischen in
+  Sekunden, welche Fälle ein Mensch ansehen muss. Die Sachbearbeiterinnen, die
+  früher den ganzen Tag Formulare abgeglichen haben, befürchten, dass ihre Stellen
+  bald überflüssig werden.
+
+  Ganz unbegründet ist diese Sorge nicht. Die Digitalisierung hat bereits ganze
+  Berufsbilder verändert, und seit künstliche Intelligenz auch Texte versteht,
+  erreicht die Automatisierung erstmals Büros, Kanzleien und Redaktionen. Ökonomen
+  rechnen mit tiefgreifenden Veränderungen, doch über das Ausmaß wird gestritten.
+  Viele Fachleute bezweifeln, dass ganze Berufe verschwinden; eher würden einzelne
+  Tätigkeiten wegfallen, während neue entstehen. Ähnliches hat man bei der Robotik
+  in der Autoindustrie beobachtet: Die Fabriken beschäftigen heute andere Menschen,
+  aber nicht unbedingt weniger.
+
+  Allerdings sollte man den Optimismus der Hersteller relativieren. Jede Innovation
+  verspricht Effizienz, doch die Zuverlässigkeit der Systeme ist längst nicht
+  garantiert. Ein Programm, das falsch entscheidet, tut das tausendfach und ohne
+  Zögern. Wer sich blind auf die Maschine verlässt, gerät zudem in eine neue
+  Abhängigkeit: Kaum jemand im Haus kann noch erklären, wie ein Ergebnis zustande
+  kommt.
+
+  Deshalb stellen sich Fragen der Ethik, nicht nur der Technik. Wer haftet, wenn die
+  Software einen Antrag zu Unrecht ablehnt? Es empfiehlt sich, so der Betriebsrat,
+  klare Regeln festzulegen, bevor ein neues System eingeführt wird – Regeln, die das
+  Unternehmen dann aber auch umsetzen muss.
+questions:
+  - id: de-read-b2-ai-workplace.q1
+    prompt: "Was befürchten die Sachbearbeiterinnen in Köln?"
+    options:
+      - "Dass die Software zu viele Fehler macht"
+      - "Dass ihre Stellen bald überflüssig werden"
+      - "Dass sie mehr Formulare abgleichen müssen"
+    answer: "Dass ihre Stellen bald überflüssig werden"
+    explain: "« befürchten, dass ihre Stellen bald überflüssig werden »."
+  - id: de-read-b2-ai-workplace.q2
+    prompt: "Was erwarten viele Fachleute laut dem Text?"
+    options:
+      - "Ganze Berufe werden in wenigen Jahren verschwinden."
+      - "Die Automatisierung wird die Büros nicht erreichen."
+      - "Einzelne Tätigkeiten fallen weg, während neue entstehen."
+    answer: "Einzelne Tätigkeiten fallen weg, während neue entstehen."
+    explain: "« Viele Fachleute bezweifeln, dass ganze Berufe verschwinden; eher würden einzelne Tätigkeiten wegfallen, während neue entstehen »."
+  - id: de-read-b2-ai-workplace.q3
+    prompt: "Was zeigt das Beispiel der Robotik in der Autoindustrie?"
+    options:
+      - "Die Fabriken beschäftigen andere, aber nicht unbedingt weniger Menschen."
+      - "Roboter haben fast alle Arbeitsplätze ersetzt."
+      - "Die Autoindustrie hat auf Roboter verzichtet."
+    answer: "Die Fabriken beschäftigen andere, aber nicht unbedingt weniger Menschen."
+    explain: "« Die Fabriken beschäftigen heute andere Menschen, aber nicht unbedingt weniger »."
+  - id: de-read-b2-ai-workplace.q4
+    prompt: "Welche Gefahr sieht der Autor in einem fehlerhaften Programm?"
+    options:
+      - "Es arbeitet langsamer als ein Mensch."
+      - "Es kostet mehr, als es einspart."
+      - "Es wiederholt seinen Fehler tausendfach und ohne Zögern."
+    answer: "Es wiederholt seinen Fehler tausendfach und ohne Zögern."
+    explain: "« Ein Programm, das falsch entscheidet, tut das tausendfach und ohne Zögern »."
+  - id: de-read-b2-ai-workplace.q5
+    prompt: "Was empfiehlt der Betriebsrat?"
+    options:
+      - "Auf neue Systeme ganz zu verzichten"
+      - "Klare Regeln festzulegen, bevor ein neues System eingeführt wird"
+      - "Die Haftung allein den Herstellern zu überlassen"
+    answer: "Klare Regeln festzulegen, bevor ein neues System eingeführt wird"
+    explain: "« Es empfiehlt sich, so der Betriebsrat, klare Regeln festzulegen, bevor ein neues System eingeführt wird »."

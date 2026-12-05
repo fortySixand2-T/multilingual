@@ -1,0 +1,62 @@
+id: de-people-01
+title: "People"
+grammar_point: "ein / eine with people — and das Mädchen"
+grammar_category: "Articles & determiners"
+est_minutes: 8
+new_vocab: [de_mann, de_frau, de_junge, de_leute, de_person, de_mama, de_papa, de_arzt, de_maedchen, de_name, de_alter]
+pass_threshold: 8.0
+exercises:
+  - id: de-people-01.e1
+    type: match_pairs
+    pairs:
+      - ["der Mann", "man; husband"]
+      - ["die Frau", "woman; wife; Mrs (Frau Weber)"]
+      - ["der Junge", "boy"]
+      - ["die Leute", "people (plural only)"]
+
+  - id: de-people-01.e2
+    type: match_pairs
+    pairs:
+      - ["die Person", "person"]
+      - ["die Mama", "mum"]
+      - ["der Papa", "dad"]
+      - ["der Arzt", "doctor"]
+
+  - id: de-people-01.e3
+    type: match_pairs
+    pairs:
+      - ["das Mädchen", "girl"]
+      - ["der Name", "name"]
+      - ["das Alter", "age"]
+
+  - id: de-people-01.e4
+    type: mcq
+    prompt: "“___ Frau”"
+    options: ["eine", "ein"]
+    answer: "eine"
+    explain: "die Frau is feminine → eine Frau."
+
+  - id: de-people-01.e5
+    type: mcq
+    prompt: "“___ Mädchen”"
+    options: ["ein", "eine"]
+    answer: "ein"
+    explain: "das Mädchen is neuter (every -chen noun is das) → ein Mädchen."
+
+  - id: de-people-01.e6
+    type: word_bank
+    prompt: "Build: “The man is a doctor.” (German drops “a” before a job)"
+    tokens: ["Der", "Mann", "ist", "Arzt", "ein"]
+    answer: ["Der", "Mann", "ist", "Arzt"]
+
+  - id: de-people-01.e7
+    type: translate
+    prompt: "Translate: “What is your name?” (formal). Hint: wie = how, ist = is, Ihr = your, Name = name"
+    answer: "Wie ist Ihr Name?"
+    accept: ["Wie ist Ihr Name", "Wie heißen Sie?", "Wie heißen Sie", "Wie heissen Sie"]
+
+  - id: de-people-01.e8
+    type: listen_type
+    audio_ref: a1/audio/frau-de.mp3
+    answer: "Frau"
+    prompt: "Type the word you hear."

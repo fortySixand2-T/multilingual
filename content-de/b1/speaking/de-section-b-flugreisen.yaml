@@ -1,0 +1,23 @@
+id: de-speak-b1-b-flugreisen
+level: b1
+section: B
+title: "Reisen mit dem Flugzeug"
+prompt: |
+  „Sollte man Flugreisen einschränken, um die Umwelt zu schützen?“
+  Sagen Sie Ihre Meinung und verteidigen Sie sie mit Argumenten und Beispielen.
+points:
+  - "die Folgen für die Umwelt"
+  - "die Kosten und die Alternativen (Bahn, Videokonferenz)"
+  - "die Freiheit zu reisen"
+  - "die Arbeitsplätze in der Branche"
+openers:
+  - de: "Guten Tag! Ein aktuelles Thema: Sollte man Flugreisen einschränken, um die Umwelt zu schützen? Was ist Ihre Position?"
+    en: "Good day! A topical issue: should we limit air travel to protect the environment? What's your position?"
+  - de: "Guten Tag! Manche wollen Flugtickets stärker besteuern, um das Klima zu schützen. Finden Sie das eine gute Idee?"
+    en: "Good day! Some people want to tax plane tickets more heavily to protect the climate. Do you think it's a good idea?"
+  - de: "Guten Tag! Fliegen ist sehr einfach und billig geworden. Ist das Ihrer Meinung nach ein Problem für die Umwelt?"
+    en: "Good day! Flying has become very easy and cheap. In your opinion, is that a problem for the environment?"
+  - de: "Ich fliege dreimal im Jahr in den Urlaub, und ich sehe da kein Problem. Finden Sie, dass ich unrecht habe?"
+    en: "I fly on holiday three times a year, and I don't see a problem. Do you think I'm wrong?"
+  - de: "Guten Abend! Flüge für zehn Euro nach Mallorca: Finden Sie das toll oder gefährlich für das Klima?"
+    en: "Good evening! Ten-euro flights to Mallorca: do you find that great or dangerous for the climate?"

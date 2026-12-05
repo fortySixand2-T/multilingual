@@ -1,0 +1,53 @@
+id: de-conseils-b1-03
+title: "Pros & cons — review"
+grammar_point: "obwohl + verb at the end: Obwohl es Vorteile hat, …"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_vorteil, de_nachteil, de_vermutung, de_fehler, de_empfehlung, de_alternative, de_vorsichtsmassnahme, de_zweifel, de_kompromiss, de_bilanz]
+pass_threshold: 8.0
+exercises:
+  - id: de-conseils-b1-03.e1
+    type: mcq
+    prompt: "“___ es viele Vorteile hat, bin ich skeptisch.”"
+    options: ["Obwohl", "Trotzdem", "Weil"]
+    answer: "Obwohl"
+    explain: "obwohl (although) sends the verb to the end; trotzdem is an adverb and does not."
+
+  - id: de-conseils-b1-03.e2
+    type: translate
+    prompt: "Translate: “Everyone makes mistakes.”"
+    answer: "Jeder macht Fehler."
+    accept: ["Alle machen Fehler."]
+
+  - id: de-conseils-b1-03.e3
+    type: listen_type
+    audio_ref: b1/audio/kompromiss-de.mp3
+    answer: "Kompromiss"
+    prompt: "Type the word you hear."
+
+  - id: de-conseils-b1-03.e4
+    type: word_bank
+    prompt: "Build: “without a doubt”"
+    tokens: ["ohne", "Zweifel", "mit", "Zweifeln"]
+    answer: ["ohne", "Zweifel"]
+
+  - id: de-conseils-b1-03.e5
+    type: match_pairs
+    pairs:
+      - ["der Nachteil", "disadvantage"]
+      - ["die Empfehlung", "recommendation"]
+      - ["die Vorsichtsmaßnahme", "precaution"]
+
+  - id: de-conseils-b1-03.e6
+    type: match_pairs
+    pairs:
+      - ["der Vorteil", "advantage"]
+      - ["die Vermutung", "assumption, hypothesis"]
+      - ["der Fehler", "mistake, error"]
+
+  - id: de-conseils-b1-03.e7
+    type: mcq
+    prompt: "“Wir müssen eine ___ ziehen: Was hat funktioniert?”"
+    options: ["Bilanz", "Vermutung", "Alternative"]
+    answer: "Bilanz"
+    explain: "Bilanz ziehen = to take stock."

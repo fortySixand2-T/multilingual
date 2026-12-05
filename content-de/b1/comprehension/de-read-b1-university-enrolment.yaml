@@ -1,0 +1,40 @@
+id: de-read-b1-university-enrolment
+level: b1
+skill: reading
+title: "Einschreibung an der Universität"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Nach dem Abitur wollte Lea zuerst eine Ausbildung machen, aber dann hat sie mit
+  einem Studium begonnen. Seit Oktober studiert sie Pädagogik an der Universität
+  Köln. Die Einschreibung war einfach: ein Formular im Internet und der
+  Semesterbeitrag. Studiengebühren gibt es nicht, aber Miete und Bücher sind teuer.
+  Weil ihre Eltern nicht alles bezahlen können, hat sie BAföG beantragt. An ihrer
+  Fakultät gefällt ihr, dass Forschung und Praxis eng verbunden sind. Ihr
+  Lieblingsfach ist Psychologie. Der Studiengang dauert drei Jahre und endet mit
+  einer Abschlussarbeit.
+questions:
+  - id: de-read-b1-university-enrolment.q1
+    prompt: "Was hat Lea nach dem Abitur gemacht?"
+    options:
+      - "Sie hat eine Ausbildung gemacht."
+      - "Sie hat ein Jahr lang gearbeitet."
+      - "Sie hat mit einem Studium begonnen."
+    answer: "Sie hat mit einem Studium begonnen."
+    explain: "« aber dann hat sie mit einem Studium begonnen »."
+  - id: de-read-b1-university-enrolment.q2
+    prompt: "Warum hat Lea BAföG beantragt?"
+    options:
+      - "Weil ihre Eltern nicht alles bezahlen können"
+      - "Weil die Studiengebühren sehr hoch sind"
+      - "Weil sie keine Wohnung findet"
+    answer: "Weil ihre Eltern nicht alles bezahlen können"
+    explain: "« Weil ihre Eltern nicht alles bezahlen können, hat sie BAföG beantragt »."
+  - id: de-read-b1-university-enrolment.q3
+    prompt: "Wie endet der Studiengang?"
+    options:
+      - "Mit einem Praktikum"
+      - "Mit einer Abschlussarbeit"
+      - "Mit einer mündlichen Prüfung"
+    answer: "Mit einer Abschlussarbeit"
+    explain: "« Der Studiengang dauert drei Jahre und endet mit einer Abschlussarbeit »."

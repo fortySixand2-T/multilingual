@@ -1,0 +1,39 @@
+id: de-listen-a1-bonjour-et-au-revoir
+level: a1
+skill: listening
+title: "Hallo und Tschüss"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-a1-bonjour-et-au-revoir.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Hallo! Wie geht's? Gut, danke. Willkommen in unserem Kurs! Das ist Herr Schmidt, und das ist
+  die Dame von der Anmeldung, Frau Roth. Freut mich! Entschuldigen Sie, ich bin zu spät. Es
+  tut mir leid. Kein Problem. Vielen Dank! Gern geschehen. Entschuldigung, ich muss jetzt
+  gehen. Auf Wiedersehen! Tschüss, bis morgen! Gute Nacht!
+questions:
+  - id: de-listen-a1-bonjour-et-au-revoir.q1
+    prompt: "Was sagt man zu der neuen Person?"
+    options:
+      - "Willkommen in unserem Kurs!"
+      - "Gute Nacht!"
+      - "Bis bald!"
+    answer: "Willkommen in unserem Kurs!"
+    explain: "« Willkommen in unserem Kurs! »"
+  - id: de-listen-a1-bonjour-et-au-revoir.q2
+    prompt: "Warum sagt die Person « Es tut mir leid »?"
+    options:
+      - "Sie ist zu spät"
+      - "Sie ist krank"
+      - "Sie hat kein Buch"
+    answer: "Sie ist zu spät"
+    explain: "« Entschuldigen Sie, ich bin zu spät. »"
+  - id: de-listen-a1-bonjour-et-au-revoir.q3
+    prompt: "Was antwortet man auf « Vielen Dank »?"
+    options:
+      - "Gern geschehen"
+      - "Guten Appetit"
+      - "Freut mich"
+    answer: "Gern geschehen"
+    explain: "« Vielen Dank! Gern geschehen. »"

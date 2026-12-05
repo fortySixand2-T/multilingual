@@ -1,0 +1,39 @@
+id: de-read-a2-fin-de-semaine-a-la-campagne
+level: a2
+skill: reading
+title: "Ein Wochenende auf dem Land"
+time_limit_seconds: 180
+pass_threshold: 0.6
+passage: |
+  Am Wochenende fahren wir aufs Land. Das Haus liegt an einem See, zwischen einem Hügel
+  und einem kleinen Berg. Wir machen eine Wanderung auf einem Wanderweg durch den Wald.
+  Mein Sohn sammelt einen Stein und einen Ast. Auf dem Feld ist das Gras hoch, und es
+  gibt viele Blumen. Unten ist das Tal ganz grün, und ein kleiner Fluss fließt zwischen
+  den Bäumen. Am See gibt es Sand, und in der Mitte liegt eine kleine Insel. Am Abend
+  sehen wir den Mond und die Sterne. Das Meer ist weit weg, aber hier gefällt es uns
+  sehr.
+questions:
+  - id: de-read-a2-fin-de-semaine-a-la-campagne.q1
+    prompt: "Wo liegt das Haus?"
+    options:
+      - "Am Meer"
+      - "An einem See"
+      - "In der Stadt"
+    answer: "An einem See"
+    explain: "« Das Haus liegt an einem See, zwischen einem Hügel und einem kleinen Berg. »"
+  - id: de-read-a2-fin-de-semaine-a-la-campagne.q2
+    prompt: "Was sammelt der Sohn?"
+    options:
+      - "Blumen und Gras"
+      - "Sand"
+      - "Einen Stein und einen Ast"
+    answer: "Einen Stein und einen Ast"
+    explain: "« Mein Sohn sammelt einen Stein und einen Ast. »"
+  - id: de-read-a2-fin-de-semaine-a-la-campagne.q3
+    prompt: "Was sehen sie am Abend?"
+    options:
+      - "Den Mond und die Sterne"
+      - "Das Meer"
+      - "Eine Insel im Fluss"
+    answer: "Den Mond und die Sterne"
+    explain: "« Am Abend sehen wir den Mond und die Sterne. »"

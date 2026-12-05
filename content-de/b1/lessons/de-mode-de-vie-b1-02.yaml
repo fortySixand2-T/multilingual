@@ -1,0 +1,39 @@
+id: de-mode-de-vie-b1-02
+title: "Managing stress"
+grammar_point: "Konjunktiv II for polite advice: An Ihrer Stelle würde ich …"
+grammar_category: "Subjunctive"
+est_minutes: 6
+new_vocab: [de_stress, de_entspannung, de_energie, de_auszeit]
+pass_threshold: 8.0
+exercises:
+  - id: de-mode-de-vie-b1-02.e1
+    type: mcq
+    prompt: "“An Ihrer Stelle ___ ich mir eine Auszeit nehmen.”"
+    options: ["würde", "werde", "wurde"]
+    answer: "würde"
+    explain: "An Ihrer Stelle würde ich … = If I were you, I would …"
+
+  - id: de-mode-de-vie-b1-02.e2
+    type: translate
+    prompt: "Translate: “I have no energy.”"
+    answer: "Ich habe keine Energie."
+    accept: ["Ich habe keine Energie mehr."]
+
+  - id: de-mode-de-vie-b1-02.e3
+    type: listen_type
+    audio_ref: b1/audio/entspannung-de.mp3
+    answer: "Entspannung"
+    prompt: "Type the word you hear."
+
+  - id: de-mode-de-vie-b1-02.e4
+    type: word_bank
+    prompt: "Build: “I have stress at work.”"
+    tokens: ["Ich", "habe", "Stress", "bei", "der", "Arbeit", "bin", "die"]
+    answer: ["Ich", "habe", "Stress", "bei", "der", "Arbeit"]
+
+  - id: de-mode-de-vie-b1-02.e5
+    type: match_pairs
+    pairs:
+      - ["der Stress", "stress"]
+      - ["die Entspannung", "relaxation"]
+      - ["die Energie", "energy"]

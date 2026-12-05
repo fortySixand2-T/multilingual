@@ -1,0 +1,60 @@
+id: de-read-b1-lease-signing
+level: b1
+skill: reading
+title: "Vor der Unterschrift unter den Mietvertrag"
+time_limit_seconds: 300
+pass_threshold: 0.6
+passage: |
+  Sie haben endlich eine Wohnung gefunden und der Umzug ist schon geplant? Bevor Sie
+  einziehen, müssen Sie den Mietvertrag unterschreiben. Lesen Sie jeden Paragrafen
+  genau, auch das Kleingedruckte. Prüfen Sie zum Beispiel, ob die Wohnfläche stimmt,
+  denn davon hängt die Miete ab.
+
+  Achten Sie besonders auf die Nebenkosten. Wasser, Müllabfuhr und Hausmeister sind
+  meistens enthalten, der Strom aber fast nie: Den bezahlen Sie direkt an Ihren
+  Anbieter. Fragen Sie nach der letzten Abrechnung, dann wissen Sie, was Sie
+  erwartet.
+
+  Die Kaution beträgt höchstens drei Monatsmieten ohne Nebenkosten. Der Vermieter
+  gibt sie Ihnen am Ende des Mietverhältnisses zurück, wenn die Wohnung in gutem
+  Zustand ist.
+
+  Möchten Sie später ein Zimmer untervermieten, brauchen Sie die Erlaubnis des
+  Vermieters. Eine Untermiete ohne Erlaubnis kann ein Grund für eine Kündigung sein.
+
+  Und wenn im Winter die Heizung ausfällt? Drehen Sie nicht nur am Thermostat:
+  Informieren Sie den Vermieter schnell und schriftlich. So haben Sie später einen
+  Beweis, und als Mieter sind Sie auf der sicheren Seite.
+questions:
+  - id: de-read-b1-lease-signing.q1
+    prompt: "Was soll man tun, bevor man den Mietvertrag unterschreibt?"
+    options:
+      - "Den Vermieter um einen Rabatt bitten"
+      - "Jeden Paragrafen des Vertrags genau lesen"
+      - "Die Kaution schon bezahlen"
+    answer: "Jeden Paragrafen des Vertrags genau lesen"
+    explain: "« Lesen Sie jeden Paragrafen genau, auch das Kleingedruckte »."
+  - id: de-read-b1-lease-signing.q2
+    prompt: "Warum muss man die Nebenkosten prüfen?"
+    options:
+      - "Weil nicht alle Kosten darin enthalten sind"
+      - "Weil sie jedes Jahr gleich bleiben"
+      - "Weil der Hausmeister sie bezahlt"
+    answer: "Weil nicht alle Kosten darin enthalten sind"
+    explain: "« der Strom aber fast nie: Den bezahlen Sie direkt an Ihren Anbieter »."
+  - id: de-read-b1-lease-signing.q3
+    prompt: "Wann bekommt man die Kaution zurück?"
+    options:
+      - "Nach drei Monaten"
+      - "Wenn man ein Zimmer untervermietet"
+      - "Am Ende des Mietverhältnisses, wenn die Wohnung in gutem Zustand ist"
+    answer: "Am Ende des Mietverhältnisses, wenn die Wohnung in gutem Zustand ist"
+    explain: "« Der Vermieter gibt sie Ihnen am Ende des Mietverhältnisses zurück, wenn die Wohnung in gutem Zustand ist »."
+  - id: de-read-b1-lease-signing.q4
+    prompt: "Was soll man tun, wenn die Heizung ausfällt?"
+    options:
+      - "Selbst einen Handwerker bestellen"
+      - "Die Miete nicht mehr bezahlen"
+      - "Den Vermieter schnell und schriftlich informieren"
+    answer: "Den Vermieter schnell und schriftlich informieren"
+    explain: "« Informieren Sie den Vermieter schnell und schriftlich »."

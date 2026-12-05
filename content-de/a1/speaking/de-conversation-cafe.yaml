@@ -1,0 +1,29 @@
+id: de-speak-a1-c-cafe
+level: a1
+section: C
+title: "Einen Kaffee bestellen"
+prompt: |
+  Sie gehen in ein Café. Bestellen Sie ein Getränk, fragen Sie nach dem Preis und
+  bezahlen Sie.
+prompt_en: "You walk into a café. Order a drink, ask the price, and pay."
+points:
+  - "die Bedienung begrüßen"
+  - "mit „Ich hätte gern …“ bestellen"
+  - "nach dem Preis fragen"
+  - "Danke sagen und bezahlen"
+points_en:
+  - "Greet the server first — a quick « Guten Tag » or « Hallo » is normal"
+  - "Order with « Ich hätte gern… » (I'd like…)"
+  - "Ask how much it costs: « Was kostet das? »"
+  - "Say whether you're paying by card or cash — « mit Karte » or « bar »"
+openers:
+  - de: "Guten Morgen, willkommen im Café! Was möchten Sie trinken?"
+    en: "Good morning, welcome to the café! What would you like to drink?"
+  - de: "Hallo! Was darf es sein?"
+    en: "Hello! What can I get you?"
+  - de: "Guten Tag, nehmen Sie Platz! Kann ich Ihnen etwas bringen?"
+    en: "Good afternoon, take a seat! Can I bring you something?"
+  - de: "Guten Abend! Ein Tisch für Sie? Was darf ich Ihnen bringen?"
+    en: "Good evening! A table for you? What can I bring you?"
+  - de: "Hallo! Einen Kaffee, einen Tee, eine heiße Schokolade? Was möchten Sie?"
+    en: "Hi! A coffee, a tea, a hot chocolate? What would you like?"

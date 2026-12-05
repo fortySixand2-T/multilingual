@@ -1,0 +1,55 @@
+id: de-sentiments-a2-03
+title: "Feelings & opinions — review"
+grammar_point: "weil sends the verb to the end: …, weil ich müde bin"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_besorgt, de_ueberrascht, de_gelangweilt, de_stolz, de_eifersuechtig, de_lachen, de_weinen, de_laecheln]
+pass_threshold: 8.0
+exercises:
+  - id: de-sentiments-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["besorgt", "worried"]
+      - ["überrascht", "surprised"]
+      - ["gelangweilt", "bored"]
+      - ["stolz", "proud"]
+
+  - id: de-sentiments-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["eifersüchtig", "jealous"]
+      - ["lachen", "to laugh"]
+      - ["weinen", "to cry"]
+      - ["lächeln", "to smile"]
+
+  - id: de-sentiments-a2-03.e3
+    type: mcq
+    prompt: "“Ich bin stolz, weil mein Sohn die Prüfung bestanden ___.”"
+    options: ["hat", "ist", "haben"]
+    answer: "hat"
+    explain: "After weil the verb goes to the end: …, weil er bestanden hat."
+
+  - id: de-sentiments-a2-03.e4
+    type: mcq
+    prompt: "“Das Kind ___, weil es traurig ist.”"
+    options: ["weint", "lacht", "lächelt"]
+    answer: "weint"
+    explain: "weinen = to cry."
+
+  - id: de-sentiments-a2-03.e5
+    type: mcq
+    prompt: "“Der Film war langweilig. Ich war ___.”"
+    options: ["gelangweilt", "überrascht", "eifersüchtig"]
+    answer: "gelangweilt"
+    explain: "langweilig (boring) → gelangweilt (bored)."
+
+  - id: de-sentiments-a2-03.e6
+    type: translate
+    prompt: "Translate: “to laugh”"
+    answer: "lachen"
+
+  - id: de-sentiments-a2-03.e7
+    type: word_bank
+    prompt: "Build: “She is worried because it is late.”"
+    tokens: ["Sie", "ist", "besorgt", "weil", "es", "spät", "ist", "sind"]
+    answer: ["Sie", "ist", "besorgt", "weil", "es", "spät", "ist"]

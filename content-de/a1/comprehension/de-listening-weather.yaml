@@ -1,0 +1,40 @@
+id: de-listen-weather
+level: a1
+skill: listening
+title: "Der Wetterbericht"
+time_limit_seconds: 90
+audio_ref: a1/audio/de-listen-weather.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.5
+script: |
+  Hier ist der Wetterbericht für morgen. Am Morgen ist es kalt, mit Wind und Nebel. Am
+  Nachmittag kommt die Sonne zurück, und es wird warm: die Temperatur steigt auf zwanzig Grad.
+  Der Himmel ist blau, ohne Wolken, sonnig, aber ein bisschen feucht. Diese Woche gibt es
+  keinen Regen, Sie brauchen keinen Regenschirm. Am Sonntag kommt vielleicht ein Gewitter. Und
+  Schnee? Nein, nicht in dieser Jahreszeit!
+questions:
+  - id: de-listen-weather.q1
+    prompt: "Wie ist das Wetter am Morgen?"
+    options:
+      - "Kalt, mit Wind und Nebel"
+      - "Warm und sonnig"
+      - "Es schneit"
+    answer: "Kalt, mit Wind und Nebel"
+    explain: "« Am Morgen ist es kalt, mit Wind und Nebel. »"
+  - id: de-listen-weather.q2
+    prompt: "Was passiert am Nachmittag?"
+    options:
+      - "Die Sonne kommt zurück"
+      - "Es regnet"
+      - "Es schneit"
+    answer: "Die Sonne kommt zurück"
+    explain: "« Am Nachmittag kommt die Sonne zurück »"
+  - id: de-listen-weather.q3
+    prompt: "Regnet es diese Woche?"
+    options:
+      - "Nein"
+      - "Ja"
+      - "Man weiß es nicht"
+    answer: "Nein"
+    explain: "« Diese Woche gibt es keinen Regen »"

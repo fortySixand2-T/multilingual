@@ -1,0 +1,60 @@
+id: de-shopping-03
+title: "Shopping — review"
+grammar_point: "asking the price"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_verkaeufer, de_kunde, de_bezahlen, de_kostenlos, de_kleingeld, de_quittung, de_korb, de_anprobieren]
+pass_threshold: 8.0
+exercises:
+  - id: de-shopping-03.e1
+    type: mcq
+    prompt: "“Das ist zu ___.” (expensive)"
+    options: ["teuer", "billig", "kalt"]
+    answer: "teuer"
+    explain: "teuer = expensive; billig = cheap."
+
+  - id: de-shopping-03.e2
+    type: translate
+    prompt: "Translate: “to buy”"
+    answer: "kaufen"
+
+  - id: de-shopping-03.e3
+    type: word_bank
+    prompt: "Build: “How much does it cost?”"
+    tokens: ["Wie", "viel", "kostet", "das", "Preis"]
+    answer: ["Wie", "viel", "kostet", "das"]
+
+  - id: de-shopping-03.e4
+    type: match_pairs
+    pairs:
+      - ["das Geschäft", "shop, store"]
+      - ["der Preis", "price"]
+      - ["die Karte", "card (payment)"]
+
+  - id: de-shopping-03.e5
+    type: mcq
+    prompt: "“das Angebot” means…"
+    options: ["special offer", "price", "size"]
+    answer: "special offer"
+    explain: "das Angebot = the special offer; der Preis = the price; die Größe = the size."
+
+  - id: de-shopping-03.e6
+    type: match_pairs
+    pairs:
+      - ["der Verkäufer", "salesperson"]
+      - ["der Kunde", "customer"]
+      - ["kostenlos", "free (of charge)"]
+
+  - id: de-shopping-03.e7
+    type: match_pairs
+    pairs:
+      - ["die Quittung", "receipt"]
+      - ["der Korb", "basket"]
+      - ["anprobieren", "to try on"]
+      - ["das Kleingeld", "change (coins)"]
+
+  - id: de-shopping-03.e8
+    type: word_bank
+    prompt: "Build: “I would like to pay by card.”"
+    tokens: ["Ich", "möchte", "mit", "Karte", "bezahlen", "Kleingeld"]
+    answer: ["Ich", "möchte", "mit", "Karte", "bezahlen"]

@@ -1,0 +1,39 @@
+id: de-alimentation-b2-01
+title: "Farming & condition"
+grammar_point: "condition: sofern / vorausgesetzt, dass (verb at the end)"
+grammar_category: "Logical connectors"
+est_minutes: 7
+new_vocab: [de_landwirtschaft, de_landwirt, de_tierhaltung, de_ernte, de_duenger, de_oekologisch]
+pass_threshold: 8.0
+exercises:
+  - id: de-alimentation-b2-01.e1
+    type: mcq
+    prompt: "“Die Ernte wird gut, ___ es genug regnet.” (… provided that it rains enough.)"
+    options: ["sofern", "obwohl", "damit"]
+    answer: "sofern"
+    explain: "sofern / vorausgesetzt, dass = provided that; the verb goes to the end: … sofern es genug regnet."
+
+  - id: de-alimentation-b2-01.e2
+    type: translate
+    prompt: "Translate: “The farmer (a woman) uses no fertiliser.”"
+    answer: "Die Landwirtin verwendet keinen Dünger."
+    accept: ["Die Landwirtin benutzt keinen Dünger.", "Die Landwirtin setzt keinen Dünger ein."]
+
+  - id: de-alimentation-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/ernte-de.mp3
+    answer: "Ernte"
+    prompt: "Type the word you hear."
+
+  - id: de-alimentation-b2-01.e4
+    type: word_bank
+    prompt: "Build: “Organic farming pays off, provided that prices are fair.”"
+    tokens: ["Ökologische", "Landwirtschaft", "lohnt", "sich,", "vorausgesetzt,", "dass", "die", "Preise", "fair", "sind", "ist", "Ökologisch"]
+    answer: ["Ökologische", "Landwirtschaft", "lohnt", "sich,", "vorausgesetzt,", "dass", "die", "Preise", "fair", "sind"]
+
+  - id: de-alimentation-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["die Tierhaltung", "livestock farming"]
+      - ["die Landwirtschaft", "agriculture"]
+      - ["der Landwirt", "farmer"]

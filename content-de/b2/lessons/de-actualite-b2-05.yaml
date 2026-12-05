@@ -1,0 +1,69 @@
+id: de-actualite-b2-05
+title: "Reading the news II"
+grammar_point: "connectors: insbesondere, gleichwohl, aufgrund + Genitiv"
+grammar_category: "Logical connectors"
+est_minutes: 8
+new_vocab: [de_insbesondere, de_gleichwohl, de_auswirkung, de_einzelfall, de_lage, de_streitfrage, de_bericht, de_fallbeispiel, de_zeitpunkt, de_beginn, de_schlusspunkt, de_weltmarkt, de_mitgliedstaat, de_wirtschaftlich, de_konzern, de_politisch, de_beweggrund]
+pass_threshold: 8.0
+exercises:
+  - id: de-actualite-b2-05.e1
+    type: match_pairs
+    pairs:
+      - ["der Einzelfall", "individual case"]
+      - ["die Streitfrage", "(disputed) question, issue"]
+      - ["das Fallbeispiel", "case study, example"]
+      - ["der Beginn", "beginning, start"]
+      - ["der Schlusspunkt", "end, end point"]
+
+  - id: de-actualite-b2-05.e2
+    type: match_pairs
+    pairs:
+      - ["der Mitgliedstaat", "member state (country)"]
+      - ["der Konzern", "group, corporation"]
+      - ["politisch", "political"]
+      - ["der Beweggrund", "motive, reason"]
+      - ["insbesondere", "notably, in particular"]
+
+  - id: de-actualite-b2-05.e3
+    type: match_pairs
+    pairs:
+      - ["gleichwohl", "however, nevertheless"]
+      - ["die Auswirkung", "effect, impact"]
+      - ["die Lage", "situation, position"]
+      - ["der Bericht", "report"]
+      - ["der Zeitpunkt", "moment, point in time"]
+      - ["der Weltmarkt", "world market"]
+      - ["wirtschaftlich", "economic"]
+      - ["der Einzelfall", "individual case"]
+
+  - id: de-actualite-b2-05.e4
+    type: mcq
+    prompt: "“Die Preise steigen, ___ in den Großstädten.” (… notably in the big cities.)"
+    options: ["insbesondere", "gleichwohl", "jedoch"]
+    answer: "insbesondere"
+    explain: "insbesondere = notably, in particular: it singles out one part of a whole."
+
+  - id: de-actualite-b2-05.e5
+    type: mcq
+    prompt: "“Die Lage ist schwierig. ___ bleibt die Regierung optimistisch.”"
+    options: ["Gleichwohl", "Insbesondere", "Deshalb"]
+    answer: "Gleichwohl"
+    explain: "gleichwohl = nevertheless (formal). Like trotzdem it takes position 1, so the verb follows: Gleichwohl bleibt …"
+
+  - id: de-actualite-b2-05.e6
+    type: word_bank
+    prompt: "Build: “The report describes the economic situation.”"
+    tokens: ["Der", "Bericht", "beschreibt", "die", "wirtschaftliche", "Lage", "Die", "wirtschaftlich"]
+    answer: ["Der", "Bericht", "beschreibt", "die", "wirtschaftliche", "Lage"]
+
+  - id: de-actualite-b2-05.e7
+    type: translate
+    prompt: "Translate: “the effects on the world market”"
+    answer: "die Auswirkungen auf den Weltmarkt"
+    accept: ["die Auswirkung auf den Weltmarkt"]
+
+  - id: de-actualite-b2-05.e8
+    type: listen_type
+    audio_ref: b2/audio/zeitpunkt-de.mp3
+    answer: "Zeitpunkt"
+    prompt: "Type the word you hear."

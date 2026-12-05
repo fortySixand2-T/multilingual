@@ -1,0 +1,135 @@
+- id: de_kaffee
+  de: "der Kaffee"
+  ipa: deːɐ ˈkafe
+  en: "coffee"
+  gender: m
+  pos: noun
+  tags: ["drink"]
+
+- id: de_wasser
+  de: "das Wasser"
+  ipa: das ˈvasɐ
+  en: "water"
+  gender: n
+  pos: noun
+  tags: ["drink"]
+
+- id: de_tee
+  de: "der Tee"
+  ipa: deːɐ teː
+  en: "tea"
+  gender: m
+  pos: noun
+  tags: ["drink"]
+
+- id: de_milch
+  de: "die Milch"
+  ipa: diː mɪlç
+  en: "milk"
+  gender: f
+  pos: noun
+  tags: ["drink"]
+
+- id: de_zucker
+  de: "der Zucker"
+  ipa: deːɐ ˈtsʊkɐ
+  en: "sugar"
+  gender: m
+  pos: noun
+  tags: ["food"]
+
+- id: de_saft
+  de: "der Saft"
+  ipa: deːɐ zaft
+  en: "juice"
+  gender: m
+  pos: noun
+  tags: ["drink"]
+
+- id: de_bier
+  de: "das Bier"
+  ipa: das biːɐ
+  en: "beer"
+  gender: n
+  pos: noun
+  tags: ["drink"]
+
+- id: de_wein
+  de: "der Wein"
+  ipa: deːɐ vaɪn
+  en: "wine"
+  gender: m
+  pos: noun
+  tags: ["drink"]
+
+- id: de_rechnung
+  de: "die Rechnung"
+  ipa: diː ˈʁɛçnʊŋ
+  en: "bill / check"
+  gender: f
+  pos: noun
+  tags: ["cafe"]
+
+- id: de_kakao
+  de: "der Kakao"
+  ipa: deːɐ kaˈkaʊ
+  en: "hot chocolate, cocoa"
+  gender: m
+  pos: noun
+  tags: ["drink"]
+
+- id: de_limonade
+  de: "die Limonade"
+  ipa: diː lɪmoˈnaːdə
+  en: "lemonade"
+  gender: f
+  pos: noun
+  tags: ["drink"]
+
+- id: de_tasse
+  de: "die Tasse"
+  ipa: diː ˈtasə
+  en: "cup"
+  gender: f
+  pos: noun
+  tags: ["cafe"]
+
+- id: de_trinkgeld
+  de: "das Trinkgeld"
+  ipa: das ˈtʁɪŋkgɛlt
+  en: "tip"
+  gender: n
+  pos: noun
+  tags: ["cafe"]
+
+- id: de_broetchen
+  de: "das Brötchen"
+  ipa: das ˈbʁøːtçən
+  en: "bread roll"
+  gender: n
+  pos: noun
+  tags: ["food"]
+
+- id: de_terrasse
+  de: "die Terrasse"
+  ipa: diː tɛˈʁasə
+  en: "terrace"
+  gender: f
+  pos: noun
+  tags: ["cafe"]
+
+- id: de_eiswuerfel
+  de: "der Eiswürfel"
+  ipa: deːɐ ˈaɪsvʏʁfəl
+  en: "ice cube"
+  gender: m
+  pos: noun
+  tags: ["drink"]
+
+- id: de_zitrone
+  de: "die Zitrone"
+  ipa: diː tsiˈtʁoːnə
+  en: "lemon"
+  gender: f
+  pos: noun
+  tags: ["food"]

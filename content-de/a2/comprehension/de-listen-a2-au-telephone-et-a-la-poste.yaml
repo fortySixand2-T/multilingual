@@ -1,0 +1,45 @@
+id: de-listen-a2-au-telephone-et-a-la-poste
+level: a2
+skill: listening
+title: "Am Telefon und auf der Post"
+time_limit_seconds: 110
+audio_ref: a2/audio/de-listen-a2-au-telephone-et-a-la-poste.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Hallo? Niemand. Habe ich die richtige Telefonnummer? Zuerst war bei meiner Schwester
+  immer besetzt, und jetzt klingelt das Telefon, aber niemand will antworten. Ich habe
+  ihr eine Nachricht auf der Mailbox und eine SMS geschickt. Hoffentlich kann sie mich
+  bald zurückrufen. Gut, ich muss jetzt auflegen. Unser Gespräch gestern war sehr lang;
+  mit ihr kann man sich unterhalten wie mit einer guten Freundin. Und auf der Post? Ich
+  schicke einen Brief in einem Umschlag mit Briefmarke und auch ein Paket für meine
+  Mutter. Prüfen Sie bitte die Adresse und die Hausnummer. Ich brauche hier Ihre
+  Unterschrift. Wenn Sie etwas fragen möchten, kann ich es Ihnen erklären. Vielen
+  Dank! Meine Mutter hat mir ein Geschenk geschickt, und man muss sich bedanken. Also
+  mache ich heute Abend einen Anruf bei ihr.
+questions:
+  - id: de-listen-a2-au-telephone-et-a-la-poste.q1
+    prompt: "Was macht die Person, als niemand antwortet?"
+    options:
+      - "Sie schickt eine Nachricht auf die Mailbox und eine SMS"
+      - "Sie legt sofort auf"
+      - "Sie schreibt einen Brief an ihre Schwester"
+    answer: "Sie schickt eine Nachricht auf die Mailbox und eine SMS"
+    explain: "« Ich habe ihr eine Nachricht auf der Mailbox und eine SMS geschickt. »"
+  - id: de-listen-a2-au-telephone-et-a-la-poste.q2
+    prompt: "Was schickt sie auf der Post?"
+    options:
+      - "Einen Brief und ein Paket"
+      - "Nur eine Postkarte"
+      - "Ein Geschenk für ihre Schwester"
+    answer: "Einen Brief und ein Paket"
+    explain: "« Ich schicke einen Brief in einem Umschlag mit Briefmarke und auch ein Paket für meine Mutter. »"
+  - id: de-listen-a2-au-telephone-et-a-la-poste.q3
+    prompt: "Was braucht der Mitarbeiter der Post noch?"
+    options:
+      - "Ihre Unterschrift"
+      - "Ihre Telefonnummer"
+      - "Ihren Reisepass"
+    answer: "Ihre Unterschrift"
+    explain: "« Ich brauche hier Ihre Unterschrift. »"

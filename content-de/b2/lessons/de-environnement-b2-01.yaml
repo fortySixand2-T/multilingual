@@ -1,0 +1,39 @@
+id: de-environnement-b2-01
+title: "The energy transition & indem"
+grammar_point: "means: indem / dadurch, dass (by doing)"
+grammar_category: "Sentence structures"
+est_minutes: 7
+new_vocab: [de_kohleausstieg, de_klimawandel, de_co2_fussabdruck, de_erneuerbare_energien, de_zukunftsfaehigkeit, de_abholzung]
+pass_threshold: 8.0
+exercises:
+  - id: de-environnement-b2-01.e1
+    type: mcq
+    prompt: "“Man kann den CO2-Fußabdruck verringern, ___ man weniger fliegt.” (… by flying less.)"
+    options: ["indem", "damit", "ob"]
+    answer: "indem"
+    explain: "indem = by (doing); it introduces the means and sends the verb to the end."
+
+  - id: de-environnement-b2-01.e2
+    type: translate
+    prompt: "Translate: “We fight climate change by using renewable energies.”"
+    answer: "Wir bekämpfen den Klimawandel, indem wir erneuerbare Energien nutzen."
+    accept: ["Wir bekämpfen den Klimawandel, indem wir erneuerbare Energien verwenden."]
+
+  - id: de-environnement-b2-01.e3
+    type: listen_type
+    audio_ref: b2/audio/abholzung-de.mp3
+    answer: "Abholzung"
+    prompt: "Type the word you hear."
+
+  - id: de-environnement-b2-01.e4
+    type: word_bank
+    prompt: "Build: “The coal phase-out secures sustainability.”"
+    tokens: ["Der", "Kohleausstieg", "sichert", "die", "Zukunftsfähigkeit", "sichern", "Zukunft"]
+    answer: ["Der", "Kohleausstieg", "sichert", "die", "Zukunftsfähigkeit"]
+
+  - id: de-environnement-b2-01.e5
+    type: match_pairs
+    pairs:
+      - ["die erneuerbaren Energien", "renewable energies (plural)"]
+      - ["der Kohleausstieg", "coal phase-out (energy transition)"]
+      - ["der Klimawandel", "climate change"]

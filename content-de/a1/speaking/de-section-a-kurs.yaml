@@ -1,0 +1,24 @@
+id: de-speak-a1-a-kurs
+level: a1
+section: A
+title: "Sich für einen Kurs anmelden"
+prompt: |
+  Sie möchten sich in einem Sportverein in Köln für einen Sportkurs anmelden.
+  Stellen Sie an der Rezeption Fragen zu den Tagen, den Uhrzeiten, dem Preis und
+  der nötigen Ausrüstung.
+points:
+  - "die Tage und die Uhrzeiten"
+  - "der Preis für die Anmeldung"
+  - "die nötige Ausrüstung"
+  - "das nötige Niveau"
+openers:
+  - de: "Guten Tag, Sportverein, Rezeption. Wie kann ich Ihnen helfen?"
+    en: "Good day, sports club, front desk. How can I help you?"
+  - de: "Hallo und willkommen im Sportzentrum! Was möchten Sie wissen?"
+    en: "Hello and welcome to the sports centre! What would you like to know?"
+  - de: "Guten Morgen! Möchten Sie Informationen über unsere Kurse? Bitte sehr."
+    en: "Good morning! Would you like information about our classes? Go ahead."
+  - de: "Guten Abend, Empfang vom Sportverein! Suchen Sie einen Sportkurs?"
+    en: "Good evening, sports club reception! Are you looking for a sports class?"
+  - de: "Ja, hallo! Hier ist das Büro für die Sportkurse. Stellen Sie mir Ihre Fragen."
+    en: "Yes, hello! This is the sports classes office. Ask me your questions."

@@ -1,0 +1,163 @@
+- id: de_heft
+  de: "das Heft"
+  ipa: das hɛft
+  en: "notebook"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_kugelschreiber
+  de: "der Kugelschreiber"
+  ipa: deːɐ ˈkuːgəlʃʁaɪbɐ
+  en: "pen (also: der Kuli)"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_bleistift
+  de: "der Bleistift"
+  ipa: deːɐ ˈblaɪʃtɪft
+  en: "pencil"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_radiergummi
+  de: "der Radiergummi"
+  ipa: deːɐ ʁaˈdiːɐgʊmi
+  en: "eraser"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_lineal
+  de: "das Lineal"
+  ipa: das lineˈaːl
+  en: "ruler"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_maeppchen
+  de: "das Mäppchen"
+  ipa: das ˈmɛpçən
+  en: "pencil case"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_rucksack
+  de: "der Rucksack"
+  ipa: deːɐ ˈʁʊkzak
+  en: "backpack"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_blatt
+  de: "das Blatt"
+  ipa: das blat
+  en: "sheet (of paper); leaf"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_papier
+  de: "das Papier"
+  ipa: das paˈpiːɐ
+  en: "paper"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_tafel
+  de: "die Tafel"
+  ipa: diː ˈtaːfəl
+  en: "board"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_klasse
+  de: "die Klasse"
+  ipa: diː ˈklasə
+  en: "class, classroom"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_lehrer
+  de: "der Lehrer"
+  ipa: deːɐ ˈleːʁɐ
+  en: "teacher"
+  gender: mf
+  fem: "die Lehrerin"
+  fem_ipa: diː ˈleːʁəʁɪn
+  pos: noun
+  tags: ["school"]
+
+- id: de_schueler
+  de: "der Schüler"
+  ipa: deːɐ ˈʃyːlɐ
+  en: "pupil, student"
+  gender: mf
+  fem: "die Schülerin"
+  fem_ipa: diː ˈʃyːləʁɪn
+  pos: noun
+  tags: ["school"]
+
+- id: de_hausaufgabe
+  de: "die Hausaufgabe"
+  ipa: diː ˈhaʊsaʊfgaːbə
+  en: "homework (usually plural: die Hausaufgaben)"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_lektion
+  de: "die Lektion"
+  ipa: diː lɛkˈtsjoːn
+  en: "lesson"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_wort
+  de: "das Wort"
+  ipa: das vɔʁt
+  en: "word"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_woerterbuch
+  de: "das Wörterbuch"
+  ipa: das ˈvœʁtɐbuːx
+  en: "dictionary"
+  gender: n
+  pos: noun
+  tags: ["school"]
+
+- id: de_schere
+  de: "die Schere"
+  ipa: diː ˈʃeːʁə
+  en: "scissors"
+  gender: f
+  pos: noun
+  tags: ["school"]
+
+- id: de_kleber
+  de: "der Kleber"
+  ipa: deːɐ ˈkleːbɐ
+  en: "glue"
+  gender: m
+  pos: noun
+  tags: ["school"]
+
+- id: de_pause
+  de: "die Pause"
+  ipa: diː ˈpaʊzə
+  en: "break, recess"
+  gender: f
+  pos: noun
+  tags: ["school"]

@@ -1,0 +1,23 @@
+id: de-speak-b1-b-ehrenamt
+level: b1
+section: B
+title: "Ein Pflichtjahr für junge Leute?"
+prompt: |
+  „Sollte ein soziales Jahr oder ein Ehrenamt für junge Menschen Pflicht sein?“
+  Vertreten Sie eine klare Position und antworten Sie auf Gegenargumente.
+points:
+  - "was ein Ehrenamt jungen Menschen bringt"
+  - "Pflicht oder freie Wahl"
+  - "der Nutzen für die Gesellschaft"
+  - "der Vergleich mit anderen Ländern"
+openers:
+  - de: "Guten Tag! Unser Thema heute: Sollte ein soziales Jahr für junge Menschen Pflicht sein? Was meinen Sie?"
+    en: "Good day! Our topic today: should a year of social service be compulsory for young people? What do you think?"
+  - de: "Guten Tag! In Deutschland gibt es das Freiwillige Soziale Jahr. Manche Politiker wollen daraus eine Pflicht machen. Wie sehen Sie das?"
+    en: "Good day! In Germany there is the voluntary social year. Some politicians want to make it compulsory. How do you see it?"
+  - de: "Guten Tag! Ehrenamtliche Arbeit ist großzügig, aber kann man jemanden zwingen, großzügig zu sein? Was ist Ihre Meinung?"
+    en: "Good day! Volunteer work is generous, but can you force someone to be generous? What's your opinion?"
+  - de: "Ich finde, junge Leute sollten ein Jahr lang anderen helfen müssen. Das ist eine hervorragende Idee. Sind Sie meiner Meinung?"
+    en: "I think young people should have to help others for a year. It's an excellent idea. Do you agree with me?"
+  - de: "Guten Abend! Haben Sie selbst schon einmal ehrenamtlich gearbeitet? Und sollten das alle jungen Leute tun?"
+    en: "Good evening! Have you ever done volunteer work yourself? And should all young people do it?"

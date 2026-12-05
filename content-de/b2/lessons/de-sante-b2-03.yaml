@@ -1,0 +1,46 @@
+id: de-sante-b2-03
+title: "The health system — wo(r) + preposition"
+grammar_point: "relative wo(r)- + preposition: worauf, wofür, womit"
+grammar_category: "Pronouns"
+est_minutes: 8
+new_vocab: [de_koerperliche_betaetigung, de_alterung, de_behinderung, de_zusatzversicherung, de_sucht, de_rettungsdienst]
+pass_threshold: 8.0
+exercises:
+  - id: de-sante-b2-03.e1
+    type: mcq
+    prompt: "“Die Zusatzversicherung ist etwas, ___ viele verzichten.” (… something many do without.)"
+    options: ["worauf", "wofür", "womit"]
+    answer: "worauf"
+    explain: "verzichten auf → worauf after etwas, alles, nichts or a whole clause."
+
+  - id: de-sante-b2-03.e2
+    type: translate
+    prompt: "Translate: “Physical activity slows down ageing.”"
+    answer: "Körperliche Betätigung verlangsamt die Alterung."
+    accept: ["Körperliche Betätigung bremst die Alterung."]
+
+  - id: de-sante-b2-03.e3
+    type: listen_type
+    audio_ref: b2/audio/sucht-de.mp3
+    answer: "Sucht"
+    prompt: "Type the word you hear."
+
+  - id: de-sante-b2-03.e4
+    type: word_bank
+    prompt: "Build: “The emergency service came quickly.”"
+    tokens: ["Der", "Rettungsdienst", "kam", "schnell", "kommt", "Die"]
+    answer: ["Der", "Rettungsdienst", "kam", "schnell"]
+
+  - id: de-sante-b2-03.e5
+    type: match_pairs
+    pairs:
+      - ["die körperliche Betätigung", "physical activity"]
+      - ["die Alterung", "ageing"]
+      - ["die Behinderung", "disability"]
+
+  - id: de-sante-b2-03.e6
+    type: mcq
+    prompt: "“Eine Behinderung ist nichts, ___ man sich schämen muss.” (… nothing to be ashamed of.)"
+    options: ["wofür", "worauf", "womit"]
+    answer: "wofür"
+    explain: "sich schämen für → wofür."

@@ -1,0 +1,55 @@
+id: de-transport-a2-03
+title: "Getting around — review"
+grammar_point: "transport in context: Der Zug hat Verspätung"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_zug, de_taxi, de_schiff, de_bahnsteig, de_fahrplan, de_verspaetung, de_benzin, de_fuehrerschein]
+pass_threshold: 8.0
+exercises:
+  - id: de-transport-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["der Zug", "train"]
+      - ["das Taxi", "taxi"]
+      - ["das Schiff", "ship, boat"]
+      - ["der Bahnsteig", "platform"]
+
+  - id: de-transport-a2-03.e2
+    type: match_pairs
+    pairs:
+      - ["der Fahrplan", "timetable"]
+      - ["die Verspätung", "delay"]
+      - ["das Benzin", "petrol, fuel"]
+      - ["der Führerschein", "driving licence"]
+
+  - id: de-transport-a2-03.e3
+    type: mcq
+    prompt: "“Der Zug hat zehn Minuten ___.”"
+    options: ["Verspätung", "Fahrplan", "Benzin"]
+    answer: "Verspätung"
+    explain: "Verspätung haben = to be late (train, bus)."
+
+  - id: de-transport-a2-03.e4
+    type: mcq
+    prompt: "“Der Zug fährt von ___ 3 ab.”"
+    options: ["Bahnsteig", "Schiff", "Taxi"]
+    answer: "Bahnsteig"
+    explain: "der Bahnsteig = the platform."
+
+  - id: de-transport-a2-03.e5
+    type: translate
+    prompt: "Translate: “the driving licence”"
+    answer: "der Führerschein"
+    accept: ["Führerschein"]
+
+  - id: de-transport-a2-03.e6
+    type: word_bank
+    prompt: "Build: “We are taking a taxi.”"
+    tokens: ["Wir", "nehmen", "ein", "Taxi", "einen", "nimmt"]
+    answer: ["Wir", "nehmen", "ein", "Taxi"]
+
+  - id: de-transport-a2-03.e7
+    type: word_bank
+    prompt: "Build: “Where is the timetable?”"
+    tokens: ["Wo", "ist", "der", "Fahrplan", "die", "Wie"]
+    answer: ["Wo", "ist", "der", "Fahrplan"]

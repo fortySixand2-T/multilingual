@@ -1,0 +1,38 @@
+id: de-read-b1-environment-blog
+level: b1
+skill: reading
+title: "Was ich für den Planeten tue"
+time_limit_seconds: 220
+pass_threshold: 0.6
+passage: |
+  Vor zwei Jahren wollte ich endlich etwas für die Umwelt tun. Ich habe mit dem
+  Recycling angefangen: Bei uns kommt jetzt jeder Abfall in die richtige Tonne,
+  Papier, Glas, Verpackungen und Biomüll. Danach habe ich gegen die Verschwendung von
+  Lebensmitteln gekämpft. Ich koche nur noch, was ich wirklich esse. Auch mein
+  Verbrauch an Plastik ist kleiner geworden. Und seit dem Frühling teilen meine
+  Nachbarn und ich uns ein Auto. Kleine Schritte, aber sie zählen!
+questions:
+  - id: de-read-b1-environment-blog.q1
+    prompt: "Womit hat der Autor angefangen?"
+    options:
+      - "Mit dem Kochen"
+      - "Mit dem Recycling"
+      - "Mit dem Autofahren"
+    answer: "Mit dem Recycling"
+    explain: "« Ich habe mit dem Recycling angefangen »."
+  - id: de-read-b1-environment-blog.q2
+    prompt: "Wie vermeidet der Autor die Verschwendung von Lebensmitteln?"
+    options:
+      - "Er kauft nur Bio."
+      - "Er isst im Restaurant."
+      - "Er kocht nur, was er wirklich isst."
+    answer: "Er kocht nur, was er wirklich isst."
+    explain: "« Ich koche nur noch, was ich wirklich esse »."
+  - id: de-read-b1-environment-blog.q3
+    prompt: "Was teilen die Nachbarn jetzt?"
+    options:
+      - "Ein Auto"
+      - "Einen Garten"
+      - "Eine Mülltonne"
+    answer: "Ein Auto"
+    explain: "« seit dem Frühling teilen meine Nachbarn und ich uns ein Auto »."

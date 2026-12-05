@@ -1,0 +1,75 @@
+id: de-adjectives-01
+title: "Describing things"
+grammar_point: "adjective endings after ein / eine: ein großes Haus, eine kleine Katze"
+grammar_category: "Adjectives & comparison"
+est_minutes: 8
+new_vocab: [de_gross, de_klein, de_neu, de_alt, de_jung, de_schoen, de_huebsch, de_gut, de_schlecht, de_einfach, de_schwierig, de_lang, de_kurz, de_stark, de_schwach, de_schnell, de_langsam, de_sauber, de_schmutzig, de_voll]
+pass_threshold: 8.0
+exercises:
+  - id: de-adjectives-01.e1
+    type: match_pairs
+    pairs:
+      - ["groß", "big, tall"]
+      - ["klein", "small"]
+      - ["neu", "new"]
+      - ["alt", "old"]
+      - ["jung", "young"]
+
+  - id: de-adjectives-01.e2
+    type: match_pairs
+    pairs:
+      - ["einfach", "easy, simple"]
+      - ["schwierig", "difficult"]
+      - ["schnell", "fast"]
+      - ["langsam", "slow"]
+      - ["voll", "full"]
+
+  - id: de-adjectives-01.e3
+    type: match_pairs
+    pairs:
+      - ["sauber", "clean"]
+      - ["schmutzig", "dirty"]
+      - ["stark", "strong"]
+      - ["schwach", "weak"]
+      - ["hübsch", "pretty"]
+
+  - id: de-adjectives-01.e4
+    type: mcq
+    prompt: "“ein ___ Haus” (a big house)"
+    options: ["großes", "große", "großer"]
+    answer: "großes"
+    explain: "das Haus is neuter: after ein the adjective shows the gender → ein großes Haus."
+
+  - id: de-adjectives-01.e5
+    type: mcq
+    prompt: "“Mein Zimmer ist ___.” (clean)"
+    options: ["sauber", "saubere", "sauberes"]
+    answer: "sauber"
+    explain: "After sein the adjective takes no ending: Das Zimmer ist sauber."
+
+  - id: de-adjectives-01.e6
+    type: word_bank
+    prompt: "Build: “a small cat”"
+    tokens: ["eine", "kleine", "Katze", "kleiner"]
+    answer: ["eine", "kleine", "Katze"]
+
+  - id: de-adjectives-01.e7
+    type: translate
+    prompt: "Translate: “the old car”"
+    answer: "das alte Auto"
+    accept: ["der alte Wagen"]
+
+  - id: de-adjectives-01.e8
+    type: listen_type
+    audio_ref: a1/audio/schwierig-de.mp3
+    answer: "schwierig"
+    prompt: "Type the adjective you hear."
+
+  - id: de-adjectives-01.e9
+    type: match_pairs
+    pairs:
+      - ["schön", "beautiful, nice"]
+      - ["gut", "good"]
+      - ["schlecht", "bad"]
+      - ["lang", "long"]
+      - ["kurz", "short"]

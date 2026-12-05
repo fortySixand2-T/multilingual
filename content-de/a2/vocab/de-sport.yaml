@@ -1,0 +1,162 @@
+- id: de_fussball
+  de: "der Fußball"
+  ipa: deːɐ ˈfuːsbal
+  en: "football, soccer"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_eishockey
+  de: "das Eishockey"
+  ipa: das ˈaɪshɔke
+  en: "ice hockey"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_basketball
+  de: "der Basketball"
+  ipa: deːɐ ˈbaːskətbal
+  en: "basketball"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_tennis
+  de: "das Tennis"
+  ipa: das ˈtɛnɪs
+  en: "tennis"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_schwimmen_sport
+  de: "das Schwimmen"
+  ipa: das ˈʃvɪmən
+  en: "swimming"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_joggen
+  de: "das Joggen"
+  ipa: das ˈdʒɔgən
+  en: "jogging, running"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_skifahren
+  de: "das Skifahren"
+  ipa: das ˈʃiːfaːʁən
+  en: "skiing"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_schlittschuh
+  de: "der Schlittschuh"
+  ipa: deːɐ ˈʃlɪtʃuː
+  en: "ice skate"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_eisbahn
+  de: "die Eisbahn"
+  ipa: diː ˈaɪsbaːn
+  en: "ice rink"
+  gender: f
+  pos: noun
+  tags: ["sports"]
+
+- id: de_spiel
+  de: "das Spiel"
+  ipa: das ʃpiːl
+  en: "game, match"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_training
+  de: "das Training"
+  ipa: das ˈtʁɛːnɪŋ
+  en: "training"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_trainer
+  de: "der Trainer"
+  ipa: deːɐ ˈtʁɛːnɐ
+  en: "coach"
+  gender: mf
+  fem: "die Trainerin"
+  fem_ipa: diː ˈtʁɛːnəʁɪn
+  pos: noun
+  tags: ["sports"]
+
+- id: de_spieler
+  de: "der Spieler"
+  ipa: deːɐ ˈʃpiːlɐ
+  en: "player"
+  gender: mf
+  fem: "die Spielerin"
+  fem_ipa: diː ˈʃpiːləʁɪn
+  pos: noun
+  tags: ["sports"]
+
+- id: de_ball
+  de: "der Ball"
+  ipa: deːɐ bal
+  en: "ball"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_schlaeger
+  de: "der Schläger"
+  ipa: deːɐ ˈʃlɛːgɐ
+  en: "racket, bat"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_verlieren
+  de: "verlieren"
+  ipa: fɛʁˈliːʁən
+  en: "to lose"
+  pos: verb
+  tags: ["sports"]
+
+- id: de_aufwaermen
+  de: "das Aufwärmen"
+  ipa: das ˈaʊfvɛʁmən
+  en: "warm-up"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_turnen
+  de: "das Turnen"
+  ipa: das ˈtʊʁnən
+  en: "gymnastics"
+  gender: n
+  pos: noun
+  tags: ["sports"]
+
+- id: de_marathon
+  de: "der Marathon"
+  ipa: deːɐ ˈmaʁatɔn
+  en: "marathon"
+  gender: m
+  pos: noun
+  tags: ["sports"]
+
+- id: de_spielfeld
+  de: "das Spielfeld"
+  ipa: das ˈʃpiːlfɛlt
+  en: "pitch, playing field"
+  gender: n
+  pos: noun
+  tags: ["sports"]

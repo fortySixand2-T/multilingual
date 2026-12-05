@@ -1,0 +1,75 @@
+id: de-read-b2-healthcare
+level: b2
+skill: reading
+title: "Ein Gesundheitssystem unter Druck"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Deutschland gibt pro Kopf mehr für Gesundheit aus als fast jedes andere Land
+  Europas, und trotzdem wächst die Unzufriedenheit. Auf dem Land finden Patienten
+  kaum noch eine Hausarztpraxis, die neue Fälle annimmt; in der Stadt warten sie
+  Monate auf einen Termin beim Facharzt. Die Notaufnahmen müssen einen Andrang
+  bewältigen, für den sie nie geplant wurden, weil viele Menschen nicht wissen, wohin
+  sie sonst gehen sollen.
+
+  Ein Grund liegt in der Finanzierung der Kliniken. Seit zwanzig Jahren erhalten sie
+  für jeden Behandlungsfall eine Pauschale. Das System sollte Effizienz belohnen,
+  hat aber die Rentabilität zum wichtigsten Maßstab gemacht. Operationen, die sich
+  lohnen, werden häufig durchgeführt; die aufwendige Betreuung älterer Patienten
+  oder eine Geburtsstation rechnet sich dagegen kaum. Fast die Hälfte der
+  Krankenhäuser schreibt ein Defizit, während einige private Ketten einen
+  Überschuss erwirtschaften.
+
+  Die Krankenhausreform soll das ändern. Kliniken sollen künftig einen Teil ihres
+  Geldes dafür bekommen, dass sie bestimmte Leistungen bereithalten, nicht nur dafür,
+  dass sie viel behandeln. Komplizierte Eingriffe fallen unter neue
+  Qualitätsvorgaben und sollen nur noch an Häusern stattfinden, die sie oft genug
+  durchführen. Kleine Standorte könnten dadurch schließen oder sich in
+  Gesundheitszentren verwandeln.
+
+  Die Gutachter der Regierung gelangen zu dem Schluss, dass die Versorgung dadurch
+  besser und nicht schlechter wird. Die Länder sind skeptisch: Sie verlangen, dass
+  die Reform die Anforderungen ländlicher Regionen stärker berücksichtigen muss, wo
+  der Weg zur nächsten Klinik schon heute lang ist. Am Ende wird es darauf ankommen,
+  ob mit dem Umbau auch genug Pflegekräfte gewonnen werden.
+questions:
+  - id: de-read-b2-healthcare.q1
+    prompt: "Welches Paradox beschreibt der Anfang des Textes?"
+    options:
+      - "Deutschland gibt sehr viel für Gesundheit aus, und doch wächst die Unzufriedenheit."
+      - "Deutschland spart bei der Gesundheit, und alle sind zufrieden."
+      - "Es gibt zu viele Hausärzte auf dem Land."
+    answer: "Deutschland gibt sehr viel für Gesundheit aus, und doch wächst die Unzufriedenheit."
+    explain: "« Deutschland gibt pro Kopf mehr für Gesundheit aus als fast jedes andere Land Europas, und trotzdem wächst die Unzufriedenheit »."
+  - id: de-read-b2-healthcare.q2
+    prompt: "Was kritisiert der Text am System der Fallpauschalen?"
+    options:
+      - "Es hat die Kliniken zu sehr belohnt."
+      - "Es hat die Rentabilität zum wichtigsten Maßstab gemacht."
+      - "Es wurde nie wirklich eingeführt."
+    answer: "Es hat die Rentabilität zum wichtigsten Maßstab gemacht."
+    explain: "« hat aber die Rentabilität zum wichtigsten Maßstab gemacht »."
+  - id: de-read-b2-healthcare.q3
+    prompt: "Welche Leistungen rechnen sich laut Text kaum?"
+    options:
+      - "Lohnende Operationen"
+      - "Behandlungen in privaten Ketten"
+      - "Die Betreuung älterer Patienten und Geburtsstationen"
+    answer: "Die Betreuung älterer Patienten und Geburtsstationen"
+    explain: "« die aufwendige Betreuung älterer Patienten oder eine Geburtsstation rechnet sich dagegen kaum »."
+  - id: de-read-b2-healthcare.q4
+    prompt: "Was sieht die Reform für komplizierte Eingriffe vor?"
+    options:
+      - "Sie sollen nur noch an Häusern stattfinden, die sie oft genug durchführen."
+      - "Sie sollen in allen kleinen Kliniken angeboten werden."
+      - "Sie sollen nicht mehr bezahlt werden."
+    answer: "Sie sollen nur noch an Häusern stattfinden, die sie oft genug durchführen."
+    explain: "« sollen nur noch an Häusern stattfinden, die sie oft genug durchführen »."
+  - id: de-read-b2-healthcare.q5
+    prompt: "Was verlangen die Länder?"
+    options:
+      - "Die Reform sofort zu stoppen"
+      - "Mehr Fallpauschalen für große Kliniken"
+      - "Die Anforderungen ländlicher Regionen stärker zu berücksichtigen"
+    answer: "Die Anforderungen ländlicher Regionen stärker zu berücksichtigen"
+    explain: "« Sie verlangen, dass die Reform die Anforderungen ländlicher Regionen stärker berücksichtigen muss »."

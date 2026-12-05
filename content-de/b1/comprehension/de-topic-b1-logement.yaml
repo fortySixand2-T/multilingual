@@ -1,0 +1,77 @@
+id: de-topic-b1-logement
+level: b1
+skill: reading
+exam: tcf
+topic: Wohnen
+vocab: [de_mieter, de_vermieter, de_mieten, de_kaution, de_wohngemeinschaft, de_heizung, de_strom, de_rohr, de_hausmeister, de_hausverwaltung, de_uebergabeprotokoll, de_mieterverein, de_teilen]
+title: "Kurztexte · Eine Wohnung finden"
+time_limit_seconds: 360
+pass_threshold: 0.6
+passage: |
+  Text 1 — Aushang im Treppenhaus
+
+  Liebe Bewohnerinnen und Bewohner, am Dienstag, dem 12. März, wird von 9 bis 13 Uhr
+  ein Rohr im Keller repariert. In dieser Zeit gibt es im ganzen Haus kein Wasser.
+  Bitte benutzen Sie an diesem Vormittag keine Waschmaschine. Bei Fragen ist unser
+  Hausmeister, Herr Kowalski, im Erdgeschoss für Sie da. Ihre Hausverwaltung
+
+  Text 2 — Kleinanzeige
+
+  WG-Zimmer, 16 m², in einer großen Altbauwohnung in der Nähe der U-Bahn, 450 € im
+  Monat warm, inklusive Heizung, Strom und Internet. Küche und Wohnzimmer teilst du
+  mit zwei Studentinnen. Frei ab 1. Juli. Kaution: eine Monatsmiete. Keine Haustiere.
+
+  Text 3 — E-Mail einer Vermieterin
+
+  Guten Tag, Herr Diallo, ich bestätige unseren Termin am Freitag für die
+  Wohnungsübergabe. Ich prüfe die Wände, den Boden und die Geräte in der Küche und
+  wir schreiben zusammen das Übergabeprotokoll. Wenn alles in gutem Zustand ist,
+  überweise ich Ihnen die Kaution innerhalb von zwei Wochen. Bitte denken Sie an die
+  Schlüssel und an Ihre neue Adresse.
+
+  Text 4 — Aus einem Zeitungsartikel
+
+  In den großen Städten entscheiden sich immer mehr junge Menschen für eine
+  Wohngemeinschaft. Die Miete für eine ganze Wohnung ist für eine Person allein oft
+  zu hoch, und zusammen zu wohnen hilft auch gegen die Einsamkeit. Allerdings
+  braucht das Leben zu mehreren klare Regeln: Wer bezahlt welche Rechnung, wer
+  putzt, wer darf Freunde einladen? Nach Angaben eines Mietervereins entsteht der
+  meiste Streit nicht wegen des Geldes, sondern wegen kleiner Gewohnheiten im
+  Alltag.
+questions:
+  - id: de-topic-b1-logement.q1
+    prompt: "Text 1: Worum bittet die Hausverwaltung die Bewohner?"
+    options:
+      - "Den Hausmeister im Keller zu unterstützen"
+      - "Am Dienstagvormittag keine Waschmaschine zu benutzen"
+      - "Während der Reparatur die Wohnung zu verlassen"
+      - "Das Rohr selbst zu reparieren"
+    answer: "Am Dienstagvormittag keine Waschmaschine zu benutzen"
+    explain: "« Bitte benutzen Sie an diesem Vormittag keine Waschmaschine »."
+  - id: de-topic-b1-logement.q2
+    prompt: "Text 2: Was ist im Preis des Zimmers enthalten?"
+    options:
+      - "Die Kaution"
+      - "Das Essen der Mitbewohnerinnen"
+      - "Ein Platz für ein Haustier"
+      - "Heizung, Strom und Internet"
+    answer: "Heizung, Strom und Internet"
+    explain: "« 450 € im Monat warm, inklusive Heizung, Strom und Internet »."
+  - id: de-topic-b1-logement.q3
+    prompt: "Text 3: Unter welcher Bedingung bekommt Herr Diallo seine Kaution zurück?"
+    options:
+      - "Wenn die Wohnung in gutem Zustand ist"
+      - "Wenn er einen Nachmieter findet"
+      - "Wenn er die Schlüssel zwei Wochen behält"
+      - "Wenn er die Miete für Freitag bezahlt"
+    answer: "Wenn die Wohnung in gutem Zustand ist"
+    explain: "« Wenn alles in gutem Zustand ist, überweise ich Ihnen die Kaution »."
+  - id: de-topic-b1-logement.q4
+    prompt: "Text 4: Woher kommt laut dem Mieterverein der meiste Streit in Wohngemeinschaften?"
+    options:
+      - "Von der zu hohen Miete"
+      - "Von der Verteilung der Rechnungen"
+      - "Von kleinen Gewohnheiten im Alltag"
+      - "Von der Einsamkeit der jungen Leute"
+    answer: "Von kleinen Gewohnheiten im Alltag"
+    explain: "« entsteht der meiste Streit nicht wegen des Geldes, sondern wegen kleiner Gewohnheiten im Alltag »."

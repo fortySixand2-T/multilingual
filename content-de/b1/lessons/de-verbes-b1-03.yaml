@@ -1,0 +1,74 @@
+id: de-verbes-b1-03
+title: "Describing change"
+grammar_point: "describing change: steigen um / auf, sinken, sich verbessern"
+grammar_category: "Expressions & communication"
+est_minutes: 9
+new_vocab: [de_steigen, de_sinken, de_verbessern, de_sich_verschlechtern, de_sich_entwickeln, de_verwandeln, de_ersetzen, de_verringern, de_ausbauen, de_beibehalten, de_erreichen, de_uebertreffen, de_dauern, de_fehlen, de_vorhersagen, de_empfehlen, de_anerkennen, de_bevorzugen, de_loesen, de_erhalten]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbes-b1-03.e1
+    type: match_pairs
+    pairs:
+      - ["verbessern", "to improve"]
+      - ["sich entwickeln", "to develop, to evolve"]
+      - ["verwandeln", "to transform"]
+      - ["ersetzen", "to replace"]
+      - ["verringern", "to reduce"]
+
+  - id: de-verbes-b1-03.e2
+    type: match_pairs
+    pairs:
+      - ["ausbauen", "to expand"]
+      - ["beibehalten", "to maintain, to keep"]
+      - ["übertreffen", "to exceed"]
+      - ["dauern", "to last, to take (time)"]
+      - ["fehlen", "to be missing, to lack"]
+
+  - id: de-verbes-b1-03.e3
+    type: match_pairs
+    pairs:
+      - ["vorhersagen", "to predict"]
+      - ["anerkennen", "to recognise, to acknowledge"]
+      - ["bevorzugen", "to prefer"]
+      - ["lösen", "to solve"]
+      - ["erhalten", "to receive, to obtain"]
+
+  - id: de-verbes-b1-03.e4
+    type: match_pairs
+    pairs:
+      - ["steigen", "to rise, to climb"]
+      - ["sinken", "to fall, to sink"]
+      - ["sich verschlechtern", "to get worse"]
+      - ["erreichen", "to reach"]
+      - ["empfehlen", "to recommend"]
+
+  - id: de-verbes-b1-03.e5
+    type: mcq
+    prompt: "“Die Preise sind um fünf Prozent ___.”"
+    options: ["gestiegen", "gesteigt", "steigen"]
+    answer: "gestiegen"
+    explain: "steigen is strong and takes sein: ist gestiegen. um = by (the difference)."
+
+  - id: de-verbes-b1-03.e6
+    type: mcq
+    prompt: "“Die Lage hat sich leider ___.”"
+    options: ["verschlechtert", "verschlechtern", "verschlechtet"]
+    answer: "verschlechtert"
+    explain: "sich verschlechtern = to get worse; Partizip II verschlechtert."
+
+  - id: de-verbes-b1-03.e7
+    type: word_bank
+    prompt: "Build: “Unemployment is falling.”"
+    tokens: ["Die", "Arbeitslosigkeit", "sinkt", "sinken", "Der"]
+    answer: ["Die", "Arbeitslosigkeit", "sinkt"]
+
+  - id: de-verbes-b1-03.e8
+    type: translate
+    prompt: "Translate: “We have reached our goal.”"
+    answer: "Wir haben unser Ziel erreicht."
+
+  - id: de-verbes-b1-03.e9
+    type: listen_type
+    audio_ref: b1/audio/empfehlen-de.mp3
+    answer: "empfehlen"
+    prompt: "Type the word you hear."

@@ -1,0 +1,39 @@
+id: de-ville-a2-03
+title: "My neighbourhood & review"
+grammar_point: "in + dative for where: in der Innenstadt, in einem ruhigen Viertel"
+grammar_category: "Expressions & communication"
+est_minutes: 5
+new_vocab: [de_innenstadt, de_viertel, de_baeckerei]
+pass_threshold: 8.0
+exercises:
+  - id: de-ville-a2-03.e1
+    type: match_pairs
+    pairs:
+      - ["die Innenstadt", "city centre"]
+      - ["das Viertel", "neighbourhood, quarter"]
+      - ["die Bäckerei", "bakery"]
+
+  - id: de-ville-a2-03.e2
+    type: mcq
+    prompt: "“Ich kaufe Brötchen in der ___.”"
+    options: ["Bäckerei", "Innenstadt", "Viertel"]
+    answer: "Bäckerei"
+    explain: "die Bäckerei = the bakery."
+
+  - id: de-ville-a2-03.e3
+    type: translate
+    prompt: "Translate: “the city centre”"
+    answer: "die Innenstadt"
+    accept: ["Innenstadt"]
+
+  - id: de-ville-a2-03.e4
+    type: listen_type
+    audio_ref: a2/audio/viertel-de.mp3
+    answer: "Viertel"
+    prompt: "Type the word you hear."
+
+  - id: de-ville-a2-03.e5
+    type: word_bank
+    prompt: "Build: “I live in a quiet neighbourhood.”"
+    tokens: ["Ich", "wohne", "in", "einem", "ruhigen", "Viertel", "einen", "ruhig"]
+    answer: ["Ich", "wohne", "in", "einem", "ruhigen", "Viertel"]

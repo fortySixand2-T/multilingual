@@ -1,0 +1,61 @@
+id: de-verbes-b1-04
+title: "It seems, it's worth it"
+grammar_point: "impersonal es: es lohnt sich, es reicht, es geht um, es kommt darauf an"
+grammar_category: "Expressions & communication"
+est_minutes: 8
+new_vocab: [de_sich_lohnen, de_reichen, de_es_geht_um, de_es_kommt_darauf_an, de_existieren, de_ignorieren, de_verhindern, de_aehneln, de_verschwinden]
+pass_threshold: 8.0
+exercises:
+  - id: de-verbes-b1-04.e1
+    type: match_pairs
+    pairs:
+      - ["sich lohnen", "to be worth it"]
+      - ["ignorieren", "to ignore"]
+      - ["verhindern", "to prevent"]
+
+  - id: de-verbes-b1-04.e2
+    type: match_pairs
+    pairs:
+      - ["ähneln", "to resemble"]
+      - ["verschwinden", "to disappear"]
+      - ["reichen", "to be enough"]
+
+  - id: de-verbes-b1-04.e3
+    type: match_pairs
+    pairs:
+      - ["es geht um", "it's about"]
+      - ["es kommt darauf an", "it depends"]
+      - ["existieren", "to exist"]
+
+  - id: de-verbes-b1-04.e4
+    type: mcq
+    prompt: "“Der Film ist toll — es ___ sich, ihn zu sehen.”"
+    options: ["lohnt", "reicht", "geht"]
+    answer: "lohnt"
+    explain: "es lohnt sich = it is worth it."
+
+  - id: de-verbes-b1-04.e5
+    type: mcq
+    prompt: "“Kommst du morgen?” — “Es kommt darauf ___.”"
+    options: ["an", "um", "auf"]
+    answer: "an"
+    explain: "es kommt darauf an = it depends."
+
+  - id: de-verbes-b1-04.e6
+    type: mcq
+    prompt: "“Jetzt ___ es aber! Ruhe, bitte!”"
+    options: ["reicht", "lohnt", "existiert"]
+    answer: "reicht"
+    explain: "Es reicht! = That's enough!"
+
+  - id: de-verbes-b1-04.e7
+    type: word_bank
+    prompt: "Build: “It's about the future.”"
+    tokens: ["Es", "geht", "um", "die", "Zukunft", "über", "der"]
+    answer: ["Es", "geht", "um", "die", "Zukunft"]
+
+  - id: de-verbes-b1-04.e8
+    type: translate
+    prompt: "Translate: “The problem has disappeared.”"
+    answer: "Das Problem ist verschwunden."
+    accept: ["Das Problem verschwand."]

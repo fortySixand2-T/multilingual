@@ -1,0 +1,39 @@
+id: de-conseils-b1-01
+title: "Giving advice"
+grammar_point: "advice with sollte(n), the Konjunktiv II of sollen: Sie sollten …"
+grammar_category: "Verb conjugation & tenses"
+est_minutes: 6
+new_vocab: [de_ratschlag, de_loesung, de_problem, de_vorschlag]
+pass_threshold: 8.0
+exercises:
+  - id: de-conseils-b1-01.e1
+    type: mcq
+    prompt: "“Sie ___ mehr schlafen.” (You should sleep more.)"
+    options: ["sollten", "sollen", "sollst"]
+    answer: "sollten"
+    explain: "sollten, the Konjunktiv II of sollen, gives polite advice."
+
+  - id: de-conseils-b1-01.e2
+    type: translate
+    prompt: "Translate: “Can you give me a piece of advice?”"
+    answer: "Können Sie mir einen Ratschlag geben?"
+    accept: ["Kannst du mir einen Ratschlag geben?", "Könnten Sie mir einen Ratschlag geben?"]
+
+  - id: de-conseils-b1-01.e3
+    type: listen_type
+    audio_ref: b1/audio/losung-de.mp3
+    answer: "Lösung"
+    prompt: "Type the word you hear."
+
+  - id: de-conseils-b1-01.e4
+    type: word_bank
+    prompt: "Build: “I have a suggestion.”"
+    tokens: ["Ich", "habe", "einen", "Vorschlag", "ein", "Problem"]
+    answer: ["Ich", "habe", "einen", "Vorschlag"]
+
+  - id: de-conseils-b1-01.e5
+    type: match_pairs
+    pairs:
+      - ["der Ratschlag", "piece of advice"]
+      - ["die Lösung", "solution"]
+      - ["das Problem", "problem"]

@@ -9,12 +9,14 @@ import { useLanguage } from "../language";
 // Spanish opening marks (¿ ¡) are optional when typing: learners often lack them on the keyboard,
 // and so is the closing . ? ! (QA 1213).
 // Accents compare composed (NFC), so a decomposed é from an IME or a pasted PDF matches (QA 1282).
-export const norm = (s: string) =>
-  s
-    .normalize("NFC")
+// The pack's typed spellings are spelled out on both sides (German ä → ae, ß → ss), so
+// Strasse matches Straße, while a bare vowel still doesn't (schon ≠ schön).
+export const norm = (s: string, spellings: Record<string, string> = {}) =>
+  [...s.normalize("NFC").toLowerCase()]
+    .map((c) => spellings[c] ?? c)
+    .join("")
     .replace(/[¿¡]/g, "")
     .trim()
-    .toLowerCase()
     .replace(/\s+/g, " ")
     .replace(/ (?=[?!:;])/g, "")
     .replace(/\s*[.?!]+$/, "");
@@ -217,14 +219,14 @@ function WordBank({ ex, disabled, onChecked }: SubProps) {
 
 function ListenType({ ex, disabled, onChecked }: SubProps) {
   const [val, setVal] = useState("");
-  const { ui } = useLanguage();
+  const { ui, typed_spellings } = useLanguage();
   return (
     <div className="exercise">
       <div className="prompt">Type what you hear</div>
       <AudioButton audioKey={ex.audio_ref} label="🔊 Play" slow style={{ marginBottom: 12 }} />
       <input className="text-input" value={val} disabled={disabled} onChange={(e) => setVal(e.target.value)} placeholder={ui.type_here} />
       {!disabled && (
-        <button className="btn wide" style={{ marginTop: 16 }} disabled={!val.trim()} onClick={() => onChecked(norm(val) === norm(ex.answer))}>Check</button>
+        <button className="btn wide" style={{ marginTop: 16 }} disabled={!val.trim()} onClick={() => onChecked(norm(val, typed_spellings) === norm(ex.answer, typed_spellings))}>Check</button>
       )}
     </div>
   );
@@ -233,13 +235,13 @@ function ListenType({ ex, disabled, onChecked }: SubProps) {
 function Translate({ ex, disabled, onChecked }: SubProps) {
   const [val, setVal] = useState("");
   const accept = [ex.answer as string, ...((ex.accept as string[]) ?? [])];
-  const { ui } = useLanguage();
+  const { ui, typed_spellings } = useLanguage();
   return (
     <div className="exercise">
       <div className="prompt">{ex.prompt}</div>
       <input className="text-input" value={val} disabled={disabled} onChange={(e) => setVal(e.target.value)} placeholder={ui.translate_here} />
       {!disabled && (
-        <button className="btn wide" style={{ marginTop: 16 }} disabled={!val.trim()} onClick={() => onChecked(accept.some((a) => norm(a) === norm(val)))}>Check</button>
+        <button className="btn wide" style={{ marginTop: 16 }} disabled={!val.trim()} onClick={() => onChecked(accept.some((a) => norm(a, typed_spellings) === norm(val, typed_spellings)))}>Check</button>
       )}
     </div>
   );

@@ -1,0 +1,40 @@
+id: de-listen-b1-health-tips
+level: b1
+skill: listening
+title: "Tipps für das Wohlbefinden"
+time_limit_seconds: 120
+audio_ref: b1/audio/de-listen-b1-health-tips.mp3
+accent: de
+allow_replay: true
+pass_threshold: 0.6
+script: |
+  Um fit zu bleiben, müssen Sie ein gutes Gleichgewicht finden. Erstens ist es wichtig,
+  dass Sie genug schlafen: Schlaf reduziert den Stress. Zweitens sollten Sie jede Woche
+  ein bisschen Sport machen; schon ein Spaziergang gibt Energie. Und schließlich nehmen
+  Sie sich echte Momente der Entspannung. Mit ein bisschen Willenskraft verbessern diese
+  kleinen Gewohnheiten Ihr Wohlbefinden.
+questions:
+  - id: de-listen-b1-health-tips.q1
+    prompt: "Was reduziert der Schlaf laut der Nachricht?"
+    options:
+      - "Den Hunger"
+      - "Die Energie"
+      - "Den Stress"
+    answer: "Den Stress"
+    explain: "« Schlaf reduziert den Stress »."
+  - id: de-listen-b1-health-tips.q2
+    prompt: "Was gibt Energie?"
+    options:
+      - "Schon ein Spaziergang"
+      - "Viel Kaffee"
+      - "Lange schlafen am Wochenende"
+    answer: "Schon ein Spaziergang"
+    explain: "« schon ein Spaziergang gibt Energie »."
+  - id: de-listen-b1-health-tips.q3
+    prompt: "Was braucht man, um die Gewohnheiten zu ändern?"
+    options:
+      - "Viel Geld"
+      - "Ein bisschen Willenskraft"
+      - "Einen Trainer"
+    answer: "Ein bisschen Willenskraft"
+    explain: "« Mit ein bisschen Willenskraft verbessern diese kleinen Gewohnheiten Ihr Wohlbefinden »."
