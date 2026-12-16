@@ -1,0 +1,26 @@
+id: tcf-co-18
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 18
+audio_ref: tcf/audio/tcf-co-18.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 18.
+  Femme : Docteur, je dors très mal depuis quelques semaines.
+  Homme : Vous buvez du café le soir ? Vous regardez des écrans avant de vous coucher ?
+  Femme : Oui, je lis mes messages au lit.
+  Homme : Alors commencez par éteindre votre téléphone une heure avant de dormir. Si ça ne va pas mieux dans deux semaines, revenez me voir.
+  Que conseille le médecin en premier ?
+questions:
+- id: tcf-co-18.q1
+  prompt: Que conseille le médecin en premier ?
+  options:
+  - Prendre un médicament pour dormir
+  - Faire du sport le soir
+  - Ne plus utiliser son téléphone avant de dormir
+  - Boire une tisane au coucher
+  answer: Ne plus utiliser son téléphone avant de dormir
+  explain: « commencez par éteindre votre téléphone une heure avant de dormir ».

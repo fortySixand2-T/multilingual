@@ -1,0 +1,25 @@
+id: tcf-co-11
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a2
+title: TCF · Question 11
+audio_ref: tcf/audio/tcf-co-11.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 11.
+  Femme : Tu viens à la réunion de quinze heures ?
+  Homme : Non, je dois partir plus tôt, mon fils a un match de foot. Tu peux prendre des notes pour moi ?
+  Femme : D'accord, je t'envoie tout par mail ce soir.
+  Que demande l'homme à sa collègue ?
+questions:
+- id: tcf-co-11.q1
+  prompt: Que demande l'homme à sa collègue ?
+  options:
+  - De l'accompagner au match de foot
+  - De prendre des notes pour lui
+  - D'annuler la réunion
+  - De l'appeler ce soir
+  answer: De prendre des notes pour lui
+  explain: « Tu peux prendre des notes pour moi ? »

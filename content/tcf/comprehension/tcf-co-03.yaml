@@ -1,0 +1,23 @@
+id: tcf-co-03
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a1
+title: TCF · Question 3
+audio_ref: tcf/audio/tcf-co-03.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 3.
+  Homme : Salut Julie, c'est Marc. Je suis malade aujourd'hui. Je ne peux pas venir au cinéma ce soir. On y va samedi ?
+  Pourquoi est-ce que Marc téléphone ?
+questions:
+- id: tcf-co-03.q1
+  prompt: Pourquoi est-ce que Marc téléphone ?
+  options:
+  - Pour inviter Julie au restaurant
+  - Pour annuler la sortie de ce soir
+  - Pour demander un médicament
+  - Pour acheter des billets de cinéma
+  answer: Pour annuler la sortie de ce soir
+  explain: « Je ne peux pas venir au cinéma ce soir ».

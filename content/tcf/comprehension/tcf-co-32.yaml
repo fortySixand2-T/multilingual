@@ -1,0 +1,24 @@
+id: tcf-co-32
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 32
+audio_ref: tcf/audio/tcf-co-32.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 32.
+  Femme : Apprendre une langue à l'âge adulte n'est pas plus difficile en soi : les adultes progressent même souvent plus vite au début, car ils savent organiser leur travail. Ce qui leur manque, c'est surtout le temps d'exposition à la langue, et l'acceptation de faire des erreurs devant les autres.
+  Selon la chercheuse, qu'est-ce qui freine surtout les adultes ?
+questions:
+- id: tcf-co-32.q1
+  prompt: Selon la chercheuse, qu'est-ce qui freine surtout les adultes ?
+  options:
+  - Le manque d'exposition et la peur de se tromper
+  - Une mémoire moins performante
+  - Une mauvaise organisation de leur travail
+  - Des méthodes d'enseignement inadaptées
+  answer: Le manque d'exposition et la peur de se tromper
+  explain: « Ce qui leur manque, c'est surtout le temps d'exposition à la langue, et l'acceptation de
+    faire des erreurs ».

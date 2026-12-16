@@ -1,0 +1,23 @@
+id: tcf-co-25
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 25
+audio_ref: tcf/audio/tcf-co-25.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 25.
+  Femme : On imagine souvent que le gaspillage alimentaire vient surtout des supermarchés. En réalité, près de la moitié se produit dans nos cuisines : on achète trop, on comprend mal les dates de consommation, on oublie les restes. C'est donc d'abord nos habitudes qu'il faut changer.
+  Selon la spécialiste, d'où vient une grande partie du gaspillage alimentaire ?
+questions:
+- id: tcf-co-25.q1
+  prompt: Selon la spécialiste, d'où vient une grande partie du gaspillage alimentaire ?
+  options:
+  - Des supermarchés et de la grande distribution
+  - Des cantines et des restaurants
+  - Du transport des marchandises
+  - Des habitudes des consommateurs à la maison
+  answer: Des habitudes des consommateurs à la maison
+  explain: « près de la moitié se produit dans nos cuisines ».

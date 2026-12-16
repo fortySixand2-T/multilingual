@@ -1,0 +1,24 @@
+id: tcf-co-05
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a1
+title: TCF · Question 5
+audio_ref: tcf/audio/tcf-co-05.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 5.
+  Homme : Tu as quel âge, Léa ?
+  Femme 2 : J'ai huit ans. Et mon frère Hugo a cinq ans.
+  Quel âge a le frère de Léa ?
+questions:
+- id: tcf-co-05.q1
+  prompt: Quel âge a le frère de Léa ?
+  options:
+  - Huit ans
+  - Trois ans
+  - Six ans
+  - Cinq ans
+  answer: Cinq ans
+  explain: « mon frère Hugo a cinq ans ».

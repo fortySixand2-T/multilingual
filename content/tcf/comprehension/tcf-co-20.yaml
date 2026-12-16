@@ -1,0 +1,23 @@
+id: tcf-co-20
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 20
+audio_ref: tcf/audio/tcf-co-20.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 20.
+  Femme : En raison de travaux, l'aile ouest du musée est fermée jusqu'à la fin du mois. Les tableaux du dix-neuvième siècle sont exposés temporairement au deuxième étage. Le tarif d'entrée est réduit pendant toute la durée des travaux.
+  Quelle conséquence les travaux ont-ils pour les visiteurs ?
+questions:
+- id: tcf-co-20.q1
+  prompt: Quelle conséquence les travaux ont-ils pour les visiteurs ?
+  options:
+  - Le billet d'entrée coûte moins cher
+  - Le musée ferme plus tôt le soir
+  - Les tableaux du dix-neuvième siècle ne sont plus visibles
+  - Il faut réserver sa visite à l'avance
+  answer: Le billet d'entrée coûte moins cher
+  explain: « Le tarif d'entrée est réduit pendant toute la durée des travaux ».

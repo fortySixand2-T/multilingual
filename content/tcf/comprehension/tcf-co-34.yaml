@@ -1,0 +1,24 @@
+id: tcf-co-34
+level: tcf
+skill: listening
+exam: tcf
+difficulty: c1
+title: TCF · Question 34
+audio_ref: tcf/audio/tcf-co-34.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 34.
+  Femme : Nous fuyons l'ennui à tout prix, le téléphone à la main au moindre temps mort. Pourtant, l'ennui n'est pas un vide à combler : c'est souvent dans ces moments sans stimulation que l'esprit vagabonde, fait des liens inattendus, et finit par produire des idées nouvelles.
+  Quelle thèse la philosophe défend-elle ?
+questions:
+- id: tcf-co-34.q1
+  prompt: Quelle thèse la philosophe défend-elle ?
+  options:
+  - L'ennui est le signe d'un mal-être
+  - Le téléphone stimule l'imagination
+  - L'ennui favorise la créativité
+  - Il faut occuper chaque temps mort
+  answer: L'ennui favorise la créativité
+  explain: « c'est souvent dans ces moments sans stimulation que l'esprit … finit par produire des idées
+    nouvelles ».

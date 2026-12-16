@@ -1,0 +1,25 @@
+id: tcf-co-31
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 31
+audio_ref: tcf/audio/tcf-co-31.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 31.
+  Femme : Vous avez transformé ce parking en jardin public. Les commerçants n'étaient pas inquiets ?
+  Homme : Au début, si. Ils pensaient perdre leurs clients qui venaient en voiture. Mais la fréquentation du quartier a augmenté : les gens viennent se promener et s'arrêtent dans les boutiques. Aujourd'hui, ce sont eux qui demandent qu'on aménage d'autres espaces.
+  Comment l'attitude des commerçants a-t-elle évolué ?
+questions:
+- id: tcf-co-31.q1
+  prompt: Comment l'attitude des commerçants a-t-elle évolué ?
+  options:
+  - Ils ont soutenu le projet dès le départ
+  - Inquiets au début, ils sont devenus favorables au projet
+  - Ils ont fini par quitter le quartier
+  - Ils réclament le retour du parking
+  answer: Inquiets au début, ils sont devenus favorables au projet
+  explain: « Au début, si [inquiets] … Aujourd'hui, ce sont eux qui demandent qu'on aménage d'autres espaces
+    ».

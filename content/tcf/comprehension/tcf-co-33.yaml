@@ -1,0 +1,23 @@
+id: tcf-co-33
+level: tcf
+skill: listening
+exam: tcf
+difficulty: c1
+title: TCF · Question 33
+audio_ref: tcf/audio/tcf-co-33.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 33.
+  Homme : On présente souvent la hausse des prix de l'immobilier comme le simple résultat d'un manque de logements. C'est en partie vrai. Mais cette lecture néglige un facteur décisif : la baisse durable des taux d'intérêt, qui a permis aux acheteurs d'emprunter davantage, et donc aux vendeurs d'augmenter leurs prix sans perdre de clients.
+  Quel facteur l'intervenant juge-t-il négligé ?
+questions:
+- id: tcf-co-33.q1
+  prompt: Quel facteur l'intervenant juge-t-il négligé ?
+  options:
+  - Le manque de logements neufs
+  - L'arrivée d'investisseurs étrangers
+  - La hausse du coût des matériaux
+  - L'effet des taux d'intérêt bas sur la capacité d'emprunt
+  answer: L'effet des taux d'intérêt bas sur la capacité d'emprunt
+  explain: '« cette lecture néglige un facteur décisif : la baisse durable des taux d''intérêt ».'

@@ -1,0 +1,23 @@
+id: tcf-co-30
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 30
+audio_ref: tcf/audio/tcf-co-30.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 30.
+  Homme : Contrairement à une idée reçue, les abeilles domestiques ne sont pas les plus menacées. Ce sont les milliers d'espèces d'abeilles sauvages, moins connues, qui disparaissent le plus vite, car elles dépendent de fleurs bien précises que l'agriculture intensive fait disparaître.
+  Quelle idée reçue le journaliste veut-il corriger ?
+questions:
+- id: tcf-co-30.q1
+  prompt: Quelle idée reçue le journaliste veut-il corriger ?
+  options:
+  - Que les abeilles sont utiles à l'agriculture
+  - Que les abeilles sauvages vivent en ville
+  - Que les abeilles domestiques sont les plus menacées
+  - Que les fleurs sauvages sont protégées
+  answer: Que les abeilles domestiques sont les plus menacées
+  explain: « Contrairement à une idée reçue, les abeilles domestiques ne sont pas les plus menacées ».

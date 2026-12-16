@@ -1,0 +1,24 @@
+id: tcf-co-04
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a1
+title: TCF · Question 4
+audio_ref: tcf/audio/tcf-co-04.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 4.
+  Homme : Pardon, madame, où est la poste ?
+  Femme : C'est tout droit, puis à gauche, à côté de la boulangerie.
+  Où est la poste ?
+questions:
+- id: tcf-co-04.q1
+  prompt: Où est la poste ?
+  options:
+  - À côté de la boulangerie
+  - En face de la gare
+  - Derrière l'école
+  - À droite de la pharmacie
+  answer: À côté de la boulangerie
+  explain: « à côté de la boulangerie ».

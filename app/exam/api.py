@@ -3,8 +3,12 @@ with an aggregate report, and review history.
 
 Composition only — section outcomes (comprehension correct/total, writing/speaking
 CLB or DELF points) are produced by the existing modules and reported here; the exam
-computes the report: a per-skill CLB profile for TEF mocks, a /100 pass/fail for
-DELF mocks. The report is an estimate, never an official score.
+computes the report: a per-skill CLB profile for TEF mocks, TCF points /699 with their
+NCLC band for TCF mocks, a /100 pass/fail for DELF mocks. The report is an estimate,
+never an official score.
+
+A comprehension section can also be taken in the exam itself (`/answers`): the
+answers are graded here against the section's sets, as the TCF listening runner does.
 """
 
 from __future__ import annotations
@@ -18,6 +22,7 @@ from sqlalchemy import func, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.auth import get_current_user
+from app.comprehension.tables import ComprehensionSetRow
 from app.db.session import get_session
 from app.exam.clb import (
     DELF_SECTION_MAX,
@@ -26,6 +31,8 @@ from app.exam.clb import (
     delf_points,
     delf_report,
     half_point,
+    nclc_from_tcf_listening,
+    tcf_points,
 )
 from app.exam.models import Skill
 from app.exam.tables import ExamAttempt, ExamBlueprintRow
@@ -48,6 +55,11 @@ class SectionResultBody(BaseModel):
     total: int | None = None
     clb_estimate: int | None = None  # writing / speaking (TEF)
     score: float | None = None  # writing / speaking (DELF), points /25
+
+
+class SectionAnswersBody(BaseModel):
+    skill: Skill
+    answers: dict[str, str]  # question id -> chosen option text (unanswered = absent)
 
 
 async def _owned_attempt(session: AsyncSession, attempt_id: int, user_id: int) -> ExamAttempt:
@@ -161,10 +173,8 @@ async def record_section(
     session: AsyncSession = Depends(get_session),
     user: User = Depends(get_current_user),
 ) -> dict:
-    attempt = await _owned_attempt(session, attempt_id, user.id)
-    if attempt.status != "in_progress":
-        raise HTTPException(status.HTTP_409_CONFLICT, "attempt already finished")
-    delf = _is_delf(await _blueprint_data(session, attempt.blueprint_id))
+    attempt, bp_data = await _open_attempt(session, attempt_id, user.id)
+    delf = _is_delf(bp_data)
 
     if body.skill in ("reading", "listening"):
         if body.correct is None or not body.total:
@@ -174,8 +184,7 @@ async def record_section(
                 status.HTTP_422_UNPROCESSABLE_ENTITY, "need 0 <= correct <= total and total > 0"
             )
         detail = {"correct": body.correct, "total": body.total}
-        fraction = body.correct / body.total
-        result = {"score": delf_points(fraction)} if delf else {"clb": clb_from_fraction(fraction)}
+        result = _comprehension_result(bp_data, body.skill, body.correct, body.total)
     elif delf:
         if body.score is None:
             raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "need score")
@@ -191,16 +200,83 @@ async def record_section(
         result = {"clb": max(1, min(12, body.clb_estimate))}
         detail = {"clb_estimate": result["clb"]}
 
+    return await _store_section(session, attempt, body.skill, result, detail)
+
+
+@router.post("/{attempt_id}/answers")
+async def grade_section(
+    attempt_id: int,
+    body: SectionAnswersBody,
+    session: AsyncSession = Depends(get_session),
+    user: User = Depends(get_current_user),
+) -> dict:
+    """Grade a comprehension section taken in the exam and record it. Returns each
+    question's outcome with its explanation and transcript, for the review."""
+    attempt, bp_data = await _open_attempt(session, attempt_id, user.id)
+    section = next((s for s in bp_data["sections"] if s["skill"] == body.skill), None)
+    if section is None or body.skill not in ("reading", "listening"):
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "no such comprehension section")
+
+    results = []
+    for set_id in section["comprehension_set_ids"]:
+        row = await session.get(ComprehensionSetRow, set_id)
+        if row is None:
+            raise HTTPException(status.HTTP_409_CONFLICT, f"set {set_id!r} is not synced")
+        for q in row.data["questions"]:
+            chosen = body.answers.get(q["id"])
+            results.append(
+                {
+                    "set_id": set_id,
+                    "question_id": q["id"],
+                    "prompt": q["prompt"],
+                    "correct": chosen == q["answer"],
+                    "your_answer": chosen,
+                    "correct_answer": q["answer"],
+                    "explain": q.get("explain", ""),
+                    "script": row.data.get("script"),
+                }
+            )
+    correct = sum(r["correct"] for r in results)
+    result = _comprehension_result(bp_data, body.skill, correct, len(results))
+    stored = await _store_section(
+        session, attempt, body.skill, result, {"correct": correct, "total": len(results)}
+    )
+    return {**stored, "correct": correct, "total": len(results), "results": results}
+
+
+async def _open_attempt(
+    session: AsyncSession, attempt_id: int, user_id: int
+) -> tuple[ExamAttempt, dict]:
+    attempt = await _owned_attempt(session, attempt_id, user_id)
+    if attempt.status != "in_progress":
+        raise HTTPException(status.HTTP_409_CONFLICT, "attempt already finished")
+    return attempt, await _blueprint_data(session, attempt.blueprint_id)
+
+
+def _comprehension_result(bp_data: dict, skill: str, correct: int, total: int) -> dict:
+    fraction = correct / total
+    fmt = bp_data.get("format")
+    if fmt == "delf":
+        return {"score": delf_points(fraction)}
+    if fmt == "tcf":  # TCF mocks are listening-only (ExamBlueprint)
+        points = tcf_points(fraction)
+        return {"score": points, "clb": nclc_from_tcf_listening(points)}
+    return {"clb": clb_from_fraction(fraction)}
+
+
+async def _store_section(
+    session: AsyncSession, attempt: ExamAttempt, skill: str, result: dict, detail: dict
+) -> dict:
     # Patch just this skill's key with an atomic json_set instead of overwriting the whole
     # JSON blob — a read-modify-write here loses concurrent sections for *other* skills
-    # (qa-170). body.skill is a fixed Literal, so the path is safe.
+    # (qa-170). skill is a fixed Literal, so the path is safe.
     await session.execute(
         update(ExamAttempt)
         .where(ExamAttempt.id == attempt.id)
         .values(
             sections=func.json_set(
                 ExamAttempt.sections,
-                f"$.{body.skill}",
+                f"$.{skill}",
                 func.json(json.dumps({**result, "detail": detail})),
             )
         )
@@ -208,7 +284,7 @@ async def record_section(
     await session.commit()
     await session.refresh(attempt)
     return {
-        "skill": body.skill,
+        "skill": skill,
         "clb": result.get("clb"),
         "score": result.get("score"),
         "recorded": sorted(attempt.sections),
@@ -252,6 +328,12 @@ async def finish(
 
     if _is_delf(bp_data):
         report = delf_report({skill: d["score"] for skill, d in attempt.sections.items()})
+    elif bp_data.get("format") == "tcf":
+        report = {
+            **aggregate_report({k: d["clb"] for k, d in attempt.sections.items()}, "TCF"),
+            "format": "tcf",
+            "points": {k: d["score"] for k, d in attempt.sections.items()},
+        }
     else:
         report = aggregate_report({skill: d["clb"] for skill, d in attempt.sections.items()})
     now = datetime.now(UTC).replace(tzinfo=None)

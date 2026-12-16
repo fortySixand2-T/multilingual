@@ -1,0 +1,23 @@
+id: tcf-co-10
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a2
+title: TCF · Question 10
+audio_ref: tcf/audio/tcf-co-10.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 10.
+  Homme : Demain, il va pleuvoir le matin dans tout le nord du pays. L'après-midi, le soleil reviendra, mais il fera assez froid, autour de huit degrés.
+  Quel temps fera-t-il demain après-midi ?
+questions:
+- id: tcf-co-10.q1
+  prompt: Quel temps fera-t-il demain après-midi ?
+  options:
+  - De la pluie et du vent
+  - Du soleil et de la chaleur
+  - Du soleil, mais il fera froid
+  - De la neige
+  answer: Du soleil, mais il fera froid
+  explain: « le soleil reviendra, mais il fera assez froid ».

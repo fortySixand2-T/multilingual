@@ -1,0 +1,23 @@
+id: tcf-co-14
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a2
+title: TCF · Question 14
+audio_ref: tcf/audio/tcf-co-14.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 14.
+  Femme : Le train à destination de Bordeaux, prévu à dix-huit heures dix, partira avec un retard d'environ vingt minutes, à la suite d'un problème technique. Nous vous prions de nous excuser.
+  Pourquoi le train est-il en retard ?
+questions:
+- id: tcf-co-14.q1
+  prompt: Pourquoi le train est-il en retard ?
+  options:
+  - À cause de la météo
+  - À cause d'une grève
+  - À cause d'un problème technique
+  - À cause d'un accident
+  answer: À cause d'un problème technique
+  explain: « à la suite d'un problème technique ».

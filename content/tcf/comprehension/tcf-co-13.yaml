@@ -1,0 +1,23 @@
+id: tcf-co-13
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a2
+title: TCF · Question 13
+audio_ref: tcf/audio/tcf-co-13.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 13.
+  Homme : Vous voulez apprendre à nager ? La piscine municipale propose des cours pour adultes le mardi et le jeudi soir. Inscriptions à l'accueil de la piscine, avant le trente septembre.
+  Comment peut-on s'inscrire aux cours ?
+questions:
+- id: tcf-co-13.q1
+  prompt: Comment peut-on s'inscrire aux cours ?
+  options:
+  - Sur le site Internet de la ville
+  - Par téléphone
+  - À la mairie
+  - À l'accueil de la piscine
+  answer: À l'accueil de la piscine
+  explain: « Inscriptions à l'accueil de la piscine ».

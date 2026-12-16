@@ -1,0 +1,24 @@
+id: tcf-co-01
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a1
+title: TCF · Question 1
+audio_ref: tcf/audio/tcf-co-01.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 1.
+  Femme : Bonjour, je voudrais un café et un croissant, s'il vous plaît.
+  Homme : Oui, madame. Ça fait trois euros cinquante.
+  Combien la femme doit-elle payer ?
+questions:
+- id: tcf-co-01.q1
+  prompt: Combien la femme doit-elle payer ?
+  options:
+  - 3,15 €
+  - 2,50 €
+  - 13,50 €
+  - 3,50 €
+  answer: 3,50 €
+  explain: « Ça fait trois euros cinquante ».

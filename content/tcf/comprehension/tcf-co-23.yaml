@@ -1,0 +1,25 @@
+id: tcf-co-23
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 23
+audio_ref: tcf/audio/tcf-co-23.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 23.
+  Homme 2 : Service client, bonjour.
+  Femme : Bonjour. J'ai commandé une table il y a trois semaines, et je n'ai toujours rien reçu.
+  Homme 2 : Je vérifie… Votre commande est bloquée parce que l'adresse de livraison est incomplète : il manque le numéro de l'appartement.
+  Pourquoi est-ce que la cliente n'a pas reçu sa commande ?
+questions:
+- id: tcf-co-23.q1
+  prompt: Pourquoi est-ce que la cliente n'a pas reçu sa commande ?
+  options:
+  - Le produit n'était plus en stock
+  - Son adresse de livraison était incomplète
+  - Son paiement a été refusé
+  - Le livreur était en grève
+  answer: Son adresse de livraison était incomplète
+  explain: « l'adresse de livraison est incomplète ».

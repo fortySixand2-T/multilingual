@@ -4,8 +4,10 @@ The mock references content that other modules own (comprehension sets, writing
 tasks, speaking prompts); the exam module orchestrates timing and aggregates the
 report. It does not re-implement grading.
 
-Two formats, scored differently (see `app.exam.clb`):
+Three formats, scored differently (see `app.exam.clb`):
   tef  — TEF Canada: one exam across all levels, reported as a per-skill CLB profile.
+  tcf  — TCF Canada: one exam across all levels, each test scored 100-699 and
+         converted to an NCLC (= CLB) band per skill. Its mocks live in content/tcf/.
   delf — DELF: a separate exam per CEFR level, each section /25, pass = 50/100 with
          at least 5/25 in every section.
 """
@@ -17,7 +19,7 @@ from pydantic import BaseModel, ConfigDict, model_validator
 _Strict = ConfigDict(extra="forbid")
 
 Skill = Literal["reading", "listening", "writing", "speaking"]
-ExamFormat = Literal["tef", "delf"]
+ExamFormat = Literal["tef", "tcf", "delf"]
 
 
 class ExamSection(BaseModel):
@@ -52,4 +54,7 @@ class ExamBlueprint(BaseModel):
     def _has_sections(self) -> "ExamBlueprint":
         if not self.sections:
             raise ValueError(f"{self.id}: blueprint needs at least one section")
+        # Only the TCF listening test has a points -> NCLC table so far (app.exam.clb).
+        if self.format == "tcf" and any(s.skill != "listening" for s in self.sections):
+            raise ValueError(f"{self.id}: a TCF mock has only the listening test so far")
         return self

@@ -842,3 +842,18 @@
 - [2026-12-04] Modified: web/src/api.ts, web/src/deckKind.ts — VerbPattern; a "verbs + preposition" deck
 - [2026-12-04] Modified: web/src/screens/Deck.tsx, web/src/screens/Decks.tsx — patterns on the card front; the new deck after the verb decks
 - [2026-12-04] Modified: web/src/screens/Deck.test.tsx, web/src/screens/Decks.test.tsx — patterns on the card and the preposition deck
+- [2026-12-15] Created: docs/exam-patterns/tcf-canada.yaml — TCF Canada pattern record (sourced facts, NCLC table, mock rules + departures)
+- [2026-12-15] Created: .claude/agents/exam-pattern-keeper.md — agent that records/re-verifies exam patterns in docs/exam-patterns/ with sources
+- [2026-12-15] Created: content/tcf/comprehension/tcf-co-01..40.yaml — 40 one-question TCF listening items, A1→C2, question spoken at the end
+- [2026-12-15] Created: content/tcf/exam/tcf-co-1.yaml — TCF Canada listening mock (40 items, 35 min)
+- [2026-12-15] Created: content/tcf/audio/tcf-co-01..40.mp3 — multi-voice TTS (narrator + speakers) for the TCF items
+- [2026-12-15] Modified: app/comprehension/models.py — TCF listening items: one question, difficulty band, script ends with the spoken question
+- [2026-12-15] Modified: app/exam/models.py, app/exam/loader.py — `tcf` format; cross-level exam dirs (tef/, tcf/) with their own sets
+- [2026-12-15] Modified: app/exam/clb.py — TCF points 100–699 and listening points→NCLC table
+- [2026-12-15] Modified: app/exam/api.py — POST /exam/{id}/answers grades a comprehension section in-exam; TCF report (points + NCLC)
+- [2026-12-15] Modified: scripts/gen_audio.py — synthesize_tcf: narrator/speaker voices with exam pauses
+- [2026-12-15] Modified: scripts/docker-entrypoint.sh, start.sh — sync tef/tcf comprehension + exams
+- [2026-12-15] Created: web/src/screens/TcfListening.tsx — in-exam runner: plays once, spoken question, no going back, one clock, review
+- [2026-12-15] Modified: web/src/screens/Exam.tsx, web/src/api.ts — TCF Canada listening list, runner, NCLC report
+- [2026-12-15] Created: tests/test_tcf_mock.py, web/src/screens/TcfListening.test.tsx — pattern contract, scoring, graded flow
+- [2026-12-15] Modified: web/src/screens/Exam.test.tsx — TCF list in the mock groups

@@ -1,0 +1,23 @@
+id: tcf-co-17
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 17
+audio_ref: tcf/audio/tcf-co-17.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 17.
+  Homme : Bonjour, c'est monsieur Lefèvre, votre propriétaire. Le plombier passera mardi entre huit heures et midi pour réparer le chauffe-eau. Si vous n'êtes pas là, vous pouvez laisser la clé à la gardienne.
+  Que propose le propriétaire si la locataire est absente ?
+questions:
+- id: tcf-co-17.q1
+  prompt: Que propose le propriétaire si la locataire est absente ?
+  options:
+  - Changer la date du rendez-vous
+  - Appeler directement le plombier
+  - Laisser la porte ouverte
+  - Laisser la clé à la gardienne
+  answer: Laisser la clé à la gardienne
+  explain: « Si vous n'êtes pas là, vous pouvez laisser la clé à la gardienne ».

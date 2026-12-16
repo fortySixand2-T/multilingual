@@ -9,11 +9,13 @@ import {
   ExamSectionResult,
 } from "../api";
 import { useLevel } from "../level";
+import TcfListening from "./TcfListening";
 
 export default function Exam() {
   const { level } = useLevel();
   // The TEF Canada mock is one exam for every level; DELF + level practice are per level.
   const [tefMocks, setTefMocks] = useState<ExamBlueprintSummary[]>([]);
+  const [tcfMocks, setTcfMocks] = useState<ExamBlueprintSummary[]>([]);
   const [blueprints, setBlueprints] = useState<ExamBlueprintSummary[]>([]);
   const [history, setHistory] = useState<ExamAttemptSummary[]>([]);
   const [attempt, setAttempt] = useState<{ id: number; blueprint: ExamBlueprint } | null>(null);
@@ -25,6 +27,7 @@ export default function Exam() {
 
   const loadLists = () => {
     api.examBlueprints("tef").then((r) => setTefMocks(r.blueprints)).catch((e) => setError(e.message));
+    api.examBlueprints("tcf").then((r) => setTcfMocks(r.blueprints)).catch((e) => setError(e.message));
     api.examBlueprints(level).then((r) => setBlueprints(r.blueprints)).catch((e) => setError(e.message));
     api.examHistory().then((r) => setHistory(r.attempts)).catch(() => {});
   };
@@ -95,35 +98,57 @@ export default function Exam() {
   if (attempt) {
     const allRecorded = attempt.blueprint.sections.every((s) => recorded[s.skill]);
     const delf = attempt.blueprint.format === "delf";
+    const tcf = attempt.blueprint.format === "tcf";
+    const markRecorded = (skill: string) => setRecorded((prev) => ({ ...prev, [skill]: true }));
     return (
       <div>
         <h1>{attempt.blueprint.title}</h1>
         <p className="muted" style={{ marginTop: -10 }}>
-          Practice each section (opens in a new tab), then record your result.{" "}
-          {delf
-            ? "Each épreuve is marked /25 — you pass with 50/100 and at least 5/25 in every section."
-            : "Finish for your CLB estimate."}
+          {tcf ? (
+            "Taken here, as on exam day: scored /699 with its NCLC band."
+          ) : (
+            <>
+              Practice each section (opens in a new tab), then record your result.{" "}
+              {delf
+                ? "Each épreuve is marked /25 — you pass with 50/100 and at least 5/25 in every section."
+                : "Finish for your CLB estimate."}
+            </>
+          )}
         </p>
         <div className="stack">
-          {attempt.blueprint.sections.map((s) => (
-            <SectionRow
-              key={s.skill}
-              section={s}
-              delf={delf}
-              recorded={!!recorded[s.skill]}
-              onRecord={async (body) => {
-                await api.examSection(attempt.id, body);
-                setRecorded((prev) => ({ ...prev, [s.skill]: true }));
-              }}
-            />
-          ))}
+          {attempt.blueprint.sections.map((s) =>
+            tcf ? (
+              <TcfListening
+                key={s.skill}
+                attemptId={attempt.id}
+                section={s}
+                recorded={!!recorded[s.skill]}
+                onGraded={() => markRecorded(s.skill)}
+              />
+            ) : (
+              <SectionRow
+                key={s.skill}
+                section={s}
+                delf={delf}
+                recorded={!!recorded[s.skill]}
+                onRecord={async (body) => {
+                  await api.examSection(attempt.id, body);
+                  markRecorded(s.skill);
+                }}
+              />
+            ),
+          )}
         </div>
         <button className="btn wide" style={{ marginTop: 16 }} disabled={!allRecorded} onClick={finish}>
           {!allRecorded
-            ? "Record every section to finish"
+            ? tcf
+              ? "Take the listening test to finish"
+              : "Record every section to finish"
             : delf
               ? "Finish & see DELF result"
-              : "Finish & see CLB report"}
+              : tcf
+                ? "Finish & see TCF result"
+                : "Finish & see CLB report"}
         </button>
         {error && <div className="feedback no" style={{ marginTop: 12 }}>{error}</div>}
       </div>
@@ -136,7 +161,8 @@ export default function Exam() {
     <div>
       <h1>Mock exam</h1>
       <p className="muted" style={{ marginTop: -10 }}>
-        Timed four-section mocks: the TEF Canada exam, or a DELF diploma at your level.
+        Timed mocks: the TEF Canada exam, the TCF Canada listening test, or a DELF diploma at
+        your level.
       </p>
 
       <MockList
@@ -144,6 +170,13 @@ export default function Exam() {
         title="TEF Canada — full exam"
         sub="One exam for every level: each test climbs from A1 to B2 · CLB per skill"
         mocks={tefMocks}
+        onStart={start}
+      />
+      <MockList
+        icon="🎧"
+        title="TCF Canada — listening test"
+        sub="40 recordings, one question each, A1 → C2 · each heard once · score /699 → NCLC"
+        mocks={tcfMocks}
         onStart={start}
       />
       <MockList
@@ -160,7 +193,7 @@ export default function Exam() {
         mocks={blueprints.filter((b) => b.format !== "delf")}
         onStart={start}
       />
-      {tefMocks.length + blueprints.length === 0 && <div className="card muted">No mocks available yet.</div>}
+      {tefMocks.length + tcfMocks.length + blueprints.length === 0 && <div className="card muted">No mocks available yet.</div>}
 
       {inProgress.length > 0 && (
         <div className="unit">
@@ -197,6 +230,7 @@ export default function Exam() {
 
 function examLabel(a: ExamAttemptSummary) {
   if (a.level === "tef") return "TEF Canada";
+  if (a.level === "tcf") return "TCF Canada";
   const lvl = a.level.toUpperCase();
   return a.blueprint_id.startsWith("delf-") ? `DELF ${lvl}` : lvl;
 }
@@ -224,7 +258,7 @@ function MockList({
           <span className="node-dot available">▶</span>
           <span className="grow">
             <div className="node-title">{b.title}</div>
-            <div className="node-sub">{b.sections} sections · start</div>
+            <div className="node-sub">{b.sections} section{b.sections === 1 ? "" : "s"} · start</div>
           </span>
         </button>
       ))}
@@ -321,7 +355,9 @@ function SectionRow({
 function ReportCard({ report, compact = false }: { report: ExamReport; compact?: boolean }) {
   const delf = report.format === "delf";
   const good = delf ? report.passed : report.target_met;
-  const headline = delf ? `${report.total} / ${report.max}` : `CLB ${report.overall ?? "—"}`;
+  const scale = report.format === "tcf" ? "NCLC" : "CLB"; // TCF results convert to NCLC
+  const points = delf ? undefined : report.points;
+  const headline = delf ? `${report.total} / ${report.max}` : `${scale} ${report.overall ?? "—"}`;
   return (
     <div className={compact ? "" : "card stack center"}>
       {!compact && (
@@ -335,7 +371,7 @@ function ReportCard({ report, compact = false }: { report: ExamReport; compact?:
       <div className="btn-row" style={{ justifyContent: compact ? "flex-start" : "center", flexWrap: "wrap", marginTop: 6 }}>
         {Object.entries(report.per_skill).map(([skill, v]) => (
           <span key={skill} className="pill" style={{ textTransform: "capitalize" }}>
-            {skill}: {delf ? `${v}/25` : `CLB ${v}`}
+            {skill}: {delf ? `${v}/25` : `${points?.[skill] != null ? `${points[skill]}/699 · ` : ""}${scale} ${v}`}
           </span>
         ))}
         {compact && (

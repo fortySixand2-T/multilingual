@@ -1,0 +1,23 @@
+id: tcf-co-02
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a1
+title: TCF · Question 2
+audio_ref: tcf/audio/tcf-co-02.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 2.
+  Femme : Mesdames et messieurs, le train pour Lyon partira du quai numéro sept. Le départ est prévu à dix heures quinze.
+  De quel quai part le train ?
+questions:
+- id: tcf-co-02.q1
+  prompt: De quel quai part le train ?
+  options:
+  - Du quai 17
+  - Du quai 10
+  - Du quai 7
+  - Du quai 15
+  answer: Du quai 7
+  explain: « le train pour Lyon partira du quai numéro sept ».

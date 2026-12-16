@@ -37,10 +37,12 @@ beforeEach(() => {
     blueprints:
       level === "tef"
         ? [{ id: "tef-1", title: "TEF Canada — examen blanc 1", sections: 4, format: "tef" }]
-        : [
-            { id: "delf-a1-1", title: "DELF A1 — examen blanc 1", sections: 4, format: "delf" },
-            { id: "mock-1", title: "Level practice — A1", sections: 4, format: "tef" },
-          ],
+        : level === "tcf"
+          ? [{ id: "tcf-co-1", title: "TCF Canada — compréhension orale", sections: 1, format: "tcf" }]
+          : [
+              { id: "delf-a1-1", title: "DELF A1 — examen blanc 1", sections: 4, format: "delf" },
+              { id: "mock-1", title: "Level practice — A1", sections: 4, format: "tef" },
+            ],
   }));
   vi.mocked(api.examHistory).mockResolvedValue({ attempts: [] });
 });
@@ -49,8 +51,14 @@ describe("Exam", () => {
   it("separates the cross-level TEF exam from the per-level DELF and practice mocks", async () => {
     const { container } = render(<Exam />);
     await screen.findByText("TEF Canada — examen blanc 1");
-    expect(groupTitles(container)).toEqual(["TEF Canada — full exam", "DELF A1", "Level practice"]);
+    expect(groupTitles(container)).toEqual([
+      "TEF Canada — full exam",
+      "TCF Canada — listening test",
+      "DELF A1",
+      "Level practice",
+    ]);
     expect(api.examBlueprints).toHaveBeenCalledWith("tef");
+    expect(api.examBlueprints).toHaveBeenCalledWith("tcf");
     expect(api.examBlueprints).toHaveBeenCalledWith("a1");
   });
 

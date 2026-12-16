@@ -1,0 +1,24 @@
+id: tcf-co-29
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 29
+audio_ref: tcf/audio/tcf-co-29.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 29.
+  Homme : Je comprends que vous fassiez des travaux, mais commencer à sept heures le samedi matin, c'est un peu fort.
+  Femme : Vous avez raison, je n'avais pas pensé au week-end. Je vais demander aux ouvriers de ne pas commencer avant neuf heures.
+  Comment la femme réagit-elle à la remarque de son voisin ?
+questions:
+- id: tcf-co-29.q1
+  prompt: Comment la femme réagit-elle à la remarque de son voisin ?
+  options:
+  - Elle refuse de modifier les horaires
+  - Elle accuse son voisin d'exagérer
+  - Elle décide d'arrêter les travaux
+  - Elle reconnaît le problème et propose une solution
+  answer: Elle reconnaît le problème et propose une solution
+  explain: « Vous avez raison … Je vais demander aux ouvriers de ne pas commencer avant neuf heures ».

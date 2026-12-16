@@ -1,0 +1,23 @@
+id: tcf-co-24
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 24
+audio_ref: tcf/audio/tcf-co-24.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 24.
+  Homme : Dans ce village de montagne, l'école devait fermer faute d'élèves. Les habitants ont alors proposé des logements à loyer modéré aux familles prêtes à s'installer. En deux ans, quinze enfants sont arrivés, et l'école a non seulement été sauvée, mais elle a ouvert une nouvelle classe.
+  Comment les habitants ont-ils sauvé l'école ?
+questions:
+- id: tcf-co-24.q1
+  prompt: Comment les habitants ont-ils sauvé l'école ?
+  options:
+  - En attirant de nouvelles familles grâce à des loyers modérés
+  - En regroupant l'école avec celle du village voisin
+  - En obtenant des subventions de l'État
+  - En organisant un transport scolaire gratuit
+  answer: En attirant de nouvelles familles grâce à des loyers modérés
+  explain: « Les habitants ont alors proposé des logements à loyer modéré aux familles ».

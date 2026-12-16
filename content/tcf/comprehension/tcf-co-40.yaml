@@ -1,0 +1,23 @@
+id: tcf-co-40
+level: tcf
+skill: listening
+exam: tcf
+difficulty: c2
+title: TCF · Question 40
+audio_ref: tcf/audio/tcf-co-40.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 40.
+  Femme : On a beaucoup reproché à ce film sa lenteur. C'est, à mon sens, méconnaître son propos : en refusant l'accélération à laquelle le cinéma nous a habitués, le réalisateur oblige le spectateur à habiter le temps de ses personnages. Ce que d'aucuns prennent pour une faiblesse en est précisément la force.
+  Que pense la critique de la lenteur du film ?
+questions:
+- id: tcf-co-40.q1
+  prompt: Que pense la critique de la lenteur du film ?
+  options:
+  - C'est un choix délibéré qui fait sa force
+  - C'est un défaut que le réalisateur n'a pas su corriger
+  - Elle rend l'intrigue difficile à suivre
+  - Elle s'explique par un budget limité
+  answer: C'est un choix délibéré qui fait sa force
+  explain: « Ce que d'aucuns prennent pour une faiblesse en est précisément la force ».

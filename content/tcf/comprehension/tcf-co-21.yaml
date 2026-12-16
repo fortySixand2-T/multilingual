@@ -1,0 +1,24 @@
+id: tcf-co-21
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 21
+audio_ref: tcf/audio/tcf-co-21.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 21.
+  Homme : Tu ne veux toujours pas t'inscrire à la salle de sport ?
+  Femme : Non, je préfère courir dehors. C'est gratuit, je choisis mes horaires et, honnêtement, l'ambiance des salles ne me plaît pas.
+  Pourquoi la femme ne va-t-elle pas à la salle de sport ?
+questions:
+- id: tcf-co-21.q1
+  prompt: Pourquoi la femme ne va-t-elle pas à la salle de sport ?
+  options:
+  - Elle n'a pas le temps de faire du sport
+  - La salle est trop loin de chez elle
+  - Elle a un problème de santé
+  - Elle préfère courir dehors, librement et sans payer
+  answer: Elle préfère courir dehors, librement et sans payer
+  explain: « je préfère courir dehors. C'est gratuit, je choisis mes horaires ».
