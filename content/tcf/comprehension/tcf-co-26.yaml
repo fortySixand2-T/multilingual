@@ -1,0 +1,24 @@
+id: tcf-co-26
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 26
+audio_ref: tcf/audio/tcf-co-26.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 26.
+  Homme : Les trottinettes électriques en libre-service, je n'y suis pas opposé par principe. Ce qui me pose problème, c'est qu'on les a installées partout sans prévoir où les garer. Résultat : elles encombrent les trottoirs et mettent les piétons en danger.
+  Quelle est la position de cet homme sur les trottinettes ?
+questions:
+- id: tcf-co-26.q1
+  prompt: Quelle est la position de cet homme sur les trottinettes ?
+  options:
+  - Il demande leur interdiction totale
+  - Il les trouve trop chères pour les usagers
+  - Il critique surtout le manque d'organisation du stationnement
+  - Il pense qu'elles polluent autant que les voitures
+  answer: Il critique surtout le manque d'organisation du stationnement
+  explain: « je n'y suis pas opposé par principe. Ce qui me pose problème, c'est qu'on les a installées
+    partout sans prévoir où les garer ».

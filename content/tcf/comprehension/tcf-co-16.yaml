@@ -1,0 +1,24 @@
+id: tcf-co-16
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 16
+audio_ref: tcf/audio/tcf-co-16.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 16.
+  Homme : Pourquoi avez-vous quitté votre dernier emploi ?
+  Femme : J'aimais beaucoup mon équipe, mais je n'avais aucune possibilité d'évoluer. Ici, vous proposez des formations régulières, et c'est exactement ce que je cherche.
+  Qu'est-ce que la femme recherche dans un nouvel emploi ?
+questions:
+- id: tcf-co-16.q1
+  prompt: Qu'est-ce que la femme recherche dans un nouvel emploi ?
+  options:
+  - Des formations et des possibilités d'évoluer
+  - Une équipe plus agréable
+  - Un salaire plus élevé
+  - Moins d'heures de travail
+  answer: Des formations et des possibilités d'évoluer
+  explain: « je n'avais aucune possibilité d'évoluer. Ici, vous proposez des formations régulières ».

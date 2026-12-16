@@ -1,0 +1,24 @@
+id: tcf-co-28
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 28
+audio_ref: tcf/audio/tcf-co-28.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 28.
+  Femme : Plusieurs entreprises testent la semaine de quatre jours sans baisse de salaire. Les premiers résultats montrent moins d'absences et des salariés plus motivés. Les dirigeants restent toutefois prudents : dans les secteurs où il faut assurer une présence continue, comme la santé, l'organisation reste très difficile.
+  Quelle réserve est exprimée à propos de la semaine de quatre jours ?
+questions:
+- id: tcf-co-28.q1
+  prompt: Quelle réserve est exprimée à propos de la semaine de quatre jours ?
+  options:
+  - Elle est difficile à organiser dans certains secteurs
+  - Elle entraîne une baisse des salaires
+  - Elle augmente les absences des salariés
+  - Elle réduit la motivation des équipes
+  answer: Elle est difficile à organiser dans certains secteurs
+  explain: « dans les secteurs où il faut assurer une présence continue … l'organisation reste très difficile
+    ».

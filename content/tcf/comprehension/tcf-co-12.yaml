@@ -1,0 +1,24 @@
+id: tcf-co-12
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a2
+title: TCF · Question 12
+audio_ref: tcf/audio/tcf-co-12.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 12.
+  Femme : Alors, ton nouvel appartement, ça te plaît ?
+  Homme : Il est plus petit que l'ancien, mais il est très lumineux, et je suis à cinq minutes de mon travail à pied.
+  Qu'est-ce que l'homme apprécie dans son appartement ?
+questions:
+- id: tcf-co-12.q1
+  prompt: Qu'est-ce que l'homme apprécie dans son appartement ?
+  options:
+  - La lumière et la proximité du travail
+  - Sa grande surface
+  - Son loyer peu élevé
+  - Le calme du quartier
+  answer: La lumière et la proximité du travail
+  explain: « il est très lumineux, et je suis à cinq minutes de mon travail ».

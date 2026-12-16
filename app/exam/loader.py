@@ -2,8 +2,10 @@
 
 Per-level mocks live in content/<level>/exam/*.yaml: DELF mocks (`format: delf`) and
 the older TEF-style level practice mocks (default format).
-The TEF Canada exam is not per level — it spans A1→B2 difficulty in one sitting — so
-its mocks live in content/tef/exam/ and may reference content from every level.
+The TEF Canada and TCF Canada exams are not per level — each spans every difficulty in
+one sitting — so their mocks live in an exam-only dir named after the format
+(content/tef/, content/tcf/) and may reference content from every level, plus the
+dir's own exam-only sets (content/tcf/comprehension/: the one-question TCF items).
 """
 
 from __future__ import annotations
@@ -15,7 +17,7 @@ from app.comprehension.loader import load_sets
 from app.exam.models import ExamBlueprint
 from app.loaders import load_keyed_yaml
 
-TEF_LEVEL = "tef"
+CROSS_LEVEL = ("tef", "tcf")  # exam-only dirs; a mock there must be of that format
 
 
 class ExamError(Exception):
@@ -34,17 +36,24 @@ def load_blueprints(content_root: str | Path, level: str) -> dict[str, ExamBluep
         duplicate_error=lambda i, f: ExamError(f"duplicate exam blueprint id {i!r} ({f})"),
     )
     for bp in bps.values():
-        if level == TEF_LEVEL and bp.format != "tef":
-            raise ExamError(f"{bp.id}: DELF mocks are per level — move it to <level>/exam")
+        home = bp.format if bp.format in CROSS_LEVEL else "<level>"
+        # (per-level practice mocks default to the TEF format, so only TCF is barred there)
+        misplaced = bp.format != level if level in CROSS_LEVEL else bp.format == "tcf"
+        if misplaced:
+            kind = "cross-level" if home != "<level>" else "per level"
+            raise ExamError(
+                f"{bp.id}: {bp.format.upper()} mocks are {kind} — move it to {home}/exam"
+            )
     _check_references(bps, content_root, level)
     return bps
 
 
 def _check_references(bps: dict[str, ExamBlueprint], content_root: str | Path, level: str) -> None:
     """A mock only references content other modules own. Resolve every reference
-    against *this level's* content (every level's, for TEF) so a typo'd id (or a
-    cross-level one in a per-level mock) fails the load instead of 500ing at exam time."""
-    levels = content_levels(content_root) if level == TEF_LEVEL else [level]
+    against *this level's* content (every level's and its own, for TEF/TCF) so a
+    typo'd id (or a cross-level one in a per-level mock) fails the load instead of
+    500ing at exam time."""
+    levels = [*content_levels(content_root), level] if level in CROSS_LEVEL else [level]
     sets = {k: v for lvl in levels for k, v in load_sets(content_root, lvl).items()}
     task_ids = {t for lvl in levels for t in load_tasks(content_root, lvl)}
     errors: list[str] = []

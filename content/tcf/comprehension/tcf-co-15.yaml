@@ -1,0 +1,23 @@
+id: tcf-co-15
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 15
+audio_ref: tcf/audio/tcf-co-15.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 15.
+  Femme : À partir du premier mars, les bus de la ville seront gratuits le week-end pour tous les habitants. La mairie veut ainsi réduire la circulation dans le centre-ville et encourager les familles à laisser leur voiture au garage.
+  Quel est l'objectif de la mairie ?
+questions:
+- id: tcf-co-15.q1
+  prompt: Quel est l'objectif de la mairie ?
+  options:
+  - Augmenter le prix du stationnement
+  - Réduire la circulation dans le centre-ville
+  - Créer de nouvelles lignes de bus
+  - Attirer les touristes le week-end
+  answer: Réduire la circulation dans le centre-ville
+  explain: « La mairie veut ainsi réduire la circulation dans le centre-ville ».

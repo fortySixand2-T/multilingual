@@ -340,9 +340,10 @@ export type ExamSection = {
   writing_task_ids?: string[];
   speaking_prompts?: string[];
 };
-// "tef": one cross-level TEF Canada exam scored in CLB bands; "delf": a per-level
-// DELF diploma mock scored /25 per section.
-export type ExamFormat = "tef" | "delf";
+// "tef": one cross-level TEF Canada exam scored in CLB bands; "tcf": the cross-level
+// TCF Canada listening test, scored /699 with its NCLC band, taken in the app; "delf":
+// a per-level DELF diploma mock scored /25 per section.
+export type ExamFormat = "tef" | "tcf" | "delf";
 export type ExamBlueprint = {
   id: string;
   level: string;
@@ -352,7 +353,8 @@ export type ExamBlueprint = {
 };
 export type ExamBlueprintSummary = { id: string; title: string; sections: number; format?: ExamFormat };
 export type ClbReport = {
-  format?: "tef";
+  format?: "tef" | "tcf";
+  points?: Record<string, number>; // TCF: points /699 per skill (per_skill holds the NCLC)
   per_skill: Record<string, number>;
   overall: number | null;
   target_met: boolean;
@@ -373,6 +375,25 @@ export type ExamSectionResult = {
   total?: number;
   clb_estimate?: number;
   score?: number; // DELF writing/speaking, points /25
+};
+// A comprehension section graded in the exam (`/exam/{id}/answers`), with its review.
+export type ExamGradedQuestion = {
+  set_id: string;
+  question_id: string;
+  prompt: string;
+  correct: boolean;
+  your_answer: string | null;
+  correct_answer: string;
+  explain: string;
+  script: string | null;
+};
+export type ExamGraded = {
+  skill: string;
+  clb: number | null;
+  score: number | null;
+  correct: number;
+  total: number;
+  results: ExamGradedQuestion[];
 };
 export type ExamAttemptSummary = {
   attempt_id: number;
@@ -627,6 +648,11 @@ export const api = {
     req<{ skill: string; clb: number | null; score: number | null; recorded: string[] }>(`/exam/${attemptId}/section`, {
       method: "POST",
       body: JSON.stringify(body),
+    }),
+  examAnswers: (attemptId: number, skill: ExamSection["skill"], answers: Record<string, string>) =>
+    req<ExamGraded>(`/exam/${attemptId}/answers`, {
+      method: "POST",
+      body: JSON.stringify({ skill, answers }),
     }),
   examFinish: (attemptId: number) =>
     req<{ attempt_id: number; report: ExamReport; xp: number; streak: number }>(

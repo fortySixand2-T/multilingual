@@ -11,7 +11,10 @@ case "$cmd" in
                  uv run python -m app.speech.topics "$lvl"
                  uv run python -m app.exam.sync "$lvl"
                done
-               uv run python -m app.exam.sync tef ;;  # cross-level TEF mock
+               for dir in tef tcf; do  # cross-level mocks (+ the TCF's own items)
+                 uv run python -m app.comprehension.sync "$dir"
+                 uv run python -m app.exam.sync "$dir"
+               done ;;
   test)        uv run pytest -q ;;
   lint)        uv run ruff check . ;;
   fmt)         uv run ruff format . ;;

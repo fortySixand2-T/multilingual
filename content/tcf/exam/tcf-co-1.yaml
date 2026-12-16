@@ -1,0 +1,52 @@
+# TCF Canada listening (compréhension orale) mock: 40 recordings, one question each,
+# climbing A1 -> C2; each heard once; the question is spoken after the document and
+# only the four choices are on screen. Pattern + departures from the real exam
+# (39 questions officially): docs/exam-patterns/tcf-canada.yaml.
+id: tcf-co-1
+level: tcf
+format: tcf
+title: TCF Canada — compréhension orale, test blanc 1
+sections:
+- skill: listening
+  time_limit_seconds: 2100
+  comprehension_set_ids:
+  - tcf-co-01
+  - tcf-co-02
+  - tcf-co-03
+  - tcf-co-04
+  - tcf-co-05
+  - tcf-co-06
+  - tcf-co-07
+  - tcf-co-08
+  - tcf-co-09
+  - tcf-co-10
+  - tcf-co-11
+  - tcf-co-12
+  - tcf-co-13
+  - tcf-co-14
+  - tcf-co-15
+  - tcf-co-16
+  - tcf-co-17
+  - tcf-co-18
+  - tcf-co-19
+  - tcf-co-20
+  - tcf-co-21
+  - tcf-co-22
+  - tcf-co-23
+  - tcf-co-24
+  - tcf-co-25
+  - tcf-co-26
+  - tcf-co-27
+  - tcf-co-28
+  - tcf-co-29
+  - tcf-co-30
+  - tcf-co-31
+  - tcf-co-32
+  - tcf-co-33
+  - tcf-co-34
+  - tcf-co-35
+  - tcf-co-36
+  - tcf-co-37
+  - tcf-co-38
+  - tcf-co-39
+  - tcf-co-40

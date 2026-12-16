@@ -1,4 +1,4 @@
-"""Mock scoring: TEF → CLB bands, DELF → points /25 per section.
+"""Mock scoring: TEF → CLB bands, TCF → points /699 → NCLC, DELF → points /25 per section.
 
 Output is an estimate, never an official score (R3).
 """
@@ -27,7 +27,7 @@ def clb_from_fraction(fraction: float) -> int:
     return 3
 
 
-def aggregate_report(per_skill: dict[str, int]) -> dict:
+def aggregate_report(per_skill: dict[str, int], exam: str = "TEF") -> dict:
     """Build the CLB report from per-skill bands. Overall = the floor across skills
     (a profile is only as strong as its weakest skill, like CLB reporting)."""
     bands = [b for b in per_skill.values() if b is not None]
@@ -36,8 +36,35 @@ def aggregate_report(per_skill: dict[str, int]) -> dict:
         "per_skill": per_skill,
         "overall": overall,
         "target_met": overall is not None and overall >= 7,  # CLB 7 goal
-        "note": "Estimate only — not an official TEF result.",
+        "note": f"Estimate only — not an official {exam} result.",
     }
+
+
+# TCF Canada: each comprehension test is scored 100-699, then IRCC's table converts it
+# to an NCLC (= CLB) band. The real paper weights harder items more; a mock maps the
+# fraction right linearly onto the scale. Listening (compréhension orale) thresholds,
+# lowest score of each band — published ranges have moved between IRCC table versions,
+# so check canada.ca before relying on them (docs/exam-patterns/tcf-canada.yaml).
+TCF_MIN, TCF_MAX = 100, 699
+_TCF_LISTENING_NCLC: list[tuple[int, int]] = [
+    (549, 10),
+    (523, 9),
+    (503, 8),
+    (458, 7),
+    (398, 6),
+    (369, 5),
+    (331, 4),
+]
+
+
+def tcf_points(fraction: float) -> int:
+    """Comprehension score fraction -> TCF points on the 100-699 scale."""
+    return round(TCF_MIN + max(0.0, min(1.0, fraction)) * (TCF_MAX - TCF_MIN))
+
+
+def nclc_from_tcf_listening(points: int) -> int:
+    """TCF listening points -> NCLC band (3 = below the table's first band)."""
+    return next((band for low, band in _TCF_LISTENING_NCLC if points >= low), 3)
 
 
 # DELF: every section is marked /25; the diploma needs 50/100 overall AND at least

@@ -1,0 +1,23 @@
+id: tcf-co-06
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a1
+title: TCF · Question 6
+audio_ref: tcf/audio/tcf-co-06.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 6.
+  Femme : Le magasin est ouvert du lundi au samedi, de neuf heures à dix-neuf heures. Le dimanche, le magasin est fermé.
+  Quand le magasin est-il fermé ?
+questions:
+- id: tcf-co-06.q1
+  prompt: Quand le magasin est-il fermé ?
+  options:
+  - Le lundi
+  - Le samedi soir
+  - Le dimanche
+  - Tous les matins
+  answer: Le dimanche
+  explain: « Le dimanche, le magasin est fermé ».

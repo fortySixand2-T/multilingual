@@ -1,0 +1,23 @@
+id: tcf-co-19
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 19
+audio_ref: tcf/audio/tcf-co-19.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 19.
+  Homme : Avant d'acheter un appareil d'occasion sur Internet, demandez toujours une photo récente et la facture d'origine. Et surtout, ne payez jamais par virement à un inconnu : utilisez un moyen de paiement qui vous protège en cas de problème.
+  Quel conseil donne l'animateur ?
+questions:
+- id: tcf-co-19.q1
+  prompt: Quel conseil donne l'animateur ?
+  options:
+  - Acheter uniquement des appareils neufs
+  - Choisir un paiement qui protège l'acheteur
+  - Payer par virement pour aller plus vite
+  - Rencontrer le vendeur chez lui
+  answer: Choisir un paiement qui protège l'acheteur
+  explain: « utilisez un moyen de paiement qui vous protège en cas de problème ».

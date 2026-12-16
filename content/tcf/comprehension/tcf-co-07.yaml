@@ -1,0 +1,23 @@
+id: tcf-co-07
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a2
+title: TCF · Question 7
+audio_ref: tcf/audio/tcf-co-07.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 7.
+  Femme : Bonjour monsieur Diallo, ici le cabinet du docteur Martin. Votre rendez-vous de jeudi est déplacé à vendredi, à la même heure, quatorze heures trente. Merci de nous rappeler si ce n'est pas possible.
+  Quand est le nouveau rendez-vous ?
+questions:
+- id: tcf-co-07.q1
+  prompt: Quand est le nouveau rendez-vous ?
+  options:
+  - Jeudi à 14 h 30
+  - Vendredi à 14 h 30
+  - Vendredi à 16 h 30
+  - Jeudi à 10 h 30
+  answer: Vendredi à 14 h 30
+  explain: « déplacé à vendredi, à la même heure, quatorze heures trente ».

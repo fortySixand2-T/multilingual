@@ -1,0 +1,23 @@
+id: tcf-co-35
+level: tcf
+skill: listening
+exam: tcf
+difficulty: c1
+title: TCF · Question 35
+audio_ref: tcf/audio/tcf-co-35.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 35.
+  Homme : Les applications de santé promettent de nous rendre acteurs de notre bien-être. Je n'ai rien contre, à condition de ne pas confondre l'outil et le diagnostic. Mais les données collectées, souvent revendues, posent une question que les utilisateurs se posent rarement : à qui profitent-elles vraiment ?
+  Quelle inquiétude exprime l'intervenant ?
+questions:
+- id: tcf-co-35.q1
+  prompt: Quelle inquiétude exprime l'intervenant ?
+  options:
+  - Le prix élevé des applications de santé
+  - L'exploitation commerciale des données de santé
+  - Le manque de précision des mesures
+  - La disparition des médecins généralistes
+  answer: L'exploitation commerciale des données de santé
+  explain: « les données collectées, souvent revendues … à qui profitent-elles vraiment ? »

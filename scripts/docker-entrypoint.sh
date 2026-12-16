@@ -18,8 +18,12 @@ for lvl in "${LEVELS[@]}"; do
   "$VENV/python" -m app.speech.topics "$lvl"
   "$VENV/python" -m app.exam.sync "$lvl"
 done
-# The TEF Canada mock spans every level, so it syncs once, after them.
-"$VENV/python" -m app.exam.sync tef
+# The TEF and TCF Canada mocks span every level, so they sync once, after them —
+# with the exam-only sets in their own dir (tcf/comprehension: the one-question items).
+for dir in tef tcf; do
+  "$VENV/python" -m app.comprehension.sync "$dir"
+  "$VENV/python" -m app.exam.sync "$dir"
+done
 
 echo "[entrypoint] starting uvicorn on :9000"
 exec "$VENV/uvicorn" app.main:app --host 0.0.0.0 --port 9000

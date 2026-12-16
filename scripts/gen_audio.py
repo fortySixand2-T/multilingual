@@ -7,12 +7,14 @@ stays the single source of truth:
   - vocab cards (`audio`)        <- the French word (`fr`)
   - listening comprehension      <- the set `script` (transcript)
   - lesson `listen_type` drills  <- the exercise `answer`
+  - TCF listening items          <- the `script`, read by several voices (`synthesize_tcf`)
 
 macOS only (uses `say`); encodes AIFF -> PCM WAV (built-in `afconvert`) -> MP3 (`lame`).
 Idempotent: existing files are skipped unless `--force`.
 
     python scripts/gen_audio.py a1            # generate missing clips for level a1
     python scripts/gen_audio.py a1 --force    # regenerate all
+    python scripts/gen_audio.py tcf           # the TCF mock's one-question items
 """
 
 from __future__ import annotations
@@ -21,6 +23,7 @@ import argparse
 import subprocess
 import sys
 import tempfile
+import wave
 from pathlib import Path
 
 import yaml
@@ -31,6 +34,33 @@ CONTENT_ROOT = Path(__file__).resolve().parent.parent / "content"
 # Default is Québécois — the platform targets TEF Canada.
 VOICE_BY_ACCENT = {"qc": "Amélie", "fr": "Jacques"}
 DEFAULT_VOICE = "Amélie"
+
+
+# A TCF item is read as on the exam: a narrator announces "Question N.", the document
+# follows (each `Label : text` line in its speaker's voice, the label unspoken), then
+# the narrator asks the question. Lower bands are read a little slower.
+TCF = "tcf"  # job marker: build with synthesize_tcf
+TCF_NARRATOR = "Thomas"
+TCF_SPEAKERS = {
+    "Femme": "Amélie",
+    "Homme": "Jacques",
+    "Femme 2": "Sandy (French (France))",
+    "Homme 2": "Eddy (French (France))",
+}
+TCF_SLOW = ("a1", "a2")  # words per minute below the voices' default for these bands
+RATE = 22050  # every installed French voice renders at 22.05 kHz mono
+
+
+def tcf_lines(script: str) -> list[tuple[str, str]]:
+    """(voice, text) per script line: first and last lines are the narrator's."""
+    lines = [ln.strip() for ln in script.strip().splitlines() if ln.strip()]
+    out = [(TCF_NARRATOR, lines[0])]
+    for ln in lines[1:-1]:
+        label, _, text = ln.partition(" : ")
+        if label not in TCF_SPEAKERS:
+            raise ValueError(f"TCF line without a known speaker label: {ln!r}")
+        out.append((TCF_SPEAKERS[label], text))
+    return [*out, (TCF_NARRATOR, lines[-1])]
 
 
 def _voice(accent: str | None) -> str:
@@ -64,7 +94,9 @@ def collect(level: str) -> list[tuple[str, str, str]]:
         for data in _iter_yaml(cdir):
             if data and data.get("skill") == "listening" and data.get("audio_ref"):
                 text = data.get("script") or data.get("title", "")
-                jobs.append((Path(data["audio_ref"]).name, text, _voice(data.get("accent"))))
+                tcf = data.get("exam") == "tcf"
+                voice = f"{TCF}:{data['difficulty']}" if tcf else _voice(data.get("accent"))
+                jobs.append((Path(data["audio_ref"]).name, text, voice))
 
     ldir = root / "lessons"
     if ldir.is_dir():
@@ -85,6 +117,28 @@ def synthesize(text: str, voice: str, out: Path) -> None:
         subprocess.run(["say", "-v", voice, "-f", str(txt), "-o", str(aiff)], check=True)
         subprocess.run(["afconvert", str(aiff), str(wav), "-d", "LEI16", "-f", "WAVE"], check=True)
         subprocess.run(["lame", "--quiet", "-V5", str(wav), str(out)], check=True)
+
+
+def synthesize_tcf(script: str, difficulty: str, out: Path) -> None:
+    """Join the item's lines, each in its voice, with exam-like pauses, into one mp3."""
+    rate = ["-r", "155"] if difficulty in TCF_SLOW else []
+    lines = tcf_lines(script)
+    pause_after = [0.9] + [0.5] * (len(lines) - 3) + [1.2, 0.0]  # ..., before question, end
+    with tempfile.TemporaryDirectory() as td:
+        joined = Path(td) / "all.wav"
+        with wave.open(str(joined), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(RATE)
+            w.writeframes(b"\0\0" * int(RATE * 0.5))  # a breath before "Question N."
+            for i, ((voice, text), pause) in enumerate(zip(lines, pause_after, strict=True)):
+                seg = Path(td) / f"{i}.wav"
+                fmt = ["--file-format=WAVE", f"--data-format=LEI16@{RATE}"]
+                subprocess.run(["say", "-v", voice, *rate, *fmt, "-o", str(seg), text], check=True)
+                with wave.open(str(seg)) as r:
+                    w.writeframes(r.readframes(r.getnframes()))
+                w.writeframes(b"\0\0" * int(RATE * pause))
+        subprocess.run(["lame", "--quiet", "-V5", str(joined), str(out)], check=True)
 
 
 def main() -> int:
@@ -110,7 +164,10 @@ def main() -> int:
         if not (text or "").strip():
             print(f"  ! {name}: empty text, skipping")
             continue
-        synthesize(text, voice, out)
+        if voice.startswith(f"{TCF}:"):
+            synthesize_tcf(text, voice.split(":", 1)[1], out)
+        else:
+            synthesize(text, voice, out)
         made += 1
         print(f"  ♪ {name:24s} {voice:8s} <- {text[:48]!r}")
 

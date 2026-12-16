@@ -1,0 +1,77 @@
+# TCF Canada — exam pattern record.
+#
+# The single reference for how the real TCF Canada is built, and for the rules our TCF
+# mocks must keep. Maintained by the `exam-pattern-keeper` agent (.claude/agents/):
+# every `official` fact cites a source and the date it was checked; anything not
+# confirmed by a source is marked `unconfirmed`. tests/test_tcf_mock.py reads the
+# `mock` block and fails the build when a mock drifts from it.
+exam: TCF Canada
+publisher: France Éducation international (FEI)
+purpose: Canadian immigration (IRCC) and citizenship; results convert to NCLC bands
+last_reviewed: 2026-12-15
+
+tests:
+  listening:  # compréhension orale
+    official:
+      questions: 39
+      duration_minutes: 35
+      choices_per_question: 4
+      correct_choices: 1
+      setting: group exam room; paper-based at some centres (e.g. Université de Sherbrooke)
+      source:
+        - https://www.france-education-international.fr/test/tcf-canada
+        - https://www.usherbrooke.ca/centredelangues/tests-et-certifications/test-de-connaissance-du-francais-tcf/description-du-tcf
+      checked: 2026-12-15
+    reported_for_tcf_quebec:  # FEI states these for the TCF Québec; same item bank family
+      each_recording_played: once
+      question_given: after the recording
+      order: increasing difficulty
+      status: unconfirmed for TCF Canada (likely identical)
+      source: https://www.france-education-international.fr/test/tcf-quebec
+      checked: 2026-12-15
+    item_shape:
+      # One recording -> one question. The question is heard (read by a narrator after
+      # the document); the four choices are printed. Items climb from A1 to C2.
+      - A1-A2: short everyday exchanges, public announcements, phone messages
+      - B1: radio news items, practical interviews, instructions with a condition
+      - B2: reports and debates; the question targets an opinion, cause or nuance
+      - C1-C2: lectures and essays read aloud; implicit attitude, irony, argument structure
+    scoring:
+      scale: 100-699 per test
+      levels: A1 100-199, A2 200-299, B1 300-399, B2 400-499, C1 500-599, C2 600-699
+      weighting: harder items carry more points (exact weights unpublished)
+    nclc:  # IRCC equivalence, TCF listening points -> NCLC (lowest score of each band)
+      table: {4: 331, 5: 369, 6: 398, 7: 458, 8: 503, 9: 523, 10: 549}
+      status: >-
+        published ranges differ between IRCC table versions (e.g. NCLC 7 at 450 or 458;
+        NCLC 10 at 546 or 549) — verify on canada.ca before relying on a band
+      source: https://www.canada.ca/fr/immigration-refugies-citoyennete/organisation/publications-guides/bulletins-guides-operationnels/exigences-normalisees/exigences-linguistiques/tableaux-equivalences-resultats-tests.html
+      checked: 2026-12-15
+  # Reading / writing / speaking figures below were not re-checked against a source in
+  # the 2026-12-15 review: treat as unconfirmed until the keeper verifies them.
+  reading:  # compréhension écrite
+    official: {questions: 39, duration_minutes: 60, choices_per_question: 4}
+    status: "not yet modelled as a mock (TCF reading sets exist per level: content/<lvl>/comprehension/tcf-*)"
+  writing:  # expression écrite
+    official: {tasks: 3, duration_minutes: 60}
+    status: not yet modelled
+  speaking:  # expression orale
+    official: {tasks: 3, duration_minutes: 12}
+    status: not yet modelled
+
+# Rules our mocks keep (content/tcf/). Deliberate departures from `official` are listed
+# under `departures` with the reason, so nobody "fixes" them back by accident.
+mock:
+  listening:
+    items: 40
+    duration_minutes: 35
+    choices_per_question: 4
+    questions_per_recording: 1
+    replay: false
+    script_shape: '"Question N." / speaker lines "Femme : …", "Homme : …", "Femme 2 : …", "Homme 2 : …" / the question'
+    # items per CEFR band, in this order (difficulty never goes down)
+    bands: {a1: 6, a2: 8, b1: 9, b2: 9, c1: 5, c2: 3}
+    departures:
+      - 40 items instead of the official 39 (the learner asked for a 40-question sample)
+      - scoring is linear on 100-699 (official weights are unpublished)
+      - choices are printed text only; the real A1 items may use pictures

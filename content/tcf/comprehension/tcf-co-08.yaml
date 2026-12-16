@@ -1,0 +1,26 @@
+id: tcf-co-08
+level: tcf
+skill: listening
+exam: tcf
+difficulty: a2
+title: TCF · Question 8
+audio_ref: tcf/audio/tcf-co-08.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 8.
+  Homme : Bonjour, je voudrais échanger ce pull. Il est trop petit.
+  Femme : Vous avez le ticket de caisse ?
+  Homme : Oui, le voici.
+  Femme : Alors, pas de problème. La taille au-dessus est au fond du magasin.
+  Que veut faire l'homme ?
+questions:
+- id: tcf-co-08.q1
+  prompt: Que veut faire l'homme ?
+  options:
+  - Prendre une taille plus grande
+  - Se faire rembourser son pull
+  - Acheter un deuxième pull
+  - Changer de couleur
+  answer: Prendre une taille plus grande
+  explain: « Il est trop petit » … « La taille au-dessus est au fond du magasin ».

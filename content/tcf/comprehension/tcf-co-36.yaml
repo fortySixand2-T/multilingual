@@ -1,0 +1,24 @@
+id: tcf-co-36
+level: tcf
+skill: listening
+exam: tcf
+difficulty: c1
+title: TCF · Question 36
+audio_ref: tcf/audio/tcf-co-36.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 36.
+  Femme : Vous dites que la construction la plus écologique est celle qu'on ne fait pas. N'est-ce pas paradoxal, pour un architecte ?
+  Homme : Pas du tout. Démolir puis reconstruire, même avec des matériaux performants, émet énormément de carbone. Rénover un bâtiment existant est presque toujours plus sobre. Mon métier, c'est aussi de savoir convaincre un client de ne pas tout raser.
+  Que veut dire l'architecte ?
+questions:
+- id: tcf-co-36.q1
+  prompt: Que veut dire l'architecte ?
+  options:
+  - Rénover l'existant vaut souvent mieux que construire du neuf
+  - Les matériaux modernes sont peu écologiques
+  - On construit trop de bâtiments publics
+  - Il refuse désormais tout projet de construction
+  answer: Rénover l'existant vaut souvent mieux que construire du neuf
+  explain: « Rénover un bâtiment existant est presque toujours plus sobre ».

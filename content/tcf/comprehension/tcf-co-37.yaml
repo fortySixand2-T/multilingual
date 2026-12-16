@@ -1,0 +1,24 @@
+id: tcf-co-37
+level: tcf
+skill: listening
+exam: tcf
+difficulty: c1
+title: TCF · Question 37
+audio_ref: tcf/audio/tcf-co-37.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 37.
+  Homme 2 : Certains recruteurs avouent écarter des candidats en raison de leur accent régional, au motif qu'il ferait « moins sérieux ». Ce jugement ne dit rien de la compétence des candidats. Il révèle en revanche à quel point une norme de prononciation, associée à la capitale, reste perçue comme la seule légitime.
+  Selon le linguiste, que révèle cette discrimination ?
+questions:
+- id: tcf-co-37.q1
+  prompt: Selon le linguiste, que révèle cette discrimination ?
+  options:
+  - Le manque de compétences des candidats concernés
+  - La difficulté de comprendre les accents régionaux
+  - La volonté des recruteurs de diversifier leurs équipes
+  - Le poids d'une norme de prononciation perçue comme seule légitime
+  answer: Le poids d'une norme de prononciation perçue comme seule légitime
+  explain: « une norme de prononciation, associée à la capitale, reste perçue comme la seule légitime
+    ».

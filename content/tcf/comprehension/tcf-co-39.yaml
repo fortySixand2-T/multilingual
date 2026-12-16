@@ -1,0 +1,24 @@
+id: tcf-co-39
+level: tcf
+skill: listening
+exam: tcf
+difficulty: c2
+title: TCF · Question 39
+audio_ref: tcf/audio/tcf-co-39.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 39.
+  Homme : Il serait tentant de voir dans chaque innovation technique un progrès. Encore faudrait-il s'entendre sur ce que l'on entend par là. Une technologie qui nous fait gagner du temps n'est un progrès que si ce temps nous est rendu. Or, bien souvent, il est aussitôt réinvesti dans davantage de travail ou de sollicitations. Le gain n'est alors qu'apparent.
+  Quel est le raisonnement de l'auteur ?
+questions:
+- id: tcf-co-39.q1
+  prompt: Quel est le raisonnement de l'auteur ?
+  options:
+  - Toute innovation technique est un progrès
+  - Le temps gagné grâce à la technique est souvent aussitôt reperdu
+  - La technique fait perdre du temps aux travailleurs
+  - Il faut refuser les nouvelles technologies
+  answer: Le temps gagné grâce à la technique est souvent aussitôt reperdu
+  explain: « bien souvent, il est aussitôt réinvesti dans davantage de travail … Le gain n'est alors qu'apparent
+    ».

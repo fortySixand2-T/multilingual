@@ -1,0 +1,23 @@
+id: tcf-co-22
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b1
+title: TCF · Question 22
+audio_ref: tcf/audio/tcf-co-22.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 22.
+  Femme : Selon une enquête publiée ce matin, un salarié sur trois travaille désormais au moins un jour par semaine depuis chez lui. Les personnes interrogées apprécient surtout le temps gagné dans les transports, mais beaucoup regrettent le manque de contacts avec leurs collègues.
+  Qu'est-ce que les salariés regrettent ?
+questions:
+- id: tcf-co-22.q1
+  prompt: Qu'est-ce que les salariés regrettent ?
+  options:
+  - Le temps perdu dans les transports
+  - Le coût de l'équipement informatique
+  - Le manque de contacts avec leurs collègues
+  - Le bruit à la maison
+  answer: Le manque de contacts avec leurs collègues
+  explain: « beaucoup regrettent le manque de contacts avec leurs collègues ».

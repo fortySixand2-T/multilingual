@@ -1,0 +1,24 @@
+id: tcf-co-27
+level: tcf
+skill: listening
+exam: tcf
+difficulty: b2
+title: TCF · Question 27
+audio_ref: tcf/audio/tcf-co-27.mp3
+accent: fr
+allow_replay: false
+script: |
+  Question 27.
+  Femme : Votre roman se passe pendant une seule nuit. Pourquoi ce choix ?
+  Homme : Je voulais que le lecteur ressente l'urgence de mes personnages. Quand tout se joue en quelques heures, chaque décision pèse plus lourd, et on n'a pas le temps de reprendre son souffle.
+  Pourquoi l'auteur a-t-il situé son roman sur une seule nuit ?
+questions:
+- id: tcf-co-27.q1
+  prompt: Pourquoi l'auteur a-t-il situé son roman sur une seule nuit ?
+  options:
+  - Pour simplifier l'écriture du livre
+  - Pour renforcer le sentiment d'urgence
+  - Parce que l'histoire s'inspire d'un fait réel
+  - Pour pouvoir écrire un livre plus court
+  answer: Pour renforcer le sentiment d'urgence
+  explain: « Je voulais que le lecteur ressente l'urgence de mes personnages ».
